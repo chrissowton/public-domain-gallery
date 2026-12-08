@@ -43,8 +43,11 @@ jobs:
       - name: Candidates from Wikidata
         if: steps.what.outputs.cand == '1'
         run: |
-          MIN_SITELINKS=8 python scripts/candidates.py
-          MIN_SITELINKS=8 DEATH_MIN=1926 DEATH_MAX=1956 MADE_BEFORE=1930 OUT=data/candidates_modern.json python scripts/candidates.py
+          if grep -q modern data/candidates.request; then
+            MIN_SITELINKS=4 DEATH_MIN=1900 DEATH_MAX=1956 MADE_BEFORE=1931 OUT=data/candidates_modern.json python scripts/candidates.py
+          else
+            MIN_SITELINKS=8 python scripts/candidates.py
+          fi
       - name: Download images
         if: steps.what.outputs.img == '1'
         run: python scripts/images.py
