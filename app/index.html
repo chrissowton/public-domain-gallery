@@ -112,6 +112,39 @@ main{display:grid;grid-template-columns:minmax(0,1fr) 400px;min-height:0}
 .stys button{text-align:left;border:1px solid var(--line);background:var(--bg2);border-radius:10px;padding:10px;min-height:44px;display:grid;gap:3px}
 .stys button b{font-size:14px;font-weight:600}
 .stys button span{font-size:12px;color:var(--mute);line-height:1.35}
+.fnote{font-size:12px;color:var(--mute)}
+.rset{display:flex;gap:8px;flex-wrap:wrap}
+.rset select{flex:1;min-width:170px;min-height:40px;border-radius:8px;border:1px solid var(--line);background:var(--bg2);padding:0 8px;font-size:14px;color:var(--ink)}
+.rset .sm{min-height:40px;padding:0 12px;border-radius:8px;border:1px solid var(--line);background:none;font-size:14px}
+.rset .sm:hover:not(:disabled){border-color:var(--gilt)}.rset .sm:disabled{opacity:.45}
+#arr .box{width:min(1100px,100%);max-height:calc(100vh - 32px);overflow:auto;gap:14px}
+.arrhead{display:flex;align-items:center;gap:12px}.arrhead h2{flex:1}
+.arrctl{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;font-size:14px}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;justify-self:start}
+.seg button{min-height:40px;padding:0 14px;border:0;background:none;font-size:14px;color:var(--mute)}
+.seg button[aria-pressed=true]{background:var(--gilt);color:#1a140a;font-weight:600}
+#arrLenBox{display:inline-flex;align-items:center;gap:6px}#arrLenBox button{width:36px;height:36px;border-radius:8px;border:1px solid var(--line);background:none;font-size:18px}
+.arrctl label{display:inline-flex;gap:8px;align-items:center;min-height:40px}
+.arrctl input[type=checkbox]{width:20px;height:20px;accent-color:var(--gilt)}
+#arrState,#arrBad{font-size:13px;color:var(--mute);margin:0}#arrBad{color:#e8a07a}
+#arrWalls{display:grid;gap:14px}
+.wl .wt{font-size:13px;color:var(--ink);margin-bottom:4px}.wl .wt small{color:var(--mute);font-size:12px}
+.wv{position:relative;background:linear-gradient(#3a2f25,#2e251d);border-bottom:3px solid #6b5a44;border-radius:2px;touch-action:none}
+.wv .dado{position:absolute;left:0;right:0;bottom:0;background:rgba(0,0,0,.25);border-top:2px solid rgba(0,0,0,.35)}
+.wv .door{position:absolute;bottom:0;background:#0e0b08;border:1px solid #5a4a36;border-bottom:0;display:grid;place-items:center}
+.wv .door span,.wv .ibox span{font-size:10px;color:var(--mute);text-align:center;padding:2px;line-height:1.2}
+.wv .ibox{position:absolute;background:#e9e3d6;opacity:.75;border-radius:1px;display:grid;place-items:center}.wv .ibox span{color:#3b3125}
+.pz{position:absolute;background:linear-gradient(135deg,#e6c27a,#9c7330 55%,#d9b466);box-shadow:0 2px 5px rgba(0,0,0,.5);cursor:grab;touch-action:none;user-select:none}
+.pz.blk{background:#1a1816}
+.pz img{width:100%;height:100%;object-fit:fill;display:block;pointer-events:none}
+.pz .lbl{position:absolute;background:#efe9dd;opacity:.85;pointer-events:none}
+.pz.drag{cursor:grabbing;z-index:5;box-shadow:0 10px 24px rgba(0,0,0,.6);opacity:.92}
+.pz.bad{outline:2px solid #e8705a;outline-offset:1px}
+.pz:focus-visible{outline:2px solid var(--gilt)}
+.arrintro{display:grid;gap:8px;border-top:1px solid var(--line);padding-top:12px}
+.arrintro h3{font-size:16px}
+#arrIntroAuto{font-size:14px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px}#arrIntroAuto p{margin:6px 0}#arrIntroAuto small{color:var(--mute)}
+#arrIntroOwn{min-height:130px;border-radius:10px;border:1px solid var(--line);background:var(--bg);padding:10px;font:inherit;font-size:15px;color:var(--ink);resize:vertical}
 .stys button[aria-pressed=true]{border-color:var(--gilt);box-shadow:0 0 0 1px var(--gilt);background:#2a2418}
 .credit{font-size:12px;color:var(--mute);line-height:1.5;border-top:1px solid var(--line);padding-top:12px}
 #wSpots{min-height:44px;padding:0 14px;font-size:14px}
@@ -201,10 +234,11 @@ main{display:grid;grid-template-columns:minmax(0,1fr) 400px;min-height:0}
     </div>
     <div class="field"><label>Start from a ready-made gallery</label><div class="starters" id="starters"></div></div>
     <div class="field"><label>Gallery building</label><div class="stys" id="stys"></div></div>
+    <div class="field"><label>How the pictures are hung</label><div class="stys" id="hangs"></div><span class="fnote">Each room can be changed separately below, or while you walk through.</span></div>
     <div id="rooms"></div>
     <button id="addRoom">+ Add a room</button>
-    <p class="hintline">Paintings you click in the library go into the highlighted room. Up to 9 paintings per room, 8 rooms. They are hung at their real sizes.</p>
-    <p class="credit">Facts: Wikidata. Images: Wikimedia Commons (public domain). Notes and close-up details: written by Claude and checked against museum and scholarly sources, listed with each painting. Building styles are inspired by, not copies of, the galleries named.</p>
+    <p class="hintline">Paintings you click in the library go into the highlighted room. Up to 24 paintings per room and 8 rooms; each room grows to fit. Paintings are hung at their real sizes. Use “Arrange walls” on a room to drag paintings exactly where you want them.</p>
+    <p class="credit">Facts: Wikidata. Images: Wikimedia Commons (public domain). Notes and close-up details: written by Claude and checked against museum and scholarly sources, listed with each painting. Room introductions: written by Claude.</p>
    </div>
   </section>
  </main>
@@ -214,6 +248,21 @@ main{display:grid;grid-template-columns:minmax(0,1fr) 400px;min-height:0}
 <div id="tip" class="det" role="tooltip"></div>
 <div id="toast" role="status"></div>
 
+<div class="modal" id="arr" role="dialog" aria-modal="true" aria-labelledby="arrTitle">
+ <div class="box">
+  <div class="arrhead"><h2 id="arrTitle">Arrange room</h2><button class="btn main" id="arrX">Done</button></div>
+  <div class="arrctl"><div class="seg" id="arrHang" role="group" aria-label="How this room is hung"></div>
+   <label><input type="checkbox" id="arrLab"> Wall labels</label>
+   <span id="arrLenBox">Room length <button data-len="-1" aria-label="Shorter room">−</button><b id="arrLen"></b><button data-len="1" aria-label="Longer room">+</button></span>
+   <button class="btn" id="arrReset">Back to automatic</button></div>
+  <p id="arrState"></p>
+  <p class="fnote">Drag a painting to move it, even onto another wall. Arrow keys nudge a selected painting by 10 cm. Each wall is shown flat, as you would see it standing in the middle of the room.</p>
+  <div id="arrWalls"></div>
+  <p id="arrBad" hidden>Some paintings overlap each other, the door or the introduction panel (outlined in red). That's allowed, but it may not look right.</p>
+  <div class="arrintro"><h3>Room introduction</h3><div class="seg" id="arrIntroMode" role="group" aria-label="Room introduction"><button data-im="auto">Automatic</button><button data-im="own">Write my own</button><button data-im="none">None</button></div>
+   <div id="arrIntroAuto"></div><textarea id="arrIntroOwn" maxlength="900" placeholder="Write a short introduction for this room. It appears on a panel by the entrance."></textarea></div>
+ </div>
+</div>
 <div class="modal" id="shareM" role="dialog" aria-modal="true" aria-labelledby="shH">
  <div class="box">
   <h2 id="shH">Send your gallery</h2>
@@ -281,7 +330,7 @@ main{display:grid;grid-template-columns:minmax(0,1fr) 400px;min-height:0}
  <div id="wFx"></div>
  <div id="wZoom" class="panel"><span>Zoom <b id="wZoomV">×1</b></span><button id="wZoomR">Reset</button></div>
  <div id="wRoom" class="panel"><small id="wRoomNo"></small><b id="wRoomName"></b></div>
- <div id="wTop"><div id="wZoomG" class="panel" role="group" aria-label="Zoom"><button id="wZOut" aria-label="Zoom out" title="Zoom out (−)">−</button><button id="wZIn" aria-label="Zoom in" title="Zoom in (+)">+</button></div><button id="wSpots" class="btn panel" aria-pressed="true">✦ Details on</button><button id="wExit" class="btn panel">✕ Back to editing</button></div>
+ <div id="wTop"><div id="wZoomG" class="panel" role="group" aria-label="Zoom"><button id="wZOut" aria-label="Zoom out" title="Zoom out (−)">−</button><button id="wZIn" aria-label="Zoom in" title="Zoom in (+)">+</button></div><button id="wHang" class="btn panel" hidden></button><button id="wLab" class="btn panel" hidden></button><button id="wSpots" class="btn panel" aria-pressed="true">✦ Details on</button><button id="wExit" class="btn panel">✕ Back to editing</button></div>
  <aside id="wCard" class="panel" aria-live="polite"><button class="x" id="wCardX" aria-label="Close details">×</button><div class="det" id="wDet"></div></aside>
  <div id="wBar" class="panel"><button id="wPrev" aria-label="Previous painting">‹</button><div id="wNow">Start the tour →</div><button id="wNext" aria-label="Next painting">›</button></div>
  <div id="wIntro"><div>
@@ -301,7 +350,7 @@ main{display:grid;grid-template-columns:minmax(0,1fr) 400px;min-height:0}
 {
 const $=id=>document.getElementById(id);
 const COLORS=[["Oxblood","#6e2024"],["Bottle green","#22463a"],["Prussian blue","#1d3452"],["Plum","#47263f"],["Ochre","#6a5424"],["Slate","#3b434b"],["Stone","#a39a8c"],["Gallery white","#e6e1d8"]];
-const MAXR=8,MAXP=9;
+const MAXR=8,MAXP=24;
 const BASE_URL="https://claude.ai/artifact/HnuABCm3CprAYg5c5ZD8W7";
 let LIB=[],BY={},STARTERS=[],TH={},NOTES={};
 let SPOTS=true;try{SPOTS=localStorage.getItem("gm-spots")!=="off"}catch(e){}
@@ -310,7 +359,7 @@ const th=id=>TH[id]||"data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAA
 let G=load()||blank();
 let act=0,period="All",query="";
 
-function blank(){return{title:"",forN:"",fromN:"",style:"ng",rooms:[{name:"Room one",c:0,items:[]}]}}
+function blank(){return{title:"",forN:"",fromN:"",style:"ng",hang:"classic",rooms:[{name:"Room one",c:0,items:[]}]}}
 function load(){try{const s=localStorage.getItem("gm-draft");return s?JSON.parse(s):null}catch(e){return null}}
 function save(){try{localStorage.setItem("gm-draft",JSON.stringify(G))}catch(e){}}
 function toast(t){const e=$("toast");e.textContent=t;e.classList.add("show");clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove("show"),2200)}
@@ -423,7 +472,9 @@ function changed(){save();renderGrid();renderPlan()}
 
 // ---------- hanging plan ----------
 ["gTitle","gFor","gFrom"].forEach((k,i)=>{const f=["title","forN","fromN"][i];$(k).value=G[f]||"";$(k).oninput=e=>{G[f]=e.target.value;save()}});
-function renderStyles(){$("stys").innerHTML=STYLES.map(([k,t,d])=>`<button data-sty="${k}" aria-pressed="${(G.style||"ng")===k}"><b>${t}</b><span>${d}</span></button>`).join("")}
+const HANGS=[["classic","Classic line","One row at eye level, with a label beside each painting."],["salon","Salon picture wall","Packed several rows high, frame to frame, like a 19th-century exhibition. No labels."]];
+function renderStyles(){$("hangs").innerHTML=HANGS.map(([k,t,d])=>`<button data-hg="${k}" aria-pressed="${(G.hang||"classic")===k}"><b>${t}</b><span>${d}</span></button>`).join("");$("stys").innerHTML=STYLES.map(([k,t,d])=>`<button data-sty="${k}" aria-pressed="${(G.style||"ng")===k}"><b>${t}</b><span>${d}</span></button>`).join("")}
+$("hangs").onclick=e=>{const b=e.target.closest("[data-hg]");if(!b)return;G.hang=b.dataset.hg;for(const R of G.rooms){if(!R.hang){delete R.pos;delete R.len;delete R.lab}}save();renderPlan()};
 $("stys").onclick=e=>{const b=e.target.closest("[data-sty]");if(!b)return;G.style=b.dataset.sty;save();renderStyles()};
 function renderPlan(){
  const n=total();renderStyles();$("tCount").textContent=n?`(${n})`:"";
@@ -432,17 +483,20 @@ function renderPlan(){
   <div class="top"><input value="${esc(R.name)}" data-name="${k}" maxlength="40" aria-label="Room ${k+1} name" placeholder="Room ${k+1}">
   ${G.rooms.length>1?`<button class="ic" data-del="${k}" aria-label="Remove room ${k+1}" title="Remove room">🗑</button>`:""}</div>
   <div class="sw" role="group" aria-label="Wall colour">${COLORS.map(([nm,c],i)=>`<button style="background:${c}" aria-pressed="${R.c===i}" data-col="${k}:${i}" aria-label="${nm}" title="${nm}"></button>`).join("")}</div>
+  <div class="rset"><select data-hang="${k}" aria-label="How room ${k+1} is hung"><option value="">Hang: default (${(G.hang||"classic")==="salon"?"salon":"classic"})</option><option value="classic"${R.hang==="classic"?" selected":""}>Hang: classic line</option><option value="salon"${R.hang==="salon"?" selected":""}>Hang: salon picture wall</option></select><button class="sm" data-arr="${k}"${R.items.length?"":" disabled"}>✥ Arrange walls${R.pos?" (by hand)":""}</button></div>
   <div class="items">${R.items.length?R.items.map((id,j)=>{const r=BY[id];if(!r)return"";return `<div class="it"><img src="${th(id)}" alt=""><span>${esc(r.t)}<br><i>${esc(r.a||"Unknown artist")}</i></span><div class="ctl"><button data-mv="${k}:${j}:-1" aria-label="Move earlier">↑</button><button data-mv="${k}:${j}:1" aria-label="Move later">↓</button><button data-rm="${k}:${j}" aria-label="Remove">×</button></div></div>`}).join(""):`<div class="empty">${k===act?"Click paintings in the library to hang them here.":"Empty room. Tap here, then choose paintings."}</div>`}</div>
   <div class="hintline">${R.items.length} of ${MAXP}${k===act?" · paintings you pick go here":""}</div></div>`).join("");
  $("addRoom").disabled=G.rooms.length>=MAXR}
 $("rooms").addEventListener("click",e=>{
  const room=e.target.closest(".room");if(!room)return;const k=+room.dataset.k;let t;
  if(t=e.target.closest("[data-del]")){const R=G.rooms[k];if(R.items.length&&!confirmInline(t))return;G.rooms.splice(k,1);act=Math.min(act,G.rooms.length-1);changed();return}
+ if(t=e.target.closest("[data-arr]")){act=k;openArr(k);return}
  if(t=e.target.closest("[data-col]")){G.rooms[k].c=+t.dataset.col.split(":")[1];act=k;changed();return}
  if(t=e.target.closest("[data-mv]")){const [,j,d]=t.dataset.mv.split(":").map(Number),a=G.rooms[k].items,n=j+d;if(n>=0&&n<a.length){[a[j],a[n]]=[a[n],a[j]];changed()}return}
  if(t=e.target.closest("[data-rm]")){G.rooms[k].items.splice(+t.dataset.rm.split(":")[1],1);changed();return}
  if(act!==k){act=k;renderPlan()}});
 function confirmInline(b){if(b.dataset.sure){return true}b.dataset.sure=1;b.textContent="Sure?";b.style.width="auto";b.style.padding="0 8px";setTimeout(()=>{if(b.isConnected){delete b.dataset.sure;b.textContent="🗑";b.style.width="";b.style.padding=""}},2500);return false}
+$("rooms").addEventListener("change",e=>{const t=e.target.closest("[data-hang]");if(!t)return;const R=G.rooms[+t.dataset.hang];if(t.value)R.hang=t.value;else delete R.hang;delete R.pos;delete R.len;delete R.lab;changed()});
 $("rooms").addEventListener("input",e=>{const t=e.target.closest("[data-name]");if(t){G.rooms[+t.dataset.name].name=t.value;save()}});
 $("rooms").addEventListener("focusin",e=>{const room=e.target.closest(".room");if(room&&+room.dataset.k!==act){act=+room.dataset.k;const el=e.target,pos=el.selectionStart;renderPlan();const n=$("rooms").querySelector(`[data-name="${act}"]`);if(el.dataset.name&&n){n.focus();try{n.setSelectionRange(pos,pos)}catch(_){}}}});
 $("addRoom").onclick=()=>{if(G.rooms.length>=MAXR)return;G.rooms.push({name:"Room "+["one","two","three","four","five","six","seven","eight"][G.rooms.length],c:G.rooms.length%COLORS.length,items:[]});act=G.rooms.length-1;changed()};
@@ -455,7 +509,9 @@ function b32(bytes){let o="",v=0,b=0;for(const x of bytes){v=(v<<8)|x;b+=8;while
 function unb32(s){const out=[];let v=0,b=0;for(const ch of s){const i=B32.indexOf(ch);if(i<0)continue;v=(v<<5)|i;b+=5;if(b>=8){out.push((v>>>(b-8))&255);b-=8}}return new Uint8Array(out)}
 async function pipe(bytes,S){const s=new Blob([bytes]).stream().pipeThrough(new S("deflate-raw"));return new Uint8Array(await new Response(s).arrayBuffer())}
 async function pack(){
- const o={v:1,s:G.style||"ng",t:G.title,f:G.forN,m:G.fromN,r:G.rooms.filter(R=>R.items.length).map(R=>[R.name,R.c,R.items.map(id=>(+id.slice(1)).toString(36)).join(".")])};
+ const ro=R=>{const o={};if(R.hang)o.h=R.hang==="salon"?"s":"c";if(R.lab!==undefined)o.l=R.lab?1:0;if(R.len)o.n=R.len;if(R.intro===false)o.i=0;else if(typeof R.intro==="string"&&R.intro.trim())o.i=R.intro.trim();
+  if(R.pos)o.p=Object.entries(R.pos).filter(([id])=>R.items.includes(id)).map(([id,[w,u,y]])=>`${(+id.slice(1)).toString(36)}:${w}:${Math.round(u*100)}:${Math.round(y*100)}`).join(",");return Object.keys(o).length?o:null};
+ const o={v:2,s:G.style||"ng",h:G.hang==="salon"?"s":undefined,t:G.title,f:G.forN,m:G.fromN,r:G.rooms.filter(R=>R.items.length).map(R=>{const a=[R.name,R.c,R.items.map(id=>(+id.slice(1)).toString(36)).join(".")],x=ro(R);if(x)a.push(x);return a})};
  const raw=new TextEncoder().encode(JSON.stringify(o));
  if(window.CompressionStream){try{return "g-z"+b32(await pipe(raw,CompressionStream))}catch(e){}}
  return "g-u"+b32(raw)}
@@ -463,19 +519,89 @@ async function unpack(h){
  const kind=h[2],bytes=unb32(h.slice(3));
  const raw=kind==="z"?await pipe(bytes,DecompressionStream):bytes;
  const o=JSON.parse(new TextDecoder().decode(raw));
- return{style:o.s||"ng",title:o.t||"",forN:o.f||"",fromN:o.m||"",rooms:(o.r||[]).map(([n,c,s])=>({name:n||"",c:+c||0,items:String(s).split(".").map(x=>"Q"+parseInt(x,36)).filter(id=>BY[id])})).filter(R=>R.items.length)}}
+ const q=x=>"Q"+parseInt(x,36);
+ return{style:o.s||"ng",hang:o.h==="s"?"salon":"classic",title:o.t||"",forN:o.f||"",fromN:o.m||"",rooms:(o.r||[]).map(([n,c,s,x])=>{const R={name:n||"",c:+c||0,items:String(s).split(".").map(q).filter(id=>BY[id])};
+  if(x){if(x.h)R.hang=x.h==="s"?"salon":"classic";if(x.l!==undefined)R.lab=!!x.l;if(x.n)R.len=+x.n;if(x.i===0)R.intro=false;else if(typeof x.i==="string")R.intro=x.i;
+   if(x.p){R.pos={};for(const e of String(x.p).split(",")){const [id,w,u,y]=e.split(":");if(BY[q(id)]&&"LRE".includes(w))R.pos[q(id)]=[w,+u/100,+y/100]}}}
+  return R}).filter(R=>R.items.length)}}
 $("shareBtn").onclick=async()=>{const code=await pack();try{history.replaceState(null,"","#"+code)}catch(e){try{location.hash=code}catch(_){}}
  $("shareLink").value=(BASE_URL.startsWith("http")?BASE_URL:"")+"#"+code;$("shareM").classList.add("show");$("shCopy").focus()};
 $("shClose").onclick=()=>$("shareM").classList.remove("show");
 $("shareM").onclick=e=>{if(e.target.id==="shareM")$("shareM").classList.remove("show")};
 $("shCopy").onclick=async()=>{const v=$("shareLink").value;try{await navigator.clipboard.writeText(v);toast("Link copied")}catch(e){$("shareLink").select();toast("Select the link and copy it")}};
 
+// ---------- room settings and drag-and-drop wall arranging ----------
+const ARR={k:-1};
+const isLastRoom=R=>{const ne=G.rooms.filter(x=>x.items.length);return ne[ne.length-1]===R};
+function openArr(k){if(!G.rooms[k]||!G.rooms[k].items.length){toast("Hang some paintings in this room first");return}ARR.k=k;$("arr").classList.add("show");renderArr();setTimeout(()=>$("arrX").focus(),30)}
+function closeArr(){$("arr").classList.remove("show");ARR.k=-1;changed()}
+function freeze(R,lay){if(R.pos)return;R.pos={};for(const x of lay.items)R.pos[x.r.id]=[x.wall,+x.u.toFixed(3),+x.y.toFixed(3)];R.len=+lay.D.toFixed(2)}
+const labY=(lay,x)=>lay.hang==="salon"?x.y-x.dm.h/2-x.dm.f+LBL*.33:(lay.ST.dado?1.5:1.42);
+function renderArr(){
+ const k=ARR.k,R=G.rooms[k];if(!R)return;const lay=layoutRoom(R,G,isLastRoom(R)),ST=lay.ST,D=lay.D,H=ST.H,last=isLastRoom(R);
+ const box=$("arrWalls"),Wpx=Math.max(280,box.clientWidth||$("arr").clientWidth-60),s=Math.min(46,(Wpx-4)/Math.max(D,WD));ARR.s=s;ARR.lay=lay;
+ const hang=roomHang(R,G),intro=roomIntro(R),mode=R.intro===false?"none":typeof R.intro==="string"?"own":"auto";
+ $("arrTitle").textContent=`Arrange ${R.name?"“"+R.name+"”":"room "+(k+1)}`;
+ $("arrHang").innerHTML=[["classic","Classic line"],["salon","Salon picture wall"]].map(([v,t])=>`<button data-h="${v}" aria-pressed="${hang===v}">${t}</button>`).join("");
+ $("arrLab").checked=lay.lab;$("arrLen").textContent=`${D.toFixed(1)} m${R.len?"":" (automatic)"}`;
+ $("arrState").textContent=R.pos?"You have arranged this room by hand.":"Arranged automatically. Drag any painting to take over.";
+ $("arrReset").hidden=!R.pos&&!R.len;
+ const wall=(id,title,len)=>`<div class="wl"><div class="wt">${title}</div><div class="wv" data-wall="${id}" style="width:${len*s}px;height:${H*s}px">`+
+  (ST.dado?`<div class="dado" style="height:${1.15*s}px"></div>`:"")+
+  (id==="E"&&!last?`<div class="door" style="left:${(WD/2-ST.door/2)*s}px;width:${ST.door*s}px;height:${ST.doorH*s}px"><span>Door to the next room</span></div>`:"")+
+  (id==="R"&&lay.intro?`<div class="ibox" style="left:${(D-lay.intro.u-lay.intro.w/2)*s}px;bottom:${(lay.intro.y-lay.intro.h/2)*s}px;width:${lay.intro.w*s}px;height:${lay.intro.h*s}px"><span>Room introduction</span></div>`:"")+
+  lay.items.filter(x=>x.wall===id).map(x=>{const {w,h,f}=x.dm,sx=id==="R"?D-x.u:x.u,L=(sx-w/2-f)*s,B=(x.y-h/2-f)*s,lb=lay.lab?`<i class="lbl" style="left:${(w+2*f+LGAP)*s}px;bottom:${(labY(lay,x)-LBL*.33-(x.y-h/2-f))*s}px;width:${LBL*s}px;height:${LBL*.66*s}px"></i>`:"";
+   return `<div class="pz${ST.frame==="black"?" blk":""}" data-id="${x.r.id}" tabindex="0" aria-label="${esc(x.r.t)}" title="${esc(x.r.t)} · ${esc(x.r.a||"")}" style="left:${L}px;bottom:${B}px;width:${(w+2*f)*s}px;height:${(h+2*f)*s}px;padding:${Math.max(1.5,f*s)}px"><img src="${th(x.r.id)}" alt="" draggable="false">${lb}</div>`}).join("")+`</div></div>`;
+ box.innerHTML=wall("L","Left wall <small>· the entrance is on the left</small>",D)+wall("E",`Far wall${last?"":" <small>· with the door to the next room</small>"}`,WD)+wall("R","Right wall <small>· the entrance is on the right</small>",D);
+ // flag overlaps
+ const rects=[...box.querySelectorAll(".pz")].map(el=>({el,r:el.getBoundingClientRect()}));const blocks=[...box.querySelectorAll(".door,.ibox")].map(el=>el.getBoundingClientRect());
+ const hit=(a,b)=>a.left<b.right-1&&b.left<a.right-1&&a.top<b.bottom-1&&b.top<a.bottom-1;
+ for(const a of rects)a.el.classList.toggle("bad",rects.some(b=>b!==a&&hit(a.r,b.r))||blocks.some(b=>hit(a.r,b)));
+ $("arrBad").hidden=!box.querySelector(".pz.bad");
+ // introduction
+ for(const b of $("arrIntroMode").querySelectorAll("button"))b.setAttribute("aria-pressed",b.dataset.im===mode);
+ $("arrIntroOwn").hidden=mode!=="own";$("arrIntroAuto").hidden=mode!=="auto";
+ if(mode==="own"&&document.activeElement!==$("arrIntroOwn"))$("arrIntroOwn").value=R.intro;
+ if(mode==="auto"){const a=autoIntro(R);$("arrIntroAuto").innerHTML=a?`<b>${esc(a.title)}</b><p>${esc(a.text)}</p><small>${a.kind==="mix"?"These paintings are a mix, so this is a general overview. You can write your own instead.":a.kind==="artist"?"Chosen because most paintings here are by this artist.":"Chosen because most paintings here share this "+(a.kind==="movement"?"movement":"period")+"."}</small>`:""}}
+// dragging
+{const box=$("arrWalls");let dr=null;
+ box.addEventListener("pointerdown",e=>{const el=e.target.closest(".pz");if(!el)return;e.preventDefault();el.setPointerCapture(e.pointerId);dr={el,id:el.dataset.id,x0:e.clientX,y0:e.clientY,moved:0};el.classList.add("drag")});
+ box.addEventListener("pointermove",e=>{if(!dr)return;const dx=e.clientX-dr.x0,dy=e.clientY-dr.y0;dr.moved=Math.max(dr.moved,Math.abs(dx)+Math.abs(dy));dr.el.style.transform=`translate(${dx}px,${dy}px)`});
+ const end=e=>{if(!dr)return;const d=dr;dr=null;d.el.classList.remove("drag");if(d.moved<4){d.el.style.transform="";return}
+  const r=d.el.getBoundingClientRect(),cx=r.left+r.width/2,cy=r.top+r.height/2;let tw=null;
+  for(const w of box.querySelectorAll(".wv")){const b=w.getBoundingClientRect();if(cx>=b.left-20&&cx<=b.right+20&&cy>=b.top-30&&cy<=b.bottom+30){tw=w;break}}
+  const R=G.rooms[ARR.k],lay=ARR.lay,s=ARR.s,it=lay.items.find(x=>x.r.id===d.id);if(!tw||!it){renderArr();return}
+  const wl=tw.dataset.wall,b=tw.getBoundingClientRect(),len=wl==="E"?WD:lay.D,{w,h,f}=it.dm;
+  let x=(cx-b.left)/s,y=(b.bottom-cy)/s;const snap=v=>Math.round(v/.05)*.05;
+  x=Math.max(w/2+f+.05,Math.min(len-w/2-f-.05-(lay.lab?LGAP+LBL:0),snap(x)));y=Math.max(h/2+f+.05,Math.min(lay.ST.H-h/2-f-.05,snap(y)));
+  freeze(R,lay);R.pos[d.id]=[wl,+(wl==="R"?lay.D-x:x).toFixed(3),+y.toFixed(3)];save();renderArr()};
+ box.addEventListener("pointerup",end);box.addEventListener("pointercancel",end);
+ box.addEventListener("keydown",e=>{const el=e.target.closest(".pz");if(!el)return;const m={ArrowLeft:[-.1,0],ArrowRight:[.1,0],ArrowUp:[0,.1],ArrowDown:[0,-.1]}[e.key];if(!m)return;e.preventDefault();
+  const R=G.rooms[ARR.k],lay=ARR.lay,it=lay.items.find(x=>x.r.id===el.dataset.id);freeze(R,lay);const p=R.pos[it.r.id],dir=p[0]==="R"?-1:1;p[1]=+(p[1]+m[0]*dir).toFixed(3);p[2]=+(p[2]+m[1]).toFixed(3);save();renderArr();const n=$("arrWalls").querySelector(`.pz[data-id="${it.r.id}"]`);if(n)n.focus()})}
+$("arrX").onclick=closeArr;$("arr").addEventListener("click",e=>{if(e.target.id==="arr")closeArr()});
+addEventListener("keydown",e=>{if(e.key==="Escape"&&ARR.k>=0)closeArr()});
+$("arrHang").onclick=e=>{const b=e.target.closest("[data-h]");if(!b)return;const R=G.rooms[ARR.k];R.hang=b.dataset.h;delete R.pos;delete R.len;delete R.lab;save();renderArr()};
+$("arrLab").onchange=e=>{const R=G.rooms[ARR.k];R.lab=e.target.checked;save();renderArr()};
+$("arrLenBox").onclick=e=>{const b=e.target.closest("[data-len]");if(!b)return;const R=G.rooms[ARR.k],lay=ARR.lay;let min=D0S;
+ if(R.pos)for(const x of lay.items)if(x.wall!=="E")min=Math.max(min,x.u+x.dm.w/2+x.dm.f+(lay.lab?LGAP+LBL:0)+.3);
+ R.len=Math.max(min,Math.min(40,Math.round((lay.D+ +b.dataset.len)*2)/2));save();renderArr()};
+$("arrReset").onclick=()=>{const R=G.rooms[ARR.k];delete R.pos;delete R.len;save();renderArr()};
+$("arrIntroMode").onclick=e=>{const b=e.target.closest("[data-im]");if(!b)return;const R=G.rooms[ARR.k],m=b.dataset.im;
+ if(m==="none")R.intro=false;else if(m==="auto")delete R.intro;else{if(typeof R.intro!=="string"){const a=autoIntro(R);R.intro=a&&a.kind!=="mix"?a.text:""}}save();renderArr();if(m==="own")$("arrIntroOwn").focus()};
+$("arrIntroOwn").oninput=e=>{G.rooms[ARR.k].intro=e.target.value;save()};
+addEventListener("resize",()=>{if(ARR.k>=0)renderArr()});
+
 // ---------- walk-through ----------
 let W3=null;
 $("walkBtn").onclick=()=>openWalk(G,false);
-$("wExit").onclick=()=>{$("walk").classList.remove("show");if(W3)W3.stop();hideTip();try{if(location.hash.startsWith("#g-"))history.replaceState(null,"",location.pathname+location.search)}catch(e){}};
+$("wExit").onclick=()=>{$("walk").classList.remove("show");renderPlan();if(W3)W3.stop();hideTip();try{if(location.hash.startsWith("#g-"))history.replaceState(null,"",location.pathname+location.search)}catch(e){}};
+let WG=null,WR=null,WV=false;
+window.onRoomChange=k=>{const R=WR&&WR[k];if(!R)return;const sal=roomHang(R,WG)==="salon",lab=roomLabels(R,WG);$("wHang").hidden=$("wLab").hidden=false;$("wHang").textContent=sal?"▤ Classic hang":"▦ Salon wall";$("wHang").title=sal?"Rehang this room in one line":"Rehang this room as a packed picture wall";$("wLab").textContent=lab?"Labels off":"Labels on"};
+function rehang(fn){if(!W3||!WR)return;const k=W3.room(),R=WR[k];if(!R)return;fn(R);if(!WV)save();W3.build(WR,WG,true);onRoomChange(k)}
+$("wHang").onclick=()=>rehang(R=>{R.hang=roomHang(R,WG)==="salon"?"classic":"salon";delete R.pos;delete R.len;delete R.lab});
+$("wLab").onclick=()=>rehang(R=>{R.lab=!roomLabels(R,WG)});
 function openWalk(gal,visitor){
- const rooms=gal.rooms.filter(R=>R.items.length);if(!rooms.length)return;
+ const rooms=gal.rooms.filter(R=>R.items.length);if(!rooms.length)return;WG=gal;WR=rooms;WV=visitor;$("wHang").hidden=$("wLab").hidden=true;
  $("walk").classList.add("show");$("wIntro").classList.remove("gone");$("wZIn").onclick=()=>W3&&W3.zoom(1.5);$("wZOut").onclick=()=>W3&&W3.zoom(1/1.5);$("wZoomR").onclick=()=>W3&&W3.zoom(-1);
  $("wTitle").textContent=gal.title||"A gallery";
  $("wDed").textContent=gal.forN&&gal.fromN?`For ${gal.forN}, from ${gal.fromN}`:gal.forN?`For ${gal.forN}`:gal.fromN?`From ${gal.fromN}`:"";
@@ -486,14 +612,83 @@ function openWalk(gal,visitor){
  if(!W3)W3=engine();setSpots(SPOTS);W3.build(rooms,gal);setTimeout(()=>$("wEnter").focus(),50)}
 $("wEnter").onclick=()=>{$("wIntro").classList.add("gone");W3&&W3.entered()};
 
+// ---------- room layout (shared by the 3D gallery and the wall editor) ----------
+const STY={
+ ng:{H:4.6,door:2.6,doorH:3.3,arch:false,floor:"boards",wall:"damask",ceil:"cove",frame:"gilt",bench:"ottoman",doorcase:"wood",wash:.2,expo:.8,amb:.55},
+ louvre:{H:5.2,door:3.2,doorH:4.2,arch:true,floor:"chevron",wall:"plaster",ceil:"vault",frame:"gilt",bench:"ottoman",columns:true,wash:.16,expo:.82,amb:.58},
+ frick:{H:4.0,door:2.2,doorH:2.9,arch:false,floor:"darkboards",wall:"fabric",dado:true,ceil:"flat",frame:"gilt",bench:"settee",doorcase:"wood",rug:true,wash:.24,expo:.78,amb:.62},
+ modern:{H:4.8,door:3.4,doorH:3.7,arch:false,floor:"concrete",wall:"white",ceil:"track",frame:"black",bench:"slab",wash:.2,expo:.74,amb:.75}
+};
+const WD=9.6,LBL=.44,LGAP=.1,GAP=.85,ENDM=1.3,D0=10.5,D0S=8,INTRO_W=1.1,INTRO_H=1.3;
+const roomHang=(R,gal)=>R.hang||gal.hang||"classic";
+const roomLabels=(R,gal)=>R.lab!==undefined?!!R.lab:roomHang(R,gal)!=="salon";
+const introOn=R=>R.intro!==false;
+function dims(r,ST){const ar=r.ar||.75;let h=(r.h&&r.w)?Math.sqrt(r.h*r.w/ar)/100:(ar<1?1.2:1.2/ar),w=h*ar;
+ const s=Math.max(1,.55/Math.max(w,h));w*=s;h*=s;const maxH=ST.dado?ST.H-1.95:ST.H-1.15;if(h>maxH){w*=maxH/h;h=maxH}if(w>6.2){h*=6.2/w;w=6.2}
+ const f=ST.frame==="black"?Math.max(.028,Math.min(.05,Math.max(w,h)*.022)):Math.min(.2,Math.max(.08,Math.max(w,h)*.075));
+ return{w,h,f}}
+const fitW=(dm,maxW,lab)=>{const extra=lab?LGAP+LBL:0;if(dm.w+2*dm.f+extra<=maxW)return dm;const k=Math.max(.2,(maxW-extra)/(dm.w+2*dm.f));return{w:dm.w*k,h:dm.h*k,f:dm.f*Math.max(.6,k)}};
+const hangY=(dm,ST)=>ST.dado?Math.min(ST.H-.55-dm.h/2,Math.max(1.85,dm.h/2+1.25)):Math.max(1.6,dm.h/2+.5);
+// Lay out one room. Positions: wall "L"|"R"|"E"; u = metres along the wall from the entrance end (for E: from the left corner); y = centre height.
+function layoutRoom(R,gal,last){
+ const ST=STY[gal.style]||STY.ng,DOOR=ST.door,hang=roomHang(R,gal),lab=roomLabels(R,gal),items=R.items.map(id=>BY[id]).filter(Boolean);
+ const intro=introOn(R)?{wall:"R",u:.45+INTRO_W/2,y:ST.dado?1.8:1.6,w:INTRO_W,h:INTRO_H}:null;
+ const sL=ENDM,sR=intro?.45+INTRO_W+.45:ENDM,LW=lab?LGAP+LBL:0;
+ const out=[];let D;
+ const endRoom=()=>{const inner=DOOR/2+(ST.columns?.85:.35);return{inner,room:WD/2-inner-.25}};
+ if(R.pos){
+  let ext={L:sL,R:sR,E:0};
+  for(const r of items){const p=R.pos[r.id];if(!p)continue;const dm=dims(r,ST);out.push({r,dm,wall:p[0],u:p[1],y:p[2]});if(p[0]!=="E")ext[p[0]]=Math.max(ext[p[0]],p[1]+dm.w/2+dm.f+LW)}
+  for(const r of items){if(R.pos[r.id])continue;const dm=dims(r,ST),wl=ext.L<=ext.R?"L":"R",u=ext[wl]+GAP+dm.w/2+dm.f+(wl==="R"?LW:0);out.push({r,dm,wall:wl,u,y:hangY(dm,ST)});ext[wl]=u+dm.w/2+dm.f+LW}
+  D=Math.max(R.len||0,ext.L+ENDM,ext.R+ENDM,D0S)}
+ else if(hang==="salon"){
+  const ylo=ST.dado?1.28:.45,yhi=ST.H-.5,maxS=yhi-ylo,g=.12,cg=.16,cols=[];let cur=null;
+  for(const r of items){let dm=dims(r,ST);if(dm.h+2*dm.f>maxS){const k=maxS/(dm.h+2*dm.f);dm={w:dm.w*k,h:dm.h*k,f:dm.f*k}}
+   const W=dm.w+2*dm.f+LW,H=dm.h+2*dm.f;
+   if(cur&&cur.n<4&&cur.h+g+H<=maxS&&W<=cur.w*2.6&&W>=cur.w*.35){cur.list.push({r,dm,W,H});cur.h+=g+H;cur.w=Math.max(cur.w,W);cur.n++}
+   else{cur={list:[{r,dm,W,H}],h:H,w:W,n:1};cols.push(cur)}}
+  const side={L:[],R:[]},tw={L:0,R:0};for(const c of cols){const s=tw.L<=tw.R?"L":"R";side[s].push(c);tw[s]+=c.w+cg}
+  D=Math.max(D0S,R.len||0,tw.L-cg+sL+ENDM,tw.R-cg+sR+ENDM);
+  for(const s of ["L","R"]){const cs=side[s];if(!cs.length)continue;const start=s==="L"?sL:sR,avail=D-start-ENDM,sum=cs.reduce((a,c)=>a+c.w,0);
+   const gap=cs.length>1?Math.min(.45,Math.max(cg,(avail-sum)/(cs.length-1))):0,tot=sum+gap*(cs.length-1);let u=start+(avail-tot)/2;
+   for(const c of cs){const mid=Math.max(ylo+c.h/2,Math.min(yhi-c.h/2,ST.dado?2.45:2.2));let top=mid+c.h/2;
+    for(const it of c.list){const y=top-it.H/2;top-=it.H+g;const cx=u+c.w/2,pu=s==="L"?cx-LW/2:cx+LW/2;out.push({r:it.r,dm:it.dm,wall:s,u:pu,y})}
+    u+=c.w+gap}}}
+ else{
+  const c=items.length;let endItem=null,rest=items;if(c%2===1&&c>1){endItem=items[c-1];rest=items.slice(0,-1)}
+  const L=[],Rr=[];let lw=0,rw=sR-sL;
+  for(const r of rest){const dm=dims(r,ST),fw=dm.w+2*dm.f+LW;if(lw<=rw){L.push({r,dm,fw});lw+=fw+GAP}else{Rr.push({r,dm,fw});rw+=fw+GAP}}
+  const need=a=>a.reduce((s,x)=>s+x.fw,0)+GAP*Math.max(0,a.length-1);
+  D=Math.max(D0,R.len||0,need(L)+sL+ENDM,need(Rr)+sR+ENDM);
+  for(const [list,s,start] of [[L,"L",sL],[Rr,"R",sR]]){const n=list.length;if(!n)continue;const sum=list.reduce((a,x)=>a+x.fw,0),avail=D-start-ENDM;
+   const g=n>1?Math.min(1.7,Math.max(GAP,(avail-sum)/(n-1))):0,tot=sum+g*(n-1);let u=start+(avail-tot)/2;
+   for(const x of list){const pw=x.dm.w+2*x.dm.f,pu=s==="L"?u+pw/2:u+LW+pw/2;out.push({r:x.r,dm:x.dm,wall:s,u:pu,y:hangY(x.dm,ST)});u+=x.fw+g}}
+  if(endItem){let dm=dims(endItem,ST);if(last){dm=fitW(dm,WD-1.2,lab);out.push({r:endItem,dm,wall:"E",u:WD/2-LW/2,y:hangY(dm,ST)})}
+   else{const {inner,room}=endRoom();dm=fitW(dm,room,lab);out.push({r:endItem,dm,wall:"E",u:WD/2-(inner+room/2+.1)-LW/2,y:hangY(dm,ST)})}}}
+ // walking order: along the room, alternating sides, then the far wall
+ out.sort((a,b)=>(a.wall==="E")-(b.wall==="E")||a.u-b.u||b.y-a.y);
+ return{D,items:out,intro,lab,hang,ST}}
+// ---------- room introductions ----------
+let INTROS={artists:{},movements:{},periods:{},alias:{}};const BY_ARTIST={};
+function autoIntro(R){const items=R.items.map(id=>BY[id]).filter(Boolean),n=items.length;if(!n)return null;
+ const top=(f)=>{const c={};for(const r of items)for(const k of [].concat(f(r)||[])){if(k)c[k]=(c[k]||0)+1}let b=null,m=0;for(const k in c)if(c[k]>m){m=c[k];b=k}return[b,m/n]};
+ const [art,as]=top(r=>r.a);const A=art&&BY_ARTIST[art];
+ if(art&&as>=.6&&INTROS.artists[art]){return{title:`${art}${A&&(A.ab||A.ad)?` (${A.ab||"?"}–${A.ad||"?"})`:""}`,text:INTROS.artists[art],kind:"artist"}}
+ const [mv,ms]=top(r=>(r.mv||[]).map(m=>INTROS.alias[m]||m).filter(m=>INTROS.movements[m]));
+ if(mv&&ms>=.6){const [t,x]=INTROS.movements[mv];return{title:t,text:x,kind:"movement"}}
+ const [pd,ps]=top(r=>r.p);
+ if(pd&&ps>=.6&&INTROS.periods[pd])return{title:pd,text:INTROS.periods[pd],kind:"period"};
+ const PO=["Medieval and early Renaissance","Renaissance","Baroque and Golden Age","Rococo and Enlightenment","Romantic era","Impressionist era and after"],PN=["late Middle Ages","Renaissance","Baroque","eighteenth century","Romantic era","Impressionist era"];
+ const ys=items.map(r=>+r.y).filter(Boolean).sort((a,b)=>a-b),arts=[...new Set(items.map(r=>r.a).filter(Boolean))],per=[...new Set(items.map(r=>r.p).filter(Boolean))].sort((a,b)=>PO.indexOf(a)-PO.indexOf(b)).map(p=>PN[PO.indexOf(p)]||p);
+ const names=arts.length<=3?arts.join(arts.length===3?", ":" and ").replace(/, ([^,]*)$/,", and $1"):arts.slice(0,3).join(", ")+` and ${arts.length-3} other${arts.length-3>1?"s":""}`;
+ let t=`This room brings together ${n} painting${n>1?"s":""}`+(ys.length?(ys[0]===ys[ys.length-1]?` from ${ys[0]}`:` made between ${ys[0]} and ${ys[ys.length-1]}`):"")+(arts.length?`, by ${names}`:"")+".";
+ if(per.length>1)t+=` Together they span ${per.length} chapters of European art history, from the ${per[0]} to the ${per[per.length-1]}, so look out for how ideas about light, space and the human figure change from one picture to the next.`;
+ else t+=` Look out for what these works share, and for what each artist does differently.`;
+ return{title:R.name||"This room",text:t,kind:"mix"}}
+function roomIntro(R){if(!introOn(R))return null;if(typeof R.intro==="string"&&R.intro.trim())return{title:R.name||"Introduction",text:R.intro.trim(),kind:"own"};return autoIntro(R)}
+
 function engine(){
- const EYE=1.6,WD=9.6;
- const STY={
-  ng:{H:4.6,door:2.6,doorH:3.3,arch:false,floor:"boards",wall:"damask",ceil:"cove",frame:"gilt",bench:"ottoman",doorcase:"wood",wash:.2,expo:.8,amb:.55},
-  louvre:{H:5.2,door:3.2,doorH:4.2,arch:true,floor:"chevron",wall:"plaster",ceil:"vault",frame:"gilt",bench:"ottoman",columns:true,wash:.16,expo:.82,amb:.58},
-  frick:{H:4.0,door:2.2,doorH:2.9,arch:false,floor:"darkboards",wall:"fabric",dado:true,ceil:"flat",frame:"gilt",bench:"settee",doorcase:"wood",rug:true,wash:.24,expo:.78,amb:.62},
-  modern:{H:4.8,door:3.4,doorH:3.7,arch:false,floor:"concrete",wall:"white",ceil:"track",frame:"black",bench:"slab",wash:.2,expo:.74,amb:.75}
- };
+ const EYE=1.6;
  let ST=STY.ng,DOOR=2.6;
  const cv=$("cv"),coarse=matchMedia("(pointer:coarse)").matches;
  const R=new THREE.WebGLRenderer({canvas:cv,antialias:true});
@@ -623,24 +818,18 @@ function engine(){
   const t=new THREE.CanvasTexture(c);t.encoding=THREE.sRGBEncoding;return TX[key]=t}
  const poolM=()=>{const m=new THREE.MeshBasicMaterial({map:poolTex(),transparent:true,depthWrite:false,toneMapped:false,blending:THREE.CustomBlending,blendEquation:THREE.AddEquation,blendSrc:THREE.DstColorFactor,blendDst:THREE.SrcColorFactor});m.userData.own=1;return m};
  // ---------- painting ----------
- const LBL=.44,LGAP=.1;
- function dims(r){const ar=r.ar||.75;let h=(r.h&&r.w)?Math.sqrt(r.h*r.w/ar)/100:(ar<1?1.2:1.2/ar),w=h*ar;
-  const s=Math.max(1,.55/Math.max(w,h));w*=s;h*=s;const maxH=ST.dado?ST.H-1.95:ST.H-1.15;if(h>maxH){w*=maxH/h;h=maxH}if(w>6.2){h*=6.2/w;w=6.2}
-  const f=ST.frame==="black"?Math.max(.028,Math.min(.05,Math.max(w,h)*.022)):ST.frame==="wood"?Math.min(.12,Math.max(.06,Math.max(w,h)*.05)):Math.min(.2,Math.max(.08,Math.max(w,h)*.075));
-  return{w,h,f,fw:w+2*f+LGAP+LBL}}
- function hang(r,idx,pos,rotY,dm,maxW){
-  let {w,h,f}=dm;if(maxW&&w+2*f+LGAP+LBL>maxW){const k=(maxW-LGAP-LBL)/(w+2*f);w*=k;h*=k;f*=Math.max(.6,k)}
-  const cy=ST.dado?Math.min(ST.H-.55-h/2,Math.max(1.85,h/2+1.25)):Math.max(1.6,h/2+.5);
+ function hang(r,idx,pos,rotY,dm,cy,lab){
+  const {w,h,f}=dm;
   const g=new THREE.Group();g.position.set(pos.x,cy,pos.z);g.rotation.y=rotY;scene.add(g);
   const D=ST.frame==="black"?Math.max(.035,f*1.1):Math.min(.11,f*.7);
   // the spotlight pool on the wall
-  const ws=new THREE.Mesh(new THREE.PlaneGeometry(Math.max(w*1.55,w+1.1),Math.max(h*1.65,h+1.3)),poolM());ws.position.set(0,.2,.003);ws.renderOrder=-1;g.add(ws);
+  if(roomHangNow!=="salon"){const ws=new THREE.Mesh(new THREE.PlaneGeometry(Math.max(w*1.55,w+1.1),Math.max(h*1.65,h+1.3)),poolM());ws.position.set(0,.2,.003);ws.renderOrder=-1;g.add(ws)}
   // soft shadow cast below the frame
   const sh=new THREE.Mesh(new THREE.PlaneGeometry(w+2*f+.12+D,h+2*f+.1+D*1.5),new THREE.MeshBasicMaterial({map:blobTex(),transparent:true,depthWrite:false,opacity:.85}));sh.material.userData.own=1;sh.position.set(0,-.03-D*.6,.005);g.add(sh);
   const FM=frameMats(),fr=new THREE.Mesh(moulded(w,h,f,D,ST.frame==="black"?BLACK_P:ST.frame==="wood"?WOOD_P:GILT_P),FM[ST.frame]||FM.gilt);fr.position.z=.002;g.add(fr);
   const mat=paintMat(w,h,f);
   const pic=new THREE.Mesh(new THREE.PlaneGeometry(w,h),mat);pic.position.z=.008;pic.userData.idx=idx;g.add(pic);arts.push(pic);
-  const it={r,mat,big:false,w,h,f,g,world:new THREE.Vector3(pos.x,cy,pos.z)};placed.push(it);
+  const it={r,mat,big:false,w,h,f,g,lab,world:new THREE.Vector3(pos.x,cy,pos.z)};placed.push(it);
   const setT=t=>{t.encoding=THREE.sRGBEncoding;t.anisotropy=aniso;mat.map=t;mat.emissiveMap=t;mat.emissiveIntensity=.95;mat.needsUpdate=true};
   if(TH[r.id])loader.load(TH[r.id],t=>{if(!it.big)setT(t);prog()});else prog();
   it.setT=setT;
@@ -649,11 +838,12 @@ function engine(){
    for(const sp of nt.spots){const m=new THREE.Mesh(new THREE.PlaneGeometry(sz,sz),ringM);m.position.set((sp.x-.5)*w,(.5-sp.y)*h,.02+D*.1);rg.add(m)}
    g.add(rg);it.rings=rg;ringGroups.push(it)}
   // the wall label, beside the frame at reading height
-  const sy=(ST.dado?1.5:1.42)-cy,lx=w/2+f+LGAP+LBL/2,lh=LBL*.66;
+  const lh=LBL*.66,sy=roomHangNow==="salon"?-h/2-f+lh/2:(ST.dado?1.5:1.42)-cy,lx=w/2+f+LGAP+LBL/2;it.sy=sy;
+  if(lab){
   const cm=std({color:ST.frame==="black"?"#fbfbf9":"#f1ece2",roughness:.8,envMapIntensity:.45});cm.userData.own=1;
   const card=new THREE.Mesh(new THREE.BoxGeometry(LBL,lh,.008),cm);card.position.set(lx,sy,.004);card.userData.sign=idx;g.add(card);signs.push(card);
-  const lab=textPlane([[r.t,54,"600","#1d1710"],[r.a||"Unknown artist",40,"400","#3b3125"],[[r.d,(r.md||[])[0]].filter(Boolean).join(" · "),33,"400","#6b5d4a"],[coarse?"Tap for details":"Hover for details",29,"600","#9a7432"]],LBL-.01,lh-.01,1860);
-  lab.material.userData.own=1;lab.material.userData.ownMap=1;lab.position.set(lx,sy,.0085);lab.userData.sign=idx;g.add(lab);signs.push(lab);
+  const lb=textPlane([[r.t,54,"600","#1d1710"],[r.a||"Unknown artist",40,"400","#3b3125"],[[r.d,(r.md||[])[0]].filter(Boolean).join(" · "),33,"400","#6b5d4a"],[coarse?"Tap for details":"Hover for details",29,"600","#9a7432"]],LBL-.01,lh-.01,1860);
+  lb.material.userData.own=1;lb.material.userData.ownMap=1;lb.position.set(lx,sy,.0085);lb.userData.sign=idx;g.add(lb);signs.push(lb);}
   const n=new THREE.Vector3(0,0,1).applyAxisAngle(new THREE.Vector3(0,1,0),rotY),rt=new THREE.Vector3(1,0,0).applyAxisAngle(new THREE.Vector3(0,1,0),rotY);
   const dist=Math.min(4.3,Math.max(1.3,Math.max(w,h*.95)*1.2+.5));
   stops.push({idx,base:new THREE.Vector3(pos.x+n.x*dist,EYE,pos.z+n.z*dist),rt,shift:w*.22+.3,pos:new THREE.Vector3(pos.x+n.x*dist,EYE,pos.z+n.z*dist),yaw:Math.atan2(n.x,n.z),pitch:Math.atan2(cy-EYE,dist)});
@@ -673,19 +863,9 @@ function engine(){
    if(isDoor&&doorGap){const l=WD/2-DOOR/2;for(const s of [-1,1])mould(prof,l,s*(DOOR/2+l/2),y,zw,ry,m)}else mould(prof,WD,0,y,zw,ry,m)}}
 
  let loaded=0,want=0;function prog(){loaded++;$("wProg").textContent=loaded<want?`Hanging the pictures… ${loaded} of ${want}`:`All ${want} paintings are on the walls.`}
- // ---------- hanging plan: closer, by real widths ----------
- const GAP=.85,END=1.45,D0=10.5;
- function planRoom(Rm,last){const items=Rm.items.map(id=>BY[id]).filter(Boolean),c=items.length;
-  let endItem=null,rest=items;if(c%2===1&&c>1){endItem=items[c-1];rest=items.slice(0,-1)}else if(c===1){endItem=null}
-  const L=[],Rr=[];let lw=0,rw=0;
-  rest.forEach((r,j)=>{const dm=dims(r);const toL=c===1?true:(lw<=rw);(toL?L:Rr).push({r,dm});if(toL)lw+=dm.fw+GAP;else rw+=dm.fw+GAP});
-  const side=a=>a.reduce((s,x)=>s+x.dm.fw,0)+GAP*Math.max(0,a.length-1);
-  const need=Math.max(side(L),side(Rr));return{L,Rr,endItem,D:Math.max(D0,need+2*END)}}
- function placeSide(list,s,z0,z1){const D=z0-z1,cz=(z0+z1)/2,sum=list.reduce((a,x)=>a+x.dm.fw,0),n=list.length;if(!n)return[];
-  const g=n>1?Math.min(1.7,Math.max(GAP,(D-2*END-sum)/(n-1))):0,tot=sum+g*(n-1);let cur=cz+tot/2;const out=[];
-  for(const x of list){const fc=cur-x.dm.fw/2,z=s<0?fc+(LGAP+LBL)/2:fc-(LGAP+LBL)/2;out.push({...x,z,s});cur-=x.dm.fw+g}return out}
+ let roomHangNow="classic";
  // ---------- room architecture ----------
- function buildRoom(k,Rm,gal,col,plan){
+ function buildRoom(k,Rm,gal,col,lay){roomHangNow=lay.hang;
   const H=ST.H,z0=bounds[k],z1=bounds[k+1],D=z0-z1,cz=(z0+z1)/2,last=k===roomsC.length-1,first=k===0;
   const wt=wallTex(ST.wall,col),wm=std({map:wt,roughness:ST.wall==="damask"?.78:.92,envMapIntensity:.55});wm.userData.own=1;
   wm.map=wt.clone();wm.map.needsUpdate=true;const tile=ST.wall==="damask"?.7:ST.wall==="fabric"?1.2:2;wm.map.repeat.set(1/tile,1/tile);
@@ -714,17 +894,23 @@ function engine(){
   if(D>=8)bench(cz);
   if(THREE.RectAreaLightUniformsLib){const lw=ST.ceil==="vault"?2.6:ST.ceil==="cove"?WD*.55:WD*.6,ll=D*.75;const L=new THREE.RectAreaLight(ST.ceil==="track"?0xfff6ea:0xfff1dc,(ST.ceil==="flat"?3.4:ST.ceil==="track"?4.2:5)*ST.amb,lw,ll);L.position.set(0,ST.ceil==="vault"?H+WD/2-.6:H+(ST.ceil==="cove"?.85:0)-.05,cz);L.lookAt(0,0,cz);scene.add(L)}
   else{const L=new THREE.PointLight(0xfff1dc,1.2,18,2);L.position.set(0,H-.4,cz);scene.add(L)}
-  // paintings, hung in walking order
+  // paintings, in walking order
   let idx=placed.length;
-  const sideL=placeSide(plan.L,-1,z0,z1),sideR=placeSide(plan.Rr,1,z0,z1);
-  const all=[...sideL,...sideR].sort((a,b)=>b.z-a.z||a.s-b.s);
-  for(const x of all)hang(x.r,idx++,new THREE.Vector3(x.s<0?-WD/2+.002:WD/2-.002,0,x.z),x.s<0?Math.PI/2:-Math.PI/2,x.dm);
-  if(plan.endItem){const dm=dims(plan.endItem);if(last){hang(plan.endItem,idx++,new THREE.Vector3(-(LGAP+LBL)/2,0,z1+.202),0,dm,WD-1.2)}
-   else{const inner=DOOR/2+(ST.columns?.85:.35),room=WD/2-inner-.25;hang(plan.endItem,idx++,new THREE.Vector3(-(inner+room/2+.1),0,z1+.202),0,dm,room)}}
+  for(const x of lay.items){const pos=x.wall==="L"?new THREE.Vector3(-WD/2+.002,0,z0-x.u):x.wall==="R"?new THREE.Vector3(WD/2-.002,0,z0-x.u):new THREE.Vector3(x.u-WD/2,0,z1+.202);
+   hang(x.r,idx++,pos,x.wall==="L"?Math.PI/2:x.wall==="R"?-Math.PI/2:0,x.dm,x.y,lay.lab)}
+  // the room introduction panel, on the right as you come in
+  const intro=lay.intro&&roomIntro(Rm);
+  if(intro){const I=lay.intro,g=new THREE.Group();g.position.set(WD/2-.002,I.y,z0-I.u);g.rotation.y=-Math.PI/2;scene.add(g);
+   const lightW=ST.wall==="white"||lum(col)>.5,bm=std({color:lightW?"#f4f1ea":"#efe9dd",roughness:.85,envMapIntensity:.4});bm.userData.own=1;
+   const bd=new THREE.Mesh(new THREE.BoxGeometry(I.w,I.h,.012),bm);bd.position.z=.006;bd.userData.intro=k;g.add(bd);signs.push(bd);
+   const words=intro.text.split(/\s+/).length,fs=words>95?38:words>75?41:44;
+   const tp=textPlane([[intro.title,58,"600","#1d1710"],[intro.text,fs,"400","#2f271c"],[coarse?"Tap to read":"Click to read",30,"600","#9a7432"]],I.w-.02,I.h-.02,1000);tp.material.userData.own=1;tp.material.userData.ownMap=1;tp.position.z=.0125;tp.userData.intro=k;g.add(tp);signs.push(tp);
+   const ws=new THREE.Mesh(new THREE.PlaneGeometry(I.w+1.1,I.h+1.2),poolM());ws.position.set(0,.15,.003);ws.renderOrder=-1;g.add(ws);
+   introAt[k]={g,intro}}
   const c=Rm.items.filter(id=>BY[id]).length;
   const lightW=white||lum(col)>.5,ink=lightW?"#1d1710":"#f2eee6",sub=lightW?"#3b3125":"#e2d9c8",acc=lightW?"#7a5a1c":"#d4ab55";
   const wt2=textPlane([[`Room ${k+1}`,58,"600",acc],[Rm.name||`Room ${k+1}`,104,"600",ink],[`${c} painting${c>1?"s":""}`,42,"400",sub]],2.5,1.6,400);wt2.material.userData.own=1;wt2.material.userData.ownMap=1;
-  wt2.scale.setScalar(.7);if(last&&plan.endItem){wt2.position.set(WD/2-1.1,2.2,z1+.212);wt2.scale.setScalar(.5)}else if(last){wt2.position.set(0,2.2,z1+.212)}else wt2.position.set((DOOR/2+(ST.columns?.85:.35)+WD/2)/2+.2,2.3,z1+.212);scene.add(wt2);
+  wt2.scale.setScalar(.7);if(last&&lay.items.some(x=>x.wall==="E")){wt2.position.set(WD/2-1.1,2.2,z1+.212);wt2.scale.setScalar(.5)}else if(last){wt2.position.set(0,2.2,z1+.212)}else wt2.position.set((DOOR/2+(ST.columns?.85:.35)+WD/2)/2+.2,2.3,z1+.212);scene.add(wt2);
   if(first){const ded=[gal.title||"A gallery",gal.forN?`For ${gal.forN}`:"",gal.fromN?`From ${gal.fromN}`:""].filter(Boolean);
    const dt=textPlane([[ded[0],96,"600",ink],...ded.slice(1).map(t=>[t,60,"400",acc])],3.2,1.6,400);dt.material.userData.own=1;dt.material.userData.ownMap=1;dt.position.set(0,2.2,z0-.212);dt.rotation.y=Math.PI;scene.add(dt)}
  }
@@ -766,21 +952,23 @@ function engine(){
  const lum=hex=>{const n=parseInt(hex.slice(1),16);return(.299*(n>>16&255)+.587*(n>>8&255)+.114*(n&255))/255};
 
  let plans=[];
- function build(rooms,gal){
+ let introAt=[],lastGal=null;
+ function build(rooms,gal,keep){const kp=keep&&scene?{k:roomOf(cam.position.z),x:cam.position.x,f:(bounds[roomOf(cam.position.z)]-cam.position.z)/(bounds[roomOf(cam.position.z)]-bounds[roomOf(cam.position.z)+1]),yaw,pitch}:null;lastGal=gal;
   dispose();ST=STY[gal.style]||STY.ng;DOOR=ST.door;R.toneMappingExposure=ST.expo;
   scene=new THREE.Scene();scene.background=new THREE.Color("#100c08");scene.environment=ENV;scene.fog=new THREE.Fog("#100c08",30,80);
   scene.add(new THREE.HemisphereLight(0xfff4e6,0x3a2a1a,(ENV?.25:.6)*ST.amb));
   arts=[];signs=[];walls=[];stops=[];placed=[];bounds=[0];roomsC=rooms;ringGroups=[];loaded=0;want=rooms.reduce((a,R)=>a+R.items.length,0);$("wProg").textContent=`Hanging the pictures… 0 of ${want}`;
-  plans=rooms.map((Rm,k)=>planRoom(Rm,k===rooms.length-1));plans.forEach(p=>bounds.push(bounds[bounds.length-1]-p.D));
+  plans=rooms.map((Rm,k)=>layoutRoom(Rm,gal,k===rooms.length-1));plans.forEach(p=>bounds.push(bounds[bounds.length-1]-p.D));introAt=[];
   const TOT=-bounds[bounds.length-1];
   const ft=floorTex(ST.floor).clone();ft.needsUpdate=true;const tile=ST.floor==="concrete"?4:ST.floor==="chevron"?2.4:3;ft.repeat.set(WD/tile,TOT/tile);
   const fm=std({map:ft,roughness:ST.floor==="concrete"?.32:.36,metalness:0,envMapIntensity:ST.floor==="concrete"?.9:.8});fm.userData.own=1;
   floor=new THREE.Mesh(new THREE.PlaneGeometry(WD,TOT),fm);floor.rotation.x=-Math.PI/2;floor.position.set(0,0,-TOT/2);scene.add(floor);
   rooms.forEach((Rm,k)=>buildRoom(k,Rm,gal,COLORS[Rm.c]?COLORS[Rm.c][1]:COLORS[0][1],plans[k]));
   yaw=0;pitch=0;zoomK=1;zoomT=1;cam.position.set(0,EYE,-.5);path=null;cur=-1;cardFor=-1;shownRoom=-1;setNow();hideCard();
-  $("wRoom").style.visibility="hidden";resize();start()}
+  if(kp&&kp.k<rooms.length){const k=kp.k;cam.position.set(kp.x,EYE,bounds[k]-kp.f*(bounds[k]-bounds[k+1]));yaw=kp.yaw;pitch=kp.pitch;let t=0;while(!ok(cam.position.x,cam.position.z)&&t++<20)cam.position.x*=.8}
+  else $("wRoom").style.visibility="hidden";resize();start()}
 
- function labelRect(i){const it=placed[i];if(!it)return null;const v=new THREE.Vector3(),lx=it.w/2+it.f+LGAP,ly=(ST.dado?1.5:1.42)-it.g.position.y,lh=LBL*.66;let x0=1e9,y0=1e9,x1=-1e9,y1=-1e9;
+ function labelRect(i){const it=placed[i];if(!it)return null;const v=new THREE.Vector3(),lx=it.w/2+it.f+LGAP,ly=it.sy,lh=LBL*.66;let x0=1e9,y0=1e9,x1=-1e9,y1=-1e9;
   for(const [sx,sy] of [[0,-1],[1,-1],[1,1],[0,1]]){v.set(lx+sx*LBL,ly+sy*lh/2,0);it.g.localToWorld(v);v.project(cam);const X=(v.x+1)/2*innerWidth,Y=(1-v.y)/2*innerHeight;x0=Math.min(x0,X);x1=Math.max(x1,X);y0=Math.min(y0,Y);y1=Math.max(y1,Y)}return{left:x0,top:y0,right:x1,bottom:y1}}
  const roomOf=z=>{for(let k=0;k<bounds.length-1;k++)if(z<=bounds[k]&&z>bounds[k+1])return k;return Math.max(0,bounds.length-2)};
  const ok=(x,z)=>{if(Math.abs(x)>WD/2-.5||z>-.5||z<bounds[bounds.length-1]+.5)return false;for(let k=1;k<bounds.length-1;k++)if(Math.abs(z-bounds[k])<.75&&Math.abs(x)>DOOR/2-.35)return false;return true};
@@ -791,6 +979,7 @@ function engine(){
  const angD=(a,b)=>{let d=b-a;while(d>Math.PI)d-=2*Math.PI;while(d<-Math.PI)d+=2*Math.PI;return d};
  function setNow(){const el=$("wNow");if(cur<0){el.textContent="Start the tour →";return}el.innerHTML=`${cur+1} / ${stops.length} · <b></b>`;el.querySelector("b").textContent=placed[cur].r.t}
  function showCard(i,open,si=-1){const r=placed[i].r,n=NOTES[r.id];const sr=screenRect(i),c0=$("wCard");c0.classList.toggle("left",!!sr&&innerWidth>700&&(sr.left+sr.right)/2>innerWidth*.55);$("wDet").innerHTML=(si>=0&&n?`<div class="spotbox"><b>✦ ${esc(n.spots[si].t)}</b>${esc(n.spots[si].d)}</div>`:"")+detailsHTML(r,true)+`<button class="more" id="wMore">Show details</button>`;const lg=$("wDet").querySelector("[data-lcgo]");if(lg&&si>=0)lg.dataset.spot=si;const c=$("wCard");c.classList.toggle("min",!open&&innerWidth<=700);c.classList.add("show");cardFor=i;$("wMore").onclick=()=>c.classList.remove("min")}
+ function showIntroCard(k){const a=introAt[k];if(!a)return;$("wDet").innerHTML=`<h3>${esc(a.intro.title)}</h3><div class="about">${a.intro.text.split("\n").map(p=>`<p>${esc(p)}</p>`).join("")}</div>`;const c=$("wCard");c.classList.remove("min","left");c.classList.add("show");cardFor=-2}
  function hideCard(){$("wCard").classList.remove("show");cardFor=-1}
  $("wCardX").onclick=hideCard;$("wNext").onclick=()=>go(cur+1);$("wPrev").onclick=()=>go(cur<0?stops.length-1:cur-1);
  const ray=new THREE.Raycaster(),ndc=new THREE.Vector2();let down=null;
@@ -805,13 +994,16 @@ function engine(){
   if(down){const dx=e.clientX-down.lx,dy=e.clientY-down.ly;down.lx=e.clientX;down.ly=e.clientY;down.moved+=Math.abs(dx)+Math.abs(dy);
    if(down.moved>6){cv.classList.add("drag");path=null;const s=e.pointerType==="touch"?.006:.0035;yaw+=dx*s/zoomK;pitch=Math.max(-.7,Math.min(.6,pitch+dy*s/zoomK))}return}
   if(e.pointerType!=="mouse")return;const h=pick(e);
-  const sg=h&&h.object.userData.sign!==undefined,pt=h&&h.object.userData.idx!==undefined,si=pt?spotAt(h):-1;
+  const sg=h&&(h.object.userData.sign!==undefined||h.object.userData.intro!==undefined),pt=h&&h.object.userData.idx!==undefined,si=pt?spotAt(h):-1;
   cv.classList.toggle("hot",!!(sg||pt));
   if(si>=0){const it=placed[h.object.userData.idx];showSpotTip(it.r,NOTES[it.r.id].spots[si],e.clientX,e.clientY,screenRect(h.object.userData.idx))}
+  else if(pt&&!placed[h.object.userData.idx].lab&&h.distance<9){const i=h.object.userData.idx;showTip(placed[i].r,e.clientX,e.clientY,screenRect(i))}
+  else if(h.object.userData.intro!==undefined){hideTip()}
   else if(sg&&h.distance<9){const i=h.object.userData.sign,lb=labelRect(i);showTip(placed[i].r,lb?lb.right:e.clientX,lb?lb.top:e.clientY,screenRect(i),lb)}else hideTip()});
  cv.addEventListener("pointerleave",hideTip);
  const lift=e=>{pts.delete(e.pointerId);if(pts.size<2)pinch=null};cv.addEventListener("pointercancel",e=>{lift(e);down=null});
  cv.addEventListener("pointerup",e=>{lift(e);cv.classList.remove("drag");if(!down)return;const quick=down.moved<8;down=null;if(!quick)return;const h=pick(e);if(!h)return;
+  if(h.object.userData.intro!==undefined){showIntroCard(h.object.userData.intro);return}
   if(h.object.userData.sign!==undefined){showCard(h.object.userData.sign,true);return}
   if(h.object.userData.idx!==undefined){const pi=h.object.userData.idx,now=performance.now();if(lastTap.i===pi&&now-lastTap.t<420){lastTap={t:0,i:-1};path=null;hideCard();openLC(placed[pi].r.id,-1);return}lastTap={t:now,i:pi};const si=spotAt(h);if(si>=0){hideTip();showCard(h.object.userData.idx,true,si);return}if(cur===pi&&!path&&cam.position.distanceTo(stops[pi].pos)<.6){showCard(pi,true);return}go(pi);return}
   if(h.object===floor){let x=Math.max(-WD/2+.6,Math.min(WD/2-.6,h.point.x)),z=Math.max(bounds[bounds.length-1]+.6,Math.min(-.6,h.point.z));
@@ -840,22 +1032,23 @@ function engine(){
    if(d<=sp){p.x=tgt.x;p.z=tgt.z;if(!fin)path.pts.shift();else if(Math.abs(angD(yaw,wy))<.02){if(path.stop)showCard(path.stop.idx);path=null}}else{p.x+=v.x/d*sp;p.z+=v.z/d*sp}}
   if(cardFor>=0&&stops[cardFor]&&cam.position.distanceTo(stops[cardFor].pos)>3.2)hideCard();
   if(cardFor>=0&&innerWidth>700&&(chk>.38)){const sr=screenRect(cardFor);if(sr){const c=$("wCard"),lf=(sr.left+sr.right)/2>innerWidth*.55;if(c.classList.contains("left")!==lf)c.classList.toggle("left",lf)}}
-  if(inside){const k=roomOf(cam.position.z);if(k!==shownRoom){shownRoom=k;$("wRoomNo").textContent=`Room ${k+1} of ${roomsC.length}`;$("wRoomName").textContent=roomsC[k].name||`Room ${k+1}`;$("wRoom").style.visibility="visible"}}
+  if(inside){const k=roomOf(cam.position.z);if(k!==shownRoom){shownRoom=k;$("wRoomNo").textContent=`Room ${k+1} of ${roomsC.length}`;$("wRoomName").textContent=roomsC[k].name||`Room ${k+1}`;$("wRoom").style.visibility="visible";if(window.onRoomChange)onRoomChange(k)}}
   if((chk+=dt)>.4){chk=0;upgrade()}
   ringM.opacity=.75+.25*Math.sin(now/380);
   cam.rotation.set(pitch,yaw,0);R.render(scene,cam)}
- return{build,stop,zoom(v){zoomT=v<0?1:Math.max(1,Math.min(6,zoomT*v))},entered(){inside=true;shownRoom=-1},refreshSpots(){upgrade()}}
+ return{build,stop,room(){return roomOf(cam.position.z)},zoom(v){zoomT=v<0?1:Math.max(1,Math.min(6,zoomT*v))},entered(){inside=true;shownRoom=-1},refreshSpots(){upgrade()}}
 }
 
 // ---------- start ----------
 fetch("library.json").then(r=>r.json()).then(async data=>{
  try{NOTES=await (await fetch("notes.json")).json()}catch(e){NOTES={}}
+ try{INTROS=await (await fetch("intros.json")).json()}catch(e){}
  LIB=data.paintings;STARTERS=data.starters||[];
- for(const r of LIB){BY[r.id]=r;r.y=(String(r.d||"").match(/\d{3,4}/)||[""])[0];r.s=[r.t,r.a,r.p,...(r.mv||[]),...(r.dp||[]),...(r.g||[]),...(r.c||[]),r.d].join(" ").toLowerCase()}
+ for(const r of LIB){BY[r.id]=r;if(r.a&&!BY_ARTIST[r.a])BY_ARTIST[r.a]={ab:r.ab,ad:r.ad};r.y=(String(r.d||"").match(/\d{3,4}/)||[""])[0];r.s=[r.t,r.a,r.p,...(r.mv||[]),...(r.dp||[]),...(r.g||[]),...(r.c||[]),r.d].join(" ").toLowerCase()}
  for(const R of G.rooms)R.items=R.items.filter(id=>BY[id]);
  $("starters").innerHTML=STARTERS.map((s,i)=>`<button data-s="${i}">${esc(s.title)}</button>`).join("");
  $("starters").onclick=e=>{const b=e.target.closest("[data-s]");if(!b)return;const s=STARTERS[+b.dataset.s];
-  G={title:s.title,style:s.style||G.style||"ng",forN:G.forN,fromN:G.fromN,rooms:s.rooms.map(R=>({name:R.name,c:R.c,items:R.items.filter(id=>BY[id])}))};act=0;
+  G={title:s.title,style:s.style||G.style||"ng",hang:G.hang||"classic",forN:G.forN,fromN:G.fromN,rooms:s.rooms.map(R=>({name:R.name,c:R.c,items:R.items.filter(id=>BY[id])}))};act=0;
   $("gTitle").value=G.title;changed();toast(`“${s.title}” is hung. Change anything you like.`)};
  renderGrid();renderPlan();
  const packs=(data.packs||[]).map(u=>fetch(u).then(r=>r.json()).then(p=>{for(const [id,b64] of Object.entries(p)){const bin=atob(b64),a=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)a[i]=bin.charCodeAt(i);TH[id]=URL.createObjectURL(new Blob([a],{type:"image/jpeg"}))}
