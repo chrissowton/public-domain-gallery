@@ -12,8 +12,7 @@
 "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Diskoskasteren_%28Discobolos%29_-_KAS1549.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
 "file": "Diskoskasteren (Discobolos) - KAS1549.stl",
 "height": 1.55,
-"turn": -90,
-"redo": 1
+"turn": -90
 },
 {
 "id": "S3",
@@ -29,6 +28,7 @@
 "file": "Venus (Afrodite) fra Milo - KAS434 1.stl",
 "height": 2.02,
 "up": "y",
+"tilt": -20,
 "redo": 1
 },
 {

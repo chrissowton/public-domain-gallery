@@ -24,6 +24,8 @@ for s in sel:
     if up == "z": v = v[:, [0, 2, 1]] * np.array([1, 1, -1])
     elif up == "x": v = v[:, [1, 0, 2]]
     if s.get("flip"): v[:, 1] *= -1; v[:, 2] *= -1
+    t = np.radians(s.get("tilt", 0)); ct, st = np.cos(t), np.sin(t)
+    v = np.stack([v[:, 0], v[:, 1] * ct - v[:, 2] * st, v[:, 1] * st + v[:, 2] * ct], 1)
     a = np.radians(s.get("turn", 0)); c, sn = np.cos(a), np.sin(a)
     v = np.stack([v[:, 0] * c + v[:, 2] * sn, v[:, 1], -v[:, 0] * sn + v[:, 2] * c], 1)
     lo, hi = v.min(0), v.max(0)
