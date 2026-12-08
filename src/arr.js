@@ -64,12 +64,12 @@ $("arrCols").addEventListener("input",e=>{if(e.target.id==="arrCol"){const v=e.t
 $("arrFr").onchange=e=>arrSet(R=>{if(e.target.value==="auto")delete R.fr;else R.fr=e.target.value});
 $("arrMt").onchange=e=>arrSet(R=>{R.mt=e.target.checked});
 $("arrLt").onchange=e=>arrSet(R=>{if(e.target.value==="even")R.lt="even";else delete R.lt});
-$("arrWidBox").onclick=e=>{const b=e.target.closest("[data-wd]");if(b)arrSet(R=>{const st=STY[G.style]||STY.ng;R.wd=Math.max(Math.max(6,st.door+3),Math.min(18,Math.round(((R.wd||WD)+ +b.dataset.wd)*2)/2));if(R.wd===WD)delete R.wd})};
+$("arrWidBox").onclick=e=>{const b=e.target.closest("[data-wd]");if(b)arrSet(R=>{const st=STY[G.style]||STY.ng;R.wd=Math.max(Math.ceil((st.door+1.6)*2)/2,Math.min(18,Math.round(((R.wd||WD)+ +b.dataset.wd)*2)/2));if(R.wd===WD)delete R.wd})};
 $("arrHtBox").onclick=e=>{const b=e.target.closest("[data-ht]");if(b)arrSet(R=>{const st=STY[G.style]||STY.ng;R.ht=Math.max(st.doorH+.9,Math.min(9,Math.round(((R.ht||st.H)+ +b.dataset.ht)*10)/10));if(R.ht===st.H)delete R.ht})};
 $("arrLab").onchange=e=>{const R=G.rooms[ARR.k];R.lab=e.target.checked;save();renderArr()};
-$("arrLenBox").onclick=e=>{const b=e.target.closest("[data-len]");if(!b)return;const R=G.rooms[ARR.k],lay=ARR.lay;let min=D0S;
+$("arrLenBox").onclick=e=>{const b=e.target.closest("[data-len]");if(!b)return;const R=G.rooms[ARR.k],lay=ARR.lay;let min=R.pos?LMIN:layoutRoom(Object.assign({},R,{len:LMIN}),G,isLastRoom(R)).D;
  if(R.pos)for(const x of lay.items)if(x.wall!=="E")min=Math.max(min,x.u+OW(x.dm)/2+(lay.lab?LGAP+LBL:0)+.3);
- R.len=Math.max(min,Math.min(40,Math.round((lay.D+ +b.dataset.len)*2)/2));save();renderArr()};
+ const want=Math.round((lay.D+ +b.dataset.len)*2)/2;if(want<min-.01)toast(`${min.toFixed(1)} m is as short as this room can be with these pictures`);R.len=Math.max(min,Math.min(40,want));save();renderArr()};
 $("arrReset").onclick=()=>{const R=G.rooms[ARR.k];delete R.pos;save();renderArr()};
 $("arrIntroMode").onclick=e=>{const b=e.target.closest("[data-im]");if(!b)return;const R=G.rooms[ARR.k],m=b.dataset.im;
  if(m==="none")R.intro=false;else if(m==="auto")delete R.intro;else{if(typeof R.intro!=="string"){const a=autoIntro(R);R.intro=a&&a.kind!=="mix"?a.text:""}}save();renderArr();if(m==="own")$("arrIntroOwn").focus()};

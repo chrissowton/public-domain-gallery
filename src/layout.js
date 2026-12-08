@@ -5,7 +5,7 @@ const STY={
  frick:{H:4.0,door:2.2,doorH:2.9,arch:false,floor:"darkboards",wall:"fabric",dado:true,ceil:"flat",frame:"gilt",bench:"settee",doorcase:"wood",rug:true,wash:.24,expo:.78,amb:.62},
  modern:{H:4.8,door:3.4,doorH:3.7,arch:false,floor:"concrete",wall:"white",ceil:"track",frame:"black",bench:"slab",wash:.2,expo:.74,amb:.75}
 };
-const WD=9.6,LBL=.44,LGAP=.1,GAP=.85,ENDM=1.3,D0=10.5,D0S=8,INTRO_W=1.1,INTRO_H=1.3;
+const WD=9.6,LBL=.44,LGAP=.1,GAP=.85,ENDM=1.3,D0=10.5,D0S=8,LMIN=4.5,INTRO_W=1.1,INTRO_H=1.3;
 const HANG_LIST=[["classic","Classic line","One row at eye level, a label beside each painting."],["centre","Centre line","Every painting's centre at the same height (1.45 m), as in most museums."],["symmetric","Symmetrical","The largest work in the middle of each wall, matching pairs mirrored either side."],["grid","Grid","Equal rows and columns with identical gaps. Ideal for prints and series."],["cluster","Gallery-wall cluster","One tight, homely group in the middle of each wall."],["salon","Salon picture wall","Packed several rows high, frame to frame, like a 19th-century exhibition."]];
 const HANG_NAME=Object.fromEntries(HANG_LIST.map(([k,t])=>[k,t]));
 const NOLAB=new Set(["salon","grid","cluster"]);
@@ -16,7 +16,7 @@ const OW=dm=>dm.w+2*(dm.m||0)+2*dm.f,OH=dm=>dm.h+2*(dm.my!==undefined?dm.my:(dm.
 const roomColour=R=>typeof R.c==="string"?R.c:(COLORS[R.c]||COLORS[0])[1];
 // the building's style, adjusted by this room's own size and frame choices
 function roomST(R,gal){const B=STY[gal.style]||STY.ng,S=Object.assign({},B);
- if(R.ht)S.H=Math.max(B.doorH+.9,Math.min(9,R.ht));if(R.fr&&R.fr!=="auto")S.frame=R.fr;S.mount=!!R.mt;S.even=R.lt==="even";S.WD=Math.max(Math.max(6,B.door+3),Math.min(18,R.wd||WD));return S}
+ if(R.ht)S.H=Math.max(B.doorH+.9,Math.min(9,R.ht));if(R.fr&&R.fr!=="auto")S.frame=R.fr;S.mount=!!R.mt;S.even=R.lt==="even";S.WD=Math.max(B.door+1.6,Math.min(18,R.wd||WD));return S}
 function dims(r,ST){const ar=r.ar||.75;const SH=r.h||(r.sz&&r.sz[0]),SW=r.w||(r.sz&&r.sz[1]);let h=(SH&&SW)?Math.sqrt(SH*SW/ar)/100:(ar<1?1.2:1.2/ar),w=h*ar;
  const s=Math.max(1,.55/Math.max(w,h));w*=s;h*=s;const maxH=ST.dado?ST.H-1.95:ST.H-1.15;if(h>maxH){w*=maxH/h;h=maxH}if(w>6.2){h*=6.2/w;w=6.2}
  const thin=ST.frame==="black"||ST.frame==="white";
@@ -38,7 +38,7 @@ function layoutRoom(R,gal,last){
   let ext={L:sL,R:sR,E:0};
   for(const r of items){const p=R.pos[r.id];if(!p)continue;const dm=dims(r,ST);out.push({r,dm,wall:p[0],u:p[1],y:p[2]});if(p[0]!=="E")ext[p[0]]=Math.max(ext[p[0]],p[1]+OW(dm)/2+LW)}
   for(const r of items){if(R.pos[r.id])continue;const dm=dims(r,ST),wl=ext.L<=ext.R?"L":"R",u=ext[wl]+GAP+OW(dm)/2+(wl==="R"?LW:0);out.push({r,dm,wall:wl,u,y:hangY(dm,ST)});ext[wl]=u+OW(dm)/2+LW}
-  D=Math.max(R.len||0,ext.L+ENDM,ext.R+ENDM,D0S)}
+  D=Math.max(R.len||0,ext.L+ENDM,ext.R+ENDM,R.len?LMIN:D0S)}
  else if(hang==="salon"||hang==="cluster"){
   const cl=hang==="cluster",ylo=cl?(ST.dado?1.3:.8):(ST.dado?1.28:.45),yhi=cl?Math.min(ST.H-.5,ylo+2.3):ST.H-.5,maxS=yhi-ylo,g=cl?.08:.12,cg=cl?.1:.16,cols=[];let cur=null;
   for(const r of items){let dm=dims(r,ST);if(OH(dm)>maxS)dm=scaleDm(dm,maxS/OH(dm));
@@ -48,12 +48,12 @@ function layoutRoom(R,gal,last){
   if(cl){// one cluster per wall: columns butt together, all centred on one line
    const side={L:[],R:[]},tw={L:0,R:sR-sL};for(const c of cols){const s=tw.L<=tw.R?"L":"R";side[s].push(c);tw[s]+=c.w+cg}
    const need=s=>side[s].reduce((a,c)=>a+c.w,0)+cg*Math.max(0,side[s].length-1);
-   D=Math.max(12,R.len||0,need("L")+sL+ENDM,need("R")+sR+ENDM);const mid=ST.dado?2.15:1.65;
+   D=Math.max(R.len?LMIN:12,R.len||0,need("L")+sL+ENDM,need("R")+sR+ENDM);const mid=ST.dado?2.15:1.65;
    for(const s of ["L","R"]){const cs=side[s];const start=s==="L"?sL:sR,avail=D-start-ENDM;let u=start+(avail-need(s))/2;
     for(const c of cs){let top=Math.min(yhi,Math.max(ylo+c.h,mid+c.h/2));for(const it of c.list){const y=top-it.H/2;top-=it.H+g;const cx=u+c.w/2;out.push({r:it.r,dm:it.dm,wall:s,u:s==="L"?cx-LW/2:cx+LW/2,y})}u+=c.w+cg}}}
   else{
   const side={L:[],R:[]},tw={L:0,R:0};for(const c of cols){const s=tw.L<=tw.R?"L":"R";side[s].push(c);tw[s]+=c.w+cg}
-  D=Math.max(11,R.len||0,tw.L-cg+sL+ENDM,tw.R-cg+sR+ENDM);
+  D=Math.max(R.len?LMIN:11,R.len||0,tw.L-cg+sL+ENDM,tw.R-cg+sR+ENDM);
   for(const s of ["L","R"]){const cs=side[s];if(!cs.length)continue;const start=s==="L"?sL:sR,avail=D-start-ENDM,sum=cs.reduce((a,c)=>a+c.w,0);
    const gap=cs.length>1?Math.min(.45,Math.max(cg,(avail-sum)/(cs.length-1))):0,tot=sum+gap*(cs.length-1);let u=start+(avail-tot)/2;
    for(const c of cs){const mid=Math.max(ylo+c.h/2,Math.min(yhi-c.h/2,ST.dado?2.45:2.2));let top=mid+c.h/2;
@@ -68,7 +68,7 @@ function layoutRoom(R,gal,last){
   const maxRows=Math.max(1,Math.floor((yhi-ylo+g)/(cellH+g))),rows=Math.max(1,Math.min(maxRows,R.gr||Math.min(3,Math.ceil(Math.sqrt(Math.max(1,ds.length/2)/1.6)))));
   const half=Math.ceil(ds.length/2),walls=[["L",ds.slice(0,half),sL],["R",ds.slice(half),sR]];
   const colsN=Math.max(...walls.map(([,l])=>Math.ceil(l.length/rows)));
-  D=Math.max(12,R.len||0,colsN*cellW+(colsN-1)*g+Math.max(sL,sR)+ENDM);
+  D=Math.max(R.len?LMIN:12,R.len||0,colsN*cellW+(colsN-1)*g+Math.max(sL,sR)+ENDM);
   const mid=ST.dado?2.2:Math.max(1.6,ylo+(rows*cellH+(rows-1)*g)/2);
   for(const [s,list,start] of walls){if(!list.length)continue;const nc=Math.ceil(list.length/rows),gw=nc*cellW+(nc-1)*g,u0=start+(D-start-ENDM-gw)/2,top=mid+(rows*cellH+(rows-1)*g)/2;
    list.forEach((x,i)=>{const col=Math.floor(i/rows),row=i%rows,cx=u0+col*(cellW+g)+cellW/2,y=top-row*(cellH+g)-cellH/2;
@@ -83,7 +83,7 @@ function layoutRoom(R,gal,last){
    return{centre,pairs}};
   let need={L:0,R:0};const plans={};
   for(const s of ["L","R"]){const p=lay(wl[s]);plans[s]=p;if(!p.centre)continue;let w=OW(p.centre.dm)+LW;for(const [a,b] of p.pairs)w+=2*(Math.max(a?OW(a.dm)+LW:0,b?OW(b.dm)+LW:0)+GAP*.8);need[s]=w}
-  D=Math.max(D0,R.len||0,need.L+sL+ENDM,need.R+sR+ENDM);
+  D=Math.max(R.len?LMIN:D0,R.len||0,need.L+sL+ENDM,need.R+sR+ENDM);
   for(const s of ["L","R"]){const p=plans[s];if(!p.centre)continue;const start=s==="L"?sL:sR,c=start+(D-start-ENDM)/2,cw=OW(p.centre.dm)+LW;
    const put=(x,cx)=>{out.push({r:x.r,dm:x.dm,wall:s,u:s==="L"?cx-LW/2:cx+LW/2,y:centreY(x.dm,ST)})};
    put(p.centre,c);let off=cw/2;
@@ -94,7 +94,7 @@ function layoutRoom(R,gal,last){
   const L=[],Rr=[];let lw=0,rw=sR-sL;
   for(const r of rest){const dm=dims(r,ST),fw=OW(dm)+LW;if(lw<=rw){L.push({r,dm,fw});lw+=fw+GAP}else{Rr.push({r,dm,fw});rw+=fw+GAP}}
   const need=a=>a.reduce((s,x)=>s+x.fw,0)+GAP*Math.max(0,a.length-1);
-  D=Math.max(D0,R.len||0,need(L)+sL+ENDM,need(Rr)+sR+ENDM);
+  D=Math.max(R.len?LMIN:D0,R.len||0,need(L)+sL+ENDM,need(Rr)+sR+ENDM);
   for(const [list,s,start] of [[L,"L",sL],[Rr,"R",sR]]){const n=list.length;if(!n)continue;const sum=list.reduce((a,x)=>a+x.fw,0),avail=D-start-ENDM;
    const g=n>1?Math.min(1.7,Math.max(GAP,(avail-sum)/(n-1))):0,tot=sum+g*(n-1);let u=start+(avail-tot)/2;
    for(const x of list){const pw=OW(x.dm),pu=s==="L"?u+pw/2:u+LW+pw/2;out.push({r:x.r,dm:x.dm,wall:s,u:pu,y:yfn(x.dm,ST)});u+=x.fw+g}}
