@@ -4,10 +4,14 @@ req = json.load(open("data/wiki.request"))
 os.makedirs("data/wiki", exist_ok=True)
 UA = {"User-Agent": "GalleryMakerFactCheck/1.0 (github library bot)"}
 for qid, title in req.items():
+    if qid.startswith("_"):
+        continue
+    if os.path.exists(f"data/wiki/{qid}.txt"):
+        continue
     url = "https://en.wikipedia.org/w/api.php?" + urllib.parse.urlencode({
         "action": "query", "prop": "extracts", "explaintext": 1, "redirects": 1,
         "titles": title, "format": "json", "formatversion": 2})
-    for attempt in range(3):
+    for attempt in range(5):
         try:
             with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=30) as r:
                 d = json.load(r)
@@ -15,6 +19,6 @@ for qid, title in req.items():
             open(f"data/wiki/{qid}.txt", "w").write(page.get("title", "") + "\n\n" + page.get("extract", ""))
             break
         except Exception as e:
-            print(qid, title, e); time.sleep(3)
-    time.sleep(0.5)
+            print(qid, title, e); time.sleep(20 * (attempt + 1))
+    time.sleep(4)
 print("done", len(os.listdir("data/wiki")))
