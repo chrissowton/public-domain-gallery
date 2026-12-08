@@ -8,6 +8,7 @@ on:
     paths:
       - "data/candidates.request"
       - "data/selected.json"
+      - "data/wiki.request"
   workflow_dispatch:
 
 permissions:
@@ -36,6 +37,7 @@ jobs:
           echo "$changed"
           if echo "$changed" | grep -q "data/candidates.request"; then echo "cand=1" >> $GITHUB_OUTPUT; fi
           if echo "$changed" | grep -q "data/selected.json"; then echo "img=1" >> $GITHUB_OUTPUT; fi
+          if echo "$changed" | grep -q "data/wiki.request"; then echo "wiki=1" >> $GITHUB_OUTPUT; fi
       - name: Candidates from Wikidata
         if: steps.what.outputs.cand == '1'
         run: |
@@ -44,6 +46,9 @@ jobs:
       - name: Download images
         if: steps.what.outputs.img == '1'
         run: python scripts/images.py
+      - name: Wikipedia articles for fact-checking
+        if: steps.what.outputs.wiki == '1'
+        run: python scripts/wiki.py
       - name: Commit results
         run: |
           git config user.name "library-bot"
