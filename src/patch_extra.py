@@ -121,3 +121,9 @@ rep('const fullURL=r=>','const IPK={},IMU={};function imgURL(id){const r=BY[id];
 rep('big.src="img/"+id+".jpg";','imgURL(id).then(u=>{if(u)big.src=u});')
 exec(open('patch_home.py').read())
 exec(open('patch_walk.py').read())
+rep('const BASE_URL="https://claude.ai/artifact/HnuABCm3CprAYg5c5ZD8W7";','const BASE_URL="https://chrissowton.github.io/public-domain-gallery/";')
+# share links: encode botanical (B…) ids as well as Wikidata (Q…) ids
+s=s.replace('${(+id.slice(1)).toString(36)}:${w}','${enc36(id)}:${w}',1)
+rep('R.items.map(id=>(+id.slice(1)).toString(36)).join(".")','R.items.map(enc36).join(".")')
+rep('const q=x=>"Q"+parseInt(x,36),HD=','const q=x=>x[0]==="B"?"B"+parseInt(x.slice(1),36):"Q"+parseInt(x,36),HD=')
+rep('async function unpack(h){','const enc36=id=>(id[0]==="B"?"B":"")+(+id.slice(1)).toString(36);\nasync function unpack(h){')

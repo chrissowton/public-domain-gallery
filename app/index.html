@@ -415,7 +415,7 @@ main{display:grid;grid-template-columns:minmax(0,2fr) minmax(360px,1fr);min-heig
 const $=id=>document.getElementById(id);
 const COLORS=[["Oxblood","#6e2024"],["Bottle green","#22463a"],["Prussian blue","#1d3452"],["Plum","#47263f"],["Ochre","#6a5424"],["Slate","#3b434b"],["Stone","#a39a8c"],["Gallery white","#e6e1d8"]];
 const MAXR=8,MAXP=24;
-const BASE_URL="https://claude.ai/artifact/HnuABCm3CprAYg5c5ZD8W7";
+const BASE_URL="https://chrissowton.github.io/public-domain-gallery/";
 let LIB=[],BY={},STARTERS=[],TH={},NOTES={};
 let SPOTS=true;try{SPOTS=localStorage.getItem("gm-spots")!=="off"}catch(e){}
 const STYLES=[["ng","Victorian picture gallery","Damask walls, gilded frames and a skylit cove ceiling, like a great 19th-century picture gallery."],["louvre","Grand gallery","Marble columns, arched doorways and a long vaulted skylight, like a palace gallery."],["frick","Townhouse collection","Wood panelling, rugs and a chandelier, like a private collector's house."],["modern","Modern white gallery","White walls, polished concrete and track lighting."]];
@@ -621,16 +621,17 @@ async function pipe(bytes,S){const s=new Blob([bytes]).stream().pipeThrough(new 
 async function pack(){
  const HC={classic:"c",salon:"s",grid:"g",centre:"m",symmetric:"y",cluster:"k"};
 const ro=R=>{const o={};if(R.hang)o.h=HC[R.hang]||"c";if(R.wd)o.w=R.wd;if(R.ht)o.t=R.ht;if(R.fr)o.fr=R.fr;if(R.mt)o.mt=1;if(R.lt)o.lt=R.lt;if(R.gr)o.gr=R.gr;if(R.uni)o.u=1;if(R.lab!==undefined)o.l=R.lab?1:0;if(R.len)o.n=R.len;if(R.intro===false)o.i=0;else if(typeof R.intro==="string"&&R.intro.trim())o.i=R.intro.trim();
-  if(R.pos)o.p=Object.entries(R.pos).filter(([id])=>R.items.includes(id)).map(([id,[w,u,y]])=>`${(+id.slice(1)).toString(36)}:${w}:${Math.round(u*100)}:${Math.round(y*100)}`).join(",");return Object.keys(o).length?o:null};
- const o={v:2,s:G.style||"ng",h:G.hang&&G.hang!=="classic"?HC[G.hang]:undefined,t:G.title,f:G.forN,m:G.fromN,r:G.rooms.filter(R=>R.items.length).map(R=>{const a=[R.name,R.c,R.items.map(id=>(+id.slice(1)).toString(36)).join(".")],x=ro(R);if(x)a.push(x);return a})};
+  if(R.pos)o.p=Object.entries(R.pos).filter(([id])=>R.items.includes(id)).map(([id,[w,u,y]])=>`${enc36(id)}:${w}:${Math.round(u*100)}:${Math.round(y*100)}`).join(",");return Object.keys(o).length?o:null};
+ const o={v:2,s:G.style||"ng",h:G.hang&&G.hang!=="classic"?HC[G.hang]:undefined,t:G.title,f:G.forN,m:G.fromN,r:G.rooms.filter(R=>R.items.length).map(R=>{const a=[R.name,R.c,R.items.map(enc36).join(".")],x=ro(R);if(x)a.push(x);return a})};
  const raw=new TextEncoder().encode(JSON.stringify(o));
  if(window.CompressionStream){try{return "g-z"+b32(await pipe(raw,CompressionStream))}catch(e){}}
  return "g-u"+b32(raw)}
+const enc36=id=>(id[0]==="B"?"B":"")+(+id.slice(1)).toString(36);
 async function unpack(h){
  const kind=h[2],bytes=unb32(h.slice(3));
  const raw=kind==="z"?await pipe(bytes,DecompressionStream):bytes;
  const o=JSON.parse(new TextDecoder().decode(raw));
- const q=x=>"Q"+parseInt(x,36),HD={c:"classic",s:"salon",g:"grid",m:"centre",y:"symmetric",k:"cluster"};
+ const q=x=>x[0]==="B"?"B"+parseInt(x.slice(1),36):"Q"+parseInt(x,36),HD={c:"classic",s:"salon",g:"grid",m:"centre",y:"symmetric",k:"cluster"};
  return{style:o.s||"ng",hang:HD[o.h]||"classic",title:o.t||"",forN:o.f||"",fromN:o.m||"",rooms:(o.r||[]).map(([n,c,s,x])=>{const R={name:n||"",c:typeof c==="string"&&/^#[0-9a-f]{6}$/i.test(c)?c:+c||0,items:String(s).split(".").map(q).filter(id=>BY[id])};
   if(x){if(x.h)R.hang=HD[x.h]||"classic";if(x.w)R.wd=+x.w;if(x.t)R.ht=+x.t;if(x.fr)R.fr=String(x.fr);if(x.mt)R.mt=true;if(x.lt)R.lt=String(x.lt);if(x.gr)R.gr=+x.gr;if(x.u)R.uni=true;if(x.l!==undefined)R.lab=!!x.l;if(x.n)R.len=+x.n;if(x.i===0)R.intro=false;else if(typeof x.i==="string")R.intro=x.i;
    if(x.p){R.pos={};for(const e of String(x.p).split(",")){const [id,w,u,y]=e.split(":");if(BY[q(id)]&&"LRE".includes(w))R.pos[q(id)]=[w,+u/100,+y/100]}}}
