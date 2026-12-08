@@ -43,12 +43,17 @@ for i in range(0, len(todo), 40):
         ii = (p.get("imageinfo") or [{}])[0]
         name = norm.get(p.get("title"), p.get("title", ""))[5:]
         urls[name] = ii.get("thumburl") or ii.get("url")
+        if ii.get("url") and ii.get("size", 0) < 60_000_000:
+            urls["orig:" + name] = ii["url"]
     time.sleep(0.5)
 
 failed = []
 for n, s in enumerate(todo):
     url = urls.get(s["image"]) or urls.get(s["image"].replace("_", " "))
-    raw = fetch(url) if url else None
+    raw = fetch(url, tries=2) if url else None
+    if not raw:
+        o = urls.get("orig:" + s["image"]) or urls.get("orig:" + s["image"].replace("_", " "))
+        raw = fetch(o) if o else None
     if not raw:
         failed.append(s["id"]); continue
     try:
