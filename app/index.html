@@ -223,7 +223,7 @@ main{display:grid;grid-template-columns:minmax(0,1fr) 400px;min-height:0}
  <main>
   <section id="lib" aria-label="Painting library">
    <div id="tools">
-    <input id="q" type="search" placeholder="Search 457 paintings and prints: artist, title, subject…" aria-label="Search paintings">
+    <input id="q" type="search" placeholder="Search 659 paintings and prints: artist, title, subject…" aria-label="Search paintings">
     <div id="chips" role="group" aria-label="Period"></div>
     <div id="count">Loading the library…</div>
    </div>
@@ -384,6 +384,7 @@ const total=()=>G.rooms.reduce((n,r)=>n+r.items.length,0);
 const roomOfItem=id=>G.rooms.findIndex(r=>r.items.includes(id));
 
 // ---------- details block ----------
+const IPK={},IMU={};function imgURL(id){const r=BY[id];if(!r||!r.ip)return Promise.resolve("img/"+id+".jpg");if(IMU[id])return IMU[id];IMU[id]=(IPK[r.ip]||(IPK[r.ip]=fetch(r.ip).then(x=>x.json()))).then(pk=>{const b=pk[id];if(!b)return"";const bin=atob(b),a=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)a[i]=bin.charCodeAt(i);return URL.createObjectURL(new Blob([a],{type:"image/jpeg"}))}).catch(()=>"");return IMU[id]}
 const fullURL=r=>"https://commons.wikimedia.org/wiki/File:"+encodeURIComponent(r.f.replace(/ /g,"_"));
 const hiURL=r=>"https://commons.wikimedia.org/wiki/Special:FilePath/"+encodeURIComponent(r.f.replace(/ /g,"_"))+"?width=3840";
 function size(r){if(!r.h||!r.w)return null;return `${Math.round(r.h)} × ${Math.round(r.w)} cm`}
@@ -424,7 +425,7 @@ function lcSel(i,anim=true){const n=NOTES[LC.id];LC.sel=i;for(const b of $("lcIn
  const k=Math.max(1.4,Math.min(6,.42*Math.min(LC.SW,LC.SH)/(2*rad)));LC.k=k;LC.X=LC.SW/2-k*sp.x*LC.bw;LC.Y=LC.SH/2-k*sp.y*LC.bh;lcApply(anim);
  const b=$("lcInfo").querySelector(`.dl button[data-i="${i}"]`);if(b)b.scrollIntoView({block:"nearest",behavior:"smooth"})}
 function openLC(id,spot){const r=BY[id];if(!r)return;LC.id=id;LC.hi=false;const fl=$("lcFull");if(r.f){fl.href=fullURL(r);fl.hidden=false}else fl.hidden=true;const n=NOTES[id];hideTip();
- $("lcImg").src=TH[id]||"";const big=new Image();big.onload=()=>{if(LC.id===id)$("lcImg").src=big.src};big.src="img/"+id+".jpg";
+ $("lcImg").src=TH[id]||"";const big=new Image();big.onload=()=>{if(LC.id===id)$("lcImg").src=big.src};imgURL(id).then(u=>{if(u)big.src=u});
  const life=(r.ab||r.ad)?` (${esc(r.ab||"?")}–${esc(r.ad||"?")})`:"";
  $("lcInfo").innerHTML=`<h2>${esc(r.t)}</h2><div class="who">${esc(r.a||"Unknown artist")}${life}</div><div class="meta">${esc([r.d,(r.c||[])[0]].filter(Boolean).join(" · "))}</div>`+
   (n?`<div class="about">${n.about.split("\n").map(p=>`<p>${esc(p)}</p>`).join("")}</div><h3>Details: click one, or a marker on the painting</h3><div class="dl">${n.spots.map((sp,i)=>`<button data-i="${i}"><i>${i+1}</i><div><b>${esc(sp.t)}</b><span>${esc(sp.d)}</span></div></button>`).join("")}</div>`+(n.src?`<div class="det"><div class="srcs"><b>Sources and further reading</b>${n.src.map(([l,u])=>u.startsWith("https://")?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(l)}</a>`:"").join("")}</div></div>`:""):`<p class="lcnone">Zoom in with the mouse wheel, by pinching, or with the + button, and drag to move around. For the finest detail, “Full size ↗” opens the original photograph, often many thousands of pixels across.</p>`);
@@ -458,7 +459,7 @@ addEventListener("keydown",e=>{if(!LC.id)return;const n=NOTES[LC.id];if(e.key===
  else if(n&&(e.key==="ArrowLeft"||e.key==="ArrowUp")){e.preventDefault();lcSel(LC.sel<=0?n.spots.length-1:LC.sel-1)}},true);
 
 // ---------- library ----------
-const PERIODS=["All","✦ With close-up details","Medieval and early Renaissance","Renaissance","Baroque and Golden Age","Rococo and Enlightenment","Romantic era","Impressionist era and after","Botanical prints","In my gallery"];
+const PERIODS=["All","✦ With close-up details","Medieval and early Renaissance","Renaissance","Baroque and Golden Age","Rococo and Enlightenment","Romantic era","Impressionist era and after","Modern art to 1930","Botanical prints","In my gallery"];
 $("chips").innerHTML=PERIODS.map(p=>`<button class="chip" aria-pressed="${p==="All"}" data-p="${p}">${p}</button>`).join("");
 $("chips").onclick=e=>{const b=e.target.closest(".chip");if(!b)return;period=b.dataset.p;for(const c of $("chips").children)c.setAttribute("aria-pressed",c===b);renderGrid()};
 $("q").oninput=e=>{query=e.target.value.trim().toLowerCase();renderGrid()};
@@ -770,7 +771,7 @@ function autoIntro(R){const items=R.items.map(id=>BY[id]).filter(Boolean),n=item
  if(mv&&ms>=.6){const [t,x]=INTROS.movements[mv];return{title:t,text:x,kind:"movement"}}
  const [pd,ps]=top(r=>r.p);
  if(pd&&ps>=.6&&INTROS.periods[pd])return{title:pd,text:INTROS.periods[pd],kind:"period"};
- const PO=["Medieval and early Renaissance","Renaissance","Baroque and Golden Age","Rococo and Enlightenment","Romantic era","Impressionist era and after","Botanical prints"],PN=["late Middle Ages","Renaissance","Baroque","eighteenth century","Romantic era","Impressionist era","botanical prints"];
+ const PO=["Medieval and early Renaissance","Renaissance","Baroque and Golden Age","Rococo and Enlightenment","Romantic era","Impressionist era and after","Modern art to 1930","Botanical prints"],PN=["late Middle Ages","Renaissance","Baroque","eighteenth century","Romantic era","Impressionist era","early 20th century","botanical prints"];
  const ys=items.map(r=>+r.y).filter(Boolean).sort((a,b)=>a-b),arts=[...new Set(items.map(r=>r.a).filter(Boolean))],per=[...new Set(items.map(r=>r.p).filter(Boolean))].sort((a,b)=>PO.indexOf(a)-PO.indexOf(b)).map(p=>PN[PO.indexOf(p)]||p);
  const names=arts.length<=3?arts.join(arts.length===3?", ":" and ").replace(/, ([^,]*)$/,", and $1"):arts.slice(0,3).join(", ")+` and ${arts.length-3} other${arts.length-3>1?"s":""}`;
  let t=`This room brings together ${n} painting${n>1?"s":""}`+(ys.length?(ys[0]===ys[ys.length-1]?` from ${ys[0]}`:` made between ${ys[0]} and ${ys[ys.length-1]}`):"")+(arts.length?`, by ${names}`:"")+".";
@@ -1135,7 +1136,7 @@ function engine(){
  function start(){running=true;last=performance.now();R.setAnimationLoop(tick)}
  function stop(){running=false;R.setAnimationLoop(null)}
  function upgrade(){const p=cam.position;for(const it of ringGroups)it.rings.visible=SPOTS&&p.distanceTo(it.world)<6.5;
-  for(const it of placed){if(it.big)continue;if(p.distanceTo(it.world)<15){it.big=true;loader.load("img/"+it.r.id+".jpg",t=>{const old=it.mat.map;it.setT(t);if(old&&old!==t)old.dispose()})}}}
+  for(const it of placed){if(it.big)continue;if(p.distanceTo(it.world)<15){it.big=true;imgURL(it.r.id).then(u=>loader.load(u,t=>{const old=it.mat.map;it.setT(t);if(old&&old!==t)old.dispose()}))}}}
  function tick(now){const dt=Math.min(.05,(now-last)/1000);last=now;
   const f=(keys.w||keys.arrowup?1:0)-(keys.s||keys.arrowdown?1:0),st=(keys.d?1:0)-(keys.a?1:0),tr=(keys.arrowright?1:0)-(keys.arrowleft?1:0);
   if(Math.abs(zoomT-zoomK)>.001){zoomK+=(zoomT-zoomK)*Math.min(1,dt*8);if(Math.abs(zoomT-zoomK)<.002)zoomK=zoomT;cam.fov=baseFov/zoomK;cam.updateProjectionMatrix();$("wZoom").classList.toggle("show",zoomK>1.05);$("wZoomV").textContent="×"+zoomK.toFixed(1)}
