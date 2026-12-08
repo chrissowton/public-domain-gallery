@@ -26,14 +26,17 @@ def get(url, data=None, tries=5):
     raise RuntimeError("failed " + url[:120])
 
 
+NAMES = [n.strip() for n in os.environ.get("CREATOR_NAMES", "").split(";") if n.strip()]
+VALUES = ("VALUES ?cname { %s } ?creator rdfs:label ?cname; wdt:P106 ?occ." % " ".join('"%s"@en' % n for n in NAMES)) if NAMES else ""
 SPARQL = """
 SELECT ?item ?sl ?image ?creator WHERE {
+  """ + VALUES + """
   ?item wdt:P31 wd:Q3305213; wdt:P18 ?image; wdt:P170 ?creator; wikibase:sitelinks ?sl.
   FILTER(?sl >= %d)
   ?creator wdt:P570 ?death. FILTER(YEAR(?death) >= %d && YEAR(?death) < %d)
   OPTIONAL { ?item wdt:P571 ?made. }
   FILTER(!BOUND(?made) || YEAR(?made) < %d)
-}""" % (MIN_SITELINKS, DEATH_MIN, DEATH_MAX, MADE_BEFORE)
+}""".replace("%d", "{}").format(MIN_SITELINKS, DEATH_MIN, DEATH_MAX, MADE_BEFORE)
 
 rows = get("https://query.wikidata.org/sparql?format=json&query=" + urllib.parse.quote(SPARQL))["results"]["bindings"]
 items = {}

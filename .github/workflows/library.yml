@@ -43,7 +43,9 @@ jobs:
       - name: Candidates from Wikidata
         if: steps.what.outputs.cand == '1'
         run: |
-          if grep -q modern data/candidates.request; then
+          if grep -q "^names:" data/candidates.request; then
+            CREATOR_NAMES="$(sed -n 's/^names://p' data/candidates.request)" MIN_SITELINKS=1 DEATH_MIN=1900 DEATH_MAX=1956 MADE_BEFORE=1931 OUT=data/candidates_artists.json python scripts/candidates.py
+          elif grep -q modern data/candidates.request; then
             MIN_SITELINKS=4 DEATH_MIN=1900 DEATH_MAX=1956 MADE_BEFORE=1931 OUT=data/candidates_modern.json python scripts/candidates.py
           else
             MIN_SITELINKS=8 python scripts/candidates.py
