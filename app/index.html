@@ -223,7 +223,7 @@ main{display:grid;grid-template-columns:minmax(0,1fr) 400px;min-height:0}
  <main>
   <section id="lib" aria-label="Painting library">
    <div id="tools">
-    <input id="q" type="search" placeholder="Search 400 paintings: artist, title, subject…" aria-label="Search paintings">
+    <input id="q" type="search" placeholder="Search 457 paintings and prints: artist, title, subject…" aria-label="Search paintings">
     <div id="chips" role="group" aria-label="Period"></div>
     <div id="count">Loading the library…</div>
    </div>
@@ -397,7 +397,7 @@ function detailsHTML(r,full){
  h+=`<dl>${rows.map(([k,v])=>`<dt>${k}</dt><dd>${esc(v)}</dd>`).join("")}</dl>`;
  if(n&&!full)h+=`<div class="hasd">✦ ${n.spots.length} close-up details to explore</div>`;
  if(full&&n&&n.src)h+=`<div class="srcs"><b>Sources and further reading</b>${n.src.map(([l,u])=>u.startsWith("https://")?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(l)}</a>`:"").join("")}</div>`;
- if(full){const l=[];if(r.wk)l.push(`<a href="https://en.wikipedia.org/wiki/${encodeURIComponent(r.wk.replace(/ /g,"_"))}" target="_blank" rel="noopener">Read about it on Wikipedia</a>`);l.push(`<a href="https://www.wikidata.org/wiki/${esc(r.id)}" target="_blank" rel="noopener">Wikidata</a>`);if(r.f)l.unshift(`<a href="${fullURL(r)}" target="_blank" rel="noopener">Full-size image ↗</a>`);h+=`<div class="links">${l.join("")}</div>`}
+ if(full){const l=[];if(r.wk)l.push(`<a href="https://en.wikipedia.org/wiki/${encodeURIComponent(r.wk.replace(/ /g,"_"))}" target="_blank" rel="noopener">Read about it on Wikipedia</a>`);if(/^Q\d+$/.test(r.id))l.push(`<a href="https://www.wikidata.org/wiki/${esc(r.id)}" target="_blank" rel="noopener">Wikidata</a>`);if(r.f)l.unshift(`<a href="${fullURL(r)}" target="_blank" rel="noopener">Full-size image ↗</a>`);h+=`<div class="links">${l.join("")}</div>`}
  return h}
 const tip=$("tip");
 function placeTip(x,y,av,an){const w=tip.offsetWidth,h=tip.offsetHeight,W=innerWidth,H=innerHeight,m=10,c=[];
@@ -458,7 +458,7 @@ addEventListener("keydown",e=>{if(!LC.id)return;const n=NOTES[LC.id];if(e.key===
  else if(n&&(e.key==="ArrowLeft"||e.key==="ArrowUp")){e.preventDefault();lcSel(LC.sel<=0?n.spots.length-1:LC.sel-1)}},true);
 
 // ---------- library ----------
-const PERIODS=["All","✦ With close-up details","Medieval and early Renaissance","Renaissance","Baroque and Golden Age","Rococo and Enlightenment","Romantic era","Impressionist era and after","In my gallery"];
+const PERIODS=["All","✦ With close-up details","Medieval and early Renaissance","Renaissance","Baroque and Golden Age","Rococo and Enlightenment","Romantic era","Impressionist era and after","Botanical prints","In my gallery"];
 $("chips").innerHTML=PERIODS.map(p=>`<button class="chip" aria-pressed="${p==="All"}" data-p="${p}">${p}</button>`).join("");
 $("chips").onclick=e=>{const b=e.target.closest(".chip");if(!b)return;period=b.dataset.p;for(const c of $("chips").children)c.setAttribute("aria-pressed",c===b);renderGrid()};
 $("q").oninput=e=>{query=e.target.value.trim().toLowerCase();renderGrid()};
@@ -674,7 +674,7 @@ const roomColour=R=>typeof R.c==="string"?R.c:(COLORS[R.c]||COLORS[0])[1];
 // the building's style, adjusted by this room's own size and frame choices
 function roomST(R,gal){const B=STY[gal.style]||STY.ng,S=Object.assign({},B);
  if(R.ht)S.H=Math.max(B.doorH+.9,Math.min(9,R.ht));if(R.fr&&R.fr!=="auto")S.frame=R.fr;S.mount=!!R.mt;S.even=R.lt==="even";S.WD=Math.max(Math.max(6,B.door+3),Math.min(18,R.wd||WD));return S}
-function dims(r,ST){const ar=r.ar||.75;let h=(r.h&&r.w)?Math.sqrt(r.h*r.w/ar)/100:(ar<1?1.2:1.2/ar),w=h*ar;
+function dims(r,ST){const ar=r.ar||.75;const SH=r.h||(r.sz&&r.sz[0]),SW=r.w||(r.sz&&r.sz[1]);let h=(SH&&SW)?Math.sqrt(SH*SW/ar)/100:(ar<1?1.2:1.2/ar),w=h*ar;
  const s=Math.max(1,.55/Math.max(w,h));w*=s;h*=s;const maxH=ST.dado?ST.H-1.95:ST.H-1.15;if(h>maxH){w*=maxH/h;h=maxH}if(w>6.2){h*=6.2/w;w=6.2}
  const thin=ST.frame==="black"||ST.frame==="white";
  const f=thin?Math.max(.028,Math.min(.05,Math.max(w,h)*.022)):ST.frame==="wood"?Math.min(.12,Math.max(.05,Math.max(w,h)*.05)):Math.min(.2,Math.max(.08,Math.max(w,h)*.075));
@@ -770,7 +770,7 @@ function autoIntro(R){const items=R.items.map(id=>BY[id]).filter(Boolean),n=item
  if(mv&&ms>=.6){const [t,x]=INTROS.movements[mv];return{title:t,text:x,kind:"movement"}}
  const [pd,ps]=top(r=>r.p);
  if(pd&&ps>=.6&&INTROS.periods[pd])return{title:pd,text:INTROS.periods[pd],kind:"period"};
- const PO=["Medieval and early Renaissance","Renaissance","Baroque and Golden Age","Rococo and Enlightenment","Romantic era","Impressionist era and after"],PN=["late Middle Ages","Renaissance","Baroque","eighteenth century","Romantic era","Impressionist era"];
+ const PO=["Medieval and early Renaissance","Renaissance","Baroque and Golden Age","Rococo and Enlightenment","Romantic era","Impressionist era and after","Botanical prints"],PN=["late Middle Ages","Renaissance","Baroque","eighteenth century","Romantic era","Impressionist era","botanical prints"];
  const ys=items.map(r=>+r.y).filter(Boolean).sort((a,b)=>a-b),arts=[...new Set(items.map(r=>r.a).filter(Boolean))],per=[...new Set(items.map(r=>r.p).filter(Boolean))].sort((a,b)=>PO.indexOf(a)-PO.indexOf(b)).map(p=>PN[PO.indexOf(p)]||p);
  const names=arts.length<=3?arts.join(arts.length===3?", ":" and ").replace(/, ([^,]*)$/,", and $1"):arts.slice(0,3).join(", ")+` and ${arts.length-3} other${arts.length-3>1?"s":""}`;
  let t=`This room brings together ${n} painting${n>1?"s":""}`+(ys.length?(ys[0]===ys[ys.length-1]?` from ${ys[0]}`:` made between ${ys[0]} and ${ys[ys.length-1]}`):"")+(arts.length?`, by ${names}`:"")+".";
@@ -1164,7 +1164,7 @@ fetch("library.json").then(r=>r.json()).then(async data=>{
  for(const R of G.rooms)R.items=R.items.filter(id=>BY[id]);
  $("starters").innerHTML=STARTERS.map((s,i)=>`<button data-s="${i}">${esc(s.title)}</button>`).join("");
  $("starters").onclick=e=>{const b=e.target.closest("[data-s]");if(!b)return;const s=STARTERS[+b.dataset.s];
-  G={title:s.title,style:s.style||G.style||"ng",hang:G.hang||"classic",forN:G.forN,fromN:G.fromN,rooms:s.rooms.map(R=>({name:R.name,c:R.c,items:R.items.filter(id=>BY[id])}))};act=0;
+  G={title:s.title,style:s.style||G.style||"ng",hang:s.hang||G.hang||"classic",forN:G.forN,fromN:G.fromN,rooms:s.rooms.map(R=>Object.assign({},R,{items:R.items.filter(id=>BY[id])}))};act=0;
   $("gTitle").value=G.title;changed();toast(`“${s.title}” is hung. Change anything you like.`)};
  renderGrid();renderPlan();
  const packs=(data.packs||[]).map(u=>fetch(u).then(r=>r.json()).then(p=>{for(const [id,b64] of Object.entries(p)){const bin=atob(b64),a=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)a[i]=bin.charCodeAt(i);TH[id]=URL.createObjectURL(new Blob([a],{type:"image/jpeg"}))}
