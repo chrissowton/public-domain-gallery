@@ -136,5 +136,5 @@ for q, it in items.items():
 
 out.sort(key=lambda r: -r["sitelinks"])
 os.makedirs("data", exist_ok=True)
-json.dump(out, open("data/candidates.json", "w"), ensure_ascii=False, indent=0)
+json.dump(out, open(OUT, "w"), ensure_ascii=False, indent=0)
 print("wrote", len(out), file=sys.stderr)
