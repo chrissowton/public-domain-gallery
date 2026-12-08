@@ -38,9 +38,9 @@ jobs:
           if echo "$changed" | grep -q "data/selected.json"; then echo "img=1" >> $GITHUB_OUTPUT; fi
       - name: Candidates from Wikidata
         if: steps.what.outputs.cand == '1'
-        run: python scripts/candidates.py
-        env:
-          MIN_SITELINKS: "8"
+        run: |
+          MIN_SITELINKS=8 python scripts/candidates.py
+          MIN_SITELINKS=8 DEATH_MIN=1926 DEATH_MAX=1956 MADE_BEFORE=1930 OUT=data/candidates_modern.json python scripts/candidates.py
       - name: Download images
         if: steps.what.outputs.img == '1'
         run: python scripts/images.py

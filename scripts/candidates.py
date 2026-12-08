@@ -8,6 +8,10 @@ import json, time, urllib.parse, urllib.request, os, sys
 
 UA = "public-domain-gallery/1.0 (https://github.com/chrissowton/public-domain-gallery)"
 MIN_SITELINKS = int(os.environ.get("MIN_SITELINKS", "12"))
+DEATH_MIN = int(os.environ.get("DEATH_MIN", "0"))
+DEATH_MAX = int(os.environ.get("DEATH_MAX", "1926"))      # exclusive
+MADE_BEFORE = int(os.environ.get("MADE_BEFORE", "9999"))  # inception year, exclusive
+OUT = os.environ.get("OUT", "data/candidates.json")
 
 
 def get(url, data=None, tries=5):
@@ -26,8 +30,10 @@ SPARQL = """
 SELECT ?item ?sl ?image ?creator WHERE {
   ?item wdt:P31 wd:Q3305213; wdt:P18 ?image; wdt:P170 ?creator; wikibase:sitelinks ?sl.
   FILTER(?sl >= %d)
-  ?creator wdt:P570 ?death. FILTER(YEAR(?death) < 1926)
-}""" % MIN_SITELINKS
+  ?creator wdt:P570 ?death. FILTER(YEAR(?death) >= %d && YEAR(?death) < %d)
+  OPTIONAL { ?item wdt:P571 ?made. }
+  FILTER(!BOUND(?made) || YEAR(?made) < %d)
+}""" % (MIN_SITELINKS, DEATH_MIN, DEATH_MAX, MADE_BEFORE)
 
 rows = get("https://query.wikidata.org/sparql?format=json&query=" + urllib.parse.quote(SPARQL))["results"]["bindings"]
 items = {}
