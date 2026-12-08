@@ -304,6 +304,8 @@ main{display:grid;grid-template-columns:minmax(0,1fr) 400px;min-height:0}
 #wZoomG button:hover{background:rgba(212,171,85,.15)}
 #wZoom{position:absolute;left:50%;top:16px;transform:translate(-50%,-8px);padding:6px 6px 6px 14px;display:flex;align-items:center;gap:10px;font-size:14px;opacity:0;pointer-events:none;transition:.2s}
 @media(max-width:700px){#wZoomG{display:none}}
+#walk.arranging #wArr{background:var(--gilt);color:#1a140a;border-color:var(--gilt)}
+#walk.arranging #cv.hot{cursor:grab}#walk.arranging #cv.drag{cursor:grabbing}
 #wZoom.show{opacity:1;transform:translate(-50%,0);pointer-events:auto}
 #wZoom button{min-height:36px;padding:0 12px;border-radius:8px;border:1px solid var(--line);background:none;color:inherit}
 #wCard .more{display:none;margin-top:10px;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--gilt);background:none}
@@ -330,7 +332,7 @@ main{display:grid;grid-template-columns:minmax(0,1fr) 400px;min-height:0}
  <div id="wFx"></div>
  <div id="wZoom" class="panel"><span>Zoom <b id="wZoomV">×1</b></span><button id="wZoomR">Reset</button></div>
  <div id="wRoom" class="panel"><small id="wRoomNo"></small><b id="wRoomName"></b></div>
- <div id="wTop"><div id="wZoomG" class="panel" role="group" aria-label="Zoom"><button id="wZOut" aria-label="Zoom out" title="Zoom out (−)">−</button><button id="wZIn" aria-label="Zoom in" title="Zoom in (+)">+</button></div><button id="wHang" class="btn panel" hidden></button><button id="wLab" class="btn panel" hidden></button><button id="wSpots" class="btn panel" aria-pressed="true">✦ Details on</button><button id="wExit" class="btn panel">✕ Back to editing</button></div>
+ <div id="wTop"><div id="wZoomG" class="panel" role="group" aria-label="Zoom"><button id="wZOut" aria-label="Zoom out" title="Zoom out (−)">−</button><button id="wZIn" aria-label="Zoom in" title="Zoom in (+)">+</button></div><button id="wArr" class="btn panel" hidden aria-pressed="false">✥ Arrange</button><button id="wHang" class="btn panel" hidden></button><button id="wLab" class="btn panel" hidden></button><button id="wSpots" class="btn panel" aria-pressed="true">✦ Details on</button><button id="wExit" class="btn panel">✕ Back to editing</button></div>
  <aside id="wCard" class="panel" aria-live="polite"><button class="x" id="wCardX" aria-label="Close details">×</button><div class="det" id="wDet"></div></aside>
  <div id="wBar" class="panel"><button id="wPrev" aria-label="Previous painting">‹</button><div id="wNow">Start the tour →</div><button id="wNext" aria-label="Next painting">›</button></div>
  <div id="wIntro"><div>
@@ -594,14 +596,17 @@ addEventListener("resize",()=>{if(ARR.k>=0)renderArr()});
 // ---------- walk-through ----------
 let W3=null;
 $("walkBtn").onclick=()=>openWalk(G,false);
-$("wExit").onclick=()=>{$("walk").classList.remove("show");renderPlan();if(W3)W3.stop();hideTip();try{if(location.hash.startsWith("#g-"))history.replaceState(null,"",location.pathname+location.search)}catch(e){}};
+$("wExit").onclick=()=>{setArrMode(false);$("walk").classList.remove("show");renderPlan();if(W3)W3.stop();hideTip();try{if(location.hash.startsWith("#g-"))history.replaceState(null,"",location.pathname+location.search)}catch(e){}};
 let WG=null,WR=null,WV=false;
-window.onRoomChange=k=>{const R=WR&&WR[k];if(!R)return;const sal=roomHang(R,WG)==="salon",lab=roomLabels(R,WG);$("wHang").hidden=$("wLab").hidden=false;$("wHang").textContent=sal?"▤ Classic hang":"▦ Salon wall";$("wHang").title=sal?"Rehang this room in one line":"Rehang this room as a packed picture wall";$("wLab").textContent=lab?"Labels off":"Labels on"};
+window.onRoomChange=k=>{const R=WR&&WR[k];if(!R)return;const sal=roomHang(R,WG)==="salon",lab=roomLabels(R,WG);$("wHang").hidden=$("wLab").hidden=$("wArr").hidden=false;$("wHang").textContent=sal?"▤ Classic hang":"▦ Salon wall";$("wHang").title=sal?"Rehang this room in one line":"Rehang this room as a packed picture wall";$("wLab").textContent=lab?"Labels off":"Labels on"};
 function rehang(fn){if(!W3||!WR)return;const k=W3.room(),R=WR[k];if(!R)return;fn(R);if(!WV)save();W3.build(WR,WG,true);onRoomChange(k)}
 $("wHang").onclick=()=>rehang(R=>{R.hang=roomHang(R,WG)==="salon"?"classic":"salon";delete R.pos;delete R.len;delete R.lab});
+function setArrMode(v){$("wArr").setAttribute("aria-pressed",v);$("wArr").textContent=v?"✓ Done arranging":"✥ Arrange";$("walk").classList.toggle("arranging",v);if(W3)W3.arrange(v);if(v)toast(matchMedia("(pointer:coarse)").matches?"Drag a painting to move it, even onto another wall. Drag the wall to look around.":"Drag a painting to move it along the wall, up or down, or onto another wall of this room.")}
+$("wArr").onclick=()=>setArrMode($("wArr").getAttribute("aria-pressed")!=="true");
+window.onArranged=k=>{if(!WV)save()};
 $("wLab").onclick=()=>rehang(R=>{R.lab=!roomLabels(R,WG)});
 function openWalk(gal,visitor){
- const rooms=gal.rooms.filter(R=>R.items.length);if(!rooms.length)return;WG=gal;WR=rooms;WV=visitor;$("wHang").hidden=$("wLab").hidden=true;
+ const rooms=gal.rooms.filter(R=>R.items.length);if(!rooms.length)return;WG=gal;WR=rooms;WV=visitor;$("wHang").hidden=$("wLab").hidden=$("wArr").hidden=true;setArrMode(false);
  $("walk").classList.add("show");$("wIntro").classList.remove("gone");$("wZIn").onclick=()=>W3&&W3.zoom(1.5);$("wZOut").onclick=()=>W3&&W3.zoom(1/1.5);$("wZoomR").onclick=()=>W3&&W3.zoom(-1);
  $("wTitle").textContent=gal.title||"A gallery";
  $("wDed").textContent=gal.forN&&gal.fromN?`For ${gal.forN}, from ${gal.fromN}`:gal.forN?`For ${gal.forN}`:gal.fromN?`From ${gal.fromN}`:"";
@@ -844,10 +849,11 @@ function engine(){
   const card=new THREE.Mesh(new THREE.BoxGeometry(LBL,lh,.008),cm);card.position.set(lx,sy,.004);card.userData.sign=idx;g.add(card);signs.push(card);
   const lb=textPlane([[r.t,54,"600","#1d1710"],[r.a||"Unknown artist",40,"400","#3b3125"],[[r.d,(r.md||[])[0]].filter(Boolean).join(" · "),33,"400","#6b5d4a"],[coarse?"Tap for details":"Hover for details",29,"600","#9a7432"]],LBL-.01,lh-.01,1860);
   lb.material.userData.own=1;lb.material.userData.ownMap=1;lb.position.set(lx,sy,.0085);lb.userData.sign=idx;g.add(lb);signs.push(lb);}
-  const n=new THREE.Vector3(0,0,1).applyAxisAngle(new THREE.Vector3(0,1,0),rotY),rt=new THREE.Vector3(1,0,0).applyAxisAngle(new THREE.Vector3(0,1,0),rotY);
-  const dist=Math.min(4.3,Math.max(1.3,Math.max(w,h*.95)*1.2+.5));
-  stops.push({idx,base:new THREE.Vector3(pos.x+n.x*dist,EYE,pos.z+n.z*dist),rt,shift:w*.22+.3,pos:new THREE.Vector3(pos.x+n.x*dist,EYE,pos.z+n.z*dist),yaw:Math.atan2(n.x,n.z),pitch:Math.atan2(cy-EYE,dist)});
+  it.k=roomK;stops[idx]=mkStop(idx,pos,rotY,w,h,cy);
  }
+ function mkStop(idx,pos,rotY,w,h,cy){const Y=new THREE.Vector3(0,1,0),n=new THREE.Vector3(0,0,1).applyAxisAngle(Y,rotY),rt=new THREE.Vector3(1,0,0).applyAxisAngle(Y,rotY);
+  const dist=Math.min(4.3,Math.max(1.3,Math.max(w,h*.95)*1.2+.5));
+  return{idx,base:new THREE.Vector3(pos.x+n.x*dist,EYE,pos.z+n.z*dist),rt,shift:w*.22+.3,pos:new THREE.Vector3(pos.x+n.x*dist,EYE,pos.z+n.z*dist),yaw:Math.atan2(n.x,n.z),pitch:Math.atan2(cy-EYE,dist)}}
  // screen rectangle of a hung painting (frame included), for placing panels beside it
  function screenRect(i){const it=placed[i];if(!it)return null;const v=new THREE.Vector3();let x0=1e9,y0=1e9,x1=-1e9,y1=-1e9,behind=0;
   for(const [sx,sy] of [[-1,-1],[1,-1],[1,1],[-1,1]]){v.set(sx*(it.w/2+it.f),sy*(it.h/2+it.f),0);it.g.localToWorld(v);v.project(cam);if(v.z>1)behind++;const X=(v.x+1)/2*innerWidth,Y=(1-v.y)/2*innerHeight;x0=Math.min(x0,X);x1=Math.max(x1,X);y0=Math.min(y0,Y);y1=Math.max(y1,Y)}
@@ -863,9 +869,9 @@ function engine(){
    if(isDoor&&doorGap){const l=WD/2-DOOR/2;for(const s of [-1,1])mould(prof,l,s*(DOOR/2+l/2),y,zw,ry,m)}else mould(prof,WD,0,y,zw,ry,m)}}
 
  let loaded=0,want=0;function prog(){loaded++;$("wProg").textContent=loaded<want?`Hanging the pictures… ${loaded} of ${want}`:`All ${want} paintings are on the walls.`}
- let roomHangNow="classic";
+ let roomHangNow="classic",roomK=0;
  // ---------- room architecture ----------
- function buildRoom(k,Rm,gal,col,lay){roomHangNow=lay.hang;
+ function buildRoom(k,Rm,gal,col,lay){roomHangNow=lay.hang;roomK=k;
   const H=ST.H,z0=bounds[k],z1=bounds[k+1],D=z0-z1,cz=(z0+z1)/2,last=k===roomsC.length-1,first=k===0;
   const wt=wallTex(ST.wall,col),wm=std({map:wt,roughness:ST.wall==="damask"?.78:.92,envMapIntensity:.55});wm.userData.own=1;
   wm.map=wt.clone();wm.map.needsUpdate=true;const tile=ST.wall==="damask"?.7:ST.wall==="fabric"?1.2:2;wm.map.repeat.set(1/tile,1/tile);
@@ -986,14 +992,31 @@ function engine(){
  function spotAt(h){if(!SPOTS||!h||h.object.userData.idx===undefined||!h.uv||h.distance>7)return -1;const it=placed[h.object.userData.idx],n=NOTES[it.r.id];if(!n)return -1;
   const u=h.uv.x,v=1-h.uv.y,m=Math.min(it.w,it.h);let best=-1,bd=1e9;n.spots.forEach((sp,i)=>{const d=Math.hypot((u-sp.x)*it.w,(v-sp.y)*it.h);if(d<Math.max(sp.r*m,.06)&&d<bd){bd=d;best=i}});return best}
  function pick(e){const r=cv.getBoundingClientRect();ndc.set((e.clientX-r.left)/r.width*2-1,-(e.clientY-r.top)/r.height*2+1);ray.setFromCamera(ndc,cam);return ray.intersectObjects([...signs,...arts,...walls,floor])[0]}
+
+ let arranging=false,adrag=null;
+ function dragTo(e){const it=placed[adrag.i],k=it.k,z0=bounds[k],z1=bounds[k+1],H=ST.H,r=cv.getBoundingClientRect();ndc.set((e.clientX-r.left)/r.width*2-1,-(e.clientY-r.top)/r.height*2+1);ray.setFromCamera(ndc,cam);
+  const o=ray.ray.origin,d=ray.ray.direction;let best=null;
+  const tryP=(wall,t)=>{if(!(t>0))return;const p=o.clone().addScaledVector(d,t);if(p.y<0||p.y>H)return;if(wall==="E"){if(Math.abs(p.x)>WD/2)return}else if(p.z>z0-.2||p.z<z1+.2)return;if(!best||t<best.t)best={wall,t,p}};
+  if(d.x<0)tryP("L",(-WD/2-o.x)/d.x);if(d.x>0)tryP("R",(WD/2-o.x)/d.x);if(d.z<0)tryP("E",(z1+.2-o.z)/d.z);
+  if(!best)return;const hw=it.w/2+it.f+.05,hh=it.h/2+it.f+.05,cl=(v,a,b)=>Math.max(a,Math.min(b,v)),snap=v=>Math.round(v/.05)*.05,p=best.p,y=snap(cl(p.y-adrag.dy,hh,H-hh));
+  if(best.wall==="E"){it.g.position.set(snap(cl(p.x,-WD/2+hw,WD/2-hw)),y,z1+.202);it.g.rotation.y=0}
+  else{const s=best.wall==="L"?-1:1;it.g.position.set(s*(WD/2-.002),y,snap(cl(p.z,z1+.2+hw,z0-.2-hw)));it.g.rotation.y=-s*Math.PI/2}
+  it.wall=best.wall;adrag.moved=true}
+ function dropDrag(){const i=adrag.i,it=placed[i],moved=adrag.moved;adrag=null;cv.classList.remove("drag");if(!moved||!it.wall)return;
+  const k=it.k,R=roomsC[k],P=plans[k];if(!R.pos){R.pos={};for(const x of P.items)R.pos[x.r.id]=[x.wall,+x.u.toFixed(3),+x.y.toFixed(3)];R.len=+P.D.toFixed(2)}
+  const g=it.g,u=it.wall==="E"?g.position.x+WD/2:bounds[k]-g.position.z;R.pos[it.r.id]=[it.wall,+u.toFixed(3),+g.position.y.toFixed(3)];
+  it.world.copy(g.position);stops[i]=mkStop(i,new THREE.Vector3(g.position.x,0,g.position.z),g.rotation.y,it.w,it.h,g.position.y);it.wall=null;if(window.onArranged)onArranged(k)}
  const pts=new Map();let pinch=null,lastTap={t:0,i:-1};
- cv.addEventListener("pointerdown",e=>{pts.set(e.pointerId,{x:e.clientX,y:e.clientY});cv.setPointerCapture(e.pointerId);hideTip();if(pts.size===2){const [a,b]=[...pts.values()];pinch={d:Math.hypot(a.x-b.x,a.y-b.y)};down=null;return}down={lx:e.clientX,ly:e.clientY,moved:0}});
+ cv.addEventListener("pointerdown",e=>{pts.set(e.pointerId,{x:e.clientX,y:e.clientY});cv.setPointerCapture(e.pointerId);hideTip();if(pts.size===2){const [a,b]=[...pts.values()];pinch={d:Math.hypot(a.x-b.x,a.y-b.y)};down=null;adrag=null;return}
+  if(arranging){const h=pick(e);if(h&&h.object.userData.idx!==undefined){const it=placed[h.object.userData.idx];adrag={i:h.object.userData.idx,dy:h.point.y-it.g.position.y,moved:false};cv.classList.add("drag");hideCard();down=null;return}}down={lx:e.clientX,ly:e.clientY,moved:0}});
  cv.addEventListener("pointermove",e=>{
   if(pts.has(e.pointerId))pts.set(e.pointerId,{x:e.clientX,y:e.clientY});
+  if(adrag){dragTo(e);return}
   if(pinch&&pts.size===2){const [a,b]=[...pts.values()],d=Math.hypot(a.x-b.x,a.y-b.y);zoomT=Math.max(1,Math.min(6,zoomT*d/pinch.d));zoomK=zoomT;pinch.d=d;return}
   if(down){const dx=e.clientX-down.lx,dy=e.clientY-down.ly;down.lx=e.clientX;down.ly=e.clientY;down.moved+=Math.abs(dx)+Math.abs(dy);
    if(down.moved>6){cv.classList.add("drag");path=null;const s=e.pointerType==="touch"?.006:.0035;yaw+=dx*s/zoomK;pitch=Math.max(-.7,Math.min(.6,pitch+dy*s/zoomK))}return}
   if(e.pointerType!=="mouse")return;const h=pick(e);
+  if(arranging){cv.classList.toggle("hot",!!(h&&h.object.userData.idx!==undefined));hideTip();return}
   const sg=h&&(h.object.userData.sign!==undefined||h.object.userData.intro!==undefined),pt=h&&h.object.userData.idx!==undefined,si=pt?spotAt(h):-1;
   cv.classList.toggle("hot",!!(sg||pt));
   if(si>=0){const it=placed[h.object.userData.idx];showSpotTip(it.r,NOTES[it.r.id].spots[si],e.clientX,e.clientY,screenRect(h.object.userData.idx))}
@@ -1001,8 +1024,8 @@ function engine(){
   else if(h.object.userData.intro!==undefined){hideTip()}
   else if(sg&&h.distance<9){const i=h.object.userData.sign,lb=labelRect(i);showTip(placed[i].r,lb?lb.right:e.clientX,lb?lb.top:e.clientY,screenRect(i),lb)}else hideTip()});
  cv.addEventListener("pointerleave",hideTip);
- const lift=e=>{pts.delete(e.pointerId);if(pts.size<2)pinch=null};cv.addEventListener("pointercancel",e=>{lift(e);down=null});
- cv.addEventListener("pointerup",e=>{lift(e);cv.classList.remove("drag");if(!down)return;const quick=down.moved<8;down=null;if(!quick)return;const h=pick(e);if(!h)return;
+ const lift=e=>{pts.delete(e.pointerId);if(pts.size<2)pinch=null};cv.addEventListener("pointercancel",e=>{lift(e);down=null;if(adrag)dropDrag()});
+ cv.addEventListener("pointerup",e=>{lift(e);if(adrag){dropDrag();return}cv.classList.remove("drag");if(!down)return;const quick=down.moved<8;down=null;if(!quick)return;const h=pick(e);if(!h)return;
   if(h.object.userData.intro!==undefined){showIntroCard(h.object.userData.intro);return}
   if(h.object.userData.sign!==undefined){showCard(h.object.userData.sign,true);return}
   if(h.object.userData.idx!==undefined){const pi=h.object.userData.idx,now=performance.now();if(lastTap.i===pi&&now-lastTap.t<420){lastTap={t:0,i:-1};path=null;hideCard();openLC(placed[pi].r.id,-1);return}lastTap={t:now,i:pi};const si=spotAt(h);if(si>=0){hideTip();showCard(h.object.userData.idx,true,si);return}if(cur===pi&&!path&&cam.position.distanceTo(stops[pi].pos)<.6){showCard(pi,true);return}go(pi);return}
@@ -1036,7 +1059,7 @@ function engine(){
   if((chk+=dt)>.4){chk=0;upgrade()}
   ringM.opacity=.75+.25*Math.sin(now/380);
   cam.rotation.set(pitch,yaw,0);R.render(scene,cam)}
- return{build,stop,room(){return roomOf(cam.position.z)},zoom(v){zoomT=v<0?1:Math.max(1,Math.min(6,zoomT*v))},entered(){inside=true;shownRoom=-1},refreshSpots(){upgrade()}}
+ return{build,stop,arrange(v){arranging=v;adrag=null;hideTip();hideCard();path=null},room(){return roomOf(cam.position.z)},zoom(v){zoomT=v<0?1:Math.max(1,Math.min(6,zoomT*v))},entered(){inside=true;shownRoom=-1},refreshSpots(){upgrade()}}
 }
 
 // ---------- start ----------
