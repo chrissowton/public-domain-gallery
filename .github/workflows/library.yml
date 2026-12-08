@@ -9,6 +9,7 @@ on:
       - "data/candidates.request"
       - "data/selected.json"
       - "data/wiki.request"
+      - "data/botanical.request"
   workflow_dispatch:
 
 permissions:
@@ -38,6 +39,7 @@ jobs:
           if echo "$changed" | grep -q "data/candidates.request"; then echo "cand=1" >> $GITHUB_OUTPUT; fi
           if echo "$changed" | grep -q "data/selected.json"; then echo "img=1" >> $GITHUB_OUTPUT; fi
           if echo "$changed" | grep -q "data/wiki.request"; then echo "wiki=1" >> $GITHUB_OUTPUT; fi
+          if echo "$changed" | grep -q "data/botanical.request"; then echo "bot=1" >> $GITHUB_OUTPUT; fi
       - name: Candidates from Wikidata
         if: steps.what.outputs.cand == '1'
         run: |
@@ -49,6 +51,9 @@ jobs:
       - name: Wikipedia articles for fact-checking
         if: steps.what.outputs.wiki == '1'
         run: python scripts/wiki.py
+      - name: Botanical print candidates from Commons
+        if: steps.what.outputs.bot == '1'
+        run: python scripts/botanical.py
       - name: Commit results
         run: |
           git config user.name "library-bot"
