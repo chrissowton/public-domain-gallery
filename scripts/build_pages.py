@@ -12,5 +12,6 @@ for r in lib["paintings"]:
     if os.path.exists(src): shutil.copyfile(src, f"_site/img/{r['id']}.jpg")
     else: missing.append(r["id"])
 json.dump(lib, open("_site/library.json", "w"), ensure_ascii=False, separators=(",", ":"))
+if os.path.isdir("library/sculpt"): shutil.copytree("library/sculpt", "_site/sculpt")
 open("_site/.nojekyll", "w").close()
 print("paintings", len(lib["paintings"]), "missing images", missing)

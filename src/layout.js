@@ -29,6 +29,12 @@ const hangY=(dm,ST)=>ST.dado?Math.min(ST.H-.55-OH(dm)/2,Math.max(1.85,OH(dm)/2+1
 const centreY=(dm,ST)=>ST.dado?Math.max(1.9,OH(dm)/2+1.2):Math.max(1.45,OH(dm)/2+.3);
 // Lay out one room. Positions: wall "L"|"R"|"E"; u = metres along the wall from the entrance end (for E: from the left corner); y = centre height.
 function layoutRoom(R,gal,last){
+ const sc=R.items.filter(id=>BY[id]&&BY[id].k==="s");
+ if(!sc.length)return Object.assign(layoutRoom0(R,gal,last),{floor:[]});
+ const need=sc.length*2.8+2.4,R2=Object.assign({},R,{items:R.items.filter(id=>!sc.includes(id)),len:Math.max(R.len||(R.items.length>sc.length?D0:8),need)});
+ const L=layoutRoom0(R2,gal,last),n=sc.length;
+ L.floor=sc.map((id,i)=>({r:BY[id],u:L.D*(i+1)/(n+1),x:0}));return L}
+function layoutRoom0(R,gal,last){
  const ST=roomST(R,gal),W=ST.WD,DOOR=ST.door,hang=roomHang(R,gal),lab=roomLabels(R,gal),items=R.items.map(id=>BY[id]).filter(Boolean);
  const intro=introOn(R)?{wall:"R",u:.45+INTRO_W/2,y:ST.dado?1.8:1.6,w:INTRO_W,h:INTRO_H}:null;
  const sL=ENDM,sR=intro?.45+INTRO_W+.45:ENDM,LW=lab?LGAP+LBL:0;
