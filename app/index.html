@@ -37,11 +37,11 @@ header .sp{flex:1}
 .btn.main{background:var(--gilt);color:#1a140a;border-color:var(--gilt);font-weight:600}
 .btn.main:hover{background:#e2bd6c}
 .btn:disabled{opacity:.45;cursor:default}
-main{display:grid;grid-template-columns:minmax(0,1fr) 400px;min-height:0}
+main{display:grid;grid-template-columns:minmax(0,2fr) minmax(360px,1fr);min-height:0}
 #lib{display:flex;flex-direction:column;min-height:0;border-right:1px solid var(--line)}
 #tools{padding:14px max(2vw,14px) 10px;display:grid;gap:10px}
 #q{width:100%;min-height:46px;border-radius:10px;border:1px solid var(--line);background:var(--bg2);padding:0 14px;font-size:16px}
-#chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;scrollbar-width:thin}
+#chips{display:flex;gap:8px;flex-wrap:wrap;padding-bottom:4px}
 .chip{flex:none;min-height:36px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:none;font-size:14px;color:var(--mute)}
 .chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 #count{font-size:13px;color:var(--mute)}
@@ -150,6 +150,45 @@ main{display:grid;grid-template-columns:minmax(0,1fr) 400px;min-height:0}
 #arrIntroAuto{font-size:14px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px}#arrIntroAuto p{margin:6px 0}#arrIntroAuto small{color:var(--mute)}
 #arrIntroOwn{min-height:130px;border-radius:10px;border:1px solid var(--line);background:var(--bg);padding:10px;font:inherit;font-size:15px;color:var(--ink);resize:vertical}
 .stys button[aria-pressed=true]{border-color:var(--gilt);box-shadow:0 0 0 1px var(--gilt);background:#2a2418}
+
+#chips .chip{position:relative;overflow:hidden;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);color:#fff;background:#2a251c center/cover no-repeat;font-weight:600;text-shadow:0 1px 3px #000c;isolation:isolate}
+#chips .chip::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0009,#0006);z-index:-1;transition:background .2s}
+#chips .chip:hover::before{background:linear-gradient(90deg,#0007,#0003)}
+#chips .chip[aria-pressed=true]{border-color:var(--gilt);box-shadow:0 0 0 2px var(--gilt)}
+#chips .chip[aria-pressed=true]::before{background:linear-gradient(90deg,#0005,#0002)}
+#gset{border:1px solid var(--line);border-radius:12px;background:var(--bg)}
+#gset>summary{list-style:none;cursor:pointer;padding:12px 14px;display:flex;justify-content:space-between;gap:10px;align-items:center;min-height:44px}
+#gset>summary::-webkit-details-marker{display:none}
+#gset>summary b{font-size:15px}#gset>summary span{font-size:13px;color:var(--mute);text-align:right}
+#gset>summary::after{content:"▾";color:var(--mute);transition:transform .2s}#gset[open]>summary::after{transform:rotate(180deg)}
+#gsetIn{padding:0 14px 14px;display:grid;gap:14px}
+.tiles{display:flex;flex-wrap:wrap;gap:6px}
+.tiles button{min-height:38px;padding:0 12px;border-radius:8px;border:1px solid var(--line);background:var(--bg2);font-size:14px;position:relative}
+.tiles button[aria-pressed=true]{border-color:var(--gilt);box-shadow:0 0 0 1px var(--gilt);background:#2a2418}
+.tiles button[data-tip]:hover::after,.tiles button[data-tip]:focus-visible::after{content:attr(data-tip);position:absolute;left:50%;transform:translateX(-50%);bottom:calc(100% + 6px);width:230px;padding:8px 10px;border-radius:8px;background:#000e;color:#eee;font-size:12.5px;line-height:1.4;z-index:20;pointer-events:none;text-align:left;font-weight:400}
+.tdesc{font-size:12.5px;color:var(--mute);line-height:1.4;margin:6px 0 0}
+#bpBox{display:grid;gap:8px}
+#bpHead{display:flex;align-items:center;justify-content:space-between;gap:10px}
+#bpHead h2{font-size:16px;margin:0}
+.stepper{display:flex;align-items:center;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.stepper button{width:40px;height:38px;border:0;background:var(--bg2);font-size:18px}.stepper button:disabled{opacity:.35}
+.stepper b{min-width:64px;text-align:center;font-size:14px;font-weight:600}
+#bp{width:100%;display:block;border-radius:10px;background:#16304f;cursor:pointer;touch-action:manipulation}
+#bp .rm{cursor:pointer}
+#rp{border:1px solid var(--gilt);border-radius:12px;padding:12px;display:grid;gap:10px;background:var(--bg)}
+#rp .top{display:flex;gap:8px;align-items:center}
+#rp .top input{flex:1;min-height:40px;border-radius:8px;border:1px solid var(--line);background:var(--bg2);padding:0 10px;font-weight:600;font-size:15px}
+#rp .ic{width:40px;height:40px;border-radius:8px;border:1px solid var(--line);background:none;flex:none}
+#rp select{width:100%;min-height:40px;border-radius:8px;border:1px solid var(--line);background:var(--bg2);padding:0 8px;font-size:14px;color:var(--ink)}
+#rp .lbl{font-size:12.5px;color:var(--mute);margin-bottom:4px;display:block}
+.thumbs{display:grid;grid-template-columns:repeat(auto-fill,minmax(72px,1fr));gap:6px}
+.thumbs .t{position:relative;aspect-ratio:1;border-radius:6px;overflow:hidden;background:#000}
+.thumbs .t img{width:100%;height:100%;object-fit:cover;display:block}
+.thumbs .t .c{position:absolute;inset:auto 0 0 0;display:flex;justify-content:space-between;background:#000b;opacity:0;transition:opacity .15s}
+.thumbs .t:hover .c,.thumbs .t:focus-within .c{opacity:1}
+@media(hover:none){.thumbs .t .c{opacity:1}}
+.thumbs .t .c button{flex:1;height:26px;border:0;background:none;color:#fff;font-size:14px;padding:0}
+.thumbs .empty{grid-column:1/-1;font-size:13.5px;color:var(--mute);padding:14px;border:1px dashed var(--line);border-radius:8px;text-align:center}
 .credit{font-size:12px;color:var(--mute);line-height:1.5;border-top:1px solid var(--line);padding-top:12px}
 #wSpots{min-height:44px;padding:0 14px;font-size:14px}
 #wSpots[aria-pressed=false]{opacity:.7}
@@ -232,16 +271,23 @@ main{display:grid;grid-template-columns:minmax(0,1fr) 400px;min-height:0}
   <section id="plan" aria-label="Your gallery">
    <div id="planIn">
     <div class="field"><label for="gTitle">Gallery name</label><input id="gTitle" maxlength="70" placeholder="My gallery"></div>
-    <div class="two">
-     <div class="field"><label for="gFor">For</label><input id="gFor" maxlength="40" placeholder="Optional"></div>
-     <div class="field"><label for="gFrom">From</label><input id="gFrom" maxlength="40" placeholder="Optional"></div>
+    <details id="gset"><summary><b>Gallery settings</b><span id="gsum"></span></summary>
+     <div id="gsetIn">
+      <div class="two">
+       <div class="field"><label for="gFor">For</label><input id="gFor" maxlength="40" placeholder="Optional"></div>
+       <div class="field"><label for="gFrom">From</label><input id="gFrom" maxlength="40" placeholder="Optional"></div>
+      </div>
+      <div class="field"><label>Start from a ready-made gallery</label><div class="starters" id="starters"></div></div>
+      <div class="field"><label>Gallery building</label><div class="tiles" id="stys"></div><p class="tdesc" id="styD"></p></div>
+      <div class="field"><label>How the pictures are hung</label><div class="tiles" id="hangs"></div><p class="tdesc" id="hangD"></p></div>
+     </div>
+    </details>
+    <div id="bpBox">
+     <div id="bpHead"><h2>Your rooms</h2><div class="stepper" role="group" aria-label="Number of rooms"><button id="rMinus" aria-label="Remove the last room">−</button><b id="rN"></b><button id="rPlus" aria-label="Add a room">+</button></div></div>
+     <svg id="bp" role="img" aria-label="Floor plan of your gallery"></svg>
+     <p class="hintline">Tap a room on the plan to work on it. Paintings you click in the library go into the selected room.</p>
     </div>
-    <div class="field"><label>Start from a ready-made gallery</label><div class="starters" id="starters"></div></div>
-    <div class="field"><label>Gallery building</label><div class="stys" id="stys"></div></div>
-    <div class="field"><label>How the pictures are hung</label><div class="stys" id="hangs"></div><span class="fnote">Each room can be changed separately below, or while you walk through.</span></div>
-    <div id="rooms"></div>
-    <button id="addRoom">+ Add a room</button>
-    <p class="hintline">Paintings you click in the library go into the highlighted room. Up to 24 paintings per room and 8 rooms; each room grows to fit. Paintings are hung at their real sizes. Use “Arrange walls” on a room to drag paintings exactly where you want them.</p>
+    <div id="rp"></div>
     <p class="credit">Facts: Wikidata. Images: Wikimedia Commons (public domain). Notes and close-up details: written by Claude and checked against museum and scholarly sources, listed with each painting. Room introductions: written by Claude.</p>
    </div>
   </section>
@@ -308,6 +354,7 @@ main{display:grid;grid-template-columns:minmax(0,1fr) 400px;min-height:0}
 #wCard.left{right:auto;left:14px;transform:translate(calc(-100% - 40px),-50%)}#wCard.left.show{transform:translate(0,-50%)}
 #wFx{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse 75% 70% at 50% 48%,rgba(0,0,0,0) 55%,rgba(8,5,2,.38) 100%)}
 #wFx::after{content:"";position:absolute;inset:0;opacity:.07;mix-blend-mode:overlay;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='160' height='160' filter='url(%23n)'/></svg>")}
+#wHt{position:absolute;left:14px;bottom:20px;z-index:6;display:flex;flex-direction:row-reverse;align-items:center;padding:2px;gap:2px}@media(max-width:700px){#wHt{bottom:86px}}#wHt button{width:44px;height:44px;border:0;background:transparent;color:inherit;font-size:16px;border-radius:8px}#wHt button:hover{background:rgba(212,171,85,.15)}#wHt span{font-size:12px;opacity:.85;padding:0 2px;min-width:44px;text-align:center}#walk.arranging #wHt{display:none}
 #wZoomG{display:flex;gap:0;overflow:hidden;padding:0}
 #wZoomG button{min-height:44px;min-width:44px;border:0;background:transparent;font-size:20px;color:inherit}
 #wZoomG button:hover{background:rgba(212,171,85,.15)}
@@ -344,9 +391,10 @@ main{display:grid;grid-template-columns:minmax(0,1fr) 400px;min-height:0}
  <canvas id="cv"></canvas>
  <div id="wFx"></div>
  <div id="wHangM" class="panel" role="menu"></div>
+ <div id="wHt" class="panel" role="group" aria-label="Eye height"><button id="wHtUp" aria-label="Raise your view" title="Raise your view (↑)">▲</button><span id="wHtV">1.6 m</span><button id="wHtDn" aria-label="Lower your view" title="Lower your view (↓)">▼</button></div>
  <div id="wZoom" class="panel"><span>Zoom <b id="wZoomV">×1</b></span><button id="wZoomR">Reset</button></div>
  <div id="wRoom" class="panel"><small id="wRoomNo"></small><b id="wRoomName"></b></div>
- <div id="wTop"><button id="wOpts" class="btn panel" aria-expanded="false">☰ Options</button><div id="wZoomG" class="panel" role="group" aria-label="Zoom"><button id="wZOut" aria-label="Zoom out" title="Zoom out (−)">−</button><button id="wZIn" aria-label="Zoom in" title="Zoom in (+)">+</button></div><button id="wEye" class="btn panel opt">👁 Standing</button><button id="wArr" class="btn panel opt" hidden aria-pressed="false">✥ Arrange</button><button id="wHang" class="btn panel opt" hidden aria-haspopup="true"></button><button id="wLab" class="btn panel opt" hidden></button><button id="wSpots" class="btn panel opt" aria-pressed="true">✦ Details on</button><button id="wExit" class="btn panel">✕ Back to editing</button></div>
+ <div id="wTop"><button id="wOpts" class="btn panel" aria-expanded="false">☰ Options</button><div id="wZoomG" class="panel" role="group" aria-label="Zoom"><button id="wZOut" aria-label="Zoom out" title="Zoom out (−)">−</button><button id="wZIn" aria-label="Zoom in" title="Zoom in (+)">+</button></div><button id="wEye" class="btn panel opt" hidden>👁 Standing</button><button id="wArr" class="btn panel opt" hidden aria-pressed="false">✥ Arrange</button><button id="wHang" class="btn panel opt" hidden aria-haspopup="true"></button><button id="wLab" class="btn panel opt" hidden></button><button id="wSpots" class="btn panel opt" aria-pressed="true">✦ Details on</button><button id="wExit" class="btn panel">✕ Back to editing</button></div>
  <aside id="wCard" class="panel" aria-live="polite"><button class="x" id="wCardX" aria-label="Close details">×</button><div class="det" id="wDet"></div></aside>
  <div id="wBar" class="panel"><button id="wPrev" aria-label="Previous painting">‹</button><div id="wNow">Start the tour →</div><button id="wNext" aria-label="Next painting">›</button></div>
  <div id="wIntro"><div>
@@ -460,7 +508,9 @@ addEventListener("keydown",e=>{if(!LC.id)return;const n=NOTES[LC.id];if(e.key===
 
 // ---------- library ----------
 const PERIODS=["All","✦ With close-up details","Medieval and early Renaissance","Renaissance","Baroque and Golden Age","Rococo and Enlightenment","Romantic era","Impressionist era and after","Modern art to 1930","Botanical prints","In my gallery"];
-$("chips").innerHTML=PERIODS.map(p=>`<button class="chip" aria-pressed="${p==="All"}" data-p="${p}">${p}</button>`).join("");
+const CHIP_IMG={"All":"Q45585","✦ With close-up details":"Q321303","Medieval and early Renaissance":"Q2016193","Renaissance":"Q12418","Baroque and Golden Age":"Q219831","Rococo and Enlightenment":"Q531329","Romantic era":"Q311243","Impressionist era and after":"Q328523","Modern art to 1930":"Q2990634","Botanical prints":"B21"};
+function renderChips(){$("chips").innerHTML=PERIODS.map(p=>{const id=CHIP_IMG[p],u=id&&TH[id];return `<button class="chip" aria-pressed="${p===period}" data-p="${p}"${u?` style="background-image:url('${u}')"`:""}>${p}</button>`}).join("")}
+renderChips();
 $("chips").onclick=e=>{const b=e.target.closest(".chip");if(!b)return;period=b.dataset.p;for(const c of $("chips").children)c.setAttribute("aria-pressed",c===b);renderGrid()};
 $("q").oninput=e=>{query=e.target.value.trim().toLowerCase();renderGrid()};
 function matches(r){
@@ -489,33 +539,77 @@ function changed(){save();renderGrid();renderPlan()}
 
 // ---------- hanging plan ----------
 ["gTitle","gFor","gFrom"].forEach((k,i)=>{const f=["title","forN","fromN"][i];$(k).value=G[f]||"";$(k).oninput=e=>{G[f]=e.target.value;save()}});
-function renderStyles(){$("hangs").innerHTML=HANG_LIST.map(([k,t,d])=>`<button data-hg="${k}" aria-pressed="${(G.hang||"classic")===k}"><b>${t}</b><span>${d}</span></button>`).join("");$("stys").innerHTML=STYLES.map(([k,t,d])=>`<button data-sty="${k}" aria-pressed="${(G.style||"ng")===k}"><b>${t}</b><span>${d}</span></button>`).join("")}
+function renderStyles(){
+ const hg=G.hang||"classic",st=G.style||"ng";
+ $("hangs").innerHTML=HANG_LIST.map(([k,t,d])=>`<button data-hg="${k}" data-tip="${esc(d)}" aria-pressed="${hg===k}">${t}</button>`).join("");
+ $("stys").innerHTML=STYLES.map(([k,t,d])=>`<button data-sty="${k}" data-tip="${esc(d)}" aria-pressed="${st===k}">${t}</button>`).join("");
+ const S=STYLES.find(x=>x[0]===st)||STYLES[0],H=HANG_LIST.find(x=>x[0]===hg)||HANG_LIST[0];
+ $("styD").textContent=S[2];$("hangD").textContent=H[2]+" Each room can also be hung its own way.";
+ $("gsum").textContent=S[1]+" · "+H[1]}
 $("hangs").onclick=e=>{const b=e.target.closest("[data-hg]");if(!b)return;G.hang=b.dataset.hg;for(const R of G.rooms){if(!R.hang){delete R.pos;delete R.lab}}save();renderPlan()};
 $("stys").onclick=e=>{const b=e.target.closest("[data-sty]");if(!b)return;G.style=b.dataset.sty;save();renderStyles()};
+const PRESETS=()=>{const out=[];(STARTERS||[]).forEach((s,i)=>s.rooms.forEach((R,j)=>out.push({k:i+":"+j,label:R.name+" ("+s.title+")",R})));return out};
+function renderBP(){
+ const svg=$("bp"),Wpx=Math.max(240,svg.clientWidth||340),n=G.rooms.length;
+ const lays=G.rooms.map((R,k)=>{try{return layoutRoom(R,G,k===n-1)}catch(e){return{D:12,W:9.6,items:[]}}});
+ const maxW=Math.max(...lays.map(l=>l.W),9.6),pad=26,avail=Wpx-pad*2;
+ // split rooms into rows so they stay a readable size
+ let rows=[[0]];for(let k=1;k<n;k++)rows[rows.length-1].push(k);
+ const rowD=r=>r.reduce((a,k)=>a+lays[k].D,0);
+ for(let tries=0;tries<8;tries++){const longest=Math.max(...rows.map(rowD));if(avail/longest>=5.5||rows.every(r=>r.length===1))break;
+  const per=Math.ceil(n/(rows.length+1));rows=[];for(let k=0;k<n;k+=per)rows.push([...Array(Math.min(per,n-k)).keys()].map(i=>i+k))}
+ const sc=Math.min(9,avail/Math.max(...rows.map(rowD))),rowH=maxW*sc+44,Hpx=Math.round(rows.length*rowH+16);
+ svg.setAttribute("viewBox",`0 0 ${Wpx} ${Hpx}`);svg.style.height=Hpx+"px";
+ let h=`<defs><pattern id="bpg" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M12 0H0V12" fill="none" stroke="#ffffff12"/></pattern></defs><rect width="100%" height="100%" fill="url(#bpg)"/>`;
+ rows.forEach((row,ri)=>{const cy=10+ri*rowH+maxW*sc/2+6;let x=pad;
+  h+=ri===0?`<path d="M${pad-20} ${cy} h12 m-5 -5 l5 5 l-5 5" stroke="#cfe3ff" stroke-width="1.6" fill="none"/><text x="${pad-22}" y="${cy-10}" fill="#cfe3ff" font-size="10">IN</text>`:`<path d="M${pad-18} ${cy-rowH+maxW*sc/2+16} v${rowH-maxW*sc/2-16} h10 m-5 -5 l5 5 l-5 5" stroke="#cfe3ff88" stroke-width="1.4" fill="none" stroke-dasharray="3 3"/>`;
+  row.forEach(k=>{const l=lays[k],R=G.rooms[k],w=l.D*sc,hh=l.W*sc,y0=cy-hh/2,on=k===act,door=Math.min(hh*.36,2.6*sc),last=k===n-1,rowEnd=k===row[row.length-1];
+  h+=`<g class="rm" data-k="${k}"><rect x="${x}" y="${y0}" width="${w}" height="${hh}" fill="${on?"#e3b75a33":"#ffffff08"}" stroke="${on?"#e3b75a":"#cfe3ff"}" stroke-width="${on?2.2:1.4}"/>`;
+  h+=`<line x1="${x}" y1="${cy-door/2}" x2="${x}" y2="${cy+door/2}" stroke="#16304f" stroke-width="3"/>`;
+  if(!last)h+=`<line x1="${x+w}" y1="${cy-door/2}" x2="${x+w}" y2="${cy+door/2}" stroke="#16304f" stroke-width="3"/>`;
+  for(const it of l.items||[]){if(!it.dm)continue;const pw=Math.max(2,OW(it.dm)*sc),col=on?"#ffd88a":"#ffffffcc";
+   if(it.wall==="L")h+=`<rect x="${x+it.u*sc}" y="${y0+1.5}" width="${pw}" height="3" fill="${col}"/>`;
+   else if(it.wall==="R")h+=`<rect x="${x+it.u*sc}" y="${y0+hh-4.5}" width="${pw}" height="3" fill="${col}"/>`;
+   else if(it.wall==="E")h+=`<rect x="${x+w-4.5}" y="${y0+it.u*sc}" width="3" height="${pw}" fill="${col}"/>`}
+  const nm=R.name||"Room "+(k+1),fit=Math.floor(w/6.6);
+  if(fit>=4)h+=`<text x="${x+w/2}" y="${cy+4}" text-anchor="middle" fill="${on?"#fff":"#cfe3ffcc"}" font-size="11">${esc(nm.length>fit?nm.slice(0,fit-1)+"…":nm)}</text>`;
+  h+=`<text x="${x+w/2}" y="${y0+hh+14}" text-anchor="middle" fill="${on?"#ffd88a":"#cfe3ff"}" font-size="11" font-weight="${on?700:500}">${k+1}${w>58?` · ${R.items.length} pic${R.items.length===1?"":"s"}`:""}</text></g>`;
+  x+=w})});
+ svg.innerHTML=h}
+$("bp").addEventListener("click",e=>{const g=e.target.closest(".rm");if(!g)return;act=+g.dataset.k;renderPlan()});
+function renderRoom(){
+ const k=act,R=G.rooms[k];if(!R){$("rp").innerHTML="";return}
+ const pre=PRESETS();
+ $("rp").innerHTML=`<div class="top"><input value="${esc(R.name)}" data-name maxlength="40" aria-label="Room name" placeholder="Room ${k+1}">${G.rooms.length>1?`<button class="ic" data-del aria-label="Remove this room" title="Remove this room">🗑</button>`:""}</div>
+  <div><span class="lbl">Fill this room with a ready-made set</span><select data-preset><option value="">Choose a set…</option>${pre.map(p=>`<option value="${p.k}">${esc(p.label)}</option>`).join("")}</select></div>
+  <div><span class="lbl">How this room is hung</span><select data-hang><option value="">Same as the gallery (${HANG_NAME[G.hang||"classic"].toLowerCase()})</option>${HANG_LIST.map(([v,t])=>`<option value="${v}"${R.hang===v?" selected":""}>${t}</option>`).join("")}</select></div>
+  <div><span class="lbl">Wall colour</span><div class="sw" role="group" aria-label="Wall colour">${COLORS.map(([nm,c],i)=>`<button style="background:${c}" aria-pressed="${R.c===i}" data-col="${i}" aria-label="${nm}" title="${nm}"></button>`).join("")}</div></div>
+  <div class="rset"><button class="sm" data-arr${R.items.length?"":" disabled"}>✥ Arrange walls${R.pos?" (by hand)":""}</button></div>
+  <div><span class="lbl">${R.items.length} of ${MAXP} pictures</span><div class="thumbs">${R.items.length?R.items.map((id,j)=>{const r=BY[id];if(!r)return"";return `<div class="t" title="${esc(r.t+" — "+(r.a||""))}"><img src="${th(id)}" alt="${esc(r.t)}"><div class="c"><button data-mv="${j}:-1" aria-label="Move earlier">‹</button><button data-rm="${j}" aria-label="Remove">×</button><button data-mv="${j}:1" aria-label="Move later">›</button></div></div>`}).join(""):`<div class="empty">Click pictures in the library to hang them here, or choose a ready-made set above.</div>`}</div></div>`}
 function renderPlan(){
  const n=total();renderStyles();$("tCount").textContent=n?`(${n})`:"";
  $("walkBtn").disabled=$("shareBtn").disabled=n===0;
- $("rooms").innerHTML=G.rooms.map((R,k)=>`<div class="room${k===act?" act":""}" data-k="${k}">
-  <div class="top"><input value="${esc(R.name)}" data-name="${k}" maxlength="40" aria-label="Room ${k+1} name" placeholder="Room ${k+1}">
-  ${G.rooms.length>1?`<button class="ic" data-del="${k}" aria-label="Remove room ${k+1}" title="Remove room">🗑</button>`:""}</div>
-  <div class="sw" role="group" aria-label="Wall colour">${COLORS.map(([nm,c],i)=>`<button style="background:${c}" aria-pressed="${R.c===i}" data-col="${k}:${i}" aria-label="${nm}" title="${nm}"></button>`).join("")}</div>
-  <div class="rset"><select data-hang="${k}" aria-label="How room ${k+1} is hung"><option value="">Hang: default (${HANG_NAME[G.hang||"classic"].toLowerCase()})</option>${HANG_LIST.map(([v,t])=>`<option value="${v}"${R.hang===v?" selected":""}>Hang: ${t.toLowerCase()}</option>`).join("")}</select><button class="sm" data-arr="${k}"${R.items.length?"":" disabled"}>✥ Arrange walls${R.pos?" (by hand)":""}</button></div>
-  <div class="items">${R.items.length?R.items.map((id,j)=>{const r=BY[id];if(!r)return"";return `<div class="it"><img src="${th(id)}" alt=""><span>${esc(r.t)}<br><i>${esc(r.a||"Unknown artist")}</i></span><div class="ctl"><button data-mv="${k}:${j}:-1" aria-label="Move earlier">↑</button><button data-mv="${k}:${j}:1" aria-label="Move later">↓</button><button data-rm="${k}:${j}" aria-label="Remove">×</button></div></div>`}).join(""):`<div class="empty">${k===act?"Click paintings in the library to hang them here.":"Empty room. Tap here, then choose paintings."}</div>`}</div>
-  <div class="hintline">${R.items.length} of ${MAXP}${k===act?" · paintings you pick go here":""}</div></div>`).join("");
- $("addRoom").disabled=G.rooms.length>=MAXR}
-$("rooms").addEventListener("click",e=>{
- const room=e.target.closest(".room");if(!room)return;const k=+room.dataset.k;let t;
- if(t=e.target.closest("[data-del]")){const R=G.rooms[k];if(R.items.length&&!confirmInline(t))return;G.rooms.splice(k,1);act=Math.min(act,G.rooms.length-1);changed();return}
- if(t=e.target.closest("[data-arr]")){act=k;openArr(k);return}
- if(t=e.target.closest("[data-col]")){G.rooms[k].c=+t.dataset.col.split(":")[1];act=k;changed();return}
- if(t=e.target.closest("[data-mv]")){const [,j,d]=t.dataset.mv.split(":").map(Number),a=G.rooms[k].items,n=j+d;if(n>=0&&n<a.length){[a[j],a[n]]=[a[n],a[j]];changed()}return}
- if(t=e.target.closest("[data-rm]")){G.rooms[k].items.splice(+t.dataset.rm.split(":")[1],1);changed();return}
- if(act!==k){act=k;renderPlan()}});
+ if(act>=G.rooms.length)act=G.rooms.length-1;
+ $("rN").textContent=G.rooms.length+(G.rooms.length>1?" rooms":" room");
+ $("rMinus").disabled=G.rooms.length<=1;$("rPlus").disabled=G.rooms.length>=MAXR;
+ renderBP();renderRoom()}
+new ResizeObserver(()=>renderBP()).observe($("bp"));
+function addRoom(){if(G.rooms.length>=MAXR)return;G.rooms.push({name:"Room "+["one","two","three","four","five","six","seven","eight"][G.rooms.length],c:G.rooms.length%COLORS.length,items:[]});act=G.rooms.length-1;changed()}
+$("rPlus").onclick=addRoom;
+$("rMinus").onclick=e=>{if(G.rooms.length<=1)return;const L=G.rooms[G.rooms.length-1];if(L.items.length&&!e.currentTarget.dataset.sure){const b=e.currentTarget;b.dataset.sure=1;toast(`The last room has ${L.items.length} picture${L.items.length>1?"s":""}. Press − again to remove it.`);setTimeout(()=>delete b.dataset.sure,3000);return}delete e.currentTarget.dataset.sure;G.rooms.pop();changed()};
+$("rp").addEventListener("click",e=>{
+ const k=act,R=G.rooms[k];if(!R)return;let t;
+ if(t=e.target.closest("[data-del]")){if(R.items.length&&!confirmInline(t))return;G.rooms.splice(k,1);act=Math.max(0,Math.min(act,G.rooms.length-1));changed();return}
+ if(t=e.target.closest("[data-arr]")){openArr(k);return}
+ if(t=e.target.closest("[data-col]")){R.c=+t.dataset.col;changed();return}
+ if(t=e.target.closest("[data-mv]")){const [j,d]=t.dataset.mv.split(":").map(Number),a=R.items,n=j+d;if(n>=0&&n<a.length){[a[j],a[n]]=[a[n],a[j]];delete R.pos;changed()}return}
+ if(t=e.target.closest("[data-rm]")){R.items.splice(+t.dataset.rm,1);changed();return}});
 function confirmInline(b){if(b.dataset.sure){return true}b.dataset.sure=1;b.textContent="Sure?";b.style.width="auto";b.style.padding="0 8px";setTimeout(()=>{if(b.isConnected){delete b.dataset.sure;b.textContent="🗑";b.style.width="";b.style.padding=""}},2500);return false}
-$("rooms").addEventListener("change",e=>{const t=e.target.closest("[data-hang]");if(!t)return;const R=G.rooms[+t.dataset.hang];if(t.value)R.hang=t.value;else delete R.hang;delete R.pos;delete R.len;delete R.lab;changed()});
-$("rooms").addEventListener("input",e=>{const t=e.target.closest("[data-name]");if(t){G.rooms[+t.dataset.name].name=t.value;save()}});
-$("rooms").addEventListener("focusin",e=>{const room=e.target.closest(".room");if(room&&+room.dataset.k!==act){act=+room.dataset.k;const el=e.target,pos=el.selectionStart;renderPlan();const n=$("rooms").querySelector(`[data-name="${act}"]`);if(el.dataset.name&&n){n.focus();try{n.setSelectionRange(pos,pos)}catch(_){}}}});
-$("addRoom").onclick=()=>{if(G.rooms.length>=MAXR)return;G.rooms.push({name:"Room "+["one","two","three","four","five","six","seven","eight"][G.rooms.length],c:G.rooms.length%COLORS.length,items:[]});act=G.rooms.length-1;changed()};
+$("rp").addEventListener("change",e=>{const R=G.rooms[act];if(!R)return;const t=e.target;
+ if(t.matches("[data-hang]")){if(t.value)R.hang=t.value;else delete R.hang;delete R.pos;delete R.len;delete R.lab;changed();return}
+ if(t.matches("[data-preset]")&&t.value){const p=PRESETS().find(x=>x.k===t.value);if(!p)return;const S=p.R,keep=new Set(G.rooms.flatMap((r,i)=>i===act?[]:r.items));
+  const items=S.items.filter(id=>BY[id]&&!keep.has(id)).slice(0,MAXP);G.rooms[act]=Object.assign({},S,{items});changed();toast(`“${S.name}” hung in room ${act+1}`)}});
+$("rp").addEventListener("input",e=>{if(e.target.matches("[data-name]")){G.rooms[act].name=e.target.value;save();renderBP()}});
 $("tLib").onclick=()=>{document.body.classList.remove("showPlan");$("tLib").setAttribute("aria-pressed",true);$("tPlan").setAttribute("aria-pressed",false)};
 $("tPlan").onclick=()=>{document.body.classList.add("showPlan");$("tLib").setAttribute("aria-pressed",false);$("tPlan").setAttribute("aria-pressed",true)};
 
@@ -636,9 +730,9 @@ function rehang(fn){if(!W3||!WR)return;const k=W3.room(),R=WR[k];if(!R)return;fn
 $("wHang").onclick=e=>{e.stopPropagation();$("wHangM").classList.toggle("show")};
 $("wHangM").onclick=e=>{const b=e.target.closest("[data-wh]");if(!b)return;$("wHangM").classList.remove("show");rehang(R=>{R.hang=b.dataset.wh;delete R.pos;delete R.lab})};
 document.addEventListener("pointerdown",e=>{if(!e.target.closest("#wHangM")&&!e.target.closest("#wHang"))$("wHangM").classList.remove("show")});
-const EYES=[["stand","👁 Standing"],["raise","👁 On a stepladder"],["float","👁 Floating"]];let EYE_M=(()=>{try{return localStorage.getItem("gm-eye")||"stand"}catch(e){return"stand"}})();
-function setEye(m){EYE_M=m;try{localStorage.setItem("gm-eye",m)}catch(e){}const i=EYES.findIndex(x=>x[0]===m);$("wEye").textContent=EYES[i][1];$("wEye").title=m==="float"?"You rise to each painting so you see it straight on":m==="raise"?"Your eye is higher, as if on a stepladder":"Normal standing eye height";if(W3)W3.eye(m)}
-$("wEye").onclick=()=>{const i=EYES.findIndex(x=>x[0]===EYE_M);setEye(EYES[(i+1)%EYES.length][0]);toast($("wEye").title)};
+let EYE_M=1.6;function setEye(){if(W3)W3.eye()}
+window.onEyeChange=v=>{const e=$("wHtV");if(e)e.textContent=v.toFixed(1)+" m"};
+$("wHtUp").onclick=()=>{if(W3)W3.eyeBy(.3)};$("wHtDn").onclick=()=>{if(W3)W3.eyeBy(-.3)};
 function setArrMode(v){$("wArr").setAttribute("aria-pressed",v);$("wArr").textContent=v?"✓ Done arranging":"✥ Arrange";$("walk").classList.toggle("arranging",v);if(W3)W3.arrange(v);if(v)toast(matchMedia("(pointer:coarse)").matches?"Drag a painting to move it, even onto another wall. Drag the wall to look around.":"Drag a painting to move it along the wall, up or down, or onto another wall of this room.")}
 $("wOpts").onclick=()=>{const t=$("wTop"),o=!t.classList.contains("open");t.classList.toggle("open",o);$("wOpts").setAttribute("aria-expanded",o);$("wOpts").textContent=o?"✕ Close options":"☰ Options"};
 $("wArr").onclick=()=>setArrMode($("wArr").getAttribute("aria-pressed")!=="true");
@@ -652,7 +746,7 @@ function openWalk(gal,visitor){
  const n=rooms.reduce((a,R)=>a+R.items.length,0);
  $("wSub").textContent=`${n} painting${n>1?"s":""} in ${rooms.length} room${rooms.length>1?"s":""}, hung at their real sizes.`;
  $("wExit").textContent=visitor?"Make your own gallery":"✕ Back to editing";
- if(matchMedia("(pointer:coarse)").matches)$("wHint").textContent="Drag to look around · tap the floor to walk · tap a painting to step up to it, double-tap to study it close up · pinch to zoom · tap a wall sign for details · ‹ › for the tour";
+ if(matchMedia("(pointer:coarse)").matches)$("wHint").textContent="Drag to look around · tap the floor to walk · tap a painting to step up to it, double-tap to study it close up · pinch to zoom · ▲▼ or the ↑ ↓ keys raise or lower your view · ‹ › for the tour";
  if(!W3)W3=engine();setSpots(SPOTS);W3.build(rooms,gal);setEye(EYE_M);setTimeout(()=>$("wEnter").focus(),50)}
 $("wEnter").onclick=()=>{$("wIntro").classList.add("gone");W3&&W3.entered()};
 
@@ -1072,7 +1166,7 @@ function engine(){
  function travel(dest,stop){zoomT=1;const pts=[],a=roomOf(cam.position.z),b=roomOf(dest.z);
   if(a!==b){const s=b>a?1:-1;for(let k=a;k!==b;k+=s){const zb=bounds[s>0?k+1:k];pts.push(new THREE.Vector3(0,EYE,zb+1.3*s),new THREE.Vector3(0,EYE,zb-1.3*s))}}
   pts.push(dest.clone());path={pts,stop};hideCard()}
- function go(i){if(!stops.length)return;cur=(i+stops.length)%stops.length;const s=stops[cur],wide=innerWidth>760&&innerWidth/innerHeight>1.15;s.pos.copy(s.base);if(wide)s.pos.addScaledVector(s.rt,s.shift);let k=0;while(!ok(s.pos.x,s.pos.z)&&k++<10)s.pos.addScaledVector(s.rt,-s.shift/10);travel(s.pos,s);setNow()}
+ function go(i,direct){if(!stops.length)return;cur=(i+stops.length)%stops.length;const s=stops[cur],wide=!direct&&innerWidth>760&&innerWidth/innerHeight>1.15;s.pos.copy(s.base);if(wide)s.pos.addScaledVector(s.rt,s.shift);{const it=placed[cur],H=it&&RS[it.k]?RS[it.k].H:ST.H;eyeT=Math.max(EYE,Math.min(H-.4,s.cy));if(window.onEyeChange)onEyeChange(eyeT)}let k=0;while(!ok(s.pos.x,s.pos.z)&&k++<10)s.pos.addScaledVector(s.rt,-s.shift/10);travel(s.pos,s);setNow()}
  const angD=(a,b)=>{let d=b-a;while(d>Math.PI)d-=2*Math.PI;while(d<-Math.PI)d+=2*Math.PI;return d};
  function setNow(){const el=$("wNow");if(cur<0){el.textContent="Start the tour →";return}el.innerHTML=`${cur+1} / ${stops.length} · <b></b>`;el.querySelector("b").textContent=placed[cur].r.t}
  function showCard(i,open,si=-1){const r=placed[i].r,n=NOTES[r.id];const sr=screenRect(i),c0=$("wCard");c0.classList.toggle("left",!!sr&&innerWidth>700&&(sr.left+sr.right)/2>innerWidth*.55);$("wDet").innerHTML=(si>=0&&n?`<div class="spotbox"><b>✦ ${esc(n.spots[si].t)}</b>${esc(n.spots[si].d)}</div>`:"")+detailsHTML(r,true)+`<button class="more" id="wMore">Show details</button>`;const lg=$("wDet").querySelector("[data-lcgo]");if(lg&&si>=0)lg.dataset.spot=si;const c=$("wCard");c.classList.toggle("min",!open&&innerWidth<=700);c.classList.add("show");cardFor=i;$("wMore").onclick=()=>c.classList.remove("min")}
@@ -1084,8 +1178,10 @@ function engine(){
   const u=h.uv.x,v=1-h.uv.y,m=Math.min(it.w,it.h);let best=-1,bd=1e9;n.spots.forEach((sp,i)=>{const d=Math.hypot((u-sp.x)*it.w,(v-sp.y)*it.h);if(d<Math.max(sp.r*m,.06)&&d<bd){bd=d;best=i}});return best}
  function pick(e){const r=cv.getBoundingClientRect();ndc.set((e.clientX-r.left)/r.width*2-1,-(e.clientY-r.top)/r.height*2+1);ray.setFromCamera(ndc,cam);return ray.intersectObjects([...signs,...arts,...walls,...floors])[0]}
 
- let arranging=false,adrag=null,eyeMode="stand";
- function eyeFor(s){if(eyeMode==="raise")return 2.35;if(eyeMode==="float"&&s){const it=placed[s.idx],H=it&&RS[it.k]?RS[it.k].H:ST.H;return Math.max(1.25,Math.min(H-.5,s.cy))}return EYE}
+ let arranging=false,adrag=null,eyeT=EYE;
+ function roomH(){const k=roomOf(cam.position.z);return RS[k]?RS[k].H:ST.H}
+ function setEyeT(v){eyeT=Math.max(.9,Math.min(roomH()-.35,v));if(window.onEyeChange)onEyeChange(eyeT)}
+ function eyeFor(s){return eyeT}
  function dragTo(e){const it=placed[adrag.i],k=it.k,z0=bounds[k],z1=bounds[k+1],H=RS[k].H,WD=RW[k],r=cv.getBoundingClientRect();ndc.set((e.clientX-r.left)/r.width*2-1,-(e.clientY-r.top)/r.height*2+1);ray.setFromCamera(ndc,cam);
   const o=ray.ray.origin,d=ray.ray.direction;let best=null;
   const tryP=(wall,t)=>{if(!(t>0))return;const p=o.clone().addScaledVector(d,t);if(p.y<0||p.y>H)return;if(wall==="E"){if(Math.abs(p.x)>WD/2)return}else if(p.z>z0-.2||p.z<z1+.2)return;if(!best||t<best.t)best={wall,t,p}};
@@ -1106,7 +1202,7 @@ function engine(){
   if(adrag){dragTo(e);return}
   if(pinch&&pts.size===2){const [a,b]=[...pts.values()],d=Math.hypot(a.x-b.x,a.y-b.y);zoomT=Math.max(1,Math.min(6,zoomT*d/pinch.d));zoomK=zoomT;pinch.d=d;return}
   if(down){const dx=e.clientX-down.lx,dy=e.clientY-down.ly;down.lx=e.clientX;down.ly=e.clientY;down.moved+=Math.abs(dx)+Math.abs(dy);
-   if(down.moved>6){cv.classList.add("drag");path=null;const s=e.pointerType==="touch"?.006:.0035;yaw+=dx*s/zoomK;pitch=Math.max(-.7,Math.min(.6,pitch+dy*s/zoomK))}return}
+   if(down.moved>6){cv.classList.add("drag");path=null;const s=e.pointerType==="touch"?.006:.0035;yaw+=dx*s/zoomK;pitch=0}return}
   if(e.pointerType!=="mouse")return;const h=pick(e);
   if(arranging){cv.classList.toggle("hot",!!(h&&h.object.userData.idx!==undefined));hideTip();return}
   const sg=h&&(h.object.userData.sign!==undefined||h.object.userData.intro!==undefined),pt=h&&h.object.userData.idx!==undefined,si=pt?spotAt(h):-1;
@@ -1119,8 +1215,8 @@ function engine(){
  const lift=e=>{pts.delete(e.pointerId);if(pts.size<2)pinch=null};cv.addEventListener("pointercancel",e=>{lift(e);down=null;if(adrag)dropDrag()});
  cv.addEventListener("pointerup",e=>{lift(e);if(adrag){dropDrag();return}cv.classList.remove("drag");if(!down)return;const quick=down.moved<8;down=null;if(!quick)return;const h=pick(e);if(!h)return;
   if(h.object.userData.intro!==undefined){showIntroCard(h.object.userData.intro);return}
-  if(h.object.userData.sign!==undefined){showCard(h.object.userData.sign,true);return}
-  if(h.object.userData.idx!==undefined){const pi=h.object.userData.idx,now=performance.now();if(lastTap.i===pi&&now-lastTap.t<420){lastTap={t:0,i:-1};path=null;hideCard();openLC(placed[pi].r.id,-1);return}lastTap={t:now,i:pi};const si=spotAt(h);if(si>=0){hideTip();showCard(h.object.userData.idx,true,si);return}if(cur===pi&&!path&&cam.position.distanceTo(stops[pi].pos)<.6){showCard(pi,true);return}go(pi);return}
+  if(h.object.userData.sign!==undefined){const si=h.object.userData.sign;if(cam.position.distanceTo(stops[si].pos)<.8&&!path){showCard(si,true);return}go(si,true);return}
+  if(h.object.userData.idx!==undefined){const pi=h.object.userData.idx,now=performance.now();if(lastTap.i===pi&&now-lastTap.t<420){lastTap={t:0,i:-1};path=null;hideCard();openLC(placed[pi].r.id,-1);return}lastTap={t:now,i:pi};const si=spotAt(h);if(si>=0){hideTip();showCard(h.object.userData.idx,true,si);return}if(cur===pi&&!path&&cam.position.distanceTo(stops[pi].pos)<.6){showCard(pi,true);return}go(pi,true);return}
   if(floors.includes(h.object)){const ww=RW[roomOf(h.point.z)]||WD;let x=Math.max(-ww/2+.6,Math.min(ww/2-.6,h.point.x)),z=Math.max(bounds[bounds.length-1]+.6,Math.min(-.6,h.point.z));
    for(let k=1;k<bounds.length-1;k++)if(Math.abs(z-bounds[k])<.85&&Math.abs(x)>DOOR/2-.35)z=bounds[k]+(z>bounds[k]?.95:-.95);
    travel(new THREE.Vector3(x,EYE,z),null)}});
@@ -1138,11 +1234,11 @@ function engine(){
  function upgrade(){const p=cam.position;for(const it of ringGroups)it.rings.visible=SPOTS&&p.distanceTo(it.world)<6.5;
   for(const it of placed){if(it.big)continue;if(p.distanceTo(it.world)<15){it.big=true;imgURL(it.r.id).then(u=>loader.load(u,t=>{const old=it.mat.map;it.setT(t);if(old&&old!==t)old.dispose()}))}}}
  function tick(now){const dt=Math.min(.05,(now-last)/1000);last=now;
-  const f=(keys.w||keys.arrowup?1:0)-(keys.s||keys.arrowdown?1:0),st=(keys.d?1:0)-(keys.a?1:0),tr=(keys.arrowright?1:0)-(keys.arrowleft?1:0);
+  const ev=(keys.arrowup?1:0)-(keys.arrowdown?1:0);if(ev)setEyeT(eyeT+ev*1.1*dt);const f=(keys.w?1:0)-(keys.s?1:0),st=(keys.d?1:0)-(keys.a?1:0),tr=(keys.arrowright?1:0)-(keys.arrowleft?1:0);
   if(Math.abs(zoomT-zoomK)>.001){zoomK+=(zoomT-zoomK)*Math.min(1,dt*8);if(Math.abs(zoomT-zoomK)<.002)zoomK=zoomT;cam.fov=baseFov/zoomK;cam.updateProjectionMatrix();$("wZoom").classList.toggle("show",zoomK>1.05);$("wZoomV").textContent="×"+zoomK.toFixed(1)}
   if(f||st||tr){path=null;zoomT=1;yaw-=tr*1.8*dt;move(st*3*dt,f*3.2*dt)}
   if(path){const tgt=path.pts[0],p=cam.position,v=new THREE.Vector3(tgt.x-p.x,0,tgt.z-p.z),d=v.length(),fin=path.pts.length===1,sp=Math.min(6,1+d*2.2)*dt;
-   let wy=yaw,wp=0;if(fin&&path.stop){wy=path.stop.yaw;wp=Math.atan2(path.stop.cy-eyeFor(path.stop),path.stop.dist)}else if(d>.3)wy=Math.atan2(-v.x,-v.z);
+   let wy=yaw,wp=0;if(fin&&path.stop){wy=path.stop.yaw}else if(d>.3)wy=Math.atan2(-v.x,-v.z);
    yaw+=angD(yaw,wy)*Math.min(1,dt*(fin?3.2:5));pitch+=(wp-pitch)*Math.min(1,dt*3);
    if(d<=sp){p.x=tgt.x;p.z=tgt.z;if(!fin)path.pts.shift();else if(Math.abs(angD(yaw,wy))<.02){if(path.stop)showCard(path.stop.idx);path=null}}else{p.x+=v.x/d*sp;p.z+=v.z/d*sp}}
   if(cardFor>=0&&stops[cardFor]&&cam.position.distanceTo(stops[cardFor].pos)>3.2)hideCard();
@@ -1150,10 +1246,9 @@ function engine(){
   if(inside){const k=roomOf(cam.position.z);if(k!==shownRoom){shownRoom=k;$("wRoomNo").textContent=`Room ${k+1} of ${roomsC.length}`;$("wRoomName").textContent=roomsC[k].name||`Room ${k+1}`;$("wRoom").style.visibility="visible";if(window.onRoomChange)onRoomChange(k)}}
   if((chk+=dt)>.4){chk=0;upgrade()}
   ringM.opacity=.75+.25*Math.sin(now/380);
-  {let ty=eyeFor(null);if(eyeMode==="float"&&cur>=0&&stops[cur]){const s=stops[cur],dx=cam.position.x-s.pos.x,dz=cam.position.z-s.pos.z;if(dx*dx+dz*dz<9)ty=eyeFor(s)}
-   cam.position.y+=(ty-cam.position.y)*Math.min(1,dt*2.2)}
+  {const ty=Math.min(eyeT,roomH()-.35);cam.position.y+=(ty-cam.position.y)*Math.min(1,dt*3)}
   cam.rotation.set(pitch,yaw,0);R.render(scene,cam)}
- return{build,stop,eye(m){eyeMode=m;if(cur>=0&&stops[cur]&&!path){const s=stops[cur];path={pts:[s.pos.clone()],stop:s}}},arrange(v){arranging=v;adrag=null;hideTip();hideCard();path=null},room(){return roomOf(cam.position.z)},zoom(v){zoomT=v<0?1:Math.max(1,Math.min(6,zoomT*v))},entered(){inside=true;shownRoom=-1},refreshSpots(){upgrade()}}
+ return{build,stop,eye(v){setEyeT(v===undefined?EYE:v)},eyeBy(d){setEyeT(eyeT+d)},eyeH(){return eyeT},arrange(v){arranging=v;adrag=null;hideTip();hideCard();path=null},room(){return roomOf(cam.position.z)},zoom(v){zoomT=v<0?1:Math.max(1,Math.min(6,zoomT*v))},entered(){inside=true;shownRoom=-1},refreshSpots(){upgrade()}}
 }
 
 // ---------- start ----------
@@ -1170,7 +1265,7 @@ fetch("library.json").then(r=>r.json()).then(async data=>{
  renderGrid();renderPlan();
  const packs=(data.packs||[]).map(u=>fetch(u).then(r=>r.json()).then(p=>{for(const [id,b64] of Object.entries(p)){const bin=atob(b64),a=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)a[i]=bin.charCodeAt(i);TH[id]=URL.createObjectURL(new Blob([a],{type:"image/jpeg"}))}
   for(const im of document.querySelectorAll("#grid .tile")){const id=im.dataset.id,img=im.querySelector("img");if(TH[id]&&!img.src.startsWith("blob:"))img.src=TH[id]}
-  renderPlan()}).catch(()=>{}));
+  renderPlan();renderChips()}).catch(()=>{}));
  const h=location.hash.slice(1);
  if(h.startsWith("g-"))await Promise.race([Promise.all(packs),new Promise(r=>setTimeout(r,6000))]);
  if(h.startsWith("g-")){try{await document.fonts.ready;const gal=await unpack(h);if(gal.rooms.length)openWalk(gal,true)}catch(e){toast("That gallery link could not be opened")}}
