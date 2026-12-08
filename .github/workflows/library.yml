@@ -1,0 +1,52 @@
+name: Build painting library
+
+# Runs when the request files change:
+#  - data/candidates.request -> refresh data/candidates.json from Wikidata
+#  - data/selected.json      -> download images for the selected paintings
+on:
+  push:
+    paths:
+      - "data/candidates.request"
+      - "data/selected.json"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: library
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pillow
+      - name: Which step?
+        id: what
+        run: |
+          changed=$(git diff --name-only HEAD~1 HEAD || true)
+          echo "$changed"
+          if echo "$changed" | grep -q "data/candidates.request"; then echo "cand=1" >> $GITHUB_OUTPUT; fi
+          if echo "$changed" | grep -q "data/selected.json"; then echo "img=1" >> $GITHUB_OUTPUT; fi
+      - name: Candidates from Wikidata
+        if: steps.what.outputs.cand == '1'
+        run: python scripts/candidates.py
+      - name: Download images
+        if: steps.what.outputs.img == '1'
+        run: python scripts/images.py
+      - name: Commit results
+        run: |
+          git config user.name "library-bot"
+          git config user.email "library-bot@users.noreply.github.com"
+          git add -A data library || true
+          git diff --cached --quiet || git commit -m "Update painting library [skip ci]"
+          git pull --rebase origin main || true
+          git push origin HEAD:main
