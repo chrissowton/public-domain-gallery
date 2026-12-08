@@ -10,6 +10,8 @@ on:
       - "data/selected.json"
       - "data/wiki.request"
       - "data/botanical.request"
+      - "data/sculpt.request"
+      - "data/sculpt.select"
   workflow_dispatch:
 
 permissions:
@@ -40,6 +42,8 @@ jobs:
           if echo "$changed" | grep -q "data/selected.json"; then echo "img=1" >> $GITHUB_OUTPUT; fi
           if echo "$changed" | grep -q "data/wiki.request"; then echo "wiki=1" >> $GITHUB_OUTPUT; fi
           if echo "$changed" | grep -q "data/botanical.request"; then echo "bot=1" >> $GITHUB_OUTPUT; fi
+          if echo "$changed" | grep -q "data/sculpt.request"; then echo "sfind=1" >> $GITHUB_OUTPUT; fi
+          if echo "$changed" | grep -q "data/sculpt.select"; then echo "sget=1" >> $GITHUB_OUTPUT; fi
       - name: Candidates from Wikidata
         if: steps.what.outputs.cand == '1'
         run: |
@@ -59,6 +63,12 @@ jobs:
       - name: Botanical print candidates from Commons
         if: steps.what.outputs.bot == '1'
         run: python scripts/botanical.py
+      - name: Sculpture candidates from Commons
+        if: steps.what.outputs.sfind == '1'
+        run: python scripts/sculpt_find.py
+      - name: Download and simplify chosen sculptures
+        if: steps.what.outputs.sget == '1'
+        run: pip install trimesh numpy fast-simplification && python scripts/sculpt_get.py
       - name: Commit results
         run: |
           git config user.name "library-bot"
