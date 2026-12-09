@@ -13,7 +13,8 @@ for f in sys.argv[1:]:
         ps=len(v['about'].split('\n'))
         if not(85<=w<=128 and ps==2 and 4<=len(ds)<=7 and min(ds)>=24 and max(ds)<=48): print('flag',k,w,ps,ds)
         e={'about':v['about'],'spots':v['spots']}
-        if wk: e['src']=[['Wikipedia: '+wk,'https://en.wikipedia.org/wiki/'+urllib.parse.quote(wk.replace(' ','_'),safe="_(),'.-")]]
+        if v.get('src'): e['src']=v['src']
+        elif wk: e['src']=[['Wikipedia: '+wk,'https://en.wikipedia.org/wiki/'+urllib.parse.quote(wk.replace(' ','_'),safe="_(),'.-")]]
         n[k]=e
 open(R+'app/notes.json','w').write(json.dumps(n,ensure_ascii=False,separators=(',',':')))
 print(len(n))
