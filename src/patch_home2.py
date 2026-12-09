@@ -186,3 +186,5 @@ rep('$("bp").addEventListener("click",e=>{const g=e.target.closest(".rm");if(!g)
 
 rep("map(([id,[w,u,y]])=>`${enc36(id)}:${w}:${Math.round(u*100)}:${Math.round(y*100)}`)","map(([id,[w,u,y,k]])=>`${enc36(id)}:${w}:${Math.round(u*100)}:${Math.round(y*100)}${k?\":\"+Math.round(k*100):\"\"}`)")
 rep('const [id,w,u,y]=e.split(":");if(BY[q(id)]&&"LREF".includes(w))R.pos[q(id)]=[w,+u/100,+y/100]','const [id,w,u,y,kk]=e.split(":");if(BY[q(id)]&&"LREF".includes(w)){R.pos[q(id)]=[w,+u/100,+y/100];if(kk)R.pos[q(id)].push(+kk/100)}')
+# no details pop-up when hovering a library picture: the title and artist are already on the card
+rep('''$("grid").addEventListener("pointerover",e=>{if(e.pointerType!=="mouse")return;const t=e.target.closest(".tile");clearTimeout(tipT);if(!t){hideTip();return}tipT=setTimeout(()=>{const b=t.getBoundingClientRect();showTip(BY[t.dataset.id],b.right-10,b.top)},380)});''','')

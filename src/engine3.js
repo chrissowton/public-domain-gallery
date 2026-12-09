@@ -354,7 +354,7 @@ function engine(){
    for(const x of sent){const k=x.trim().split(/\s+/).length;if(w>=40&&w+k>80)break;out+=(out?" ":"")+x.trim();w+=k;if(w>=75)break}return out}
   const bits=[];const who=r.a&&r.a!=="Unknown artist"?r.a:"an unknown artist";bits.push(`${r.k==="s"?"A sculpture":"A work"} by ${who}${r.d?`, made in ${r.d}`:""}.`);
   if(r.ab||r.ad)bits.push(`${r.a} lived from ${r.ab||"?"} to ${r.ad||"?"}.`);if((r.mv||[]).length)bits.push(`It belongs to ${r.mv.slice(0,2).join(" and ")}.`);else if(r.p)bits.push(`It comes from the ${r.p.replace(/^the /i,"")}.`);
-  if((r.g||[]).length)bits.push(`Its genre is ${r.g.slice(0,2).join(" and ")}.`);const c=(r.c||[]).filter(x=>!/\(\d{4}/.test(x));if(c.length)bits.push(`It is in the collection of the ${c[c.length-1].replace(/^the /i,"")}.`);
+
   return bits.join(" ")}
  function showSum(i){const it=placed[i];if(!it)return;const r=it.r,life=(r.ab||r.ad)?` (${esc(r.ab||"?")}–${esc(r.ad||"?")})`:"";const sr=screenRect(i),c=$("wCard");c.classList.toggle("left",!!sr&&innerWidth>700&&(sr.left+sr.right)/2>innerWidth*.55);
   $("wDet").innerHTML=`<h3>${esc(r.t)}${r.d?` <span class="dt">(${esc(r.d)})</span>`:""}</h3><div class="who">${esc(r.a||"Unknown artist")}${life}</div><div class="about sum"><p>${esc(summaryOf(r))}</p></div><div class="sumb">${it.sculpt?"":`<button class="lcgo" id="wSumMag">🔍 Magnify</button>`}<button class="lcgo" id="wSumFull">Full details</button></div>`;
