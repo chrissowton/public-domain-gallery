@@ -129,3 +129,4 @@ rep('const q=x=>"Q"+parseInt(x,36),HD=','const q=x=>x[0]==="B"?"B"+parseInt(x.sl
 rep('async function unpack(h){','const enc36=id=>(id[0]==="B"?"B":"")+(+id.slice(1)).toString(36);\nasync function unpack(h){')
 exec(open('patch_sculpt.py').read())
 exec(open('patch_feedback.py').read())
+exec(open('patch_home2.py').read())

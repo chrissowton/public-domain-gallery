@@ -246,8 +246,8 @@ function engine(){
   else{const L=new THREE.PointLight(0xfff1dc,1.2,18,2);L.position.set(0,H-.4,cz);scene.add(L)}
   // paintings, in walking order
   let idx=placed.length;
-  for(const x of lay.items){const pos=x.wall==="L"?new THREE.Vector3(-WD/2+.002,0,z0-x.u):x.wall==="R"?new THREE.Vector3(WD/2-.002,0,z0-x.u):new THREE.Vector3(x.u-WD/2,0,z1+.202);
-   hang(x.r,idx++,pos,x.wall==="L"?Math.PI/2:x.wall==="R"?-Math.PI/2:0,x.dm,x.y,lay.lab)}
+  for(const x of lay.items){const pos=x.wall==="L"?new THREE.Vector3(-WD/2+.002,0,z0-x.u):x.wall==="R"?new THREE.Vector3(WD/2-.002,0,z0-x.u):x.wall==="F"?new THREE.Vector3(WD/2-x.u,0,z0-.202):new THREE.Vector3(x.u-WD/2,0,z1+.202);
+   hang(x.r,idx++,pos,x.wall==="L"?Math.PI/2:x.wall==="R"?-Math.PI/2:x.wall==="F"?Math.PI:0,x.dm,x.y,lay.lab)}
   for(const f of lay.floor||[])sculpt(f.r,idx++,new THREE.Vector3(f.x,0,z0-f.u));
   // the room introduction panel, on the right as you come in
   const intro=lay.intro&&roomIntro(Rm);
@@ -261,15 +261,15 @@ function engine(){
   const c=Rm.items.filter(id=>BY[id]).length;
   const lightW=white||lum(col)>.5,ink=lightW?"#1d1710":"#f2eee6",sub=lightW?"#3b3125":"#e2d9c8",acc=lightW?"#7a5a1c":"#d4ab55";
   const ns=Rm.items.filter(id=>BY[id]&&BY[id].k==="s").length,np=c-ns,cnt=[np?`${np} painting${np>1?"s":""}`:"",ns?`${ns} sculpture${ns>1?"s":""}`:""].filter(Boolean).join(" · ");
-  const wt2=textPlane([[`Room ${k+1}`,62,"600",acc],[Rm.name||`Room ${k+1}`,118,"600",ink]],2.5,1,400);wt2.material.userData.own=1;wt2.material.userData.ownMap=1;
+  const wt2=textPlane([[`Room ${k+1}`,62,"600",acc],[Rm.name||`Room ${k+1}`,118,"600",ink]],2.5,.75,400);wt2.material.userData.own=1;wt2.material.userData.ownMap=1;
   {const eT=lay.items.filter(x=>x.wall==="E").reduce((a,x)=>Math.max(a,x.y+OH(x.dm)/2),0);
-   if(!last){wt2.scale.setScalar(.62);wt2.position.set(0,Math.min(H-.32,(ST.doorH+.4+H)/2),z1+.212)}
+   if(!last){wt2.scale.setScalar(.5);wt2.position.set(0,Math.min(H-.22,(ST.doorH+.35+H)/2),z1+.212)}
    else if(!eT){wt2.scale.setScalar(.7);wt2.position.set(0,2.2,z1+.212)}
    else if(eT+.65<H-.1){wt2.scale.setScalar(.5);wt2.position.set(0,Math.min(H-.35,eT+.4),z1+.212)}
    else{wt2.scale.setScalar(.5);wt2.position.set(WD/2-1.1,2.2,z1+.212)}}
   scene.add(wt2);
   if(first){const ded=[gal.title||"A gallery",gal.forN?`For ${gal.forN}`:"",gal.fromN?`From ${gal.fromN}`:""].filter(Boolean);
-   const dt=textPlane([[ded[0],96,"600",ink],...ded.slice(1).map(t=>[t,60,"400",acc])],3.2,1.6,400);dt.material.userData.own=1;dt.material.userData.ownMap=1;dt.position.set(0,2.2,z0-.212);dt.rotation.y=Math.PI;scene.add(dt)}
+   const dt=textPlane([[ded[0],96,"600",ink],...ded.slice(1).map(t=>[t,60,"400",acc])],3.2,1.6,400);dt.material.userData.own=1;dt.material.userData.ownMap=1;dt.scale.setScalar(.7);dt.position.set(0,Math.min(H-.7,2.3),z0-.212);dt.rotation.y=Math.PI;scene.add(dt)}
  }
  function hgradTex(){if(TX.hg)return TX.hg;const c=cnv(128,4),g=c.getContext("2d"),r=g.createLinearGradient(0,0,128,0);r.addColorStop(0,"#fff");r.addColorStop(1,"#000");g.fillStyle=r;g.fillRect(0,0,128,4);return TX.hg=new THREE.CanvasTexture(c)}
 
@@ -294,10 +294,10 @@ function engine(){
    for(const s of [-1,1])box(.1,.1,D,giltM,s*(WD/2+.2-.06),H-.02,cz)}
   else{const top=add(new THREE.PlaneGeometry(WD+.4,D),cm,0,H,cz);top.rotation.x=Math.PI/2;
    if(ST.ceil==="flat"){for(const s of [-1,1])box(.16,.16,D,paintedWood,s*(WD/2-.06),H-.08,cz);
-    const ch=new THREE.Group();ch.position.set(0,H-.9,cz);scene.add(ch);const gm=giltM;ch.add(new THREE.Mesh(new THREE.TorusGeometry(.45,.025,8,32),gm));ch.children[0].rotation.x=Math.PI/2;
+    const ch=new THREE.Group();ch.position.set(0,H-.7,cz);scene.add(ch);const gm=giltM;ch.add(new THREE.Mesh(new THREE.TorusGeometry(.45,.025,8,32),gm));ch.children[0].rotation.x=Math.PI/2;
     for(let i=0;i<8;i++){const a=i/8*Math.PI*2,b=new THREE.Mesh(new THREE.SphereGeometry(.05,12,8),new THREE.MeshBasicMaterial({color:"#fff3d6"}));b.position.set(Math.cos(a)*.45,.08,Math.sin(a)*.45);ch.add(b)}
     const rod=new THREE.Mesh(new THREE.CylinderGeometry(.012,.012,.9,6),gm);rod.position.y=.45;ch.add(rod)}
-   else{for(const s of [-1,1]){box(.05,.05,D,blackM,s*3.6,H-.05,cz);for(let z=z0f(cz,D)+1;z<z0f(cz,D)+D-.5;z+=1.8){const fx=new THREE.Mesh(new THREE.CylinderGeometry(.05,.06,.18,12),blackM);fx.position.set(s*3.6,H-.18,z);fx.rotation.z=s*.7;scene.add(fx)}}}}
+   else{for(const s of [-1,1]){box(.05,.05,D,blackM,s*Math.max(1.2,WD/2-1.2),H-.05,cz);for(let z=z0f(cz,D)+1;z<z0f(cz,D)+D-.5;z+=1.8){const fx=new THREE.Mesh(new THREE.CylinderGeometry(.05,.06,.18,12),blackM);fx.position.set(s*Math.max(1.2,WD/2-1.2),H-.18,z);fx.rotation.z=s*.7;scene.add(fx)}}}}
  }
  const z0f=(cz,D)=>cz-D/2;
  function bench(cz){const kind=ST.bench;
@@ -372,15 +372,16 @@ function engine(){
  function eyeFor(s){return eyeT}
  function dragTo(e){const it=placed[adrag.i],k=it.k,z0=bounds[k],z1=bounds[k+1],H=RS[k].H,WD=RW[k],r=cv.getBoundingClientRect();ndc.set((e.clientX-r.left)/r.width*2-1,-(e.clientY-r.top)/r.height*2+1);ray.setFromCamera(ndc,cam);
   const o=ray.ray.origin,d=ray.ray.direction;let best=null;
-  const tryP=(wall,t)=>{if(!(t>0))return;const p=o.clone().addScaledVector(d,t);if(p.y<0||p.y>H)return;if(wall==="E"){if(Math.abs(p.x)>WD/2)return}else if(p.z>z0-.2||p.z<z1+.2)return;if(!best||t<best.t)best={wall,t,p}};
-  if(d.x<0)tryP("L",(-WD/2-o.x)/d.x);if(d.x>0)tryP("R",(WD/2-o.x)/d.x);if(d.z<0)tryP("E",(z1+.2-o.z)/d.z);
+  const tryP=(wall,t)=>{if(!(t>0))return;const p=o.clone().addScaledVector(d,t);if(p.y<0||p.y>H)return;if(wall==="E"||wall==="F"){if(Math.abs(p.x)>WD/2)return}else if(p.z>z0-.2||p.z<z1+.2)return;if(!best||t<best.t)best={wall,t,p}};
+  if(d.x<0)tryP("L",(-WD/2-o.x)/d.x);if(d.x>0)tryP("R",(WD/2-o.x)/d.x);if(d.z<0)tryP("E",(z1+.2-o.z)/d.z);if(d.z>0)tryP("F",(z0-.2-o.z)/d.z);
   if(!best)return;const hw=it.ow/2+.05,hh=it.oh/2+.05,cl=(v,a,b)=>Math.max(a,Math.min(b,v)),snap=v=>Math.round(v/.05)*.05,p=best.p,y=snap(cl(p.y-adrag.dy,hh,H-hh));
   if(best.wall==="E"){it.g.position.set(snap(cl(p.x,-WD/2+hw,WD/2-hw)),y,z1+.202);it.g.rotation.y=0}
+  else if(best.wall==="F"){it.g.position.set(snap(cl(p.x,-WD/2+hw,WD/2-hw)),y,z0-.202);it.g.rotation.y=Math.PI}
   else{const s=best.wall==="L"?-1:1;it.g.position.set(s*(WD/2-.002),y,snap(cl(p.z,z1+.2+hw,z0-.2-hw)));it.g.rotation.y=-s*Math.PI/2}
   it.wall=best.wall;adrag.moved=true}
  function dropDrag(){const i=adrag.i,it=placed[i],moved=adrag.moved;adrag=null;cv.classList.remove("drag");if(!moved||!it.wall)return;
-  const k=it.k,R=roomsC[k],P=plans[k];if(!R.pos){R.pos={};for(const x of P.items)R.pos[x.r.id]=[x.wall,+x.u.toFixed(3),+x.y.toFixed(3)];R.len=+P.D.toFixed(2)}
-  const g=it.g,u=it.wall==="E"?g.position.x+RW[k]/2:bounds[k]-g.position.z;R.pos[it.r.id]=[it.wall,+u.toFixed(3),+g.position.y.toFixed(3)];
+  const k=it.k,R=roomsC[k],P=plans[k];if(!R.pos){R.pos={};for(const x of P.items)R.pos[x.r.id]=posOf(x,P.ST);R.len=+P.D.toFixed(2)}
+  const g=it.g,u=it.wall==="E"?g.position.x+RW[k]/2:it.wall==="F"?RW[k]/2-g.position.x:bounds[k]-g.position.z;{const old=R.pos[it.r.id];R.pos[it.r.id]=[it.wall,+u.toFixed(3),+g.position.y.toFixed(3)].concat(old&&old[3]?[old[3]]:[])}
   it.world.copy(g.position);stops[i]=mkStop(i,new THREE.Vector3(g.position.x,0,g.position.z),g.rotation.y,it.ow,it.oh,g.position.y);it.wall=null;if(window.onArranged)onArranged(k)}
  const pts=new Map();let pinch=null,lastTap={t:0,i:-1};
  const MAG={on:false,z:3,id:null,el:null,img:null};

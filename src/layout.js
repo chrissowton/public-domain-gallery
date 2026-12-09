@@ -1,11 +1,11 @@
 // ---------- room layout (shared by the 3D gallery and the wall editor) ----------
 const STY={
- ng:{H:4.6,door:2.6,doorH:3.3,arch:false,floor:"boards",wall:"damask",ceil:"cove",frame:"gilt",bench:"ottoman",doorcase:"wood",wash:.2,expo:.8,amb:.55},
- louvre:{H:5.2,door:3.2,doorH:4.2,arch:true,floor:"chevron",wall:"plaster",ceil:"vault",frame:"gilt",bench:"ottoman",columns:true,wash:.16,expo:.82,amb:.58},
- frick:{H:4.0,door:2.2,doorH:2.9,arch:false,floor:"darkboards",wall:"fabric",dado:true,ceil:"flat",frame:"gilt",bench:"settee",doorcase:"wood",rug:true,wash:.24,expo:.78,amb:.62},
- modern:{H:4.8,door:3.4,doorH:3.7,arch:false,floor:"concrete",wall:"white",ceil:"track",frame:"black",bench:"slab",wash:.2,expo:.74,amb:.75}
+ ng:{H:3.6,door:1.8,doorH:2.6,arch:false,floor:"boards",wall:"damask",ceil:"cove",frame:"gilt",bench:"ottoman",doorcase:"wood",wash:.2,expo:.8,amb:.55},
+ louvre:{H:4.2,door:2.4,doorH:3.2,arch:true,floor:"chevron",wall:"plaster",ceil:"vault",frame:"gilt",bench:"ottoman",columns:true,wash:.16,expo:.82,amb:.58},
+ frick:{H:3.4,door:1.6,doorH:2.4,arch:false,floor:"darkboards",wall:"fabric",dado:true,ceil:"flat",frame:"gilt",bench:"settee",doorcase:"wood",rug:true,wash:.24,expo:.78,amb:.62},
+ modern:{H:3.6,door:2.2,doorH:2.8,arch:false,floor:"concrete",wall:"white",ceil:"track",frame:"black",bench:"slab",wash:.2,expo:.74,amb:.75}
 };
-const WD=9.6,LBL=.5,LGAP=.1,GAP=.85,ENDM=1.3,D0=10.5,D0S=8,LMIN=4.5,INTRO_W=1.1,INTRO_H=1.3;
+const WD=6,LBL=.5,LGAP=.1,GAP=.85,ENDM=1.3,D0=9,D0S=8,LMIN=4.5,INTRO_W=1.1,INTRO_H=1.3;
 const HANG_LIST=[["classic","Classic line","One row at eye level, a label beside each painting."],["centre","Centre line","Every painting's centre at the same height (1.45 m), as in most museums."],["symmetric","Symmetrical","The largest work in the middle of each wall, matching pairs mirrored either side."],["grid","Grid","Equal rows and columns with identical gaps. Ideal for prints and series."],["cluster","Gallery-wall cluster","One tight, homely group in the middle of each wall."],["salon","Salon picture wall","Packed several rows high, frame to frame, like a 19th-century exhibition."]];
 const HANG_NAME=Object.fromEntries(HANG_LIST.map(([k,t])=>[k,t]));
 const NOLAB=new Set(["salon","grid","cluster"]);
@@ -42,7 +42,7 @@ function layoutRoom0(R,gal,last){
  const endRoom=()=>{const inner=DOOR/2+(ST.columns?.85:.35);return{inner,room:W/2-inner-.25}};
  if(R.pos){
   let ext={L:sL,R:sR,E:0};
-  for(const r of items){const p=R.pos[r.id];if(!p)continue;const dm=dims(r,ST);out.push({r,dm,wall:p[0],u:p[1],y:p[2]});if(p[0]!=="E")ext[p[0]]=Math.max(ext[p[0]],p[1]+OW(dm)/2+LW)}
+  for(const r of items){const p=R.pos[r.id];if(!p)continue;let dm=dims(r,ST);if(p[3])dm=scaleDm(dm,p[3]);out.push({r,dm,wall:p[0],u:p[1],y:p[2]});if(p[0]==="L"||p[0]==="R")ext[p[0]]=Math.max(ext[p[0]],p[1]+OW(dm)/2+LW)}
   for(const r of items){if(R.pos[r.id])continue;const dm=dims(r,ST),wl=ext.L<=ext.R?"L":"R",u=ext[wl]+GAP+OW(dm)/2+(wl==="R"?LW:0);out.push({r,dm,wall:wl,u,y:hangY(dm,ST)});ext[wl]=u+OW(dm)/2+LW}
   D=Math.max(R.len||0,ext.L+ENDM,ext.R+ENDM,R.len?LMIN:D0S)}
  else if(hang==="salon"||hang==="cluster"){
@@ -98,7 +98,8 @@ function layoutRoom0(R,gal,last){
   const yfn=hang==="centre"?centreY:hangY;
   // the end wall: one work if the count is odd, two (either side of the door, or side by side) in fuller rooms
   const c=items.length;let endItem=null,endPair=null,rest=items;
-  if(c>=6&&c%2===0){endPair=items.slice(-2);rest=items.slice(0,-2)}else if(c%2===1&&c>1){endItem=items[c-1];rest=items.slice(0,-1)}
+  const roomBy=last?W/2-.8:endRoom().room;
+  if(roomBy>=1.3){if(c>=6&&c%2===0){endPair=items.slice(-2);rest=items.slice(0,-2)}else if(c%2===1&&c>1){endItem=items[c-1];rest=items.slice(0,-1)}}
   const L=[],Rr=[];let lw=0,rw=sR-sL;
   for(const r of rest){const dm=dims(r,ST),fw=OW(dm)+LW;if(lw<=rw){L.push({r,dm,fw});lw+=fw+GAP}else{Rr.push({r,dm,fw});rw+=fw+GAP}}
   const need=a=>a.reduce((s,x)=>s+x.fw,0)+GAP*Math.max(0,a.length-1);
@@ -110,7 +111,7 @@ function layoutRoom0(R,gal,last){
    else{const {inner,room}=endRoom();dm=fitW(dm,room,lab);out.push({r:endItem,dm,wall:"E",u:W/2-(inner+room/2+.1)-LW/2,y:yfn(dm,ST)})}}
   if(endPair){const {inner,room}=last?{inner:.3,room:W/2-.3-.5}:endRoom();endPair.forEach((r,i)=>{const s=i?1:-1,dm=fitW(dims(r,ST),room,lab);out.push({r,dm,wall:"E",u:W/2+s*(inner+room/2)-LW/2,y:yfn(dm,ST)})})}}
  // walking order: along the room, alternating sides, then the far wall
- out.sort((a,b)=>(a.wall==="E")-(b.wall==="E")||a.u-b.u||b.y-a.y);
+ const WO={L:0,R:0,E:1,F:2};out.sort((a,b)=>(WO[a.wall]||0)-(WO[b.wall]||0)||a.u-b.u||b.y-a.y);
  return{D,W,items:out,intro,lab,hang,ST}}
 // ---------- room introductions ----------
 let INTROS={artists:{},movements:{},periods:{},alias:{}};
