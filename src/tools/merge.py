@@ -1,0 +1,19 @@
+"""usage: python3 src/tools/merge.py b4a b4b ... [--publish-msg 'text']
+Loads src/notes/<name>.py (N dict), validates, merges into app/notes.json (compact), prints flags."""
+import sys,json,importlib.util,urllib.parse
+R='/home/claude/public-domain-gallery/'
+def load(f):
+    s=importlib.util.spec_from_file_location(f,R+'src/notes/'+f+'.py');m=importlib.util.module_from_spec(s);s.loader.exec_module(m);return m
+lib={p['id']:p for p in json.load(open(R+'app/library.json'))['paintings']}
+n=json.load(open(R+'app/notes.json'))
+for f in sys.argv[1:]:
+    for k,v in load(f).N.items():
+        wk=lib[k].get('wk')
+        w=len(v['about'].split());ds=[len(s['d'].split()) for s in v['spots']]
+        ps=len(v['about'].split('\n'))
+        if not(85<=w<=128 and ps==2 and 4<=len(ds)<=7 and min(ds)>=24 and max(ds)<=48): print('flag',k,w,ps,ds)
+        e={'about':v['about'],'spots':v['spots']}
+        if wk: e['src']=[['Wikipedia: '+wk,'https://en.wikipedia.org/wiki/'+urllib.parse.quote(wk.replace(' ','_'),safe="_(),'.-")]]
+        n[k]=e
+open(R+'app/notes.json','w').write(json.dumps(n,ensure_ascii=False,separators=(',',':')))
+print(len(n))
