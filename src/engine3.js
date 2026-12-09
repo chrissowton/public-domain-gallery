@@ -63,6 +63,19 @@ function engine(){
    g.fillText(line,S*.12,y+sz);y+=sz*1.25+sz*.4}
   const t=new THREE.CanvasTexture(c);t.encoding=THREE.sRGBEncoding;t.anisotropy=8;
   return new THREE.Mesh(new THREE.PlaneGeometry(w,h),new THREE.MeshBasicMaterial({map:t,transparent:true,toneMapped:false}))}
+ // wall label colours: a contrasting card, dark on light walls and light on dark walls
+ let CURCOL="#6e2024";
+ function labelCols(){const light=ST.wall==="white"||lumH(CURCOL)>.5;return light?{bg:"#2a2622",t:"#f6efe2",a:"#e3c98f",d:"#cfc3ad"}:{bg:"#f4eee3",t:"#1d1710",a:"#6a4c17",d:"#4a3f31"}}
+ const lumH=hex=>{if(!/^#[0-9a-f]{6}$/i.test(hex))return .3;const n=parseInt(hex.slice(1),16);return(.299*(n>>16&255)+.587*(n>>8&255)+.114*(n&255))/255};
+ function labelPlane(r,w,h,C){const S=1860,c=cnv(Math.round(w*S),Math.round(h*S)),g=c.getContext("2d"),F='"Instrument Sans",system-ui,sans-serif',pad=c.width*.075;
+  const title=r.t+(r.d?` (${r.d})`:""),life=(r.ab||r.ad)?` (${r.ab||"?"}–${r.ad||"?"})`:"",artist=(r.a||"Unknown artist")+life;
+  const wrap=(t,sz,wt)=>{g.font=`${wt} ${sz}px ${F}`;const out=[];let line="";for(const wd of String(t).split(" ")){const test=line?line+" "+wd:wd;if(g.measureText(test).width>c.width-2*pad&&line){out.push(line);line=wd}else line=test}out.push(line);return out};
+  // largest type that fits the card, with the title about 1.3 times the artist line
+  let k=1,T,A,ts,as;for(let sz=96;sz>=30;sz-=3){ts=sz;as=Math.round(sz*.76);T=wrap(title,ts,"700");A=wrap(artist,as,"500");const hh=T.length*ts*1.16+as*.55+A.length*as*1.2;if(hh<=c.height-2*pad*.9&&T.length<=4){k=hh;break}k=hh}
+  let y=(c.height-k)/2;g.textBaseline="top";g.font=`700 ${ts}px ${F}`;g.fillStyle=C.t;for(const l of T){g.fillText(l,pad,y);y+=ts*1.16}
+  y+=as*.55;g.font=`500 ${as}px ${F}`;g.fillStyle=C.a;for(const l of A){g.fillText(l,pad,y);y+=as*1.2}
+  const t=new THREE.CanvasTexture(c);t.encoding=THREE.sRGBEncoding;t.anisotropy=8;
+  return new THREE.Mesh(new THREE.PlaneGeometry(w-.006,h-.006),new THREE.MeshBasicMaterial({map:t,transparent:true,toneMapped:false}))}
  function aoStrip(len,hgt,x,y,z,ry,stops){const m=new THREE.Mesh(new THREE.PlaneGeometry(len,hgt),new THREE.MeshBasicMaterial({color:0,alphaMap:gradTex(stops),transparent:true,depthWrite:false}));m.position.set(x,y,z);m.rotation.y=ry;scene.add(m);return m}
  function dispose(){if(!scene)return;scene.traverse(o=>{if(o.geometry)o.geometry.dispose();if(o.material&&o.material.userData.own){if(o.material.map&&o.material.userData.ownMap)o.material.map.dispose();o.material.dispose()}})}
  function frameGeo(w,h,f){const s=new THREE.Shape();s.moveTo(-w/2-f,-h/2-f);s.lineTo(w/2+f,-h/2-f);s.lineTo(w/2+f,h/2+f);s.lineTo(-w/2-f,h/2+f);s.closePath();const p=new THREE.Path();p.moveTo(-w/2,-h/2);p.lineTo(-w/2,h/2);p.lineTo(w/2,h/2);p.lineTo(w/2,-h/2);p.closePath();s.holes.push(p);
@@ -154,9 +167,9 @@ function engine(){
   // the wall label, beside the frame at reading height
   const lh=LBL*.66,lx=ow/2+LGAP+LBL/2;let sy=(ST.dado?1.5:1.42)-cy;if(roomHangNow==="salon"||Math.abs(sy)>oh/2-lh/2)sy=-oh/2+lh/2;it.sy=sy;
   if(lab){
-  const cm=std({color:thin?"#fbfbf9":"#f1ece2",roughness:.8,envMapIntensity:.45});cm.userData.own=1;
+  const LC_=labelCols();const cm=std({color:LC_.bg,roughness:.8,envMapIntensity:.35});cm.userData.own=1;
   const card=new THREE.Mesh(new THREE.BoxGeometry(LBL,lh,.008),cm);card.position.set(lx,sy,.004);card.userData.sign=idx;g.add(card);signs.push(card);
-  const lb=textPlane([[r.t,54,"600","#1d1710"],[r.a||"Unknown artist",40,"400","#3b3125"],[[r.d,(r.md||[])[0]].filter(Boolean).join(" · "),33,"400","#6b5d4a"],[coarse?"Tap for details":"Hover for details",29,"600","#9a7432"]],LBL-.01,lh-.01,1860);
+  const lb=labelPlane(r,LBL,lh,LC_);
   lb.material.userData.own=1;lb.material.userData.ownMap=1;lb.position.set(lx,sy,.0085);lb.userData.sign=idx;g.add(lb);signs.push(lb);}
   it.k=roomK;stops[idx]=mkStop(idx,pos,rotY,ow,oh,cy);
  }
@@ -181,7 +194,7 @@ function engine(){
   {const s=stops[idx];s.base.set(pos.x,EYE,pos.z+Math.max(2.2,hgt*1.25+.6));s.pos.copy(s.base)}}
  function mkStop(idx,pos,rotY,w,h,cy){const Y=new THREE.Vector3(0,1,0),n=new THREE.Vector3(0,0,1).applyAxisAngle(Y,rotY),rt=new THREE.Vector3(1,0,0).applyAxisAngle(Y,rotY);
   const dist=Math.min(4.3,Math.max(1.3,Math.max(w,h*.95)*1.2+.5));
-  return{idx,base:new THREE.Vector3(pos.x+n.x*dist,EYE,pos.z+n.z*dist),rt,shift:w*.22+.3,pos:new THREE.Vector3(pos.x+n.x*dist,EYE,pos.z+n.z*dist),yaw:Math.atan2(n.x,n.z),pitch:Math.atan2(cy-EYE,dist),cy,dist}}
+  return{idx,n,wp:new THREE.Vector3(pos.x,0,pos.z),ow:w,oh:h,base:new THREE.Vector3(pos.x+n.x*dist,EYE,pos.z+n.z*dist),rt,shift:w*.22+.3,pos:new THREE.Vector3(pos.x+n.x*dist,EYE,pos.z+n.z*dist),yaw:Math.atan2(n.x,n.z),pitch:Math.atan2(cy-EYE,dist),cy,dist}}
  // screen rectangle of a hung painting (frame included), for placing panels beside it
  function screenRect(i){const it=placed[i];if(!it)return null;const v=new THREE.Vector3();let x0=1e9,y0=1e9,x1=-1e9,y1=-1e9,behind=0;
   for(const [sx,sy] of [[-1,-1],[1,-1],[1,1],[-1,1]]){v.set(sx*it.ow/2,sy*it.oh/2,0);it.g.localToWorld(v);v.project(cam);if(v.z>1)behind++;const X=(v.x+1)/2*innerWidth,Y=(1-v.y)/2*innerHeight;x0=Math.min(x0,X);x1=Math.max(x1,X);y0=Math.min(y0,Y);y1=Math.max(y1,Y)}
@@ -199,7 +212,7 @@ function engine(){
  let loaded=0,want=0;function prog(){loaded++;$("wProg").textContent=loaded<want?`Hanging the pictures… ${loaded} of ${want}`:`All ${want} paintings are on the walls.`}
  let roomHangNow="classic",roomK=0;
  // ---------- room architecture ----------
- function buildRoom(k,Rm,gal,col,lay){roomHangNow=lay.hang;roomK=k;ST=lay.ST;WD=lay.W;DOOR=ST.door;RW[k]=WD;RS[k]=ST;
+ function buildRoom(k,Rm,gal,col,lay){CURCOL=col;roomHangNow=lay.hang;roomK=k;ST=lay.ST;WD=lay.W;DOOR=ST.door;RW[k]=WD;RS[k]=ST;
   const H=ST.H,z0=bounds[k],z1=bounds[k+1],D=z0-z1,cz=(z0+z1)/2,last=k===roomsC.length-1,first=k===0;
   const wt=wallTex(ST.wall,col),wm=std({map:wt,roughness:ST.wall==="damask"?.78:.92,envMapIntensity:.55});wm.userData.own=1;
   wm.map=wt.clone();wm.map.needsUpdate=true;const tile=ST.wall==="damask"?.7:ST.wall==="fabric"?1.2:2;wm.map.repeat.set(1/tile,1/tile);
@@ -242,14 +255,19 @@ function engine(){
    const lightW=ST.wall==="white"||lum(col)>.5,bm=std({color:lightW?"#f4f1ea":"#efe9dd",roughness:.85,envMapIntensity:.4});bm.userData.own=1;
    const bd=new THREE.Mesh(new THREE.BoxGeometry(I.w,I.h,.012),bm);bd.position.z=.006;bd.userData.intro=k;g.add(bd);signs.push(bd);
    const words=intro.text.split(/\s+/).length,fs=words>95?38:words>75?41:44;
-   const tp=textPlane([[intro.title,58,"600","#1d1710"],[intro.text,fs,"400","#2f271c"],[coarse?"Tap to read":"Click to read",30,"600","#9a7432"]],I.w-.02,I.h-.02,1000);tp.material.userData.own=1;tp.material.userData.ownMap=1;tp.position.z=.0125;tp.userData.intro=k;g.add(tp);signs.push(tp);
+   const tp=textPlane([[intro.title,60,"600","#1d1710"],[intro.text,fs+3,"400","#2f271c"]],I.w-.02,I.h-.02,1000);tp.material.userData.own=1;tp.material.userData.ownMap=1;tp.position.z=.0125;tp.userData.intro=k;g.add(tp);signs.push(tp);
    const ws=new THREE.Mesh(new THREE.PlaneGeometry(I.w+1.1,I.h+1.2),poolM());ws.position.set(0,.15,.003);ws.renderOrder=-1;g.add(ws);
    introAt[k]={g,intro}}
   const c=Rm.items.filter(id=>BY[id]).length;
   const lightW=white||lum(col)>.5,ink=lightW?"#1d1710":"#f2eee6",sub=lightW?"#3b3125":"#e2d9c8",acc=lightW?"#7a5a1c":"#d4ab55";
   const ns=Rm.items.filter(id=>BY[id]&&BY[id].k==="s").length,np=c-ns,cnt=[np?`${np} painting${np>1?"s":""}`:"",ns?`${ns} sculpture${ns>1?"s":""}`:""].filter(Boolean).join(" · ");
-  const wt2=textPlane([[`Room ${k+1}`,58,"600",acc],[Rm.name||`Room ${k+1}`,104,"600",ink],[cnt,42,"400",sub]],2.5,1.6,400);wt2.material.userData.own=1;wt2.material.userData.ownMap=1;
-  wt2.scale.setScalar(.7);if(last&&lay.items.some(x=>x.wall==="E")){wt2.position.set(WD/2-1.1,2.2,z1+.212);wt2.scale.setScalar(.5)}else if(last){wt2.position.set(0,2.2,z1+.212)}else wt2.position.set((DOOR/2+(ST.columns?.85:.35)+WD/2)/2+.2,2.3,z1+.212);scene.add(wt2);
+  const wt2=textPlane([[`Room ${k+1}`,62,"600",acc],[Rm.name||`Room ${k+1}`,118,"600",ink]],2.5,1,400);wt2.material.userData.own=1;wt2.material.userData.ownMap=1;
+  {const eT=lay.items.filter(x=>x.wall==="E").reduce((a,x)=>Math.max(a,x.y+OH(x.dm)/2),0);
+   if(!last){wt2.scale.setScalar(.62);wt2.position.set(0,Math.min(H-.32,(ST.doorH+.4+H)/2),z1+.212)}
+   else if(!eT){wt2.scale.setScalar(.7);wt2.position.set(0,2.2,z1+.212)}
+   else if(eT+.65<H-.1){wt2.scale.setScalar(.5);wt2.position.set(0,Math.min(H-.35,eT+.4),z1+.212)}
+   else{wt2.scale.setScalar(.5);wt2.position.set(WD/2-1.1,2.2,z1+.212)}}
+  scene.add(wt2);
   if(first){const ded=[gal.title||"A gallery",gal.forN?`For ${gal.forN}`:"",gal.fromN?`From ${gal.fromN}`:""].filter(Boolean);
    const dt=textPlane([[ded[0],96,"600",ink],...ded.slice(1).map(t=>[t,60,"400",acc])],3.2,1.6,400);dt.material.userData.own=1;dt.material.userData.ownMap=1;dt.position.set(0,2.2,z0-.212);dt.rotation.y=Math.PI;scene.add(dt)}
  }
@@ -315,14 +333,32 @@ function engine(){
   const side=(b.x+a.x)/2>=hit.x?1:-1,kk=roomOf(hit.z),ww=RW[kk]||WD,x=hit.x+side*Math.min(hit.r+.2,ww/2-.55),dirz=Math.sign(dz)||-1;
   const w1=new THREE.Vector3(x,EYE,hit.z-dirz*hit.r),w2=new THREE.Vector3(x,EYE,hit.z+dirz*hit.r);
   out.push(w1);out.push(w2);detour(w2,b,out)}
+ function goIntro(k){const a=introAt[k];if(!a)return;const g=a.g,I=plans[k]&&plans[k].intro;const s=mkStop(-1,new THREE.Vector3(g.position.x,0,g.position.z),-Math.PI/2,I?I.w:1.1,I?I.h:1.3,g.position.y);
+  let d=fitDist(s.ow*1.15,s.oh*1.15),p=new THREE.Vector3();for(let j=0;j<30;j++){p.copy(s.wp).addScaledVector(s.n,d);p.y=EYE;if(ok(p.x,p.z))break;d+=.05}s.pos.copy(p);s.noCard=true;eyeT=Math.max(EYE,Math.min(roomH()-.4,g.position.y));if(window.onEyeChange)onEyeChange(eyeT);travel(s.pos,s)}
+ // --- 6: doorways: a click through an open doorway walks you into that room
+ function doorAt(e,hd){const r=cv.getBoundingClientRect();ndc.set((e.clientX-r.left)/r.width*2-1,-(e.clientY-r.top)/r.height*2+1);ray.setFromCamera(ndc,cam);const o=ray.ray.origin,d=ray.ray.direction;let best=null;
+  for(let k=1;k<bounds.length-1;k++){if(Math.abs(d.z)<1e-4)continue;const t=(bounds[k]-o.z)/d.z;if(t<=.2||(hd!==undefined&&t>hd+.25))continue;const p=o.clone().addScaledVector(d,t),S=RS[k]||ST;if(Math.abs(p.x)<S.door/2-.05&&p.y>0&&p.y<S.doorH-.05&&(!best||t<best.t))best={k,t}}return best}
+ function goDoor(k){const fwd=cam.position.z>bounds[k],S=fwd?bounds[k]-Math.min(3,(bounds[k]-bounds[k+1])/2):bounds[k]+Math.min(3,(bounds[k-1]-bounds[k])/2);path=null;zoomT=1;travel(new THREE.Vector3(0,EYE,S),{yaw:fwd?0:Math.PI,noCard:true})}
  function travel(dest,stop){zoomT=1;const raw=[],a=roomOf(cam.position.z),b=roomOf(dest.z);const pts=raw;
   if(a!==b){const s=b>a?1:-1;for(let k=a;k!==b;k+=s){const zb=bounds[s>0?k+1:k];pts.push(new THREE.Vector3(0,EYE,zb+1.3*s),new THREE.Vector3(0,EYE,zb-1.3*s))}}
   pts.push(dest.clone());const route=[];let prev=cam.position.clone();for(const p of pts){detour(prev,p,route);prev=p}path={pts:route,stop};hideCard()}
- function go(i,direct){if(!stops.length)return;cur=(i+stops.length)%stops.length;const s=stops[cur],wide=!direct&&innerWidth>760&&innerWidth/innerHeight>1.15;s.pos.copy(s.base);if(wide)s.pos.addScaledVector(s.rt,s.shift);{const it=placed[cur],H=it&&RS[it.k]?RS[it.k].H:ST.H;eyeT=Math.max(EYE,Math.min(H-.4,s.cy));if(window.onEyeChange)onEyeChange(eyeT)}let k=0;while(!ok(s.pos.x,s.pos.z)&&k++<10)s.pos.addScaledVector(s.rt,-s.shift/10);travel(s.pos,s);setNow()}
+ function fitDist(ow,oh){const tv=Math.tan(baseFov*Math.PI/360),th=tv*cam.aspect;return Math.max(.6,oh/2/tv/.86,ow/2/th/.86)}
+ function closeBase(s){if(placed[s.idx]&&placed[s.idx].sculpt)return;let d=fitDist(s.ow,s.oh);const p=new THREE.Vector3();for(let k=0;k<40;k++){p.copy(s.wp).addScaledVector(s.n,d);p.y=EYE;if(ok(p.x,p.z))break;d=d>1.2?d-.1:d+.05}s.base.copy(p)}
+ function go(i,direct){if(!stops.length)return;cur=(i+stops.length)%stops.length;const s=stops[cur],wide=false;closeBase(s);s.pos.copy(s.base);{const it=placed[cur],H=it&&RS[it.k]?RS[it.k].H:ST.H;eyeT=Math.max(EYE,Math.min(H-.4,s.cy));if(window.onEyeChange)onEyeChange(eyeT)}let k=0;while(!ok(s.pos.x,s.pos.z)&&k++<10)s.pos.addScaledVector(s.rt,-s.shift/10);travel(s.pos,s);setNow()}
  const angD=(a,b)=>{let d=b-a;while(d>Math.PI)d-=2*Math.PI;while(d<-Math.PI)d+=2*Math.PI;return d};
  function setNow(){const el=$("wNow");if(cur<0){el.textContent="Start the tour →";return}el.innerHTML=`${cur+1} / ${stops.length} · <b></b>`;el.querySelector("b").textContent=placed[cur].r.t}
  function showCard(i,open,si=-1){const r=placed[i].r,n=NOTES[r.id];const sr=screenRect(i),c0=$("wCard");c0.classList.toggle("left",!!sr&&innerWidth>700&&(sr.left+sr.right)/2>innerWidth*.55);$("wDet").innerHTML=(si>=0&&n?`<div class="spotbox"><b>✦ ${esc(n.spots[si].t)}</b>${esc(n.spots[si].d)}</div>`:"")+detailsHTML(r,true)+`<button class="more" id="wMore">Show details</button>`;const lg=$("wDet").querySelector("[data-lcgo]");if(lg&&si>=0)lg.dataset.spot=si;const c=$("wCard");c.classList.toggle("min",!open&&innerWidth<=700);c.classList.add("show");cardFor=i;$("wMore").onclick=()=>c.classList.remove("min")}
  function showIntroCard(k){const a=introAt[k];if(!a)return;$("wDet").innerHTML=`<h3>${esc(a.intro.title)}</h3><div class="about">${a.intro.text.split("\n").map(p=>`<p>${esc(p)}</p>`).join("")}</div>`;const c=$("wCard");c.classList.remove("min","left");c.classList.add("show");cardFor=-2}
+ // a short summary (about 50–75 words) for the pop-up on the wall label
+ function summaryOf(r){const n=NOTES[r.id];if(n&&n.about){const ps=n.about.split("\n").map(x=>x.trim()).filter(Boolean),sent=ps.join(" ").split(/(?<=[.!?])\s+(?=[A-Z"'(‘“])/);let out="",w=0;
+   for(const x of sent){const k=x.trim().split(/\s+/).length;if(w>=40&&w+k>80)break;out+=(out?" ":"")+x.trim();w+=k;if(w>=75)break}return out}
+  const bits=[];const who=r.a&&r.a!=="Unknown artist"?r.a:"an unknown artist";bits.push(`${r.k==="s"?"A sculpture":"A work"} by ${who}${r.d?`, made in ${r.d}`:""}.`);
+  if(r.ab||r.ad)bits.push(`${r.a} lived from ${r.ab||"?"} to ${r.ad||"?"}.`);if((r.mv||[]).length)bits.push(`It belongs to ${r.mv.slice(0,2).join(" and ")}.`);else if(r.p)bits.push(`It comes from the ${r.p.replace(/^the /i,"")}.`);
+  if((r.g||[]).length)bits.push(`Its genre is ${r.g.slice(0,2).join(" and ")}.`);const c=(r.c||[]).filter(x=>!/\(\d{4}/.test(x));if(c.length)bits.push(`It is in the collection of the ${c[c.length-1].replace(/^the /i,"")}.`);
+  return bits.join(" ")}
+ function showSum(i){const it=placed[i];if(!it)return;const r=it.r,life=(r.ab||r.ad)?` (${esc(r.ab||"?")}–${esc(r.ad||"?")})`:"";const sr=screenRect(i),c=$("wCard");c.classList.toggle("left",!!sr&&innerWidth>700&&(sr.left+sr.right)/2>innerWidth*.55);
+  $("wDet").innerHTML=`<h3>${esc(r.t)}${r.d?` <span class="dt">(${esc(r.d)})</span>`:""}</h3><div class="who">${esc(r.a||"Unknown artist")}${life}</div><div class="about sum"><p>${esc(summaryOf(r))}</p></div><div class="sumb">${it.sculpt?"":`<button class="lcgo" id="wSumMag">🔍 Magnify</button>`}<button class="lcgo" id="wSumFull">Full details</button></div>`;
+  c.classList.remove("min");c.classList.add("show");cardFor=i;$("wSumFull").onclick=()=>showCard(i,true);const mg=$("wSumMag");if(mg)mg.onclick=()=>setMag(true)}
  function hideCard(){$("wCard").classList.remove("show");cardFor=-1}
  $("wCardX").onclick=hideCard;$("wNext").onclick=()=>go(cur+1);$("wPrev").onclick=()=>go(cur<0?stops.length-1:cur-1);
  const ray=new THREE.Raycaster(),ndc=new THREE.Vector2();let down=null;
@@ -347,9 +383,20 @@ function engine(){
   const g=it.g,u=it.wall==="E"?g.position.x+RW[k]/2:bounds[k]-g.position.z;R.pos[it.r.id]=[it.wall,+u.toFixed(3),+g.position.y.toFixed(3)];
   it.world.copy(g.position);stops[i]=mkStop(i,new THREE.Vector3(g.position.x,0,g.position.z),g.rotation.y,it.ow,it.oh,g.position.y);it.wall=null;if(window.onArranged)onArranged(k)}
  const pts=new Map();let pinch=null,lastTap={t:0,i:-1};
- cv.addEventListener("pointerdown",e=>{pts.set(e.pointerId,{x:e.clientX,y:e.clientY});cv.setPointerCapture(e.pointerId);hideTip();if(pts.size===2){const [a,b]=[...pts.values()];pinch={d:Math.hypot(a.x-b.x,a.y-b.y)};down=null;adrag=null;return}
+ const MAG={on:false,z:3,id:null,el:null,img:null};
+ function setMag(v){MAG.on=v;const b=$("wMag");if(b){b.setAttribute("aria-pressed",v);b.classList.toggle("on",v)}cv.classList.toggle("mag",v);if(!MAG.el){MAG.el=document.createElement("div");MAG.el.id="wLoupe";MAG.img=document.createElement("img");MAG.img.alt="";MAG.img.referrerPolicy="no-referrer";MAG.el.appendChild(MAG.img);$("walk").appendChild(MAG.el)}
+  MAG.el.classList.remove("show");if(v){hideTip();const t=$("wMagHint");if(t){t.classList.add("show");clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove("show"),3200)}if(innerWidth<=700)hideCard();const cx=innerWidth/2,cy=innerHeight/2;loupeAt(cx,cy,coarse)}}
+ function loupeAt(x,y,touch){const r=cv.getBoundingClientRect();ndc.set((x-r.left)/r.width*2-1,-(y-r.top)/r.height*2+1);ray.setFromCamera(ndc,cam);const h=ray.intersectObjects(arts)[0],L=MAG.el;
+  if(!h||!h.uv||!placed[h.object.userData.idx]||placed[h.object.userData.idx].sculpt||h.object.geometry.type!=="PlaneGeometry"){L.classList.remove("show");return}
+  const it=placed[h.object.userData.idx],m=h.object,P=(a,b)=>{const v=new THREE.Vector3(a,b,0);m.localToWorld(v);v.project(cam);return[(v.x+1)/2*r.width,(1-v.y)/2*r.height]};
+  const [lx,ly]=P(-it.w/2,0),[rx,ry]=P(it.w/2,0),[tx,ty]=P(0,it.h/2),[bx,by]=P(0,-it.h/2),pw=Math.hypot(rx-lx,ry-ly),ph=Math.hypot(bx-tx,by-ty);
+  if(MAG.id!==it.r.id){MAG.id=it.r.id;const id=it.r.id,rr=it.r;MAG.img.src=TH[id]||"";imgURL(id).then(u=>{if(u&&MAG.id===id)MAG.img.src=u;if(rr.f&&typeof hiURL==="function"){const hi=new Image();hi.referrerPolicy="no-referrer";hi.onload=()=>{if(MAG.id===id&&hi.naturalWidth>1500)MAG.img.src=hi.src};hi.src=hiURL(rr)}})}
+  const R=L.offsetWidth/2||120,Z=MAG.z,u=h.uv.x,v=1-h.uv.y;MAG.img.style.width=pw*Z+"px";MAG.img.style.height=ph*Z+"px";MAG.img.style.left=(R-u*pw*Z)+"px";MAG.img.style.top=(R-v*ph*Z)+"px";
+  L.style.left=(x+r.left-R)+"px";L.style.top=(y+r.top-R-(touch?R+30:0))+"px";L.classList.add("show")}
+ cv.addEventListener("pointerdown",e=>{if(MAG.on){e.preventDefault();cv.setPointerCapture(e.pointerId);down={lx:e.clientX,ly:e.clientY,moved:99};loupeAt(e.clientX,e.clientY,e.pointerType!=="mouse");return}pts.set(e.pointerId,{x:e.clientX,y:e.clientY});cv.setPointerCapture(e.pointerId);hideTip();if(pts.size===2){const [a,b]=[...pts.values()];pinch={d:Math.hypot(a.x-b.x,a.y-b.y)};down=null;adrag=null;return}
   if(arranging){const h=pick(e);if(h&&h.object.userData.idx!==undefined){const it=placed[h.object.userData.idx];adrag={i:h.object.userData.idx,dy:h.point.y-it.g.position.y,moved:false};cv.classList.add("drag");hideCard();down=null;return}}down={lx:e.clientX,ly:e.clientY,moved:0}});
  cv.addEventListener("pointermove",e=>{
+  if(MAG.on){if(e.pointerType==="mouse"||down)loupeAt(e.clientX,e.clientY,e.pointerType!=="mouse");return}
   if(pts.has(e.pointerId))pts.set(e.pointerId,{x:e.clientX,y:e.clientY});
   if(adrag){dragTo(e);return}
   if(pinch&&pts.size===2){const [a,b]=[...pts.values()],d=Math.hypot(a.x-b.x,a.y-b.y);zoomT=Math.max(1,Math.min(6,zoomT*d/pinch.d));zoomK=zoomT;pinch.d=d;return}
@@ -358,23 +405,24 @@ function engine(){
   if(e.pointerType!=="mouse")return;const h=pick(e);
   if(arranging){cv.classList.toggle("hot",!!(h&&h.object.userData.idx!==undefined));hideTip();return}
   const sg=h&&(h.object.userData.sign!==undefined||h.object.userData.intro!==undefined),pt=h&&h.object.userData.idx!==undefined,si=pt?spotAt(h):-1;
-  cv.classList.toggle("hot",!!(sg||pt));
+  cv.classList.toggle("hot",!!(sg||pt||(h&&!sg&&!pt&&doorAt(e,h.distance))));if(!h){hideTip();return}
   if(si>=0){const it=placed[h.object.userData.idx];showSpotTip(it.r,NOTES[it.r.id].spots[si],e.clientX,e.clientY,screenRect(h.object.userData.idx))}
   else if(pt&&!placed[h.object.userData.idx].lab&&h.distance<9){const i=h.object.userData.idx;showTip(placed[i].r,e.clientX,e.clientY,screenRect(i))}
   else if(h.object.userData.intro!==undefined){hideTip()}
-  else if(sg&&h.distance<9){const i=h.object.userData.sign,lb=labelRect(i);showTip(placed[i].r,lb?lb.right:e.clientX,lb?lb.top:e.clientY,screenRect(i),lb)}else hideTip()});
- cv.addEventListener("pointerleave",hideTip);
+  else hideTip()});
+ cv.addEventListener("pointerleave",()=>{hideTip();if(MAG.on&&MAG.el)MAG.el.classList.remove("show")});{const b=$("wMag");if(b)b.onclick=()=>setMag(!MAG.on)}
  const lift=e=>{pts.delete(e.pointerId);if(pts.size<2)pinch=null};cv.addEventListener("pointercancel",e=>{lift(e);down=null;if(adrag)dropDrag()});
- cv.addEventListener("pointerup",e=>{lift(e);if(adrag){dropDrag();return}cv.classList.remove("drag");if(!down)return;const quick=down.moved<8;down=null;if(!quick)return;const h=pick(e);if(!h)return;
-  if(h.object.userData.intro!==undefined){showIntroCard(h.object.userData.intro);return}
-  if(h.object.userData.sign!==undefined){const si=h.object.userData.sign;if(cam.position.distanceTo(stops[si].pos)<.8&&!path){showCard(si,true);return}go(si,true);return}
-  if(h.object.userData.idx!==undefined){const pi=h.object.userData.idx,now=performance.now();if(lastTap.i===pi&&now-lastTap.t<420){lastTap={t:0,i:-1};path=null;hideCard();openLC(placed[pi].r.id,-1);return}lastTap={t:now,i:pi};const si=spotAt(h);if(si>=0){hideTip();showCard(h.object.userData.idx,true,si);return}if(cur===pi&&!path&&cam.position.distanceTo(stops[pi].pos)<.6){showCard(pi,true);return}go(pi,true);return}
+ cv.addEventListener("pointerup",e=>{lift(e);if(adrag){dropDrag();return}cv.classList.remove("drag");if(!down)return;const quick=down.moved<8;down=null;if(!quick)return;if(MAG.on)return;const h=pick(e);if(!h){const dh=doorAt(e);if(dh)goDoor(dh.k);return}
+  if(h.object.userData.intro!==undefined){goIntro(h.object.userData.intro);return}
+  if(h.object.userData.sign!==undefined){const si=h.object.userData.sign;if(cam.position.distanceTo(stops[si].pos)<.8&&!path){showSum(si);return}go(si,true);return}
+  if(h.object.userData.idx!==undefined){const pi=h.object.userData.idx,now=performance.now();if(lastTap.i===pi&&now-lastTap.t<420){lastTap={t:0,i:-1};path=null;hideCard();openLC(placed[pi].r.id,-1);return}lastTap={t:now,i:pi};const si=spotAt(h);if(si>=0){hideTip();showCard(h.object.userData.idx,true,si);return}if(cur===pi&&!path&&cam.position.distanceTo(stops[pi].pos)<.6){showSum(pi);return}go(pi,true);return}
+  {const dh=doorAt(e,h.distance);if(dh){goDoor(dh.k);return}}
   if(floors.includes(h.object)){const ww=RW[roomOf(h.point.z)]||WD;let x=Math.max(-ww/2+.6,Math.min(ww/2-.6,h.point.x)),z=Math.max(bounds[bounds.length-1]+.6,Math.min(-.6,h.point.z));
    for(let k=1;k<bounds.length-1;k++)if(Math.abs(z-bounds[k])<.85&&Math.abs(x)>DOOR/2-.35)z=bounds[k]+(z>bounds[k]?.95:-.95);
    travel(new THREE.Vector3(x,EYE,z),null)}});
- cv.addEventListener("wheel",e=>{e.preventDefault();if(e.ctrlKey||e.altKey||zoomT>1.01&&e.shiftKey){zoomT=Math.max(1,Math.min(6,zoomT*Math.exp(-e.deltaY*.01)));return}path=null;if(zoomT>1.01){zoomT=Math.max(1,zoomT*Math.exp(-e.deltaY*.004));return}move(0,-Math.sign(e.deltaY)*.6)},{passive:false});
+ cv.addEventListener("wheel",e=>{e.preventDefault();if(MAG.on){MAG.z=Math.max(1.5,Math.min(10,MAG.z*Math.exp(-e.deltaY*.003)));loupeAt(e.clientX,e.clientY,false);return}if(e.ctrlKey||e.altKey||zoomT>1.01&&e.shiftKey){zoomT=Math.max(1,Math.min(6,zoomT*Math.exp(-e.deltaY*.01)));return}path=null;if(zoomT>1.01){zoomT=Math.max(1,zoomT*Math.exp(-e.deltaY*.004));return}move(0,-Math.sign(e.deltaY)*.6)},{passive:false});
  addEventListener("keydown",e=>{if(!running||LC.id||e.target.tagName==="INPUT")return;if(e.target.tagName==="BUTTON"&&(e.key===" "||e.key==="Enter"))return;keys[e.key.toLowerCase()]=true;
-  if(e.key==="Escape"){if(zoomT>1.01)zoomT=1;else hideCard()}if(e.key==="+"||e.key==="=")zoomT=Math.min(6,zoomT*1.35);if(e.key==="-"||e.key==="_")zoomT=Math.max(1,zoomT/1.35);if(e.key==="n"||e.key==="]")go(cur+1);if(e.key==="p"||e.key==="[")go(cur<0?stops.length-1:cur-1);
+  if(e.key==="Escape"){if(MAG.on)setMag(false);else if(zoomT>1.01)zoomT=1;else hideCard()}if(e.key==="+"||e.key==="=")zoomT=Math.min(6,zoomT*1.35);if(e.key==="-"||e.key==="_")zoomT=Math.max(1,zoomT/1.35);if(e.key==="n"||e.key==="]")go(cur+1);if(e.key==="p"||e.key==="[")go(cur<0?stops.length-1:cur-1);
   if(["arrowup","arrowdown","arrowleft","arrowright"," "].includes(e.key.toLowerCase()))e.preventDefault()});
  addEventListener("keyup",e=>{keys[e.key.toLowerCase()]=false});
  function move(st,fw){const sx=Math.sin(yaw),cz=Math.cos(yaw),dx=-sx*fw+cz*st,dz=-cz*fw-sx*st,p=cam.position;if(ok(p.x+dx,p.z+dz)){p.x+=dx;p.z+=dz}else if(ok(p.x+dx,p.z))p.x+=dx;else if(ok(p.x,p.z+dz))p.z+=dz}
@@ -382,7 +430,7 @@ function engine(){
  addEventListener("resize",resize);
  let last=0,chk=0;
  function start(){running=true;last=performance.now();R.setAnimationLoop(tick)}
- function stop(){running=false;R.setAnimationLoop(null)}
+ function stop(){running=false;R.setAnimationLoop(null);if(MAG.on)setMag(false)}
  function upgrade(){const p=cam.position;for(const it of ringGroups)it.rings.visible=SPOTS&&p.distanceTo(it.world)<6.5;
   for(const it of placed){if(it.big)continue;if(p.distanceTo(it.world)<15){it.big=true;imgURL(it.r.id).then(u=>loader.load(u,t=>{const old=it.mat.map;it.setT(t);if(old&&old!==t)old.dispose()}))}}}
  function tick(now){const dt=Math.min(.05,(now-last)/1000);last=now;
@@ -392,7 +440,7 @@ function engine(){
   if(path){const tgt=path.pts[0],p=cam.position,v=new THREE.Vector3(tgt.x-p.x,0,tgt.z-p.z),d=v.length(),fin=path.pts.length===1,sp=Math.min(6,1+d*2.2)*dt;
    let wy=yaw,wp=0;if(fin&&path.stop){wy=path.stop.yaw}else if(d>.3)wy=Math.atan2(-v.x,-v.z);
    yaw+=angD(yaw,wy)*Math.min(1,dt*(fin?3.2:5));pitch+=(wp-pitch)*Math.min(1,dt*3);
-   if(d<=sp){p.x=tgt.x;p.z=tgt.z;if(!fin)path.pts.shift();else if(Math.abs(angD(yaw,wy))<.02){if(path.stop)showCard(path.stop.idx);path=null}}else{p.x+=v.x/d*sp;p.z+=v.z/d*sp}
+   if(d<=sp){p.x=tgt.x;p.z=tgt.z;if(!fin)path.pts.shift();else if(Math.abs(angD(yaw,wy))<.02){if(path.stop&&!path.stop.noCard)showSum(path.stop.idx);path=null}}else{p.x+=v.x/d*sp;p.z+=v.z/d*sp}
    for(const o of OBST){const dx=p.x-o.x,dz=p.z-o.z,dd=Math.hypot(dx,dz);if(dd<o.r){const ux=dd>1e-3?dx/dd:(tgt.x>=o.x?1:-1)*(Math.abs(dz)<.05?1:0)+(dd>1e-3?0:0),uz=dd>1e-3?dz/dd:0,n=Math.hypot(ux,uz)||1;p.x=o.x+ux/n*o.r;p.z=o.z+uz/n*o.r;const sx=(p.x>=o.x?1:-1);p.x+=sx*sp*.6}}}
   if(cardFor>=0&&stops[cardFor]&&cam.position.distanceTo(stops[cardFor].pos)>3.2)hideCard();
   if(cardFor>=0&&innerWidth>700&&(chk>.38)){const sr=screenRect(cardFor);if(sr){const c=$("wCard"),lf=(sr.left+sr.right)/2>innerWidth*.55;if(c.classList.contains("left")!==lf)c.classList.toggle("left",lf)}}
@@ -401,5 +449,5 @@ function engine(){
   ringM.opacity=.75+.25*Math.sin(now/380);
   {const ty=Math.min(eyeT,roomH()-.35);cam.position.y+=(ty-cam.position.y)*Math.min(1,dt*3)}
   cam.rotation.set(pitch,yaw,0);R.render(scene,cam)}
- return{build,stop,eye(v){setEyeT(v===undefined?EYE:v)},eyeBy(d){setEyeT(eyeT+d)},eyeH(){return eyeT},arrange(v){arranging=v;adrag=null;hideTip();hideCard();path=null},room(){return roomOf(cam.position.z)},zoom(v){zoomT=v<0?1:Math.max(1,Math.min(6,zoomT*v))},entered(){inside=true;shownRoom=-1},refreshSpots(){upgrade()}}
+ return{build,stop,eye(v){setEyeT(v===undefined?EYE:v)},eyeBy(d){setEyeT(eyeT+d)},eyeH(){return eyeT},magOff(){if(MAG.on)setMag(false)},dbg(x,y){const e={clientX:x,clientY:y};const h=pick(e);return{x:cam.position.x,yaw,pts:path&&path.pts.map(p=>[+p.x.toFixed(2),+p.z.toFixed(2)]),intro:h&&h.object.userData.intro,z:cam.position.z,b:bounds.slice(),h:h&&{d:h.distance,o:h.object.type,w:walls.includes(h.object),f:floors.includes(h.object)},door:doorAt(e,h&&h.distance),path:!!path}},arrange(v){if(MAG.on)setMag(false);arranging=v;adrag=null;hideTip();hideCard();path=null},room(){return roomOf(cam.position.z)},zoom(v){if(MAG.on){MAG.z=v<0?3:Math.max(1.5,Math.min(10,MAG.z*v));return}zoomT=v<0?1:Math.max(1,Math.min(6,zoomT*v))},entered(){inside=true;shownRoom=-1},refreshSpots(){upgrade()}}
 }
