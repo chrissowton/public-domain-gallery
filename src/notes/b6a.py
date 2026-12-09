@@ -1,0 +1,79 @@
+N={}
+def sp(x,y,r,t,d): return dict(x=x,y=y,r=r,t=t,d=d)
+
+N['Q3793374']=dict(about="""A small rider in a blue cloak gallops a white horse across a sunlit green hillside, with an autumn birch forest behind and a darkening sky above. Kandinsky's Blue Rider of 1903 is built from short, bright strokes, and the rider is barely more than a sequence of colours. It marks his move from figurative painting toward abstraction.
+The rider has been read as Saint George, the patron of Moscow, fighting the dragon of materialism, and Kandinsky saw the horseman as a spiritual force. He considered blue the heavenly colour. The painting may have given its name to the Blaue Reiter almanac and group, which he founded with Franz Marc, and that circle helped shape abstract art.""",spots=[
+sp(.76,.5,.08,"The rider","A figure in a medium-blue cloak rides a white horse with a red bridle. Details are minimal, and the cloak casts a darker blue shadow on the hill, so the rider seems to dissolve into the colour of the landscape."),
+sp(.7,.1,.15,"An autumn forest","Across the top a wall of orange and gold trees runs to the horizon. White trunks suggest birches, and the golden leaves tell us it is autumn, which gives the picture its warm glow."),
+sp(.33,.17,.05,"A single golden tree","One slender yellow tree stands out against the dark blue distance. It is drawn in stylised, flat touches, which the art historian Peter Selz relates to Symbolism and to Jugendstil influence."),
+sp(.18,.06,.1,"A darkening sky","At the upper left, a blue-green sky is cut by a yellow-white cloud. The darkening heavens add a hint of unease to the sunny meadow, in keeping with the apocalyptic themes Kandinsky linked to Saint George."),
+sp(.4,.45,.2,"The green hillside","The slope is made of short, varied brush strokes in green, yellow and blue. The repeated dabs create a feeling of motion and velocity, and carry the eye toward the rider."),
+sp(.9,.75,.1,"Blue shadows in the grass","In the foreground, amorphous dark blue shadows lie on the grass at the right. They are abstract patches, and they show Kandinsky treating colour as a force for its own sake."),
+])
+
+N['Q4311873']=dict(about="""A pregnant woman stands against a dark ground, her hands clasped and her gaze fixed on us, while skull-like faces gather above her. Klimt's Hope I of 1903 is an uncommonly frank painting of pregnancy, with the figure hung in a long blue veil. The background mingles birth and death: a skull and three sickly figures, which the article reads as disease, old age and madness, hover close to her.
+Klimt did not show it until the Second Vienna Kunstschau in 1909. An early sketch included a man comforting the woman, and the skull replaced him in the final version, perhaps after the death in infancy of Klimt's son Otto in 1902. The painting is in the National Gallery of Canada in Ottawa.""",spots=[
+sp(.5,.03,.1,"Skull and sickly figures","Along the top edge, a skull and three drawn, ghost-like heads stand for death, disease, old age and madness. Their dark, crowded faces turn the optimism of the title into a warning."),
+sp(0.33,0.7,0.08,"A veil of blue","A long, semi-transparent blue robe hangs down the length of the picture, dotted with white and silver. Klimt's decorative patterning gives this passage a beauty that contrasts with the threats behind it."),
+sp(.12,.78,.1,"The sea monster's tail","At the left, the tail of a sea monster in orange and red coils around the base of the picture. According to the article, it winds round the woman's feet as though trying to capture her."),
+sp(.93,.6,.05,"Gold ornament","At the right edge, small gold ornaments glint in the dark. They hint at the Klimt of the Golden Phase, and they set a flicker of luxury against the sombre ground."),
+sp(.15,.3,.06,"A black void","The ground at the left is an unrelieved black, against which the pale figure and blue cloth show up. The darkness stresses the memento mori theme, a reminder that life is brief."),
+])
+
+N['Q2046100']=dict(about="""A young woman with softly curled auburn hair turns her head aside, her loose white chemise slipping from one shoulder, a rose-coloured silk mantle caught in her left hand and a few flowers in her right. Titian painted Flora around 1515 to 1517. Its meaning is argued over: a courtesan, a bride symbolising married love, or the goddess of spring, whose name the spring flowers suggest.
+She is an ideal Venetian type descended from Giorgione's Laura, and the painting was widely reproduced in 16th-century prints. After passing through Brussels and Vienna, it was sold in Amsterdam by a Spanish ambassador to Archduke Leopold Wilhelm. Rembrandt cited it in his Saskia as Flora, and in the 18th century it was wrongly given to Palma the Elder.""",spots=[
+sp(.42,.25,.1,"A turned head","Flora's face is in three-quarter view, with her eyes glancing aside and her curls caught up with a few loose ringlets. The averted gaze gives her an idealised, private air, typical of the Venetian half-length beauties."),
+sp(.06,.83,.06,"Flowers and leaves","In the lower left corner, her right hand holds a small cluster of flowers and leaves. They identify her as Flora, goddess of spring and vegetation, though the picture may also be a portrait."),
+sp(.68,.73,.06,"A hand on the mantle","Her left hand grips a pink, shot-silk mantle gathered against her. The article records that it is shaded pink, and Titian's handling of the sheen is among the picture's finest passages."),
+sp(.15,.65,.15,"Billowing linen","The wide white sleeves and bodice are painted in broad, creamy strokes, with grey shadows in the folds. The article stresses that this is not a dressing gown, so the meaning of the costume is still open."),
+sp(.85,.2,.15,"A dark ground","The background is a plain dark brown, giving no clue to a setting. Titian's focus is entirely on the figure, and the simple ground made the picture easy for printmakers to reproduce."),
+])
+
+N['Q595707']=dict(about="""A young woman with a thin white veil over her dark hair looks away from us, a fur-trimmed red cloak open in front of her, against a dark ground and a halo of laurel branches. Giorgione's Laura of 1506 is the only painting by him that he signed and dated, and it shows his break with Bellini's models in favour of Leonardo's softer manner.
+It was commissioned by a man named Giacomo, whose name is written on the back. The sitter is called Laura from the laurel, and the Kunsthistorisches Museum in Vienna suggests she is Laura di Noves, Petrarch's beloved, though that is unproven. She may also be a courtesan, and her likely resemblance to the model of The Tempest has been noted.""",spots=[
+sp(.5,.1,.15,"The laurel","Branches of laurel frame the woman's head. The leaves give her the name Laura, and recall both Petrarch's Laura and the laurel crown of poets, though they may simply mark her as a bride."),
+sp(.64,.56,.1,"A thin white veil","A transparent veil is wrapped over her hair and falls across her shoulder. Giorgione paints it as a pale, almost glassy haze, with a single loose strand of hair adding an erotic touch."),
+sp(0.58,0.8,0.08,"A fur-lined cloak","The soft brown fur trims the opening of the cloak. Giorgione's tactile treatment of the fur and the velvet reflects the Venetian taste for rich materials, and for a sensuous finish."),
+sp(.85,.84,.12,"The red cloak","A large mass of crimson cloak fills the lower right. It is the only strong colour in the dark picture, and it signals a bride's status according to some readings."),
+sp(.1,.9,.06,"A hand with leaves","At the bottom left, her hand holds a few leaves, which echo the laurel above. The gesture links the figure with the plants behind her and with the theme of love or marriage."),
+])
+
+N['Q2628761']=dict(about="""The three kings come to the stable at Bethlehem: an old man kneels to kiss the Child's hand, a long-haired king with a golden cup stands behind him, and a black king in a blue cloak stands apart at the right, holding a gilded orb. Dürer's panel was commissioned by Frederick the Wise for the Schlosskirche at Wittenberg, and combines northern detail with Italian composition.
+The second king has Dürer's own features. In 1603 Christian II of Saxony gave it to Emperor Rudolf II. It stayed in the imperial collection in Vienna until 1792, when Luigi Lanzi of the Uffizi traded Fra Bartolomeo's Presentation for it. Heinrich Wölfflin called it the first completely lucid painting in German art.""",spots=[
+sp(.69,.42,.12,"The third king","The black Magus stands in contrapposto at the right, outside the architecture and set against nature. Dürer drew his pose from Adam in the 1504 engraving, and his gaze moves the viewer's eye around the picture."),
+sp(.46,.3,.1,"The artist as a king","The second Magus, with his long golden hair and beard, is Dürer's self-portrait. He holds a gilded cup, and a tradition of using real sitters for the kings made the device unremarkable."),
+sp(.2,.65,.15,"Mary and the Child","Mary in her deep blue robe sits at the left, holding the Child as the old king reaches for his hand. The group forms one corner of a pyramid of figures, counterbalanced by the black king."),
+sp(.13,.56,.06,"An ox in the stable","An ox looks in over the manger at the left. Dürer paints the animals in the stable and the plants scattered below with the precision of his prints, and they add everyday realism."),
+sp(.4,.1,.15,"Broken arches","Ruined arches and walls rise behind the kings, and others are only partly visible. Dürer's perspective avoids a fixed structure, so that nature can take over the space, as the article observes."),
+sp(.84,.5,.08,"Riders in the distance","Far behind, horsemen in a procession pass beneath ruined arches and a hill town. The distant train of the Magi's court adds a sense of diplomacy and ceremony."),
+sp(.9,.96,.05,"A beetle at the corner","In the lower right, a stag beetle crawls across the stonework among plants. Dürer, famous for detailed studies of insects and plants, scatters such small details through the foreground."),
+])
+
+N['Q2400652']=dict(about="""A ragged traveller with one shoe off and a basket on his back strides past an inn, where a couple embrace in the doorway, while a dog snaps at his leg. The Wayfarer is a round panel of about 1500 by Hieronymus Bosch, 71.5 centimetres across, now in the Boijmans Van Beuningen museum in Rotterdam. It is a fragment of a lost triptych or diptych.
+The others are the Ship of Fools, Death and the Miser and the Allegory of Gluttony and Lust. He resembles a Haywain Triptych figure, and may be choosing between the virtuous gate at the right and the house of vice at the left, or he may be a returning prodigal son. Tim Storrier's self-portrait after it won the 2012 Archibald Prize.""",spots=[
+sp(.52,.42,.14,"The wayfarer","The traveller's clothes are torn, one shoe is a slipper, and he carries a staff, a basket and cooking pots. He looks back over his shoulder, as if tempted by what he is leaving or fleeing."),
+sp(.23,.36,.15,"The inn of vice","A dilapidated house with a sagging roof has a couple at the door and a drinker at an upper window. It stands for the life of debauchery that the traveller may be rejecting or returning from."),
+sp(.73,.64,.1,"The gate on the right","A wooden gate opens onto a field, where a cow grazes. The gate and the open countryside are read as the path of virtue, and the traveller's raised arm points in its direction."),
+sp(.25,.7,.06,"A snarling dog","A dog with a spiked collar snaps at the wayfarer's leg. It is a threat from behind, and in the story it may stand for the dangers on the road, or for the pursuit of sin."),
+sp(.12,.63,.05,"A pig at a trough","In the left foreground a pig feeds at a trough, a sign of the swinelike life at the inn. A pig and trough would also remind viewers of the Prodigal Son's story."),
+sp(.7,.2,.1,"A tree with a hung hat","A slender tree in leaf rises at the right, with a hat or pouch hung on the branch. The tree and the wide empty landscape give the round picture its spacious sky."),
+])
+
+N['Q642198']=dict(about="""In an Italian street of marble, brick and gold ornament, the archangel Gabriel kneels beside a bishop saint, Emidius, who holds a model of his town, while across a wall the Virgin kneels at her prayer desk in a side room. A ray of light falls from the upper left through a hole in the building to her. Crivelli's Annunciation, signed and dated 1486, is one of his earliest works after he settled in the Marches.
+It celebrated the self-government granted to Ascoli Piceno by Pope Sixtus IV in 1482. It stood in the Annunziata church until 1811, when it went to the Brera in Milan. Sold in 1820, it reached England and was given to the National Gallery in 1864 by Lord Taunton.""",spots=[
+sp(.3,.72,.07,"A model of Ascoli","Saint Emidius, the town's patron, holds up a small model of Ascoli Piceno to the angel. The article calls it a detailed physical model, and it makes the patron's town part of the sacred scene."),
+sp(.72,.72,.07,"Mary at her desk","The Virgin kneels in a small room beyond a wall, reading an open book believed to be Isaiah's prophecy. The separation from Gabriel by architecture is one of the picture's peculiar features."),
+sp(.26,.15,.06,"The Holy Spirit's ray","In the clouds at the upper left, golden light breaks through and passes into Mary's room. The beam represents the conception of Christ, and is a conventional sign of the Annunciation."),
+sp(.83,.17,.05,"A peacock on the wall","A peacock perches on a balcony railing above a hanging carpet. Such details are typical of Crivelli's taste for ornament, and the peacock traditionally symbolises immortality."),
+sp(.73,.5,.05,"A flask in the bedroom","On a shelf in Mary's room stands a clear glass flask of water. The flask and the closed passage on the left are conventional references to her virginity."),
+sp(.5,.97,.1,"The inscription","At the bottom of the panel an inscription, Libertas Ecclesiastica, refers to the freedom granted by Sixtus IV. The altarpiece is a civic celebration as well as a religious image."),
+])
+
+N['Q2568873']=dict(about="""Adam and Eve stand beside a tree laden with apples in a green meadow, while a creature with a woman's head and a lizard's body twists up the trunk to tempt them. This is the left half of Hugo van der Goes's Vienna Diptych, the Fall of Man, painted in the second half of the 15th century. The right half shows the Lamentation over the dead Christ.
+Wolfgang Kermer called it unique for setting Fall against Redemption. The serpent walks on two legs, since it was thought upright before God's curse, and human-headed serpents date from the late 13th century. Saint Genevieve is painted on the back, and a 17th-century Habsburg coat of arms suggests who owned it.""",spots=[
+sp(.78,.68,.1,"The salamander serpent","The tempter is a bipedal, salamander-like creature with a human head, wound against the trunk. Medieval thinkers believed the serpent could walk until it was cursed, so Hugo gave it legs."),
+sp(.55,.15,.18,"The tree of knowledge","The tree is thick with dark leaves and red apples, painted with the clarity of Flemish panel painting. Every leaf is separately drawn, and the tree's dense canopy closes the top of the panel."),
+sp(.8,.33,.05,"The fruit in reach","At the right, an arm stretches up to the branch where an apple hangs. This is the decisive moment of the story, and in the diptych it is paired with Christ's death on the other panel."),
+sp(.9,.5,.1,"A distant landscape","Behind the tree a pale blue valley and green hills recede to a hazy horizon. The Edenic landscape of meadows and woods is typical of the Flemish interest in natural detail."),
+sp(0.45,0.93,0.07,"A flowering meadow","At the bottom the ground is dotted with small flowers and leaves, painted with botanical care. The carpet of plants sets the scene in the garden of Eden, and it grounds the figures."),
+])
