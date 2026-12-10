@@ -308,6 +308,49 @@ main{display:grid;grid-template-columns:minmax(0,2fr) minmax(360px,1fr);min-heig
 }
 </style>
 
+<style id="ui2">
+#tools{gap:12px}
+#bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+#qw{position:relative;flex:0 0 auto;width:20ch;max-width:100%}
+#q{min-height:42px;font-size:15px}
+#bar select{min-height:42px;border-radius:10px;border:1px solid var(--line);background:var(--bg2);padding:0 8px;font-size:14px;color:var(--ink)}
+#countRow{display:flex;align-items:center;gap:8px;flex-wrap:wrap}#countRow #count{margin-right:auto}#countRow .chip{min-height:32px;font-size:13px;padding:0 12px}
+#fMv{width:176px}#fAr{width:146px}#fKw{width:132px}
+#bar select.on{border-color:var(--gilt);color:var(--gilt)}
+#bar select option{color:#111;background:#fff}
+#bar .chip{min-height:42px}
+#sug{position:absolute;left:0;top:calc(100% + 4px);z-index:20;width:min(360px,86vw);max-height:60vh;overflow:auto;background:#1b1812;border:1px solid var(--line);border-radius:10px;box-shadow:0 14px 34px rgba(0,0,0,.55);display:none;padding:4px}
+#sug.show{display:block}
+#sug h4{margin:8px 10px 2px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);font-weight:600}
+#sug button{display:block;width:100%;text-align:left;border:0;background:none;padding:8px 10px;border-radius:7px;font-size:14px;line-height:1.3}
+#sug button small{display:block;color:var(--mute);font-size:12px}
+#sug button.on,#sug button:hover{background:rgba(212,171,85,.18)}
+#sug mark{background:none;color:var(--gilt);font-weight:600}
+#tl{display:grid;gap:2px}
+#tlHead{display:flex;align-items:baseline;gap:10px;font-size:13px;color:var(--mute)}
+#tlHead b{color:var(--ink);font-weight:600}
+#tlTxt{color:var(--gilt)}
+#tlReset{margin-left:auto;border:0;background:none;color:var(--mute);font-size:13px;text-decoration:underline}
+#tlBox{position:relative;height:56px}
+#tlSvg{position:absolute;inset:0 0 14px 0;width:100%;height:calc(100% - 14px)}
+#tlBox input[type=range]{position:absolute;left:0;right:0;bottom:0;width:100%;height:18px;margin:0;background:none;pointer-events:none;-webkit-appearance:none;appearance:none}
+#tlBox input[type=range]::-webkit-slider-runnable-track{height:2px;background:var(--line)}
+#tlBox input[type=range]::-moz-range-track{height:2px;background:var(--line)}
+#tlBox input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;pointer-events:auto;width:14px;height:18px;border-radius:4px;background:var(--gilt);border:2px solid #1a140a;margin-top:-8px;cursor:ew-resize}
+#tlBox input[type=range]::-moz-range-thumb{pointer-events:auto;width:10px;height:14px;border-radius:4px;background:var(--gilt);border:2px solid #1a140a;cursor:ew-resize}
+#tlTicks{position:relative;height:14px;font-size:11px;color:var(--mute)}
+#tlTicks span{position:absolute;transform:translateX(-50%);white-space:nowrap}
+#grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:18px 16px;padding-top:10px}
+.tile{transition:transform .18s ease;z-index:0}
+.tile .im{height:200px;transition:box-shadow .18s ease,border-color .15s}
+.tile b{font-size:15px}
+.tile .lcb{top:168px}
+.tile .inf{bottom:62px}
+@media(hover:hover){.tile:hover,.tile:focus-visible{transform:scale(1.07);z-index:4}.tile:hover .im{box-shadow:0 14px 30px rgba(0,0,0,.6)}}
+@media(max-width:1250px){#grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:900px){#grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 12px}.tile .im{height:170px}.tile .lcb{top:138px}}
+@media(max-width:560px){#grid{grid-template-columns:repeat(2,minmax(0,1fr))}.tile .im{height:160px}.tile .lcb{top:128px}#fMv,#fAr,#fKw{width:46%}}
+</style>
 <div id="app">
  <header>
   <h1>Gallery <span>Maker</span></h1>
@@ -319,9 +362,19 @@ main{display:grid;grid-template-columns:minmax(0,2fr) minmax(360px,1fr);min-heig
  <main>
   <section id="lib" aria-label="Painting library">
    <div id="tools">
-    <input id="q" type="search" placeholder="Search all paintings and prints: artist, title, subject…" aria-label="Search paintings">
-    <div id="chips" role="group" aria-label="Period"></div>
-    <div id="count">Loading the library…</div>
+    <div id="bar">
+     <div id="qw"><input id="q" type="search" placeholder="Search…" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="sug" aria-label="Search paintings, artists and subjects"><div id="sug" role="listbox"></div></div>
+     <button class="chip" id="fAll" aria-pressed="true">All</button>
+     <select id="fMv" aria-label="Movement"></select>
+     <select id="fAr" aria-label="Artist"></select>
+     <select id="fKw" aria-label="Keyword"></select>
+    </div>
+    <div id="tl" aria-label="Timeline">
+     <div id="tlHead"><b>Timeline</b><span id="tlTxt"></span><button id="tlReset" hidden>Reset</button></div>
+     <div id="tlBox"><svg id="tlSvg" viewBox="0 0 280 40" preserveAspectRatio="none" aria-hidden="true"></svg><input type="range" id="tlA" aria-label="From year"><input type="range" id="tlB" aria-label="To year"></div>
+     <div id="tlTicks" aria-hidden="true"></div>
+    </div>
+    <div id="countRow"><div id="count">Loading the library…</div><button class="chip" id="fDet" aria-pressed="false" title="Only paintings with close-up details">✦ Close-ups only</button><button class="chip" id="fMine" aria-pressed="false" title="Only paintings hung in your gallery">In my gallery</button></div>
    </div>
    <div id="grid"></div>
   </section>
@@ -495,7 +548,7 @@ let SPOTS=true;try{SPOTS=localStorage.getItem("gm-spots")!=="off"}catch(e){}
 const STYLES=[["ng","Victorian picture gallery","Damask walls, gilded frames and a skylit cove ceiling, like a great 19th-century picture gallery."],["louvre","Grand gallery","Marble columns, arched doorways and a long vaulted skylight, like a palace gallery."],["frick","Townhouse collection","Wood panelling, rugs and a chandelier, like a private collector's house."],["modern","Modern white gallery","White walls, polished concrete and track lighting."]];
 const th=id=>TH[id]||"data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7";
 let G=load()||blank();
-let act=0,period="All",query="";
+let act=0;
 
 function blank(){return{title:"",forN:"",fromN:"",style:"ng",hang:"classic",rooms:[{name:"Room one",c:0,items:[]}]}}
 function load(){try{const s=localStorage.getItem("gm-draft");return s?JSON.parse(s):null}catch(e){return null}}
@@ -581,19 +634,85 @@ addEventListener("keydown",e=>{if(!LC.id)return;const n=NOTES[LC.id];if(e.key===
  else if(n&&(e.key==="ArrowLeft"||e.key==="ArrowUp")){e.preventDefault();lcSel(LC.sel<=0?n.spots.length-1:LC.sel-1)}},true);
 
 // ---------- library ----------
-const PERIODS=["All","✦ With close-up details","Medieval and early Renaissance","Renaissance","Baroque and Golden Age","Rococo and Enlightenment","Romantic era","Impressionist era and after","Modern art to 1930","Sculpture","Botanical prints","In my gallery"];
-const CHIP_IMG={"All":"Q45585","✦ With close-up details":"Q321303","Medieval and early Renaissance":"Q2016193","Renaissance":"Q12418","Baroque and Golden Age":"Q219831","Rococo and Enlightenment":"Q531329","Romantic era":"Q311243","Impressionist era and after":"Q328523","Modern art to 1930":"Q2990634","Botanical prints":"B21","Sculpture":"S4"};
-function renderChips(){$("chips").innerHTML=PERIODS.map(p=>{const id=CHIP_IMG[p],u=id&&TH[id];return `<button class="chip" aria-pressed="${p===period}" data-p="${p}"${u?` style="background-image:url('${u}')"`:""}>${p}</button>`}).join("")}
-renderChips();
-$("chips").onclick=e=>{const b=e.target.closest(".chip");if(!b)return;period=b.dataset.p;for(const c of $("chips").children)c.setAttribute("aria-pressed",c===b);renderGrid()};
-$("q").oninput=e=>{query=e.target.value.trim().toLowerCase();renderGrid()};
-function matches(r){
- if(period==="✦ With close-up details"){if(!NOTES[r.id])return false}else if(period==="In my gallery"){if(roomOfItem(r.id)<0)return false}else if(period!=="All"&&r.p!==period)return false;
- if(!query)return true;return r.s.includes(query)}
-function renderGrid(){
- const list=LIB.filter(matches);
- $("count").textContent=`${list.length} painting${list.length===1?"":"s"}`+(query?` matching “${query}”`:"")+(period!=="All"?` · ${period}`:"");
- $("grid").innerHTML=list.map(r=>{const k=roomOfItem(r.id);return `<button class="tile${k>=0?" on":""}" data-id="${r.id}" aria-label="${esc(r.t)} by ${esc(r.a||"unknown artist")}${k>=0?", in room "+(k+1):""}"><div class="im"><img src="${th(r.id)}" alt=""></div>${k>=0?`<span class="badge">Room ${k+1}</span>`:""}<span class="add" data-add="1" role="button" title="${k>=0?"Take down":"Hang in the selected room"}">${k>=0?"−":"+"}</span><span class="inf" data-inf="1" aria-hidden="true">i</span>${NOTES[r.id]?`<span class="lcb" data-lc="1" role="button" aria-label="Look closer">✦ ${NOTES[r.id].spots.length}</span>`:""}<b>${esc(r.t)}</b><small>${esc(r.a||"Unknown artist")}${r.y?" · "+esc(r.y):""}</small></button>`}).join("")||`<div class="empty" style="grid-column:1/-1">No paintings match. Try another word, or choose “All”.</div>`}
+let TAGS={};
+const F={mv:"",ar:"",kw:"",y0:null,y1:null,det:false,mine:false,q:""};
+const YMIN=1250,YMAX=1935,BIN=25;
+const MVORDER=["Medieval and Gothic","Renaissance","Mannerism","Baroque","Ukiyo-e","Rococo","Neoclassicism","Romanticism","Pre-Raphaelite Brotherhood","Realism","Academic art","Orientalism","Barbizon School","Aesthetic Movement","Arts and Crafts Movement","Impressionism","Symbolism","Neo-Impressionism","Pointillism","Post-Impressionism","Nabis","Art Nouveau","Naïve art","Fauvism","Expressionism","Cubism","Futurism","Vorticism","Suprematism","Constructivism","Dadaism","De Stijl","Neoplasticism","Bauhaus","Art Deco","Modernism","Abstract art","Harlem Renaissance","New Objectivity","Regionalism","Surrealism","Social Realism","Abstract Expressionism","Botanical illustration","Classical antiquity","Non-Western art"];
+const PART=new Set(["van","von","de","da","del","della","di","le","la","du","der","den","ten","ter","el","al"]);
+const NAMEFIX={"Curtis's Botanical Magazine":["Curtis's Botanical Magazine",""],"after Myron":["Myron","after"],"Unknown Greek sculptor":["Unknown Greek sculptor",""],"Joseph Wright of Derby":["Wright of Derby","Joseph"],"Giuseppe Pellizza da Volpedo":["Pellizza da Volpedo","Giuseppe"],"Élisabeth Louise Vigée Le Brun":["Vigée Le Brun","Élisabeth Louise"],"Antonio da Correggio":["Correggio","Antonio da"],"Leonardo da Vinci":["Leonardo da Vinci",""],"Andrea del Verrocchio":["Verrocchio","Andrea del"],"Andrea del Sarto":["Andrea del Sarto",""],"Piero della Francesca":["Piero della Francesca",""],"Amadeo de Souza Cardoso":["de Souza Cardoso","Amadeo"],"Julio Romero de Torres":["Romero de Torres","Julio"],"Tivadar Csontváry Kosztka":["Csontváry Kosztka","Tivadar"],"Osman Hamdi Bey":["Osman Hamdi Bey",""],"Huang Gongwang":["Huang Gongwang",""],"El Greco":["El Greco",""],"Fra Angelico":["Fra Angelico",""]};
+function nameParts(a){if(NAMEFIX[a])return NAMEFIX[a];let t=a.split(" "),suf="";if(t.length>2&&/^the$/i.test(t[t.length-2])&&/^(Elder|Younger)$/.test(t[t.length-1])){suf=" "+t.slice(-2).join(" ");t=t.slice(0,-2)}if(t.length===1)return[t[0]+suf,""];let i=t.length-1;while(i>1&&PART.has(t[i-1].toLowerCase()))i--;return[t.slice(i).join(" ")+suf,t.slice(0,i).join(" ")]}
+const cap1=x=>x.charAt(0).toUpperCase()+x.slice(1);
+const artLabel=a=>{const [sn,gv]=nameParts(a);return cap1(sn)+(gv?", "+gv:"")};
+const yrText=y=>y<0?`${-y} BC`:String(y);
+const pass={mv:r=>!F.mv||r.m.includes(F.mv),ar:r=>!F.ar||r.a===F.ar,kw:r=>!F.kw||r.k.includes(F.kw),yr:r=>(F.y0===null||r.yr>=F.y0)&&(F.y1===null||r.yr<=F.y1),det:r=>!F.det||!!NOTES[r.id],mine:r=>!F.mine||roomOfItem(r.id)>=0,q:r=>!F.q||r.s.includes(F.q)};
+const PK=Object.keys(pass);
+const matches=r=>PK.every(k=>pass[k](r));
+const listWithout=ex=>LIB.filter(r=>PK.every(k=>k===ex||pass[k](r)));
+function tally(list,f){const c=new Map();for(const r of list)for(const v of f(r))c.set(v,(c.get(v)||0)+1);return c}
+function fillSelect(id,all,items,cur){const sel=$(id);const h=`<option value="">${all}</option>`+items.map(([v,l,n])=>`<option value="${esc(v)}"${v===cur?" selected":""}>${esc(l)} (${n})</option>`).join("");sel.innerHTML=h;sel.value=cur;sel.classList.toggle("on",!!cur)}
+function renderFilters(){
+ const cm=tally(listWithout("mv"),r=>r.m),ca=tally(listWithout("ar"),r=>[r.a]),ck=tally(listWithout("kw"),r=>r.k);
+ fillSelect("fMv","All movements",MVORDER.filter(m=>cm.get(m)||m===F.mv).map(m=>[m,m,cm.get(m)||0]),F.mv);
+ fillSelect("fAr","All artists",[...ca.keys()].filter(Boolean).map(a=>[a,artLabel(a),ca.get(a)]).sort((x,y)=>x[1].localeCompare(y[1],"en",{sensitivity:"base"})).concat(F.ar&&!ca.has(F.ar)?[[F.ar,artLabel(F.ar),0]]:[]),F.ar);
+ fillSelect("fKw","All keywords",[...ck.keys()].map(k=>[k,k,ck.get(k)]).sort((x,y)=>x[0].localeCompare(y[0],"en",{sensitivity:"base"})).concat(F.kw&&!ck.has(F.kw)?[[F.kw,F.kw,0]]:[]),F.kw);
+ $("fDet").setAttribute("aria-pressed",F.det);$("fMine").setAttribute("aria-pressed",F.mine);
+ $("fAll").setAttribute("aria-pressed",!(F.mv||F.ar||F.kw||F.q||F.det||F.mine||F.y0!==null||F.y1!==null));
+ renderTimeline()}
+// timeline
+function renderTimeline(){
+ const nb=Math.ceil((YMAX-YMIN)/BIN),bins=new Array(nb).fill(0);
+ for(const r of listWithout("yr")){bins[Math.max(0,Math.min(nb-1,Math.floor((r.yr-YMIN)/BIN)))]++}
+ const mx=Math.max(1,...bins),lo=F.y0===null?YMIN:F.y0,hi=F.y1===null?YMAX:F.y1;
+ $("tlSvg").setAttribute("viewBox",`0 0 ${nb*10} 40`);
+ $("tlSvg").innerHTML=bins.map((n,i)=>{const h=n?Math.max(2,38*Math.sqrt(n/mx)):0,y0=YMIN+i*BIN,on=y0+BIN>lo&&y0<=hi;return h?`<rect x="${i*10+1}" y="${40-h}" width="8" height="${h}" rx="1.5" fill="${on?"#d4ab55":"#4a4333"}"><title>${i===0?"Before "+(y0+BIN):y0+"–"+(y0+BIN-1)}: ${n}</title></rect>`:""}).join("");
+ const a=$("tlA"),b=$("tlB");a.min=b.min=YMIN;a.max=b.max=YMAX;a.step=b.step=5;if(document.activeElement!==a)a.value=lo;if(document.activeElement!==b)b.value=hi;
+ $("tlTxt").textContent=(F.y0===null&&F.y1===null)?"All dates":`${F.y0===null?"Earliest":yrText(F.y0)} to ${F.y1===null?"1930s":yrText(F.y1)}`;
+ $("tlReset").hidden=F.y0===null&&F.y1===null}
+{let tk="";for(let y=1300;y<=1900;y+=100)tk+=`<span style="left:${(y-YMIN)/(YMAX-YMIN)*100}%">${y}</span>`;$("tlTicks").innerHTML=tk}
+function tlInput(e){let lo=+$("tlA").value,hi=+$("tlB").value;if(lo>hi){if(e.target.id==="tlA"){lo=hi;$("tlA").value=lo}else{hi=lo;$("tlB").value=hi}}F.y0=lo<=YMIN?null:lo;F.y1=hi>=YMAX?null:hi;refresh(true)}
+$("tlA").oninput=tlInput;$("tlB").oninput=tlInput;
+$("tlReset").onclick=()=>{F.y0=F.y1=null;refresh()};
+// selects, toggles
+$("fMv").onchange=e=>{F.mv=e.target.value;refresh()};$("fAr").onchange=e=>{F.ar=e.target.value;refresh()};$("fKw").onchange=e=>{F.kw=e.target.value;refresh()};
+$("fDet").onclick=()=>{F.det=!F.det;refresh()};$("fMine").onclick=()=>{F.mine=!F.mine;refresh()};
+$("fAll").onclick=()=>{Object.assign(F,{mv:"",ar:"",kw:"",y0:null,y1:null,det:false,mine:false,q:""});$("q").value="";hideSug();refresh()};
+// search with suggestions
+let SUG=[],sugI=-1;
+function hideSug(){$("sug").classList.remove("show");$("q").setAttribute("aria-expanded","false");sugI=-1}
+function hl(t,q){const i=t.toLowerCase().indexOf(q);return i<0?esc(t):esc(t.slice(0,i))+"<mark>"+esc(t.slice(i,i+q.length))+"</mark>"+esc(t.slice(i+q.length))}
+function sc(t,q){t=t.toLowerCase();return t.startsWith(q)?3:t.includes(" "+q)?2:t.includes(q)?1:0}
+function buildSug(q){
+ const out=[],take=(type,head,arr,n)=>{const r=arr.filter(x=>x.sc>0).sort((a,b)=>b.sc-a.sc||a.t.localeCompare(b.t)).slice(0,n);if(r.length){out.push({head});for(const x of r)out.push(Object.assign({type},x))}};
+ const arts=[...new Set(LIB.map(r=>r.a))].filter(Boolean);
+ take("ar","Artists",arts.map(a=>({t:artLabel(a),v:a,sc:Math.max(sc(a,q),sc(artLabel(a),q))})),4);
+ take("ti","Paintings",LIB.map(r=>({t:r.t,v:r.id,sub:r.a,sc:sc(r.t,q)})),6);
+ take("mv","Movements",MVORDER.filter(m=>LIB.some(r=>r.m.includes(m))).map(m=>({t:m,v:m,sc:sc(m,q)})),2);
+ const kws=[...new Set(LIB.flatMap(r=>r.k))];take("kw","Keywords",kws.map(k=>({t:k,v:k,sc:sc(k,q)})),3);
+ return out}
+function showSug(){const q=$("q").value.trim().toLowerCase();if(!q){hideSug();return}SUG=buildSug(q);const el=$("sug");
+ el.innerHTML=SUG.map((x,i)=>x.head?`<h4>${x.head}</h4>`:`<button role="option" data-i="${i}">${hl(x.t,q)}${x.sub?`<small>${esc(x.sub)}</small>`:""}</button>`).join("")||`<h4>No suggestions</h4>`;el.classList.add("show");$("q").setAttribute("aria-expanded","true");sugI=-1}
+function pickSug(x){hideSug();$("q").value="";F.q="";
+ if(x.type==="ti"){openLC(x.v,-1);refresh();return}
+ if(x.type==="ar")F.ar=x.v;else if(x.type==="mv")F.mv=x.v;else F.kw=x.v;refresh()}
+function moveSug(d){const b=[...$("sug").querySelectorAll("button")];if(!b.length)return;sugI=(sugI+d+b.length)%b.length;b.forEach((e,i)=>e.classList.toggle("on",i===sugI));b[sugI].scrollIntoView({block:"nearest"})}
+$("q").oninput=e=>{F.q=e.target.value.trim().toLowerCase();showSug();refresh()};
+$("q").onfocus=()=>{if($("q").value)showSug()};
+$("q").onkeydown=e=>{if(e.key==="ArrowDown"){e.preventDefault();moveSug(1)}else if(e.key==="ArrowUp"){e.preventDefault();moveSug(-1)}else if(e.key==="Enter"){const b=$("sug").querySelectorAll("button")[sugI];if(b){e.preventDefault();pickSug(SUG[+b.dataset.i])}else hideSug()}else if(e.key==="Escape")hideSug()};
+$("sug").onmousedown=e=>{const b=e.target.closest("button");if(b){e.preventDefault();pickSug(SUG[+b.dataset.i])}};
+document.addEventListener("pointerdown",e=>{if(!e.target.closest("#qw"))hideSug()});
+// grid (rendered in chunks so 1000+ paintings stay fast)
+let gridList=[],gridN=0;const CHUNK=120;
+function renderChips(){}
+function tileHTML(r){const k=roomOfItem(r.id);return `<button class="tile${k>=0?" on":""}" data-id="${r.id}" aria-label="${esc(r.t)} by ${esc(r.a||"unknown artist")}${k>=0?", in room "+(k+1):""}"><div class="im"><img src="${th(r.id)}" alt="" loading="lazy" decoding="async"></div>${k>=0?`<span class="badge">Room ${k+1}</span>`:""}<span class="add" data-add="1" role="button" title="${k>=0?"Take down":"Hang in the selected room"}">${k>=0?"−":"+"}</span><span class="inf" data-inf="1" aria-hidden="true">i</span>${NOTES[r.id]?`<span class="lcb" data-lc="1" role="button" aria-label="Look closer">✦ ${NOTES[r.id].spots.length}</span>`:""}<b>${esc(r.t)}</b><small>${esc(r.a||"Unknown artist")}${r.yr<0?" · "+yrText(r.yr):r.y?" · "+esc(r.y):""}</small></button>`}
+function renderGrid(reset){
+ gridList=LIB.filter(matches);const g=$("grid");
+ if(reset){gridN=CHUNK;g.scrollTop=0}else gridN=Math.max(gridN,CHUNK);
+ gridN=Math.min(gridN,gridList.length);const st=g.scrollTop;
+ const bits=[];if(F.q)bits.push(`matching “${F.q}”`);if(F.mv)bits.push(F.mv);if(F.ar)bits.push(artLabel(F.ar));if(F.kw)bits.push(F.kw);if(F.y0!==null||F.y1!==null)bits.push($("tlTxt").textContent);
+ $("count").textContent=`${gridList.length} painting${gridList.length===1?"":"s"}`+(bits.length?" · "+bits.join(" · "):"");
+ g.innerHTML=gridList.slice(0,gridN).map(tileHTML).join("")||`<div class="empty" style="grid-column:1/-1">No paintings match. Try loosening a filter, or press “All”.</div>`;g.scrollTop=st}
+$("grid").addEventListener("scroll",()=>{const g=$("grid");if(gridN<gridList.length&&g.scrollTop+g.clientHeight>g.scrollHeight-700){const a=gridN;gridN=Math.min(gridList.length,gridN+CHUNK);g.insertAdjacentHTML("beforeend",gridList.slice(a,gridN).map(tileHTML).join(""))}},{passive:true});
+function refresh(keepSlider){renderFilters();renderGrid(true)}
 $("grid").addEventListener("click",e=>{const t=e.target.closest(".tile");if(!t)return;const r=BY[t.dataset.id];
  if(e.target.closest("[data-lc]")){e.stopPropagation();hideTip();openLC(r.id,-1);return}
  if(e.target.closest("[data-inf]")){e.stopPropagation();const b=t.getBoundingClientRect();showTip(r,b.left,b.top+40);return}
@@ -610,7 +729,7 @@ function toggle(id){
  if(k>=0){G.rooms[k].items.splice(G.rooms[k].items.indexOf(id),1);toast("Taken down from "+(G.rooms[k].name||"room "+(k+1)))}
  else{const R=G.rooms[act];if(R.items.length>=MAXP){toast("This room is full. Add a new room for more.");return}R.items.push(id);toast("Hung in "+(R.name||"room "+(act+1)))}
  changed()}
-function changed(){save();renderGrid();renderPlan()}
+function changed(){save();renderFilters();renderGrid();renderPlan()}
 
 // ---------- hanging plan ----------
 ["gTitle","gFor","gFrom"].forEach((k,i)=>{const f=["title","forN","fromN"][i];$(k).value=G[f]||"";$(k).oninput=e=>{G[f]=e.target.value;save()}});
@@ -1542,14 +1661,16 @@ function engine(){
 fetch("library.json",{cache:"no-cache"}).then(r=>r.json()).then(async data=>{
  try{NOTES=await (await fetch("notes.json",{cache:"no-cache"})).json()}catch(e){NOTES={}}
  try{INTROS=await (await fetch("intros.json",{cache:"no-cache"})).json()}catch(e){}
- LIB=data.paintings;STARTERS=data.starters||[];$("q").placeholder=`Search ${LIB.length} paintings and prints: artist, title, subject…`;
- for(const r of LIB){BY[r.id]=r;if(r.a&&!BY_ARTIST[r.a])BY_ARTIST[r.a]={ab:r.ab,ad:r.ad};r.y=(String(r.d||"").match(/\d{3,4}/)||[""])[0];r.s=[r.t,r.a,r.p,...(r.mv||[]),...(r.dp||[]),...(r.g||[]),...(r.c||[]),r.d].join(" ").toLowerCase()}
+ try{TAGS=await (await fetch("tags.json",{cache:"no-cache"})).json()}catch(e){TAGS={}}
+ LIB=data.paintings;STARTERS=data.starters||[];$("q").placeholder="Search…";
+ for(const r of LIB){BY[r.id]=r;if(r.a&&!BY_ARTIST[r.a])BY_ARTIST[r.a]={ab:r.ab,ad:r.ad};r.y=(String(r.d||"").match(/\d{3,4}/)||[""])[0];{const t=TAGS[r.id]||{};r.yr=t.y??1800;r.m=t.m||[];r.k=t.k||[]}r.s=[r.t,r.a,r.p,...r.m,...r.k,...(r.mv||[]),...(r.dp||[]),...(r.g||[]),...(r.c||[]),r.d].join(" ").toLowerCase()}
+ LIB.sort((x,y)=>x.yr-y.yr);
  for(const R of G.rooms)R.items=R.items.filter(id=>BY[id]);
  $("starters").innerHTML=STARTERS.map((s,i)=>`<button data-s="${i}" title="${esc(s.title)}">${esc(s.title.replace(/^The /,""))}</button>`).join("");
  $("starters").onclick=e=>{const b=e.target.closest("[data-s]");if(!b)return;const s=STARTERS[+b.dataset.s];
   G={title:s.title,style:s.style||G.style||"ng",hang:s.hang||G.hang||"classic",forN:G.forN,fromN:G.fromN,rooms:s.rooms.map(R=>Object.assign({},R,{items:R.items.filter(id=>BY[id])}))};act=0;
   $("gTitle").value=G.title;changed();toast(`“${s.title}” is hung. Change anything you like.`)};
- renderGrid();renderPlan();
+ renderFilters();renderGrid(true);renderPlan();
  const packs=(data.packs||[]).map(u=>fetch(u).then(r=>r.json()).then(p=>{for(const [id,b64] of Object.entries(p)){const bin=atob(b64),a=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)a[i]=bin.charCodeAt(i);TH[id]=URL.createObjectURL(new Blob([a],{type:"image/jpeg"}))}
   for(const im of document.querySelectorAll("#grid .tile")){const id=im.dataset.id,img=im.querySelector("img");if(TH[id]&&!img.src.startsWith("blob:"))img.src=TH[id]}
   renderPlan();renderChips()}).catch(()=>{}));
