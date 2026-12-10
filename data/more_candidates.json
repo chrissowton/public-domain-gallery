@@ -1,1281 +1,53 @@
 [
 {
-"id": "Q3607521",
-"sitelinks": 18,
-"image": "Henri de Toulouse-Lautrec - At the Moulin Rouge - 1928.610 - Art Institute of Chicago.jpg",
-"title": "At the Moulin Rouge",
-"description": "c.1895 painting by Henri de Toulouse-Lautrec, Art Institute of Chicago",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "1892",
+"id": "Q1197647",
+"sitelinks": 12,
+"image": "Franz Marc 029a.jpg",
+"title": "The Tower of Blue Horses",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1914",
 "collection": [
-"Art Institute of Chicago"
+"Alte Nationalgalerie",
+"\"degenerate art\" collection"
 ],
 "location": [
-"Art Institute of Chicago"
+"\"degenerate art\" collection"
 ],
 "movement": [
-"Post-impressionism"
+"Expressionism"
 ],
-"genre": [
-"genre art"
-],
+"genre": [],
 "medium": [
 "oil paint",
 "canvas"
 ],
-"depicts": [],
-"heightCm": 123.0,
-"widthCm": 141.0,
-"enwiki": "At the Moulin Rouge"
+"depicts": [
+"horse"
+],
+"heightCm": 200.0,
+"widthCm": 130.0,
+"enwiki": "The Tower of Blue Horses"
 },
 {
-"id": "Q3633443",
+"id": "Q2592400",
 "sitelinks": 11,
-"image": "Henri de Toulouse-Lautrec, French - At the Moulin Rouge- The Dance - Google Art Project.jpg",
-"title": "At the Moulin Rouge, The Dance",
-"description": "painting by Henri de Toulouse-Lautrec",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "1890",
+"image": "Franz Marc Blaues Pferd 1911.jpg",
+"title": "Blue Horse I",
+"description": "painting by Franz Marc in the Lenbachhaus, Munich",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1911",
 "collection": [
-"Philadelphia Museum of Art"
+"Lenbachhaus"
 ],
 "location": [
-"Philadelphia Museum of Art"
-],
-"movement": [],
-"genre": [
-"genre art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"dancer",
-"top hat",
-"can can"
-],
-"heightCm": 115.5,
-"widthCm": 150.0,
-"enwiki": "At the Moulin Rouge, The Dance"
-},
-{
-"id": "Q3824633",
-"sitelinks": 9,
-"image": "(Albi) Rousse (La Toilette) - 1889 - Henri de Toulouse-Lautrec - Musée d'Orsay, Paris.jpg",
-"title": "La Toilette",
-"description": "painting by Henri de Toulouse-Lautrec",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "1896",
-"collection": [
-"Musée d'Orsay"
-],
-"location": [
-"Musée d'Orsay"
-],
-"movement": [],
-"genre": [
-"nude",
-"genre art"
-],
-"medium": [
-"oil paint",
-"cardboard"
-],
-"depicts": [
-"fauteuil",
-"woman",
-"nudity",
-"sitting",
-"clothing"
-],
-"heightCm": 67.0,
-"widthCm": 54.0,
-"enwiki": "La Toilette (Toulouse-Lautrec)"
-},
-{
-"id": "Q17429571",
-"sitelinks": 9,
-"image": "Toulouse-Lautrec - La Blanchisseuse.jpg",
-"title": "La Blanchisseuse",
-"description": "painting by Henri de Toulouse-Lautrec",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "1889",
-"collection": [],
-"location": [],
-"movement": [],
-"genre": [
-"genre art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 93.0,
-"widthCm": 75.0,
-"enwiki": "La Blanchisseuse (Toulouse-Lautrec)"
-},
-{
-"id": "Q3607539",
-"sitelinks": 8,
-"image": "(Albi) Au Salon de la rue des Moulins - Henri de Toulouse-Lautrec 1894 MTL.inv180 (small).jpg",
-"title": "In the Salon at the Rue des Moulins",
-"description": "painting by Henri de Toulouse-Lautrec",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "1894",
-"collection": [
-"Musée Toulouse-Lautrec"
-],
-"location": [
-"Musée Toulouse-Lautrec"
-],
-"movement": [],
-"genre": [
-"genre art"
-],
-"medium": [
-"oil paint",
-"cardboard"
-],
-"depicts": [],
-"heightCm": 111.5,
-"widthCm": 132.5,
-"enwiki": null
-},
-{
-"id": "Q3607561",
-"sitelinks": 8,
-"image": "Henri de Toulouse-Lautrec - Equestrienne (At the Cirque Fernando) - 1925.523 - Art Institute of Chicago.jpg",
-"title": "Equestrienne (At the Cirque Fernando)",
-"description": "painting by Henri de Toulouse-Lautrec",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "1888",
-"collection": [
-"Art Institute of Chicago"
-],
-"location": [
-"Art Institute of Chicago"
-],
-"movement": [],
-"genre": [
-"genre art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 98.0,
-"widthCm": 161.0,
-"enwiki": null
-},
-{
-"id": "Q3630732",
-"sitelinks": 8,
-"image": "(Albi) Auto-portrait devant un miroir - 1882 Toulouse-Lautrec - MLT.20.jpg",
-"title": "Self-portrait in front of a mirror",
-"description": "painting by Henri de Toulouse-Lautrec",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "1882",
-"collection": [
-"Musée Toulouse-Lautrec"
-],
-"location": [
-"Musée Toulouse-Lautrec"
-],
-"movement": [],
-"genre": [
-"self-portrait",
-"portrait"
-],
-"medium": [
-"oil paint",
-"cardboard"
-],
-"depicts": [
-"Henri de Toulouse-Lautrec",
-"man"
-],
-"heightCm": 40.5,
-"widthCm": 32.5,
-"enwiki": null
-},
-{
-"id": "Q12899487",
-"sitelinks": 8,
-"image": "Toulouse-Lautrec - The Hangover (Suzanne Valadon), 1887-1889 color corrected.jpg",
-"title": "The Hangover (Suzanne Valadon)",
-"description": "painting by Henri de Toulouse-Lautrec",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "1889",
-"collection": [
-"Fogg Museum",
-"Harvard Art Museums"
-],
-"location": [
-"Fogg Museum"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Suzanne Valadon",
-"hangover"
-],
-"heightCm": 47.0,
-"widthCm": 55.0,
-"enwiki": "The Hangover (Suzanne Valadon)"
-},
-{
-"id": "Q3612977",
-"sitelinks": 6,
-"image": "Henri de Toulouse-Lautrec 024.jpg",
-"title": "Alphonse de Toulouse-Lautrec-Monfa Driving his Mail-Coach in Nice",
-"description": "painting by Henri de Toulouse-Lautrec",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "1880",
-"collection": [
-"Musée des Beaux-Arts de la ville de Paris"
-],
-"location": [
-"Petit Palais"
-],
-"movement": [],
-"genre": [
-"genre art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Alphonse de Toulouse-Lautrec-Monfa"
-],
-"heightCm": 38.5,
-"widthCm": 50.0,
-"enwiki": "Count Alphonse de Toulouse-Lautrec Driving His Mail-Coach"
-},
-{
-"id": "Q12015473",
-"sitelinks": 6,
-"image": "Lautrec in bed 1893.jpg",
-"title": "Le Lit",
-"description": "painting by Henri de Toulouse-Lautrec",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "1892",
-"collection": [
-"Department of Paintings of the Louvre",
-"Musée d'Orsay"
-],
-"location": [
-"Louvre Museum"
-],
-"movement": [],
-"genre": [
-"genre art"
-],
-"medium": [
-"oil paint",
-"cardboard",
-"panel"
-],
-"depicts": [
-"bed",
-"sleep",
-"blanket",
-"bed sheet",
-"woman",
-"brown hair",
-"lying",
-"pillow",
-"bolster",
-"headboard",
-"lesbianism",
-"eye contact"
-],
-"heightCm": 54.0,
-"widthCm": 70.5,
-"enwiki": "Le Lit (Toulouse-Lautrec)"
-},
-{
-"id": "Q19883438",
-"sitelinks": 5,
-"image": "Toulouse-Lautrec - La Goulue at the Moulin Rouge, 1891-92.jpg",
-"title": "La Goulue at the Moulin Rouge",
-"description": "painting by Henri de Toulouse-Lautrec",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": null,
-"collection": [
-"Museum of Modern Art"
-],
-"location": [
-"Museum of Modern Art"
-],
-"movement": [
-"Post-impressionism"
-],
-"genre": [
-"genre art",
-"portrait"
-],
-"medium": [
-"oil paint",
-"cardboard"
-],
-"depicts": [],
-"heightCm": 79.4,
-"widthCm": 59.0,
-"enwiki": null
-},
-{
-"id": "Q6022118",
-"sitelinks": 5,
-"image": "Toulouse-Lautrec - Monsieur Fourcade.jpg",
-"title": "Monsieur Fourcade",
-"description": "painting by Henri de Toulouse-Lautrec",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "1889",
-"collection": [
-"São Paulo Museum of Art",
-"São Paulo Museum of Art"
-],
-"location": [
-"São Paulo Museum of Art"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"pastel",
-"cardboard"
-],
-"depicts": [
-"top hat"
-],
-"heightCm": 77.0,
-"widthCm": 62.0,
-"enwiki": null
-},
-{
-"id": "Q19905264",
-"sitelinks": 5,
-"image": "Henri de Toulouse-Lautrec, The Englishman at the Moulin Rouge, 1892.jpg",
-"title": "The Englishman (William Tom Warrener, 1861–1934) at the Moulin Rouge",
-"description": "painting by Henri de Toulouse-Lautrec (MET, 67.187.108)",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "1892",
-"collection": [
-"Metropolitan Museum of Art"
-],
-"location": [
-"Metropolitan Museum of Art"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"cardboard"
-],
-"depicts": [
-"man",
-"woman"
-],
-"heightCm": 85.7,
-"widthCm": 66.0,
-"enwiki": "The Englishman at the Moulin Rouge"
-},
-{
-"id": "Q27954929",
-"sitelinks": 5,
-"image": "Toulouse-Lautrec, Henri de - Portrait de Suzanne Valadon (Madame Suzanne Valadon, artiste peintre) - Google Art Project.jpg",
-"title": "Portrait of Suzanne Valadon",
-"description": "painting by Henri Toulouse Lautrec",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "1885",
-"collection": [
-"National Museum of Fine Arts, Argentina"
-],
-"location": [
-"National Museum of Fine Arts, Argentina"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Suzanne Valadon"
-],
-"heightCm": 55.0,
-"widthCm": 46.0,
-"enwiki": "Portrait of Suzanne Valadon (Toulouse-Lautrec)"
-},
-{
-"id": "Q28495679",
-"sitelinks": 4,
-"image": "Toulouse Lautrec In bed the kiss.jpg",
-"title": "In bed - the kiss",
-"description": "painting by Toulouse Lautrec",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "1892",
-"collection": [],
-"location": [],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [
-"kiss",
-"couple",
-"lesbian couple"
-],
-"heightCm": 58.5,
-"widthCm": 45.5,
-"enwiki": null
-},
-{
-"id": "Q28497105",
-"sitelinks": 4,
-"image": "Lautrec the kiss 1892.jpg",
-"title": "The Kiss",
-"description": "painting by Henri de Toulouse-Lautrec",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "1892",
-"collection": [],
-"location": [],
-"movement": [],
-"genre": [
-"genre art"
-],
-"medium": [],
-"depicts": [
-"lesbian couple"
-],
-"heightCm": 39.0,
-"widthCm": 58.0,
-"enwiki": null
-},
-{
-"id": "Q32201097",
-"sitelinks": 4,
-"image": "Toulouse-Lautrec -- Femme à l'ombrelle.jpg",
-"title": "Woman with a parasol",
-"description": "painting by Henri de Toulouse-Lautrec",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "1889",
-"collection": [
-"Hermitage Museum"
-],
-"location": [
-"Hermitage Museum"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": 76.6,
-"widthCm": 57.5,
-"enwiki": null
-},
-{
-"id": "Q3821901",
-"sitelinks": 4,
-"image": "(Albi) La Comtesse Adèle de Toulouse-Lautrec dans le salon du Château de Malromé - Toulouse-Lautrec MTL.inv122.jpg",
-"title": "Adéle de Toulouse-Lautrec in the salon at Malromé",
-"description": "painting by Henri de Toulouse-Lautrec",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "1886",
-"collection": [
-"Musée Toulouse-Lautrec"
-],
-"location": [
-"Musée Toulouse-Lautrec"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Adèle Zoë Tapié de Céleyran"
-],
-"heightCm": 59.0,
-"widthCm": 45.0,
-"enwiki": null
-},
-{
-"id": "Q3945755",
-"sitelinks": 4,
-"image": "Au Rat Mort.jpg",
-"title": "In a Private Dining Room",
-"description": "painting by Henri de Toulouse-Lautrec",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "c.1899",
-"collection": [
-"Courtauld Gallery"
-],
-"location": [
-"Courtauld Gallery"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 55.1,
-"widthCm": 46.0,
-"enwiki": null
-},
-{
-"id": "Q5831987",
-"sitelinks": 4,
-"image": "Henri de Toulouse-Lautrec, 1892, Deux femmes dansant au Moulin-Rouge, oil on cardboard, 93 x 80 cm, National Gallery in Prague.jpg",
-"title": "At the Moulin Rouge: Two women waltzing",
-"description": "painting by Henri de Toulouse-Lautrec",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "1892",
-"collection": [
-"National Gallery Prague"
-],
-"location": [
-"Trade Fair Palace"
-],
-"movement": [
-"Post-impressionism"
-],
-"genre": [
-"genre art"
-],
-"medium": [
-"oil paint",
-"cardboard"
-],
-"depicts": [
-"Moulin Rouge",
-"nightlife",
-"woman",
-"dance",
-"waltz",
-"balustrade",
-"Charles Conder",
-"Jane Avril",
-"closed position",
-"partner dance",
-"Montmartre",
-"lesbianism"
-],
-"heightCm": 93.0,
-"widthCm": 80.0,
-"enwiki": null
-},
-{
-"id": "Q5967779",
-"sitelinks": 4,
-"image": "Henri de Toulouse-Lautrec - La rousse avec chemisier blanc.jpg",
-"title": "La Rousse in a White Blouse",
-"description": "painting by Henri de Toulouse-Lautrec",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "1889",
-"collection": [
-"Thyssen-Bornemisza Museum"
-],
-"location": [
-"Thyssen-Bornemisza Museum"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 60.5,
-"widthCm": 50.3,
-"enwiki": null
-},
-{
-"id": "Q17027477",
-"sitelinks": 4,
-"image": "Lautrec the actor henry samary 1889.jpg",
-"title": "Henry Samary de la Comédie Française",
-"description": "painting by Henri de Toulouse-Lautrec",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "1889",
-"collection": [
-"Musée d'Orsay"
-],
-"location": [
-"Musée d'Orsay"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"cardboard"
-],
-"depicts": [
-"Henry Samary",
-"man",
-"standing",
-"top hat",
-"monocle",
-"smile",
-"breeches",
-"stocking",
-"frock coat",
-"actor"
-],
-"heightCm": 75.0,
-"widthCm": 52.0,
-"enwiki": null
-},
-{
-"id": "Q49869220",
-"sitelinks": 3,
-"image": "Toulouse-Lautrec - Paul Viaud.jpg",
-"title": "Paul Viaud em almirante do século XVIII",
-"description": "painting by Henri de Toulouse-Lautrec",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "1901",
-"collection": [
-"São Paulo Museum of Art"
-],
-"location": [
-"São Paulo Museum of Art"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 140.2,
-"widthCm": 155.5,
-"enwiki": null
-},
-{
-"id": "Q64491272",
-"sitelinks": 3,
-"image": "Henri de Toulouse-Lautrec 043.jpg",
-"title": "La danse mauresque by Henri de Toulouse-Lautrec",
-"description": "painting by Henri de Toulouse-Lautrec",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "1895",
-"collection": [
-"Musée d'Orsay"
-],
-"location": [
-"Musée d'Orsay"
-],
-"movement": [],
-"genre": [
-"genre art",
-"self-portrait",
-"group portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"hat",
-"folk dance",
-"woman",
-"Jane Avril",
-"Oscar Wilde",
-"Paris",
-"piano",
-"dress",
-"performing arts",
-"tambourine"
-],
-"heightCm": 285.0,
-"widthCm": 307.5,
-"enwiki": null
-},
-{
-"id": "Q87367872",
-"sitelinks": 3,
-"image": "Henri de Toulouse-Lautrec, 1892, Wadsworth Atheneum.jpg",
-"title": "Jane Avril Leaving the Moulin Rouge",
-"description": "painting by Henri de Toulouse-Lautrec",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "1892",
-"collection": [
-"Wadsworth Atheneum Museum of Art"
-],
-"location": [
-"Wadsworth Atheneum Museum of Art"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"cardboard"
-],
-"depicts": [
-"Jane Avril"
-],
-"heightCm": 85.7,
-"widthCm": 69.9,
-"enwiki": null
-},
-{
-"id": "Q951954",
-"sitelinks": 3,
-"image": "Lautrec the clownesse cha-u-kao at the moulin rouge ii 1895.jpg",
-"title": "The clownesse cha-u-kao at the Moulin Rouge",
-"description": "painting by Henri de Toulouse-Lautrec",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "1895",
-"collection": [
-"Musée d'Orsay"
-],
-"location": [
-"Musée d'Orsay"
-],
-"movement": [],
-"genre": [
-"genre art",
-"portrait"
-],
-"medium": [
-"oil paint",
-"cardboard"
-],
-"depicts": [
-"clown",
-"sitting",
-"woman",
-"Cha-U-Kao",
-"artist"
-],
-"heightCm": 64.0,
-"widthCm": 49.0,
-"enwiki": null
-},
-{
-"id": "Q3937771",
-"sitelinks": 3,
-"image": "Lautrecx07.jpg",
-"title": "Émile Bernard",
-"description": "painting by Henri de Toulouse-Lautrec",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "1885",
-"collection": [
-"National Gallery",
-"Tate"
-],
-"location": [
-"Tate Modern"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Émile Bernard"
-],
-"heightCm": 54.0,
-"widthCm": 44.5,
-"enwiki": null
-},
-{
-"id": "Q17354350",
-"sitelinks": 3,
-"image": "Augustins - Conquête de passage, 1896 - Henri de Toulouse-Lautrec RO 618.jpg",
-"title": "Conquête de passage",
-"description": "painting by Henri de Toulouse-Lautrec",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "1896",
-"collection": [
-"Musée des Augustins"
-],
-"location": [
-"Musée des Augustins"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"paper"
-],
-"depicts": [
-"woman",
-"man",
-"corset",
-"dressing room",
-"sitting"
-],
-"heightCm": 106.0,
-"widthCm": 68.0,
-"enwiki": null
-},
-{
-"id": "Q18030970",
-"sitelinks": 3,
-"image": "(Albi) La modiste, Melle Louise Blouet dite d'Enguin 1900 - Toulouse-Lautrec, MTL.212.jpg",
-"title": "The modiste",
-"description": "painting by Henri de Toulouse-Lautrec",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "1900",
-"collection": [
-"Musée Toulouse-Lautrec"
-],
-"location": [
-"Musée Toulouse-Lautrec"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 61.0,
-"widthCm": 49.5,
-"enwiki": null
-},
-{
-"id": "Q20190438",
-"sitelinks": 3,
-"image": "Rue des Moulins, 1894 sc001208.jpg",
-"title": "Rue des Moulins, 1894",
-"description": "painting by Henri de Toulouse-Lautrec",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "1894",
-"collection": [],
-"location": [],
-"movement": [],
-"genre": [
-"genre art",
-"nude"
-],
-"medium": [],
-"depicts": [],
-"heightCm": 83.5,
-"widthCm": 61.4,
-"enwiki": null
-},
-{
-"id": "Q108333700",
-"sitelinks": 2,
-"image": "Toulouse-Lautrec - Bebedora de ajenjo en Grenelle.jpg",
-"title": "At Grenelle, Absinthe Drinker",
-"description": "painting by Henri Marie De Toulouse Lautrec",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "1886",
-"collection": [
-"Banco de la República",
-"Botero Museum"
-],
-"location": [
-"Botero Museum"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 55.0,
-"widthCm": 49.0,
-"enwiki": "At Grenelle, Absinthe Drinker"
-},
-{
-"id": "Q3602924",
-"sitelinks": 2,
-"image": "Henri de Toulouse-Lautrec 001.jpg",
-"title": "At the Café La Mie",
-"description": "painting by Henri de Toulouse-Lautrec",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "1891",
-"collection": [
-"Museum of Fine Arts Boston"
-],
-"location": [
-"Museum of Fine Arts Boston"
-],
-"movement": [],
-"genre": [
-"genre art"
-],
-"medium": [
-"oil paint",
-"cardboard"
-],
-"depicts": [
-"wine",
-"cup",
-"table",
-"man",
-"woman"
-],
-"heightCm": 53.0,
-"widthCm": 67.9,
-"enwiki": null
-},
-{
-"id": "Q17491728",
-"sitelinks": 2,
-"image": "Henri de Toulouse-Lautrec - Jane Avril Dancing - Google Art Project.jpg",
-"title": "Jeanne avril dansant",
-"description": "painting by Henri de Toulouse-Lautrec, Musée d’Orsay",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "c.1892",
-"collection": [
-"Musée d'Orsay"
-],
-"location": [
-"Musée d'Orsay"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"cardboard"
-],
-"depicts": [
-"bar",
-"hat",
-"folk dance",
-"woman",
-"Jane Avril",
-"dress",
-"performing arts"
-],
-"heightCm": 85.5,
-"widthCm": 45.0,
-"enwiki": null
-},
-{
-"id": "Q18191111",
-"sitelinks": 2,
-"image": "Henri de Toulouse-Lautrec - Les Deux Amies - 106 - Foundation E.G. Bührle Collection.jpg",
-"title": "The Two Girl Friends",
-"description": "painting by Henri de Toulouse-Lautrec",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "1895",
-"collection": [
-"Foundation E.G. Bührle Collection",
-"Kunsthaus Zürich"
-],
-"location": [
-"Foundation E.G. Bührle Collection"
-],
-"movement": [],
-"genre": [
-"lesbianism in erotica"
-],
-"medium": [
-"gouache paint",
-"cardboard"
-],
-"depicts": [
-"woman",
-"lesbian couple",
-"lesbian sexual practices"
-],
-"heightCm": 64.5,
-"widthCm": 84.0,
-"enwiki": null
-},
-{
-"id": "Q19905335",
-"sitelinks": 2,
-"image": "Henri de Toulouse-Lautrec 009.jpg",
-"title": "The Sofa",
-"description": "painting by Henri de Toulouse-Lautrec (MET, 51.33.2)",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "c.1894",
-"collection": [
-"Metropolitan Museum of Art"
-],
-"location": [
-"Metropolitan Museum of Art"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"cardboard"
-],
-"depicts": [
-"woman",
-"couple",
-"prostitute",
-"lesbian couple",
-"lesbian"
-],
-"heightCm": 62.9,
-"widthCm": 81.0,
-"enwiki": null
-},
-{
-"id": "Q113137653",
-"sitelinks": 2,
-"image": "(Albi) Un examen à la faculté de Médecine de Paris - Toulouse-Lautrec 1901 MTL.216.jpg",
-"title": "Examination at faculty of medicine of Paris",
-"description": "painting by Henri de Toulouse-Lautrec",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "1901",
-"collection": [
-"Musée Toulouse-Lautrec"
-],
-"location": [
-"Musée Toulouse-Lautrec"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": 65.0,
-"widthCm": 81.0,
-"enwiki": null
-},
-{
-"id": "Q118181428",
-"sitelinks": 2,
-"image": "(Albi) Cheval blanc GAZELLE - Toulouse-Lautrec.jpg",
-"title": "White horse GAZELLE",
-"description": "painting by Henri de Toulouse-Lautrec",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "1881",
-"collection": [
-"Musée Toulouse-Lautrec"
-],
-"location": [
-"Musée Toulouse-Lautrec"
-],
-"movement": [],
-"genre": [
-"animal art",
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 49.5,
-"widthCm": 56.1,
-"enwiki": null
-},
-{
-"id": "Q28541116",
-"sitelinks": 1,
-"image": "Henri de Toulouse-Lautrec (1864-1901) - The Two Friends (Les Deux Amies) - N05142 - National Gallery.jpg",
-"title": "The Two Friends",
-"description": "painting by Henri de Toulouse-Lautrec (Tate N05142)",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "1894",
-"collection": [
-"Tate",
-"National Gallery"
-],
-"location": [
-"Tate"
-],
-"movement": [],
-"genre": [
-"genre art"
-],
-"medium": [],
-"depicts": [
-"lesbian couple"
-],
-"heightCm": 34.0,
-"widthCm": 47.9,
-"enwiki": null
-},
-{
-"id": "Q28769257",
-"sitelinks": 1,
-"image": "Henri de Toulouse-Lautrec - Study for In the Salon on the Rue des Moulins - Hammer museum.jpg",
-"title": "Study for In the Salon on the Rue des Moulins",
-"description": "painting by Henri de Toulouse-Lautrec",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "1894",
-"collection": [
-"Hammer Museum"
-],
-"location": [
-"Hammer Museum"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"woman"
-],
-"heightCm": 60.8,
-"widthCm": 40.3,
-"enwiki": null
-},
-{
-"id": "Q28769270",
-"sitelinks": 1,
-"image": "Henri de Toulouse-Lautrec, Touc, Seated on a Table, ca. 1879-81, oil on panel (Hammer Museum), cropped.JPG",
-"title": "Touc, Seated on a Table",
-"description": "painting by Henri de Toulouse-Lautrec",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "c.1880",
-"collection": [
-"Hammer Museum"
-],
-"location": [
-"Hammer Museum"
+"Lenbachhaus"
 ],
 "movement": [],
 "genre": [
@@ -1283,88 +55,624 @@
 ],
 "medium": [
 "oil paint",
-"panel"
+"canvas"
 ],
 "depicts": [
-"French Bulldog"
+"horse"
 ],
-"heightCm": 23.5,
-"widthCm": 14.1,
-"enwiki": null
+"heightCm": 112.0,
+"widthCm": 84.5,
+"enwiki": "Blue Horse I"
 },
 {
-"id": "Q28797767",
-"sitelinks": 1,
-"image": "Henri de Toulouse-Lautrec - The Ladies in the Dining Room - Google Art Project.jpg",
-"title": "The Ladies in the Dining Room",
-"description": "painting by Henri de Toulouse-Lautrec",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "1894",
+"id": "Q7754055",
+"sitelinks": 9,
+"image": "1918 Beckmann Nacht anagoria.jpg",
+"title": "The Night",
+"description": "painting by Max Beckmann in the K20, Düsseldorf",
+"artist": "Max Beckmann",
+"artistId": "Q164683",
+"artistBorn": "1884",
+"artistDied": "1950",
+"date": "1918",
 "collection": [
-"Hungarian National Gallery"
+"Kunstsammlung Nordrhein-Westfalen"
 ],
 "location": [
-"Hungarian National Gallery"
+"K20"
+],
+"movement": [
+"Expressionism",
+"New Objectivity"
+],
+"genre": [
+"history painting"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"man"
+],
+"heightCm": 134.0,
+"widthCm": 155.0,
+"enwiki": "The Night (Beckmann)"
+},
+{
+"id": "Q1218349",
+"sitelinks": 8,
+"image": "Franz Marc-The Yellow Cow-1911.jpg",
+"title": "Yellow Cow",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1911",
+"collection": [
+"Solomon R. Guggenheim Museum"
+],
+"location": [
+"Solomon R. Guggenheim Museum"
+],
+"movement": [],
+"genre": [
+"animal art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"cattle",
+"rock",
+"grass"
+],
+"heightCm": 140.5,
+"widthCm": 189.2,
+"enwiki": "Yellow Cow"
+},
+{
+"id": "Q2432407",
+"sitelinks": 8,
+"image": "Franz Marc-The fate of the animals-1913.jpg",
+"title": "The fate of the animals",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1913",
+"collection": [
+"Kunstmuseum Basel",
+"\"degenerate art\" collection"
+],
+"location": [
+"Kunstmuseum Basel"
+],
+"movement": [
+"The Blue Rider"
+],
+"genre": [
+"Expressionism"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 196.0,
+"widthCm": 266.0,
+"enwiki": "Fate of the Animals"
+},
+{
+"id": "Q15461864",
+"sitelinks": 8,
+"image": "Franz Marc 005.jpg",
+"title": "The Large Blue Horses",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1911",
+"collection": [
+"Walker Art Center"
+],
+"location": [
+"Walker Art Center"
+],
+"movement": [],
+"genre": [
+"animal art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 105.73,
+"widthCm": 181.13,
+"enwiki": "Blue Horses"
+},
+{
+"id": "Q22570092",
+"sitelinks": 7,
+"image": "Franz Marc - Il cavallino blu (1912).jpg",
+"title": "Blue horse",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1912",
+"collection": [
+"Saarland Museum"
+],
+"location": [
+"Saarland Museum"
+],
+"movement": [],
+"genre": [
+"animal art"
+],
+"medium": [
+"canvas",
+"oil paint"
+],
+"depicts": [
+"horse"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": "Little Blue Horse"
+},
+{
+"id": "Q52086946",
+"sitelinks": 6,
+"image": "Franz Marc, Moorhütten im Dachauer Moos, 1902.jpg",
+"title": "Moor huts in the Dachau moss",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1902",
+"collection": [
+"Bavarian State Painting Collections"
+],
+"location": [
+"Franz Marc Museum"
 ],
 "movement": [],
 "genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 43.5,
+"widthCm": 73.6,
+"enwiki": "Hut in Dachau Moors"
+},
+{
+"id": "Q4016290",
+"sitelinks": 6,
+"image": "Marc-blue-black fox.jpg",
+"title": "Fox",
+"description": "painting by Franz Marc in the Von der Heydt Museum, Wuppertal",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1911",
+"collection": [
+"Von der Heydt Museum"
+],
+"location": [
+"Von der Heydt Museum"
+],
+"movement": [
+"Expressionism"
+],
+"genre": [
+"animal art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"fox"
+],
+"heightCm": 50.0,
+"widthCm": 63.5,
+"enwiki": "Fox (Marc)"
+},
+{
+"id": "Q28839414",
+"sitelinks": 6,
+"image": "Franz Marc - The Foxes - Google Art Project.jpg",
+"title": "The Foxes",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1913",
+"collection": [
+"Museum Kunstpalast"
+],
+"location": [
+"Museum Kunstpalast"
+],
+"movement": [],
+"genre": [
+"animal art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"fox"
+],
+"heightCm": 88.3,
+"widthCm": 66.4,
+"enwiki": "The Foxes (Marc)"
+},
+{
+"id": "Q52086913",
+"sitelinks": 5,
+"image": "Franz Marc, Der tote Spatz, 1905.jpg",
+"title": "The dead sparrow",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1905",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"panel"
+],
+"depicts": [],
+"heightCm": 13.0,
+"widthCm": 16.5,
+"enwiki": null
+},
+{
+"id": "Q52086994",
+"sitelinks": 5,
+"image": "Marc-Indersdorf.jpg",
+"title": "Indersdorf",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1904",
+"collection": [
+"Lenbachhaus"
+],
+"location": [
+"Lenbachhaus"
+],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": "Indersdorf"
+},
+{
+"id": "Q2267583",
+"sitelinks": 5,
+"image": "Self-Portrait in Tuxedo.jpg",
+"title": "Self-Portrait in Tuxedo",
+"description": "painting by Max Beckmann, Busch-Reisinger Museum",
+"artist": "Max Beckmann",
+"artistId": "Q164683",
+"artistBorn": "1884",
+"artistDied": "1950",
+"date": "1927",
+"collection": [
+"Alte Nationalgalerie",
+"\"degenerate art\" collection"
+],
+"location": [
+"Busch–Reisinger Museum"
+],
+"movement": [
+"Expressionism",
+"New Objectivity"
+],
+"genre": [
+"self-portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Max Beckmann",
+"tuxedo"
+],
+"heightCm": 139.5,
+"widthCm": 95.5,
+"enwiki": "Self-Portrait in Tuxedo"
+},
+{
+"id": "Q2872719",
+"sitelinks": 5,
+"image": "Beckmann - Self-portrait with Red Scarf (1917).jpg",
+"title": "Self-Portrait with Red Scarf",
+"description": "painting by Max Beckmann (1884 - 1950)",
+"artist": "Max Beckmann",
+"artistId": "Q164683",
+"artistBorn": "1884",
+"artistDied": "1950",
+"date": "1917",
+"collection": [
+"Staatsgalerie Stuttgart",
+"\"degenerate art\" collection"
+],
+"location": [
+"Staatsgalerie Stuttgart"
+],
+"movement": [],
+"genre": [
+"self-portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Max Beckmann"
+],
+"heightCm": 80.0,
+"widthCm": 60.0,
+"enwiki": "Self-Portrait with Red Scarf"
+},
+{
+"id": "Q107980301",
+"sitelinks": 5,
+"image": "Beckmann - Tiedemann, 0018.jpg",
+"title": "Young Men by the Sea",
+"description": "painting by Max Beckmann",
+"artist": "Max Beckmann",
+"artistId": "Q164683",
+"artistBorn": "1884",
+"artistDied": "1950",
+"date": "1905",
+"collection": [
+"Klassik Stiftung Weimar"
+],
+"location": [
+"Schloss Weimar"
+],
+"movement": [],
+"genre": [
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": "Young Men by the Sea"
+},
+{
+"id": "Q18685517",
+"sitelinks": 5,
+"image": "Marc - Der Traum 1912.JPG",
+"title": "The Dream",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1912",
+"collection": [
+"Thyssen-Bornemisza Museum"
+],
+"location": [
+"Thyssen-Bornemisza Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 100.5,
+"widthCm": 135.5,
+"enwiki": null
+},
+{
+"id": "Q30073976",
+"sitelinks": 5,
+"image": "Franz Marc - Zwei Frauen am Berg, 1906.jpg",
+"title": "Two Women on the Hillside",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1906",
+"collection": [
+"Bavarian State Painting Collections"
+],
+"location": [
+"Franz Marc Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas",
+"paperboard"
+],
+"depicts": [
+"Marie Schnür",
+"Maria Marc"
+],
+"heightCm": 16.0,
+"widthCm": 24.6,
+"enwiki": "Two Women on the Hillside"
+},
+{
+"id": "Q52086838",
+"sitelinks": 3,
+"image": "Marc pferd-in-landschaft.jpg",
+"title": "horse in a landscape",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1910",
+"collection": [
+"Museum Folkwang"
+],
+"location": [
+"Museum Folkwang"
+],
+"movement": [],
+"genre": [
+"landscape painting"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"horse",
+"landscape"
+],
+"heightCm": 85.0,
+"widthCm": 112.0,
+"enwiki": null
+},
+{
+"id": "Q52086902",
+"sitelinks": 3,
+"image": "Franz Marc, Wildschweine, 1913, Öl auf Pappe, Museum Ludwig.png",
+"title": "Wild boars",
+"description": "painting by Franz Marc in the Museum Ludwig, Cologne",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1913",
+"collection": [
+"Museum Moritzburg Castle Zeitz",
+"\"degenerate art\" collection"
+],
+"location": [
+"Museum Ludwig"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 73.5,
+"widthCm": 57.5,
+"enwiki": null
+},
+{
+"id": "Q52086999",
+"sitelinks": 3,
+"image": "Marc - Die kleinen gelben Pferde.jpg",
+"title": "The Little Yellow Horses",
+"description": "painting by Franz Marc in the Staatsgalerie Stuttgart",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1912",
+"collection": [
+"Staatsgalerie Stuttgart"
+],
+"location": [
+"Staatsgalerie Stuttgart"
+],
+"movement": [],
+"genre": [
+"animal art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"horse"
+],
+"heightCm": 66.0,
+"widthCm": 104.0,
+"enwiki": null
+},
+{
+"id": "Q101627746",
+"sitelinks": 3,
+"image": "Franz marc bildnis Vater.jpg",
+"title": "Portrait of the Father",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1902",
+"collection": [
+"Lenbachhaus"
+],
+"location": [
+"Lenbachhaus"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
 "medium": [
 "oil paint",
 "paperboard"
 ],
-"depicts": [],
-"heightCm": 60.2,
-"widthCm": 80.7,
+"depicts": [
+"Wilhelm Marc"
+],
+"heightCm": 73.0,
+"widthCm": 50.8,
 "enwiki": null
 },
 {
-"id": "Q32032740",
-"sitelinks": 1,
-"image": "The Sacred Grove by Henri de Toulouse-Lautrec, French, 1884, oil on canvas - Princeton University Art Museum - DSC07014.jpg",
-"title": "Sacred Grove",
-"description": "painting by Henri de Toulouse-Lautrec",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "1884",
+"id": "Q101627755",
+"sitelinks": 3,
+"image": "Franz marc bildnis mutter.jpg",
+"title": "Portrait of the Mother",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1902",
 "collection": [
-"Henry and Rose Pearlman collection",
-"Princeton Art Museum"
+"Lenbachhaus"
 ],
 "location": [
-"Princeton Art Museum"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 172.0,
-"widthCm": 380.0,
-"enwiki": null
-},
-{
-"id": "Q49869146",
-"sitelinks": 1,
-"image": "Portrait of Octave Raquin, by Henri de Toulouse-Lautrec, 1901, oil on canvas - Museu de Arte de São Paulo - DSC07396.jpg",
-"title": "Octave Raquin by Toulouse Lautrec",
-"description": "painting by Henri de Toulouse-Lautrec",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "1901",
-"collection": [
-"São Paulo Museum of Art"
-],
-"location": [
-"São Paulo Museum of Art"
+"Lenbachhaus"
 ],
 "movement": [],
 "genre": [
@@ -1375,387 +683,319 @@
 "canvas"
 ],
 "depicts": [],
-"heightCm": 56.0,
-"widthCm": 46.0,
+"heightCm": 98.5,
+"widthCm": 70.0,
 "enwiki": null
 },
 {
-"id": "Q49869714",
-"sitelinks": 1,
-"image": "Toulouse-Lautrec - Adèle de Toulouse-Lautrec.jpg",
-"title": "Madame Countess Adèle de Toulouse-Lautrec in the Garden of Malromé",
-"description": "painting by Henri de Toulouse-Lautrec",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "1880",
+"id": "Q104523555",
+"sitelinks": 3,
+"image": "Franz Marc - Rehe im Walde II - 2322 - Staatliche Kunsthalle Karlsruhe.jpg",
+"title": "Deer in the forest II",
+"description": "painting by Franz Marc (Karlsruhe 2322)",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1914",
 "collection": [
-"São Paulo Museum of Art"
+"Staatliche Kunsthalle Karlsruhe"
 ],
 "location": [
-"São Paulo Museum of Art"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 55.5,
-"widthCm": 47.0,
-"enwiki": null
-},
-{
-"id": "Q50113232",
-"sitelinks": 1,
-"image": "1886 Toulouse-Lautrec Clown anagoria.JPG",
-"title": "Clown",
-"description": "painting by Henri de Toulouse-Lautrec at the Alte Nationalgalerie, Berlin, Germany",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "c.1886",
-"collection": [
-"Alte Nationalgalerie"
-],
-"location": [
-"Alte Nationalgalerie"
-],
-"movement": [],
-"genre": [
-"genre art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 81.5,
-"widthCm": 57.0,
-"enwiki": null
-},
-{
-"id": "Q66153955",
-"sitelinks": 1,
-"image": "Henri de Toulouse-Lautrec - Messalina - L.1988.62.12 - Henry and Rose Pearlman collection.jpg",
-"title": "Messalina by Henri de Toulouse-Lautrec",
-"description": "painting by Henri de Toulouse-Lautrec",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "1901",
-"collection": [
-"Princeton Art Museum",
-"Henry and Rose Pearlman collection"
-],
-"location": [
-"Princeton Art Museum"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 98.0,
-"widthCm": 79.0,
-"enwiki": null
-},
-{
-"id": "Q66363195",
-"sitelinks": 1,
-"image": "(Albi) - La Loïe Fuller aux-Folies-Bergère - Toulouse-Lautrec (1893) MTL.152.jpg",
-"title": "Loie Fuller at the Folies-Bergère",
-"description": "painting by Henri de Toulouse-Lautrec",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "1893",
-"collection": [
-"Musée Toulouse-Lautrec"
-],
-"location": [
-"Musée Toulouse-Lautrec"
+"Staatliche Kunsthalle Karlsruhe"
 ],
 "movement": [],
 "genre": [],
 "medium": [],
-"depicts": [
-"Loïe Fuller"
-],
-"heightCm": 63.0,
-"widthCm": 45.5,
-"enwiki": null
-},
-{
-"id": "Q80989451",
-"sitelinks": 1,
-"image": "Toulouse-Lautrec - A Woman Seated in a Garden, about 1890.jpg",
-"title": "A Woman Seated in a Garden",
-"description": "painting by Henri de Toulouse-Lautrec, Barber Institute of Fine Arts",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "c.1890",
-"collection": [
-"Barber Institute of Fine Arts"
-],
-"location": [
-"Barber Institute of Fine Arts"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"cardboard"
-],
 "depicts": [],
-"heightCm": 49.4,
-"widthCm": 31.3,
+"heightCm": 110.5,
+"widthCm": 100.5,
 "enwiki": null
 },
 {
-"id": "Q91932382",
-"sitelinks": 1,
-"image": "Henri de Toulouse-Lautrec 036.jpg",
-"title": "The clownesse Cha-U-Kao at the Moulin Rouge",
-"description": "painting by Henri de Toulouse-Lautrec, Am Römerholz",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "1895",
+"id": "Q25205712",
+"sitelinks": 3,
+"image": "Christ and the Sinner 1851955 .jpg",
+"title": "Christ and the Sinner",
+"description": "painting by Max Beckmann",
+"artist": "Max Beckmann",
+"artistId": "Q164683",
+"artistBorn": "1884",
+"artistDied": "1950",
+"date": "1917",
 "collection": [
-"Museum collection Am Römerholz"
+"Saint Louis Art Museum",
+"\"degenerate art\" collection"
 ],
 "location": [
-"Museum collection Am Römerholz"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint"
-],
-"depicts": [
-"Cha-U-Kao",
-"Moulin Rouge",
-"lesbian couple"
-],
-"heightCm": 64.0,
-"widthCm": 49.0,
-"enwiki": null
-},
-{
-"id": "Q104774030",
-"sitelinks": 1,
-"image": "Henri de Toulouse-Lautrec - Carmen - 1955.525 - Clark Art Institute.tiff",
-"title": "Carmen",
-"description": "painting by Henri de Toulouse-Lautrec",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "c.1884",
-"collection": [
-"Clark Art Institute"
-],
-"location": [
-"Clark Art Institute"
+"Saint Louis Art Museum"
 ],
 "movement": [],
 "genre": [
-"portrait"
+"religious art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 149.2,
+"widthCm": 126.7,
+"enwiki": "Christ and the Woman Taken in Adultery (Beckmann)"
+},
+{
+"id": "Q2358487",
+"sitelinks": 3,
+"image": "Franz Marc - Tiger - G 13320 - Lenbachhaus.jpg",
+"title": "Tiger",
+"description": "painting by Franz Marc in the Lenbachhaus, Munich",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1912",
+"collection": [
+"Lenbachhaus"
+],
+"location": [
+"Lenbachhaus"
+],
+"movement": [
+"Expressionism"
+],
+"genre": [
+"animal art"
 ],
 "medium": [
 "oil paint",
 "canvas"
 ],
 "depicts": [
-"Carmen Gaudin"
+"tiger"
 ],
-"heightCm": 65.0,
-"widthCm": 54.0,
+"heightCm": 111.7,
+"widthCm": 101.8,
 "enwiki": null
 },
 {
-"id": "Q17505777",
-"sitelinks": 1,
-"image": "(Albi) Mademoiselle Dihau au piano - Toulouse-Lautrec - 1890 MTL.132.jpg",
-"title": "Mademoiselle Dihau au piano - Toulouse-Lautrec - 1890 - MTL.132",
-"description": "painting by Henri de Toulouse-Lautrec",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "1890",
+"id": "Q19882763",
+"sitelinks": 3,
+"image": "The Unfortunate Land of Tyrol.jpg",
+"title": "The Unfortunate Land of Tyrol",
+"description": "oil painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1913",
 "collection": [
-"Musée Toulouse-Lautrec"
+"Solomon R. Guggenheim Museum"
 ],
 "location": [
-"Musée Toulouse-Lautrec"
+"Solomon R. Guggenheim Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 131.1,
+"widthCm": 200.0,
+"enwiki": null
+},
+{
+"id": "Q30079025",
+"sitelinks": 3,
+"image": "Franz Marc - Kämpfende Formen 1914.jpg",
+"title": "Fighting forms",
+"description": "painting by Franz Marc in the Pinakothek der Moderne, Munich",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1914",
+"collection": [
+"Bavarian State Painting Collections"
+],
+"location": [
+"Pinakothek der Moderne"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 91.0,
+"widthCm": 131.5,
+"enwiki": null
+},
+{
+"id": "Q30079741",
+"sitelinks": 3,
+"image": "Franz Marc - Tirol 1914.jpg",
+"title": "Tyrol",
+"description": "painting by Franz Marc in the Pinakothek der Moderne, Munich",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1914",
+"collection": [
+"Bavarian State Painting Collections"
+],
+"location": [
+"Pinakothek der Moderne"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 135.7,
+"widthCm": 144.5,
+"enwiki": null
+},
+{
+"id": "Q46937777",
+"sitelinks": 2,
+"image": "Dog Lying in the Snow by Franz Marc (SM 2085).png",
+"title": "Dog Lying in the snow",
+"description": "Franz Marc painting",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1911",
+"collection": [
+"Städel Museum"
+],
+"location": [
+"Städel Museum"
+],
+"movement": [
+"Expressionism"
+],
+"genre": [
+"animal art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"dog",
+"animal"
+],
+"heightCm": 62.5,
+"widthCm": 105.0,
+"enwiki": null
+},
+{
+"id": "Q52083876",
+"sitelinks": 2,
+"image": "Franz Marc - Bildnis Henri Rousseau.jpg",
+"title": "Portrait of Henri Rousseau",
+"description": "underglass painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1911",
+"collection": [
+"Lenbachhaus"
+],
+"location": [
+"Lenbachhaus"
 ],
 "movement": [],
 "genre": [
 "portrait"
 ],
 "medium": [
-"cardboard",
-"oil paint"
+"glass",
+"tin foil"
 ],
 "depicts": [
-"Marie Dihau",
-"woman",
-"sitting",
-"pianist",
-"dress",
-"upright piano",
-"sheet music",
-"brown hair",
-"chignon",
-"stool",
-"bougeoir",
-"candle"
+"Henri Rousseau"
 ],
-"heightCm": 63.0,
-"widthCm": 48.0,
+"heightCm": 15.3,
+"widthCm": 11.4,
 "enwiki": null
 },
 {
-"id": "Q18685999",
-"sitelinks": 1,
-"image": "Henri R. de Toulouse-Lautrec - Two Friends - Google Art Project.jpg",
-"title": "Two Friends",
-"description": "painting by Henri de Toulouse-Lautrec",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "1895",
-"collection": [
-"Staatliche Kunstsammlungen Dresden"
-],
-"location": [
-"Galerie Neue Meister"
-],
+"id": "Q52086949",
+"sitelinks": 2,
+"image": "Marc-kinderbild.jpg",
+"title": "Cat behind a tree",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1911",
+"collection": [],
+"location": [],
 "movement": [],
-"genre": [
-"genre art"
-],
+"genre": [],
 "medium": [],
 "depicts": [
-"lesbian couple",
-"woman"
+"cat"
 ],
-"heightCm": 59.5,
-"widthCm": 81.5,
+"heightCm": null,
+"widthCm": null,
 "enwiki": null
 },
 {
-"id": "Q19912009",
-"sitelinks": 1,
-"image": "Henri de Toulouse-Lautrec, The Streetwalker, ca. 1890–91.jpg",
-"title": "The Streetwalker",
-"description": "painting by Henri de Toulouse-Lautrec (MET, 2003.20.13)",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "c.1890",
+"id": "Q52086991",
+"sitelinks": 2,
+"image": "Franz Marc, Lärchenbäumchen.jpg",
+"title": "Little larch tree",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1908",
 "collection": [
-"Metropolitan Museum of Art"
+"Museum Ludwig",
+"Wallraf–Richartz Museum"
 ],
 "location": [
-"Metropolitan Museum of Art"
+"Museum Ludwig"
 ],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"cardboard"
-],
-"depicts": [
-"woman",
-"portrait"
-],
-"heightCm": 64.8,
-"widthCm": 53.3,
-"enwiki": null
-},
-{
-"id": "Q20189748",
-"sitelinks": 1,
-"image": "Henri de Toulouse-Lautrec, Carmen Gaudin, 1885, NGA 52229.jpg",
-"title": "Carmen Gaudin",
-"description": "painting by Henri de Toulouse-Lautrec",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "1885",
-"collection": [],
-"location": [],
 "movement": [],
 "genre": [],
 "medium": [
-"oil paint",
-"panel"
-],
-"depicts": [
-"Carmen Gaudin"
-],
-"heightCm": 23.8,
-"widthCm": 14.9,
-"enwiki": null
-},
-{
-"id": "Q20190306",
-"sitelinks": 1,
-"image": "Henri de Toulouse-Lautrec - A Corner of the Moulin de la Galette - Google Art Project.jpg",
-"title": "A Corner of the Moulin de la Galette",
-"description": "painting by Henri de Toulouse-Lautrec",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "1892",
-"collection": [],
-"location": [],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"cardboard"
+"canvas",
+"oil paint"
 ],
 "depicts": [],
 "heightCm": 100.0,
-"widthCm": 89.2,
+"widthCm": 71.0,
 "enwiki": null
 },
 {
-"id": "Q20268479",
-"sitelinks": 1,
-"image": "Henri de Toulouse-Lautrec - Moulin de la Galette - 1933.458 - Art Institute of Chicago.jpg",
-"title": "Moulin de la Galette",
-"description": "painting by Henri de Toulouse-Lautrec",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "1889",
+"id": "Q1198022",
+"sitelinks": 2,
+"image": "Beckmann - Tiedemann, 0294.jpg",
+"title": "The Wendelsveg",
+"description": "painting by Max Beckmann",
+"artist": "Max Beckmann",
+"artistId": "Q164683",
+"artistBorn": "1884",
+"artistDied": "1950",
+"date": "1928",
 "collection": [
-"Art Institute of Chicago"
+"Kunsthalle Kiel"
 ],
 "location": [
-"Art Institute of Chicago"
+"Kunsthalle Kiel"
 ],
 "movement": [],
 "genre": [],
@@ -1766,24 +1006,88 @@
 "depicts": [],
 "heightCm": null,
 "widthCm": null,
+"enwiki": "The Wendelsveg in Frankfurt am Main"
+},
+{
+"id": "Q19883772",
+"sitelinks": 2,
+"image": "Descent from the Cross .PNG",
+"title": "Descent from the Cross",
+"description": "painting by Max Beckmann",
+"artist": "Max Beckmann",
+"artistId": "Q164683",
+"artistBorn": "1884",
+"artistDied": "1950",
+"date": "1917",
+"collection": [
+"Museum of Modern Art",
+"\"degenerate art\" collection"
+],
+"location": [
+"Museum of Modern Art"
+],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Descent from the Cross",
+"Jesus Christ"
+],
+"heightCm": 151.0,
+"widthCm": 129.0,
+"enwiki": "Descent from the Cross (Beckmann)"
+},
+{
+"id": "Q2658275",
+"sitelinks": 2,
+"image": "Franz Marc - Kühe, rot, grün, gelb - G 13140 - Lenbachhaus.jpg",
+"title": "Cows Red Green Yellow",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1912",
+"collection": [
+"Lenbachhaus"
+],
+"location": [
+"Lenbachhaus"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"cow"
+],
+"heightCm": 62.0,
+"widthCm": 88.0,
 "enwiki": null
 },
 {
-"id": "Q20540063",
-"sitelinks": 1,
-"image": "Henri de Toulouse-Lautrec - Carmen Gaudin in the Artist's Studio - 48.605 - Museum of Fine Arts.jpg",
-"title": "Carmen Gaudin in the Artist's Studio",
-"description": "painting by Henri de Toulouse-Lautrec",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "1888",
+"id": "Q23939735",
+"sitelinks": 2,
+"image": "Franz Marc - Deer in the Forest I - Google Art Project.jpg",
+"title": "Deer in the Forest I",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1913",
 "collection": [
-"Museum of Fine Arts Boston"
+"The Phillips Collection"
 ],
 "location": [
-"Museum of Fine Arts Boston"
+"The Phillips Collection"
 ],
 "movement": [],
 "genre": [],
@@ -1792,146 +1096,220 @@
 "canvas"
 ],
 "depicts": [],
-"heightCm": 55.9,
-"widthCm": 46.7,
+"heightCm": 3.975,
+"widthCm": 4.125,
 "enwiki": null
 },
 {
-"id": "Q21712319",
-"sitelinks": 1,
-"image": "Henri de Toulouse-Lautrec - Les jockeys.jpg",
-"title": "The Jockeys",
-"description": "painting by Henri de Toulouse-Lautrec",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "1882",
+"id": "Q30075679",
+"sitelinks": 2,
+"image": "FRANZ-MARC FRAU-IM-WIND-AM-MEER CC-BY-SA BSTGS 14972.jpg",
+"title": "Woman in the Wind by the Sea",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1907",
 "collection": [
-"Thyssen-Bornemisza Museum"
+"Bavarian State Painting Collections",
+"Germanisches Nationalmuseum"
 ],
 "location": [
-"Thyssen-Bornemisza Museum"
+"Germanisches Nationalmuseum"
 ],
 "movement": [],
 "genre": [],
 "medium": [
 "oil paint",
-"canvas"
+"paper"
 ],
 "depicts": [],
-"heightCm": 64.5,
-"widthCm": 45.0,
+"heightCm": 24.8,
+"widthCm": 15.8,
 "enwiki": null
 },
 {
-"id": "Q110804403",
-"sitelinks": 1,
-"image": "(Albi) Deux femmes demi-nues de dos. Maison de la rue des Moulins - Toulouse-Lautrec (1894).jpg",
-"title": "Deux femmes demi-nues de dos. Maison de la rue des Moulins",
-"description": null,
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "1894",
+"id": "Q46148221",
+"sitelinks": 2,
+"image": "Franz Marc - Das Äffchen - G 14664 - Lenbachhaus.jpg",
+"title": "The Little Monkey",
+"description": "painting by Franz Marc in the Lenbachhaus, Munich",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1912",
 "collection": [
-"Musée Toulouse-Lautrec"
+"Lenbachhaus"
 ],
 "location": [
-"Musée Toulouse-Lautrec"
+"Lenbachhaus"
 ],
 "movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"cardboard"
+"genre": [
+"animal art"
 ],
-"depicts": [
-"lesbian couple"
-],
-"heightCm": 54.0,
-"widthCm": 39.0,
-"enwiki": null
-},
-{
-"id": "Q110804601",
-"sitelinks": 1,
-"image": "Lautrec Les Deux amies.jpg",
-"title": "Les Deux amies par Henri de Toulouse-Lautrec",
-"description": null,
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "1895",
-"collection": [],
-"location": [],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"cardboard"
-],
-"depicts": [
-"lesbian couple"
-],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q111078492",
-"sitelinks": 1,
-"image": "(Albi) La Comtesse Adèle de Toulouse-Lautrec petit déjeune au Château de Malromé - Toulouse-Lautrec vers 1883.jpg",
-"title": "La Comtesse Adèle de Toulouse-Lautrec - breakfast at the Château de Malromé",
-"description": null,
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "1883",
-"collection": [
-"Musée Toulouse-Lautrec"
-],
-"location": [
-"Musée Toulouse-Lautrec"
-],
-"movement": [],
-"genre": [],
 "medium": [
 "oil paint",
 "canvas"
 ],
 "depicts": [
-"Adèle Zoë Tapié de Céleyran"
+"monkey"
 ],
-"heightCm": 93.0,
+"heightCm": 70.4,
+"widthCm": 100.0,
+"enwiki": null
+},
+{
+"id": "Q46158163",
+"sitelinks": 2,
+"image": "Franz Marc - Reh im Walde II - G 13321 - Lenbachhaus.jpg",
+"title": "Deer in the woods II",
+"description": "painting by Franz Marc in the Lenbachhaus, Munich",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1912",
+"collection": [
+"Lenbachhaus"
+],
+"location": [
+"Lenbachhaus"
+],
+"movement": [
+"Expressionism"
+],
+"genre": [],
+"medium": [
+"color",
+"canvas"
+],
+"depicts": [
+"roe deer"
+],
+"heightCm": 110.0,
 "widthCm": 81.0,
 "enwiki": null
 },
 {
-"id": "Q118130341",
-"sitelinks": 1,
-"image": "(Albi) Artilleur sellant son cheval Toulouse-Lautrec 1879 MTL.1.jpg",
-"title": "Artilleryman saddling his horse",
-"description": "painting by Henri de Toulouse-Lautrec",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "1879",
+"id": "Q46160923",
+"sitelinks": 2,
+"image": "Franz Marc - Reh im Klostergarten - G 13323 - Lenbachhaus.jpg",
+"title": "Deer in a Monastery Garden",
+"description": "painting by Franz Marc in the Lenbachhaus, Munich",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1912",
 "collection": [
-"Musée Toulouse-Lautrec"
+"Lenbachhaus"
 ],
 "location": [
-"Musée Toulouse-Lautrec"
+"Lenbachhaus"
 ],
 "movement": [],
 "genre": [],
 "medium": [
 "oil paint",
-"panel"
+"canvas"
+],
+"depicts": [
+"monastic garden",
+"roe deer"
+],
+"heightCm": 75.7,
+"widthCm": 101.0,
+"enwiki": null
+},
+{
+"id": "Q46939331",
+"sitelinks": 1,
+"image": "Gebirge (Mountains) 1911-1912 Franz Marc.jpg",
+"title": "Mountains",
+"description": "Franz Marc painting",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1911",
+"collection": [
+"San Francisco Museum of Modern Art"
+],
+"location": [
+"San Francisco Museum of Modern Art"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"mountain"
+],
+"heightCm": 130.81,
+"widthCm": 100.97,
+"enwiki": null
+},
+{
+"id": "Q46940211",
+"sitelinks": 1,
+"image": "Franz Marc 1914 Animals in a Landscape.jpg",
+"title": "Animals in a Landscape",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1914",
+"collection": [
+"Detroit Institute of Arts"
+],
+"location": [
+"Detroit Institute of Arts"
+],
+"movement": [
+"Expressionism"
+],
+"genre": [
+"landscape painting"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"livestock"
+],
+"heightCm": 110.2,
+"widthCm": 99.7,
+"enwiki": null
+},
+{
+"id": "Q52083872",
+"sitelinks": 1,
+"image": "Marc-deer at dusk.jpg",
+"title": "Deer at dusk",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1909",
+"collection": [
+"Lenbachhaus"
+],
+"location": [
+"Lenbachhaus"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
 ],
 "depicts": [],
 "heightCm": null,
@@ -1939,259 +1317,527 @@
 "enwiki": null
 },
 {
-"id": "Q118179803",
+"id": "Q52083874",
 "sitelinks": 1,
-"image": "(Albi) Etude de nu. Femme assise sur un divan - Toulouse-Lautrec - 1882 - MTL.78.jpg",
-"title": "Nude study. Woman sitting on a couch",
-"description": "painting by Henri de Toulouse-Lautrec",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "1882",
+"image": "Franz Marc Eichbäumchen 1909.jpg",
+"title": "Little oak tree",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1909",
 "collection": [
-"Musée Toulouse-Lautrec"
+"Lenbachhaus"
 ],
 "location": [
-"Musée Toulouse-Lautrec"
+"Lenbachhaus"
 ],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [
+"tree"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q52083877",
+"sitelinks": 1,
+"image": "Franz Marc - Mandrill.jpg",
+"title": "Mandrill",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1913",
+"collection": [
+"Lenbachhaus"
+],
+"location": [
+"Lenbachhaus"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"watercolor paint",
+"tempera",
+"pencil",
+"paper"
+],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q52083911",
+"sitelinks": 1,
+"image": "Marc-cats on a red cloth.jpg",
+"title": "Cats on a red cloth",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "c.1909",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"cat"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q52083912",
+"sitelinks": 1,
+"image": "Franz Marc 013.jpg",
+"title": "The White Cat",
+"description": "oil painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1912",
+"collection": [
+"Moritzburg"
+],
+"location": [
+"Moritzburg"
+],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [
+"white cat"
+],
+"heightCm": 50.0,
+"widthCm": 60.0,
+"enwiki": null
+},
+{
+"id": "Q52083913",
+"sitelinks": 1,
+"image": "Marc maedchen-mit-katze-ii.jpg",
+"title": "Girl with Cat II",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1912",
+"collection": [
+"Franz Marc Museum"
+],
+"location": [
+"Franz Marc Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"cat"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q52083915",
+"sitelinks": 1,
+"image": "Marc - Zwei Katzen, blau und gelb, 1912, Inv. 1746.jpg",
+"title": "Two Cats, Blue and Yellow",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1912",
+"collection": [
+"Kunstmuseum Basel",
+"\"degenerate art\" collection"
+],
+"location": [
+"Kunstmuseum Basel"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"cat"
+],
+"heightCm": 74.0,
+"widthCm": 98.0,
+"enwiki": null
+},
+{
+"id": "Q52083919",
+"sitelinks": 1,
+"image": "1913 Marc Drei Katzen anagoria.jpg",
+"title": "Three Cats",
+"description": "painting by Franz Marc in the K20, Düsseldorf",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1913",
+"collection": [
+"Kunstsammlung Nordrhein-Westfalen"
+],
+"location": [
+"K20"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"cat"
+],
+"heightCm": 72.0,
+"widthCm": 102.0,
+"enwiki": null
+},
+{
+"id": "Q52086826",
+"sitelinks": 1,
+"image": "Franz Marc - Grazing Horses IV - 2014.301 - Busch–Reisinger Museum.jpg",
+"title": "Grazing Horses IV",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1911",
+"collection": [
+"Harvard Art Museums",
+"Busch–Reisinger Museum"
+],
+"location": [
+"Harvard Art Museums"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"horse"
+],
+"heightCm": 121.0,
+"widthCm": 183.0,
+"enwiki": null
+},
+{
+"id": "Q52086833",
+"sitelinks": 1,
+"image": "Franz Marc - Die Wölfe (Balkankrieg) (The Wolves (Balkan War)) - 1951-1 - Albright–Knox Art Gallery.tiff",
+"title": "The Wolves (Balkan War)",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1913",
+"collection": [
+"Buffalo AKG Art Museum"
+],
+"location": [
+"Buffalo AKG Art Museum"
+],
+"movement": [
+"Expressionism"
+],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"grey wolf",
+"pack",
+"Balkan Wars"
+],
+"heightCm": 70.8,
+"widthCm": 139.7,
+"enwiki": null
+},
+{
+"id": "Q52086836",
+"sitelinks": 1,
+"image": "Marc - Traum.jpg",
+"title": "Dream II",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1913",
+"collection": [
+"Kunstmuseum Bern"
+],
+"location": [
+"Kunstmuseum Bern"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"paper",
+"cardboard"
+],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q52086841",
+"sitelinks": 1,
+"image": "Marc -Liegender Stier.jpg",
+"title": "Lying bull",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1913",
+"collection": [
+"Museum Folkwang"
+],
+"location": [
+"Museum Folkwang"
+],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [
+"bull"
+],
+"heightCm": 40.0,
+"widthCm": 46.0,
+"enwiki": null
+},
+{
+"id": "Q52086842",
+"sitelinks": 1,
+"image": "Marc Franz Pferde und Adler Sprengel Museum 01.JPG",
+"title": "Horses and Eagle",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1912",
+"collection": [
+"Sprengel Museum"
+],
+"location": [
+"Sprengel Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 100.0,
+"widthCm": 135.5,
+"enwiki": null
+},
+{
+"id": "Q52086843",
+"sitelinks": 1,
+"image": "Franz Marc Akte auf Zinnober 1910.jpg",
+"title": "Nudes on Cinnabar",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1910",
+"collection": [
+"University of Iowa Stanley Museum of Art"
+],
+"location": [],
 "movement": [],
 "genre": [
 "nude"
 ],
+"medium": [],
+"depicts": [],
+"heightCm": 80.0,
+"widthCm": 60.0,
+"enwiki": null
+},
+{
+"id": "Q52086847",
+"sitelinks": 1,
+"image": "Franz Marc 014.jpg",
+"title": "Small Composition II",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1914",
+"collection": [
+"Sprengel Museum"
+],
+"location": [
+"Sprengel Museum"
+],
+"movement": [],
+"genre": [
+"abstract art"
+],
+"medium": [
+"color",
+"canvas",
+"oil paint"
+],
+"depicts": [],
+"heightCm": 60.0,
+"widthCm": 46.0,
+"enwiki": null
+},
+{
+"id": "Q52086850",
+"sitelinks": 1,
+"image": "Franz Marc - bathing girls - 1910.JPG",
+"title": "bathing girls",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1910",
+"collection": [
+"Norton Simon Museum"
+],
+"location": [
+"Norton Simon Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q52086856",
+"sitelinks": 1,
+"image": "Little monkey on a cart, by Franz Marc, 1906, oil on burlap - Germanisches Nationalmuseum - Nuremberg, Germany - DSC02434.jpg",
+"title": "Little monkey on a cart",
+"description": "painting by Franz Marc in the Germanisches Nationalmuseum, Nuremberg",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1906",
+"collection": [
+"Germanisches Nationalmuseum"
+],
+"location": [
+"Germanisches Nationalmuseum"
+],
+"movement": [],
+"genre": [
+"genre art"
+],
+"medium": [
+"oil paint",
+"hessian"
+],
+"depicts": [],
+"heightCm": 40.0,
+"widthCm": 60.0,
+"enwiki": null
+},
+{
+"id": "Q52086871",
+"sitelinks": 1,
+"image": "'Large Landscape I' by Franz Marc, 1909.jpg",
+"title": "Large Landscape I",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1909",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [],
 "medium": [
 "oil paint",
 "canvas"
 ],
-"depicts": [
-"nudity"
-],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q118179809",
-"sitelinks": 1,
-"image": "(Albi) Esquisse allégorique - Dauphin - Toulouse-Lautrec - 1883 - MTL.104.jpg",
-"title": "Allegorical sketch - Dolphin",
-"description": "painting by Henri de Toulouse-Lautrec",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "1883",
-"collection": [
-"Musée Toulouse-Lautrec"
-],
-"location": [
-"Musée Toulouse-Lautrec"
-],
-"movement": [],
-"genre": [
-"allegory"
-],
-"medium": [],
 "depicts": [],
-"heightCm": null,
-"widthCm": null,
+"heightCm": 110.5,
+"widthCm": 211.5,
 "enwiki": null
 },
 {
-"id": "Q118179816",
+"id": "Q52086873",
 "sitelinks": 1,
-"image": "(Albi) Deux chevaux et groom - Toulouse-Lautrec - Musée Toulouse-Lautrec d'Albi.jpg",
-"title": "Two horses and groom",
-"description": "painting by Henri de Toulouse-Lautrec",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "1880",
-"collection": [
-"Musée Toulouse-Lautrec"
-],
-"location": [
-"Musée Toulouse-Lautrec"
-],
+"image": "'Black Cow behind Tree' by Franz Marc, tempera and gold leaf .jpg",
+"title": "Black Cow behind Tree",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1913",
+"collection": [],
+"location": [],
 "movement": [],
 "genre": [],
 "medium": [],
 "depicts": [],
-"heightCm": null,
-"widthCm": null,
+"heightCm": 19.0,
+"widthCm": 14.0,
 "enwiki": null
 },
 {
-"id": "Q118179860",
+"id": "Q52086875",
 "sitelinks": 1,
-"image": "(Albi) Céleyran, au bord de la rivière - Toulouse-Lautrec 1880 MTL.13.jpg",
-"title": "Céleyran, along the river",
-"description": "painting by Henri de Toulouse-Lautrec",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "1880",
+"image": "Reh im Blumengarten (1913, Franz Marc).jpg",
+"title": "Deer in flower garden",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1913",
 "collection": [
-"Musée Toulouse-Lautrec"
+"Kunsthalle Bremen"
 ],
 "location": [
-"Musée Toulouse-Lautrec"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q118179913",
-"sitelinks": 1,
-"image": "(Albi) Le Bosc, batterie d'artillerie Toulouse-Lautrec 1879 MTL.7.jpg",
-"title": "Le Bosc, artillery battery",
-"description": "painting by Henri de Toulouse-Lautrec",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "1879",
-"collection": [
-"Musée Toulouse-Lautrec"
-],
-"location": [
-"Musée Toulouse-Lautrec"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q118181394",
-"sitelinks": 1,
-"image": "(Albi) Amazone 1881 - Toulouse-Lautrec.jpg",
-"title": "Amazone",
-"description": "painting by Henri de Toulouse-Lautrec",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "1881",
-"collection": [
-"Musée Toulouse-Lautrec"
-],
-"location": [
-"Musée Toulouse-Lautrec"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q118181396",
-"sitelinks": 1,
-"image": "(Albi) Alphonse de Toulouse-Lautrec en fauconnier - Toulouse-Lautrec.jpg",
-"title": "Alphonse de Toulouse-Lautrec as a falconer",
-"description": "painting by Henri de Toulouse-Lautrec",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "1882",
-"collection": [
-"Musée Toulouse-Lautrec"
-],
-"location": [
-"Musée Toulouse-Lautrec"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q118181420",
-"sitelinks": 1,
-"image": "(Albi) Allégorie - Le printemps de la vie - Toulouse-Lautrec - 1883 - MTL.102.jpg",
-"title": "Allegory - The spring of life",
-"description": "painting by Henri de Toulouse-Lautrec",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "1883",
-"collection": [
-"Musée Toulouse-Lautrec"
-],
-"location": [
-"Musée Toulouse-Lautrec"
-],
-"movement": [],
-"genre": [
-"allegory"
-],
-"medium": [],
-"depicts": [
-"woman"
-],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q118181440",
-"sitelinks": 1,
-"image": "(Albi) Chasseur à cheval - Toulouse-Lautrec - Musée Toulouse-Lautrec d'Albi.jpg",
-"title": "Chasseur on horseback.",
-"description": "painting by Henri de Toulouse-Lautrec",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "1879",
-"collection": [
-"Musée Toulouse-Lautrec"
-],
-"location": [
-"Musée Toulouse-Lautrec"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q118181444",
-"sitelinks": 1,
-"image": "(Albi) Château du Bosc, la terrasse - Toulouse-Lautrec - 1880 - MTL.44.jpg",
-"title": "Château du Bosc, the terrace",
-"description": "painting by Henri de Toulouse-Lautrec",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "1880",
-"collection": [
-"Musée Toulouse-Lautrec"
-],
-"location": [
-"Musée Toulouse-Lautrec"
+"Kunsthalle Bremen"
 ],
 "movement": [],
 "genre": [],
@@ -2200,27 +1846,853 @@
 "canvas"
 ],
 "depicts": [],
+"heightCm": 55.3,
+"widthCm": 77.4,
+"enwiki": null
+},
+{
+"id": "Q52086877",
+"sitelinks": 1,
+"image": "Franz Marc 021.jpg",
+"title": "Cattle",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1913",
+"collection": [
+"Museum Ludwig",
+"Wallraf–Richartz Museum"
+],
+"location": [
+"Museum Ludwig"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"paperboard",
+"oil paint"
+],
+"depicts": [],
+"heightCm": 29.8,
+"widthCm": 51.0,
+"enwiki": null
+},
+{
+"id": "Q52086889",
+"sitelinks": 1,
+"image": "Franz Marc 011.jpg",
+"title": "Foxes",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1913",
+"collection": [
+"Fondazione Marianne Werefkin"
+],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"fox",
+"sunset",
+"jungle"
+],
+"heightCm": 44.5,
+"widthCm": 39.0,
+"enwiki": null
+},
+{
+"id": "Q52086891",
+"sitelinks": 1,
+"image": "Franz Marc Landschaft mit schwarzen Pferden 1913.jpg",
+"title": "Landscape with black horses",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1913",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"landscape painting"
+],
+"medium": [],
+"depicts": [],
 "heightCm": null,
 "widthCm": null,
 "enwiki": null
 },
 {
-"id": "Q118181450",
+"id": "Q52086892",
 "sitelinks": 1,
-"image": "(Albi) Cheval roux - c.1873 - inv.D.1.3 Henri de Toulouse-Lautrec - Musée Toulouse-Lautrec.jpg",
-"title": "Red horse",
-"description": "painting by Henri de Toulouse-Lautrec",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "1873",
+"image": "Franz Marc - Chevaux au pâturage.jpg",
+"title": "Horses in the meadow",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1910",
 "collection": [
-"Musée Toulouse-Lautrec"
+"Liege Fine Arts Museum"
 ],
 "location": [
-"Musée Toulouse-Lautrec"
+"Liege Fine Arts Museum"
 ],
+"movement": [],
+"genre": [],
+"medium": [
+"tempera",
+"paper"
+],
+"depicts": [],
+"heightCm": 61.5,
+"widthCm": 82.0,
+"enwiki": null
+},
+{
+"id": "Q52086894",
+"sitelinks": 1,
+"image": "1911 Marc Affenfries anagoria.JPG",
+"title": "Monkey frieze",
+"description": "painting by Franz Marc in the Hamburger Kunsthalle",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1911",
+"collection": [
+"Hamburger Kunsthalle"
+],
+"location": [
+"Hamburger Kunsthalle"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 75.5,
+"widthCm": 135.5,
+"enwiki": null
+},
+{
+"id": "Q52086899",
+"sitelinks": 1,
+"image": "Franz Marc - Landscape with Animals.jpg",
+"title": "Landscape with Animals",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1913",
+"collection": [
+"Saint Louis Art Museum"
+],
+"location": [
+"Saint Louis Art Museum"
+],
+"movement": [],
+"genre": [
+"landscape painting"
+],
+"medium": [],
+"depicts": [],
+"heightCm": 45.1,
+"widthCm": 36.8,
+"enwiki": null
+},
+{
+"id": "Q52086906",
+"sitelinks": 1,
+"image": "Franz Marc, Blaues Pferd II, 1911.jpg",
+"title": "Blue Horse II",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1911",
+"collection": [
+"Kunstmuseum Bern"
+],
+"location": [
+"Kunstmuseum Bern"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"horse"
+],
+"heightCm": 112.0,
+"widthCm": 86.0,
+"enwiki": null
+},
+{
+"id": "Q52086912",
+"sitelinks": 1,
+"image": "Franz Marc 015.jpg",
+"title": "Small Composition III",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1914",
+"collection": [
+"Osthaus-Museum Hagen"
+],
+"location": [
+"Osthaus-Museum Hagen"
+],
+"movement": [],
+"genre": [
+"abstract art"
+],
+"medium": [],
+"depicts": [],
+"heightCm": 46.0,
+"widthCm": 57.0,
+"enwiki": null
+},
+{
+"id": "Q52086916",
+"sitelinks": 1,
+"image": "Franz Marc - Roter Hund.jpg",
+"title": "Red dog",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1911",
+"collection": [
+"Staatsgalerie Stuttgart"
+],
+"location": [
+"Staatsgalerie Stuttgart"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 50.0,
+"widthCm": 70.0,
+"enwiki": null
+},
+{
+"id": "Q52086919",
+"sitelinks": 1,
+"image": "Springende Fohlen (1909) - Franz Marc.jpg",
+"title": "Jumping foals",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1909",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": 51.0,
+"widthCm": 70.0,
+"enwiki": null
+},
+{
+"id": "Q52086920",
+"sitelinks": 1,
+"image": "Marc - Selbstbildnis in bretonischer Tracht.jpg",
+"title": "Self-portrait in Breton costume",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1904",
+"collection": [
+"Institut Mathildenhöhe"
+],
+"location": [
+"Institut Mathildenhöhe"
+],
+"movement": [],
+"genre": [
+"self-portrait"
+],
+"medium": [
+"mixed technique",
+"jute"
+],
+"depicts": [
+"Franz Marc"
+],
+"heightCm": 100.5,
+"widthCm": 62.5,
+"enwiki": null
+},
+{
+"id": "Q52086922",
+"sitelinks": 1,
+"image": "Franz Marc - Bergziegen.jpg",
+"title": "Mountain goats",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1913",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q52086923",
+"sitelinks": 1,
+"image": "Small horse picture by Franz Marc 1909.jpeg",
+"title": "Small horse picture",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1909",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q52086925",
+"sitelinks": 1,
+"image": "Franz Marc, Die blauen Fohlen, 1913.jpg",
+"title": "The blue foals",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1913",
+"collection": [
+"Kunsthalle Emden"
+],
+"location": [
+"Kunsthalle Emden"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 37.5,
+"widthCm": 53.5,
+"enwiki": null
+},
+{
+"id": "Q52086927",
+"sitelinks": 1,
+"image": "Donkey Frieze 1911 Franz Marc.jpg",
+"title": "Donkey Frieze",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1911",
+"collection": [
+"Franz Marc Museum"
+],
+"location": [
+"Franz Marc Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 81.0,
+"widthCm": 150.0,
+"enwiki": null
+},
+{
+"id": "Q52086930",
+"sitelinks": 1,
+"image": "Marc - Rote Rehe1.jpg",
+"title": "Red deer I",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1910",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q52086936",
+"sitelinks": 1,
+"image": "Franz Marc, Mädchenkopf (Bildnis Maria Franck), 1906.jpg",
+"title": "Girl's Head",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1906",
+"collection": [
+"Staatliche Graphische Sammlung München"
+],
+"location": [
+"Staatliche Graphische Sammlung München"
+],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q52086943",
+"sitelinks": 1,
+"image": "Franz Marc Roter Stier, 1912.jpg",
+"title": "Red bull",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1912",
+"collection": [
+"Pushkin Museum of Fine Arts"
+],
+"location": [
+"Pushkin Museum of Fine Arts"
+],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": 34.0,
+"widthCm": 43.0,
+"enwiki": null
+},
+{
+"id": "Q52086953",
+"sitelinks": 1,
+"image": "LWL Museum für Kunst und Kultur-Macke und Marc-Paradies DSC0488.jpg",
+"title": "Paradies",
+"description": "painting by Franz Marc and August Macke",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1912",
+"collection": [
+"Westphalian State Museum of Art and Cultural History"
+],
+"location": [
+"Westphalian State Museum of Art and Cultural History"
+],
+"movement": [],
+"genre": [
+"mural"
+],
+"medium": [
+"tempera"
+],
+"depicts": [],
+"heightCm": 400.0,
+"widthCm": 200.0,
+"enwiki": null
+},
+{
+"id": "Q52086958",
+"sitelinks": 1,
+"image": "Franz Marc - Sitzendes imaginäres Tier (1913).jpg",
+"title": "Seated Imaginary Animal",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1913",
+"collection": [
+"Milwaukee Art Museum"
+],
+"location": [
+"Milwaukee Art Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"tempera",
+"paper"
+],
+"depicts": [],
+"heightCm": 45.72,
+"widthCm": 38.1,
+"enwiki": null
+},
+{
+"id": "Q52086966",
+"sitelinks": 1,
+"image": "Marc - Gazellen.jpg",
+"title": "Gazelles",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1913",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q52086974",
+"sitelinks": 1,
+"image": "Marc - Rotes Reh und gelbe Antilope.jpg",
+"title": "Red deer and yellow antelope",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1913",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q52086985",
+"sitelinks": 1,
+"image": "Marc - Fabeltiere - Pferd und Hund.jpg",
+"title": "Fabulous animals (blue horse and red dog)",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1913",
+"collection": [
+"Staatsgalerie Stuttgart"
+],
+"location": [
+"Staatsgalerie Stuttgart"
+],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": 47.8,
+"widthCm": 39.2,
+"enwiki": null
+},
+{
+"id": "Q52087001",
+"sitelinks": 1,
+"image": "Franz marc, cavallo verde, 1912 (no frame).jpg",
+"title": "The green horse",
+"description": "1912 painting by Franz Marc, privately owned",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1912",
+"collection": [],
+"location": [
+"Franz Marc Museum"
+],
+"movement": [],
+"genre": [
+"animal art"
+],
+"medium": [
+"tempera"
+],
+"depicts": [
+"horse",
+"plant"
+],
+"heightCm": 22.5,
+"widthCm": 35.4,
+"enwiki": null
+},
+{
+"id": "Q52087017",
+"sitelinks": 1,
+"image": "Franz Marc 008.jpg",
+"title": "Elephant, Horse, Cattle, Winter",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1913",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [
+"horse",
+"elephant",
+"ox"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q52087023",
+"sitelinks": 1,
+"image": "Franz Marc, Reh im Walde I, 1911.jpg",
+"title": "Deer in the woods I",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1911",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q52087026",
+"sitelinks": 1,
+"image": "Franz Marc 024.jpg",
+"title": "Sheep",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1912",
+"collection": [
+"Saarland Museum"
+],
+"location": [
+"Saarland Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"color",
+"canvas"
+],
+"depicts": [],
+"heightCm": 49.0,
+"widthCm": 76.0,
+"enwiki": null
+},
+{
+"id": "Q52087032",
+"sitelinks": 1,
+"image": "Pigs by Franz Marc (1913).jpg",
+"title": "Piggies",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1913",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q52087037",
+"sitelinks": 1,
+"image": "Franz Marc - The Little Mountain Goats - 912-1983 - Saint Louis Art Museum.jpg",
+"title": "The Little Mountain Goats",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1913",
+"collection": [
+"Saint Louis Art Museum"
+],
+"location": [
+"Saint Louis Art Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 60.6,
+"widthCm": 40.6,
+"enwiki": null
+},
+{
+"id": "Q52087038",
+"sitelinks": 1,
+"image": "Franz Marc - Schwarzes und weißes Pferd in Gebirgslandschaft mit Regenbogen.jpeg",
+"title": "Black and white horse in mountain landscape with rainbow",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1911",
+"collection": [
+"Albertina"
+],
+"location": [
+"Albertina"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"charcoal",
+"watercolor paint",
+"gouache paint"
+],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q52087039",
+"sitelinks": 1,
+"image": "Marc - Wald mit Eichhörnchen.jpg",
+"title": "Forest with squirrels",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1913",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q52087041",
+"sitelinks": 1,
+"image": "Marc - Landschaft mit Haus, Hund und Rind.jpeg",
+"title": "Landscape with house, dog and cattle",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1914",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"landscape painting"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"landscape",
+"dog",
+"house",
+"cattle"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q52087044",
+"sitelinks": 1,
+"image": "Die Bäume zeigten ihre Ringe, die Tiere ihre Adern, 1913.jpg",
+"title": "The trees showed their rings, the animals their veins",
+"description": "watercolor by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1913",
+"collection": [],
+"location": [],
 "movement": [],
 "genre": [],
 "medium": [
@@ -2233,74 +2705,53 @@
 "enwiki": null
 },
 {
-"id": "Q118189982",
+"id": "Q52087047",
 "sitelinks": 1,
-"image": "(Albi) Le viaduc du Castelviel à Albi - Toulouse-Lautrec.jpg",
-"title": "The Castelviel viaduct in Albi",
-"description": "painting by Henri de Toulouse-Lautrec",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "1882",
+"image": "Franz Marc Drei Tiere.jpg",
+"title": "Three Animals",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1912",
 "collection": [
-"Musée Toulouse-Lautrec"
+"Kunsthalle Mannheim"
 ],
 "location": [
-"Musée Toulouse-Lautrec"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q118193043",
-"sitelinks": 1,
-"image": "(Albi) La leçon de chant - Toulouse-Lautrec - 1882 - MTL.88.jpg",
-"title": "The singing lesson",
-"description": "painting by Henri de Toulouse-Lautrec",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "1882",
-"collection": [
-"Musée Toulouse-Lautrec"
-],
-"location": [
-"Musée Toulouse-Lautrec"
+"Kunsthalle Mannheim"
 ],
 "movement": [],
 "genre": [],
 "medium": [
 "oil paint",
-"panel"
+"canvas"
 ],
-"depicts": [],
-"heightCm": null,
-"widthCm": null,
+"depicts": [
+"dog",
+"fox",
+"cat"
+],
+"heightCm": 80.0,
+"widthCm": 105.0,
 "enwiki": null
 },
 {
-"id": "Q118193078",
+"id": "Q52087050",
 "sitelinks": 1,
-"image": "(Albi) Céleyran, une avenue - Toulouse-Lautrec 1882 MTL.71.jpg",
-"title": "Céleyran, an avenue",
-"description": "painting by Henri de Toulouse-Lautrec",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "1882",
+"image": "Franz Marc - Zwei blaue Pferde vor rotem Felsen.jpg",
+"title": "Two blue horses in front of a red rock",
+"description": "postcard by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1913",
 "collection": [
-"Musée Toulouse-Lautrec"
+"Lenbachhaus"
 ],
 "location": [
-"Musée Toulouse-Lautrec"
+"Lenbachhaus"
 ],
 "movement": [],
 "genre": [],
@@ -2311,180 +2762,320 @@
 "enwiki": null
 },
 {
-"id": "Q118193109",
+"id": "Q52087052",
 "sitelinks": 1,
-"image": "(Albi) Céleyran, Vue des vignes -Toulouse-Lautrec 1880.jpg",
-"title": "Céleyran, View of the vineyards",
-"description": "painting by Henri de Toulouse-Lautrec",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "1880",
+"image": "Marc - Kühe unter Bäumen.jpg",
+"title": "Cows under trees",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1910",
 "collection": [
-"Musée Toulouse-Lautrec"
+"Kunstmuseum Mülheim an der Ruhr"
 ],
 "location": [
-"Musée Toulouse-Lautrec"
+"Kunstmuseum Mülheim an der Ruhr"
 ],
 "movement": [],
 "genre": [],
 "medium": [],
+"depicts": [
+"cow"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q52087059",
+"sitelinks": 1,
+"image": "Marc - Drei Pferde an der Tränke.jpg",
+"title": "Three horses at the watering place",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1913",
+"collection": [
+"Staatliche Kunsthalle Karlsruhe"
+],
+"location": [
+"Staatliche Kunsthalle Karlsruhe"
+],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [
+"horse"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q86508079",
+"sitelinks": 1,
+"image": "Franz Marc - Weidende Pferde II 1910.jpg",
+"title": "Grazing Horses II",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1910",
+"collection": [
+"Staatsgalerie Stuttgart"
+],
+"location": [
+"Staatsgalerie Stuttgart"
+],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": 34.0,
+"widthCm": 92.5,
+"enwiki": null
+},
+{
+"id": "Q87348534",
+"sitelinks": 1,
+"image": "1913 Franz Marc Drei Pferde II.jpg",
+"title": "Three Horses II",
+"description": "painting by Franz Marc in the Städel Museum",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1913",
+"collection": [
+"possession"
+],
+"location": [
+"Albertinum"
+],
+"movement": [],
+"genre": [
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
 "depicts": [],
 "heightCm": null,
 "widthCm": null,
 "enwiki": null
 },
 {
-"id": "Q118215907",
+"id": "Q87401583",
 "sitelinks": 1,
-"image": "(Albi) Musée Toulouse-Lautrec - Cavalier en costume du XVIIIe siècle - Toulouse-Lautrec 1880.jpg",
-"title": "Rider in 18th century costume",
-"description": "painting by Henri de Toulouse-Lautrec",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "1880",
+"image": "Franz Marc - Springender Hund.jpg",
+"title": "Leaping dog",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1908",
 "collection": [
-"Musée Toulouse-Lautrec"
+"Lenbachhaus"
 ],
 "location": [
-"Musée Toulouse-Lautrec"
+"Lenbachhaus"
 ],
 "movement": [],
 "genre": [],
 "medium": [
 "oil paint",
-"panel"
+"canvas"
 ],
 "depicts": [],
-"heightCm": null,
-"widthCm": null,
+"heightCm": 54.5,
+"widthCm": 67.5,
 "enwiki": null
 },
 {
-"id": "Q118216429",
+"id": "Q87434490",
 "sitelinks": 1,
-"image": "(Albi) Musée Toulouse-Lautrec - Deux chevaux menés en main - Toulouse-Lautrec 1882.jpg",
-"title": "Two horses led in hand",
-"description": "painting by Henri de Toulouse-Lautrec",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "1882",
-"collection": [
-"Musée Toulouse-Lautrec"
-],
-"location": [
-"Musée Toulouse-Lautrec"
-],
+"image": "Franz Marc - Schweine.jpg",
+"title": "Pigs",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1912",
+"collection": [],
+"location": [],
 "movement": [],
 "genre": [],
-"medium": [],
+"medium": [
+"oil paint",
+"canvas"
+],
 "depicts": [],
-"heightCm": null,
-"widthCm": null,
+"heightCm": 58.5,
+"widthCm": 84.0,
 "enwiki": null
 },
 {
-"id": "Q118216596",
+"id": "Q87482962",
 "sitelinks": 1,
-"image": "(Albi) Musée Toulouse-Lautrec - Champ de courses - Toulouse-Lautrec 1881.jpg",
-"title": "Racecourse",
-"description": "painting by Henri de Toulouse-Lautrec",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "1881",
+"image": "Franz Marc - Spielende Formen 1914.jpg",
+"title": "Playing Forms",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1914",
 "collection": [
-"Musée Toulouse-Lautrec"
+"Museum Folkwang"
 ],
 "location": [
-"Musée Toulouse-Lautrec"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q118216671",
-"sitelinks": 1,
-"image": "(Albi) Musée Toulouse-Lautrec - Un dog-cart - Toulouse-Lautrec 1880.jpg",
-"title": "Horse-drawn dog cart",
-"description": "painting by Henri de Toulouse-Lautrec",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "1880",
-"collection": [
-"Musée Toulouse-Lautrec"
-],
-"location": [
-"Musée Toulouse-Lautrec"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": 27.0,
-"widthCm": 35.0,
-"enwiki": null
-},
-{
-"id": "Q118216726",
-"sitelinks": 1,
-"image": "(Albi) Musée Toulouse-Lautrec - Un coupé attelé, vu d'arrière- Toulouse-Lautrec 1879.jpg",
-"title": "A harnessed coupe, seen from the rear",
-"description": "painting by Henri de Toulouse-Lautrec",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "1879",
-"collection": [
-"Musée Toulouse-Lautrec"
-],
-"location": [
-"Musée Toulouse-Lautrec"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q118218152",
-"sitelinks": 1,
-"image": "(Albi) Cheval noir à l'écurie (1882) Toulouse-Lautrec huile sur bois MTL.86.jpg",
-"title": "Black horse in the stable",
-"description": "painting by Henri de Toulouse-Lautrec",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "1882",
-"collection": [
-"Musée Toulouse-Lautrec"
-],
-"location": [
-"Musée Toulouse-Lautrec"
+"Museum Folkwang"
 ],
 "movement": [],
 "genre": [],
 "medium": [
 "oil paint",
-"panel"
+"canvas"
+],
+"depicts": [],
+"heightCm": 65.5,
+"widthCm": 170.0,
+"enwiki": null
+},
+{
+"id": "Q87656622",
+"sitelinks": 1,
+"image": "ZWEI BLAUE ESEL.png",
+"title": "Two Blue Donkeys",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1912",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"animal art"
+],
+"medium": [
+"gouache paint",
+"paper"
+],
+"depicts": [],
+"heightCm": 35.0,
+"widthCm": 28.0,
+"enwiki": null
+},
+{
+"id": "Q87737794",
+"sitelinks": 1,
+"image": "ZWEI STEHENDE MÄDCHENAKTE MIT GRÜNEM STEIN .PNG",
+"title": "Two standing girl nudes with green stone",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1910",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"nude"
+],
+"medium": [
+"oil paint",
+"tempera",
+"paper"
+],
+"depicts": [],
+"heightCm": 63.5,
+"widthCm": 48.5,
+"enwiki": null
+},
+{
+"id": "Q87749975",
+"sitelinks": 1,
+"image": "Franz Marc - Kleine Komposition I.jpg",
+"title": "Small Composition I",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1913",
+"collection": [],
+"location": [
+"Switzerland"
+],
+"movement": [],
+"genre": [
+"abstract art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"abstraction"
+],
+"heightCm": 46.5,
+"widthCm": 41.5,
+"enwiki": null
+},
+{
+"id": "Q87775439",
+"sitelinks": 1,
+"image": "Franz-marc-abstrakte-komposition.jpg",
+"title": "Abstract composition",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1913",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"abstract art"
+],
+"medium": [
+"tempera",
+"paper"
+],
+"depicts": [],
+"heightCm": 12.0,
+"widthCm": 15.3,
+"enwiki": null
+},
+{
+"id": "Q87795909",
+"sitelinks": 1,
+"image": "Franz Marc - Zwei Pferde rot und blau.jpg",
+"title": "Two horses, red and blue",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1912",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [
+"tempera"
 ],
 "depicts": [],
 "heightCm": null,
@@ -2492,102 +3083,212 @@
 "enwiki": null
 },
 {
-"id": "Q118218173",
+"id": "Q87835572",
 "sitelinks": 1,
-"image": "(Albi) Cheval derrière une porte à claire voie - c.1882 - Henri de Toulouse-Lautrec - Musée Toulouse-Lautrec.jpg",
-"title": "Horse behind a slatted door",
-"description": "painting by Henri de Toulouse-Lautrec",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "1882",
+"image": "KLEINES FABELTIER II (SMALL FABULOUS BEAST II).PNG",
+"title": "small fabulous beast II",
+"description": "postcard by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1912",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": 9.1,
+"widthCm": 14.1,
+"enwiki": null
+},
+{
+"id": "Q87919473",
+"sitelinks": 1,
+"image": "Franz-marc kleine-komposition-iv.jpg",
+"title": "Small Composition IV",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1914",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"abstract art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"abstraction"
+],
+"heightCm": 39.0,
+"widthCm": 49.0,
+"enwiki": null
+},
+{
+"id": "Q101938232",
+"sitelinks": 1,
+"image": "Franz Marc Großes Pferdebild Lenggries I 1908.jpg",
+"title": "Large Horse Picture Lenggries I",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1908",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"cardboard"
+],
+"depicts": [],
+"heightCm": 104.8,
+"widthCm": 206.0,
+"enwiki": null
+},
+{
+"id": "Q102078509",
+"sitelinks": 1,
+"image": "Franz-marc-weidende-pferde-iii-1910.jpg",
+"title": "Grazing Horses III",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1910",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"animal art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"horse"
+],
+"heightCm": 90.0,
+"widthCm": 60.0,
+"enwiki": null
+},
+{
+"id": "Q104156160",
+"sitelinks": 1,
+"image": "Franz-Marc-Porträt-Maria-Marc-1906.jpg",
+"title": "Portrait Maria Marc",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1906",
 "collection": [
-"Musée Toulouse-Lautrec"
+"Schlossmuseum Murnau"
 ],
 "location": [
-"Musée Toulouse-Lautrec"
+"Schlossmuseum Murnau"
 ],
 "movement": [],
 "genre": [],
 "medium": [
 "oil paint",
-"panel"
+"canvas"
 ],
-"depicts": [],
+"depicts": [
+"Maria Marc"
+],
 "heightCm": null,
 "widthCm": null,
 "enwiki": null
 },
 {
-"id": "Q118218323",
+"id": "Q104525700",
 "sitelinks": 1,
-"image": "(Albi) Vieille femme assise sur un banc à Céleyran - Toulouse-Lautrec 1882 - Musée Toulouse-Lautrec.jpg",
-"title": "Old woman sitting on a bench in Céleyran",
-"description": "painting by Henri de Toulouse-Lautrec",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "1882",
+"image": "Franz Marc - Nebel zwischen Tannen - 2497 - Staatliche Kunsthalle Karlsruhe.jpg",
+"title": "Fog between firs",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1905",
 "collection": [
-"Musée Toulouse-Lautrec"
+"Staatliche Kunsthalle Karlsruhe"
 ],
 "location": [
-"Musée Toulouse-Lautrec"
+"Staatliche Kunsthalle Karlsruhe"
 ],
 "movement": [],
 "genre": [],
 "medium": [],
 "depicts": [],
-"heightCm": null,
-"widthCm": null,
+"heightCm": 14.8,
+"widthCm": 24.3,
 "enwiki": null
 },
 {
-"id": "Q118255553",
+"id": "Q125746991",
 "sitelinks": 1,
-"image": "(Albi) Vue du bassin d'Arcachon prise de l'avant du yacht COCORICO Toulouse-Lautrec 1889 MTL.129.jpg",
-"title": "View of the Arcachon basin taken from the front of the yacht COCORICO",
-"description": "painting by Henri de Toulouse-Lautrec",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "1889",
+"image": "Max Beckmann-Auferstehung DSC4478.jpg",
+"title": "Resurrection",
+"description": "painting by Max Beckmann (1916)",
+"artist": "Max Beckmann",
+"artistId": "Q164683",
+"artistBorn": "1884",
+"artistDied": "1950",
+"date": "1916",
 "collection": [
-"Musée Toulouse-Lautrec"
+"Staatsgalerie Stuttgart"
 ],
 "location": [
-"Musée Toulouse-Lautrec"
+"Staatsgalerie Stuttgart"
 ],
 "movement": [],
-"genre": [],
+"genre": [
+"religious art",
+"allegory",
+"portrait"
+],
 "medium": [
 "oil paint",
-"panel"
+"charcoal",
+"canvas"
 ],
-"depicts": [],
-"heightCm": null,
-"widthCm": null,
+"depicts": [
+"Max Beckmann"
+],
+"heightCm": 345.0,
+"widthCm": 497.0,
 "enwiki": null
 },
 {
-"id": "Q123929801",
+"id": "Q105560370",
 "sitelinks": 1,
-"image": "A Laborer at Celeyran 1882 Henri de Toulouse-Lautrec.jpg",
-"title": "A Laborer at Celeyran",
-"description": "painting by Henri de Toulouse-Lautrec",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "1882",
+"image": "BLICK AUF LANKWITZ UND MARIENFELDE (VIEW OF LANKWITZ AND MARIENFELDE) OR FRÜHLING BEI SÜDENDE (SPRING NEAR SÜDENDE) .jpg",
+"title": "View of Lankwitz and Marienfelde, or Spring Near Südende",
+"description": "painting by Max Beckmann",
+"artist": "Max Beckmann",
+"artistId": "Q164683",
+"artistBorn": "1884",
+"artistDied": "1950",
+"date": "1907",
 "collection": [
-"Musée Toulouse-Lautrec"
+"Wallraf–Richartz Museum"
 ],
 "location": [
-"Musée Toulouse-Lautrec"
+"Wallraf–Richartz Museum"
 ],
 "movement": [],
 "genre": [],
@@ -2601,53 +3302,1345 @@
 "enwiki": null
 },
 {
-"id": "Q131460279",
+"id": "Q107437478",
 "sitelinks": 1,
-"image": "Toulouse-Lautrec - Les Boeufs sous le joug (Souvenir de Malromé), Bx E 1776.jpg",
-"title": "Oxen under the yoke",
-"description": "painting by Henri de Toulouse-Lautrec",
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "c.1883",
+"image": "Max beckmann, conversazione, 1908.jpg",
+"title": "Conversation (Society I)",
+"description": "painting by Max Beckmann",
+"artist": "Max Beckmann",
+"artistId": "Q164683",
+"artistBorn": "1884",
+"artistDied": "1950",
+"date": "1908",
 "collection": [
-"Musée des Beaux-Arts de Bordeaux"
+"Alte Nationalgalerie"
 ],
 "location": [
-"Musée des Beaux-Arts de Bordeaux"
+"Alte Nationalgalerie"
 ],
 "movement": [],
-"genre": [
-"genre art",
-"animal art"
-],
+"genre": [],
 "medium": [
-"oil paint"
+"oil paint",
+"canvas"
 ],
-"depicts": [
-"ox"
-],
-"heightCm": 33.0,
-"widthCm": 41.0,
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
 "enwiki": null
 },
 {
-"id": "Q132192811",
+"id": "Q62475894",
 "sitelinks": 1,
-"image": "(Albi) Louis Pascal 1893 - Henri de Toulouse-Lautrec - Musée Toulouse-Lautrec.jpg",
-"title": "Monsieur Louis Pascal",
-"description": null,
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "1893",
+"image": "Les Accusés .jpg",
+"title": "The Defendants",
+"description": "painting by Max Beckmann",
+"artist": "Max Beckmann",
+"artistId": "Q164683",
+"artistBorn": "1884",
+"artistDied": "1950",
+"date": "1916",
 "collection": [
-"Musée Toulouse-Lautrec"
+"Kunsthalle Bremen"
 ],
 "location": [
-"Musée Toulouse-Lautrec"
+"Kunsthalle Bremen"
+],
+"movement": [],
+"genre": [
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 47.5,
+"widthCm": 65.0,
+"enwiki": null
+},
+{
+"id": "Q19882757",
+"sitelinks": 1,
+"image": "Marc-bull.jpg",
+"title": "White Bull",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1911",
+"collection": [
+"Solomon R. Guggenheim Museum"
+],
+"location": [
+"Solomon R. Guggenheim Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q19882760",
+"sitelinks": 1,
+"image": "GUGG Young Boy with a Lamb; The Good Shepherd.jpg",
+"title": "Young Boy with a Lamb; The Good Shepherd",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1911",
+"collection": [
+"Solomon R. Guggenheim Museum",
+"Solomon R. Guggenheim Museum"
+],
+"location": [
+"Solomon R. Guggenheim Museum"
+],
+"movement": [],
+"genre": [
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q19882762",
+"sitelinks": 1,
+"image": "Écuries Stables de Franz Marc (Musée de l'Orangerie, Paris) (47002502954).jpg",
+"title": "Stables",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1913",
+"collection": [
+"Solomon R. Guggenheim Museum"
+],
+"location": [
+"Solomon R. Guggenheim Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 73.6,
+"widthCm": 57.5,
+"enwiki": null
+},
+{
+"id": "Q19882764",
+"sitelinks": 1,
+"image": "Franz Marc Zerbrochene Formen 1914.jpg",
+"title": "Broken Forms",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1914",
+"collection": [
+"Solomon R. Guggenheim Museum"
+],
+"location": [
+"Solomon R. Guggenheim Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q19883665",
+"sitelinks": 1,
+"image": "The World Cow by Franz Marc.jpg",
+"title": "World Cow",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1913",
+"collection": [
+"Museum of Modern Art"
+],
+"location": [
+"Museum of Modern Art"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"cow",
+"calf"
+],
+"heightCm": 70.0,
+"widthCm": 140.0,
+"enwiki": null
+},
+{
+"id": "Q19912469",
+"sitelinks": 1,
+"image": "GUGG Dreaming Horse.jpg",
+"title": "Dreaming Horse",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1913",
+"collection": [
+"Solomon R. Guggenheim Museum"
+],
+"location": [
+"Solomon R. Guggenheim Museum"
+],
+"movement": [],
+"genre": [
+"animal art"
+],
+"medium": [
+"graphite",
+"ink",
+"gouache paint",
+"watercolor paint"
+],
+"depicts": [],
+"heightCm": 39.6,
+"widthCm": 46.8,
+"enwiki": null
+},
+{
+"id": "Q19912474",
+"sitelinks": 1,
+"image": "GUGG Tiger in the Jungle.jpg",
+"title": "Tiger in the Jungle",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1912",
+"collection": [
+"Solomon R. Guggenheim Museum"
+],
+"location": [
+"Solomon R. Guggenheim Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"gouache paint",
+"paper",
+"graphite"
+],
+"depicts": [],
+"heightCm": 10.0,
+"widthCm": 16.9,
+"enwiki": null
+},
+{
+"id": "Q19912480",
+"sitelinks": 1,
+"image": "GUGG Two Deer Lying Down.jpg",
+"title": "Two Deer Lying Down",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1912",
+"collection": [
+"Solomon R. Guggenheim Museum"
+],
+"location": [
+"Solomon R. Guggenheim Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 10.0,
+"widthCm": 17.0,
+"enwiki": null
+},
+{
+"id": "Q19924989",
+"sitelinks": 1,
+"image": "Franz Marc - The Sheep - Google Art Project.jpg",
+"title": "The Sheep",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1913",
+"collection": [
+"Museum Boijmans Van Beuningen"
+],
+"location": [
+"Museum Boijmans Van Beuningen"
+],
+"movement": [
+"The Blue Rider"
+],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"sheep"
+],
+"heightCm": 54.5,
+"widthCm": 77.0,
+"enwiki": null
+},
+{
+"id": "Q20191319",
+"sitelinks": 1,
+"image": "Franz Marc - Sibirische Schaeferhunde (Sibirische Hunde im Schnee) - (MeisterDrucke-686122).jpg",
+"title": "Siberian Shepherd Dogs",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "c.1909",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 80.5,
+"widthCm": 114.0,
+"enwiki": null
+},
+{
+"id": "Q20268112",
+"sitelinks": 1,
+"image": "Franz Marc - The Bewitched Mill - Google Art Project.jpg",
+"title": "The Bewitched Mill",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1913",
+"collection": [
+"Art Institute of Chicago"
+],
+"location": [
+"Art Institute of Chicago"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"waterfall"
+],
+"heightCm": 130.2,
+"widthCm": 90.8,
+"enwiki": null
+},
+{
+"id": "Q24057840",
+"sitelinks": 1,
+"image": "Franz Marc - Blaue Fohlen 1912.jpg",
+"title": "Blue Foals",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1912",
+"collection": [
+"Stedelijk Museum Amsterdam"
+],
+"location": [
+"Stedelijk Museum Amsterdam"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"panel"
+],
+"depicts": [],
+"heightCm": 33.0,
+"widthCm": 37.0,
+"enwiki": null
+},
+{
+"id": "Q29903337",
+"sitelinks": 1,
+"image": "Franz Marc - Aufsteigende Nebel - 8924 - Bavarian State Painting Collections.jpg",
+"title": "Rising Fog",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1903",
+"collection": [
+"Bavarian State Painting Collections"
+],
+"location": [
+"Bavarian State Painting Collections"
+],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [
+"hill",
+"cloud",
+"sky"
+],
+"heightCm": 32.7,
+"widthCm": 52.3,
+"enwiki": null
+},
+{
+"id": "Q29906504",
+"sitelinks": 1,
+"image": "Franz Marc - Springendes Pferd - FM 171 - Bavarian State Painting Collections.jpg",
+"title": "Leaping horse",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1912",
+"collection": [
+"Bavarian State Painting Collections"
+],
+"location": [
+"Bavarian State Painting Collections"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 85.5,
+"widthCm": 112.0,
+"enwiki": null
+},
+{
+"id": "Q29919632",
+"sitelinks": 1,
+"image": "Franz Marc - Kleine Pferdestudie I - 14963 - Bavarian State Painting Collections.jpg",
+"title": "Small Horse Study I",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1905",
+"collection": [
+"Bavarian State Painting Collections"
+],
+"location": [
+"Bavarian State Painting Collections"
+],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": 32.7,
+"widthCm": 31.6,
+"enwiki": null
+},
+{
+"id": "Q29932720",
+"sitelinks": 1,
+"image": "Franz Marc - Pferde am Meer - 12287 - Bavarian State Painting Collections.jpg",
+"title": "Horses by the sea",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1907",
+"collection": [
+"Bavarian State Painting Collections"
+],
+"location": [
+"Bavarian State Painting Collections"
+],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [
+"horse"
+],
+"heightCm": 20.1,
+"widthCm": 25.3,
+"enwiki": null
+},
+{
+"id": "Q29932753",
+"sitelinks": 1,
+"image": "Franz Marc - Pferdeskizze II - 14968 - Bavarian State Painting Collections.jpg",
+"title": "Horse sketch II",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1906",
+"collection": [
+"Bavarian State Painting Collections"
+],
+"location": [
+"Bavarian State Painting Collections"
+],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": 24.2,
+"widthCm": 38.0,
+"enwiki": null
+},
+{
+"id": "Q30071366",
+"sitelinks": 1,
+"image": "Marc - Hocken im Schnee.jpg",
+"title": "Hay stacks in the snow",
+"description": "painting by Franz Marc, Franz Marc Museum",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1911",
+"collection": [
+"Franz Marc Museum",
+"Neue Pinakothek"
+],
+"location": [
+"Franz Marc Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"haystack",
+"winter"
+],
+"heightCm": 79.5,
+"widthCm": 100.0,
+"enwiki": null
+},
+{
+"id": "Q30071492",
+"sitelinks": 1,
+"image": "Franz Marc - Lesende Frau im Grünen - 14969 - Bavarian State Painting Collections.jpg",
+"title": "Reading woman in the green",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1906",
+"collection": [
+"Bavarian State Painting Collections"
+],
+"location": [
+"Bavarian State Painting Collections"
+],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": 27.4,
+"widthCm": 29.7,
+"enwiki": null
+},
+{
+"id": "Q30071497",
+"sitelinks": 1,
+"image": "Franz Marc - Kleine Pferdestudie II - 14964 - Bavarian State Painting Collections.jpg",
+"title": "Small Horse Study II",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1905",
+"collection": [
+"Bavarian State Painting Collections"
+],
+"location": [
+"Bavarian State Painting Collections"
+],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [
+"horse",
+"horse-drawn wagon"
+],
+"heightCm": 15.5,
+"widthCm": 24.0,
+"enwiki": null
+},
+{
+"id": "Q30071845",
+"sitelinks": 1,
+"image": "Franz Marc 022.jpg",
+"title": "Red Deer II",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1912",
+"collection": [
+"Bavarian State Painting Collections",
+"\"degenerate art\" collection"
+],
+"location": [
+"Neue Pinakothek"
+],
+"movement": [],
+"genre": [
+"animal art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 70.0,
+"widthCm": 100.0,
+"enwiki": null
+},
+{
+"id": "Q30073261",
+"sitelinks": 1,
+"image": "Franz Marc - Tierkomposition.jpg",
+"title": "Composition with animals",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1913",
+"collection": [
+"Bavarian State Painting Collections"
+],
+"location": [
+"Franz Marc Museum"
+],
+"movement": [],
+"genre": [
+"abstract art"
+],
+"medium": [],
+"depicts": [
+"abstraction"
+],
+"heightCm": 61.0,
+"widthCm": 47.5,
+"enwiki": null
+},
+{
+"id": "Q30073913",
+"sitelinks": 1,
+"image": "Franz Marc - Wassertümpel - 12289 - Bavarian State Painting Collections.jpg",
+"title": "Water pond",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1906",
+"collection": [
+"Bavarian State Painting Collections"
+],
+"location": [
+"Bavarian State Painting Collections"
+],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": 15.0,
+"widthCm": 23.9,
+"enwiki": null
+},
+{
+"id": "Q30074455",
+"sitelinks": 1,
+"image": "Franz Marc - Haus und Brcke.jpg",
+"title": "Haus und Brücke",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1913",
+"collection": [
+"Bavarian State Painting Collections"
+],
+"location": [
+"Bavarian State Painting Collections"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"watercolor paint",
+"paper"
+],
+"depicts": [],
+"heightCm": 12.0,
+"widthCm": 15.0,
+"enwiki": null
+},
+{
+"id": "Q30074458",
+"sitelinks": 1,
+"image": "Franz Marc - Heidekraut - 14962 - Bavarian State Painting Collections.jpg",
+"title": "Heather",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1902",
+"collection": [
+"Bavarian State Painting Collections"
+],
+"location": [
+"Bavarian State Painting Collections"
+],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": 15.0,
+"widthCm": 24.7,
+"enwiki": null
+},
+{
+"id": "Q30074473",
+"sitelinks": 1,
+"image": "Franz Marc - Heuwagen - 12288 - Bavarian State Painting Collections.jpg",
+"title": "Hay wagon",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1905",
+"collection": [
+"Bavarian State Painting Collections"
+],
+"location": [
+"Bavarian State Painting Collections"
+],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": 20.0,
+"widthCm": 27.4,
+"enwiki": null
+},
+{
+"id": "Q30075682",
+"sitelinks": 1,
+"image": "Franz Marc - Frau in Winterlandschaft - 14965 - Bavarian State Painting Collections.jpg",
+"title": "Woman in Winter Landscape",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1906",
+"collection": [
+"Bavarian State Painting Collections"
+],
+"location": [
+"Bavarian State Painting Collections"
+],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": 15.5,
+"widthCm": 24.0,
+"enwiki": null
+},
+{
+"id": "Q30076072",
+"sitelinks": 1,
+"image": "Franz Marc - Pferdeskizze I - 14967 - Bavarian State Painting Collections.jpg",
+"title": "Horse sketch I",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1906",
+"collection": [
+"Bavarian State Painting Collections"
+],
+"location": [
+"Bavarian State Painting Collections"
+],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": 27.0,
+"widthCm": 30.9,
+"enwiki": null
+},
+{
+"id": "Q30076895",
+"sitelinks": 1,
+"image": "Marc - Rinder I.jpg",
+"title": "Cattle I",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1913",
+"collection": [
+"Bavarian State Painting Collections"
+],
+"location": [
+"Neue Pinakothek"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 92.0,
+"widthCm": 130.8,
+"enwiki": null
+},
+{
+"id": "Q30077222",
+"sitelinks": 1,
+"image": "Franz Marc - Die vier Begleithunde des Prinzen Juss - 13548 - Bavarian State Painting Collections.jpg",
+"title": "The four companion dogs of Prince Jusuff",
+"description": "postcard by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1914",
+"collection": [
+"Bavarian State Painting Collections"
+],
+"location": [
+"Bavarian State Painting Collections"
+],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": 9.0,
+"widthCm": 14.1,
+"enwiki": null
+},
+{
+"id": "Q30077516",
+"sitelinks": 1,
+"image": "Franz Marc - Fabeltier II (Pferd).jpg",
+"title": "Mythical creature II (horse)",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1913",
+"collection": [
+"Bavarian State Painting Collections"
+],
+"location": [
+"Bavarian State Painting Collections"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"tempera"
+],
+"depicts": [],
+"heightCm": 26.0,
+"widthCm": 30.5,
+"enwiki": null
+},
+{
+"id": "Q30078688",
+"sitelinks": 1,
+"image": "Marc - Madrill.jpg",
+"title": "The mandrill",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1913",
+"collection": [
+"Bavarian State Painting Collections",
+"\"degenerate art\" collection"
+],
+"location": [
+"Bavarian State Painting Collections"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"mandrill"
+],
+"heightCm": 91.0,
+"widthCm": 131.0,
+"enwiki": null
+},
+{
+"id": "Q30078712",
+"sitelinks": 1,
+"image": "Franz Marc - Der Vater auf dem Krankenbett I - 14971 - Bavarian State Painting Collections.jpg",
+"title": "The Father on the Sickbed I",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1906",
+"collection": [
+"Bavarian State Painting Collections"
+],
+"location": [
+"Bavarian State Painting Collections"
+],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": 49.6,
+"widthCm": 62.8,
+"enwiki": null
+},
+{
+"id": "Q30078847",
+"sitelinks": 1,
+"image": "Franz Marc - Bildnis Maria Frank - 14966 - Bavarian State Painting Collections.jpg",
+"title": "Portrait Maria Frank",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1906",
+"collection": [
+"Bavarian State Painting Collections"
+],
+"location": [
+"Bavarian State Painting Collections"
+],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": 40.0,
+"widthCm": 30.0,
+"enwiki": null
+},
+{
+"id": "Q30080077",
+"sitelinks": 1,
+"image": "Franz Marc 018.jpg",
+"title": "Deer in the reeds",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1909",
+"collection": [
+"Bavarian State Painting Collections"
+],
+"location": [
+"Bavarian State Painting Collections"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 89.0,
+"widthCm": 79.0,
+"enwiki": null
+},
+{
+"id": "Q46137347",
+"sitelinks": 1,
+"image": "Franz Marc - Rehe im Schnee - G 14641 - Lenbachhaus.jpg",
+"title": "Deer in the snow",
+"description": "painting by Franz Marc in the Lenbachhaus, Munich",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1911",
+"collection": [
+"Lenbachhaus"
+],
+"location": [
+"Lenbachhaus"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"roe deer",
+"winter",
+"snow"
+],
+"heightCm": 84.7,
+"widthCm": 84.5,
+"enwiki": null
+},
+{
+"id": "Q46152272",
+"sitelinks": 1,
+"image": "Franz Marc - Akt mit Katze - G 12762 - Lenbachhaus.jpg",
+"title": "nude with Cat",
+"description": "Franz Marc painting",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1910",
+"collection": [
+"Lenbachhaus"
+],
+"location": [
+"Lenbachhaus"
+],
+"movement": [
+"Expressionism"
+],
+"genre": [
+"nude"
+],
+"medium": [
+"color",
+"canvas"
+],
+"depicts": [
+"cat",
+"woman",
+"nudity"
+],
+"heightCm": 88.0,
+"widthCm": 82.0,
+"enwiki": null
+},
+{
+"id": "Q46156131",
+"sitelinks": 1,
+"image": "Franz Marc - Rotes und blaues Pferd.jpg",
+"title": "Red and Blue Horses",
+"description": "painting by Franz Marc",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1912",
+"collection": [
+"Lenbachhaus"
+],
+"location": [
+"Lenbachhaus"
+],
+"movement": [
+"Expressionism"
+],
+"genre": [],
+"medium": [
+"tempera",
+"watercolor paint",
+"pencil",
+"paper"
+],
+"depicts": [
+"horse"
+],
+"heightCm": 35.7,
+"widthCm": 45.7,
+"enwiki": null
+},
+{
+"id": "Q46159302",
+"sitelinks": 1,
+"image": "Franz Marc - Im Regen - G 13322 - Lenbachhaus.jpg",
+"title": "In the rain",
+"description": "painting by Franz Marc in the Lenbachhaus, Munich",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1912",
+"collection": [
+"Lenbachhaus"
+],
+"location": [
+"Lenbachhaus"
+],
+"movement": [
+"Expressionism"
+],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"rain"
+],
+"heightCm": 81.5,
+"widthCm": 106.0,
+"enwiki": null
+},
+{
+"id": "Q46223210",
+"sitelinks": 1,
+"image": "Marc-Vögel PA291069.jpg",
+"title": "Birds",
+"description": "painting by Franz Marc in the Lenbachhaus, Munich",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1914",
+"collection": [
+"Lenbachhaus",
+"\"degenerate art\" collection"
+],
+"location": [
+"Lenbachhaus"
+],
+"movement": [
+"Expressionism"
+],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"bird"
+],
+"heightCm": 109.0,
+"widthCm": 100.0,
+"enwiki": null
+},
+{
+"id": "Q46224272",
+"sitelinks": 1,
+"image": "Franz Marc - Weidende Pferde I - G 12576 - Lenbachhaus.jpg",
+"title": "Grazing Horses I",
+"description": "Franz Marc painting",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1910",
+"collection": [
+"Lenbachhaus"
+],
+"location": [
+"Lenbachhaus"
+],
+"movement": [
+"Expressionism"
+],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"horse"
+],
+"heightCm": 64.0,
+"widthCm": 94.0,
+"enwiki": null
+},
+{
+"id": "Q46268886",
+"sitelinks": 1,
+"image": "Marc-little blue horses.jpg",
+"title": "Small Blue Horses",
+"description": "painting by Franz Marc in the Staatsgalerie Stuttgart",
+"artist": "Franz Marc",
+"artistId": "Q44054",
+"artistBorn": "1880",
+"artistDied": "1916",
+"date": "1911",
+"collection": [
+"Staatsgalerie Stuttgart"
+],
+"location": [
+"Staatsgalerie Stuttgart"
+],
+"movement": [
+"Expressionism"
+],
+"genre": [
+"animal art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"horse"
+],
+"heightCm": 61.5,
+"widthCm": 101.0,
+"enwiki": null
+},
+{
+"id": "Q64789679",
+"sitelinks": 1,
+"image": "Max Beckmann, Stillleben mit Saxofonen, 1926.png",
+"title": "Still Life with Saxophones",
+"description": "painting by Max Beckmann",
+"artist": "Max Beckmann",
+"artistId": "Q164683",
+"artistBorn": "1884",
+"artistDied": "1950",
+"date": "1926",
+"collection": [
+"Städel Museum",
+"\"degenerate art\" collection"
+],
+"location": [
+"Städel Museum"
+],
+"movement": [],
+"genre": [
+"still life"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"saxophone",
+"table",
+"chair",
+"clarinet"
+],
+"heightCm": 85.5,
+"widthCm": 195.3,
+"enwiki": null
+},
+{
+"id": "Q64790103",
+"sitelinks": 1,
+"image": "The Synagogue in Frankfurt am Main .PNG",
+"title": "The Synagogue in Frankfurt am Main",
+"description": "painting by Max Beckmann in the Städel Museum",
+"artist": "Max Beckmann",
+"artistId": "Q164683",
+"artistBorn": "1884",
+"artistDied": "1950",
+"date": "1919",
+"collection": [
+"Städel Museum"
+],
+"location": [
+"Städel Museum"
+],
+"movement": [],
+"genre": [
+"cityscape"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 90.0,
+"widthCm": 140.0,
+"enwiki": null
+},
+{
+"id": "Q78697872",
+"sitelinks": 1,
+"image": "Max Beckmann - Portrait of Mink with violet shawl (1910).jpg",
+"title": "Portrait of Mink with Violet Shawl",
+"description": "painting by Max Beckmann",
+"artist": "Max Beckmann",
+"artistId": "Q164683",
+"artistBorn": "1884",
+"artistDied": "1950",
+"date": "1910",
+"collection": [
+"Saint Louis Art Museum"
+],
+"location": [
+"Saint Louis Art Museum"
 ],
 "movement": [],
 "genre": [
@@ -2655,40 +4648,13 @@
 ],
 "medium": [
 "oil paint",
-"cardboard"
+"canvas"
 ],
-"depicts": [],
-"heightCm": 81.0,
-"widthCm": 54.0,
-"enwiki": null
-},
-{
-"id": "Q132193067",
-"sitelinks": 1,
-"image": "(Albi) Le Docteur Tapié de Céleyran - Toulouse-Lautrec - 1894 MTL164.jpg",
-"title": "Le Docteur Tapié de Céleyran",
-"description": null,
-"artist": "Henri de Toulouse-Lautrec",
-"artistId": "Q82445",
-"artistBorn": "1864",
-"artistDied": "1901",
-"date": "1894",
-"collection": [
-"Musée Toulouse-Lautrec"
-],
-"location": [
-"Musée Toulouse-Lautrec"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [],
 "depicts": [
-"Gabriel Tapié de Céleyran"
+"Minna Beckmann-Tube"
 ],
-"heightCm": 110.0,
-"widthCm": 56.0,
-"enwiki": null
+"heightCm": null,
+"widthCm": null,
+"enwiki": "Portrait of Mink with Violet Shawl"
 }
 ]
