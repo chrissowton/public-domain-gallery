@@ -1,48 +1,16 @@
 [
 {
-"id": "Q3212767",
-"sitelinks": 9,
-"image": "Alfred Sisley - The Seine at Port-Marly, Piles of Sand - 1933.1177 - Art Institute of Chicago.jpg",
-"title": "The Seine at Port-Marly, Piles of Sand",
-"description": "painting by Alfred Sisley",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
+"id": "Q1239950",
+"sitelinks": 30,
+"image": "Edgar Degas - In a Café - Google Art Project 2.jpg",
+"title": "L'Absinthe",
+"description": "painting by Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
 "date": "1875",
 "collection": [
-"Art Institute of Chicago"
-],
-"location": [
-"Art Institute of Chicago"
-],
-"movement": [
-"Impressionism"
-],
-"genre": [
-"landscape painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 54.0,
-"widthCm": 65.7,
-"enwiki": "The Seine at Port-Marly, Piles of Sand"
-},
-{
-"id": "Q3235227",
-"sitelinks": 9,
-"image": "Alfred Sisley 050.jpg",
-"title": "The Regatta at Molesey",
-"description": "painting by Alfred Sisley",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1874",
-"collection": [
 "Musée d'Orsay"
 ],
 "location": [
@@ -52,374 +20,85 @@
 "Impressionism"
 ],
 "genre": [
-"marine art"
+"genre art"
 ],
 "medium": [
 "oil paint",
 "canvas"
 ],
 "depicts": [
-"Molesey",
-"sky",
-"entertainment",
-"flag",
-"regatta",
-"River Thames"
-],
-"heightCm": 66.0,
-"widthCm": 91.5,
-"enwiki": "Regatta at Molesey near Hampton Court"
-},
-{
-"id": "Q6382435",
-"sitelinks": 9,
-"image": "Alfred Sisley 008.jpg",
-"title": "The Bridge at Villeneuve-la-Garenne",
-"description": "painting by Alfred Sisley",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1872",
-"collection": [
-"Metropolitan Museum of Art"
-],
-"location": [
-"Metropolitan Museum of Art"
-],
-"movement": [
-"Impressionism"
-],
-"genre": [
-"landscape painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Pont de l'île Saint-Denis",
-"suspension bridge",
-"Seine",
-"Villeneuve-la-Garenne",
-"shore",
-"road bridge",
-"house",
-"roof tile",
-"chimney",
-"broad-leaved tree",
-"bark",
-"sky"
-],
-"heightCm": 49.5,
-"widthCm": 65.4,
-"enwiki": "The Bridge at Villeneuve-la-Garenne"
-},
-{
-"id": "Q19820361",
-"sitelinks": 8,
-"image": "Allee de chataigniers - Alfred Sisley.jpg",
-"title": "Avenue of Chestnut Trees in La Celle-Saint-Cloud",
-"description": "painting by Alfred Sisley (Petit Palais)",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1865",
-"collection": [
-"Musée des Beaux-Arts de la ville de Paris"
-],
-"location": [
-"Petit Palais"
-],
-"movement": [],
-"genre": [
-"landscape painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"La Celle-Saint-Cloud"
-],
-"heightCm": 174.0,
-"widthCm": 249.0,
-"enwiki": "Avenue of Chestnut Trees at La Celle-Saint-Cloud"
-},
-{
-"id": "Q3204212",
-"sitelinks": 8,
-"image": "La inundación en Port Marly, por Alfred Sisley.jpg",
-"title": "Flooding at Port-Marly",
-"description": "painting by Alfred Sisley, Musée d'Orsay",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1876",
-"collection": [
-"Musée d'Orsay"
-],
-"location": [
-"Musée d'Orsay"
-],
-"movement": [
-"Impressionism"
-],
-"genre": [
-"landscape painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Le Port-Marly",
-"bark",
-"sky",
-"flood",
-"landscape",
-"mirror image"
-],
-"heightCm": 60.0,
-"widthCm": 81.0,
-"enwiki": "Flooding at Port-Marly"
-},
-{
-"id": "Q3212765",
-"sitelinks": 8,
-"image": "Alfred Sisley 018.jpg",
-"title": "The Seine at Bougival",
-"description": "painting by Alfred Sisley (1876)",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1876",
-"collection": [
-"Metropolitan Museum of Art"
-],
-"location": [
-"Metropolitan Museum of Art"
-],
-"movement": [
-"Impressionism"
-],
-"genre": [
-"landscape painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Seine",
-"Bougival",
-"tree",
-"river",
-"landscape painting"
-],
-"heightCm": 45.0,
-"widthCm": 61.0,
-"enwiki": "The Seine at Bougival"
-},
-{
-"id": "Q3231001",
-"sitelinks": 8,
-"image": "Alfred Sisley 021.jpg",
-"title": "The Banks of the Oise",
-"description": "painting by Alfred Sisley, National Gallery of Art",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1877",
-"collection": [],
-"location": [],
-"movement": [
-"Impressionism"
-],
-"genre": [
-"landscape painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"tree"
-],
-"heightCm": 54.3,
-"widthCm": 64.7,
-"enwiki": "The Banks of the Oise"
-},
-{
-"id": "Q3492138",
-"sitelinks": 7,
-"image": "Alfred Sisley 066.jpg",
-"title": "Under the Bridge of Hampton Court",
-"description": "painting by Alfred Sisley",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1874",
-"collection": [
-"Building of the Winterthur Museum of Art"
-],
-"location": [
-"Building of the Winterthur Museum of Art"
-],
-"movement": [
-"Impressionism"
-],
-"genre": [
-"landscape painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Hampton Court Bridge",
-"River Thames"
-],
-"heightCm": 50.0,
-"widthCm": 76.0,
-"enwiki": "Under Hampton Court Bridge"
-},
-{
-"id": "Q3563746",
-"sitelinks": 7,
-"image": "Alfred Sisley - Vue du canal Saint-Martin.jpg",
-"title": "Vue du canal Saint-Martin",
-"description": "painting by Alfred Sisley",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1870",
-"collection": [
-"Musée d'Orsay",
-"Department of Paintings of the Louvre"
-],
-"location": [
-"Musée d'Orsay"
-],
-"movement": [
-"planned event"
-],
-"genre": [
-"cityscape",
-"landscape painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Canal Saint-Martin",
-"contre-jour",
-"broad-leaved tree",
-"multi-story urban building",
-"barge",
-"sky",
-"cloud",
-"riverfront",
+"absinthe",
+"Ellen Andrée",
+"Marcellin Desboutin",
+"Café de la Nouvelle Athènes",
 "Paris",
-"tree",
-"canal",
-"house"
+"woman",
+"man",
+"sitting",
+"café",
+"bottle",
+"table",
+"cup"
 ],
-"heightCm": 50.0,
-"widthCm": 65.0,
-"enwiki": "View of the Canal Saint-Martin"
+"heightCm": 92.0,
+"widthCm": 68.0,
+"enwiki": "L'Absinthe"
 },
 {
-"id": "Q3793237",
-"sitelinks": 7,
-"image": "Alfred Sisley - The Loing's Canal - Google Art Project.jpg",
-"title": "The Canal du Loing at Moret",
-"description": "painting by Alfred Sisley, Musée d’Orsay INV 20723",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1892",
+"id": "Q2622172",
+"sitelinks": 21,
+"image": "Edgar Degas - The Bellelli Family - Google Art Project.jpg",
+"title": "The Bellelli Family",
+"description": "painting by Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "c.1863",
 "collection": [
 "Musée d'Orsay"
 ],
 "location": [
 "Musée d'Orsay"
-],
-"movement": [
-"Impressionism"
-],
-"genre": [
-"landscape painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Canal du Loing",
-"Moret-sur-Loing",
-"tree",
-"house",
-"sky",
-"specular reflection",
-"boat",
-"towpath"
-],
-"heightCm": 73.5,
-"widthCm": 92.5,
-"enwiki": "The Canal du Loing (painting)"
-},
-{
-"id": "Q19820379",
-"sitelinks": 6,
-"image": "Frosty Morning IMG 6900.JPG",
-"title": "Frosty Morning in Louveciennes",
-"description": "painting by Alfred Sisley",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1873",
-"collection": [
-"Pushkin Museum of Fine Arts"
-],
-"location": [
-"Pushkin Museum of Fine Arts"
 ],
 "movement": [],
-"genre": [],
+"genre": [
+"family portrait"
+],
 "medium": [
 "oil paint",
 "canvas"
 ],
 "depicts": [
-"Louveciennes"
+"Laura de Gas",
+"Gennaro Bellelli",
+"family",
+"standing",
+"sitting",
+"Giovanna Bellelli",
+"Giulia Bellelli",
+"living room",
+"fauteuil",
+"table",
+"chair",
+"mirror"
 ],
-"heightCm": null,
-"widthCm": null,
-"enwiki": "Frost in Louveciennes"
+"heightCm": 200.0,
+"widthCm": 253.0,
+"enwiki": "The Bellelli Family"
 },
 {
-"id": "Q2838937",
-"sitelinks": 6,
-"image": "Alfred Sisley - Avenue of Poplars near Moret-sur-Loing (1890, Musée d'Orsay, Paris).jpg",
-"title": "Avenue of Poplars near Moret-sur-Loing",
-"description": "painting by Alfred Sisley",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1890",
+"id": "Q3821820",
+"sitelinks": 14,
+"image": "Edgar Degas - The Ballet Class - Google Art Project.jpg",
+"title": "The Ballet Class",
+"description": "painting by Edgar Degas (Musée d'Orsay)",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "1871",
 "collection": [
-"Department of Paintings of the Louvre",
 "Musée d'Orsay"
 ],
 "location": [
@@ -429,33 +108,77 @@
 "Impressionism"
 ],
 "genre": [
-"landscape painting"
+"genre art"
 ],
 "medium": [
 "oil paint",
 "canvas"
 ],
 "depicts": [
-"Moret-sur-Loing"
+"ballet",
+"mirror",
+"form",
+"dancer",
+"teacher"
 ],
-"heightCm": 65.0,
-"widthCm": 81.0,
-"enwiki": "Avenue of Poplars near Moret-sur-Loing"
+"heightCm": 85.0,
+"widthCm": 75.0,
+"enwiki": "The Ballet Class (Degas, Musée d'Orsay)"
 },
 {
-"id": "Q3234637",
-"sitelinks": 6,
-"image": "Sisley-Small Meadows in Spring.jpg",
-"title": "Small Meadows in Spring - By",
-"description": "painting by Alfred Sisley",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1880",
+"id": "Q6046671",
+"sitelinks": 14,
+"image": "Edgar Degas - Interior - Google Art Project.jpg",
+"title": "Interior",
+"description": "painting by Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "1868",
 "collection": [
-"National Gallery",
-"Tate"
+"Philadelphia Museum of Art"
+],
+"location": [
+"Philadelphia Museum of Art"
+],
+"movement": [],
+"genre": [
+"genre art",
+"interior view"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"man",
+"woman",
+"lamp",
+"bed",
+"room",
+"carpet",
+"table",
+"painting",
+"fireplace"
+],
+"heightCm": 81.3,
+"widthCm": 114.3,
+"enwiki": "Interior (Degas)"
+},
+{
+"id": "Q3842349",
+"sitelinks": 13,
+"image": "Edgar Degas, Miss La La at the Cirque Fernando, 1879.jpg",
+"title": "Miss La La at the Cirque Fernando",
+"description": "1879 painting by Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "1879",
+"collection": [
+"National Gallery"
 ],
 "location": [
 "National Gallery"
@@ -464,363 +187,7 @@
 "Impressionism"
 ],
 "genre": [
-"landscape painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"rural area",
-"shore",
-"watercourse",
-"tree",
-"trail",
-"grass",
-"spring",
-"sky",
-"cloud",
-"Seine",
-"Champagne-sur-Seine",
-"woman"
-],
-"heightCm": 54.3,
-"widthCm": 73.0,
-"enwiki": "The Small Meadows in Spring, By"
-},
-{
-"id": "Q3558973",
-"sitelinks": 6,
-"image": "Alfred Sisley 024.jpg",
-"title": "Village de Voisins",
-"description": "painting by Alfred Sisley",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1874",
-"collection": [
-"Musée d'Orsay"
-],
-"location": [
-"Musée d'Orsay"
-],
-"movement": [
-"Impressionism"
-],
-"genre": [
-"landscape painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Louveciennes",
-"path",
-"house",
-"tree",
-"person",
-"sky",
-"fence",
-"cloud",
-"broad-leaved tree",
-"landscape"
-],
-"heightCm": 38.0,
-"widthCm": 46.5,
-"enwiki": "The Village of Voisins"
-},
-{
-"id": "Q3955422",
-"sitelinks": 6,
-"image": "Alfred Sisley 071.jpg",
-"title": "Le chemin de la Machine, Louveciennes",
-"description": "painting by Alfred Sisley",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1873",
-"collection": [
-"Musée d'Orsay"
-],
-"location": [
-"Musée d'Orsay"
-],
-"movement": [
-"Impressionism"
-],
-"genre": [
-"landscape painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Louveciennes",
-"broad-leaved tree",
-"landscape",
-"plain",
-"road",
-"Château de Louveciennes"
-],
-"heightCm": 54.5,
-"widthCm": 75.0,
-"enwiki": "Chemin de la Machine, Louveciennes"
-},
-{
-"id": "Q18487290",
-"sitelinks": 6,
-"image": "Sisley-argenteuil-aixB.jpg",
-"title": "The Seine at Argenteuil (1872)",
-"description": "painting by Alfred Sisley",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1872",
-"collection": [
-"Faure Museum"
-],
-"location": [
-"Faure Museum"
-],
-"movement": [
-"Impressionism"
-],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 50.0,
-"widthCm": 60.5,
-"enwiki": "The Seine at Argenteuil (Sisley)"
-},
-{
-"id": "Q19057570",
-"sitelinks": 6,
-"image": "Alfred Sisley - Une rue à Marly.jpg",
-"title": "Street in Marly",
-"description": "painting by Alfred Sisley",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1876",
-"collection": [
-"Kunsthalle Mannheim"
-],
-"location": [
-"Kunsthalle Mannheim"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 50.0,
-"widthCm": 65.0,
-"enwiki": "A Street in Marly"
-},
-{
-"id": "Q19820317",
-"sitelinks": 6,
-"image": "Alfred Sisley 055.jpg",
-"title": "Village on the Banks of the Seine",
-"description": "painting by Alfred Sisley",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1872",
-"collection": [
-"Hermitage Museum"
-],
-"location": [
-"Hermitage Museum"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Seine"
-],
-"heightCm": 59.0,
-"widthCm": 80.5,
-"enwiki": "Villeneuve-la-Garenne (painting)"
-},
-{
-"id": "Q19820448",
-"sitelinks": 5,
-"image": "Vue de Montmartre, depuis la Cité des Fleurs aux Batignolles.jpg",
-"title": "View of Montmartre from the Cité des Fleurs",
-"description": "painting by Alfred Sisley",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1869",
-"collection": [
-"Museum of Grenoble",
-"Joseph-Auguste Rousselin"
-],
-"location": [],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Montmartre",
-"cité des Fleurs"
-],
-"heightCm": 70.0,
-"widthCm": 116.0,
-"enwiki": "View of Montmartre from Cité des Fleurs to Les Batignolles"
-},
-{
-"id": "Q20188791",
-"sitelinks": 5,
-"image": "Meadow, Alfred Sisley, 1875.jpg",
-"title": "Meadow",
-"description": "painting by Alfred Sisley",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1875",
-"collection": [],
-"location": [],
-"movement": [],
-"genre": [
-"landscape painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"tree"
-],
-"heightCm": 54.9,
-"widthCm": 73.0,
-"enwiki": "The Meadow (painting)"
-},
-{
-"id": "Q47500913",
-"sitelinks": 5,
-"image": "Le Bac de l'île de la Loge, inondation.jpg",
-"title": "The Ferry of the Ile de la Loge Flood",
-"description": "painting by Alfred Sisley",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1872",
-"collection": [
-"Ny Carlsberg Glyptotek"
-],
-"location": [
-"Ny Carlsberg Glyptotek"
-],
-"movement": [],
-"genre": [
-"landscape painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"flood",
-"flat-bottomed ferry",
-"île de la Loge",
-"Seine",
-"tree",
-"building"
-],
-"heightCm": 45.0,
-"widthCm": 60.0,
-"enwiki": "Ferry to the Ile-de-la-Loge – Flood"
-},
-{
-"id": "Q3220784",
-"sitelinks": 5,
-"image": "Alfred Sisley 035.jpg",
-"title": "Le Canal Saint-Martin",
-"description": "painting by Alfred Sisley",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1872",
-"collection": [
-"Department of Paintings of the Louvre",
-"Musée d'Orsay"
-],
-"location": [
-"Musée des Arts Décoratifs"
-],
-"movement": [
-"Impressionism"
-],
-"genre": [
-"cityscape",
-"landscape painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Canal Saint-Martin",
-"house",
-"vertical-lift bridge",
-"shore",
-"sky",
-"cloud",
-"specular reflection",
-"Paris",
-"canal",
-"landscape",
-"bridge"
-],
-"heightCm": 36.0,
-"widthCm": 46.0,
-"enwiki": "The Canal Saint-Martin (painting)"
-},
-{
-"id": "Q3226360",
-"sitelinks": 5,
-"image": "Alfred Sisley - Rest along the Stream. Edge of the Wood - Google Art Project.jpg",
-"title": "Le Repos au bord d'un ruisseau. Lisière de bois",
-"description": "painting by Alfred Sisley",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1878",
-"collection": [
-"Musée d'Orsay"
-],
-"location": [
-"Musée d'Orsay"
-],
-"movement": [
-"Impressionism"
-],
-"genre": [
-"landscape painting"
+"portrait"
 ],
 "medium": [
 "oil paint",
@@ -828,519 +195,34 @@
 ],
 "depicts": [
 "woman",
-"broad-leaved tree",
-"landscape",
-"mirror image",
-"river",
-"tree"
+"acrobatics",
+"circus",
+"rope",
+"aerial acrobatic",
+"circus building",
+"ceiling",
+"Miss Lala"
 ],
-"heightCm": 73.0,
-"widthCm": 80.0,
-"enwiki": "Resting by a Stream at the Edge of the Wood"
+"heightCm": 117.2,
+"widthCm": 77.5,
+"enwiki": "Miss La La at the Cirque Fernando"
 },
 {
-"id": "Q3451370",
-"sitelinks": 5,
-"image": "Alfred Sisley 048.jpg",
-"title": "Square in Argenteuil",
-"description": "painting by Alfred Sisley",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1872",
+"id": "Q3874376",
+"sitelinks": 11,
+"image": "Edgar Degas - The Millinery Shop - Google Art Project.jpg",
+"title": "The Millinery Shop by Edgar Degas",
+"description": "painting by Edgar Degas, 1885",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "c.1879",
 "collection": [
-"Musée d'Orsay"
+"Art Institute of Chicago"
 ],
 "location": [
-"Musée d'Orsay"
-],
-"movement": [
-"Impressionism"
-],
-"genre": [
-"cityscape"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Argenteuil",
-"sky",
-"square",
-"house",
-"bell tower",
-"landscape",
-"street",
-"basilique Saint-Denys d'Argenteuil"
-],
-"heightCm": 46.0,
-"widthCm": 66.0,
-"enwiki": "Rue de la Chaussée in Argenteuil"
-},
-{
-"id": "Q7768503",
-"sitelinks": 5,
-"image": "Alfred Sisley - The Terrace at Saint-Germain, Spring - Google Art Project.jpg",
-"title": "The Terrace at Saint-Germain, Spring",
-"description": "painting by Alfred Sisley",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1875",
-"collection": [
-"Walters Art Museum"
-],
-"location": [
-"Walters Art Museum"
-],
-"movement": [
-"Impressionism"
-],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 73.6,
-"widthCm": 99.6,
-"enwiki": "The Terrace at Saint-Germain, Spring (painting)"
-},
-{
-"id": "Q19820381",
-"sitelinks": 4,
-"image": "Alfred Sisley - Aqueduct at Marly - Google Art Project.jpg",
-"title": "The Aqueduct at Marly",
-"description": "painting by Alfred Sisley",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1874",
-"collection": [
-"Toledo Museum of Art"
-],
-"location": [
-"Toledo Museum of Art"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Louveciennes",
-"Aqueduc de Louveciennes"
-],
-"heightCm": 54.3,
-"widthCm": 81.3,
-"enwiki": "The Aqueduct at Marly"
-},
-{
-"id": "Q19820398",
-"sitelinks": 4,
-"image": "L'Abreuvoir à Marly-Le-Roi, gelée blanche (D244).jpg",
-"title": "The Watering Pond at Marly with Hoarfrost",
-"description": "painting by Alfred Sisley",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1876",
-"collection": [
-"Virginia Museum of Fine Arts"
-],
-"location": [
-"Virginia Museum of Fine Arts"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Marly-le-Roi",
-"frost",
-"Abreuvoir de Marly-le-Roi"
-],
-"heightCm": 50.0,
-"widthCm": 65.5,
-"enwiki": "The Watering Trough at Marly with Hoarfrost"
-},
-{
-"id": "Q42319360",
-"sitelinks": 4,
-"image": "La Grande Rue à Argenteuil.jpg",
-"title": "The Grand-Rue in Argenteuil",
-"description": "1872 painting by Alfred Sisley",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1872",
-"collection": [
-"Norwich Castle",
-"Norfolk Museums Collections"
-],
-"location": [
-"Norwich Castle"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"rue Paul-Vaillant-Couturier",
-"basilique Saint-Denys d'Argenteuil"
-],
-"heightCm": 65.0,
-"widthCm": 46.0,
-"enwiki": "The Grand-Rue in Argenteuil"
-},
-{
-"id": "Q18558944",
-"sitelinks": 4,
-"image": "'Drying Nets', oil on canvas painting by Alfred Sisley, 1872, Kimbell Art Museum.jpg",
-"title": "Drying Nets",
-"description": "painting by Alfred Sisley",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1872",
-"collection": [
-"Kimbell Art Museum"
-],
-"location": [
-"Kimbell Art Museum"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 42.0,
-"widthCm": 65.0,
-"enwiki": "Drying Nets"
-},
-{
-"id": "Q18763348",
-"sitelinks": 4,
-"image": "Place du Chenil à Marly, effet de neige.jpg",
-"title": "La Place du Chenil à Marly, effet de neige",
-"description": "painting by Alfred Sisley",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1874",
-"collection": [
-"Musée des Beaux-Arts de Rouen"
-],
-"location": [
-"Musée des Beaux-Arts de Rouen"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 50.0,
-"widthCm": 61.5,
-"enwiki": "Place du Chenil in Marly, Snow Effect"
-},
-{
-"id": "Q19820344",
-"sitelinks": 4,
-"image": "'Barges at Billancourt' by Alfred Sisley, 1877, Hermitage.JPG",
-"title": "Barges at Billancourt",
-"description": "painting by Alfred Sisley, Hermitage",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1877",
-"collection": [
-"Hermitage Museum",
-"Otto Krebs collection"
-],
-"location": [
-"Hermitage Museum"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Seine",
-"Boulogne-Billancourt"
-],
-"heightCm": 46.5,
-"widthCm": 56.3,
-"enwiki": null
-},
-{
-"id": "Q28041789",
-"sitelinks": 3,
-"image": "L'Église de Noisy-le-Roi, effet d'automne.jpg",
-"title": "The Bell Tower at Noisy-le-Roi, Autumn",
-"description": "painting by Alfred Sisley",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1874",
-"collection": [
-"Burrell Collection"
-],
-"location": [
-"Burrell Collection"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 45.0,
-"widthCm": 61.0,
-"enwiki": "The Church at Noisy-le-Roi, Autumn Effect"
-},
-{
-"id": "Q19820365",
-"sitelinks": 3,
-"image": "Lille PdBA sisley port marly.JPG",
-"title": "Port-Marly, Frost",
-"description": "painting by Alfred Sisley",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1872",
-"collection": [
-"Palais des Beaux-Arts de Lille"
-],
-"location": [
-"Palais des Beaux-Arts de Lille"
-],
-"movement": [
-"Impressionism"
-],
-"genre": [
-"landscape painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Le Port-Marly",
-"Seine",
-"frost"
-],
-"heightCm": 46.5,
-"widthCm": 65.5,
-"enwiki": null
-},
-{
-"id": "Q121071389",
-"sitelinks": 3,
-"image": "(Agen) Matinée de septembre, vers 1887 - Alfred Sisley - Musée des Beaux-Arts d'Agen.jpg",
-"title": "September Morning",
-"description": "painting by Alfred Sisley",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "c.1888",
-"collection": [
-"Musée des Beaux-Arts d'Agen"
-],
-"location": [
-"Musée des Beaux-Arts d'Agen"
-],
-"movement": [],
-"genre": [
-"landscape painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 54.0,
-"widthCm": 73.0,
-"enwiki": null
-},
-{
-"id": "Q19820468",
-"sitelinks": 3,
-"image": "'The Outskirts of the Fontainebleau Forest' by Alfred Sisley, 1885, Pushkin Museum.JPG",
-"title": "The Outskirts of the Fontainebleau Forest",
-"description": "painting by Alfred Sisley",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1885",
-"collection": [
-"Pushkin Museum of Fine Arts"
-],
-"location": [
-"Pushkin Museum of Fine Arts"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"forest of Fontainebleau"
-],
-"heightCm": 60.0,
-"widthCm": 73.0,
-"enwiki": "The Edge of Fontainebleau Forest"
-},
-{
-"id": "Q83647730",
-"sitelinks": 3,
-"image": "Le Canal du Loing en hiver.jpg",
-"title": "The Canal du Loing in Winter",
-"description": "painting by Alfred Sisley, Musée National des Beaux-Arts d'Alger",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1891",
-"collection": [
-"National Museum of Fine Arts of Algiers"
-],
-"location": [
-"National Museum of Fine Arts of Algiers"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"panel"
-],
-"depicts": [],
-"heightCm": 73.0,
-"widthCm": 60.0,
-"enwiki": "The Canal du Loing in Winter"
-},
-{
-"id": "Q3875097",
-"sitelinks": 3,
-"image": "Alfred Sisley, La Neige à Louveciennes (cropped).jpg",
-"title": "La neige à Louveciennes",
-"description": "painting by Alfred Sisley",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1875",
-"collection": [
-"Musée d'Orsay"
-],
-"location": [
-"Musée d'Orsay"
-],
-"movement": [
-"Impressionism"
-],
-"genre": [
-"landscape painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Louveciennes",
-"tree",
-"path",
-"winter",
-"snow",
-"landscape"
-],
-"heightCm": 61.0,
-"widthCm": 50.5,
-"enwiki": null
-},
-{
-"id": "Q16652256",
-"sitelinks": 3,
-"image": "Alfred Sisley 043.jpg",
-"title": "La Machine de Marly",
-"description": "painting by Alfred Sisley",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1873",
-"collection": [
-"Ny Carlsberg Glyptotek",
-"Statens Museum for Kunst"
-],
-"location": [
-"Ny Carlsberg Glyptotek"
-],
-"movement": [
-"Impressionism"
-],
-"genre": [
-"landscape painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Machine de Marly",
-"Seine",
-"sky",
-"bark",
-"specular reflection",
-"shore",
-"tree",
-"building"
-],
-"heightCm": 46.0,
-"widthCm": 65.0,
-"enwiki": null
-},
-{
-"id": "Q17491997",
-"sitelinks": 3,
-"image": "Sisley - Forge-At-Marly-Le-Roi.jpg",
-"title": "The forge in Marly-le-Roi",
-"description": "painting by Alfred Sisley",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1875",
-"collection": [
-"Musée d'Orsay"
-],
-"location": [
-"Musée d'Orsay"
+"Art Institute of Chicago"
 ],
 "movement": [],
 "genre": [
@@ -1351,1264 +233,25 @@
 "canvas"
 ],
 "depicts": [
-"fire",
-"forging",
-"smithy",
-"Marly-le-Roi",
-"physical tool",
-"laborer"
+"hatter",
+"woman",
+"millinery shop"
 ],
-"heightCm": 55.0,
-"widthCm": 73.0,
-"enwiki": "The Forge at Marly-le-Roi"
+"heightCm": 100.0,
+"widthCm": 110.7,
+"enwiki": "The Millinery Shop"
 },
 {
-"id": "Q17492818",
-"sitelinks": 3,
-"image": "Le chemin de Petits-Prés à By, temps d’orage.jpg",
-"title": "The Chemin des Petits-Prés in By. Thunderstorm weather",
-"description": "painting by Alfred Sisley",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1880",
-"collection": [
-"Musée d'Orsay",
-"Musées Nationaux Récupération"
-],
-"location": [
-"musée d'art et d'histoire de Meudon"
-],
-"movement": [],
-"genre": [
-"landscape painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 54.7,
-"widthCm": 73.5,
-"enwiki": "The Small Meadows at By, Stormy Weather"
-},
-{
-"id": "Q29897889",
-"sitelinks": 2,
-"image": "Alfred Sisley - The Road to Hampton Court.jpg",
-"title": "The Road to Hampton Court",
-"description": "painting by Alfred Sisley",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1874",
-"collection": [
-"Bavarian State Painting Collections",
-"Neue Pinakothek"
-],
-"location": [
-"Neue Pinakothek"
-],
-"movement": [],
-"genre": [
-"landscape painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 38.8,
-"widthCm": 55.8,
-"enwiki": null
-},
-{
-"id": "Q122011709",
-"sitelinks": 2,
-"image": "Douai (Nord) - Musée de la Chartreuse - \"Meule au bord du Loing\" (Alfred Sisley, 1839-1899).jpg",
-"title": "Haystack on the Banks of the Loing",
-"description": "painting by Alfred Sisley",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1891",
-"collection": [
-"Musée de la Chartreuse de Douai"
-],
-"location": [
-"Musée de la Chartreuse de Douai"
-],
-"movement": [
-"Impressionism"
-],
-"genre": [
-"landscape painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"haystack",
-"Loing"
-],
-"heightCm": 66.0,
-"widthCm": 93.0,
-"enwiki": null
-},
-{
-"id": "Q19820442",
-"sitelinks": 2,
-"image": "Sisley, Alfred-L'église à Moret-Paris, Petit-Palais.jpg",
-"title": "The Church in Moret",
-"description": "painting by Alfred Sisley (Petit Palais)",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1894",
-"collection": [
-"Musée des Beaux-Arts de la ville de Paris"
-],
-"location": [
-"Petit Palais"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Moret-sur-Loing",
-"église Notre-Dame"
-],
-"heightCm": 101.0,
-"widthCm": 82.0,
-"enwiki": null
-},
-{
-"id": "Q19820466",
-"sitelinks": 2,
-"image": "'Riverbank at Saint-Mammès', by Alfred Sisley, 1884, The Hermitage.JPG",
-"title": "Riverbank at Saint-Mammès",
-"description": "painting by Alfred Sisley (1884, Hermitage Museum)",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1884",
-"collection": [
-"Hermitage Museum"
-],
-"location": [
-"Hermitage Museum"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Saint-Mammès",
-"Loing"
-],
-"heightCm": 50.0,
-"widthCm": 65.0,
-"enwiki": null
-},
-{
-"id": "Q21716233",
-"sitelinks": 2,
-"image": "'Windy Day at Véneux', by Alfred Sisley, 1882, The Hermitage.JPG",
-"title": "Windy Day at Veneux",
-"description": "painting by Alfred Sisley",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1882",
-"collection": [
-"Hermitage Museum"
-],
-"location": [
-"Hermitage Museum"
-],
-"movement": [],
-"genre": [
-"landscape painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Veneux-les-Sablons"
-],
-"heightCm": 60.0,
-"widthCm": 81.0,
-"enwiki": null
-},
-{
-"id": "Q50821414",
-"sitelinks": 2,
-"image": "Alfred Sisley (1839-1899) - The Flood at Port-Marly - PD.69-1958 - Fitzwilliam Museum.jpg",
-"title": "The Flood at Port Marly",
-"description": "painting by Alfred Sisley",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1876",
-"collection": [
-"Fitzwilliam Museum"
-],
-"location": [
-"Fitzwilliam Museum"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 46.1,
-"widthCm": 55.9,
-"enwiki": null
-},
-{
-"id": "Q67089951",
-"sitelinks": 2,
-"image": "Alfred Sisley - The Route from Saint-Germain to Marly.jpg",
-"title": "The Route from Saint-Germain to Marly",
-"description": "painting by Alfred Sisley",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1872",
-"collection": [
-"McNay Art Museum"
-],
-"location": [
-"McNay Art Museum"
-],
-"movement": [],
-"genre": [
-"landscape painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"road",
-"Bougival",
-"house",
-"tree",
-"human",
-"cloud",
-"Seine",
-"sky"
-],
-"heightCm": 46.4,
-"widthCm": 61.0,
-"enwiki": null
-},
-{
-"id": "Q67403850",
-"sitelinks": 2,
-"image": "Paysage de neige à Louveciennes.jpg",
-"title": "Snow landscape in Louveciennes",
-"description": "painting by Alfred Sisley",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1874",
-"collection": [
-"Musée Angladon",
-"Jacques Doucet"
-],
-"location": [
-"Musée Angladon"
-],
-"movement": [],
-"genre": [
-"landscape painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Louveciennes"
-],
-"heightCm": 55.0,
-"widthCm": 66.0,
-"enwiki": null
-},
-{
-"id": "Q83507816",
-"sitelinks": 2,
-"image": "Bemberg Fondation - Les bords du loing vers Moret - Alfred Sisley 1883.jpg",
-"title": "Les bords du Loing vers Moret",
-"description": "painting by Alfred Sisley",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1883",
-"collection": [
-"Collection Bemberg"
-],
-"location": [
-"Collection Bemberg"
-],
-"movement": [
-"Impressionism"
-],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 50.0,
-"widthCm": 73.0,
-"enwiki": null
-},
-{
-"id": "Q90598700",
-"sitelinks": 2,
-"image": "Alfred Sisley - Avenue of Chestnut Trees near La Celle-St-Cloud.jpg",
-"title": "Avenue of Chestnut Trees at La Celle-Saint-Cloud",
-"description": "painting by Alfred Sisley (Southampton City Art Gallery)",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1867",
-"collection": [
-"Southampton City Art Gallery"
-],
-"location": [
-"Southampton City Art Gallery"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 95.5,
-"widthCm": 122.2,
-"enwiki": "Avenue of Chestnut Trees near La Celle-Saint-Cloud"
-},
-{
-"id": "Q16038630",
-"sitelinks": 2,
-"image": "Louveciennes, hauteurs de Marly, Sisley.jpeg",
-"title": "Louveciennes. Sentier de la Mi-côte",
-"description": "painting by Alfred Sisley",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1873",
-"collection": [
-"Musée d'Orsay"
-],
-"location": [
-"Musée d'Orsay"
-],
-"movement": [
-"Impressionism"
-],
-"genre": [
-"landscape painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Louveciennes",
-"trail",
-"house",
-"farm",
-"guard rail",
-"hill",
-"roof",
-"roof tile",
-"broad-leaved tree",
-"tree",
-"autumn",
-"chimney"
-],
-"heightCm": 38.0,
-"widthCm": 46.5,
-"enwiki": null
-},
-{
-"id": "Q17491848",
-"sitelinks": 2,
-"image": "Sisley, Alfred - La Barque pendant l'inondation, Port-Marly RF 2021.jpg",
-"title": "Boat in the Flood at Port-Marly",
-"description": "painting by Alfred Sisley, Musée d’Orsay",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1876",
-"collection": [
-"Musée d'Orsay"
-],
-"location": [
-"Musée d'Orsay"
-],
-"movement": [],
-"genre": [
-"landscape painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Seine",
-"tree",
-"bark",
-"flood",
-"Le Port-Marly",
-"house",
-"cloud",
-"landscape",
-"mirror image"
-],
-"heightCm": 50.0,
-"widthCm": 61.0,
-"enwiki": null
-},
-{
-"id": "Q17492296",
-"sitelinks": 2,
-"image": "La Seine à Bougival, par Alfred Sisley.jpg",
-"title": "The Seine at Bougival",
-"description": "painting by Alfred Sisley",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1873",
-"collection": [
-"Musée d'Orsay",
-"Musées Nationaux Récupération"
-],
-"location": [
-"Museum of Dieppe"
-],
-"movement": [],
-"genre": [
-"landscape painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Seine",
-"Bougival"
-],
-"heightCm": 46.2,
-"widthCm": 65.2,
-"enwiki": null
-},
-{
-"id": "Q18522918",
-"sitelinks": 2,
-"image": "Alfred Sisley, L'automne - Bords de la Seine pres Bougival (Autumn - Banks of the Seine near Bougival), 1873.jpg",
-"title": "Autumn: Banks of the Seine near Bougival",
-"description": "painting by Alfred Sisley",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1873",
-"collection": [
-"Montreal Museum of Fine Arts"
-],
-"location": [
-"Montreal Museum of Fine Arts"
-],
-"movement": [],
-"genre": [
-"landscape painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Bougival",
-"Seine"
-],
-"heightCm": 46.0,
-"widthCm": 62.0,
-"enwiki": null
-},
-{
-"id": "Q18683087",
-"sitelinks": 2,
-"image": "Alfred Sisley - Women Going to the Woods - Google Art Project.jpg",
-"title": "Women Going to the Woods",
-"description": "painting by Alfred Sisley",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1866",
-"collection": [
-"Artizon Museum"
-],
-"location": [
-"Artizon Museum"
-],
-"movement": [],
-"genre": [
-"cityscape"
-],
-"medium": [
-"oil paint"
-],
-"depicts": [],
-"heightCm": 65.0,
-"widthCm": 92.0,
-"enwiki": null
-},
-{
-"id": "Q29654785",
-"sitelinks": 1,
-"image": "Sisley - the-route-to-mantes-1874.jpg",
-"title": "The Road to Mantes",
-"description": "painting by Alfred Sisley",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1874",
-"collection": [
-"Department of Paintings of the Louvre"
-],
-"location": [
-"Room 903"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"tree",
-"field",
-"landscape",
-"road"
-],
-"heightCm": 38.0,
-"widthCm": 55.5,
-"enwiki": null
-},
-{
-"id": "Q29654787",
-"sitelinks": 1,
-"image": "Sisley - le-bois-des-roches-veneux-nadon-1880.jpg",
-"title": "Le bois des Roches, Veneux-Nadon",
-"description": "painting by Alfred Sisley",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1880",
-"collection": [
-"Department of Paintings of the Louvre"
-],
-"location": [
-"Room 903"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"bark",
-"path",
-"watercourse",
-"forest",
-"winter",
-"landscape"
-],
-"heightCm": 73.0,
-"widthCm": 55.5,
-"enwiki": null
-},
-{
-"id": "Q29654789",
-"sitelinks": 1,
-"image": "Alfred Sisley - Saint Cloud.jpg",
-"title": "Saint-Cloud",
-"description": "painting by Alfred Sisley",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1877",
-"collection": [
-"Department of Paintings of the Louvre"
-],
-"location": [
-"Room 903"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"tree",
-"landscape",
-"bridge",
-"Saint-Cloud",
-"Seine"
-],
-"heightCm": 50.5,
-"widthCm": 65.5,
-"enwiki": null
-},
-{
-"id": "Q131758120",
-"sitelinks": 1,
-"image": "La Leçon, Alfred Sisley.jpg",
-"title": "the Lesson",
-"description": "painting by Alfred Sisley",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1874",
-"collection": [],
-"location": [],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 41.3,
-"widthCm": 47.0,
-"enwiki": null
-},
-{
-"id": "Q19820375",
-"sitelinks": 1,
-"image": "Environs de Louveciennes, 1876 - IMG 3565x.JPG",
-"title": "Neighbourhood of Louveciennes",
-"description": "painting by Alfred Sisley at the Wallraf–Richartz Museum, Cologne, Germany",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1876",
-"collection": [
-"Wallraf–Richartz Museum",
-"Fondation Corboud"
-],
-"location": [
-"Wallraf–Richartz Museum"
-],
-"movement": [],
-"genre": [
-"landscape painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Louveciennes"
-],
-"heightCm": 61.0,
-"widthCm": 46.0,
-"enwiki": null
-},
-{
-"id": "Q19820423",
-"sitelinks": 1,
-"image": "Alfred Sisley - Church at Moret after the Rain - 20.114 - Detroit Institute of Arts.jpg",
-"title": "The Church in Moret after the Rain",
-"description": "painting by Alfred Sisley",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1894",
-"collection": [
-"Detroit Institute of Arts"
-],
-"location": [
-"Detroit Institute of Arts"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Moret-sur-Loing",
-"église Notre-Dame"
-],
-"heightCm": 73.0,
-"widthCm": 60.3,
-"enwiki": null
-},
-{
-"id": "Q19820430",
-"sitelinks": 1,
-"image": "Musée Calvet Sisley.jpg",
-"title": "The Church in Moret",
-"description": "painting by Alfred Sisley (Calvet Museum)",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1893",
-"collection": [
-"Calvet Museum"
-],
-"location": [
-"Calvet Museum"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Moret-sur-Loing",
-"église Notre-Dame"
-],
-"heightCm": 55.0,
-"widthCm": 46.0,
-"enwiki": null
-},
-{
-"id": "Q19820438",
-"sitelinks": 1,
-"image": "Alferd Sisley - Banks of the Loing - Autumn Effect, 1881 - Google Art Project.jpg",
-"title": "Banks of the Loing, Autumn Effect",
-"description": "painting by Alfred Sisley",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1881",
-"collection": [
-"Israel Museum",
-"Munich Central Collecting Point"
-],
-"location": [
-"Israel Museum"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Moret-sur-Loing"
-],
-"heightCm": 65.7,
-"widthCm": 81.7,
-"enwiki": null
-},
-{
-"id": "Q19820443",
-"sitelinks": 1,
-"image": "Alfred Sisley, Notre-Dame de Moret im Morgenregen, 1893.jpg",
-"title": "The Church in Moret under the Morning Rain",
-"description": "painting by Alfred Sisley",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1893",
-"collection": [
-"Hunterian Museum and Art Gallery"
-],
-"location": [
-"Glasgow"
-],
-"movement": [],
-"genre": [
-"cityscape"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Moret-sur-Loing",
-"église Notre-Dame"
-],
-"heightCm": 66.0,
-"widthCm": 81.0,
-"enwiki": null
-},
-{
-"id": "Q19820449",
-"sitelinks": 1,
-"image": "Péniches sur le canal Saint-Martin - Alfred Sisley - Paris 1863 – 1874- Revolution in der Kunst-4709 (without picture frame).jpg",
-"title": "Barges on the Canal Saint-Martin",
-"description": "painting by Alfred Sisley",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1870",
-"collection": [
-"Museum collection Am Römerholz"
-],
-"location": [
-"Museum collection Am Römerholz"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Canal Saint-Martin"
-],
-"heightCm": 55.0,
-"widthCm": 74.0,
-"enwiki": null
-},
-{
-"id": "Q19820457",
-"sitelinks": 1,
-"image": "(Barcelona) Alfred Sisley - A Bend in the Loing - Museu Nacional d'Art de Catalunya.jpg",
-"title": "Saint-Mammès. June Sunshine",
-"description": "painting by Alfred Sisley",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1892",
-"collection": [
-"Museu Nacional d'Art de Catalunya"
-],
-"location": [
-"Museu Nacional d'Art de Catalunya"
-],
-"movement": [
-"Impressionism"
-],
-"genre": [
-"landscape painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Saint-Mammès",
-"Loing"
-],
-"heightCm": 66.0,
-"widthCm": 92.5,
-"enwiki": null
-},
-{
-"id": "Q19820473",
-"sitelinks": 1,
-"image": "1897 Sisley Langland Bay anagoria.jpg",
-"title": "Langland Bay",
-"description": "painting by Alfred Sisley (Wallraf-Richartz museum)",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1897",
-"collection": [
-"Wallraf–Richartz Museum",
-"Fondation Corboud"
-],
-"location": [
-"Wallraf–Richartz Museum"
-],
-"movement": [],
-"genre": [
-"landscape painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Langland Bay"
-],
-"heightCm": 54.0,
-"widthCm": 65.0,
-"enwiki": null
-},
-{
-"id": "Q19928638",
-"sitelinks": 1,
-"image": "Alfred sisley, il mulino provencher a moret, 1883.jpg",
-"title": "Provencher Watermill at Moret",
-"description": "painting by Alfred Sisley",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1883",
-"collection": [
-"Museum Boijmans Van Beuningen"
-],
-"location": [
-"Museum Boijmans Van Beuningen"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 54.0,
-"widthCm": 73.0,
-"enwiki": null
-},
-{
-"id": "Q116538756",
-"sitelinks": 1,
-"image": "Matin de février à Moret-sur-Loing.jpg",
-"title": "Matin de février à Moret-sur-Loing",
-"description": "painting by Alfred Sisley",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1881",
-"collection": [],
-"location": [],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 50.0,
-"widthCm": 65.0,
-"enwiki": null
-},
-{
-"id": "Q95911273",
-"sitelinks": 1,
-"image": "Alfred Sisley - La route de Mantes a Choisy-le-Roi.jpg",
-"title": "The Road from Mantes to Choisy-le-Roi",
-"description": "painting by Alfred　Sisley",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1872",
-"collection": [
-"Yoshino Gypsum",
-"Yamagata Museum of Art"
-],
-"location": [
-"Yamagata Museum of Art"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 46.0,
-"widthCm": 56.0,
-"enwiki": null
-},
-{
-"id": "Q98152399",
-"sitelinks": 1,
-"image": "Alfred Sisley (1839-1899) - The Church at Moret in the Rain - 1948P26 - Birmingham Museums Trust.jpg",
-"title": "The Church at Moret in the Rain",
-"description": "painting by Alfred Sisley",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1894",
-"collection": [
-"Birmingham Museums Trust"
-],
-"location": [
-"Birmingham Museum and Art Gallery"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 73.0,
-"widthCm": 60.0,
-"enwiki": null
-},
-{
-"id": "Q104774074",
-"sitelinks": 1,
-"image": "Alfred Sisley - The Thames at Hampton Court - 1955.560 - Clark Art Institute.tiff",
-"title": "The Thames at Hampton Court",
-"description": "painting by Alfred Sisley (Clark Art 1955.560)",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1874",
-"collection": [
-"Clark Art Institute"
-],
-"location": [
-"Clark Art Institute"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 38.0,
-"widthCm": 55.4,
-"enwiki": null
-},
-{
-"id": "Q107531202",
-"sitelinks": 1,
-"image": "The church at Moret, Rainy Weather, Morning - Alfred Sisley - Museum Langmatt-8641 (without frame).jpg",
-"title": "The church at Moret, Rainy Weather, Morning",
-"description": "painting by Alfred Sisley",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1893",
-"collection": [
-"Museum Langmatt Sidney and Jenny Brown Foundation"
-],
-"location": [
-"Museum Langmatt Sidney and Jenny Brown Foundation"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": 81.0,
-"widthCm": 65.0,
-"enwiki": null
-},
-{
-"id": "Q107539406",
-"sitelinks": 1,
-"image": "LA VIEILLE ÉGLISE DE MORET, LE MATIN AU SOLEIL.PNG",
-"title": "La Vieille Église de Moret, le matin au soleil",
-"description": "painting by Alfred Sisley",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1894",
-"collection": [],
-"location": [],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q108063601",
-"sitelinks": 1,
-"image": "L'Église de Moret, temps de gelée.jpg",
-"title": "The Church at Moret, Frosty Weather",
-"description": "painting by Alfred Sisley",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1893",
-"collection": [
-"Kunstmuseum Bern"
-],
-"location": [
-"Kunstmuseum Bern"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": 65.0,
-"widthCm": 81.0,
-"enwiki": null
-},
-{
-"id": "Q108479242",
-"sitelinks": 1,
-"image": "Alfred Sisley Wiesen-von-Veneux-Nadon 1881.jpg",
-"title": "The Meadow at Veneux-Nadon",
-"description": "painting by Alfred Sisley",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1881",
-"collection": [
-"Impressionism: The Hasso Plattner Collection"
-],
-"location": [
-"Museum Barberini"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 60.0,
-"widthCm": 81.0,
-"enwiki": null
-},
-{
-"id": "Q108479483",
-"sitelinks": 1,
-"image": "Alfred Sisley Snow Effect in Louveciennes 1874.jpg",
-"title": "Snow Effect in Louveciennes",
-"description": "painting by Alfred Sisley (Hasso Plattner Collection)",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1874",
-"collection": [
-"Impressionism: The Hasso Plattner Collection"
-],
-"location": [
-"Museum Barberini"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 54.0,
-"widthCm": 65.0,
-"enwiki": null
-},
-{
-"id": "Q115224126",
-"sitelinks": 1,
-"image": "Alfred Sisley - L'église de Moret l'après-midi.jpg",
-"title": "L'Église de Moret le soir",
-"description": "painting by Alfred Sisley",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1894",
-"collection": [],
-"location": [],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 81.0,
-"widthCm": 100.0,
-"enwiki": null
-},
-{
-"id": "Q116167854",
-"sitelinks": 1,
-"image": "Alfred Sisley 009.jpg",
-"title": "Bridge at Hampton Court",
-"description": "painting by Alfred Sisley",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1874",
-"collection": [
-"Wallraf–Richartz Museum"
-],
-"location": [
-"Wallraf–Richartz Museum"
-],
-"movement": [],
-"genre": [
-"landscape painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Hampton Court Bridge"
-],
-"heightCm": 45.7,
-"widthCm": 61.2,
-"enwiki": null
-},
-{
-"id": "Q64223632",
-"sitelinks": 1,
-"image": "Alfred Sisley - Les Régates à Hampton Court - 183 - Foundation E.G. Bührle Collection.jpg",
-"title": "Regatta at Hampton Court",
-"description": "painting by Alfred Sisley",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1874",
+"id": "Q1016012",
+"sitelinks": 10,
+"image": "Edgar Degas - Ludovic Lepic et ses Filles - 36 - Foundation E.G. Bührle Collection.jpg",
+"title": "Count Lepic and His Daughters",
+"description": "painting by Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "c.1871",
 "collection": [
 "Foundation E.G. Bührle Collection",
 "Kunsthaus Zürich"
@@ -2618,33 +261,769 @@
 ],
 "movement": [],
 "genre": [
-"landscape painting"
+"family portrait"
 ],
 "medium": [
 "oil paint",
 "canvas"
 ],
-"depicts": [],
-"heightCm": 46.0,
-"widthCm": 61.0,
+"depicts": [
+"Ludovic-Napoléon Lepic",
+"girl",
+"dress",
+"Eylau Lepic",
+"Jeanine Lepic",
+"man",
+"father",
+"daughter",
+"sitting",
+"beard"
+],
+"heightCm": 65.0,
+"widthCm": 81.0,
+"enwiki": "Ludovic Lepic and His Daughters"
+},
+{
+"id": "Q2912117",
+"sitelinks": 10,
+"image": "Edgar Degas - Le Tub (1886 Musée d'Orsay).jpg",
+"title": "The Tub",
+"description": "pastel by Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "1886",
+"collection": [
+"Musée d'Orsay",
+"Department of Paintings of the Louvre"
+],
+"location": [
+"Musée d'Orsay"
+],
+"movement": [
+"Impressionism"
+],
+"genre": [
+"genre art",
+"nude"
+],
+"medium": [
+"cardboard",
+"pastel"
+],
+"depicts": [
+"woman",
+"nudity",
+"squatting position",
+"waist-length hair",
+"back",
+"red hair",
+"bathtub",
+"washing",
+"hairbrush",
+"flagon",
+"sponge",
+"wash basin"
+],
+"heightCm": 60.0,
+"widthCm": 83.0,
+"enwiki": "The Tub"
+},
+{
+"id": "Q3794660",
+"sitelinks": 10,
+"image": "Edgar Germain Hilaire Degas 016.jpg",
+"title": "A Cotton Office in New Orleans",
+"description": "painting by Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "1873",
+"collection": [
+"Musée des Beaux-Arts de Pau"
+],
+"location": [
+"Musée des Beaux-Arts de Pau"
+],
+"movement": [],
+"genre": [
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"factory",
+"man",
+"newspaper",
+"New Orleans",
+"reading",
+"sale"
+],
+"heightCm": 74.0,
+"widthCm": 92.0,
+"enwiki": "A Cotton Office in New Orleans"
+},
+{
+"id": "Q4025363",
+"sitelinks": 10,
+"image": "Edgar Degas - Monsieur et Madame Édouard Manet.jpg",
+"title": "Mr. and Mrs. Édouard Manet",
+"description": "painting by Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "1869",
+"collection": [
+"Kitakyushu Municipal Museum of Art"
+],
+"location": [
+"Kitakyushu Municipal Museum of Art"
+],
+"movement": [],
+"genre": [
+"double portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Édouard Manet",
+"Suzanne Manet",
+"woman",
+"man",
+"couple",
+"sitting"
+],
+"heightCm": 65.0,
+"widthCm": 71.0,
 "enwiki": null
 },
 {
-"id": "Q66011812",
-"sitelinks": 1,
-"image": "Alfred Sisley - Les scieurs de long - PPP484 - Musée des Beaux-Arts de la ville de Paris.jpg",
-"title": "The Pit Sawyers",
-"description": "painting by Alfred Sisley",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1876",
+"id": "Q7476471",
+"sitelinks": 10,
+"image": "The Dancing Class - MET 29.100.184.jpg",
+"title": "The Dancing Class",
+"description": "painting by Edgar Degas (MET, 29.100.184)",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "1870",
 "collection": [
-"Musée des Beaux-Arts de la ville de Paris"
+"Metropolitan Museum of Art"
 ],
 "location": [
-"Petit Palais"
+"Metropolitan Museum of Art"
+],
+"movement": [],
+"genre": [
+"genre art"
+],
+"medium": [
+"oil paint",
+"wood"
+],
+"depicts": [
+"class",
+"form",
+"woman",
+"ballet dancer",
+"tutu",
+"décolletage",
+"choker",
+"chignon",
+"red hair",
+"chestnut hair",
+"brown hair",
+"grand piano"
+],
+"heightCm": 19.7,
+"widthCm": 27.0,
+"enwiki": "The Dancing Class"
+},
+{
+"id": "Q7200240",
+"sitelinks": 9,
+"image": "Edgar Degas Place de la Concorde.jpg",
+"title": "Place de la Concorde",
+"description": "painting by Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "1875",
+"collection": [
+"Hermitage Museum"
+],
+"location": [
+"Hermitage Museum"
+],
+"movement": [],
+"genre": [
+"portrait",
+"cityscape"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"place de la Concorde",
+"Tuileries Garden",
+"rue de Rivoli",
+"Ludovic-Napoléon Lepic",
+"top hat",
+"cigar",
+"umbrella",
+"sighthound",
+"man",
+"girl",
+"overcoat",
+"smoking"
+],
+"heightCm": 78.4225,
+"widthCm": 117.47500000000001,
+"enwiki": "Place de la Concorde (Degas)"
+},
+{
+"id": "Q17510059",
+"sitelinks": 9,
+"image": "After the Bath, Woman drying herself - Edgar Degas - National Gallery.jpg",
+"title": "After the Bath, Woman Drying Herself",
+"description": "pastel painting by Edgar Degas in the National Gallery",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "c.1890",
+"collection": [
+"National Gallery"
+],
+"location": [
+"National Gallery"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"pastel",
+"paper"
+],
+"depicts": [],
+"heightCm": 103.5,
+"widthCm": 98.5,
+"enwiki": "After the Bath, Woman Drying Herself"
+},
+{
+"id": "Q387377",
+"sitelinks": 8,
+"image": "Young Spartans Exercising National Gallery NG3860.jpg",
+"title": "Young Spartans Exercising",
+"description": "painting by Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "c.1860",
+"collection": [
+"National Gallery"
+],
+"location": [
+"National Gallery"
+],
+"movement": [],
+"genre": [
+"history painting"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Taygetus",
+"Sparta",
+"nudity",
+"adolescence",
+"boy",
+"girl",
+"wrestling",
+"Lycurgus of Sparta",
+"woman",
+"clothed female, naked male",
+"toplessness",
+"breast"
+],
+"heightCm": 109.5,
+"widthCm": 155.0,
+"enwiki": "Young Spartans Exercising"
+},
+{
+"id": "Q3220733",
+"sitelinks": 8,
+"image": "Edgar Germain Hilaire Degas 038.jpg",
+"title": "Le Café-concert aux ambassadeurs",
+"description": "painting by Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "1876",
+"collection": [
+"Museum of Fine Arts of Lyon"
+],
+"location": [
+"Museum of Fine Arts of Lyon"
+],
+"movement": [],
+"genre": [
+"genre art"
+],
+"medium": [
+"pastel"
+],
+"depicts": [
+"théâtre de la Concorde"
+],
+"heightCm": 37.0,
+"widthCm": 27.0,
+"enwiki": "Café-Concert at Les Ambassadeurs"
+},
+{
+"id": "Q3819661",
+"sitelinks": 8,
+"image": "Edgar Degas - The Orchestra at the Opera - Google Art Project.jpg",
+"title": "L'Orchestre de l'Opéra",
+"description": "painting by Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "1868",
+"collection": [
+"Musée d'Orsay"
+],
+"location": [
+"Musée d'Orsay"
+],
+"movement": [],
+"genre": [
+"genre art",
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Emmanuel Chabrier",
+"orchestra",
+"orchestra pit",
+"Désiré Dihau",
+"Paris Opera",
+"Louis-Marie Pilet",
+"Lorenzo Pagans",
+"Alexandre Piot-Normand",
+"Joseph-Henri Altès",
+"Zéphirin-Joseph Lancien",
+"Jean-Nicolas Joseph Gout",
+"Achille Henri Victor Gouffé"
+],
+"heightCm": 56.5,
+"widthCm": 45.0,
+"enwiki": "The Orchestra at the Opera"
+},
+{
+"id": "Q3837030",
+"sitelinks": 8,
+"image": "Edgar Degas - Lorenzo Pagans and Auguste de Gas - Google Art Project.jpg",
+"title": "Lorenzo Pagans and Auguste de Gas",
+"description": "painting by Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "1871",
+"collection": [
+"Musée d'Orsay",
+"Department of Paintings of the Louvre"
+],
+"location": [
+"Musée d'Orsay"
+],
+"movement": [],
+"genre": [
+"double portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Auguste Degas",
+"sitting",
+"guitarist",
+"guitar",
+"chair",
+"man",
+"handlebar moustache",
+"Lorenzo Pagans",
+"necktie",
+"dress shirt",
+"jacket",
+"trousers"
+],
+"heightCm": 54.5,
+"widthCm": 39.5,
+"enwiki": "Lorenzo Pagans and Auguste de Gas"
+},
+{
+"id": "Q3924416",
+"sitelinks": 8,
+"image": "Edgar Degas - Ballet Rehearsal on Stage - Google Art Project.jpg",
+"title": "Ballet Rehearsal on Stage",
+"description": "painting by Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "1874",
+"collection": [
+"Musée d'Orsay"
+],
+"location": [
+"Musée d'Orsay"
+],
+"movement": [],
+"genre": [
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"ballet"
+],
+"heightCm": 65.0,
+"widthCm": 81.5,
+"enwiki": null
+},
+{
+"id": "Q18758802",
+"sitelinks": 7,
+"image": "Edgar Degas The Dance Class.jpg",
+"title": "The Dance Class",
+"description": "painting by Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "1874",
+"collection": [
+"Metropolitan Museum of Art"
+],
+"location": [
+"Metropolitan Museum of Art"
+],
+"movement": [
+"Impressionism"
+],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman",
+"man",
+"girl",
+"ballet",
+"student",
+"dancer"
+],
+"heightCm": 83.5,
+"widthCm": 77.2,
+"enwiki": "The Dance Class (Degas, Metropolitan Museum of Art)"
+},
+{
+"id": "Q19911849",
+"sitelinks": 7,
+"image": "The Collector of Prints MET DT1920.jpg",
+"title": "The Collector of Prints",
+"description": "painting by Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "1866",
+"collection": [
+"Metropolitan Museum of Art"
+],
+"location": [
+"Metropolitan Museum of Art"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"man",
+"portrait"
+],
+"heightCm": 53.0,
+"widthCm": 40.0,
+"enwiki": "The Collector of Prints (Degas)"
+},
+{
+"id": "Q3772156",
+"sitelinks": 7,
+"image": "Orchestra Musicians (SM sg237).png",
+"title": "Orchestra Musicians",
+"description": "painting by Edgar Degas at the Städel Museum, Frankfurt, Germany",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "1874",
+"collection": [
+"Städel Museum"
+],
+"location": [
+"Städel Museum"
+],
+"movement": [],
+"genre": [
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"musician",
+"orchestra",
+"ballet dancer",
+"Désiré Dihau",
+"L'Orchestre de l'Opéra",
+"dance",
+"musical instrument",
+"group of humans"
+],
+"heightCm": 69.0,
+"widthCm": 49.0,
+"enwiki": null
+},
+{
+"id": "Q3937379",
+"sitelinks": 7,
+"image": "Edgar Degas - Portraits at the Stock Exchange - Google Art Project.jpg",
+"title": "Portraits at the Stock Exchange",
+"description": "painting by Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "1879",
+"collection": [
+"Musée d'Orsay"
+],
+"location": [
+"Musée d'Orsay"
+],
+"movement": [],
+"genre": [
+"genre art",
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Ernest May",
+"man",
+"bank",
+"hat"
+],
+"heightCm": 100.0,
+"widthCm": 82.0,
+"enwiki": "Portraits at the Stock Exchange"
+},
+{
+"id": "Q4880363",
+"sitelinks": 7,
+"image": "Edgar Degas - Before the Race - Walters 37850.jpg",
+"title": "Before the Race",
+"description": "painting by Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "1882",
+"collection": [
+"Walters Art Museum"
+],
+"location": [
+"Walters Art Museum"
+],
+"movement": [],
+"genre": [
+"genre art"
+],
+"medium": [
+"oil paint",
+"panel"
+],
+"depicts": [
+"racehorse",
+"jockey"
+],
+"heightCm": 26.4,
+"widthCm": 34.9,
+"enwiki": "Before the Race"
+},
+{
+"id": "Q3633414",
+"sitelinks": 6,
+"image": "Edgar Germain Hilaire Degas 020.jpg",
+"title": "Dancer Posing for a Photographer (Dancer in Front of the Window)",
+"description": "painting by Edgar Degas (Puschkin-Museum)",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "1875",
+"collection": [
+"Pushkin Museum of Fine Arts"
+],
+"location": [
+"Pushkin Museum of Fine Arts"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 65.0,
+"widthCm": 50.0,
+"enwiki": "Ballerina Posing for a Photographer"
+},
+{
+"id": "Q3794019",
+"sitelinks": 6,
+"image": "Edgar Degas - The Dance Foyer at the Opera on the rue Le Peletier.jpg",
+"title": "Dance Class at the Opera",
+"description": "painting by Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "1872",
+"collection": [
+"Musée d'Orsay"
+],
+"location": [
+"Musée d'Orsay"
+],
+"movement": [],
+"genre": [
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"ballet",
+"mirror",
+"opera house",
+"Paris"
+],
+"heightCm": 33.0,
+"widthCm": 46.0,
+"enwiki": "Dance Class at the Opera"
+},
+{
+"id": "Q15727864",
+"sitelinks": 6,
+"image": "The Dance Lesson by Edgar Degas.jpg",
+"title": "The Dance Lesson",
+"description": "1879 painting by Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "c.1879",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"ballet dancer"
+],
+"heightCm": 38.0,
+"widthCm": 88.0,
+"enwiki": "The Dance Lesson"
+},
+{
+"id": "Q18611118",
+"sitelinks": 6,
+"image": "Degas danseuses-1500.jpg",
+"title": "Danseuses sur la scène",
+"description": "Edgar Degas painting",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "c.1889",
+"collection": [
+"Museum of Fine Arts of Lyon"
+],
+"location": [
+"Museum of Fine Arts of Lyon"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": "Dancers Onstage"
+},
+{
+"id": "Q3660765",
+"sitelinks": 5,
+"image": "Edgar Degas - At the Races in the Countryside - Google Art Project.jpg",
+"title": "At the Races in the Countryside",
+"description": "painting by Edgar Degas, c. 1872",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "1869",
+"collection": [
+"Museum of Fine Arts Boston"
+],
+"location": [
+"Museum of Fine Arts Boston"
 ],
 "movement": [],
 "genre": [
@@ -2655,163 +1034,350 @@
 "canvas"
 ],
 "depicts": [],
-"heightCm": 51.0,
-"widthCm": 65.5,
-"enwiki": null
+"heightCm": 36.5,
+"widthCm": 55.9,
+"enwiki": "At the Races in the Countryside"
 },
 {
-"id": "Q68372789",
-"sitelinks": 1,
-"image": "Sisley.jpg",
-"title": "Church in Moret in winter",
-"description": "painting by Alfred Sisley",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1894",
+"id": "Q3713914",
+"sitelinks": 5,
+"image": "Degas, A Woman Seated beside a Vase of Flowers (Madame Paul Valpinçon).jpg",
+"title": "A Woman Seated beside a Vase of Flowers",
+"description": "painting by Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "1865",
 "collection": [
-"National Museum of Art of Romania"
+"Metropolitan Museum of Art"
 ],
 "location": [
-"National Museum of Art of Romania"
+"Metropolitan Museum of Art"
 ],
 "movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
+"genre": [
+"portrait"
 ],
-"depicts": [],
-"heightCm": 81.0,
-"widthCm": 65.5,
-"enwiki": null
-},
-{
-"id": "Q72164542",
-"sitelinks": 1,
-"image": "Alfred sisley, d'inverno, effetto neve, 1876.jpg",
-"title": "In Winter, Snow Effect",
-"description": "painting by Alfred Sisley",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1876",
-"collection": [
-"Palais des Beaux-Arts de Lille"
-],
-"location": [
-"Palais des Beaux-Arts de Lille"
-],
-"movement": [
-"Impressionism"
-],
-"genre": [],
 "medium": [
 "oil paint",
 "canvas"
 ],
 "depicts": [
-"conversation",
-"stagecoach",
 "woman",
-"broad-leaved tree",
-"winter",
-"snow",
-"landscape",
-"street",
-"Abreuvoir de Marly-le-Roi"
+"flower",
+"Chrysanthemum",
+"Bouquet, Henry (DNB00)",
+"table",
+"carafe",
+"window",
+"napkin",
+"tablecloth",
+"wallpaper",
+"vase",
+"pitcher"
+],
+"heightCm": 73.7,
+"widthCm": 92.7,
+"enwiki": null
+},
+{
+"id": "Q3630723",
+"sitelinks": 4,
+"image": "Edgar Degas self portrait 1855FXD.jpg",
+"title": "Self-portrait",
+"description": "self-portrait by Edgar Degas, 1854-1855",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "1854",
+"collection": [
+"Department of Paintings of the Louvre",
+"Musée d'Orsay"
+],
+"location": [
+"Louvre Museum"
+],
+"movement": [],
+"genre": [
+"self-portrait"
+],
+"medium": [
+"oil paint",
+"canvas",
+"paper"
+],
+"depicts": [
+"Edgar Degas",
+"man",
+"painter",
+"charcoal"
+],
+"heightCm": 81.3,
+"widthCm": 64.5,
+"enwiki": null
+},
+{
+"id": "Q3633412",
+"sitelinks": 4,
+"image": "Fin d'arabesque, Edgar Degas.jpg",
+"title": "Fin d'arabesque",
+"description": "painting by Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "1876",
+"collection": [
+"Musée d'Orsay"
+],
+"location": [
+"Musée d'Orsay"
+],
+"movement": [],
+"genre": [
+"genre art"
+],
+"medium": [
+"oil paint",
+"pastel",
+"canvas"
+],
+"depicts": [
+"ballet dancer",
+"bouquet"
+],
+"heightCm": 67.4,
+"widthCm": 38.0,
+"enwiki": null
+},
+{
+"id": "Q3663927",
+"sitelinks": 4,
+"image": "Edgar Germain Hilaire Degas 040.jpg",
+"title": "The Parade",
+"description": "painting by Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "1866",
+"collection": [
+"Musée d'Orsay"
+],
+"location": [
+"Musée d'Orsay"
+],
+"movement": [],
+"genre": [
+"genre art"
+],
+"medium": [
+"oil paint",
+"paper",
+"canvas"
+],
+"depicts": [
+"equestrianism",
+"crowd",
+"stadium",
+"factory"
 ],
 "heightCm": 46.0,
+"widthCm": 61.0,
+"enwiki": null
+},
+{
+"id": "Q3807752",
+"sitelinks": 4,
+"image": "Jeantaud, Linet and Laine.jpg",
+"title": "Jeantaud, Linet et Lainé",
+"description": "painting by Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "1871",
+"collection": [
+"Musée d'Orsay"
+],
+"location": [
+"Musée d'Orsay"
+],
+"movement": [],
+"genre": [
+"group portrait",
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"hand-in-waistcoat",
+"hat",
+"smoking",
+"man",
+"sitting"
+],
+"heightCm": 38.0,
+"widthCm": 46.0,
+"enwiki": null
+},
+{
+"id": "Q3937721",
+"sitelinks": 4,
+"image": "Edgar Germain Hilaire Degas 055.jpg",
+"title": "Portrait of a young woman",
+"description": "painting by Edgar Degas, 1867",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "1867",
+"collection": [
+"Musée d'Orsay",
+"Department of Paintings of the Louvre"
+],
+"location": [
+"Musée d'Orsay"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Laura de Gas",
+"woman"
+],
+"heightCm": 27.0,
+"widthCm": 22.0,
+"enwiki": null
+},
+{
+"id": "Q96953521",
+"sitelinks": 4,
+"image": "Edgar Degas - The Tub (Woman in a Tub) (1886) Google Art Project.jpg",
+"title": "Woman in a Tub",
+"description": "painting by Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "1886",
+"collection": [
+"Hill-Stead Museum"
+],
+"location": [
+"Hill-Stead Museum"
+],
+"movement": [],
+"genre": [
+"nude"
+],
+"medium": [
+"pastel",
+"paper"
+],
+"depicts": [
+"naked woman",
+"bathtub"
+],
+"heightCm": 69.9,
+"widthCm": 69.9,
+"enwiki": "Woman in a Tub (Degas)"
+},
+{
+"id": "Q52216851",
+"sitelinks": 3,
+"image": "Degas - Cafekonzert Sängerin mit Handschuh.jpg",
+"title": "Singer with a Glove",
+"description": "painting by Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "1878",
+"collection": [
+"Harvard Art Museums",
+"Fogg Museum"
+],
+"location": [
+"Fogg Museum"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"pastel",
+"canvas"
+],
+"depicts": [
+"woman",
+"glove",
+"singing"
+],
+"heightCm": 53.0,
+"widthCm": 41.0,
+"enwiki": "Singer with a Glove"
+},
+{
+"id": "Q3614243",
+"sitelinks": 3,
+"image": "Ludovic Halévy & Albert Boulanger-Cavé.jpg",
+"title": "Ludovic Halevy y Albert Boulanger-Cavé tras el escenario de la Ópera",
+"description": "painting by Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "1879",
+"collection": [
+"Musée d'Orsay"
+],
+"location": [
+"Musée d'Orsay"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"pastel",
+"paper",
+"distemper"
+],
+"depicts": [
+"Ludovic Halévy",
+"Albert Boulanger-Cavé",
+"top hat",
+"umbrella",
+"overcoat",
+"Palais Garnier",
+"scenery flat",
+"man"
+],
+"heightCm": 79.0,
 "widthCm": 55.0,
 "enwiki": null
 },
 {
-"id": "Q2381965",
-"sitelinks": 1,
-"image": "Sisley, Alfred - Passerelle d'Argenteuil.jpg",
-"title": "Passerelle d'Argenteuil",
-"description": "painting by Alfred Sisley",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1872",
-"collection": [
-"Musée d'Orsay"
-],
-"location": [
-"Musée d'Orsay"
-],
-"movement": [
-"Impressionism"
-],
-"genre": [
-"landscape painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Seine",
-"Argenteuil",
-"lantern",
-"skyway",
-"landscape"
-],
-"heightCm": 38.0,
-"widthCm": 60.0,
-"enwiki": null
-},
-{
-"id": "Q3821737",
-"sitelinks": 1,
-"image": "Alfred Sisley 039.jpg",
-"title": "The Church in Moret, Evening",
-"description": "painting by Alfred Sisley",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1894",
-"collection": [
-"Lausanne"
-],
-"location": [
-"Lausanne"
-],
-"movement": [
-"Impressionism"
-],
-"genre": [
-"landscape painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"église Notre-Dame",
-"evening",
-"Moret-sur-Loing"
-],
-"heightCm": 83.0,
-"widthCm": 64.0,
-"enwiki": null
-},
-{
-"id": "Q17490847",
-"sitelinks": 1,
-"image": "Alfred Sisley 005.jpg",
-"title": "Bateaux à l'écluse de Bougival",
-"description": "painting by Alfred Sisley",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1873",
+"id": "Q3660766",
+"sitelinks": 3,
+"image": "Edgar Degas - At the Races.jpg",
+"title": "Le champ de courses. Jockeys amateurs près d'une voiture",
+"description": "painting by Edgar Degas, ca. 1874-1877",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "1874",
 "collection": [
 "Musée d'Orsay"
 ],
@@ -2820,37 +1386,100 @@
 ],
 "movement": [],
 "genre": [
-"landscape painting"
+"genre art"
 ],
 "medium": [
 "oil paint",
 "canvas"
 ],
 "depicts": [
-"tree",
-"boat",
-"Bougival",
-"canal",
-"lock",
-"broad-leaved tree",
-"house",
-"landscape",
-"Seine"
+"hat",
+"hill",
+"equestrianism",
+"Exmes",
+"woman",
+"smoke",
+"train"
 ],
-"heightCm": 46.0,
-"widthCm": 65.0,
+"heightCm": 66.0,
+"widthCm": 81.0,
 "enwiki": null
 },
 {
-"id": "Q17491924",
-"sitelinks": 1,
-"image": "La Cote du Coeur Volant a Marly.jpg",
-"title": "The Cote du Coeur-Volant at Marly-le-Roi, under Snow",
-"description": "painting by Alfred Sisley",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
+"id": "Q3661658",
+"sitelinks": 3,
+"image": "Degas, Maisons au bord de la mer.gif",
+"title": "Houses at the seaside",
+"description": "painting by Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "1869",
+"collection": [
+"Musée d'Orsay"
+],
+"location": [
+"Musée d'Orsay"
+],
+"movement": [],
+"genre": [
+"marine art"
+],
+"medium": [
+"pastel",
+"paper"
+],
+"depicts": [
+"sea",
+"beach"
+],
+"heightCm": 31.4,
+"widthCm": 46.5,
+"enwiki": null
+},
+{
+"id": "Q3713909",
+"sitelinks": 3,
+"image": "After the Bath - Edgar Degas.png",
+"title": "Woman wiping her left foot",
+"description": "painting by Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "1886",
+"collection": [
+"Musée d'Orsay"
+],
+"location": [
+"Musée d'Orsay"
+],
+"movement": [],
+"genre": [
+"nude"
+],
+"medium": [
+"pastel",
+"cardboard"
+],
+"depicts": [
+"naked woman"
+],
+"heightCm": 54.3,
+"widthCm": 52.4,
+"enwiki": null
+},
+{
+"id": "Q3713993",
+"sitelinks": 3,
+"image": "Degas, femmes à la terrazze d'un café le soir.gif",
+"title": "Un café, boulevard Montmartre",
+"description": "painting by Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
 "date": "1877",
 "collection": [
 "Musée d'Orsay"
@@ -2859,42 +1488,54 @@
 "Musée d'Orsay"
 ],
 "movement": [],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": 41.0,
+"widthCm": 60.0,
+"enwiki": null
+},
+{
+"id": "Q3818176",
+"sitelinks": 3,
+"image": "Edgar Germain Hilaire Degas 008.jpg",
+"title": "Combing the Hair",
+"description": "painting by Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "c.1896",
+"collection": [
+"National Gallery"
+],
+"location": [
+"National Gallery"
+],
+"movement": [],
 "genre": [
-"landscape painting"
+"genre art"
 ],
 "medium": [
 "oil paint",
 "canvas"
 ],
-"depicts": [
-"winter",
-"snow",
-"road",
-"roadside tree",
-"broad-leaved tree",
-"poplar",
-"building",
-"chimney",
-"sky",
-"tree",
-"landscape",
-"Marly-le-Roi"
-],
-"heightCm": 45.5,
-"widthCm": 55.5,
+"depicts": [],
+"heightCm": 114.3,
+"widthCm": 146.7,
 "enwiki": null
 },
 {
-"id": "Q17493189",
-"sitelinks": 1,
-"image": "Le pont de Moret - Alfred Sisley.jpg",
-"title": "The Bridge at Moret",
-"description": "painting by Alfred Sisley (musée d'Orsay - RF 1972-35)",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1893",
+"id": "Q3847862",
+"sitelinks": 3,
+"image": "(Albi) Mademoiselle Dihau au Piano - Edgar Degas - Musée d'Orsay, Paris.jpg",
+"title": "Mademoiselle Dihau Playing the Piano",
+"description": "painting by Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "1869",
 "collection": [
 "Musée d'Orsay"
 ],
@@ -2903,190 +1544,227 @@
 ],
 "movement": [],
 "genre": [
-"landscape painting"
+"portrait"
 ],
 "medium": [
 "oil paint",
 "canvas"
 ],
 "depicts": [
-"pont de Moret",
-"Loing",
-"église Notre-Dame",
-"carriage",
-"blue sky",
-"horse",
-"Moret-sur-Loing",
-"bridge"
+"woman",
+"sitting",
+"Marie Dihau",
+"pianist",
+"dress",
+"brown hair",
+"waist-length hair",
+"part",
+"earring",
+"hat",
+"flower",
+"piano"
 ],
-"heightCm": 73.5,
-"widthCm": 92.3,
+"heightCm": 45.0,
+"widthCm": 32.5,
 "enwiki": null
 },
 {
-"id": "Q17494881",
-"sitelinks": 1,
-"image": "Paysage, champs, plaine de Veneux-Nadon, Alfred Sisley, Musée de l'Ardenne - 1903 (cropped).jpg",
-"title": "Landscape, fields of Veneux-Nadon",
-"description": "painting by Alfred Sisley",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "c.1900",
+"id": "Q3937434",
+"sitelinks": 3,
+"image": "Degas, ritratto di bonnat.jpg",
+"title": "Portrait of Léon Bonnat",
+"description": "painting by Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "c.1863",
 "collection": [
-"Musée d'Orsay",
-"Musées Nationaux Récupération"
+"Musée Bonnat-Helleu"
 ],
 "location": [
-"Musée de l'Ardenne"
+"Musée Bonnat-Helleu"
 ],
 "movement": [],
 "genre": [
-"landscape painting"
+"portrait"
 ],
 "medium": [
 "oil paint",
 "canvas"
 ],
 "depicts": [
-"plain",
-"horse",
-"cart",
-"walnut wood"
+"Léon Bonnat",
+"top hat"
 ],
-"heightCm": 54.0,
-"widthCm": 73.0,
+"heightCm": 45.8,
+"widthCm": 37.7,
 "enwiki": null
 },
 {
-"id": "Q17495049",
-"sitelinks": 1,
-"image": "Alfred Sisley 012.jpg",
-"title": "The Bridge at Moret",
-"description": "painting by Alfred Sisley",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1887",
+"id": "Q3937505",
+"sitelinks": 3,
+"image": "Edgar Degas - Diego Martelli (1839 - 1896) - NG 1785 - National Galleries of Scotland.jpg",
+"title": "Portrait of Diego Martelli",
+"description": "painting by Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "1879",
 "collection": [
-"Musée d'Orsay",
-"MuMa Museum of modern art André Malraux"
+"National Galleries Scotland"
 ],
 "location": [
-"MuMa Museum of modern art André Malraux"
-],
-"movement": [],
-"genre": [
-"landscape painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Loing",
-"Moret-sur-Loing",
-"pont de Moret",
-"church building",
-"landscape",
-"bridge",
-"river"
-],
-"heightCm": 51.0,
-"widthCm": 63.0,
-"enwiki": null
-},
-{
-"id": "Q17504677",
-"sitelinks": 1,
-"image": "Alfred Sisley - Fog, Voisins - Google Art Project.jpg",
-"title": "Fog, Voisins",
-"description": "painting by Alfred Sisley",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1874",
-"collection": [
-"Musée d'Orsay",
-"Antonin Personnaz"
-],
-"location": [
-"Musée d'Orsay"
+"Scottish National Gallery"
 ],
 "movement": [
 "Impressionism"
 ],
 "genre": [
-"landscape painting"
+"portrait"
 ],
 "medium": [
 "oil paint",
 "canvas"
 ],
 "depicts": [
-"Louveciennes",
-"garden",
-"tree",
-"woman",
-"fog",
-"landscape"
+"Diego Martelli",
+"man",
+"seat",
+"dress shirt",
+"sweater",
+"trousers",
+"table",
+"couch",
+"shoe",
+"slipper",
+"wall",
+"door"
 ],
-"heightCm": 50.0,
-"widthCm": 65.0,
+"heightCm": 110.4,
+"widthCm": 99.8,
 "enwiki": null
 },
 {
-"id": "Q18809710",
-"sitelinks": 1,
-"image": "Alfred Sisley 038.jpg",
-"title": "The Church in Moret (full sunlight)",
-"description": "painting by Alfred Sisley",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1893",
+"id": "Q3937579",
+"sitelinks": 3,
+"image": "Edgar Degas - Portrait of James Tissot.jpg",
+"title": "James-Jacques-Joseph Tissot (1836–1902)",
+"description": "painting by Edgar Degas (MET, 39.161)",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "c.1867",
 "collection": [
-"Musée des Beaux-Arts de Rouen"
+"Metropolitan Museum of Art"
 ],
 "location": [
-"Musée des Beaux-Arts de Rouen"
+"Metropolitan Museum of Art"
 ],
 "movement": [],
 "genre": [
-"cityscape"
+"portrait"
 ],
 "medium": [
 "oil paint",
 "canvas"
 ],
 "depicts": [
-"church building",
-"market hall",
-"fountain",
-"street",
-"human",
-"Moret-sur-Loing",
-"église Notre-Dame"
+"James Tissot",
+"man",
+"painting",
+"easel",
+"walking stick",
+"frame",
+"portrait",
+"artist"
 ],
-"heightCm": 65.0,
-"widthCm": 81.0,
+"heightCm": 151.4,
+"widthCm": 111.8,
 "enwiki": null
 },
 {
-"id": "Q19820338",
-"sitelinks": 1,
-"image": "ALFRED SISLEY 1839 - 1899 LA SEINE PRÈS DE BOUGIVAL - MATIN D'HIVER.jpg",
-"title": "The Seine near Bougival, Winter Morning",
-"description": "painting by Alfred Sisley",
-"artist": "Alfred Sisley",
-"artistId": "Q175130",
-"artistBorn": "1839",
-"artistDied": "1899",
-"date": "1874",
+"id": "Q3937614",
+"sitelinks": 3,
+"image": "Edgar Degas - Portrait of Mlle Fiocre in the Ballet \"La Source\" (Portrait de Mlle...E(ugénie) F(iocre)- à propos d... - Google Art Project.jpg",
+"title": "Portrait of Mlle Fiocre in the Ballet \"La Source\"",
+"description": "painting by Edgar Degas, Brooklyn Museum",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "1867",
+"collection": [
+"Brooklyn Museum",
+"Metropolitan Museum of Art"
+],
+"location": [
+"Brooklyn Museum"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Eugénie Fiocre",
+"La source"
+],
+"heightCm": 130.0,
+"widthCm": 145.0,
+"enwiki": null
+},
+{
+"id": "Q5753517",
+"sitelinks": 3,
+"image": "Edgar Germain Hilaire Degas 036.jpg",
+"title": "Gentlemen's Race. Before the Start",
+"description": "painting by Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "1862",
+"collection": [
+"Musée d'Orsay"
+],
+"location": [
+"Musée d'Orsay"
+],
+"movement": [],
+"genre": [
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"hill",
+"equestrianism",
+"smoke",
+"factory"
+],
+"heightCm": 48.0,
+"widthCm": 61.0,
+"enwiki": null
+},
+{
+"id": "Q5924252",
+"sitelinks": 3,
+"image": "Edgar Degas - Four Dancers - Google Art Project.jpg",
+"title": "Four dancers",
+"description": "painting by Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "c.1899",
 "collection": [],
 "location": [],
 "movement": [],
@@ -3095,10 +1773,2076 @@
 "oil paint",
 "canvas"
 ],
-"depicts": [
-"Seine",
-"Bougival"
+"depicts": [],
+"heightCm": 151.1,
+"widthCm": 180.2,
+"enwiki": null
+},
+{
+"id": "Q64517350",
+"sitelinks": 2,
+"image": "Degas - La Savoisienne, ca. 1860.jpg",
+"title": "La Savoisienne",
+"description": "painting by Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "c.1860",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"portrait"
 ],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 62.9,
+"widthCm": 46.4,
+"enwiki": null
+},
+{
+"id": "Q67403854",
+"sitelinks": 2,
+"image": "Deux danseuses.jpg",
+"title": "Two Dancers",
+"description": "painting by Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "1880",
+"collection": [
+"Musée Angladon"
+],
+"location": [
+"Musée Angladon"
+],
+"movement": [],
+"genre": [
+"genre art"
+],
+"medium": [
+"oil paint",
+"silk"
+],
+"depicts": [
+"dancer"
+],
+"heightCm": 32.5,
+"widthCm": 24.5,
+"enwiki": null
+},
+{
+"id": "Q20808843",
+"sitelinks": 2,
+"image": "Edgar Germain Hilaire Degas 083.jpg",
+"title": "The Ballet Class",
+"description": "painting by Hilaire-Germain-Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "c.1878",
+"collection": [
+"Philadelphia Museum of Art"
+],
+"location": [
+"Philadelphia Museum of Art"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 82.2,
+"widthCm": 76.8,
+"enwiki": null
+},
+{
+"id": "Q19912324",
+"sitelinks": 2,
+"image": "Joseph-Henri Altès (1826–1895) MET DT204709.jpg",
+"title": "Joseph-Henri Altès (1826–1895)",
+"description": "painting by Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "1868",
+"collection": [
+"Metropolitan Museum of Art"
+],
+"location": [
+"Metropolitan Museum of Art"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Joseph-Henri Altès",
+"man",
+"portrait"
+],
+"heightCm": 27.0,
+"widthCm": 21.6,
+"enwiki": null
+},
+{
+"id": "Q20182366",
+"sitelinks": 2,
+"image": "Edgar Degas - Self-Portrait - Google Art Project.jpg",
+"title": "Self-portrait",
+"description": "painting by Edgar Degas (Getty, 95.GG.43)",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "1857",
+"collection": [
+"J. Paul Getty Museum"
+],
+"location": [
+"Getty Center"
+],
+"movement": [],
+"genre": [
+"self-portrait"
+],
+"medium": [
+"oil paint",
+"paper"
+],
+"depicts": [
+"Edgar Degas"
+],
+"heightCm": 21.0,
+"widthCm": 16.2,
+"enwiki": null
+},
+{
+"id": "Q20188683",
+"sitelinks": 2,
+"image": "Scene from the Steeplechase The Fallen Jockey A20863.jpg",
+"title": "Scene from the Steeplechase: The Fallen Jockey",
+"description": "painting by Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "1866",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 180.0,
+"widthCm": 152.0,
+"enwiki": "Scene from the Steeplechase: The Fallen Jockey"
+},
+{
+"id": "Q3633416",
+"sitelinks": 2,
+"image": "Edgar Degas - Dancers at the Barre - Google Art Project.jpg",
+"title": "Dancers at the Barre",
+"description": "painting by Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "1900",
+"collection": [
+"The Phillips Collection"
+],
+"location": [
+"The Phillips Collection"
+],
+"movement": [],
+"genre": [
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"ballet dancer"
+],
+"heightCm": 130.175,
+"widthCm": 97.79,
+"enwiki": null
+},
+{
+"id": "Q3701088",
+"sitelinks": 2,
+"image": "At the Milliner's-Degas.jpg",
+"title": "At the Milliner's",
+"description": null,
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "1882",
+"collection": [
+"Museum of Modern Art"
+],
+"location": [
+"Museum of Modern Art"
+],
+"movement": [
+"Impressionism"
+],
+"genre": [
+"genre art",
+"portrait"
+],
+"medium": [
+"paper",
+"cardboard",
+"pastel"
+],
+"depicts": [
+"Mary Cassatt",
+"woman",
+"sitting",
+"fauteuil",
+"hatmaking",
+"hat",
+"chair",
+"self-confidence",
+"standing",
+"dress",
+"shopping"
+],
+"heightCm": 67.0,
+"widthCm": 67.0,
+"enwiki": null
+},
+{
+"id": "Q3739407",
+"sitelinks": 2,
+"image": "Edgar Germain Hilaire Degas 059.jpg",
+"title": "Racehorses at Longchamp",
+"description": "painting by Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "1874",
+"collection": [
+"Museum of Fine Arts Boston"
+],
+"location": [
+"Museum of Fine Arts Boston"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"horse"
+],
+"heightCm": 34.0,
+"widthCm": 41.9,
+"enwiki": null
+},
+{
+"id": "Q3788160",
+"sitelinks": 2,
+"image": "Helene Rouart in her Father's Study.jpg",
+"title": "Hélène Rouart in her Father's Study",
+"description": "painting by Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "c.1886",
+"collection": [
+"National Gallery"
+],
+"location": [
+"National Gallery"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Hélène Rouart"
+],
+"heightCm": 162.5,
+"widthCm": 121.0,
+"enwiki": null
+},
+{
+"id": "Q3829104",
+"sitelinks": 2,
+"image": "Edgar Degas - Repasseuses - Musée d'Orsay.jpg",
+"title": "Women Ironing",
+"description": "painting by Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "1884",
+"collection": [
+"Musée d'Orsay"
+],
+"location": [
+"Musée d'Orsay"
+],
+"movement": [],
+"genre": [
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"bottle",
+"woman",
+"ironing"
+],
+"heightCm": 76.0,
+"widthCm": 81.5,
+"enwiki": null
+},
+{
+"id": "Q3842241",
+"sitelinks": 2,
+"image": "Edgar Degas - Mrs Jeantaud in the Mirror - Google Art Project.jpg",
+"title": "Mrs Jeantaud in the Mirror",
+"description": "painting by Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "1875",
+"collection": [
+"Musée d'Orsay"
+],
+"location": [
+"Musée d'Orsay"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"hat",
+"woman",
+"mirror",
+"mirror image"
+],
+"heightCm": 70.0,
+"widthCm": 84.0,
+"enwiki": null
+},
+{
+"id": "Q3937564",
+"sitelinks": 2,
+"image": "Degas - Hilaire de Gas.jpg",
+"title": "Hilaire de Gas",
+"description": "painting by Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "1857",
+"collection": [
+"Department of Paintings of the Louvre",
+"Musée d'Orsay"
+],
+"location": [
+"Louvre Museum"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Hilaire de Gas",
+"man",
+"sitting",
+"couch",
+"assistive cane",
+"trousers",
+"vest",
+"white hair",
+"jacket",
+"elderly people",
+"old age",
+"wrinkle"
+],
+"heightCm": 53.0,
+"widthCm": 41.0,
+"enwiki": null
+},
+{
+"id": "Q3937630",
+"sitelinks": 2,
+"image": "Edgar Degas - Mary Cassatt - Google Art Project.jpg",
+"title": "Portrait of Mary Cassatt",
+"description": "painting by Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "1884",
+"collection": [
+"National Portrait Gallery",
+"Matsukata Collection"
+],
+"location": [
+"National Portrait Gallery"
+],
+"movement": [
+"Impressionism"
+],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Mary Cassatt",
+"woman",
+"sitting",
+"chair",
+"dress",
+"hat",
+"photograph"
+],
+"heightCm": 73.3,
+"widthCm": 60.0,
+"enwiki": null
+},
+{
+"id": "Q3955081",
+"sitelinks": 2,
+"image": "Semiramis building Babylon.jpg",
+"title": "Semiramis Building Babylon",
+"description": "painting by Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "1861",
+"collection": [
+"Musée d'Orsay"
+],
+"location": [
+"Musée d'Orsay"
+],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Semiramis",
+"Babylon",
+"woman",
+"chariot",
+"horse",
+"domestic worker",
+"Euphrates",
+"flower"
+],
+"heightCm": 151.5,
+"widthCm": 258.0,
+"enwiki": null
+},
+{
+"id": "Q17491366",
+"sitelinks": 2,
+"image": "Edgar Degas - Washerwomen - Google Art Project.jpg",
+"title": "Washerwomen",
+"description": "painting by Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "1871",
+"collection": [
+"Musée d'Orsay",
+"MuMa Museum of modern art André Malraux"
+],
+"location": [
+"MuMa Museum of modern art André Malraux"
+],
+"movement": [],
+"genre": [
+"figure painting"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"washerwoman"
+],
+"heightCm": 15.0,
+"widthCm": 21.0,
+"enwiki": null
+},
+{
+"id": "Q17493462",
+"sitelinks": 2,
+"image": "Edgar Degas - The Cellist Pilet - Google Art Project.jpg",
+"title": "Le Violoncelliste Pilet",
+"description": "painting by Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "1868",
+"collection": [
+"Musée d'Orsay"
+],
+"location": [
+"Musée d'Orsay"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Louis-Marie Pilet",
+"man",
+"writing",
+"print",
+"musician",
+"sheet music",
+"sitting",
+"cello"
+],
+"heightCm": 50.0,
+"widthCm": 61.0,
+"enwiki": null
+},
+{
+"id": "Q80989450",
+"sitelinks": 2,
+"image": "Degas, Jockeys Before the Race.jpg",
+"title": "Jockeys Before the Race",
+"description": "painting by Edgar Degas, Barber Institute of Fine Arts",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "1879",
+"collection": [
+"Barber Institute of Fine Arts"
+],
+"location": [
+"Barber Institute of Fine Arts"
+],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": 107.3,
+"widthCm": 73.7,
+"enwiki": "Jockeys Before the Race"
+},
+{
+"id": "Q116940760",
+"sitelinks": 2,
+"image": "Edgar Degas Portrait of Duranty.jpg",
+"title": "Portrait of Edmond Duranty",
+"description": "painting by Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "1879",
+"collection": [
+"Burrell Collection"
+],
+"location": [
+"Burrell Collection"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"gouache paint",
+"pastel",
+"canvas"
+],
+"depicts": [
+"Louis Edmond Duranty"
+],
+"heightCm": 128.0,
+"widthCm": 128.6,
+"enwiki": null
+},
+{
+"id": "Q60515361",
+"sitelinks": 1,
+"image": "Clevelandart 1946.83.jpg",
+"title": "Frieze of Dancers",
+"description": "painting by Edgar Degas (French, 1834-1917) (1946.83)",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "c.1895",
+"collection": [
+"Cleveland Museum of Art"
+],
+"location": [
+"Cleveland Museum of Art"
+],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": 70.0,
+"widthCm": 200.5,
+"enwiki": null
+},
+{
+"id": "Q70640318",
+"sitelinks": 1,
+"image": "Edgar Germain Hilaire Degas 004.jpg",
+"title": "The Rehearsal",
+"description": "painting by Edgar Degas, 1893",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "1873",
+"collection": [
+"Fogg Museum",
+"Harvard Art Museums"
+],
+"location": [
+"Fogg Museum"
+],
+"movement": [],
+"genre": [
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 45.8,
+"widthCm": 61.0,
+"enwiki": null
+},
+{
+"id": "Q23944717",
+"sitelinks": 1,
+"image": "Edgar Degas - La Répétition au foyer de la danse - Google Art Project.jpg",
+"title": "Dance Rehearsal",
+"description": "painting by Hilaire-Germain-Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "c.1870",
+"collection": [
+"The Phillips Collection"
+],
+"location": [
+"The Phillips Collection"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 40.64,
+"widthCm": 54.61,
+"enwiki": null
+},
+{
+"id": "Q27950720",
+"sitelinks": 1,
+"image": "Arlequin danse - Edgar Degas.jpg",
+"title": "Harlequin Dance",
+"description": "painting by Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "c.1890",
+"collection": [
+"National Museum of Fine Arts, Argentina"
+],
+"location": [
+"National Museum of Fine Arts, Argentina"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"pastel",
+"paper"
+],
+"depicts": [],
+"heightCm": 52.0,
+"widthCm": 63.0,
+"enwiki": null
+},
+{
+"id": "Q27964733",
+"sitelinks": 1,
+"image": "Edgar Degas - Before the Performance - Google Art Project.jpg",
+"title": "Before the Performance",
+"description": "painting by Hilaire-Germain-Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "1896",
+"collection": [
+"National Galleries Scotland"
+],
+"location": [
+"Scottish National Gallery"
+],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": 47.6,
+"widthCm": 62.5,
+"enwiki": null
+},
+{
+"id": "Q30052516",
+"sitelinks": 1,
+"image": "Degas Ballet from Robert le Diable.jpg",
+"title": "The Ballet from \"Robert le Diable\"",
+"description": "painting by Edgar Degas (1876)",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "1876",
+"collection": [
+"Victoria and Albert Museum"
+],
+"location": [
+"Victoria and Albert Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"ballet",
+"orchestra"
+],
+"heightCm": 76.6,
+"widthCm": 81.3,
+"enwiki": null
+},
+{
+"id": "Q30064028",
+"sitelinks": 1,
+"image": "Women Ironing Edgar Degas.jpg",
+"title": "Woman ironing",
+"description": "painting by Edgar Degas at the Neue Pinakothek, Munich, Germany",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "c.1869",
+"collection": [
+"Bavarian State Painting Collections"
+],
+"location": [
+"Neue Pinakothek"
+],
+"movement": [],
+"genre": [
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 92.5,
+"widthCm": 73.5,
+"enwiki": null
+},
+{
+"id": "Q47368309",
+"sitelinks": 1,
+"image": "Degas - Quatro Bailarinas em Cena.jpg",
+"title": "Four Ballerinas on Stage",
+"description": "Edgar Degas painting",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "1890",
+"collection": [
+"São Paulo Museum of Art"
+],
+"location": [
+"São Paulo Museum of Art"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 73.0,
+"widthCm": 92.0,
+"enwiki": null
+},
+{
+"id": "Q47483581",
+"sitelinks": 1,
+"image": "Eugene Manet (1874) by Edgar Degas.jpg",
+"title": "Portrait of Eugène Manet",
+"description": "painting by Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "1874",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Eugène Manet"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q50812965",
+"sitelinks": 1,
+"image": "Edgar Degas - David et Goliath.jpg",
+"title": "David and Goliath",
+"description": "painting by Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "c.1864",
+"collection": [
+"Fitzwilliam Museum"
+],
+"location": [
+"Fitzwilliam Museum"
+],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 80.0,
+"widthCm": 63.8,
+"enwiki": null
+},
+{
+"id": "Q55432486",
+"sitelinks": 1,
+"image": "Edgar Degas - Morning Toilet - NG.M.01292 - National Museum of Art, Architecture and Design.jpg",
+"title": "Morning Toilet",
+"description": "painting by Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "1893",
+"collection": [
+"National Museum of Art, Architecture and Design"
+],
+"location": [
+"National Museum of Art, Architecture and Design"
+],
+"movement": [],
+"genre": [
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 82.0,
+"widthCm": 87.0,
+"enwiki": null
+},
+{
+"id": "Q19905112",
+"sitelinks": 1,
+"image": "Degas - Dancers Practicing at the Bar.JPG",
+"title": "Dancers Practicing at the Barre",
+"description": "painting by Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "1877",
+"collection": [
+"Metropolitan Museum of Art"
+],
+"location": [
+"Metropolitan Museum of Art"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"ballet",
+"dance",
+"dancer",
+"woman"
+],
+"heightCm": 75.6,
+"widthCm": 81.3,
+"enwiki": null
+},
+{
+"id": "Q19905317",
+"sitelinks": 1,
+"image": "The Ballet from \"Robert le Diable\" MET DT1911.jpg",
+"title": "The Ballet from \"Robert le Diable\"",
+"description": "painting by Edgar Degas (1871)‎",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "1871",
+"collection": [
+"Metropolitan Museum of Art"
+],
+"location": [
+"Metropolitan Museum of Art"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"ballet",
+"performance",
+"man",
+"dance"
+],
+"heightCm": 66.0,
+"widthCm": 54.3,
+"enwiki": null
+},
+{
+"id": "Q19912199",
+"sitelinks": 1,
+"image": "Mademoiselle Marie Dihau (1843–1935) MET DT267444.jpg",
+"title": "Mademoiselle Marie Dihau (1843–1935)",
+"description": "painting by Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "1867",
+"collection": [
+"Metropolitan Museum of Art"
+],
+"location": [
+"Metropolitan Museum of Art"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman",
+"handbag"
+],
+"heightCm": 22.2,
+"widthCm": 27.3,
+"enwiki": null
+},
+{
+"id": "Q19912823",
+"sitelinks": 1,
+"image": "The Dance Lesson MET DT1883.jpg",
+"title": "The Dance Lesson",
+"description": "painting by Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "c.1879",
+"collection": [
+"Metropolitan Museum of Art"
+],
+"location": [
+"Metropolitan Museum of Art"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"pastel",
+"paper"
+],
+"depicts": [
+"woman",
+"man",
+"dancer",
+"ballet",
+"dance",
+"violin"
+],
+"heightCm": 64.5,
+"widthCm": 56.2,
+"enwiki": null
+},
+{
+"id": "Q19912883",
+"sitelinks": 1,
+"image": "Edgar Degas - Jeune femme avec Ibis.jpg",
+"title": "Young Woman with Ibis",
+"description": "painting by Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "c.1860",
+"collection": [
+"Metropolitan Museum of Art"
+],
+"location": [
+"Metropolitan Museum of Art"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman",
+"bird"
+],
+"heightCm": 100.0,
+"widthCm": 74.9,
+"enwiki": null
+},
+{
+"id": "Q20179815",
+"sitelinks": 1,
+"image": "Edgar Degas - The Convalescent - Google Art Project.jpg",
+"title": "The Convalescent",
+"description": "painting by Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "c.1872",
+"collection": [
+"J. Paul Getty Museum"
+],
+"location": [
+"Getty Center"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 65.7,
+"widthCm": 49.8,
+"enwiki": null
+},
+{
+"id": "Q20183440",
+"sitelinks": 1,
+"image": "View of Saint-Valéry-sur-Somme MET 0167.jpg",
+"title": "View of Saint-Valéry-sur-Somme",
+"description": "painting by Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "1896",
+"collection": [
+"Metropolitan Museum of Art"
+],
+"location": [
+"Metropolitan Museum of Art"
+],
+"movement": [],
+"genre": [
+"landscape painting"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"town",
+"landscape painting"
+],
+"heightCm": 50.8,
+"widthCm": 61.0,
+"enwiki": null
+},
+{
+"id": "Q20188364",
+"sitelinks": 1,
+"image": "Edgar Degas - Achille De Gas in the Uniform of a Cadet.jpg",
+"title": "Achille De Gas in the Uniform of a Cadet",
+"description": "painting by Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "c.1856",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 64.5,
+"widthCm": 46.2,
+"enwiki": null
+},
+{
+"id": "Q20188433",
+"sitelinks": 1,
+"image": "Alexander and Bucephalus G-002624.jpg",
+"title": "Alexander and Bucephalus",
+"description": "painting by Edgar Degas, National Gallery of Art",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "1861",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 115.0,
+"widthCm": 89.0,
+"enwiki": null
+},
+{
+"id": "Q20188664",
+"sitelinks": 1,
+"image": "Degas - Morbilli NGA.jpg",
+"title": "Edmondo and Thérèse Morbilli",
+"description": "painting by Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "1865",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 117.2,
+"widthCm": 89.7,
+"enwiki": null
+},
+{
+"id": "Q20188704",
+"sitelinks": 1,
+"image": "The Dance Class A33234.jpg",
+"title": "The Dance Class",
+"description": "painting by Edgar Degas (NGA, 2014.79.710)",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "c.1873",
+"collection": [
+"Corcoran Gallery of Art"
+],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 47.63,
+"widthCm": 62.23,
+"enwiki": null
+},
+{
+"id": "Q20188752",
+"sitelinks": 1,
+"image": "Edgar Germain Hilaire Degas 050.jpg",
+"title": "Madame René de Gas",
+"description": "painting by Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "1871",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 72.9,
+"widthCm": 92.0,
+"enwiki": null
+},
+{
+"id": "Q20198877",
+"sitelinks": 1,
+"image": "Musicians in the Orchestra (Portrait of Désiré Dihau) by Edgar Degas.JPG",
+"title": "Musicians in the Orchestra (Portrait of Desire Dihau)",
+"description": "painting by Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "1868",
+"collection": [
+"Fine Arts Museums of San Francisco"
+],
+"location": [
+"Legion of Honor"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [],
+"depicts": [
+"Désiré Dihau"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q20264907",
+"sitelinks": 1,
+"image": "Hilaire Germain Edgar Degas - Portrait of Mme. Lisle and Mme Loubens - 1953.335 - Art Institute of Chicago.jpg",
+"title": "Portrait of Mme. Lisle and Mme Loubens",
+"description": "painting by Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "c.1868",
+"collection": [
+"Art Institute of Chicago"
+],
+"location": [
+"Art Institute of Chicago"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 84.0,
+"widthCm": 96.6,
+"enwiki": null
+},
+{
+"id": "Q20267406",
+"sitelinks": 1,
+"image": "Hilaire Germain Edgar Degas - Young Spartan Girls Challenging Boys - 1961.334 - Art Institute of Chicago.jpg",
+"title": "Young Spartan Girls Challenging Boys",
+"description": "painting by Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "c.1860",
+"collection": [
+"Art Institute of Chicago"
+],
+"location": [
+"Art Institute of Chicago"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 97.4,
+"widthCm": 140.0,
+"enwiki": null
+},
+{
+"id": "Q20539180",
+"sitelinks": 1,
+"image": "Degas - Das Ehepaar Morbilli.jpg",
+"title": "Edmondo and Thérèse Morbilli",
+"description": "painting by Edgar Degas (MFA, 31.33)",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "1865",
+"collection": [
+"Museum of Fine Arts Boston"
+],
+"location": [
+"Museum of Fine Arts Boston"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 116.5,
+"widthCm": 88.3,
+"enwiki": null
+},
+{
+"id": "Q20808841",
+"sitelinks": 1,
+"image": "Après le bain - Edgar Degas.jpg",
+"title": "After the Bath (Woman Drying Herself)",
+"description": "painting by Hilaire-Germain-Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "c.1896",
+"collection": [
+"Philadelphia Museum of Art"
+],
+"location": [
+"Philadelphia Museum of Art"
+],
+"movement": [],
+"genre": [
+"nude",
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman",
+"washing",
+"nudity",
+"towel"
+],
+"heightCm": 89.5,
+"widthCm": 116.8,
+"enwiki": null
+},
+{
+"id": "Q1125919",
+"sitelinks": 1,
+"image": "Edgar Germain Hilaire Degas 045.jpg",
+"title": "After a Bath. Woman Drying the Back of her Neck.",
+"description": "painting by Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "1895",
+"collection": [
+"Musée d'Orsay"
+],
+"location": [
+"Musée d'Orsay"
+],
+"movement": [],
+"genre": [
+"nude",
+"genre art"
+],
+"medium": [
+"pastel",
+"cardboard"
+],
+"depicts": [
+"woman",
+"sitting",
+"nudity",
+"towel",
+"bathtub",
+"back",
+"red hair",
+"waist-length hair",
+"washing",
+"ponytail",
+"bathing"
+],
+"heightCm": 62.5,
+"widthCm": 65.0,
+"enwiki": null
+},
+{
+"id": "Q3713907",
+"sitelinks": 1,
+"image": "Edgar Degas, Femme dans son bain s'épongeant la jambe.jpg",
+"title": "Woman in her Bath Sponging her Leg",
+"description": "painting by Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "1883",
+"collection": [
+"Department of Prints and Drawings of the Louvre",
+"Musée d'Orsay"
+],
+"location": [
+"Louvre Museum"
+],
+"movement": [],
+"genre": [
+"genre art",
+"nude"
+],
+"medium": [
+"paper",
+"pastel"
+],
+"depicts": [
+"bathing",
+"washing",
+"woman",
+"bathtub",
+"chignon",
+"chestnut hair",
+"sponge",
+"nudity",
+"back",
+"sitting",
+"No. 14 chair",
+"clothing"
+],
+"heightCm": 19.7,
+"widthCm": 41.0,
+"enwiki": null
+},
+{
+"id": "Q3713911",
+"sitelinks": 1,
+"image": "Degas, Femme se coiffant.gif",
+"title": "Woman Combing her Hair",
+"description": "pastel by Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "1887",
+"collection": [
+"Musée d'Orsay",
+"Department of Paintings of the Louvre"
+],
+"location": [
+"Musée d'Orsay"
+],
+"movement": [],
+"genre": [
+"nude",
+"genre art"
+],
+"medium": [
+"pastel",
+"cardboard",
+"paper"
+],
+"depicts": [
+"woman",
+"nudity",
+"sitting",
+"chestnut hair",
+"waist-length hair",
+"washing",
+"hairstyle",
+"comb",
+"petticoat",
+"couch"
+],
+"heightCm": 82.0,
+"widthCm": 57.0,
+"enwiki": null
+},
+{
+"id": "Q3784864",
+"sitelinks": 1,
+"image": "Edgar Degas - Henri Rouart in front of his Factory.jpg",
+"title": "Henri Rouart in front of his Factory",
+"description": "painting by Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "1875",
+"collection": [
+"Carnegie Museum of Art"
+],
+"location": [
+"Carnegie Museum of Art"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Henri Rouart",
+"factory",
+"top hat"
+],
+"heightCm": 65.41,
+"widthCm": 50.48,
+"enwiki": null
+},
+{
+"id": "Q3828013",
+"sitelinks": 1,
+"image": "Degas Laundress-Norton-Simon-Museum.jpg",
+"title": "The Laundress",
+"description": "painting by Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "c.1873",
+"collection": [
+"Norton Simon Museum"
+],
+"location": [
+"Norton Simon Museum"
+],
+"movement": [],
+"genre": [
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 25.0,
+"widthCm": 19.0,
+"enwiki": null
+},
+{
+"id": "Q3924387",
+"sitelinks": 1,
+"image": "Edgar Degas, The Rehearsal, c. 1874..jpg",
+"title": "Ballet Rehearsal",
+"description": "painting by Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "1874",
+"collection": [
+"Burrell Collection"
+],
+"location": [
+"Burrell Collection"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"ballet dancer"
+],
+"heightCm": 58.4,
+"widthCm": 83.8,
+"enwiki": null
+},
+{
+"id": "Q17491205",
+"sitelinks": 1,
+"image": "75 - Musée d'Orsay - Portrait de l'artiste avec Evariste de Valernes, vers 1865 - Edgar Degas - Joconde000PE003795.jpg",
+"title": "Degas and Évariste de Valernes",
+"description": "painting by Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "1865",
+"collection": [
+"Musée d'Orsay"
+],
+"location": [
+"Musée d'Orsay"
+],
+"movement": [],
+"genre": [
+"portrait",
+"self-portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"painter",
+"hat",
+"Edgar Degas",
+"sitting"
+],
+"heightCm": 116.0,
+"widthCm": 89.0,
+"enwiki": null
+},
+{
+"id": "Q17495603",
+"sitelinks": 1,
+"image": "Degas Suffering City of New Orleans.jpg",
+"title": "The Suffering of the City of New Orleans",
+"description": "painting by Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "c.1865",
+"collection": [
+"Musée d'Orsay"
+],
+"location": [
+"Musée d'Orsay"
+],
+"movement": [],
+"genre": [
+"mythological painting"
+],
+"medium": [
+"oil paint",
+"canvas",
+"paper"
+],
+"depicts": [
+"corpse",
+"pain",
+"kidnapping",
+"woman",
+"nudity"
+],
+"heightCm": 83.5,
+"widthCm": 148.5,
+"enwiki": null
+},
+{
+"id": "Q74260859",
+"sitelinks": 1,
+"image": "Self portrait or Degas Saluant, Edgar Degas.jpg",
+"title": "Self-portrait",
+"description": "painting by Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "c.1863",
+"collection": [
+"Calouste Gulbenkian Museum"
+],
+"location": [
+"Calouste Gulbenkian Museum"
+],
+"movement": [],
+"genre": [
+"self-portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Edgar Degas"
+],
+"heightCm": 92.0,
+"widthCm": 69.0,
+"enwiki": null
+},
+{
+"id": "Q76844481",
+"sitelinks": 1,
+"image": "Degas - Studio Interior with 'The Steeplechase', circa 1881.jpg",
+"title": "Studio Interior with The Steeplechase",
+"description": "painting by Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "c.1881",
+"collection": [
+"Israel Museum"
+],
+"location": [
+"Israel Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas",
+"wood"
+],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q77468986",
+"sitelinks": 1,
+"image": "Degas - Portrait de Mlle Rose Caron (Portrait of Rose Caron), ca. 1892.tif",
+"title": "Portrait of Rose Caron",
+"description": "painting by Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "c.1892",
+"collection": [
+"Buffalo AKG Art Museum"
+],
+"location": [
+"Buffalo AKG Art Museum"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman"
+],
+"heightCm": 76.2,
+"widthCm": 82.55,
+"enwiki": null
+},
+{
+"id": "Q83901256",
+"sitelinks": 1,
+"image": "Degas - The Daughter of Jephthah, 1859-1860.jpg",
+"title": "The Daughter of Jephthah",
+"description": "painting by Edgar Degas, Smith College Museum of Art",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "c.1859",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 195.5,
+"widthCm": 298.5,
+"enwiki": null
+},
+{
+"id": "Q84243051",
+"sitelinks": 1,
+"image": "Portrait of Mrs. De Nittis (c.1872), by Edgar Degas.jpg",
+"title": "Madame de Nittis",
+"description": "painting by Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "c.1872",
+"collection": [
+"Portland Art Museum"
+],
+"location": [
+"Portland Art Museum"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Léontine De Nittis"
+],
+"heightCm": 73.7,
+"widthCm": 53.3,
+"enwiki": null
+},
+{
+"id": "Q88311878",
+"sitelinks": 1,
+"image": "Edgar Germain Hilaire Degas 026.jpg",
+"title": "Woman at a Window",
+"description": "painting by Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "c.1871",
+"collection": [
+"Courtauld Institute of Art"
+],
+"location": [
+"Courtauld Gallery"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"paper"
+],
+"depicts": [],
+"heightCm": 61.3,
+"widthCm": 45.9,
+"enwiki": null
+},
+{
+"id": "Q96654299",
+"sitelinks": 1,
+"image": "After the bath by Edgar Degas, c. 1886 - Galleria nazionale d'arte moderna - Rome, Italy - DSC05526.jpg",
+"title": "After the Bath",
+"description": "painting by Edgar Degas in the Galleria Nazionale d'Art Moderna",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "1886",
+"collection": [
+"Galleria Nazionale d'Arte Moderna e Contemporanea di Roma"
+],
+"location": [
+"Galleria Nazionale d'Arte Moderna e Contemporanea di Roma"
+],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": 72.0,
+"widthCm": 49.0,
+"enwiki": null
+},
+{
+"id": "Q111750514",
+"sitelinks": 1,
+"image": "Landscape With Smokestacks.jpg",
+"title": "Landscape with Smokestacks",
+"description": "painting by Edgar Degas, Art Institute of Chicago",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "1890",
+"collection": [
+"Art Institute of Chicago"
+],
+"location": [
+"Art Institute of Chicago"
+],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q116167869",
+"sitelinks": 1,
+"image": "Danseuses au foyer - Edgar Degas - Paris 1863 – 1874- Revolution in der Kunst-9806 (without frame).jpg",
+"title": "Dancers",
+"description": "pastel by Edgar Degas, ca 1905",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "c.1905",
+"collection": [
+"Wallraf–Richartz Museum"
+],
+"location": [
+"Wallraf–Richartz Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"pastel",
+"paper",
+"canvas"
+],
+"depicts": [
+"ballet dancer"
+],
+"heightCm": 46.0,
+"widthCm": 94.0,
+"enwiki": null
+},
+{
+"id": "Q118215857",
+"sitelinks": 1,
+"image": "'Women Ironing' by Edgar Degas, Norton Simon Museum.JPG",
+"title": "Women Ironing",
+"description": "painting by Edgar Degas in the Norton Simon Museum",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "c.1884",
+"collection": [
+"Norton Simon Museum"
+],
+"location": [
+"Norton Simon Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q118218185",
+"sitelinks": 1,
+"image": "(Albi) L'Homme au gibus - Edgar Degas - Musée Toulouse-Lautrec.jpg",
+"title": "The Man with opera hat",
+"description": "painting by Edgar Degas",
+"artist": "Edgar Degas",
+"artistId": "Q46373",
+"artistBorn": "1834",
+"artistDied": "1917",
+"date": "c.1850",
+"collection": [
+"Musée Toulouse-Lautrec"
+],
+"location": [
+"Musée Toulouse-Lautrec"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"pastel",
+"paper"
+],
+"depicts": [],
 "heightCm": null,
 "widthCm": null,
 "enwiki": null
