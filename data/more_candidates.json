@@ -1,89 +1,170 @@
 [
 {
-"id": "Q1197647",
-"sitelinks": 12,
-"image": "Franz Marc 029a.jpg",
-"title": "The Tower of Blue Horses",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1914",
+"id": "Q846213",
+"sitelinks": 24,
+"image": "Flaming June, by Frederic Lord Leighton (1830-1896).jpg",
+"title": "Flaming June",
+"description": "painting by Frederic Leighton",
+"artist": "Frederic Leighton",
+"artistId": "Q160252",
+"artistBorn": "1830",
+"artistDied": "1896",
+"date": "1895",
 "collection": [
-"Alte Nationalgalerie",
-"\"degenerate art\" collection"
+"Museo de Arte de Ponce"
 ],
 "location": [
-"\"degenerate art\" collection"
+"Museo de Arte de Ponce"
 ],
 "movement": [
-"Expressionism"
+"Pre-Raphaelite Brotherhood"
 ],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"horse"
-],
-"heightCm": 200.0,
-"widthCm": 130.0,
-"enwiki": "The Tower of Blue Horses"
-},
-{
-"id": "Q2592400",
-"sitelinks": 11,
-"image": "Franz Marc Blaues Pferd 1911.jpg",
-"title": "Blue Horse I",
-"description": "painting by Franz Marc in the Lenbachhaus, Munich",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1911",
-"collection": [
-"Lenbachhaus"
-],
-"location": [
-"Lenbachhaus"
-],
-"movement": [],
 "genre": [
-"animal art"
+"allegory"
 ],
 "medium": [
 "oil paint",
 "canvas"
 ],
 "depicts": [
-"horse"
+"dress",
+"sleep",
+"woman",
+"flower",
+"Nerium oleander"
 ],
-"heightCm": 112.0,
-"widthCm": 84.5,
-"enwiki": "Blue Horse I"
+"heightCm": 119.1,
+"widthCm": 119.1,
+"enwiki": "Flaming June"
 },
 {
-"id": "Q7754055",
-"sitelinks": 9,
-"image": "1918 Beckmann Nacht anagoria.jpg",
-"title": "The Night",
-"description": "painting by Max Beckmann in the K20, Düsseldorf",
-"artist": "Max Beckmann",
-"artistId": "Q164683",
-"artistBorn": "1884",
-"artistDied": "1950",
-"date": "1918",
+"id": "Q18208719",
+"sitelinks": 11,
+"image": "Lord Frederic Leighton - Cymon and Iphigenia - Google Art Project.jpg",
+"title": "Cymon and Iphigenia",
+"description": "painting by Frederic Leighton, 1st Baron Leighton",
+"artist": "Frederic Leighton",
+"artistId": "Q160252",
+"artistBorn": "1830",
+"artistDied": "1896",
+"date": "1884",
 "collection": [
-"Kunstsammlung Nordrhein-Westfalen"
+"Art Gallery of New South Wales"
 ],
 "location": [
-"K20"
+"Art Gallery of New South Wales"
 ],
 "movement": [
-"Expressionism",
-"New Objectivity"
+"Pre-Raphaelite Brotherhood"
+],
+"genre": [
+"narrative painting"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Cymon",
+"Iphigenia",
+"Cymon and Iphigenia"
+],
+"heightCm": 163.0,
+"widthCm": 328.0,
+"enwiki": "Cymon and Iphigenia (Leighton painting)"
+},
+{
+"id": "Q18685536",
+"sitelinks": 11,
+"image": "Frederic Lord, Leighton - The Bath of Psyche - Google Art Project.jpg",
+"title": "The Bath of Psyche",
+"description": "painting by Frederic Leighton",
+"artist": "Frederic Leighton",
+"artistId": "Q160252",
+"artistBorn": "1830",
+"artistDied": "1896",
+"date": "1890",
+"collection": [
+"Tate Britain",
+"National Gallery"
+],
+"location": [
+"Tate Britain"
+],
+"movement": [
+"Pre-Raphaelite Brotherhood"
+],
+"genre": [
+"mythological painting",
+"nude"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Psyche"
+],
+"heightCm": 189.2,
+"widthCm": 62.2,
+"enwiki": "The Bath of Psyche"
+},
+{
+"id": "Q18685555",
+"sitelinks": 10,
+"image": "Frederic Leighton - Perseus and Andromeda - Google Art Project 2.jpg",
+"title": "Perseus and Andromeda",
+"description": "painting by Frederic Leighton, 1st Baron Leighton",
+"artist": "Frederic Leighton",
+"artistId": "Q160252",
+"artistBorn": "1830",
+"artistDied": "1896",
+"date": "1891",
+"collection": [
+"Walker Art Gallery"
+],
+"location": [
+"Walker Art Gallery"
+],
+"movement": [
+"Pre-Raphaelite Brotherhood"
+],
+"genre": [
+"mythological painting"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Andromeda",
+"Perseus",
+"dragon"
+],
+"heightCm": 235.0,
+"widthCm": 129.2,
+"enwiki": "Perseus and Andromeda (Leighton)"
+},
+{
+"id": "Q1230842",
+"sitelinks": 9,
+"image": "Leighton of Stretton, Frederick Leighton, Baron - Cimabue's Madonna Carried in Procession - Google Art Project.jpg",
+"title": "Cimabue's Celebrated Madonna",
+"description": "painting by Frederic Leighton, 1st Baron Leighton",
+"artist": "Frederic Leighton",
+"artistId": "Q160252",
+"artistBorn": "1830",
+"artistDied": "1896",
+"date": "c.1854",
+"collection": [
+"Royal Collection",
+"National Gallery"
+],
+"location": [
+"National Gallery"
+],
+"movement": [
+"Pre-Raphaelite Brotherhood"
 ],
 "genre": [
 "history painting"
@@ -93,157 +174,32 @@
 "canvas"
 ],
 "depicts": [
-"man"
+"Cimabue",
+"procession",
+"Florence",
+"Rucellai Madonna",
+"Dante Alighieri"
 ],
-"heightCm": 134.0,
-"widthCm": 155.0,
-"enwiki": "The Night (Beckmann)"
+"heightCm": 231.8,
+"widthCm": 521.4,
+"enwiki": "Cimabue's Celebrated Madonna"
 },
 {
-"id": "Q1218349",
-"sitelinks": 8,
-"image": "Franz Marc-The Yellow Cow-1911.jpg",
-"title": "Yellow Cow",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1911",
-"collection": [
-"Solomon R. Guggenheim Museum"
-],
-"location": [
-"Solomon R. Guggenheim Museum"
-],
-"movement": [],
-"genre": [
-"animal art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"cattle",
-"rock",
-"grass"
-],
-"heightCm": 140.5,
-"widthCm": 189.2,
-"enwiki": "Yellow Cow"
-},
-{
-"id": "Q2432407",
-"sitelinks": 8,
-"image": "Franz Marc-The fate of the animals-1913.jpg",
-"title": "The fate of the animals",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1913",
-"collection": [
-"Kunstmuseum Basel",
-"\"degenerate art\" collection"
-],
-"location": [
-"Kunstmuseum Basel"
-],
-"movement": [
-"The Blue Rider"
-],
-"genre": [
-"Expressionism"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 196.0,
-"widthCm": 266.0,
-"enwiki": "Fate of the Animals"
-},
-{
-"id": "Q15461864",
-"sitelinks": 8,
-"image": "Franz Marc 005.jpg",
-"title": "The Large Blue Horses",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1911",
-"collection": [
-"Walker Art Center"
-],
-"location": [
-"Walker Art Center"
-],
-"movement": [],
-"genre": [
-"animal art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 105.73,
-"widthCm": 181.13,
-"enwiki": "Blue Horses"
-},
-{
-"id": "Q22570092",
+"id": "Q111674540",
 "sitelinks": 7,
-"image": "Franz Marc - Il cavallino blu (1912).jpg",
-"title": "Blue horse",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1912",
+"image": "Leighton-The Fisherman and the Syren-c. 1856-1858.jpg",
+"title": "The Fisherman and the Syren",
+"description": "painting by Frederic Leighton",
+"artist": "Frederic Leighton",
+"artistId": "Q160252",
+"artistBorn": "1830",
+"artistDied": "1896",
+"date": "1858",
 "collection": [
-"Saarland Museum"
+"Bristol City Museum & Art Gallery"
 ],
 "location": [
-"Saarland Museum"
-],
-"movement": [],
-"genre": [
-"animal art"
-],
-"medium": [
-"canvas",
-"oil paint"
-],
-"depicts": [
-"horse"
-],
-"heightCm": null,
-"widthCm": null,
-"enwiki": "Little Blue Horse"
-},
-{
-"id": "Q52086946",
-"sitelinks": 6,
-"image": "Franz Marc, Moorhütten im Dachauer Moos, 1902.jpg",
-"title": "Moor huts in the Dachau moss",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1902",
-"collection": [
-"Bavarian State Painting Collections"
-],
-"location": [
-"Franz Marc Museum"
+"Bristol City Museum & Art Gallery"
 ],
 "movement": [],
 "genre": [],
@@ -252,213 +208,30 @@
 "canvas"
 ],
 "depicts": [],
-"heightCm": 43.5,
-"widthCm": 73.6,
-"enwiki": "Hut in Dachau Moors"
+"heightCm": 66.4,
+"widthCm": 48.9,
+"enwiki": "The Fisherman and the Syren"
 },
 {
-"id": "Q4016290",
-"sitelinks": 6,
-"image": "Marc-blue-black fox.jpg",
-"title": "Fox",
-"description": "painting by Franz Marc in the Von der Heydt Museum, Wuppertal",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1911",
+"id": "Q12065125",
+"sitelinks": 7,
+"image": "Leighton The Painter-s Honeymoon 1864.jpg",
+"title": "The Painter's Honeymoon",
+"description": "painting by Frederic Leighton",
+"artist": "Frederic Leighton",
+"artistId": "Q160252",
+"artistBorn": "1830",
+"artistDied": "1896",
+"date": "c.1864",
 "collection": [
-"Von der Heydt Museum"
+"Museum of Fine Arts Boston"
 ],
 "location": [
-"Von der Heydt Museum"
+"Museum of Fine Arts Boston"
 ],
 "movement": [
-"Expressionism"
+"Pre-Raphaelite Brotherhood"
 ],
-"genre": [
-"animal art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"fox"
-],
-"heightCm": 50.0,
-"widthCm": 63.5,
-"enwiki": "Fox (Marc)"
-},
-{
-"id": "Q28839414",
-"sitelinks": 6,
-"image": "Franz Marc - The Foxes - Google Art Project.jpg",
-"title": "The Foxes",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1913",
-"collection": [
-"Museum Kunstpalast"
-],
-"location": [
-"Museum Kunstpalast"
-],
-"movement": [],
-"genre": [
-"animal art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"fox"
-],
-"heightCm": 88.3,
-"widthCm": 66.4,
-"enwiki": "The Foxes (Marc)"
-},
-{
-"id": "Q52086913",
-"sitelinks": 5,
-"image": "Franz Marc, Der tote Spatz, 1905.jpg",
-"title": "The dead sparrow",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1905",
-"collection": [],
-"location": [],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"panel"
-],
-"depicts": [],
-"heightCm": 13.0,
-"widthCm": 16.5,
-"enwiki": null
-},
-{
-"id": "Q52086994",
-"sitelinks": 5,
-"image": "Marc-Indersdorf.jpg",
-"title": "Indersdorf",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1904",
-"collection": [
-"Lenbachhaus"
-],
-"location": [
-"Lenbachhaus"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": null,
-"widthCm": null,
-"enwiki": "Indersdorf"
-},
-{
-"id": "Q2267583",
-"sitelinks": 5,
-"image": "Self-Portrait in Tuxedo.jpg",
-"title": "Self-Portrait in Tuxedo",
-"description": "painting by Max Beckmann, Busch-Reisinger Museum",
-"artist": "Max Beckmann",
-"artistId": "Q164683",
-"artistBorn": "1884",
-"artistDied": "1950",
-"date": "1927",
-"collection": [
-"Alte Nationalgalerie",
-"\"degenerate art\" collection"
-],
-"location": [
-"Busch–Reisinger Museum"
-],
-"movement": [
-"Expressionism",
-"New Objectivity"
-],
-"genre": [
-"self-portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Max Beckmann",
-"tuxedo"
-],
-"heightCm": 139.5,
-"widthCm": 95.5,
-"enwiki": "Self-Portrait in Tuxedo"
-},
-{
-"id": "Q2872719",
-"sitelinks": 5,
-"image": "Beckmann - Self-portrait with Red Scarf (1917).jpg",
-"title": "Self-Portrait with Red Scarf",
-"description": "painting by Max Beckmann (1884 - 1950)",
-"artist": "Max Beckmann",
-"artistId": "Q164683",
-"artistBorn": "1884",
-"artistDied": "1950",
-"date": "1917",
-"collection": [
-"Staatsgalerie Stuttgart",
-"\"degenerate art\" collection"
-],
-"location": [
-"Staatsgalerie Stuttgart"
-],
-"movement": [],
-"genre": [
-"self-portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Max Beckmann"
-],
-"heightCm": 80.0,
-"widthCm": 60.0,
-"enwiki": "Self-Portrait with Red Scarf"
-},
-{
-"id": "Q107980301",
-"sitelinks": 5,
-"image": "Beckmann - Tiedemann, 0018.jpg",
-"title": "Young Men by the Sea",
-"description": "painting by Max Beckmann",
-"artist": "Max Beckmann",
-"artistId": "Q164683",
-"artistBorn": "1884",
-"artistDied": "1950",
-"date": "1905",
-"collection": [
-"Klassik Stiftung Weimar"
-],
-"location": [
-"Schloss Weimar"
-],
-"movement": [],
 "genre": [
 "genre art"
 ],
@@ -466,28 +239,101 @@
 "oil paint",
 "canvas"
 ],
-"depicts": [],
-"heightCm": null,
-"widthCm": null,
-"enwiki": "Young Men by the Sea"
+"depicts": [
+"woman"
+],
+"heightCm": 83.8,
+"widthCm": 76.8,
+"enwiki": "The Painter's Honeymoon"
 },
 {
-"id": "Q18685517",
+"id": "Q22329814",
+"sitelinks": 7,
+"image": "Leighton Captive Andromache.jpg",
+"title": "Captive Andromache",
+"description": "painting by Frederic Leighton, 1st Baron Leighton",
+"artist": "Frederic Leighton",
+"artistId": "Q160252",
+"artistBorn": "1830",
+"artistDied": "1896",
+"date": "c.1888",
+"collection": [
+"Manchester Art Gallery"
+],
+"location": [
+"Manchester Art Gallery"
+],
+"movement": [
+"Pre-Raphaelite Brotherhood"
+],
+"genre": [
+"mythological painting"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Andromache",
+"Greek vases",
+"hydria"
+],
+"heightCm": 197.0,
+"widthCm": 407.0,
+"enwiki": "Captive Andromache"
+},
+{
+"id": "Q19905166",
+"sitelinks": 6,
+"image": "Lachrimae Leighton.jpg",
+"title": "Lachrymae",
+"description": "painting by Frederic, Lord Leighton",
+"artist": "Frederic Leighton",
+"artistId": "Q160252",
+"artistBorn": "1830",
+"artistDied": "1896",
+"date": "1895",
+"collection": [
+"Metropolitan Museum of Art"
+],
+"location": [
+"Metropolitan Museum of Art"
+],
+"movement": [
+"Pre-Raphaelite Brotherhood",
+"academic art"
+],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Greek vases",
+"woman",
+"grief",
+"sadness",
+"Cupressus",
+"evening",
+"wreath"
+],
+"heightCm": 157.5,
+"widthCm": 62.9,
+"enwiki": "Lachrymae (Frederic Leighton)"
+},
+{
+"id": "Q112857352",
 "sitelinks": 5,
-"image": "Marc - Der Traum 1912.JPG",
-"title": "The Dream",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1912",
-"collection": [
-"Thyssen-Bornemisza Museum"
-],
-"location": [
-"Thyssen-Bornemisza Museum"
-],
+"image": "1878 Frederick Leighton - Nausicaa.jpg",
+"title": "Nausicaa",
+"description": "painting by Frederic Leighton",
+"artist": "Frederic Leighton",
+"artistId": "Q160252",
+"artistBorn": "1830",
+"artistDied": "1896",
+"date": "c.1878",
+"collection": [],
+"location": [],
 "movement": [],
 "genre": [],
 "medium": [
@@ -495,720 +341,182 @@
 "canvas"
 ],
 "depicts": [],
-"heightCm": 100.5,
-"widthCm": 135.5,
-"enwiki": null
+"heightCm": 144.78,
+"widthCm": 66.9925,
+"enwiki": "Nausicaa (Leighton)"
 },
 {
-"id": "Q30073976",
+"id": "Q21761529",
 "sitelinks": 5,
-"image": "Franz Marc - Zwei Frauen am Berg, 1906.jpg",
-"title": "Two Women on the Hillside",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1906",
+"image": "Ferederic Leighton - Crenaia, the nymph of the Dargle; 1880.jpg",
+"title": "Crenaia, the Nymph of the Dargle",
+"description": "painting by Frederic Leighton",
+"artist": "Frederic Leighton",
+"artistId": "Q160252",
+"artistBorn": "1830",
+"artistDied": "1896",
+"date": "1880",
 "collection": [
-"Bavarian State Painting Collections"
+"Pérez Simón Collection"
 ],
-"location": [
-"Franz Marc Museum"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas",
-"paperboard"
-],
-"depicts": [
-"Marie Schnür",
-"Maria Marc"
-],
-"heightCm": 16.0,
-"widthCm": 24.6,
-"enwiki": "Two Women on the Hillside"
-},
-{
-"id": "Q52086838",
-"sitelinks": 3,
-"image": "Marc pferd-in-landschaft.jpg",
-"title": "horse in a landscape",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1910",
-"collection": [
-"Museum Folkwang"
-],
-"location": [
-"Museum Folkwang"
-],
-"movement": [],
-"genre": [
-"landscape painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"horse",
-"landscape"
-],
-"heightCm": 85.0,
-"widthCm": 112.0,
-"enwiki": null
-},
-{
-"id": "Q52086902",
-"sitelinks": 3,
-"image": "Franz Marc, Wildschweine, 1913, Öl auf Pappe, Museum Ludwig.png",
-"title": "Wild boars",
-"description": "painting by Franz Marc in the Museum Ludwig, Cologne",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1913",
-"collection": [
-"Museum Moritzburg Castle Zeitz",
-"\"degenerate art\" collection"
-],
-"location": [
-"Museum Ludwig"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 73.5,
-"widthCm": 57.5,
-"enwiki": null
-},
-{
-"id": "Q52086999",
-"sitelinks": 3,
-"image": "Marc - Die kleinen gelben Pferde.jpg",
-"title": "The Little Yellow Horses",
-"description": "painting by Franz Marc in the Staatsgalerie Stuttgart",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1912",
-"collection": [
-"Staatsgalerie Stuttgart"
-],
-"location": [
-"Staatsgalerie Stuttgart"
-],
-"movement": [],
-"genre": [
-"animal art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"horse"
-],
-"heightCm": 66.0,
-"widthCm": 104.0,
-"enwiki": null
-},
-{
-"id": "Q101627746",
-"sitelinks": 3,
-"image": "Franz marc bildnis Vater.jpg",
-"title": "Portrait of the Father",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1902",
-"collection": [
-"Lenbachhaus"
-],
-"location": [
-"Lenbachhaus"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"paperboard"
-],
-"depicts": [
-"Wilhelm Marc"
-],
-"heightCm": 73.0,
-"widthCm": 50.8,
-"enwiki": null
-},
-{
-"id": "Q101627755",
-"sitelinks": 3,
-"image": "Franz marc bildnis mutter.jpg",
-"title": "Portrait of the Mother",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1902",
-"collection": [
-"Lenbachhaus"
-],
-"location": [
-"Lenbachhaus"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 98.5,
-"widthCm": 70.0,
-"enwiki": null
-},
-{
-"id": "Q104523555",
-"sitelinks": 3,
-"image": "Franz Marc - Rehe im Walde II - 2322 - Staatliche Kunsthalle Karlsruhe.jpg",
-"title": "Deer in the forest II",
-"description": "painting by Franz Marc (Karlsruhe 2322)",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1914",
-"collection": [
-"Staatliche Kunsthalle Karlsruhe"
-],
-"location": [
-"Staatliche Kunsthalle Karlsruhe"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": 110.5,
-"widthCm": 100.5,
-"enwiki": null
-},
-{
-"id": "Q25205712",
-"sitelinks": 3,
-"image": "Christ and the Sinner 1851955 .jpg",
-"title": "Christ and the Sinner",
-"description": "painting by Max Beckmann",
-"artist": "Max Beckmann",
-"artistId": "Q164683",
-"artistBorn": "1884",
-"artistDied": "1950",
-"date": "1917",
-"collection": [
-"Saint Louis Art Museum",
-"\"degenerate art\" collection"
-],
-"location": [
-"Saint Louis Art Museum"
-],
-"movement": [],
-"genre": [
-"religious art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 149.2,
-"widthCm": 126.7,
-"enwiki": "Christ and the Woman Taken in Adultery (Beckmann)"
-},
-{
-"id": "Q2358487",
-"sitelinks": 3,
-"image": "Franz Marc - Tiger - G 13320 - Lenbachhaus.jpg",
-"title": "Tiger",
-"description": "painting by Franz Marc in the Lenbachhaus, Munich",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1912",
-"collection": [
-"Lenbachhaus"
-],
-"location": [
-"Lenbachhaus"
-],
-"movement": [
-"Expressionism"
-],
-"genre": [
-"animal art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"tiger"
-],
-"heightCm": 111.7,
-"widthCm": 101.8,
-"enwiki": null
-},
-{
-"id": "Q19882763",
-"sitelinks": 3,
-"image": "The Unfortunate Land of Tyrol.jpg",
-"title": "The Unfortunate Land of Tyrol",
-"description": "oil painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1913",
-"collection": [
-"Solomon R. Guggenheim Museum"
-],
-"location": [
-"Solomon R. Guggenheim Museum"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 131.1,
-"widthCm": 200.0,
-"enwiki": null
-},
-{
-"id": "Q30079025",
-"sitelinks": 3,
-"image": "Franz Marc - Kämpfende Formen 1914.jpg",
-"title": "Fighting forms",
-"description": "painting by Franz Marc in the Pinakothek der Moderne, Munich",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1914",
-"collection": [
-"Bavarian State Painting Collections"
-],
-"location": [
-"Pinakothek der Moderne"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 91.0,
-"widthCm": 131.5,
-"enwiki": null
-},
-{
-"id": "Q30079741",
-"sitelinks": 3,
-"image": "Franz Marc - Tirol 1914.jpg",
-"title": "Tyrol",
-"description": "painting by Franz Marc in the Pinakothek der Moderne, Munich",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1914",
-"collection": [
-"Bavarian State Painting Collections"
-],
-"location": [
-"Pinakothek der Moderne"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 135.7,
-"widthCm": 144.5,
-"enwiki": null
-},
-{
-"id": "Q46937777",
-"sitelinks": 2,
-"image": "Dog Lying in the Snow by Franz Marc (SM 2085).png",
-"title": "Dog Lying in the snow",
-"description": "Franz Marc painting",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1911",
-"collection": [
-"Städel Museum"
-],
-"location": [
-"Städel Museum"
-],
-"movement": [
-"Expressionism"
-],
-"genre": [
-"animal art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"dog",
-"animal"
-],
-"heightCm": 62.5,
-"widthCm": 105.0,
-"enwiki": null
-},
-{
-"id": "Q52083876",
-"sitelinks": 2,
-"image": "Franz Marc - Bildnis Henri Rousseau.jpg",
-"title": "Portrait of Henri Rousseau",
-"description": "underglass painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1911",
-"collection": [
-"Lenbachhaus"
-],
-"location": [
-"Lenbachhaus"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"glass",
-"tin foil"
-],
-"depicts": [
-"Henri Rousseau"
-],
-"heightCm": 15.3,
-"widthCm": 11.4,
-"enwiki": null
-},
-{
-"id": "Q52086949",
-"sitelinks": 2,
-"image": "Marc-kinderbild.jpg",
-"title": "Cat behind a tree",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1911",
-"collection": [],
 "location": [],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [
-"cat"
+"movement": [
+"Pre-Raphaelite Brotherhood"
 ],
+"genre": [
+"mythological painting"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
 "heightCm": null,
 "widthCm": null,
-"enwiki": null
+"enwiki": "Crenaia, the Nymph of the Dargle"
 },
 {
-"id": "Q52086991",
-"sitelinks": 2,
-"image": "Franz Marc, Lärchenbäumchen.jpg",
-"title": "Little larch tree",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1908",
+"id": "Q21761540",
+"sitelinks": 5,
+"image": "1876 Frederic Leighton - Daphnephoria.jpg",
+"title": "Daphnephoria",
+"description": "painting by Frederic Leighton",
+"artist": "Frederic Leighton",
+"artistId": "Q160252",
+"artistBorn": "1830",
+"artistDied": "1896",
+"date": "1876",
 "collection": [
-"Museum Ludwig",
-"Wallraf–Richartz Museum"
+"Lady Lever Art Gallery"
 ],
 "location": [
-"Museum Ludwig"
+"Lady Lever Art Gallery"
 ],
-"movement": [],
+"movement": [
+"Pre-Raphaelite Brotherhood"
+],
 "genre": [],
 "medium": [
-"canvas",
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Daphnephoria"
+],
+"heightCm": 231.0,
+"widthCm": 525.0,
+"enwiki": "The Daphnephoria (Leighton)"
+},
+{
+"id": "Q20443671",
+"sitelinks": 4,
+"image": "Lord Frederic Leighton - Winding the skein - Google Art Project.jpg",
+"title": "Winding the skein",
+"description": "painting by Frederic Leighton",
+"artist": "Frederic Leighton",
+"artistId": "Q160252",
+"artistBorn": "1830",
+"artistDied": "1896",
+"date": "c.1878",
+"collection": [
+"Art Gallery of New South Wales"
+],
+"location": [
+"Art Gallery of New South Wales"
+],
+"movement": [
+"Pre-Raphaelite Brotherhood"
+],
+"genre": [],
+"medium": [
 "oil paint"
 ],
 "depicts": [],
-"heightCm": 100.0,
-"widthCm": 71.0,
-"enwiki": null
+"heightCm": 100.3,
+"widthCm": 161.3,
+"enwiki": "Winding the Skein"
 },
 {
-"id": "Q1198022",
-"sitelinks": 2,
-"image": "Beckmann - Tiedemann, 0294.jpg",
-"title": "The Wendelsveg",
-"description": "painting by Max Beckmann",
-"artist": "Max Beckmann",
-"artistId": "Q164683",
-"artistBorn": "1884",
-"artistDied": "1950",
-"date": "1928",
+"id": "Q21749056",
+"sitelinks": 4,
+"image": "1868 Frederic Leighton - Actaea.jpg",
+"title": "Actaea, the Nymph of the Shore",
+"description": "painting by Frederic Leighton",
+"artist": "Frederic Leighton",
+"artistId": "Q160252",
+"artistBorn": "1830",
+"artistDied": "1896",
+"date": "1858",
 "collection": [
-"Kunsthalle Kiel"
+"National Gallery of Canada"
 ],
 "location": [
-"Kunsthalle Kiel"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": null,
-"widthCm": null,
-"enwiki": "The Wendelsveg in Frankfurt am Main"
-},
-{
-"id": "Q19883772",
-"sitelinks": 2,
-"image": "Descent from the Cross .PNG",
-"title": "Descent from the Cross",
-"description": "painting by Max Beckmann",
-"artist": "Max Beckmann",
-"artistId": "Q164683",
-"artistBorn": "1884",
-"artistDied": "1950",
-"date": "1917",
-"collection": [
-"Museum of Modern Art",
-"\"degenerate art\" collection"
-],
-"location": [
-"Museum of Modern Art"
-],
-"movement": [],
-"genre": [
-"religious art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Descent from the Cross",
-"Jesus Christ"
-],
-"heightCm": 151.0,
-"widthCm": 129.0,
-"enwiki": "Descent from the Cross (Beckmann)"
-},
-{
-"id": "Q2658275",
-"sitelinks": 2,
-"image": "Franz Marc - Kühe, rot, grün, gelb - G 13140 - Lenbachhaus.jpg",
-"title": "Cows Red Green Yellow",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1912",
-"collection": [
-"Lenbachhaus"
-],
-"location": [
-"Lenbachhaus"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"cow"
-],
-"heightCm": 62.0,
-"widthCm": 88.0,
-"enwiki": null
-},
-{
-"id": "Q23939735",
-"sitelinks": 2,
-"image": "Franz Marc - Deer in the Forest I - Google Art Project.jpg",
-"title": "Deer in the Forest I",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1913",
-"collection": [
-"The Phillips Collection"
-],
-"location": [
-"The Phillips Collection"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 3.975,
-"widthCm": 4.125,
-"enwiki": null
-},
-{
-"id": "Q30075679",
-"sitelinks": 2,
-"image": "FRANZ-MARC FRAU-IM-WIND-AM-MEER CC-BY-SA BSTGS 14972.jpg",
-"title": "Woman in the Wind by the Sea",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1907",
-"collection": [
-"Bavarian State Painting Collections",
-"Germanisches Nationalmuseum"
-],
-"location": [
-"Germanisches Nationalmuseum"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"paper"
-],
-"depicts": [],
-"heightCm": 24.8,
-"widthCm": 15.8,
-"enwiki": null
-},
-{
-"id": "Q46148221",
-"sitelinks": 2,
-"image": "Franz Marc - Das Äffchen - G 14664 - Lenbachhaus.jpg",
-"title": "The Little Monkey",
-"description": "painting by Franz Marc in the Lenbachhaus, Munich",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1912",
-"collection": [
-"Lenbachhaus"
-],
-"location": [
-"Lenbachhaus"
-],
-"movement": [],
-"genre": [
-"animal art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"monkey"
-],
-"heightCm": 70.4,
-"widthCm": 100.0,
-"enwiki": null
-},
-{
-"id": "Q46158163",
-"sitelinks": 2,
-"image": "Franz Marc - Reh im Walde II - G 13321 - Lenbachhaus.jpg",
-"title": "Deer in the woods II",
-"description": "painting by Franz Marc in the Lenbachhaus, Munich",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1912",
-"collection": [
-"Lenbachhaus"
-],
-"location": [
-"Lenbachhaus"
+"National Gallery of Canada"
 ],
 "movement": [
-"Expressionism"
+"Pre-Raphaelite Brotherhood"
 ],
-"genre": [],
+"genre": [
+"mythological painting"
+],
 "medium": [
-"color",
+"oil paint",
 "canvas"
 ],
 "depicts": [
-"roe deer"
+"nymph",
+"beach",
+"woman",
+"nudity"
 ],
-"heightCm": 110.0,
-"widthCm": 81.0,
-"enwiki": null
+"heightCm": 57.2,
+"widthCm": 102.2,
+"enwiki": "Actaea, the Nymph of the Shore"
 },
 {
-"id": "Q46160923",
+"id": "Q113415821",
+"sitelinks": 3,
+"image": "Frederic Leighton - Psamathe, 1880.jpg",
+"title": "Psamathe",
+"description": "painting by Frederic Leighton",
+"artist": "Frederic Leighton",
+"artistId": "Q160252",
+"artistBorn": "1830",
+"artistDied": "1896",
+"date": "1880",
+"collection": [
+"Lady Lever Art Gallery"
+],
+"location": [
+"Lady Lever Art Gallery"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": "Psamathe (Leighton)"
+},
+{
+"id": "Q112858514",
 "sitelinks": 2,
-"image": "Franz Marc - Reh im Klostergarten - G 13323 - Lenbachhaus.jpg",
-"title": "Deer in a Monastery Garden",
-"description": "painting by Franz Marc in the Lenbachhaus, Munich",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1912",
+"image": "Music Lesson, 1877 by Frederic Leighton.jpg",
+"title": "The Music Lesson",
+"description": "painting by Frederic Leighton",
+"artist": "Frederic Leighton",
+"artistId": "Q160252",
+"artistBorn": "1830",
+"artistDied": "1896",
+"date": "1877",
 "collection": [
-"Lenbachhaus"
+"Guildhall Art Gallery"
 ],
 "location": [
-"Lenbachhaus"
+"Guildhall Art Gallery"
 ],
 "movement": [],
 "genre": [],
@@ -1217,3430 +525,551 @@
 "canvas"
 ],
 "depicts": [
-"monastic garden",
-"roe deer"
+"Connie Gilchrist, Countess of Orkney"
 ],
-"heightCm": 75.7,
-"widthCm": 101.0,
-"enwiki": null
+"heightCm": 93.0,
+"widthCm": 95.0,
+"enwiki": "The Music Lesson (Leighton)"
 },
 {
-"id": "Q46939331",
-"sitelinks": 1,
-"image": "Gebirge (Mountains) 1911-1912 Franz Marc.jpg",
-"title": "Mountains",
-"description": "Franz Marc painting",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1911",
-"collection": [
-"San Francisco Museum of Modern Art"
-],
-"location": [
-"San Francisco Museum of Modern Art"
-],
+"id": "Q112961889",
+"sitelinks": 2,
+"image": "The Syracusan Bride leading Wild Animals in Procession to the Temple of Diana by Lord Frederick Leighton.jpg",
+"title": "The Syracusan Bride leading Wild Animals in Procession to the Temple of Diana.",
+"description": "painting by Frederic Leighton",
+"artist": "Frederic Leighton",
+"artistId": "Q160252",
+"artistBorn": "1830",
+"artistDied": "1896",
+"date": "1866",
+"collection": [],
+"location": [],
 "movement": [],
 "genre": [],
 "medium": [
 "oil paint",
 "canvas"
 ],
-"depicts": [
-"mountain"
-],
-"heightCm": 130.81,
-"widthCm": 100.97,
-"enwiki": null
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": "The Syracusan Bride leading Wild Animals in Procession to the Temple of Diana"
 },
 {
-"id": "Q46940211",
-"sitelinks": 1,
-"image": "Franz Marc 1914 Animals in a Landscape.jpg",
-"title": "Animals in a Landscape",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1914",
+"id": "Q5826402",
+"sitelinks": 2,
+"image": "Frederic Leighton - The Return of Persephone (1891).jpg",
+"title": "The Return of Persephone",
+"description": "painting by Frederic Leighton, 1st Baron Leighton",
+"artist": "Frederic Leighton",
+"artistId": "Q160252",
+"artistBorn": "1830",
+"artistDied": "1896",
+"date": "c.1891",
 "collection": [
-"Detroit Institute of Arts"
+"Leeds Art Gallery"
 ],
 "location": [
-"Detroit Institute of Arts"
+"Leeds Art Gallery"
 ],
 "movement": [
-"Expressionism"
+"Pre-Raphaelite Brotherhood"
 ],
 "genre": [
-"landscape painting"
+"mythological painting"
 ],
 "medium": [
 "oil paint",
 "canvas"
 ],
 "depicts": [
-"livestock"
+"Persephone",
+"Demeter",
+"Hermes"
 ],
-"heightCm": 110.2,
-"widthCm": 99.7,
+"heightCm": 203.0,
+"widthCm": 152.0,
 "enwiki": null
 },
 {
-"id": "Q52083872",
-"sitelinks": 1,
-"image": "Marc-deer at dusk.jpg",
-"title": "Deer at dusk",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1909",
-"collection": [
-"Lenbachhaus"
-],
-"location": [
-"Lenbachhaus"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q52083874",
-"sitelinks": 1,
-"image": "Franz Marc Eichbäumchen 1909.jpg",
-"title": "Little oak tree",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1909",
-"collection": [
-"Lenbachhaus"
-],
-"location": [
-"Lenbachhaus"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [
-"tree"
-],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q52083877",
-"sitelinks": 1,
-"image": "Franz Marc - Mandrill.jpg",
-"title": "Mandrill",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1913",
-"collection": [
-"Lenbachhaus"
-],
-"location": [
-"Lenbachhaus"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"watercolor paint",
-"tempera",
-"pencil",
-"paper"
-],
-"depicts": [],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q52083911",
-"sitelinks": 1,
-"image": "Marc-cats on a red cloth.jpg",
-"title": "Cats on a red cloth",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "c.1909",
+"id": "Q21749057",
+"sitelinks": 2,
+"image": "Lord Frederick Leighton FLL006.jpg",
+"title": "Icarus and Daedalus",
+"description": "Paintings by Frederic Leighton",
+"artist": "Frederic Leighton",
+"artistId": "Q160252",
+"artistBorn": "1830",
+"artistDied": "1896",
+"date": "1869",
 "collection": [],
 "location": [],
-"movement": [],
-"genre": [],
+"movement": [
+"Pre-Raphaelite Brotherhood"
+],
+"genre": [
+"mythological painting"
+],
 "medium": [
 "oil paint",
 "canvas"
 ],
-"depicts": [
-"cat"
-],
-"heightCm": null,
-"widthCm": null,
+"depicts": [],
+"heightCm": 138.2,
+"widthCm": 106.5,
 "enwiki": null
 },
 {
-"id": "Q52083912",
-"sitelinks": 1,
-"image": "Franz Marc 013.jpg",
-"title": "The White Cat",
-"description": "oil painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1912",
+"id": "Q21761856",
+"sitelinks": 2,
+"image": "Leighton, Frederic - Acme and Septimius - c. 1868.jpg",
+"title": "Acme and Septimius",
+"description": "painting by Frederic Leighton",
+"artist": "Frederic Leighton",
+"artistId": "Q160252",
+"artistBorn": "1830",
+"artistDied": "1896",
+"date": "1868",
 "collection": [
-"Moritzburg"
+"Ashmolean Museum"
 ],
 "location": [
-"Moritzburg"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [
-"white cat"
-],
-"heightCm": 50.0,
-"widthCm": 60.0,
-"enwiki": null
-},
-{
-"id": "Q52083913",
-"sitelinks": 1,
-"image": "Marc maedchen-mit-katze-ii.jpg",
-"title": "Girl with Cat II",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1912",
-"collection": [
-"Franz Marc Museum"
-],
-"location": [
-"Franz Marc Museum"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"cat"
-],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q52083915",
-"sitelinks": 1,
-"image": "Marc - Zwei Katzen, blau und gelb, 1912, Inv. 1746.jpg",
-"title": "Two Cats, Blue and Yellow",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1912",
-"collection": [
-"Kunstmuseum Basel",
-"\"degenerate art\" collection"
-],
-"location": [
-"Kunstmuseum Basel"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"cat"
-],
-"heightCm": 74.0,
-"widthCm": 98.0,
-"enwiki": null
-},
-{
-"id": "Q52083919",
-"sitelinks": 1,
-"image": "1913 Marc Drei Katzen anagoria.jpg",
-"title": "Three Cats",
-"description": "painting by Franz Marc in the K20, Düsseldorf",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1913",
-"collection": [
-"Kunstsammlung Nordrhein-Westfalen"
-],
-"location": [
-"K20"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"cat"
-],
-"heightCm": 72.0,
-"widthCm": 102.0,
-"enwiki": null
-},
-{
-"id": "Q52086826",
-"sitelinks": 1,
-"image": "Franz Marc - Grazing Horses IV - 2014.301 - Busch–Reisinger Museum.jpg",
-"title": "Grazing Horses IV",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1911",
-"collection": [
-"Harvard Art Museums",
-"Busch–Reisinger Museum"
-],
-"location": [
-"Harvard Art Museums"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"horse"
-],
-"heightCm": 121.0,
-"widthCm": 183.0,
-"enwiki": null
-},
-{
-"id": "Q52086833",
-"sitelinks": 1,
-"image": "Franz Marc - Die Wölfe (Balkankrieg) (The Wolves (Balkan War)) - 1951-1 - Albright–Knox Art Gallery.tiff",
-"title": "The Wolves (Balkan War)",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1913",
-"collection": [
-"Buffalo AKG Art Museum"
-],
-"location": [
-"Buffalo AKG Art Museum"
+"Ashmolean Museum"
 ],
 "movement": [
-"Expressionism"
+"Classicism"
 ],
 "genre": [],
 "medium": [
 "oil paint",
 "canvas"
 ],
-"depicts": [
-"grey wolf",
-"pack",
-"Balkan Wars"
-],
-"heightCm": 70.8,
-"widthCm": 139.7,
-"enwiki": null
-},
-{
-"id": "Q52086836",
-"sitelinks": 1,
-"image": "Marc - Traum.jpg",
-"title": "Dream II",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1913",
-"collection": [
-"Kunstmuseum Bern"
-],
-"location": [
-"Kunstmuseum Bern"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"paper",
-"cardboard"
-],
 "depicts": [],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
+"heightCm": 99.0,
+"widthCm": 99.0,
+"enwiki": "Acme and Septimius (Leighton)"
 },
 {
-"id": "Q52086841",
-"sitelinks": 1,
-"image": "Marc -Liegender Stier.jpg",
-"title": "Lying bull",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1913",
+"id": "Q30005166",
+"sitelinks": 2,
+"image": "Frederic Leighton-Orfeo ed Euridice-1864.jpg",
+"title": "Orpheus and Eurydice",
+"description": "painting by Frederic Leighton, 1st Baron Leighton",
+"artist": "Frederic Leighton",
+"artistId": "Q160252",
+"artistBorn": "1830",
+"artistDied": "1896",
+"date": "1864",
 "collection": [
-"Museum Folkwang"
+"Leighton House"
 ],
 "location": [
-"Museum Folkwang"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [
-"bull"
-],
-"heightCm": 40.0,
-"widthCm": 46.0,
-"enwiki": null
-},
-{
-"id": "Q52086842",
-"sitelinks": 1,
-"image": "Marc Franz Pferde und Adler Sprengel Museum 01.JPG",
-"title": "Horses and Eagle",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1912",
-"collection": [
-"Sprengel Museum"
-],
-"location": [
-"Sprengel Museum"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 100.0,
-"widthCm": 135.5,
-"enwiki": null
-},
-{
-"id": "Q52086843",
-"sitelinks": 1,
-"image": "Franz Marc Akte auf Zinnober 1910.jpg",
-"title": "Nudes on Cinnabar",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1910",
-"collection": [
-"University of Iowa Stanley Museum of Art"
-],
-"location": [],
-"movement": [],
-"genre": [
-"nude"
-],
-"medium": [],
-"depicts": [],
-"heightCm": 80.0,
-"widthCm": 60.0,
-"enwiki": null
-},
-{
-"id": "Q52086847",
-"sitelinks": 1,
-"image": "Franz Marc 014.jpg",
-"title": "Small Composition II",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1914",
-"collection": [
-"Sprengel Museum"
-],
-"location": [
-"Sprengel Museum"
+"Leighton House"
 ],
 "movement": [],
 "genre": [
-"abstract art"
+"mythological painting"
 ],
-"medium": [
-"color",
-"canvas",
-"oil paint"
-],
-"depicts": [],
-"heightCm": 60.0,
-"widthCm": 46.0,
-"enwiki": null
-},
-{
-"id": "Q52086850",
-"sitelinks": 1,
-"image": "Franz Marc - bathing girls - 1910.JPG",
-"title": "bathing girls",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1910",
-"collection": [
-"Norton Simon Museum"
-],
-"location": [
-"Norton Simon Museum"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q52086856",
-"sitelinks": 1,
-"image": "Little monkey on a cart, by Franz Marc, 1906, oil on burlap - Germanisches Nationalmuseum - Nuremberg, Germany - DSC02434.jpg",
-"title": "Little monkey on a cart",
-"description": "painting by Franz Marc in the Germanisches Nationalmuseum, Nuremberg",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1906",
-"collection": [
-"Germanisches Nationalmuseum"
-],
-"location": [
-"Germanisches Nationalmuseum"
-],
-"movement": [],
-"genre": [
-"genre art"
-],
-"medium": [
-"oil paint",
-"hessian"
-],
-"depicts": [],
-"heightCm": 40.0,
-"widthCm": 60.0,
-"enwiki": null
-},
-{
-"id": "Q52086871",
-"sitelinks": 1,
-"image": "'Large Landscape I' by Franz Marc, 1909.jpg",
-"title": "Large Landscape I",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1909",
-"collection": [],
-"location": [],
-"movement": [],
-"genre": [],
 "medium": [
 "oil paint",
 "canvas"
 ],
 "depicts": [],
-"heightCm": 110.5,
-"widthCm": 211.5,
+"heightCm": 127.3,
+"widthCm": 110.0,
 "enwiki": null
 },
 {
-"id": "Q52086873",
+"id": "Q112254056",
 "sitelinks": 1,
-"image": "'Black Cow behind Tree' by Franz Marc, tempera and gold leaf .jpg",
-"title": "Black Cow behind Tree",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1913",
-"collection": [],
-"location": [],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": 19.0,
-"widthCm": 14.0,
-"enwiki": null
-},
-{
-"id": "Q52086875",
-"sitelinks": 1,
-"image": "Reh im Blumengarten (1913, Franz Marc).jpg",
-"title": "Deer in flower garden",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1913",
-"collection": [
-"Kunsthalle Bremen"
-],
-"location": [
-"Kunsthalle Bremen"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 55.3,
-"widthCm": 77.4,
-"enwiki": null
-},
-{
-"id": "Q52086877",
-"sitelinks": 1,
-"image": "Franz Marc 021.jpg",
-"title": "Cattle",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1913",
-"collection": [
-"Museum Ludwig",
-"Wallraf–Richartz Museum"
-],
-"location": [
-"Museum Ludwig"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"paperboard",
-"oil paint"
-],
-"depicts": [],
-"heightCm": 29.8,
-"widthCm": 51.0,
-"enwiki": null
-},
-{
-"id": "Q52086889",
-"sitelinks": 1,
-"image": "Franz Marc 011.jpg",
-"title": "Foxes",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1913",
-"collection": [
-"Fondazione Marianne Werefkin"
-],
-"location": [],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"fox",
-"sunset",
-"jungle"
-],
-"heightCm": 44.5,
-"widthCm": 39.0,
-"enwiki": null
-},
-{
-"id": "Q52086891",
-"sitelinks": 1,
-"image": "Franz Marc Landschaft mit schwarzen Pferden 1913.jpg",
-"title": "Landscape with black horses",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1913",
+"image": "Frederic Leighton - Venus Disrobing for the Bath.jpg",
+"title": "Venus Disrobing for the Bath",
+"description": "painting by Frederic Leighton",
+"artist": "Frederic Leighton",
+"artistId": "Q160252",
+"artistBorn": "1830",
+"artistDied": "1896",
+"date": "1867",
 "collection": [],
 "location": [],
 "movement": [],
 "genre": [
-"landscape painting"
-],
-"medium": [],
-"depicts": [],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q52086892",
-"sitelinks": 1,
-"image": "Franz Marc - Chevaux au pâturage.jpg",
-"title": "Horses in the meadow",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1910",
-"collection": [
-"Liege Fine Arts Museum"
-],
-"location": [
-"Liege Fine Arts Museum"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"tempera",
-"paper"
-],
-"depicts": [],
-"heightCm": 61.5,
-"widthCm": 82.0,
-"enwiki": null
-},
-{
-"id": "Q52086894",
-"sitelinks": 1,
-"image": "1911 Marc Affenfries anagoria.JPG",
-"title": "Monkey frieze",
-"description": "painting by Franz Marc in the Hamburger Kunsthalle",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1911",
-"collection": [
-"Hamburger Kunsthalle"
-],
-"location": [
-"Hamburger Kunsthalle"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 75.5,
-"widthCm": 135.5,
-"enwiki": null
-},
-{
-"id": "Q52086899",
-"sitelinks": 1,
-"image": "Franz Marc - Landscape with Animals.jpg",
-"title": "Landscape with Animals",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1913",
-"collection": [
-"Saint Louis Art Museum"
-],
-"location": [
-"Saint Louis Art Museum"
-],
-"movement": [],
-"genre": [
-"landscape painting"
-],
-"medium": [],
-"depicts": [],
-"heightCm": 45.1,
-"widthCm": 36.8,
-"enwiki": null
-},
-{
-"id": "Q52086906",
-"sitelinks": 1,
-"image": "Franz Marc, Blaues Pferd II, 1911.jpg",
-"title": "Blue Horse II",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1911",
-"collection": [
-"Kunstmuseum Bern"
-],
-"location": [
-"Kunstmuseum Bern"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"horse"
-],
-"heightCm": 112.0,
-"widthCm": 86.0,
-"enwiki": null
-},
-{
-"id": "Q52086912",
-"sitelinks": 1,
-"image": "Franz Marc 015.jpg",
-"title": "Small Composition III",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1914",
-"collection": [
-"Osthaus-Museum Hagen"
-],
-"location": [
-"Osthaus-Museum Hagen"
-],
-"movement": [],
-"genre": [
-"abstract art"
-],
-"medium": [],
-"depicts": [],
-"heightCm": 46.0,
-"widthCm": 57.0,
-"enwiki": null
-},
-{
-"id": "Q52086916",
-"sitelinks": 1,
-"image": "Franz Marc - Roter Hund.jpg",
-"title": "Red dog",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1911",
-"collection": [
-"Staatsgalerie Stuttgart"
-],
-"location": [
-"Staatsgalerie Stuttgart"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 50.0,
-"widthCm": 70.0,
-"enwiki": null
-},
-{
-"id": "Q52086919",
-"sitelinks": 1,
-"image": "Springende Fohlen (1909) - Franz Marc.jpg",
-"title": "Jumping foals",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1909",
-"collection": [],
-"location": [],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": 51.0,
-"widthCm": 70.0,
-"enwiki": null
-},
-{
-"id": "Q52086920",
-"sitelinks": 1,
-"image": "Marc - Selbstbildnis in bretonischer Tracht.jpg",
-"title": "Self-portrait in Breton costume",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1904",
-"collection": [
-"Institut Mathildenhöhe"
-],
-"location": [
-"Institut Mathildenhöhe"
-],
-"movement": [],
-"genre": [
-"self-portrait"
-],
-"medium": [
-"mixed technique",
-"jute"
-],
-"depicts": [
-"Franz Marc"
-],
-"heightCm": 100.5,
-"widthCm": 62.5,
-"enwiki": null
-},
-{
-"id": "Q52086922",
-"sitelinks": 1,
-"image": "Franz Marc - Bergziegen.jpg",
-"title": "Mountain goats",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1913",
-"collection": [],
-"location": [],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q52086923",
-"sitelinks": 1,
-"image": "Small horse picture by Franz Marc 1909.jpeg",
-"title": "Small horse picture",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1909",
-"collection": [],
-"location": [],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q52086925",
-"sitelinks": 1,
-"image": "Franz Marc, Die blauen Fohlen, 1913.jpg",
-"title": "The blue foals",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1913",
-"collection": [
-"Kunsthalle Emden"
-],
-"location": [
-"Kunsthalle Emden"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 37.5,
-"widthCm": 53.5,
-"enwiki": null
-},
-{
-"id": "Q52086927",
-"sitelinks": 1,
-"image": "Donkey Frieze 1911 Franz Marc.jpg",
-"title": "Donkey Frieze",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1911",
-"collection": [
-"Franz Marc Museum"
-],
-"location": [
-"Franz Marc Museum"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 81.0,
-"widthCm": 150.0,
-"enwiki": null
-},
-{
-"id": "Q52086930",
-"sitelinks": 1,
-"image": "Marc - Rote Rehe1.jpg",
-"title": "Red deer I",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1910",
-"collection": [],
-"location": [],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q52086936",
-"sitelinks": 1,
-"image": "Franz Marc, Mädchenkopf (Bildnis Maria Franck), 1906.jpg",
-"title": "Girl's Head",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1906",
-"collection": [
-"Staatliche Graphische Sammlung München"
-],
-"location": [
-"Staatliche Graphische Sammlung München"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q52086943",
-"sitelinks": 1,
-"image": "Franz Marc Roter Stier, 1912.jpg",
-"title": "Red bull",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1912",
-"collection": [
-"Pushkin Museum of Fine Arts"
-],
-"location": [
-"Pushkin Museum of Fine Arts"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": 34.0,
-"widthCm": 43.0,
-"enwiki": null
-},
-{
-"id": "Q52086953",
-"sitelinks": 1,
-"image": "LWL Museum für Kunst und Kultur-Macke und Marc-Paradies DSC0488.jpg",
-"title": "Paradies",
-"description": "painting by Franz Marc and August Macke",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1912",
-"collection": [
-"Westphalian State Museum of Art and Cultural History"
-],
-"location": [
-"Westphalian State Museum of Art and Cultural History"
-],
-"movement": [],
-"genre": [
-"mural"
-],
-"medium": [
-"tempera"
-],
-"depicts": [],
-"heightCm": 400.0,
-"widthCm": 200.0,
-"enwiki": null
-},
-{
-"id": "Q52086958",
-"sitelinks": 1,
-"image": "Franz Marc - Sitzendes imaginäres Tier (1913).jpg",
-"title": "Seated Imaginary Animal",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1913",
-"collection": [
-"Milwaukee Art Museum"
-],
-"location": [
-"Milwaukee Art Museum"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"tempera",
-"paper"
-],
-"depicts": [],
-"heightCm": 45.72,
-"widthCm": 38.1,
-"enwiki": null
-},
-{
-"id": "Q52086966",
-"sitelinks": 1,
-"image": "Marc - Gazellen.jpg",
-"title": "Gazelles",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1913",
-"collection": [],
-"location": [],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q52086974",
-"sitelinks": 1,
-"image": "Marc - Rotes Reh und gelbe Antilope.jpg",
-"title": "Red deer and yellow antelope",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1913",
-"collection": [],
-"location": [],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q52086985",
-"sitelinks": 1,
-"image": "Marc - Fabeltiere - Pferd und Hund.jpg",
-"title": "Fabulous animals (blue horse and red dog)",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1913",
-"collection": [
-"Staatsgalerie Stuttgart"
-],
-"location": [
-"Staatsgalerie Stuttgart"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": 47.8,
-"widthCm": 39.2,
-"enwiki": null
-},
-{
-"id": "Q52087001",
-"sitelinks": 1,
-"image": "Franz marc, cavallo verde, 1912 (no frame).jpg",
-"title": "The green horse",
-"description": "1912 painting by Franz Marc, privately owned",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1912",
-"collection": [],
-"location": [
-"Franz Marc Museum"
-],
-"movement": [],
-"genre": [
-"animal art"
-],
-"medium": [
-"tempera"
-],
-"depicts": [
-"horse",
-"plant"
-],
-"heightCm": 22.5,
-"widthCm": 35.4,
-"enwiki": null
-},
-{
-"id": "Q52087017",
-"sitelinks": 1,
-"image": "Franz Marc 008.jpg",
-"title": "Elephant, Horse, Cattle, Winter",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1913",
-"collection": [],
-"location": [],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [
-"horse",
-"elephant",
-"ox"
-],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q52087023",
-"sitelinks": 1,
-"image": "Franz Marc, Reh im Walde I, 1911.jpg",
-"title": "Deer in the woods I",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1911",
-"collection": [],
-"location": [],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q52087026",
-"sitelinks": 1,
-"image": "Franz Marc 024.jpg",
-"title": "Sheep",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1912",
-"collection": [
-"Saarland Museum"
-],
-"location": [
-"Saarland Museum"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"color",
-"canvas"
-],
-"depicts": [],
-"heightCm": 49.0,
-"widthCm": 76.0,
-"enwiki": null
-},
-{
-"id": "Q52087032",
-"sitelinks": 1,
-"image": "Pigs by Franz Marc (1913).jpg",
-"title": "Piggies",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1913",
-"collection": [],
-"location": [],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q52087037",
-"sitelinks": 1,
-"image": "Franz Marc - The Little Mountain Goats - 912-1983 - Saint Louis Art Museum.jpg",
-"title": "The Little Mountain Goats",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1913",
-"collection": [
-"Saint Louis Art Museum"
-],
-"location": [
-"Saint Louis Art Museum"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 60.6,
-"widthCm": 40.6,
-"enwiki": null
-},
-{
-"id": "Q52087038",
-"sitelinks": 1,
-"image": "Franz Marc - Schwarzes und weißes Pferd in Gebirgslandschaft mit Regenbogen.jpeg",
-"title": "Black and white horse in mountain landscape with rainbow",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1911",
-"collection": [
-"Albertina"
-],
-"location": [
-"Albertina"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"charcoal",
-"watercolor paint",
-"gouache paint"
-],
-"depicts": [],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q52087039",
-"sitelinks": 1,
-"image": "Marc - Wald mit Eichhörnchen.jpg",
-"title": "Forest with squirrels",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1913",
-"collection": [],
-"location": [],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q52087041",
-"sitelinks": 1,
-"image": "Marc - Landschaft mit Haus, Hund und Rind.jpeg",
-"title": "Landscape with house, dog and cattle",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1914",
-"collection": [],
-"location": [],
-"movement": [],
-"genre": [
-"landscape painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"landscape",
-"dog",
-"house",
-"cattle"
-],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q52087044",
-"sitelinks": 1,
-"image": "Die Bäume zeigten ihre Ringe, die Tiere ihre Adern, 1913.jpg",
-"title": "The trees showed their rings, the animals their veins",
-"description": "watercolor by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1913",
-"collection": [],
-"location": [],
-"movement": [],
-"genre": [],
-"medium": [
-"watercolor paint",
-"paper"
-],
-"depicts": [],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q52087047",
-"sitelinks": 1,
-"image": "Franz Marc Drei Tiere.jpg",
-"title": "Three Animals",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1912",
-"collection": [
-"Kunsthalle Mannheim"
-],
-"location": [
-"Kunsthalle Mannheim"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"dog",
-"fox",
-"cat"
-],
-"heightCm": 80.0,
-"widthCm": 105.0,
-"enwiki": null
-},
-{
-"id": "Q52087050",
-"sitelinks": 1,
-"image": "Franz Marc - Zwei blaue Pferde vor rotem Felsen.jpg",
-"title": "Two blue horses in front of a red rock",
-"description": "postcard by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1913",
-"collection": [
-"Lenbachhaus"
-],
-"location": [
-"Lenbachhaus"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q52087052",
-"sitelinks": 1,
-"image": "Marc - Kühe unter Bäumen.jpg",
-"title": "Cows under trees",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1910",
-"collection": [
-"Kunstmuseum Mülheim an der Ruhr"
-],
-"location": [
-"Kunstmuseum Mülheim an der Ruhr"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [
-"cow"
-],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q52087059",
-"sitelinks": 1,
-"image": "Marc - Drei Pferde an der Tränke.jpg",
-"title": "Three horses at the watering place",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1913",
-"collection": [
-"Staatliche Kunsthalle Karlsruhe"
-],
-"location": [
-"Staatliche Kunsthalle Karlsruhe"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [
-"horse"
-],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q86508079",
-"sitelinks": 1,
-"image": "Franz Marc - Weidende Pferde II 1910.jpg",
-"title": "Grazing Horses II",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1910",
-"collection": [
-"Staatsgalerie Stuttgart"
-],
-"location": [
-"Staatsgalerie Stuttgart"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": 34.0,
-"widthCm": 92.5,
-"enwiki": null
-},
-{
-"id": "Q87348534",
-"sitelinks": 1,
-"image": "1913 Franz Marc Drei Pferde II.jpg",
-"title": "Three Horses II",
-"description": "painting by Franz Marc in the Städel Museum",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1913",
-"collection": [
-"possession"
-],
-"location": [
-"Albertinum"
-],
-"movement": [],
-"genre": [
-"genre art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q87401583",
-"sitelinks": 1,
-"image": "Franz Marc - Springender Hund.jpg",
-"title": "Leaping dog",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1908",
-"collection": [
-"Lenbachhaus"
-],
-"location": [
-"Lenbachhaus"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 54.5,
-"widthCm": 67.5,
-"enwiki": null
-},
-{
-"id": "Q87434490",
-"sitelinks": 1,
-"image": "Franz Marc - Schweine.jpg",
-"title": "Pigs",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1912",
-"collection": [],
-"location": [],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 58.5,
-"widthCm": 84.0,
-"enwiki": null
-},
-{
-"id": "Q87482962",
-"sitelinks": 1,
-"image": "Franz Marc - Spielende Formen 1914.jpg",
-"title": "Playing Forms",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1914",
-"collection": [
-"Museum Folkwang"
-],
-"location": [
-"Museum Folkwang"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 65.5,
-"widthCm": 170.0,
-"enwiki": null
-},
-{
-"id": "Q87656622",
-"sitelinks": 1,
-"image": "ZWEI BLAUE ESEL.png",
-"title": "Two Blue Donkeys",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1912",
-"collection": [],
-"location": [],
-"movement": [],
-"genre": [
-"animal art"
-],
-"medium": [
-"gouache paint",
-"paper"
-],
-"depicts": [],
-"heightCm": 35.0,
-"widthCm": 28.0,
-"enwiki": null
-},
-{
-"id": "Q87737794",
-"sitelinks": 1,
-"image": "ZWEI STEHENDE MÄDCHENAKTE MIT GRÜNEM STEIN .PNG",
-"title": "Two standing girl nudes with green stone",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1910",
-"collection": [],
-"location": [],
-"movement": [],
-"genre": [
+"mythological painting",
 "nude"
 ],
 "medium": [
 "oil paint",
-"tempera",
-"paper"
+"canvas"
 ],
 "depicts": [],
-"heightCm": 63.5,
-"widthCm": 48.5,
-"enwiki": null
+"heightCm": 203.0,
+"widthCm": 91.0,
+"enwiki": "Venus Disrobing for the Bath"
 },
 {
-"id": "Q87749975",
+"id": "Q119080448",
 "sitelinks": 1,
-"image": "Franz Marc - Kleine Komposition I.jpg",
-"title": "Small Composition I",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1913",
-"collection": [],
+"image": "Frederic Leighton (1830-1896) - The Death of Brunelleschi - LH0373 - Leighton House.jpg",
+"title": "The Death of Brunelleschi",
+"description": "painting by Frederic Leighton",
+"artist": "Frederic Leighton",
+"artistId": "Q160252",
+"artistBorn": "1830",
+"artistDied": "1896",
+"date": "1852",
+"collection": [
+"Leighton House"
+],
 "location": [
-"Switzerland"
+"Leighton House"
 ],
 "movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 287.0,
+"widthCm": 227.0,
+"enwiki": "The Death of Brunelleschi"
+},
+{
+"id": "Q4012247",
+"sitelinks": 1,
+"image": "Villa Malta a Roma.jpg",
+"title": "The Villa Malta, Rome",
+"description": "painting by Frederic, Lord Leighton",
+"artist": "Frederic Leighton",
+"artistId": "Q160252",
+"artistBorn": "1830",
+"artistDied": "1896",
+"date": "1865",
+"collection": [
+"National Gallery"
+],
+"location": [
+"National Gallery"
+],
+"movement": [
+"Pre-Raphaelite Brotherhood"
+],
 "genre": [
-"abstract art"
+"landscape painting"
 ],
 "medium": [
 "oil paint",
 "canvas"
 ],
-"depicts": [
-"abstraction"
-],
-"heightCm": 46.5,
+"depicts": [],
+"heightCm": 27.2,
 "widthCm": 41.5,
 "enwiki": null
 },
 {
-"id": "Q87775439",
+"id": "Q19912147",
 "sitelinks": 1,
-"image": "Franz-marc-abstrakte-komposition.jpg",
-"title": "Abstract composition",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1913",
-"collection": [],
-"location": [],
-"movement": [],
-"genre": [
-"abstract art"
-],
-"medium": [
-"tempera",
-"paper"
-],
-"depicts": [],
-"heightCm": 12.0,
-"widthCm": 15.3,
-"enwiki": null
-},
-{
-"id": "Q87795909",
-"sitelinks": 1,
-"image": "Franz Marc - Zwei Pferde rot und blau.jpg",
-"title": "Two horses, red and blue",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1912",
-"collection": [],
-"location": [],
-"movement": [],
-"genre": [],
-"medium": [
-"tempera"
-],
-"depicts": [],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q87835572",
-"sitelinks": 1,
-"image": "KLEINES FABELTIER II (SMALL FABULOUS BEAST II).PNG",
-"title": "small fabulous beast II",
-"description": "postcard by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1912",
-"collection": [],
-"location": [],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": 9.1,
-"widthCm": 14.1,
-"enwiki": null
-},
-{
-"id": "Q87919473",
-"sitelinks": 1,
-"image": "Franz-marc kleine-komposition-iv.jpg",
-"title": "Small Composition IV",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1914",
-"collection": [],
-"location": [],
-"movement": [],
-"genre": [
-"abstract art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"abstraction"
-],
-"heightCm": 39.0,
-"widthCm": 49.0,
-"enwiki": null
-},
-{
-"id": "Q101938232",
-"sitelinks": 1,
-"image": "Franz Marc Großes Pferdebild Lenggries I 1908.jpg",
-"title": "Large Horse Picture Lenggries I",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1908",
-"collection": [],
-"location": [],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"cardboard"
-],
-"depicts": [],
-"heightCm": 104.8,
-"widthCm": 206.0,
-"enwiki": null
-},
-{
-"id": "Q102078509",
-"sitelinks": 1,
-"image": "Franz-marc-weidende-pferde-iii-1910.jpg",
-"title": "Grazing Horses III",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1910",
-"collection": [],
-"location": [],
-"movement": [],
-"genre": [
-"animal art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"horse"
-],
-"heightCm": 90.0,
-"widthCm": 60.0,
-"enwiki": null
-},
-{
-"id": "Q104156160",
-"sitelinks": 1,
-"image": "Franz-Marc-Porträt-Maria-Marc-1906.jpg",
-"title": "Portrait Maria Marc",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1906",
+"image": "Lucia Leighton.jpg",
+"title": "Lucia",
+"description": "painting by Frederic, Lord Leighton",
+"artist": "Frederic Leighton",
+"artistId": "Q160252",
+"artistBorn": "1830",
+"artistDied": "1896",
+"date": "c.1877",
 "collection": [
-"Schlossmuseum Murnau"
+"Metropolitan Museum of Art"
 ],
 "location": [
-"Schlossmuseum Murnau"
+"Metropolitan Museum of Art"
 ],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
+"movement": [
+"Pre-Raphaelite Brotherhood"
 ],
-"depicts": [
-"Maria Marc"
-],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q104525700",
-"sitelinks": 1,
-"image": "Franz Marc - Nebel zwischen Tannen - 2497 - Staatliche Kunsthalle Karlsruhe.jpg",
-"title": "Fog between firs",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1905",
-"collection": [
-"Staatliche Kunsthalle Karlsruhe"
-],
-"location": [
-"Staatliche Kunsthalle Karlsruhe"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": 14.8,
-"widthCm": 24.3,
-"enwiki": null
-},
-{
-"id": "Q125746991",
-"sitelinks": 1,
-"image": "Max Beckmann-Auferstehung DSC4478.jpg",
-"title": "Resurrection",
-"description": "painting by Max Beckmann (1916)",
-"artist": "Max Beckmann",
-"artistId": "Q164683",
-"artistBorn": "1884",
-"artistDied": "1950",
-"date": "1916",
-"collection": [
-"Staatsgalerie Stuttgart"
-],
-"location": [
-"Staatsgalerie Stuttgart"
-],
-"movement": [],
 "genre": [
-"religious art",
-"allegory",
 "portrait"
 ],
 "medium": [
 "oil paint",
-"charcoal",
 "canvas"
 ],
 "depicts": [
-"Max Beckmann"
-],
-"heightCm": 345.0,
-"widthCm": 497.0,
-"enwiki": null
-},
-{
-"id": "Q105560370",
-"sitelinks": 1,
-"image": "BLICK AUF LANKWITZ UND MARIENFELDE (VIEW OF LANKWITZ AND MARIENFELDE) OR FRÜHLING BEI SÜDENDE (SPRING NEAR SÜDENDE) .jpg",
-"title": "View of Lankwitz and Marienfelde, or Spring Near Südende",
-"description": "painting by Max Beckmann",
-"artist": "Max Beckmann",
-"artistId": "Q164683",
-"artistBorn": "1884",
-"artistDied": "1950",
-"date": "1907",
-"collection": [
-"Wallraf–Richartz Museum"
-],
-"location": [
-"Wallraf–Richartz Museum"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q107437478",
-"sitelinks": 1,
-"image": "Max beckmann, conversazione, 1908.jpg",
-"title": "Conversation (Society I)",
-"description": "painting by Max Beckmann",
-"artist": "Max Beckmann",
-"artistId": "Q164683",
-"artistBorn": "1884",
-"artistDied": "1950",
-"date": "1908",
-"collection": [
-"Alte Nationalgalerie"
-],
-"location": [
-"Alte Nationalgalerie"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q62475894",
-"sitelinks": 1,
-"image": "Les Accusés .jpg",
-"title": "The Defendants",
-"description": "painting by Max Beckmann",
-"artist": "Max Beckmann",
-"artistId": "Q164683",
-"artistBorn": "1884",
-"artistDied": "1950",
-"date": "1916",
-"collection": [
-"Kunsthalle Bremen"
-],
-"location": [
-"Kunsthalle Bremen"
-],
-"movement": [],
-"genre": [
-"genre art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 47.5,
-"widthCm": 65.0,
-"enwiki": null
-},
-{
-"id": "Q19882757",
-"sitelinks": 1,
-"image": "Marc-bull.jpg",
-"title": "White Bull",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1911",
-"collection": [
-"Solomon R. Guggenheim Museum"
-],
-"location": [
-"Solomon R. Guggenheim Museum"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q19882760",
-"sitelinks": 1,
-"image": "GUGG Young Boy with a Lamb; The Good Shepherd.jpg",
-"title": "Young Boy with a Lamb; The Good Shepherd",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1911",
-"collection": [
-"Solomon R. Guggenheim Museum",
-"Solomon R. Guggenheim Museum"
-],
-"location": [
-"Solomon R. Guggenheim Museum"
-],
-"movement": [],
-"genre": [
-"genre art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q19882762",
-"sitelinks": 1,
-"image": "Écuries Stables de Franz Marc (Musée de l'Orangerie, Paris) (47002502954).jpg",
-"title": "Stables",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1913",
-"collection": [
-"Solomon R. Guggenheim Museum"
-],
-"location": [
-"Solomon R. Guggenheim Museum"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 73.6,
-"widthCm": 57.5,
-"enwiki": null
-},
-{
-"id": "Q19882764",
-"sitelinks": 1,
-"image": "Franz Marc Zerbrochene Formen 1914.jpg",
-"title": "Broken Forms",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1914",
-"collection": [
-"Solomon R. Guggenheim Museum"
-],
-"location": [
-"Solomon R. Guggenheim Museum"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q19883665",
-"sitelinks": 1,
-"image": "The World Cow by Franz Marc.jpg",
-"title": "World Cow",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1913",
-"collection": [
-"Museum of Modern Art"
-],
-"location": [
-"Museum of Modern Art"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"cow",
-"calf"
-],
-"heightCm": 70.0,
-"widthCm": 140.0,
-"enwiki": null
-},
-{
-"id": "Q19912469",
-"sitelinks": 1,
-"image": "GUGG Dreaming Horse.jpg",
-"title": "Dreaming Horse",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1913",
-"collection": [
-"Solomon R. Guggenheim Museum"
-],
-"location": [
-"Solomon R. Guggenheim Museum"
-],
-"movement": [],
-"genre": [
-"animal art"
-],
-"medium": [
-"graphite",
-"ink",
-"gouache paint",
-"watercolor paint"
-],
-"depicts": [],
-"heightCm": 39.6,
-"widthCm": 46.8,
-"enwiki": null
-},
-{
-"id": "Q19912474",
-"sitelinks": 1,
-"image": "GUGG Tiger in the Jungle.jpg",
-"title": "Tiger in the Jungle",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1912",
-"collection": [
-"Solomon R. Guggenheim Museum"
-],
-"location": [
-"Solomon R. Guggenheim Museum"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"gouache paint",
-"paper",
-"graphite"
-],
-"depicts": [],
-"heightCm": 10.0,
-"widthCm": 16.9,
-"enwiki": null
-},
-{
-"id": "Q19912480",
-"sitelinks": 1,
-"image": "GUGG Two Deer Lying Down.jpg",
-"title": "Two Deer Lying Down",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1912",
-"collection": [
-"Solomon R. Guggenheim Museum"
-],
-"location": [
-"Solomon R. Guggenheim Museum"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 10.0,
-"widthCm": 17.0,
-"enwiki": null
-},
-{
-"id": "Q19924989",
-"sitelinks": 1,
-"image": "Franz Marc - The Sheep - Google Art Project.jpg",
-"title": "The Sheep",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1913",
-"collection": [
-"Museum Boijmans Van Beuningen"
-],
-"location": [
-"Museum Boijmans Van Beuningen"
-],
-"movement": [
-"The Blue Rider"
-],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"sheep"
-],
-"heightCm": 54.5,
-"widthCm": 77.0,
-"enwiki": null
-},
-{
-"id": "Q20191319",
-"sitelinks": 1,
-"image": "Franz Marc - Sibirische Schaeferhunde (Sibirische Hunde im Schnee) - (MeisterDrucke-686122).jpg",
-"title": "Siberian Shepherd Dogs",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "c.1909",
-"collection": [],
-"location": [],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 80.5,
-"widthCm": 114.0,
-"enwiki": null
-},
-{
-"id": "Q20268112",
-"sitelinks": 1,
-"image": "Franz Marc - The Bewitched Mill - Google Art Project.jpg",
-"title": "The Bewitched Mill",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1913",
-"collection": [
-"Art Institute of Chicago"
-],
-"location": [
-"Art Institute of Chicago"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"waterfall"
-],
-"heightCm": 130.2,
-"widthCm": 90.8,
-"enwiki": null
-},
-{
-"id": "Q24057840",
-"sitelinks": 1,
-"image": "Franz Marc - Blaue Fohlen 1912.jpg",
-"title": "Blue Foals",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1912",
-"collection": [
-"Stedelijk Museum Amsterdam"
-],
-"location": [
-"Stedelijk Museum Amsterdam"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"panel"
-],
-"depicts": [],
-"heightCm": 33.0,
-"widthCm": 37.0,
-"enwiki": null
-},
-{
-"id": "Q29903337",
-"sitelinks": 1,
-"image": "Franz Marc - Aufsteigende Nebel - 8924 - Bavarian State Painting Collections.jpg",
-"title": "Rising Fog",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1903",
-"collection": [
-"Bavarian State Painting Collections"
-],
-"location": [
-"Bavarian State Painting Collections"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [
-"hill",
-"cloud",
-"sky"
-],
-"heightCm": 32.7,
-"widthCm": 52.3,
-"enwiki": null
-},
-{
-"id": "Q29906504",
-"sitelinks": 1,
-"image": "Franz Marc - Springendes Pferd - FM 171 - Bavarian State Painting Collections.jpg",
-"title": "Leaping horse",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1912",
-"collection": [
-"Bavarian State Painting Collections"
-],
-"location": [
-"Bavarian State Painting Collections"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 85.5,
-"widthCm": 112.0,
-"enwiki": null
-},
-{
-"id": "Q29919632",
-"sitelinks": 1,
-"image": "Franz Marc - Kleine Pferdestudie I - 14963 - Bavarian State Painting Collections.jpg",
-"title": "Small Horse Study I",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1905",
-"collection": [
-"Bavarian State Painting Collections"
-],
-"location": [
-"Bavarian State Painting Collections"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": 32.7,
-"widthCm": 31.6,
-"enwiki": null
-},
-{
-"id": "Q29932720",
-"sitelinks": 1,
-"image": "Franz Marc - Pferde am Meer - 12287 - Bavarian State Painting Collections.jpg",
-"title": "Horses by the sea",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1907",
-"collection": [
-"Bavarian State Painting Collections"
-],
-"location": [
-"Bavarian State Painting Collections"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [
-"horse"
-],
-"heightCm": 20.1,
-"widthCm": 25.3,
-"enwiki": null
-},
-{
-"id": "Q29932753",
-"sitelinks": 1,
-"image": "Franz Marc - Pferdeskizze II - 14968 - Bavarian State Painting Collections.jpg",
-"title": "Horse sketch II",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1906",
-"collection": [
-"Bavarian State Painting Collections"
-],
-"location": [
-"Bavarian State Painting Collections"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": 24.2,
-"widthCm": 38.0,
-"enwiki": null
-},
-{
-"id": "Q30071366",
-"sitelinks": 1,
-"image": "Marc - Hocken im Schnee.jpg",
-"title": "Hay stacks in the snow",
-"description": "painting by Franz Marc, Franz Marc Museum",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1911",
-"collection": [
-"Franz Marc Museum",
-"Neue Pinakothek"
-],
-"location": [
-"Franz Marc Museum"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"haystack",
-"winter"
-],
-"heightCm": 79.5,
-"widthCm": 100.0,
-"enwiki": null
-},
-{
-"id": "Q30071492",
-"sitelinks": 1,
-"image": "Franz Marc - Lesende Frau im Grünen - 14969 - Bavarian State Painting Collections.jpg",
-"title": "Reading woman in the green",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1906",
-"collection": [
-"Bavarian State Painting Collections"
-],
-"location": [
-"Bavarian State Painting Collections"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": 27.4,
-"widthCm": 29.7,
-"enwiki": null
-},
-{
-"id": "Q30071497",
-"sitelinks": 1,
-"image": "Franz Marc - Kleine Pferdestudie II - 14964 - Bavarian State Painting Collections.jpg",
-"title": "Small Horse Study II",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1905",
-"collection": [
-"Bavarian State Painting Collections"
-],
-"location": [
-"Bavarian State Painting Collections"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [
-"horse",
-"horse-drawn wagon"
-],
-"heightCm": 15.5,
-"widthCm": 24.0,
-"enwiki": null
-},
-{
-"id": "Q30071845",
-"sitelinks": 1,
-"image": "Franz Marc 022.jpg",
-"title": "Red Deer II",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1912",
-"collection": [
-"Bavarian State Painting Collections",
-"\"degenerate art\" collection"
-],
-"location": [
-"Neue Pinakothek"
-],
-"movement": [],
-"genre": [
-"animal art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 70.0,
-"widthCm": 100.0,
-"enwiki": null
-},
-{
-"id": "Q30073261",
-"sitelinks": 1,
-"image": "Franz Marc - Tierkomposition.jpg",
-"title": "Composition with animals",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1913",
-"collection": [
-"Bavarian State Painting Collections"
-],
-"location": [
-"Franz Marc Museum"
-],
-"movement": [],
-"genre": [
-"abstract art"
-],
-"medium": [],
-"depicts": [
-"abstraction"
-],
-"heightCm": 61.0,
-"widthCm": 47.5,
-"enwiki": null
-},
-{
-"id": "Q30073913",
-"sitelinks": 1,
-"image": "Franz Marc - Wassertümpel - 12289 - Bavarian State Painting Collections.jpg",
-"title": "Water pond",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1906",
-"collection": [
-"Bavarian State Painting Collections"
-],
-"location": [
-"Bavarian State Painting Collections"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": 15.0,
-"widthCm": 23.9,
-"enwiki": null
-},
-{
-"id": "Q30074455",
-"sitelinks": 1,
-"image": "Franz Marc - Haus und Brcke.jpg",
-"title": "Haus und Brücke",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1913",
-"collection": [
-"Bavarian State Painting Collections"
-],
-"location": [
-"Bavarian State Painting Collections"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"watercolor paint",
-"paper"
-],
-"depicts": [],
-"heightCm": 12.0,
-"widthCm": 15.0,
-"enwiki": null
-},
-{
-"id": "Q30074458",
-"sitelinks": 1,
-"image": "Franz Marc - Heidekraut - 14962 - Bavarian State Painting Collections.jpg",
-"title": "Heather",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1902",
-"collection": [
-"Bavarian State Painting Collections"
-],
-"location": [
-"Bavarian State Painting Collections"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": 15.0,
-"widthCm": 24.7,
-"enwiki": null
-},
-{
-"id": "Q30074473",
-"sitelinks": 1,
-"image": "Franz Marc - Heuwagen - 12288 - Bavarian State Painting Collections.jpg",
-"title": "Hay wagon",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1905",
-"collection": [
-"Bavarian State Painting Collections"
-],
-"location": [
-"Bavarian State Painting Collections"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": 20.0,
-"widthCm": 27.4,
-"enwiki": null
-},
-{
-"id": "Q30075682",
-"sitelinks": 1,
-"image": "Franz Marc - Frau in Winterlandschaft - 14965 - Bavarian State Painting Collections.jpg",
-"title": "Woman in Winter Landscape",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1906",
-"collection": [
-"Bavarian State Painting Collections"
-],
-"location": [
-"Bavarian State Painting Collections"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": 15.5,
-"widthCm": 24.0,
-"enwiki": null
-},
-{
-"id": "Q30076072",
-"sitelinks": 1,
-"image": "Franz Marc - Pferdeskizze I - 14967 - Bavarian State Painting Collections.jpg",
-"title": "Horse sketch I",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1906",
-"collection": [
-"Bavarian State Painting Collections"
-],
-"location": [
-"Bavarian State Painting Collections"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": 27.0,
-"widthCm": 30.9,
-"enwiki": null
-},
-{
-"id": "Q30076895",
-"sitelinks": 1,
-"image": "Marc - Rinder I.jpg",
-"title": "Cattle I",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1913",
-"collection": [
-"Bavarian State Painting Collections"
-],
-"location": [
-"Neue Pinakothek"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 92.0,
-"widthCm": 130.8,
-"enwiki": null
-},
-{
-"id": "Q30077222",
-"sitelinks": 1,
-"image": "Franz Marc - Die vier Begleithunde des Prinzen Juss - 13548 - Bavarian State Painting Collections.jpg",
-"title": "The four companion dogs of Prince Jusuff",
-"description": "postcard by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1914",
-"collection": [
-"Bavarian State Painting Collections"
-],
-"location": [
-"Bavarian State Painting Collections"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": 9.0,
-"widthCm": 14.1,
-"enwiki": null
-},
-{
-"id": "Q30077516",
-"sitelinks": 1,
-"image": "Franz Marc - Fabeltier II (Pferd).jpg",
-"title": "Mythical creature II (horse)",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1913",
-"collection": [
-"Bavarian State Painting Collections"
-],
-"location": [
-"Bavarian State Painting Collections"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"tempera"
-],
-"depicts": [],
-"heightCm": 26.0,
-"widthCm": 30.5,
-"enwiki": null
-},
-{
-"id": "Q30078688",
-"sitelinks": 1,
-"image": "Marc - Madrill.jpg",
-"title": "The mandrill",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1913",
-"collection": [
-"Bavarian State Painting Collections",
-"\"degenerate art\" collection"
-],
-"location": [
-"Bavarian State Painting Collections"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"mandrill"
-],
-"heightCm": 91.0,
-"widthCm": 131.0,
-"enwiki": null
-},
-{
-"id": "Q30078712",
-"sitelinks": 1,
-"image": "Franz Marc - Der Vater auf dem Krankenbett I - 14971 - Bavarian State Painting Collections.jpg",
-"title": "The Father on the Sickbed I",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1906",
-"collection": [
-"Bavarian State Painting Collections"
-],
-"location": [
-"Bavarian State Painting Collections"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": 49.6,
-"widthCm": 62.8,
-"enwiki": null
-},
-{
-"id": "Q30078847",
-"sitelinks": 1,
-"image": "Franz Marc - Bildnis Maria Frank - 14966 - Bavarian State Painting Collections.jpg",
-"title": "Portrait Maria Frank",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1906",
-"collection": [
-"Bavarian State Painting Collections"
-],
-"location": [
-"Bavarian State Painting Collections"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": 40.0,
-"widthCm": 30.0,
-"enwiki": null
-},
-{
-"id": "Q30080077",
-"sitelinks": 1,
-"image": "Franz Marc 018.jpg",
-"title": "Deer in the reeds",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1909",
-"collection": [
-"Bavarian State Painting Collections"
-],
-"location": [
-"Bavarian State Painting Collections"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 89.0,
-"widthCm": 79.0,
-"enwiki": null
-},
-{
-"id": "Q46137347",
-"sitelinks": 1,
-"image": "Franz Marc - Rehe im Schnee - G 14641 - Lenbachhaus.jpg",
-"title": "Deer in the snow",
-"description": "painting by Franz Marc in the Lenbachhaus, Munich",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1911",
-"collection": [
-"Lenbachhaus"
-],
-"location": [
-"Lenbachhaus"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"roe deer",
-"winter",
-"snow"
-],
-"heightCm": 84.7,
-"widthCm": 84.5,
-"enwiki": null
-},
-{
-"id": "Q46152272",
-"sitelinks": 1,
-"image": "Franz Marc - Akt mit Katze - G 12762 - Lenbachhaus.jpg",
-"title": "nude with Cat",
-"description": "Franz Marc painting",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1910",
-"collection": [
-"Lenbachhaus"
-],
-"location": [
-"Lenbachhaus"
-],
-"movement": [
-"Expressionism"
-],
-"genre": [
-"nude"
-],
-"medium": [
-"color",
-"canvas"
-],
-"depicts": [
-"cat",
 "woman",
-"nudity"
+"portrait"
 ],
-"heightCm": 88.0,
-"widthCm": 82.0,
+"heightCm": 37.8,
+"widthCm": 25.4,
 "enwiki": null
 },
 {
-"id": "Q46156131",
+"id": "Q20891204",
 "sitelinks": 1,
-"image": "Franz Marc - Rotes und blaues Pferd.jpg",
-"title": "Red and Blue Horses",
-"description": "painting by Franz Marc",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1912",
+"image": "Frederic Leighton, 1st Baron Leighton of Stretton - Jonathan’s Token to David - Google Art Project.jpg",
+"title": "Jonathan's Token to David",
+"description": "painting by Frederic Leighton, 1st Baron Leighton of Stretton",
+"artist": "Frederic Leighton",
+"artistId": "Q160252",
+"artistBorn": "1830",
+"artistDied": "1896",
+"date": "c.1868",
 "collection": [
-"Lenbachhaus"
+"Minneapolis Institute of Art"
 ],
 "location": [
-"Lenbachhaus"
-],
-"movement": [
-"Expressionism"
-],
-"genre": [],
-"medium": [
-"tempera",
-"watercolor paint",
-"pencil",
-"paper"
-],
-"depicts": [
-"horse"
-],
-"heightCm": 35.7,
-"widthCm": 45.7,
-"enwiki": null
-},
-{
-"id": "Q46159302",
-"sitelinks": 1,
-"image": "Franz Marc - Im Regen - G 13322 - Lenbachhaus.jpg",
-"title": "In the rain",
-"description": "painting by Franz Marc in the Lenbachhaus, Munich",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1912",
-"collection": [
-"Lenbachhaus"
-],
-"location": [
-"Lenbachhaus"
-],
-"movement": [
-"Expressionism"
-],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"rain"
-],
-"heightCm": 81.5,
-"widthCm": 106.0,
-"enwiki": null
-},
-{
-"id": "Q46223210",
-"sitelinks": 1,
-"image": "Marc-Vögel PA291069.jpg",
-"title": "Birds",
-"description": "painting by Franz Marc in the Lenbachhaus, Munich",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1914",
-"collection": [
-"Lenbachhaus",
-"\"degenerate art\" collection"
-],
-"location": [
-"Lenbachhaus"
-],
-"movement": [
-"Expressionism"
-],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"bird"
-],
-"heightCm": 109.0,
-"widthCm": 100.0,
-"enwiki": null
-},
-{
-"id": "Q46224272",
-"sitelinks": 1,
-"image": "Franz Marc - Weidende Pferde I - G 12576 - Lenbachhaus.jpg",
-"title": "Grazing Horses I",
-"description": "Franz Marc painting",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1910",
-"collection": [
-"Lenbachhaus"
-],
-"location": [
-"Lenbachhaus"
-],
-"movement": [
-"Expressionism"
-],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"horse"
-],
-"heightCm": 64.0,
-"widthCm": 94.0,
-"enwiki": null
-},
-{
-"id": "Q46268886",
-"sitelinks": 1,
-"image": "Marc-little blue horses.jpg",
-"title": "Small Blue Horses",
-"description": "painting by Franz Marc in the Staatsgalerie Stuttgart",
-"artist": "Franz Marc",
-"artistId": "Q44054",
-"artistBorn": "1880",
-"artistDied": "1916",
-"date": "1911",
-"collection": [
-"Staatsgalerie Stuttgart"
-],
-"location": [
-"Staatsgalerie Stuttgart"
-],
-"movement": [
-"Expressionism"
-],
-"genre": [
-"animal art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"horse"
-],
-"heightCm": 61.5,
-"widthCm": 101.0,
-"enwiki": null
-},
-{
-"id": "Q64789679",
-"sitelinks": 1,
-"image": "Max Beckmann, Stillleben mit Saxofonen, 1926.png",
-"title": "Still Life with Saxophones",
-"description": "painting by Max Beckmann",
-"artist": "Max Beckmann",
-"artistId": "Q164683",
-"artistBorn": "1884",
-"artistDied": "1950",
-"date": "1926",
-"collection": [
-"Städel Museum",
-"\"degenerate art\" collection"
-],
-"location": [
-"Städel Museum"
+"Minneapolis Institute of Art"
 ],
 "movement": [],
 "genre": [
-"still life"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"saxophone",
-"table",
-"chair",
-"clarinet"
-],
-"heightCm": 85.5,
-"widthCm": 195.3,
-"enwiki": null
-},
-{
-"id": "Q64790103",
-"sitelinks": 1,
-"image": "The Synagogue in Frankfurt am Main .PNG",
-"title": "The Synagogue in Frankfurt am Main",
-"description": "painting by Max Beckmann in the Städel Museum",
-"artist": "Max Beckmann",
-"artistId": "Q164683",
-"artistBorn": "1884",
-"artistDied": "1950",
-"date": "1919",
-"collection": [
-"Städel Museum"
-],
-"location": [
-"Städel Museum"
-],
-"movement": [],
-"genre": [
-"cityscape"
+"religious art"
 ],
 "medium": [
 "oil paint",
 "canvas"
 ],
 "depicts": [],
-"heightCm": 90.0,
-"widthCm": 140.0,
+"heightCm": 171.45,
+"widthCm": 124.46,
 "enwiki": null
 },
 {
-"id": "Q78697872",
+"id": "Q21707352",
 "sitelinks": 1,
-"image": "Max Beckmann - Portrait of Mink with violet shawl (1910).jpg",
-"title": "Portrait of Mink with Violet Shawl",
-"description": "painting by Max Beckmann",
-"artist": "Max Beckmann",
-"artistId": "Q164683",
-"artistBorn": "1884",
-"artistDied": "1950",
-"date": "1910",
+"image": "Frederic Leighton (1830-96) - Bianca - RCIN 404569 - Royal Collection.jpg",
+"title": "Bianca",
+"description": "painting by Frederic Leighton",
+"artist": "Frederic Leighton",
+"artistId": "Q160252",
+"artistBorn": "1830",
+"artistDied": "1896",
+"date": "1862",
 "collection": [
-"Saint Louis Art Museum"
+"Royal Collection"
 ],
 "location": [
-"Saint Louis Art Museum"
+"Royal Collection"
+],
+"movement": [
+"Pre-Raphaelite Brotherhood"
+],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 59.1,
+"widthCm": 51.1,
+"enwiki": null
+},
+{
+"id": "Q21707844",
+"sitelinks": 1,
+"image": "Frederick leighton-bianca c1881 0876.jpg",
+"title": "Bianca",
+"description": "painting by Frederic Leighton, 1st Baron Leighton",
+"artist": "Frederic Leighton",
+"artistId": "Q160252",
+"artistBorn": "1830",
+"artistDied": "1896",
+"date": "c.1881",
+"collection": [
+"Leighton House"
+],
+"location": [
+"Leighton House"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 46.0,
+"widthCm": 33.3,
+"enwiki": null
+},
+{
+"id": "Q21718911",
+"sitelinks": 1,
+"image": "Frederic Leighton - Portrait of May Sartoris - Google Art Project.jpg",
+"title": "Portrait of May Sartoris",
+"description": "Paintings by Frederic Leighton, Kimbell Art Museum",
+"artist": "Frederic Leighton",
+"artistId": "Q160252",
+"artistBorn": "1830",
+"artistDied": "1896",
+"date": "1860",
+"collection": [
+"Kimbell Art Museum"
+],
+"location": [
+"Kimbell Art Museum"
+],
+"movement": [
+"Pre-Raphaelite Brotherhood"
+],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 15.209999999999999,
+"widthCm": 9.02,
+"enwiki": null
+},
+{
+"id": "Q21733323",
+"sitelinks": 1,
+"image": "Frederic, Lord Leighton - Elijah in the Wilderness - Google Art Project.jpg",
+"title": "Elijah in the Wilderness",
+"description": "painting by Frederic Leighton (1830–1896), Walker Art Gallery",
+"artist": "Frederic Leighton",
+"artistId": "Q160252",
+"artistBorn": "1830",
+"artistDied": "1896",
+"date": "1877",
+"collection": [
+"Walker Art Gallery"
+],
+"location": [
+"Walker Art Gallery"
+],
+"movement": [
+"Pre-Raphaelite Brotherhood"
+],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Elijah"
+],
+"heightCm": 234.3,
+"widthCm": 210.4,
+"enwiki": null
+},
+{
+"id": "Q21733324",
+"sitelinks": 1,
+"image": "Frederic Leighton - Garden of an Inn, Capri - Google Art Project.jpg",
+"title": "Garden of an Inn, Capri",
+"description": "Paintings by Frederic Leighton",
+"artist": "Frederic Leighton",
+"artistId": "Q160252",
+"artistBorn": "1830",
+"artistDied": "1896",
+"date": "1859",
+"collection": [
+"Birmingham Museums Trust"
+],
+"location": [
+"Birmingham Museum and Art Gallery"
+],
+"movement": [
+"Pre-Raphaelite Brotherhood"
+],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 48.9,
+"widthCm": 66.7,
+"enwiki": "Garden of an Inn, Capri"
+},
+{
+"id": "Q21749837",
+"sitelinks": 1,
+"image": "1869 Frederic Leighton - Electra at the Tomb of Agamemnon.jpg",
+"title": "Electra at the Tomb of Agamemnon",
+"description": "painting by Frederic Leighton (1830–1896), Ferens Art Gallery",
+"artist": "Frederic Leighton",
+"artistId": "Q160252",
+"artistBorn": "1830",
+"artistDied": "1896",
+"date": "c.1869",
+"collection": [
+"Ferens Art Gallery"
+],
+"location": [
+"Ferens Art Gallery"
+],
+"movement": [
+"Pre-Raphaelite Brotherhood"
+],
+"genre": [
+"history painting"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Electra",
+"kylix"
+],
+"heightCm": 150.0,
+"widthCm": 75.5,
+"enwiki": null
+},
+{
+"id": "Q21772611",
+"sitelinks": 1,
+"image": "Frederic Leighton - The Garden of the Hesperides, 1892.jpg",
+"title": "The Garden of the Hesperides",
+"description": "Paintings by Frederic Leighton",
+"artist": "Frederic Leighton",
+"artistId": "Q160252",
+"artistBorn": "1830",
+"artistDied": "1896",
+"date": "1892",
+"collection": [
+"Lady Lever Art Gallery"
+],
+"location": [
+"Lady Lever Art Gallery"
+],
+"movement": [
+"Pre-Raphaelite Brotherhood"
+],
+"genre": [
+"mythological painting"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Hesperides"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q106767919",
+"sitelinks": 1,
+"image": "Frederic, Lord Leighton - After Vespers - y1961-17 - Princeton University Art Museum.jpg",
+"title": "After Vespers",
+"description": "painting by Frederic, Lord Leighton",
+"artist": "Frederic Leighton",
+"artistId": "Q160252",
+"artistBorn": "1830",
+"artistDied": "1896",
+"date": "1871",
+"collection": [
+"Princeton Art Museum"
+],
+"location": [
+"Princeton Art Museum"
 ],
 "movement": [],
 "genre": [
@@ -4650,11 +1079,9 @@
 "oil paint",
 "canvas"
 ],
-"depicts": [
-"Minna Beckmann-Tube"
-],
-"heightCm": null,
-"widthCm": null,
-"enwiki": "Portrait of Mink with Violet Shawl"
+"depicts": [],
+"heightCm": 111.5,
+"widthCm": 71.5,
+"enwiki": null
 }
 ]
