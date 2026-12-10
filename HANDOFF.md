@@ -93,3 +93,18 @@ x, y = fractions of the image, r = radius as a fraction of max(w,h). `src` is op
 - Hiram Powers (1): S5
 - Unknown Greek sculptor (1): S6
 - Michelangelo (1): S7
+
+## Adding new paintings (state as of 2026-12-10)
+
+- Library: 755 paintings, all with full notes. Van Gogh (44, batches b13a-d) and Monet (44, batches b14a-d) added after the original 667. GitHub Pages is the only home now; the Claude artifact is a frozen snapshot of 711 and must NOT be updated.
+- Standing user preferences: one short status line per batch via SendUserMessage; no explaining notes in chat; bigger batches (~11); run autonomously; never `git add` `__pycache__`; paraphrase sources (quotes under 15 words).
+- Next artists planned: Renoir, Cezanne, Pissarro, Sisley, Degas, Manet, Gauguin, then others. Period label for these: "Impressionist era and after" (others: Medieval and early Renaissance, Renaissance, Baroque and Golden Age, Rococo and Enlightenment, Romantic era, Modern art to 1930).
+
+### Recipe per artist
+1. Write `data/more.request` = `names:<Artist>`; push. The "Build painting library" workflow writes `data/more_candidates.json` (overwrites it each time).
+2. Pick ~44 by sitelinks that have a collection, are not fragments, and are not already in app/library.json. Write `data/more_selected.json` as [{"id","image"}]; push. The bot downloads `library/img` and `library/thumb` and commits.
+3. Write `data/wiki.request` = {id: enwiki title}; push; the bot writes `data/wiki/<id>.txt`. Ids with no wiki text need WebSearch.
+4. `git stash -q; git pull -q --rebase; git stash pop -q` after each bot commit.
+5. Per batch of ~11: make contact sheets with `src/tools/sheet.py` (`sheet(ids,out)` gives a tenths grid; `sheet(ids,out,{id:spots})` gives numbered overlays). Write notes with `src/tools/note_hdr.py` (copy it to /tmp, it defines `add(id, about, spots, src)` and `build(name)`; the file for a batch is `add(...)` calls, then `build('b15a')`, which writes src/notes/b15a.py). Each spot is (x, y, r, title, desc) with x,y,r as fractions of the image.
+6. `python3 scripts/add_more.py "<period label>" <ids of the batch>` BEFORE merging, then `python3 src/tools/merge.py <batch>`. Only the total count printed = clean. Rules: intro 85-128 words, exactly 2 paragraphs, 4-12 spots, each spot description 24-48 words (aim 28-38 from the start).
+7. View overlays, adjust positions, then `git add` the specific files (src/notes/<batch>.py, app/notes.json, app/library.json, app/tp/more.json) and `git -c push.negotiate=true push -q origin HEAD:main`. CI "Publish site to GitHub Pages" takes ~2-7 min.
