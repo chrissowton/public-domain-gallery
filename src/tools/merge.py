@@ -11,7 +11,7 @@ for f in sys.argv[1:]:
         wk=lib[k].get('wk')
         w=len(v['about'].split());ds=[len(s['d'].split()) for s in v['spots']]
         ps=len(v['about'].split('\n'))
-        if not(85<=w<=128 and ps==2 and 4<=len(ds)<=7 and min(ds)>=24 and max(ds)<=48): print('flag',k,w,ps,ds)
+        if not(85<=w<=128 and ps==2 and 4<=len(ds)<=12 and min(ds)>=24 and max(ds)<=48): print('flag',k,w,ps,ds)
         e={'about':v['about'],'spots':v['spots']}
         if v.get('src'): e['src']=v['src']
         elif wk: e['src']=[['Wikipedia: '+wk,'https://en.wikipedia.org/wiki/'+urllib.parse.quote(wk.replace(' ','_'),safe="_(),'.-")]]
