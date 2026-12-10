@@ -351,6 +351,24 @@ main{display:grid;grid-template-columns:minmax(0,2fr) minmax(360px,1fr);min-heig
 @media(max-width:900px){#grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 12px}.tile .im{height:170px}.tile .lcb{top:138px}}
 @media(max-width:560px){#grid{grid-template-columns:repeat(2,minmax(0,1fr))}.tile .im{height:160px}.tile .lcb{top:128px}#fMv,#fAr,#fKw{width:46%}}
 </style>
+<style id="ui3">
+#lc{grid-template-columns:minmax(0,1fr) 360px}
+#lcLines{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible;transition:opacity .2s}
+#lcLines path{fill:none;stroke:rgba(212,171,85,.8);stroke-width:1.5}
+#lcLines path.on,#lcLines path.hl{stroke:#fff;stroke-width:2.2}
+#lcLines circle{fill:var(--gilt)}
+#lcLab{position:absolute;inset:0;pointer-events:none}
+.lclab{position:absolute;width:var(--lw,190px);display:grid;grid-template-columns:24px 1fr;gap:4px 8px;align-items:start;text-align:left;border:1px solid rgba(212,171,85,.45);background:rgba(24,20,14,.93);border-radius:10px;padding:8px 10px;pointer-events:auto;transition:top .45s cubic-bezier(.2,.8,.2,1),border-color .15s,background .15s;color:inherit;z-index:2}
+.lclab i{font-style:normal;width:22px;height:22px;border-radius:50%;background:var(--gilt);color:#1a140a;font-weight:700;font-size:12px;display:grid;place-items:center}
+.lclab b{font-size:14px;font-weight:600;line-height:1.3;padding-top:1px}
+.lclab span{display:none;grid-column:1/-1;font-size:13.5px;line-height:1.45;color:#e6ddcc}
+.lclab:hover{border-color:#fff}
+.lclab.on{background:#2a2418;border-color:var(--gilt)}.lclab.on span{display:block}
+.mk.hl{background:#fff;box-shadow:0 0 0 5px var(--gilt)}
+#lc.nomk #lcLab,#lc.nomk #lcLines{display:none}
+@media(min-width:801px){#lcInfo h3,#lcInfo .dl{display:none}}
+@media(max-width:800px){#lcLab,#lcLines{display:none}}
+</style>
 <div id="app">
  <header>
   <h1>Gallery <span>Maker</span></h1>
@@ -441,7 +459,7 @@ main{display:grid;grid-template-columns:minmax(0,2fr) minmax(360px,1fr);min-heig
 
 <div id="lc" role="dialog" aria-modal="true" aria-label="Look closer">
  <div id="lcStage"><div id="lcWrap"><img id="lcImg" alt=""><div id="lcRing" class="ring"></div><div id="lcMk"></div></div>
-  <div id="lcTools"><button id="lcIn" aria-label="Zoom in">+</button><button id="lcOut" aria-label="Zoom out">−</button><button id="lcFit" aria-label="Show whole painting" style="font-size:14px;padding:0 12px">Whole painting</button><button id="lcSpots" aria-pressed="true" style="font-size:14px;padding:0 12px">✦ Markers on</button><button id="lcAdd" hidden></button><a id="lcFull" target="_blank" rel="noopener" title="Opens the original, full-resolution file on Wikimedia Commons">Full size ↗</a></div></div>
+  <svg id="lcLines" aria-hidden="true"></svg><div id="lcLab"></div><div id="lcTools"><button id="lcIn" aria-label="Zoom in">+</button><button id="lcOut" aria-label="Zoom out">−</button><button id="lcFit" aria-label="Show whole painting" style="font-size:14px;padding:0 12px">Whole painting</button><button id="lcSpots" aria-pressed="true" style="font-size:14px;padding:0 12px">✦ Markers on</button><button id="lcAdd" hidden></button><a id="lcFull" target="_blank" rel="noopener" title="Opens the original, full-resolution file on Wikimedia Commons">Full size ↗</a></div></div>
  <aside id="lcSide"><button id="lcX" aria-label="Close">×</button><div id="lcInfo"></div></aside>
 </div>
 <style>
@@ -590,11 +608,32 @@ document.addEventListener("click",e=>{const b=e.target.closest("[data-lcgo]");if
 
 // ---------- look closer viewer ----------
 const LC={id:null,k:1,X:0,Y:0,bw:0,bh:0,sel:-1};
-function lcLayout(){const st=$("lcStage"),SW=st.clientWidth,SH=st.clientHeight,r=BY[LC.id],ar=r.ar||1;let bw=SW*.92,bh=bw/ar;if(bh>SH*.9){bh=SH*.9;bw=bh*ar}LC.bw=bw;LC.bh=bh;LC.SW=SW;LC.SH=SH;const w=$("lcWrap");w.style.width=bw+"px";w.style.height=bh+"px"}
+const lcLW=()=>Math.round(Math.min(210,Math.max(160,$("lcStage").clientWidth*.19)));
+function lcLayout(){const st=$("lcStage"),SW=st.clientWidth,SH=st.clientHeight,r=BY[LC.id],ar=r.ar||1;const res=(NOTES[LC.id]&&innerWidth>800)?2*(lcLW()+26):0;let bw=Math.min(SW*.92,SW-res),bh=bw/ar;if(bh>SH*.9){bh=SH*.9;bw=bh*ar}LC.bw=bw;LC.bh=bh;LC.SW=SW;LC.SH=SH;const w=$("lcWrap");w.style.width=bw+"px";w.style.height=bh+"px"}
 function lcHi(){const r=BY[LC.id];if(LC.hi||!r||!r.f||LC.k<2.2)return;LC.hi=true;const id=LC.id,im=new Image();im.referrerPolicy="no-referrer";im.onload=()=>{if(LC.id===id&&im.naturalWidth>1900)$("lcImg").src=im.src};im.onerror=()=>{};try{im.src=hiURL(r)}catch(e){}}
-function lcApply(anim){lcHi();const w=$("lcWrap");w.classList.toggle("anim",!!anim);w.style.transform=`translate(${LC.X}px,${LC.Y}px) scale(${LC.k})`;for(const m of $("lcMk").children)m.style.transform=`scale(${1/LC.k})`;$("lcRing").style.borderWidth=(2/LC.k)+"px"}
+let lcT;
+function lcLabels(){
+ const L=$("lcLab"),S=$("lcLines"),n=NOTES[LC.id];
+ if(!n||!L.children.length){S.innerHTML="";return}
+ const SW=LC.SW,SH=LC.SH,LW=lcLW(),els=[...L.children];L.style.setProperty("--lw",LW+"px");
+ const pts=n.spots.map(sp=>({x:LC.X+LC.k*sp.x*LC.bw,y:LC.Y+LC.k*sp.y*LC.bh})),pos=[];
+ const vis=pts.map(m=>m.x>=-20&&m.y>=-20&&m.x<=SW+20&&m.y<=SH+20);els.forEach((e,i)=>{e.style.display=vis[i]?"":"none"});
+ for(const side of [0,1]){
+  const idx=els.map((e,i)=>i).filter(i=>vis[i]&&(pts[i].x<SW/2?0:1)===side).sort((a,b)=>pts[a].y-pts[b].y);
+  const hs=idx.map(i=>els[i].offsetHeight),ys=idx.map((i,k)=>Math.max(12,Math.min(SH-78-hs[k],pts[i].y-Math.min(hs[k],44)/2)));
+  for(let k=1;k<idx.length;k++)ys[k]=Math.max(ys[k],ys[k-1]+hs[k-1]+8);
+  for(let k=idx.length-2;k>=0;k--)ys[k]=Math.min(ys[k],ys[k+1]-hs[k]-8);
+  idx.forEach((i,k)=>{const e=els[i];e.style.top=ys[k]+"px";e.style.left=side?"auto":"14px";e.style.right=side?"14px":"auto";pos[i]={side,y:ys[k]}})}
+ let h="";
+ els.forEach((e,i)=>{const p=pos[i],m=pts[i];if(!p||m.x<-20||m.y<-20||m.x>SW+20||m.y>SH+20)return;
+  const ax=p.side?SW-14-LW:14+LW,ay=p.y+Math.min(e.offsetHeight,44)/2,dir=p.side?1:-1,bx=ax+(-dir)*0;
+  const stub=ax-dir*-1*0+(p.side?-22:22),dx=m.x-stub,dy=m.y-ay,dl=Math.hypot(dx,dy)||1,ex=m.x-dx/dl*17,ey=m.y-dy/dl*17;
+  h+=`<path data-i="${i}" class="${LC.sel===i?"on":""}" d="M${ax},${ay} H${stub} L${ex},${ey}"/><circle cx="${ax}" cy="${ay}" r="3"/>`});
+ S.innerHTML=h}
+function lcApply(anim){lcHi();const w=$("lcWrap");w.classList.toggle("anim",!!anim);w.style.transform=`translate(${LC.X}px,${LC.Y}px) scale(${LC.k})`;for(const m of $("lcMk").children)m.style.transform=`scale(${1/LC.k})`;$("lcRing").style.borderWidth=(2/LC.k)+"px";
+ lcLabels();const S=$("lcLines");clearTimeout(lcT);if(anim){S.style.opacity=0;lcT=setTimeout(()=>{S.style.opacity=1},700)}else S.style.opacity=1}
 function lcFit(anim){LC.k=1;LC.X=(LC.SW-LC.bw)/2;LC.Y=(LC.SH-LC.bh)/2;lcApply(anim)}
-function lcSel(i,anim=true){const n=NOTES[LC.id];LC.sel=i;for(const b of $("lcInfo").querySelectorAll(".dl button"))b.classList.toggle("on",+b.dataset.i===i);for(const m of $("lcMk").children)m.classList.toggle("on",+m.dataset.i===i);
+function lcSel(i,anim=true){const n=NOTES[LC.id];LC.sel=i;for(const b of $("lcInfo").querySelectorAll(".dl button"))b.classList.toggle("on",+b.dataset.i===i);for(const m of $("lcMk").children)m.classList.toggle("on",+m.dataset.i===i);for(const b of $("lcLab").children)b.classList.toggle("on",+b.dataset.i===i);
  const ring=$("lcRing");if(i<0||!n){ring.classList.remove("show");lcFit(anim);return}
  const sp=n.spots[i],m=Math.min(LC.bw,LC.bh),rad=sp.r*m;ring.style.left=(sp.x*LC.bw-rad)+"px";ring.style.top=(sp.y*LC.bh-rad)+"px";ring.style.width=ring.style.height=2*rad+"px";ring.classList.add("show");
  const k=Math.max(1.4,Math.min(6,.42*Math.min(LC.SW,LC.SH)/(2*rad)));LC.k=k;LC.X=LC.SW/2-k*sp.x*LC.bw;LC.Y=LC.SH/2-k*sp.y*LC.bh;lcApply(anim);
@@ -605,23 +644,28 @@ function openLC(id,spot){const r=BY[id];if(!r)return;LC.id=id;LC.hi=false;const 
  $("lcInfo").innerHTML=`<h2>${esc(r.t)}</h2><div class="who">${esc(r.a||"Unknown artist")}${life}</div><div class="meta">${esc([r.d,(r.c||[])[0]].filter(Boolean).join(" · "))}</div>`+
   (n?`<div class="about">${n.about.split("\n").map(p=>`<p>${esc(p)}</p>`).join("")}</div><h3>Details: click one, or a marker on the painting</h3><div class="dl">${n.spots.map((sp,i)=>`<button data-i="${i}"><i>${i+1}</i><div><b>${esc(sp.t)}</b><span>${esc(sp.d)}</span></div></button>`).join("")}</div>`+(n.src?`<div class="det"><div class="srcs"><b>Sources and further reading</b>${n.src.map(([l,u])=>u.startsWith("https://")?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(l)}</a>`:"").join("")}</div></div>`:""):`<p class="lcnone">Zoom in with the mouse wheel, by pinching, or with the + button, and drag to move around. For the finest detail, “Full size ↗” opens the original photograph, often many thousands of pixels across.</p>`);
  $("lcMk").innerHTML=n?n.spots.map((sp,i)=>`<button class="mk" data-i="${i}" style="left:${sp.x*100}%;top:${sp.y*100}%" aria-label="${esc(sp.t)}">${i+1}</button>`).join(""):"";
+ $("lcLab").innerHTML=(n&&innerWidth>800)?n.spots.map((sp,i)=>`<button class="lclab" data-i="${i}"><i>${i+1}</i><b>${esc(sp.t)}</b><span>${esc(sp.d)}</span></button>`).join(""):"";$("lcLines").innerHTML="";
  $("lc").classList.add("show");setSpots(SPOTS);lcLayout();lcFit(false);if(spot>=0)setTimeout(()=>lcSel(spot),60);else LC.sel=-1;$("lcX").focus()}
-function closeLC(){$("lc").classList.remove("show");LC.id=null}
+function closeLC(){$("lc").classList.remove("show");LC.id=null;$("lcLab").innerHTML="";$("lcLines").innerHTML=""}
 $("lcX").onclick=closeLC;
 function setSpots(v){SPOTS=v;try{localStorage.setItem("gm-spots",v?"on":"off")}catch(e){}
  for(const [id,on,off] of [["wSpots","✦ Details on","✦ Details off"],["lcSpots","✦ Markers on","✦ Markers off"]]){const b=$(id);b.setAttribute("aria-pressed",v);b.textContent=v?on:off}
- $("lcMk").classList.toggle("off",!v);if(!v)hideTip();if(W3)W3.refreshSpots()}
+ $("lcMk").classList.toggle("off",!v);$("lc").classList.toggle("nomk",!v);if(!v)hideTip();if(W3)W3.refreshSpots()}
 $("wSpots").onclick=()=>setSpots(!SPOTS);$("lcSpots").onclick=()=>setSpots(!SPOTS);
 $("lcFit").onclick=()=>lcSel(-1);
 const lcZoom=(f,cx,cy)=>{const k2=Math.max(1,Math.min(16,LC.k*f));cx??=LC.SW/2;cy??=LC.SH/2;LC.X=cx-(cx-LC.X)*(k2/LC.k);LC.Y=cy-(cy-LC.Y)*(k2/LC.k);LC.k=k2;lcApply(false)};
 $("lcIn").onclick=()=>lcZoom(1.5);$("lcOut").onclick=()=>lcZoom(1/1.5);
 $("lcInfo").addEventListener("click",e=>{const b=e.target.closest(".dl button");if(b){const i=+b.dataset.i;lcSel(LC.sel===i?-1:i)}});
+$("lcLab").addEventListener("click",e=>{const b=e.target.closest(".lclab");if(b){const i=+b.dataset.i;lcSel(LC.sel===i?-1:i)}});
+const lcHL=(i,on)=>{const m=$("lcMk").querySelector(`.mk[data-i="${i}"]`);if(m)m.classList.toggle("hl",on);const p=$("lcLines").querySelector(`path[data-i="${i}"]`);if(p)p.classList.toggle("hl",on)};
+$("lcLab").addEventListener("pointerover",e=>{const b=e.target.closest(".lclab");if(b)lcHL(+b.dataset.i,true)});
+$("lcLab").addEventListener("pointerout",e=>{const b=e.target.closest(".lclab");if(b)lcHL(+b.dataset.i,false)});
 $("lcMk").addEventListener("click",e=>{const b=e.target.closest(".mk");if(b){e.stopPropagation();lcSel(+b.dataset.i)}});
 $("lcMk").addEventListener("pointerover",e=>{const b=e.target.closest(".mk");if(b&&e.pointerType==="mouse"){const sp=NOTES[LC.id].spots[+b.dataset.i];const bb=b.getBoundingClientRect();showSpotTip(BY[LC.id],sp,bb.right,bb.top)}});
 $("lcMk").addEventListener("pointerout",hideTip);
 {const st=$("lcStage"),pts=new Map();let last=null,pinch=null;
  st.addEventListener("wheel",e=>{e.preventDefault();const b=st.getBoundingClientRect();lcZoom(Math.exp(-e.deltaY*.0015),e.clientX-b.left,e.clientY-b.top)},{passive:false});
- st.addEventListener("pointerdown",e=>{if(e.target.closest(".mk")||e.target.closest("#lcTools"))return;st.setPointerCapture(e.pointerId);pts.set(e.pointerId,{x:e.clientX,y:e.clientY});st.classList.add("drag");$("lcWrap").classList.remove("anim");
+ st.addEventListener("pointerdown",e=>{if(e.target.closest(".mk")||e.target.closest("#lcTools")||e.target.closest(".lclab"))return;st.setPointerCapture(e.pointerId);pts.set(e.pointerId,{x:e.clientX,y:e.clientY});st.classList.add("drag");$("lcWrap").classList.remove("anim");
   if(pts.size===2){const [a,b]=[...pts.values()];pinch={d:Math.hypot(a.x-b.x,a.y-b.y)}}});
  st.addEventListener("pointermove",e=>{if(!pts.has(e.pointerId))return;const p=pts.get(e.pointerId),dx=e.clientX-p.x,dy=e.clientY-p.y;pts.set(e.pointerId,{x:e.clientX,y:e.clientY});
   if(pts.size===2&&pinch){const [a,b]=[...pts.values()],d=Math.hypot(a.x-b.x,a.y-b.y),r=st.getBoundingClientRect();lcZoom(d/pinch.d,(a.x+b.x)/2-r.left,(a.y+b.y)/2-r.top);pinch.d=d}
