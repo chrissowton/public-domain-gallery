@@ -12,7 +12,7 @@ Image.MAX_IMAGE_PIXELS = None
 UA = "public-domain-gallery/1.0 (https://github.com/chrissowton/public-domain-gallery)"
 BIG, SMALL = 1800, 360
 
-sel = json.load(open("data/selected.json"))
+sel = json.load(open(os.environ.get("SEL", "data/selected.json")))
 os.makedirs("library/img", exist_ok=True)
 os.makedirs("library/thumb", exist_ok=True)
 
@@ -68,5 +68,5 @@ for n, s in enumerate(todo):
         print(n, "/", len(todo), file=sys.stderr)
     time.sleep(0.3)
 
-json.dump(failed, open("data/failed.json", "w"))
+json.dump(failed, open(os.environ.get("SEL", "data/selected.json").replace(".json", "_failed.json") if os.environ.get("SEL") else "data/failed.json", "w"))
 print("failed", len(failed), failed, file=sys.stderr)

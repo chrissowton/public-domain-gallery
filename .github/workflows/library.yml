@@ -12,6 +12,8 @@ on:
       - "data/botanical.request"
       - "data/sculpt.request"
       - "data/sculpt.select"
+      - "data/more.request"
+      - "data/more_selected.json"
   workflow_dispatch:
 
 permissions:
@@ -44,6 +46,8 @@ jobs:
           if echo "$changed" | grep -q "data/botanical.request"; then echo "bot=1" >> $GITHUB_OUTPUT; fi
           if echo "$changed" | grep -q "data/sculpt.request"; then echo "sfind=1" >> $GITHUB_OUTPUT; fi
           if echo "$changed" | grep -q "data/sculpt.select"; then echo "sget=1" >> $GITHUB_OUTPUT; fi
+          if echo "$changed" | grep -q "data/more.request"; then echo "more=1" >> $GITHUB_OUTPUT; fi
+          if echo "$changed" | grep -q "data/more_selected.json"; then echo "moreimg=1" >> $GITHUB_OUTPUT; fi
       - name: Candidates from Wikidata
         if: steps.what.outputs.cand == '1'
         run: |
@@ -54,6 +58,13 @@ jobs:
           else
             MIN_SITELINKS=8 python scripts/candidates.py
           fi
+      - name: More candidates (named artists) from Wikidata
+        if: steps.what.outputs.more == '1'
+        run: |
+          CREATOR_NAMES="$(sed -n 's/^names://p' data/more.request)" MIN_SITELINKS=1 DEATH_MIN=1 DEATH_MAX=1956 MADE_BEFORE=1931 OUT=data/more_candidates.json python scripts/candidates.py
+      - name: Download images for more_selected
+        if: steps.what.outputs.moreimg == '1'
+        run: SEL=data/more_selected.json python scripts/images.py
       - name: Download images
         if: steps.what.outputs.img == '1'
         run: python scripts/images.py
