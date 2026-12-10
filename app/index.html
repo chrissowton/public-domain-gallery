@@ -319,7 +319,7 @@ main{display:grid;grid-template-columns:minmax(0,2fr) minmax(360px,1fr);min-heig
  <main>
   <section id="lib" aria-label="Painting library">
    <div id="tools">
-    <input id="q" type="search" placeholder="Search 659 paintings and prints: artist, title, subject…" aria-label="Search paintings">
+    <input id="q" type="search" placeholder="Search all paintings and prints: artist, title, subject…" aria-label="Search paintings">
     <div id="chips" role="group" aria-label="Period"></div>
     <div id="count">Loading the library…</div>
    </div>
@@ -1542,7 +1542,7 @@ function engine(){
 fetch("library.json",{cache:"no-cache"}).then(r=>r.json()).then(async data=>{
  try{NOTES=await (await fetch("notes.json",{cache:"no-cache"})).json()}catch(e){NOTES={}}
  try{INTROS=await (await fetch("intros.json",{cache:"no-cache"})).json()}catch(e){}
- LIB=data.paintings;STARTERS=data.starters||[];
+ LIB=data.paintings;STARTERS=data.starters||[];$("q").placeholder=`Search ${LIB.length} paintings and prints: artist, title, subject…`;
  for(const r of LIB){BY[r.id]=r;if(r.a&&!BY_ARTIST[r.a])BY_ARTIST[r.a]={ab:r.ab,ad:r.ad};r.y=(String(r.d||"").match(/\d{3,4}/)||[""])[0];r.s=[r.t,r.a,r.p,...(r.mv||[]),...(r.dp||[]),...(r.g||[]),...(r.c||[]),r.d].join(" ").toLowerCase()}
  for(const R of G.rooms)R.items=R.items.filter(id=>BY[id]);
  $("starters").innerHTML=STARTERS.map((s,i)=>`<button data-s="${i}" title="${esc(s.title)}">${esc(s.title.replace(/^The /,""))}</button>`).join("");
