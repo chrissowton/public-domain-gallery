@@ -4,6 +4,7 @@ Live site: https://chrissowton.github.io/public-domain-gallery/ (deployed from `
 Artifact (slug 87fad4f3-db09-46c6-a279-0c66998482b4) mirrors `app/notes.json`.
 
 ## State
+- Latest (Dec 2026): library 1250 paintings. Added Franz Marc (33), Max Beckmann (10), Frederic Leighton (34 candidates found, 33 new) with notes in src/notes/b25a-d and b26a-c. Brâncuși skipped (died 1957, not public domain). Tags/galleries regenerated.
 - `app/notes.json`: 587 entries. All 182 Wikipedia-article paintings are done, plus 33 botanical plates (Redouté, Merian, Thornton, Besler).
 - 80 paintings still have no notes (list below). After those: Part 1 (rewrite ~340 old-style notes).
 - Not to start unless asked: custom short links/domain, "My galleries" list, more sculpture, Ko-fi link, library label fixes (Colossus attributed to Goya; Bonaparte Before the Sphinx dated 1886; Murillo's Los Venerables c.1678; Van Dyck's St Antoine 1633).
