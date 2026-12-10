@@ -1539,9 +1539,9 @@ function engine(){
 }
 
 // ---------- start ----------
-fetch("library.json").then(r=>r.json()).then(async data=>{
- try{NOTES=await (await fetch("notes.json")).json()}catch(e){NOTES={}}
- try{INTROS=await (await fetch("intros.json")).json()}catch(e){}
+fetch("library.json",{cache:"no-cache"}).then(r=>r.json()).then(async data=>{
+ try{NOTES=await (await fetch("notes.json",{cache:"no-cache"})).json()}catch(e){NOTES={}}
+ try{INTROS=await (await fetch("intros.json",{cache:"no-cache"})).json()}catch(e){}
  LIB=data.paintings;STARTERS=data.starters||[];
  for(const r of LIB){BY[r.id]=r;if(r.a&&!BY_ARTIST[r.a])BY_ARTIST[r.a]={ab:r.ab,ad:r.ad};r.y=(String(r.d||"").match(/\d{3,4}/)||[""])[0];r.s=[r.t,r.a,r.p,...(r.mv||[]),...(r.dp||[]),...(r.g||[]),...(r.c||[]),r.d].join(" ").toLowerCase()}
  for(const R of G.rooms)R.items=R.items.filter(id=>BY[id]);
