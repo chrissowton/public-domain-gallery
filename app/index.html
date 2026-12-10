@@ -369,6 +369,28 @@ main{display:grid;grid-template-columns:minmax(0,2fr) minmax(360px,1fr);min-heig
 @media(min-width:801px){#lcInfo h3,#lcInfo .dl{display:none}}
 @media(max-width:800px){#lcLab,#lcLines{display:none}}
 </style>
+<style id="ui4">
+#plan{background:#120f0a}
+#planIn{position:relative;margin:14px 14px 14px 30px;padding:22px 20px 26px 34px;border-radius:6px 14px 14px 6px;gap:18px;
+ background:linear-gradient(90deg,transparent 33px,rgba(190,90,80,.45) 33px,rgba(190,90,80,.45) 34px,transparent 34px),repeating-linear-gradient(#1f1a12 0 27px,#2a2417 27px 28px);
+ border:1px solid #3d3322;box-shadow:0 10px 30px rgba(0,0,0,.5),inset 0 0 40px rgba(0,0,0,.35)}
+#planIn::before{content:"";position:absolute;left:4px;top:18px;bottom:18px;width:26px;background:radial-gradient(circle at 13px 11px,#0d0b07 0 6px,#8a7648 6.5px 8.5px,transparent 9px) 0 0/26px 38px repeat-y;pointer-events:none}
+.nbKick{font:italic 600 14px Georgia,serif;color:var(--gilt);letter-spacing:.04em}
+.nbHead{display:grid;gap:10px}
+.nbs{display:grid;gap:10px;padding-top:16px;border-top:2px dashed #4a3f29}
+.nbs>h3{margin:0;font:600 20px/1.2 Georgia,"Iowan Old Style",serif;display:flex;align-items:center;gap:10px;color:#f4e9cf}
+.nbs>h3 i{font:700 13px system-ui;font-style:normal;width:26px;height:26px;border-radius:50%;background:var(--gilt);color:#1a140a;display:grid;place-items:center;flex:none}
+.nbp{margin:0;font-size:13.5px;color:var(--mute)}
+.presets{display:grid;grid-auto-flow:column;grid-template-rows:repeat(2,auto);grid-auto-columns:minmax(148px,1fr);gap:8px;overflow-x:auto;padding-bottom:6px;scroll-snap-type:x proximity}.presets button{scroll-snap-align:start}
+.presets button{display:grid;gap:6px;text-align:left;padding:8px;border-radius:10px;border:1px solid var(--line);background:rgba(21,19,15,.85);color:var(--ink)}
+.presets button:hover{border-color:var(--gilt);transform:translateY(-1px)}
+.presets .st{display:flex;gap:3px;height:44px}.presets .st span{flex:1;border-radius:4px;background:#2a261f center/cover}
+.presets b{font-size:13.5px;line-height:1.25}.presets small{font-size:12px;color:var(--mute)}
+#bpHead h2{display:none}#bpHead{justify-content:flex-end}
+#bpBox,#rp{background:rgba(21,19,15,.7)}
+#bpBox{padding:10px;border:1px solid var(--line);border-radius:12px}
+@media(max-width:800px){#planIn{margin:8px 8px 8px 22px;padding:16px 12px 20px 24px}#planIn::before{left:-14px;width:20px}}
+</style>
 <div id="app">
  <header>
   <h1>Gallery <span>Maker</span></h1>
@@ -398,25 +420,23 @@ main{display:grid;grid-template-columns:minmax(0,2fr) minmax(360px,1fr);min-heig
   </section>
   <section id="plan" aria-label="Your gallery">
    <div id="planIn">
-    <div class="field"><label for="gTitle">Gallery name</label><input id="gTitle" maxlength="70" placeholder="My gallery"></div>
-    <details id="gset"><summary><b>Gallery settings</b><span id="gsum"></span></summary>
-     <div id="gsetIn">
-      <div class="two">
-       <div class="field"><label for="gFor">For</label><input id="gFor" maxlength="40" placeholder="Optional"></div>
-       <div class="field"><label for="gFrom">From</label><input id="gFrom" maxlength="40" placeholder="Optional"></div>
-      </div>
-      <div class="field"><label for="musSel">Background music (all music is synthesised here and the tunes are out of copyright)</label><div class="two"><select id="musSel"><option value="off">Off</option><option value="bach">Bach: Prelude in C (1722)</option><option value="satie">Slow waltz, in the style of Satie</option><option value="pad">Quiet ambient hall</option></select><label class="vol">Volume <input id="musVol" type="range" min="0" max="100" step="5"></label></div></div>
-      <div class="field"><label>Start from a ready-made gallery</label><div class="starters" id="starters"></div></div>
-      <div class="field"><label>Gallery building</label><div class="tiles" id="stys"></div><p class="tdesc" id="styD"></p></div>
-      <div class="field"><label>How the pictures are hung</label><div class="tiles" id="hangs"></div><p class="tdesc" id="hangD"></p></div>
-     </div>
-    </details>
-    <div id="bpBox">
+    <div class="nbHead"><span class="nbKick">My gallery notebook</span>
+     <div class="field"><label for="gTitle">Gallery name</label><input id="gTitle" maxlength="70" placeholder="My gallery"></div>
+     <div class="two"><div class="field"><label for="gFor">For</label><input id="gFor" maxlength="40" placeholder="Optional"></div><div class="field"><label for="gFrom">From</label><input id="gFrom" maxlength="40" placeholder="Optional"></div></div>
+    </div>
+    <section class="nbs" id="secStart"><h3><i>1</i>Start from a ready-made gallery</h3><p class="nbp">Pick one to fill your rooms at once, then change anything you like.</p><div class="presets" id="starters"></div></section>
+    <section class="nbs" id="secRooms"><h3><i>2</i>Your rooms</h3>
+<div id="bpBox">
      <div id="bpHead"><h2>Your rooms</h2><div class="stepper" role="group" aria-label="Number of rooms"><button id="rMinus" aria-label="Remove the last room">−</button><b id="rN"></b><button id="rPlus" aria-label="Add a room">+</button></div></div>
      <svg id="bp" role="img" aria-label="Floor plan of your gallery"></svg>
      <p class="hintline">Click a room to work on it. Use + on a picture in the library to hang it in the selected room, or click the picture to see it large. Drag a picture from the room list onto another room to move it.</p>
     </div>
     <div id="rp"></div>
+    </section>
+    <section class="nbs"><h3><i>3</i>The building</h3><div class="tiles" id="stys"></div><p class="tdesc" id="styD"></p></section>
+    <section class="nbs"><h3><i>4</i>How the pictures are hung</h3><div class="tiles" id="hangs"></div><p class="tdesc" id="hangD"></p></section>
+    <section class="nbs"><h3><i>5</i>Music</h3><p class="nbp">Every tune is made here from scratch, so none of it is anyone's recording.</p><div class="two"><select id="musSel" aria-label="Background music"><option value="off">Off</option><option value="bach">Bach: Prelude in C (1722)</option><option value="satie">Slow waltz, in the style of Satie</option><option value="pad">Quiet ambient hall</option></select><label class="vol">Volume <input id="musVol" type="range" min="0" max="100" step="5"></label></div></section>
+    <span id="gsum" hidden></span>
     <p class="credit">Facts: Wikidata. Images: Wikimedia Commons (public domain). Notes and close-up details: written by Claude and checked against museum and scholarly sources, listed with each painting. Room introductions: written by Claude.</p>
    </div>
   </section>
@@ -787,6 +807,7 @@ function renderStyles(){
 $("hangs").onclick=e=>{const b=e.target.closest("[data-hg]");if(!b)return;G.hang=b.dataset.hg;for(const R of G.rooms){if(!R.hang){delete R.pos;delete R.lab}}save();renderPlan()};
 $("stys").onclick=e=>{const b=e.target.closest("[data-sty]");if(!b)return;G.style=b.dataset.sty;save();renderStyles()};
 const PRESETS=()=>{const out=[];(STARTERS||[]).forEach((s,i)=>s.rooms.forEach((R,j)=>out.push({k:i+":"+j,label:R.name+" ("+s.title+")",R})));return out};
+function renderStarters(){$("starters").innerHTML=STARTERS.map((s,i)=>{const ids=s.rooms.flatMap(r=>r.items).filter(id=>BY[id]),th=[0,1,2].map(k=>ids[Math.floor(k*ids.length/3)]).filter(Boolean);return `<button data-s="${i}" title="${esc(s.title)}"><span class="st">${th.map(id=>`<span style="background-image:url('${TH[id]||""}')"></span>`).join("")}</span><b>${esc(s.title)}</b><small>${s.rooms.length} rooms · ${ids.length} pictures</small></button>`}).join("")}
 function renderBP(){
  const svg=$("bp"),Wpx=Math.max(260,svg.clientWidth||340),n=G.rooms.length;
  const lays=G.rooms.map((R,k)=>{try{return layoutRoom(R,G,k===n-1)}catch(e){return{D:9,W:6,items:[],ST:STY.ng}}});
@@ -1706,18 +1727,18 @@ fetch("library.json",{cache:"no-cache"}).then(r=>r.json()).then(async data=>{
  try{NOTES=await (await fetch("notes.json",{cache:"no-cache"})).json()}catch(e){NOTES={}}
  try{INTROS=await (await fetch("intros.json",{cache:"no-cache"})).json()}catch(e){}
  try{TAGS=await (await fetch("tags.json",{cache:"no-cache"})).json()}catch(e){TAGS={}}
- LIB=data.paintings;STARTERS=data.starters||[];$("q").placeholder="Search…";
+ LIB=data.paintings;STARTERS=(data.starters||[]).concat(await fetch("presets.json").then(r=>r.ok?r.json():[]).catch(()=>[]));$("q").placeholder="Search…";
  for(const r of LIB){BY[r.id]=r;if(r.a&&!BY_ARTIST[r.a])BY_ARTIST[r.a]={ab:r.ab,ad:r.ad};r.y=(String(r.d||"").match(/\d{3,4}/)||[""])[0];{const t=TAGS[r.id]||{};r.yr=t.y??1800;r.m=t.m||[];r.k=t.k||[]}r.s=[r.t,r.a,r.p,...r.m,...r.k,...(r.mv||[]),...(r.dp||[]),...(r.g||[]),...(r.c||[]),r.d].join(" ").toLowerCase()}
  LIB.sort((x,y)=>x.yr-y.yr);
  for(const R of G.rooms)R.items=R.items.filter(id=>BY[id]);
- $("starters").innerHTML=STARTERS.map((s,i)=>`<button data-s="${i}" title="${esc(s.title)}">${esc(s.title.replace(/^The /,""))}</button>`).join("");
+ renderStarters();
  $("starters").onclick=e=>{const b=e.target.closest("[data-s]");if(!b)return;const s=STARTERS[+b.dataset.s];
   G={title:s.title,style:s.style||G.style||"ng",hang:s.hang||G.hang||"classic",forN:G.forN,fromN:G.fromN,rooms:s.rooms.map(R=>Object.assign({},R,{items:R.items.filter(id=>BY[id])}))};act=0;
   $("gTitle").value=G.title;changed();toast(`“${s.title}” is hung. Change anything you like.`)};
  renderFilters();renderGrid(true);renderPlan();
  const packs=(data.packs||[]).map(u=>fetch(u).then(r=>r.json()).then(p=>{for(const [id,b64] of Object.entries(p)){const bin=atob(b64),a=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)a[i]=bin.charCodeAt(i);TH[id]=URL.createObjectURL(new Blob([a],{type:"image/jpeg"}))}
   for(const im of document.querySelectorAll("#grid .tile")){const id=im.dataset.id,img=im.querySelector("img");if(TH[id]&&!img.src.startsWith("blob:"))img.src=TH[id]}
-  renderPlan();renderChips()}).catch(()=>{}));
+  renderPlan();renderChips();renderStarters()}).catch(()=>{}));
  const h=location.hash.slice(1);
  if(h.startsWith("g-"))await Promise.race([Promise.all(packs),new Promise(r=>setTimeout(r,6000))]);
  if(h.startsWith("g-")){try{await document.fonts.ready;const gal=await unpack(h);if(gal.rooms.length)openWalk(gal,true)}catch(e){toast("That gallery link could not be opened")}}
