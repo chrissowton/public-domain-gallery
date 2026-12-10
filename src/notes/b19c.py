@@ -53,7 +53,7 @@ N['Q3937721']=dict(src=[["Portrait de jeune femme - POP, French Ministry of Cult
 sp(0.45,0.5,0.2,"Face","The face is modelled in soft pink and ochre with a clear shadow along the cheek. The eyes look to the left, away from the viewer, giving a thoughtful, private mood."),
 sp(0.32,0.16,0.18,"Brown hat or hair","A rich chestnut mass crowns the head, with warm orange strokes and a few darker accents. It is the most saturated colour in the picture and frames the face."),
 sp(0.4,0.9,0.2,"Dark dress","The dress at the bottom is a thin grey-brown with a stiff collar. Its dark, loose strokes stand against the pale skin and close the composition."),
-sp(0.78,0.04,0.08,"Signature","The artist's signature appears in pink-red strokes at the top right. Its light colour echoes the pink in the face and ground. The soft brushwork here helps tie it to the rest of the view."),
+sp(0.78,0.04,0.08,"Signature","The artist's signature appears in pink-red strokes at the top right. Its light colour echoes the pink in the face and ground. It sits in the upper right of the picture."),
 sp(0.3,0.67,0.07,"Earring","A small dark ear ornament hangs below the hair at the left. It is a tiny, crisp detail in a picture otherwise painted loosely."),
 sp(0.9,0.2,0.1,"Pale ground","The ground at right is a thin grey-pink with the canvas grain showing. The unworked surface lets the head stand out without a setting.")])
 

@@ -55,7 +55,7 @@ N['Q4025363']=dict(src=[["Monsieur et Madame Edouard Manet - Google Arts & Cultu
 sp(0.2,0.45,0.2,"Manet on the sofa","The painter lies back on the sofa in a dark suit with his head on his hand. This relaxed pose and sharp profile give a lively portrait of a thoughtful man."),
 sp(0.62,0.62,0.15,"Suzanne in blue","The pale blue dress at the right is the only part of Suzanne that is clear. Its long folds and cool colour contrast with the dark suit and the white sofa."),
 sp(0.86,0.5,0.2,"Cut strip of canvas","A flat strip of brown canvas fills the right side. It marks the place where the picture was cut and added to, and it gives the composition an unintended, abrupt edge."),
-sp(0.37,0.42,0.08,"Red cushion","A red cushion lies behind Manet's head. It gives a warm accent against the green wall and white sofa. The soft brushwork here helps tie it to the rest of the view."),
+sp(0.37,0.42,0.08,"Red cushion","A red cushion lies behind Manet's head. It gives a warm accent against the green wall and white sofa. It sits near the centre of the picture."),
 sp(0.1,0.8,0.15,"White sofa","The sofa is painted in loose white and pale blue strokes with soft shadows. It fills the lower left and sets off the dark figure of Manet."),
 sp(0.3,0.1,0.2,"Green wall","The wall behind is a mottled blue-green. Its soft, cool colour fills the top of the picture and gives a calm backdrop to the figures.")])
 
@@ -89,5 +89,5 @@ sp(0.35,0.5,0.2,"Bassoonist Dihau","D\u00e9sir\u00e9 Dihau plays the bassoon in 
 sp(0.45,0.68,0.12,"Bassoon","The long dark instrument runs diagonally down from the player's mouth. It cuts through the lower middle of the picture and adds a sleek diagonal to the mass of black coats."),
 sp(0.4,0.33,0.2,"Other musicians","Rows of heads and faces of the other musicians are packed together behind. Their tight crowding and varied faces show the many portraits of friends."),
 sp(0.5,0.05,0.2,"Tutus at the top","Pale pink and blue tutus appear cropped at the upper edge. They stand for the stage above and give a flash of light above the dark pit."),
-sp(0.75,0.65,0.1,"Music stand","A brown wooden music stand stands at the right. Its flat shape gives a calm area in the dark crowd. The soft brushwork here helps tie it to the rest of the view."),
+sp(0.75,0.65,0.1,"Music stand","A brown wooden music stand stands at the right. Its flat shape gives a calm area in the dark crowd. It sits toward the right of the picture."),
 sp(0.5,0.9,0.2,"Dark rail of the pit","The rail and dark floor of the pit lie across the bottom of the picture. They set a heavy barrier between the audience and the musicians.")])

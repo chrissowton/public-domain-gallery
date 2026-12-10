@@ -22,7 +22,7 @@ sp(0.33,0.2,0.14,"Flowered bonnet","A broad straw bonnet trimmed with small yell
 sp(0.38,0.35,0.1,"Profile","She turns in near profile, with a pink cheek and dreamy eyes. The soft, rosy skin is set against the rich green behind. Degas keeps it simple, which suits the mood of the scene."),
 sp(0.8,0.12,0.15,"Parasol","The pale parasol curves over her shoulder at the upper right, letting some blue sky show beyond its edge. It suggests a sunny day."),
 sp(0.5,0.62,0.2,"Floral dress","Her white dress is patterned with small blue and green flower marks, painted with quick dabs. It merges with the leaves and ties her to the garden."),
-sp(0.17,0.68,0.1,"Gloved hand","A hand in a golden-yellow glove holds the parasol at the lower left. The warm colour is a bright accent against the green. The soft brushwork here helps tie it to the rest of the view."),
+sp(0.17,0.68,0.1,"Gloved hand","A hand in a golden-yellow glove holds the parasol at the lower left. The warm colour is a bright accent against the green. It sits in the lower left of the picture."),
 sp(0.1,0.1,0.1,"Foliage","Dense dark and light green leaves fill the upper left, with spots of blue sky. The thick leafy ground makes her a Spring figure in the garden.")])
 
 N['Q59815']=dict(src=[["Wikipedia: The Old Musician", "https://en.wikipedia.org/wiki/The_Old_Musician"]],about="A group of seven figures stands in an open landscape under a cloudy sky: an old bearded violinist sits at the centre, two boys in simple clothes and a hat flank him, a girl with a bundle stands at the left, a man in a top hat is behind, and a figure in a turban and long robe is at the right.\nManet painted it in 1862, when he was drawn to Spanish painting, and it is one of his biggest canvases. The musician is Jean Lagr\u00e8ne, and the man in the top hat, the rag-picker Colardet, is also the sitter of The Absinthe Drinker. The poses recall Vel\u00e1zquez and Louis Le Nain, and the National Gallery of Art in Washington owns it.",spots=[
@@ -45,7 +45,7 @@ N['Q1192090']=dict(src=[["Wikipedia: The Absinthe Drinker (Manet)", "https://en.
 sp(0.51,0.13,0.1,"Top hat","A tall black hat sits on the head of the standing man. The dark shape against the olive wall makes a strong silhouette at the top."),
 sp(0.52,0.23,0.08,"Face","The man's face is small and shadowed, with a brown beard and a pale patch on the cheek. He gazes slightly down and to the side."),
 sp(0.5,0.45,0.25,"Brown cloak","A big brown cloak wraps the figure and falls to the knees, painted in thick dark layers. It makes the figure into a single heavy form."),
-sp(0.1,0.53,0.07,"Glass of absinthe","A tall glass stands at the left edge, painted in thin pale green. Manet added it later to explain the picture's title. The soft brushwork here helps tie it to the rest of the view."),
+sp(0.1,0.53,0.07,"Glass of absinthe","A tall glass stands at the left edge, painted in thin pale green. Manet added it later to explain the picture's title. It sits toward the left of the picture."),
 sp(0.17,0.94,0.1,"Empty bottle","A dark empty bottle lies at the lower left on the ground. Its roundness makes a quiet still-life note in the bottom corner. It sits in the lower left of the picture."),
 sp(0.55,0.84,0.1,"Shoes","The man's dark shoes stand on a pale strip of floor, one turned out. They fix the figure to the ground and show his stance.")])
 
@@ -70,7 +70,7 @@ sp(0.2,0.16,0.14,"Yellow-green hat","The woman wears a pale yellow-green hat wit
 sp(0.2,0.3,0.1,"Woman's face","She looks off to one side with a slightly pensive look; a black bow and a yellow collar sit at her throat. She is the focus of the picture."),
 sp(0.65,0.16,0.14,"Bearded man","The man leans forward over the bench, looking down with a calm face and a full brown beard. His dark suit is the darkest shape in the picture."),
 sp(0.5,0.42,0.1,"Hands and rings","Their hands lie close on the bench back, with a ring showing on each. The gap between them is the picture's famous point of ambiguity."),
-sp(0.3,0.78,0.12,"Parasol and gloves","A closed pale parasol and yellow gloves lie across her lap, painted in fast dabs. The bright yellow echoes her hat. The soft brushwork here helps tie it to the rest of the view."),
+sp(0.3,0.78,0.12,"Parasol and gloves","A closed pale parasol and yellow gloves lie across her lap, painted in fast dabs. The bright yellow echoes her hat. It sits in the lower left of the picture."),
 sp(0.92,0.45,0.1,"Palm leaves","Large dark and light green palm leaves fill the upper right. They show the lush setting and give a rich ground for the figures.")])
 
 N['Q1245431']=dict(src=[["Wikipedia: Luncheon in the Studio", "https://en.wikipedia.org/wiki/Luncheon_in_the_Studio"]],about="In a dark dining room, a youth in a straw boater and a black jacket stands in the centre, a woman in a pale grey dress holding a coffee pot behind him at the left, and a man in a top hat sits smoking at the table at the right, which is laid with a white cloth, a lemon, glasses and a plate of oysters.\nManet painted it in 1868 during a summer stay at Boulogne-sur-Mer, posing it in the dining room of his rented house. The youth is L\u00e9on Leenhoff, then sixteen, and the other two figures are not identified. The meaning is unclear, and the picture has received little attention. Armour and a weapon lie in a corner at the lower left.",spots=[
