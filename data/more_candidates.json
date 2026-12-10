@@ -1,2074 +1,63 @@
 [
 {
-"id": "Q152509",
-"sitelinks": 45,
-"image": "Edouard Manet - Luncheon on the Grass - Google Art Project.jpg",
-"title": "Luncheon on the Grass",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1863",
+"id": "Q890678",
+"sitelinks": 33,
+"image": "Gauguin - Where Do We Come From? What Are We? Where Are We Going? (1897-98).jpg",
+"title": "Where Do We Come From? What Are We? Where Are We Going?",
+"description": "painting by Paul Gauguin (made 1897-98)",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1897",
 "collection": [
-"Department of Paintings of the Louvre",
-"Musée d'Orsay"
+"Museum of Fine Arts Boston"
 ],
 "location": [
-"Musée d'Orsay"
+"Museum of Fine Arts Boston"
 ],
 "movement": [
-"French Realism"
+"Post-impressionism"
 ],
 "genre": [
-"nude",
-"landscape painting",
-"still life"
-],
-"medium": [
-"canvas",
-"oil paint"
-],
-"depicts": [
-"picnic",
-"clothed male, naked female",
-"sitting",
-"nudity",
-"woman",
-"Victorine Meurent",
-"Eugène Manet",
-"Ferdinand Leenhoff",
-"brown hair",
-"headgear",
-"assistive cane",
-"dress"
-],
-"heightCm": 208.0,
-"widthCm": 264.5,
-"enwiki": "Le Déjeuner sur l'herbe"
-},
-{
-"id": "Q737062",
-"sitelinks": 43,
-"image": "Edouard Manet - Olympia - Google Art Project 3.jpg",
-"title": "Olympia",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1863",
-"collection": [
-"Department of Paintings of the Louvre",
-"Musée d'Orsay"
-],
-"location": [
-"Luxembourg Museum"
-],
-"movement": [
-"French Realism"
-],
-"genre": [
-"nude"
+"genre art"
 ],
 "medium": [
 "oil paint",
 "canvas"
 ],
 "depicts": [
-"Victorine Meurent",
-"domestic worker",
-"bed",
-"curtain",
 "cat",
+"cult image",
 "woman",
-"bouquet",
-"pulvinus",
-"bed sheet",
-"mule",
-"headscarf",
-"Black people"
+"bird",
+"nudity"
 ],
-"heightCm": 130.5,
-"widthCm": 191.0,
-"enwiki": "Olympia (Manet)"
+"heightCm": 139.1,
+"widthCm": 374.6,
+"enwiki": "Where Do We Come From? What Are We? Where Are We Going?"
 },
 {
-"id": "Q1245354",
-"sitelinks": 39,
-"image": "Un bar aux Folies-Bergère d'E. Manet (Fondation Vuitton, Paris) (33539037428).jpg",
-"title": "A Bar at the Folies-Bergère",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1882",
+"id": "Q500951",
+"sitelinks": 32,
+"image": "Paul Gauguin - The Yellow Christ (Le Christ jaune) 1889.jpg",
+"title": "The Yellow Christ",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1889",
 "collection": [
-"Courtauld Gallery",
-"Courtauld Institute of Art"
+"Buffalo AKG Art Museum"
 ],
 "location": [
-"Courtauld Gallery"
+"Buffalo AKG Art Museum"
 ],
 "movement": [
-"Impressionism"
-],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"gaze towards the viewer",
-"woman",
-"beer",
-"Folies Bergère"
-],
-"heightCm": 96.0,
-"widthCm": 130.0,
-"enwiki": "A Bar at the Folies-Bergère"
-},
-{
-"id": "Q775407",
-"sitelinks": 28,
-"image": "Edouard Manet - The Balcony - Google Art Project.jpg",
-"title": "The Balcony",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1868",
-"collection": [
-"Musée d'Orsay"
-],
-"location": [
-"Musée d'Orsay"
-],
-"movement": [],
-"genre": [
-"genre art",
-"group portrait",
-"figure painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Berthe Morisot",
-"Antoine Guillemet",
-"Fanny Claus",
-"man",
-"woman",
-"painter",
-"balcony",
-"dog",
-"domestic worker",
-"hand fan",
-"flower",
-"glove"
-],
-"heightCm": 170.0,
-"widthCm": 124.5,
-"enwiki": "The Balcony (Manet)"
-},
-{
-"id": "Q210277",
-"sitelinks": 26,
-"image": "MANET - Música en las Tullerías (National Gallery, Londres, 1862).jpg",
-"title": "Music in the Tuileries",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1862",
-"collection": [
-"National Gallery",
-"Hugh Lane Gallery"
-],
-"location": [
-"National Gallery"
-],
-"movement": [],
-"genre": [
-"genre art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Tuileries Garden"
-],
-"heightCm": 76.2,
-"widthCm": 118.1,
-"enwiki": "Music in the Tuileries"
-},
-{
-"id": "Q26250",
-"sitelinks": 21,
-"image": "Manet, Edouard - Young Flautist, or The Fifer, 1866 (2).jpg",
-"title": "The Fifer",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1866",
-"collection": [
-"Department of Paintings of the Louvre",
-"Musée d'Orsay"
-],
-"location": [
-"Louvre Museum"
-],
-"movement": [],
-"genre": [
-"figure painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"boy",
-"flautist",
-"fife",
-"military uniform",
-"gaiters",
-"trousers",
-"dark brown",
-"gaze towards the viewer",
-"Western concert flute",
-"soldier",
-"uniform"
-],
-"heightCm": 160.0,
-"widthCm": 97.0,
-"enwiki": "The Fifer"
-},
-{
-"id": "Q1212098",
-"sitelinks": 21,
-"image": "Edouard Manet - Le Chemin de fer - Google Art Project.jpg",
-"title": "The Railway",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1873",
-"collection": [],
-"location": [],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"woman",
-"Gare Saint-Lazare",
-"girl"
-],
-"heightCm": 93.3,
-"widthCm": 111.5,
-"enwiki": "The Railway"
-},
-{
-"id": "Q536024",
-"sitelinks": 19,
-"image": "1877 Manet Nana anagoria.jpg",
-"title": "Nana",
-"description": "painting by Manet in the Hamburger Kunsthalle",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1877",
-"collection": [
-"Hamburger Kunsthalle"
-],
-"location": [
-"Hamburger Kunsthalle"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"woman",
-"man",
-"mirror",
-"couch",
-"sideboard",
-"ibis",
-"cushion",
-"wallpaper"
-],
-"heightCm": 154.0,
-"widthCm": 115.0,
-"enwiki": "Nana (Manet)"
-},
-{
-"id": "Q2899286",
-"sitelinks": 19,
-"image": "Edouard Manet - Berthe Morisot With a Bouquet of Violets - Google Art Project.jpg",
-"title": "Berthe Morisot with a Bouquet of Violets",
-"description": "painting by Édouard Manet, 1872",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1872",
-"collection": [
-"Musée d'Orsay"
-],
-"location": [
-"Musée d'Orsay"
-],
-"movement": [
-"Impressionism"
-],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Berthe Morisot",
-"woman",
-"gaze towards the viewer"
-],
-"heightCm": 55.50000000000001,
-"widthCm": 40.5,
-"enwiki": "Berthe Morisot with a Bouquet of Violets"
-},
-{
-"id": "Q18620351",
-"sitelinks": 18,
-"image": "Édouard Manet - Jeanne (Spring).jpg",
-"title": "Spring",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1881",
-"collection": [
-"J. Paul Getty Museum"
-],
-"location": [
-"Getty Center"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Jeanne Demarsy",
-"parasol"
-],
-"heightCm": 74.0,
-"widthCm": 51.5,
-"enwiki": "Spring (Manet)"
-},
-{
-"id": "Q59815",
-"sitelinks": 18,
-"image": "Édouard Manet - Le Vieux Musicien.jpg",
-"title": "The Old Musician",
-"description": "painting by Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1862",
-"collection": [],
-"location": [],
-"movement": [],
-"genre": [
-"genre art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"musician",
-"violin",
-"child",
-"top hat"
-],
-"heightCm": 187.4,
-"widthCm": 248.2,
-"enwiki": "The Old Musician"
-},
-{
-"id": "Q731639",
-"sitelinks": 18,
-"image": "Edouard Manet - The Plum - National Gallery of Art.jpg",
-"title": "The Plum",
-"description": "oil-on-canvas painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1878",
-"collection": [],
-"location": [],
-"movement": [],
-"genre": [
-"genre art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"coffee",
-"woman",
-"sitting",
-"drink"
-],
-"heightCm": 73.6,
-"widthCm": 50.2,
-"enwiki": "Plum Brandy"
-},
-{
-"id": "Q1192090",
-"sitelinks": 17,
-"image": "Édouard Manet - The Absinthe Drinker.jpg",
-"title": "The Absinthe Drinker",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1859",
-"collection": [
-"Ny Carlsberg Glyptotek"
-],
-"location": [
-"Ny Carlsberg Glyptotek"
-],
-"movement": [],
-"genre": [
-"genre art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"man",
-"standing",
-"trousers",
-"top hat",
-"cup",
-"absinthe",
-"bottle",
-"shoe"
-],
-"heightCm": 180.5,
-"widthCm": 105.6,
-"enwiki": "The Absinthe Drinker (Manet)"
-},
-{
-"id": "Q2529703",
-"sitelinks": 17,
-"image": "Édouard Manet - Emile Zola.jpg",
-"title": "Emile Zola",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1868",
-"collection": [
-"Musée d'Orsay"
-],
-"location": [
-"Musée d'Orsay"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Émile Zola",
-"Olympia",
-"book",
-"man",
-"print",
-"reading",
-"folding screen",
-"photography",
-"feather",
-"sitting"
-],
-"heightCm": 146.5,
-"widthCm": 114.0,
-"enwiki": "Portrait of Emile Zola"
-},
-{
-"id": "Q2024709",
-"sitelinks": 16,
-"image": "The Spanish Singer MET dp130799.jpg",
-"title": "The Spanish Singer",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1860",
-"collection": [
-"Metropolitan Museum of Art"
-],
-"location": [
-"Metropolitan Museum of Art"
-],
-"movement": [
-"academic art"
-],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"man",
-"singer",
-"guitar",
-"bench",
-"onion",
-"portrait",
-"musician"
-],
-"heightCm": 147.3,
-"widthCm": 114.3,
-"enwiki": "The Spanish Singer"
-},
-{
-"id": "Q3227448",
-"sitelinks": 16,
-"image": "Edouard Manet - Le Suicidé.jpg",
-"title": "Le Suicidé",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "c.1879",
-"collection": [
-"Foundation E.G. Bührle Collection",
-"Kunsthaus Zürich"
-],
-"location": [
-"Foundation E.G. Bührle Collection"
-],
-"movement": [],
-"genre": [
-"genre art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"pistol",
-"suicide",
-"bed",
-"pillow",
-"man"
-],
-"heightCm": 38.0,
-"widthCm": 46.0,
-"enwiki": "Le Suicidé"
-},
-{
-"id": "Q3088614",
-"sitelinks": 15,
-"image": "Edouard Manet Die ueberraschte Nymphe.jpg",
-"title": "La Nymphe surprise",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1861",
-"collection": [
-"National Museum of Fine Arts, Argentina"
-],
-"location": [
-"National Museum of Fine Arts, Argentina"
-],
-"movement": [
-"realism"
-],
-"genre": [
-"mythological painting",
-"nude"
-],
-"medium": [
-"oil paint"
-],
-"depicts": [
-"Suzanne Manet",
-"nymph",
-"woman",
-"waist-length hair",
-"chestnut hair",
-"surprise",
-"tree",
-"watercourse",
-"forest",
-"sky",
-"part",
-"dimples of Venus"
-],
-"heightCm": 144.5,
-"widthCm": 112.5,
-"enwiki": "La Nymphe surprise"
-},
-{
-"id": "Q481454",
-"sitelinks": 14,
-"image": "1879 Manet Im Wintergarten anagoria.JPG",
-"title": "In the Conservatory",
-"description": "painting by Édouard Manet in the Alte Nationalgalerie, Berlin",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1879",
-"collection": [
-"Alte Nationalgalerie"
-],
-"location": [
-"Alte Nationalgalerie"
-],
-"movement": [
-"French Realism"
-],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"woman",
-"man",
-"umbrella",
-"bench"
-],
-"heightCm": 115.0,
-"widthCm": 150.0,
-"enwiki": "In the Conservatory"
-},
-{
-"id": "Q1245431",
-"sitelinks": 14,
-"image": "Luncheon in the Studio - Manet.jpg",
-"title": "Luncheon in the Studio",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1868",
-"collection": [
-"Bavarian State Painting Collections"
-],
-"location": [
-"Neue Pinakothek"
-],
-"movement": [
-"Impressionism",
-"French Realism"
-],
-"genre": [
-"genre art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Léon Leenhoff",
-"Suzanne Manet",
-"Édouard Manet",
-"body armor",
-"boater",
-"table",
-"tablecloth",
-"top hat",
-"lunch",
-"woman",
-"man",
-"gaze towards the viewer"
-],
-"heightCm": 118.3,
-"widthCm": 154.0,
-"enwiki": "Luncheon in the Studio"
-},
-{
-"id": "Q3178376",
-"sitelinks": 13,
-"image": "Edouard Manet 005.jpg",
-"title": "The Reading",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1865",
-"collection": [
-"Musée d'Orsay"
-],
-"location": [
-"Musée d'Orsay"
-],
-"movement": [],
-"genre": [
-"genre art",
-"portrait",
-"figure painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Suzanne Manet",
-"Léon Leenhoff",
-"woman",
-"man",
-"gaze towards the viewer",
-"bijou",
-"entertainment",
-"reading",
-"book",
-"musician",
-"plant",
-"curtain"
-],
-"heightCm": 61.0,
-"widthCm": 73.0,
-"enwiki": "The Reading (Manet)"
-},
-{
-"id": "Q72650",
-"sitelinks": 12,
-"image": "Mademoiselle V. . . in the Costume of an Espada MET DT859.jpg",
-"title": "Mademoiselle V. . . in the Costume of an Espada",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1862",
-"collection": [
-"Metropolitan Museum of Art"
-],
-"location": [
-"Metropolitan Museum of Art"
-],
-"movement": [],
-"genre": [
-"genre art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Victorine Meurent",
-"standing",
-"woman",
-"transvestism",
-"matador",
-"traje de luces",
-"breeches",
-"stocking",
-"bullfighting",
-"sword",
-"picador",
-"ruedo"
-],
-"heightCm": 165.1,
-"widthCm": 127.6,
-"enwiki": "Mademoiselle V. in the Costume of an Espada"
-},
-{
-"id": "Q1163504",
-"sitelinks": 12,
-"image": "Masked Ball at the Opera (1873) Edouard Manet (National Gallery of Art, Washington D.C.).jpg",
-"title": "Masked Ball at the Opera",
-"description": "painting by Edouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1873",
-"collection": [],
-"location": [],
-"movement": [],
-"genre": [
-"genre art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"masquerade ball",
-"opera house",
-"top hat",
-"mask"
-],
-"heightCm": 59.1,
-"widthCm": 72.5,
-"enwiki": "Masked Ball at the Opera House"
-},
-{
-"id": "Q1844748",
-"sitelinks": 12,
-"image": "Édouard Manet - L'Enfant à l'épée.jpg",
-"title": "Boy Carrying a Sword",
-"description": "painting by Edouard Manet (MET, 89.21.2)",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1861",
-"collection": [
-"Metropolitan Museum of Art"
-],
-"location": [
-"Metropolitan Museum of Art"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"gaze towards the viewer",
-"boy",
-"sword",
-"belt"
-],
-"heightCm": 131.1,
-"widthCm": 93.4,
-"enwiki": "Boy Carrying a Sword"
-},
-{
-"id": "Q15290965",
-"sitelinks": 12,
-"image": "Edouard Manet Boating.jpg",
-"title": "Boating",
-"description": "painting by Edouard Manet (MET, 29.100.115)",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1874",
-"collection": [
-"Metropolitan Museum of Art"
-],
-"location": [
-"Metropolitan Museum of Art"
-],
-"movement": [
-"realism",
-"Impressionism"
-],
-"genre": [
-"genre art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"man",
-"boat",
-"Seine",
-"Argenteuil",
-"woman",
-"sailboat",
-"sail",
-"rope",
-"straw hat",
-"headdress",
-"tiller"
-],
-"heightCm": 97.2,
-"widthCm": 130.2,
-"enwiki": "Boating (Manet)"
-},
-{
-"id": "Q18625546",
-"sitelinks": 11,
-"image": "Edouard Manet Automne Mery Laurent.jpg",
-"title": "Autumn",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1881",
-"collection": [
-"Museum of Fine Arts of Nancy"
-],
-"location": [
-"Museum of Fine Arts of Nancy"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"woman",
-"wallpaper",
-"Méry Laurent"
-],
-"heightCm": 73.0,
-"widthCm": 51.0,
-"enwiki": "Autumn (Manet)"
-},
-{
-"id": "Q44124",
-"sitelinks": 11,
-"image": "Lola de Valence (1862) - Edouard Manet (Musée d'Orsay, Paris).jpg",
-"title": "Lola de Valence",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1862",
-"collection": [
-"Musée d'Orsay"
-],
-"location": [
-"Musée d'Orsay"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"woman",
-"dress",
-"dancer",
-"hand fan",
-"Spanish costume",
-"standing",
-"bracelet",
-"black hair",
-"smile",
-"eyebrow",
-"veil",
-"akimbo"
-],
-"heightCm": 123.0,
-"widthCm": 92.0,
-"enwiki": "Lola de Valence"
-},
-{
-"id": "Q154653",
-"sitelinks": 11,
-"image": "Édouard Manet, French - The Battle of the U.S.S. \"Kearsarge\" and the C.S.S. \"Alabama\" - Google Art Project.jpg",
-"title": "The Battle of the Kearsarge and the Alabama",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1865",
-"collection": [
-"Philadelphia Museum of Art"
-],
-"location": [
-"Philadelphia Museum of Art"
-],
-"movement": [],
-"genre": [
-"battle painting",
-"marine art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Battle of Cherbourg"
-],
-"heightCm": 137.897,
-"widthCm": 129.007,
-"enwiki": "The Battle of the Kearsarge and the Alabama"
-},
-{
-"id": "Q661803",
-"sitelinks": 11,
-"image": "Manet Self-Portrait with Palette v3.jpg",
-"title": "Self-Portrait with Palette",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1879",
-"collection": [],
-"location": [],
-"movement": [],
-"genre": [
-"self-portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Édouard Manet",
-"hat",
-"jacket",
-"beard",
-"palette",
-"paintbrush"
-],
-"heightCm": 83.0,
-"widthCm": 67.0,
-"enwiki": "Self-Portrait with Palette (Manet)"
-},
-{
-"id": "Q1632817",
-"sitelinks": 11,
-"image": "Edouard Manet 031.jpg",
-"title": "At the Père Lathuille Restaurant",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1879",
-"collection": [
-"Musée des Beaux-Arts de Tournai"
-],
-"location": [
-"Musée des Beaux-Arts de Tournai"
-],
-"movement": [],
-"genre": [
-"genre art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"woman",
-"man",
-"table",
-"tree",
-"elegance",
-"restaurant",
-"plant",
-"waiter",
-"glass",
-"wine"
-],
-"heightCm": 92.0,
-"widthCm": 112.0,
-"enwiki": "Chez le Père Lathuille"
-},
-{
-"id": "Q3231193",
-"sitelinks": 11,
-"image": "Boy Blowing Bubbles Edouard Manet.jpg",
-"title": "Boy blowing bubbles",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1867",
-"collection": [
-"Calouste Gulbenkian Museum"
-],
-"location": [
-"Calouste Gulbenkian Museum"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Léon Leenhoff",
-"soap bubble"
-],
-"heightCm": 100.5,
-"widthCm": 81.4,
-"enwiki": "Boy Blowing Bubbles"
-},
-{
-"id": "Q15973357",
-"sitelinks": 11,
-"image": "Edouard Manet - Asparagus - Google Art Project.jpg",
-"title": "L'Asperge",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1880",
-"collection": [
-"Department of Paintings of the Louvre",
-"Musée d'Orsay"
-],
-"location": [
-"Musée d'Orsay"
-],
-"movement": [],
-"genre": [
-"still life"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"asparagus",
-"Asparagus officinalis"
-],
-"heightCm": 16.0,
-"widthCm": 21.0,
-"enwiki": "A Sprig of Asparagus"
-},
-{
-"id": "Q39226",
-"sitelinks": 10,
-"image": "Straßensängerin (1862) - Edouard Manet (Museum of Fine Arts, Boston).jpg",
-"title": "Street Singer",
-"description": "1862 painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1862",
-"collection": [
-"Museum of Fine Arts Boston"
-],
-"location": [
-"Museum of Fine Arts Boston"
-],
-"movement": [],
-"genre": [
-"portrait",
-"genre art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"singer",
-"guitar",
-"Victorine Meurent"
-],
-"heightCm": 171.1,
-"widthCm": 105.8,
-"enwiki": "The Street Singer (Manet)"
-},
-{
-"id": "Q126467",
-"sitelinks": 10,
-"image": "Portrait of M. and Mme. Auguste Manet (1860) - Edouard Manet (Musée d'Orsay, Paris).jpg",
-"title": "Portrait of Monsieur and Madame Auguste Manet",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1860",
-"collection": [
-"Musée d'Orsay"
-],
-"location": [
-"Musée d'Orsay"
-],
-"movement": [],
-"genre": [
-"double portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Auguste Manet",
-"man",
-"beard",
-"bijou",
-"headgear",
-"scale",
-"family",
-"woman",
-"magistrate",
-"basket",
-"container",
-"sitting"
-],
-"heightCm": 111.5,
-"widthCm": 93.0,
-"enwiki": "Portrait of Monsieur and Madame Manet"
-},
-{
-"id": "Q2860945",
-"sitelinks": 10,
-"image": "Edouard Manet 003.jpg",
-"title": "Argenteuil",
-"description": "painting by Édouard Manet, 1874",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1874",
-"collection": [
-"Musée des Beaux-Arts de Tournai"
-],
-"location": [
-"Musée des Beaux-Arts de Tournai"
-],
-"movement": [
-"Impressionism"
-],
-"genre": [
-"genre art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Argenteuil"
-],
-"heightCm": 148.5,
-"widthCm": 114.5,
-"enwiki": "Argenteuil (Manet)"
-},
-{
-"id": "Q2977843",
-"sitelinks": 10,
-"image": "Monet Painting on His Studio Boat Edouard Manet 1874.jpg",
-"title": "Claude Monet painting in his studio boat",
-"description": "painting by Édouard Manet, Neue Pinakothek, Munich",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1874",
-"collection": [
-"Bavarian State Painting Collections"
-],
-"location": [
-"Neue Pinakothek"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Claude Monet",
-"Seine",
-"Pont d'Argenteuil",
-"man"
-],
-"heightCm": 82.7,
-"widthCm": 105.0,
-"enwiki": "Claude Monet Painting in his Studio"
-},
-{
-"id": "Q3203711",
-"sitelinks": 10,
-"image": "Edouard Manet 073 (Toter Torero).jpg",
-"title": "The Dead Toreador",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1864",
-"collection": [],
-"location": [],
-"movement": [
-"Impressionism",
-"French Realism"
-],
-"genre": [
-"genre art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"corpse",
-"man",
-"lying",
-"bullfighter",
-"brown hair",
-"stocking",
-"breeches",
-"sash",
-"vest",
-"matador",
-"traje de luces",
-"sword"
-],
-"heightCm": 75.9,
-"widthCm": 153.3,
-"enwiki": "The Dead Man (Manet)"
-},
-{
-"id": "Q665028",
-"sitelinks": 9,
-"image": "Édouard Manet - Le Grand Duc - 61 - Foundation E.G. Bührle Collection.jpg",
-"title": "Dead Eagle Owl",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1881",
-"collection": [
-"Foundation E.G. Bührle Collection",
-"Kunsthaus Zürich"
-],
-"location": [
-"Foundation E.G. Bührle Collection"
-],
-"movement": [],
-"genre": [
-"still life"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Eurasian Eagle-owl",
-"carrion",
-"meat hanging"
-],
-"heightCm": 97.0,
-"widthCm": 64.0,
-"enwiki": "Dead Eagle Owl"
-},
-{
-"id": "Q942276",
-"sitelinks": 9,
-"image": "Édouard Manet - The Races at Longchamp - 1922.424 - Art Institute of Chicago.jpg",
-"title": "The Races at Longchamp",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1866",
-"collection": [
-"Art Institute of Chicago"
-],
-"location": [
-"Art Institute of Chicago"
-],
-"movement": [],
-"genre": [
-"genre art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Longchamp Racecourse",
-"horse race"
-],
-"heightCm": 44.0,
-"widthCm": 84.0,
-"enwiki": "The Races at Longchamp"
-},
-{
-"id": "Q2974978",
-"sitelinks": 9,
-"image": "Ed. Manet. Clair de lune sur le port de Boulogne.jpg",
-"title": "Clair de lune sur le port de Boulogne",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1869",
-"collection": [
-"Musée d'Orsay"
-],
-"location": [
-"Musée d'Orsay"
-],
-"movement": [],
-"genre": [
-"landscape painting",
-"figure painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"moonlight",
-"landscape",
-"port",
-"sailing ship"
-],
-"heightCm": 82.0,
-"widthCm": 101.0,
-"enwiki": "The Port of Boulogne by Moonlight"
-},
-{
-"id": "Q3505997",
-"sitelinks": 9,
-"image": "Édouard Manet - Madame Manet au piano.jpg",
-"title": "Madame Manet at the Piano",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "c.1869",
-"collection": [
-"Musée d'Orsay",
-"Department of Paintings of the Louvre"
-],
-"location": [
-"Musée d'Orsay"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Suzanne Manet",
-"woman",
-"drawing room",
-"dress",
-"chignon",
-"grand piano",
-"pianist",
-"sheet music",
-"dado",
-"mirror",
-"overweight",
-"musician"
-],
-"heightCm": 38.0,
-"widthCm": 46.5,
-"enwiki": "Madame Manet at the Piano"
-},
-{
-"id": "Q7720924",
-"sitelinks": 9,
-"image": "Edouard Manet - At the Café - Walters 37893.jpg",
-"title": "The Café-Concert",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1878",
-"collection": [
-"Walters Art Museum"
-],
-"location": [
-"Walters Art Museum"
-],
-"movement": [],
-"genre": [
-"genre art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"café-chantant"
-],
-"heightCm": 47.3,
-"widthCm": 39.1,
-"enwiki": "The Café-Concert"
-},
-{
-"id": "Q7759156",
-"sitelinks": 9,
-"image": "Manet, Edouard - The Rabbit (1881).png",
-"title": "The Rabbit",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1881",
-"collection": [
-"Amgueddfa Cymru – Museum Wales"
-],
-"location": [
-"National Museum Cardiff"
-],
-"movement": [],
-"genre": [
-"still life"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"rabbit",
-"window",
-"meat hanging",
-"vine"
-],
-"heightCm": 97.5,
-"widthCm": 61.0,
-"enwiki": "The Rabbit (Manet 1881)"
-},
-{
-"id": "Q18208688",
-"sitelinks": 9,
-"image": "Édouard Manet Chez Tortoni.jpg",
-"title": "Chez Tortoni",
-"description": "stolen painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1875",
-"collection": [
-"Isabella Stewart Gardner Museum"
-],
-"location": [
-"Isabella Stewart Gardner Museum"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Tortoni"
-],
-"heightCm": 26.0,
-"widthCm": 34.0,
-"enwiki": "Chez Tortoni"
-},
-{
-"id": "Q18223037",
-"sitelinks": 9,
-"image": "Edouard Manet Bunch of Asparagus.jpg",
-"title": "A Bundle of Asparagus",
-"description": "painting by Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1880",
-"collection": [
-"Wallraf–Richartz Museum",
-"Metropolitan Museum of Art"
-],
-"location": [
-"Wallraf–Richartz Museum"
-],
-"movement": [
-"Impressionism"
-],
-"genre": [
-"still life"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"asparagus"
-],
-"heightCm": 46.0,
-"widthCm": 55.0,
-"enwiki": "A Bundle of Asparagus"
-},
-{
-"id": "Q113262",
-"sitelinks": 8,
-"image": "Jeune Homme en costume de majo (1863) - Edouard Manet (MET, New York).jpg",
-"title": "Young man in Mayo costume",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1863",
-"collection": [
-"Metropolitan Museum of Art"
-],
-"location": [
-"Metropolitan Museum of Art"
-],
-"movement": [
-"academic art"
-],
-"genre": [
-"genre art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"majo / maja",
-"man",
-"standing",
-"walking stick",
-"disguise",
-"breeches",
-"bolero",
-"hat",
-"vest",
-"belt",
-"Shenandoah",
-"brown hair"
-],
-"heightCm": 188.0,
-"widthCm": 125.0,
-"enwiki": "Young Man Dressed as a Majo"
-},
-{
-"id": "Q942523",
-"sitelinks": 8,
-"image": "Édouard Manet - Young Lady in 1866 - Google Art Project.jpg",
-"title": "Young Lady in 1866",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1866",
-"collection": [
-"Metropolitan Museum of Art"
-],
-"location": [
-"Metropolitan Museum of Art"
-],
-"movement": [
-"academic art"
-],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Victorine Meurent",
-"standing",
-"red hair",
-"dress",
-"pendant",
-"Psittacidae",
-"perch",
-"part",
-"woman",
-"portrait",
-"parrot"
-],
-"heightCm": 185.1,
-"widthCm": 128.6,
-"enwiki": "A Young Lady in 1866"
-},
-{
-"id": "Q957664",
-"sitelinks": 8,
-"image": "A Game of Croquet (SM 1476).png",
-"title": "The Croquet Game",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1873",
-"collection": [
-"Städel Museum"
-],
-"location": [
-"Städel Museum"
-],
-"movement": [],
-"genre": [
-"genre art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"watering can",
-"croquet",
-"woman",
-"man",
-"hat",
-"grass",
-"Alfred Stevens",
-"Victorine Meurent"
-],
-"heightCm": 72.5,
-"widthCm": 106.0,
-"enwiki": "The Croquet Game"
-},
-{
-"id": "Q1551926",
-"sitelinks": 8,
-"image": "Edouard Manet - Stéphane Mallarmé - Google Art Project.jpg",
-"title": "Portrait of Stéphane Mallarmé",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1876",
-"collection": [
-"Department of Paintings of the Louvre",
-"Musée d'Orsay"
-],
-"location": [
-"Musée d'Orsay"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Stéphane Mallarmé",
-"cigar",
-"chaise longue",
-"frock coat",
-"walrus moustache",
-"paper",
-"smoking",
-"sitting",
-"brown hair",
-"man",
-"cigarette"
-],
-"heightCm": 27.0,
-"widthCm": 36.0,
-"enwiki": "Portrait of Stéphane Mallarmé"
-},
-{
-"id": "Q3205630",
-"sitelinks": 8,
-"image": "L'Evasion de Rochefort - Edouard Manet (Kunsthaus Zürich).jpg",
-"title": "Rochefort's Escape",
-"description": "painting by Édouard Manet (Kunsthaus Zurich)",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1880",
-"collection": [
-"Kunsthaus Zürich"
-],
-"location": [
-"Kunsthaus Zürich"
-],
-"movement": [],
-"genre": [
-"marine art",
-"history painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"prison escape",
-"Penal colony of New Caledonia",
-"Henri Rochefort",
-"Charles Bastien",
-"Achille Ballière",
-"Paschal Grousset",
-"François Jourde",
-"oar",
-"whaleboat",
-"rudder",
-"wind wave",
-"sailing ship"
-],
-"heightCm": 143.0,
-"widthCm": 114.0,
-"enwiki": "Rochefort's Escape"
-},
-{
-"id": "Q3222563",
-"sitelinks": 8,
-"image": "Edouard Manet 091.jpg",
-"title": "The Folkestone Boat, Boulogne",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1869",
-"collection": [
-"Philadelphia Museum of Art"
-],
-"location": [
-"Philadelphia Museum of Art"
-],
-"movement": [],
-"genre": [
-"genre art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 60.0,
-"widthCm": 73.5,
-"enwiki": "Departure of the Folkestone Steamer"
-},
-{
-"id": "Q3224381",
-"sitelinks": 8,
-"image": "A Matador MET DT1933.jpg",
-"title": "The Matador Saluting",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1866",
-"collection": [
-"Metropolitan Museum of Art"
-],
-"location": [
-"Metropolitan Museum of Art"
-],
-"movement": [
-"academic art"
-],
-"genre": [
-"genre art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Eugène Manet",
-"matador",
-"man",
-"greeting",
-"brown hair",
-"part",
-"sideburns",
-"standing",
-"traje de luces",
-"shoe",
-"stocking",
-"breeches"
-],
-"heightCm": 171.1,
-"widthCm": 113.0,
-"enwiki": "The Matador Saluting"
-},
-{
-"id": "Q7744027",
-"sitelinks": 8,
-"image": "Edouard Manet - Le „Kearsarge“ à Boulogne.jpg",
-"title": "The Kearsarge at Boulogne",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1864",
-"collection": [
-"Metropolitan Museum of Art"
-],
-"location": [
-"Metropolitan Museum of Art"
-],
-"movement": [],
-"genre": [
-"marine art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"USS Kearsarge",
-"sea",
-"sailing ship",
-"ship",
-"boat"
-],
-"heightCm": 81.6,
-"widthCm": 100.0,
-"enwiki": "The Kearsarge at Boulogne"
-},
-{
-"id": "Q26689493",
-"sitelinks": 7,
-"image": "Edouard Manet, Corner of a Café-Concert, ca. 1878-80.jpg",
-"title": "Corner of a Café-Concert",
-"description": "painting by Édouard Manet in the National Gallery, London",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1880",
-"collection": [
-"National Gallery"
-],
-"location": [
-"National Gallery"
-],
-"movement": [],
-"genre": [
-"genre art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"woman"
-],
-"heightCm": 97.1,
-"widthCm": 77.5,
-"enwiki": "Corner of a Café-Concert"
-},
-{
-"id": "Q2494850",
-"sitelinks": 7,
-"image": "The Funeral MET DT1931.jpg",
-"title": "The Funeral",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1869",
-"collection": [
-"Metropolitan Museum of Art"
-],
-"location": [
-"Metropolitan Museum of Art"
-],
-"movement": [],
-"genre": [
-"landscape painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"tree",
-"landscape painting",
-"funeral"
-],
-"heightCm": 72.7,
-"widthCm": 90.5,
-"enwiki": "The Funeral (painting)"
-},
-{
-"id": "Q2752079",
-"sitelinks": 7,
-"image": "Édouard Manet - Le Christ mort et les anges.jpg",
-"title": "The Dead Christ with Angels",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1864",
-"collection": [
-"Metropolitan Museum of Art"
-],
-"location": [
-"Metropolitan Museum of Art"
-],
-"movement": [
-"academic art"
+"Symbolism",
+"cloisonnism",
+"Post-impressionism"
 ],
 "genre": [
 "religious art"
@@ -2079,197 +68,149 @@
 ],
 "depicts": [
 "Jesus Christ",
-"corpse",
-"Holy Wounds",
-"angel",
-"male toplessness",
-"barefoot",
-"man",
-"Lamentation of Christ",
-"aureola",
-"beard",
-"waist-length hair",
-"dress"
+"Chapelle de Trémalo",
+"crucifixion of Jesus"
 ],
-"heightCm": 179.4,
-"widthCm": 149.9,
-"enwiki": "The Dead Christ with Angels"
+"heightCm": 92.07,
+"widthCm": 73.34,
+"enwiki": "The Yellow Christ"
 },
 {
-"id": "Q2984952",
-"sitelinks": 7,
-"image": "Stierkampf (1865-1866) Edouard Manet (Musée d'Orsay, Paris).jpg",
-"title": "Bullfight",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1865",
+"id": "Q3869871",
+"sitelinks": 31,
+"image": "Paul Gauguin, Nafea Faa Ipoipo? (When Will You Marry?) 1892, oil on canvas, 101 x 77 cm.jpg",
+"title": "When Will You Marry?",
+"description": "1892 Paul Gauguin painting",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1892",
 "collection": [
-"Musée d'Orsay"
+"Staechelin collection"
 ],
 "location": [
-"Musée d'Orsay"
+"Kunstmuseum Basel"
 ],
 "movement": [],
 "genre": [
-"animal art",
-"genre art"
+"genre art",
+"portrait",
+"figure painting"
 ],
 "medium": [
 "oil paint",
 "canvas"
 ],
 "depicts": [
-"bull",
-"bullfighting",
-"horse",
-"combat"
-],
-"heightCm": 89.0,
-"widthCm": 109.2,
-"enwiki": "Bullfight (Manet)"
-},
-{
-"id": "Q3399437",
-"sitelinks": 7,
-"image": "Édouard Manet - Pertuiset, le chasseur de lions.jpg",
-"title": "Mister Pertuiset, The Lion Hunter",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1881",
-"collection": [
-"São Paulo Museum of Art"
-],
-"location": [
-"São Paulo Museum of Art"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Eugène Pertuiset",
-"lion",
-"rifle"
-],
-"heightCm": 150.5,
-"widthCm": 171.5,
-"enwiki": "Portrait of Monsieur Pertuiset the Lion-Hunter"
-},
-{
-"id": "Q4373335",
-"sitelinks": 7,
-"image": "Young Boy Peeling a Pear (Édouard Manet) - Nationalmuseum - 18501.tif",
-"title": "Young Boy Peeling a Pear",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1868",
-"collection": [
-"Nationalmuseum"
-],
-"location": [
-"Nationalmuseum"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Léon Leenhoff",
-"Pyrus",
-"man",
-"table",
-"sitting",
-"blond hair",
-"dress shirt",
-"necktie",
-"table knife",
-"part",
-"gaze towards the viewer"
-],
-"heightCm": 85.0,
-"widthCm": 71.0,
-"enwiki": null
-},
-{
-"id": "Q15917726",
-"sitelinks": 7,
-"image": "Manet, Edouard - La Serveuse de Bocks (The Waitress), 1879.jpg",
-"title": "Waitress serving beer",
-"description": "painting by Édouard Manet in the Musée d’Orsay",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1870",
-"collection": [
-"Musée d'Orsay"
-],
-"location": [
-"Musée d'Orsay"
-],
-"movement": [],
-"genre": [
-"genre art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"waiter",
 "woman",
-"brown hair",
-"café-chantant",
-"beer",
-"Bock",
-"standing",
-"cup",
-"earring",
-"apron",
-"dress",
-"man"
+"Tahiti",
+"sitting",
+"Gardenia taitensis"
 ],
-"heightCm": 77.5,
-"widthCm": 64.5,
-"enwiki": "The Waitress (Manet)"
+"heightCm": 101.0,
+"widthCm": 77.0,
+"enwiki": "When Will You Marry?"
 },
 {
-"id": "Q17495108",
-"sitelinks": 7,
-"image": "Berthe Morisot Manet Lille 2918.jpg",
-"title": "Berthe Morisot with a Fan",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1874",
+"id": "Q930535",
+"sitelinks": 23,
+"image": "Paul Gauguin 056.jpg",
+"title": "Tahitian Women on the Beach",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1890",
 "collection": [
-"Musée d'Orsay",
-"Palais des Beaux-Arts de Lille"
+"Musée d'Orsay"
 ],
 "location": [
-"Palais des Beaux-Arts de Lille"
+"Musée d'Orsay"
 ],
-"movement": [],
+"movement": [
+"Post-impressionism"
+],
 "genre": [
+"portrait",
+"genre art",
+"figure painting"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman",
+"beach",
+"sitting",
+"Tahiti",
+"cross-legged sitting",
+"flower"
+],
+"heightCm": 69.0,
+"widthCm": 91.5,
+"enwiki": "Tahitian Women on the Beach"
+},
+{
+"id": "Q1764395",
+"sitelinks": 19,
+"image": "La vision après le sermon (Paul Gauguin).jpg",
+"title": "Vision After the Sermon",
+"description": "oil painting by French artist Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1888",
+"collection": [
+"National Galleries Scotland"
+],
+"location": [
+"Scottish National Gallery"
+],
+"movement": [
+"Pont-Aven School"
+],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"pardon",
+"folk costume of Brittany"
+],
+"heightCm": 72.2,
+"widthCm": 91.0,
+"enwiki": "Vision After the Sermon"
+},
+{
+"id": "Q609572",
+"sitelinks": 18,
+"image": "Paul Gauguin - Manaò tupapaú (Spirit of the Dead Watching) - 1965-1 - Albright–Knox Art Gallery.tiff",
+"title": "Manaò tupapaú",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1892",
+"collection": [
+"Buffalo AKG Art Museum"
+],
+"location": [
+"Buffalo AKG Art Museum"
+],
+"movement": [
+"Post-impressionism"
+],
+"genre": [
+"nude",
+"genre art",
 "portrait"
 ],
 "medium": [
@@ -2277,32 +218,39 @@
 "canvas"
 ],
 "depicts": [
-"Berthe Morisot",
-"hand fan",
-"painter",
-"bijou",
-"woman"
+"nudity",
+"woman",
+"lying",
+"waist-length hair",
+"black hair",
+"buttocks",
+"bed",
+"pillow",
+"gaze",
+"sole",
+"intergluteal cleft",
+"barefoot"
 ],
-"heightCm": 50.5,
-"widthCm": 61.0,
-"enwiki": "Berthe Morisot with a Fan"
+"heightCm": 72.4,
+"widthCm": 92.4,
+"enwiki": "Spirit of the Dead Watching"
 },
 {
-"id": "Q20275577",
-"sitelinks": 6,
-"image": "Édouard Manet - Jesus Mocked by the Soldiers - Google Art Project.jpg",
-"title": "Jesus Mocked by the Soldiers",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1865",
+"id": "Q2504917",
+"sitelinks": 17,
+"image": "Paul Gauguin - The Green Christ (1889).jpg",
+"title": "The Green Christ",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1889",
 "collection": [
-"Art Institute of Chicago"
+"Royal Museums of Fine Arts of Belgium"
 ],
 "location": [
-"Art Institute of Chicago"
+"Royal Museums of Fine Arts of Belgium"
 ],
 "movement": [],
 "genre": [
@@ -2312,28 +260,824 @@
 "oil paint",
 "canvas"
 ],
-"depicts": [],
-"heightCm": 190.8,
-"widthCm": 148.3,
-"enwiki": "Jesus Insulted by the Soldiers"
+"depicts": [
+"calvary",
+"Calvaire de Nizon"
+],
+"heightCm": 92.0,
+"widthCm": 73.5,
+"enwiki": "The Green Christ"
 },
 {
-"id": "Q23787839",
-"sitelinks": 6,
-"image": "Manet, Edouard - Lilacs In A Vase, c.1882.jpg",
-"title": "White Lilacs in a Glass Vase",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "c.1882",
+"id": "Q1627187",
+"sitelinks": 16,
+"image": "Gauguin - Aha Oe Feii? (What? Are You Jealous?) 1892.jpg",
+"title": "Aha Oe Feii?",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1892",
 "collection": [
-"The Nelson-Atkins Museum of Art",
-"Alte Nationalgalerie"
+"Pushkin Museum of Fine Arts"
 ],
 "location": [
-"Alte Nationalgalerie"
+"Pushkin Museum of Fine Arts"
+],
+"movement": [],
+"genre": [
+"genre art",
+"nude"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman",
+"nudity"
+],
+"heightCm": 66.2,
+"widthCm": 89.3,
+"enwiki": "Aha Oe Feii?"
+},
+{
+"id": "Q2093283",
+"sitelinks": 16,
+"image": "Vincent van Gogh zonnebloemen schilderend - s0225V1962 - Van Gogh Museum.jpg",
+"title": "Vincent van Gogh Painting Sunflowers",
+"description": "painting by Paul Gauguin, Van Gogh Museum",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1888",
+"collection": [
+"Van Gogh Museum"
+],
+"location": [
+"Van Gogh Museum"
+],
+"movement": [
+"Post-impressionism"
+],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"hessian"
+],
+"depicts": [
+"Vincent van Gogh",
+"painter",
+"palette",
+"paintbrush",
+"common sunflower",
+"vase",
+"painting",
+"easel",
+"canvas",
+"man"
+],
+"heightCm": 73.0,
+"widthCm": 91.0,
+"enwiki": "Vincent van Gogh Painting Sunflowers"
+},
+{
+"id": "Q1118465",
+"sitelinks": 15,
+"image": "Paul Gauguin Ia Orana Maria (Hail Mary) The Metropolitan Museum of Art1.jpg",
+"title": "Ia Orana Maria",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1891",
+"collection": [
+"Metropolitan Museum of Art"
+],
+"location": [
+"Metropolitan Museum of Art"
+],
+"movement": [
+"Les Nabis"
+],
+"genre": [
+"religious art",
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Mary",
+"angel",
+"woman",
+"Christ Child",
+"boy",
+"mother",
+"vegetation",
+"Jesus Christ",
+"landscape painting",
+"nudity"
+],
+"heightCm": 113.7,
+"widthCm": 87.6,
+"enwiki": "Ia Orana Maria"
+},
+{
+"id": "Q3235403",
+"sitelinks": 14,
+"image": "Paul Gauguin - Deux Tahitiennes.jpg",
+"title": "Two Tahitian Women",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1899",
+"collection": [
+"Metropolitan Museum of Art"
+],
+"location": [
+"Metropolitan Museum of Art"
+],
+"movement": [],
+"genre": [
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman",
+"toplessness",
+"flower",
+"standing",
+"mango",
+"tray",
+"nude"
+],
+"heightCm": 94.0,
+"widthCm": 72.4,
+"enwiki": "Two Tahitian Women"
+},
+{
+"id": "Q4091893",
+"sitelinks": 13,
+"image": "Nevermore de Paul Gauguin (Fondation Vuitton, Paris) (32480723757).jpg",
+"title": "Nevermore",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1897",
+"collection": [
+"Courtauld Institute of Art"
+],
+"location": [
+"Courtauld Institute of Art"
+],
+"movement": [],
+"genre": [
+"nude"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 60.0,
+"widthCm": 161.0,
+"enwiki": "Nevermore (Gauguin)"
+},
+{
+"id": "Q4179482",
+"sitelinks": 13,
+"image": "Paul Gauguin - Tahitian Woman with a Flower - Google Art Project.jpg",
+"title": "Tahitian Woman with a Flower",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1891",
+"collection": [
+"Ny Carlsberg Glyptotek"
+],
+"location": [
+"Ny Carlsberg Glyptotek"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman",
+"flower"
+],
+"heightCm": 70.5,
+"widthCm": 46.5,
+"enwiki": "Tahitian Woman with a Flower"
+},
+{
+"id": "Q4354644",
+"sitelinks": 13,
+"image": "Paul Gauguin - Fatata te Miti (By the Sea) - Google Art Project.jpg",
+"title": "Fatata te Miti",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1892",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman",
+"wind wave",
+"nudity",
+"pareo",
+"sea",
+"tree"
+],
+"heightCm": 67.9,
+"widthCm": 91.5,
+"enwiki": "Fatata te Miti (By the Sea)"
+},
+{
+"id": "Q4528214",
+"sitelinks": 13,
+"image": "Paul Gauguin 001.jpg",
+"title": "Study of a Nude",
+"description": "painting by Paul Gauguin from 1880",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1879",
+"collection": [
+"Ny Carlsberg Glyptotek",
+"Statens Museum for Kunst"
+],
+"location": [
+"Ny Carlsberg Glyptotek"
+],
+"movement": [
+"Impressionism"
+],
+"genre": [
+"nude"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"bedroom",
+"bed",
+"bed sheet",
+"wall",
+"mandolin",
+"tapestry",
+"woman",
+"nudity",
+"sitting",
+"black hair",
+"ugliness",
+"sewing"
+],
+"heightCm": 114.5,
+"widthCm": 79.5,
+"enwiki": "Study of a Nude"
+},
+{
+"id": "Q3622074",
+"sitelinks": 12,
+"image": "Paul Gauguin - Arearea - Google Art Project.jpg",
+"title": "Arearea",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1892",
+"collection": [
+"Musée d'Orsay"
+],
+"location": [
+"Musée d'Orsay"
+],
+"movement": [],
+"genre": [
+"genre art",
+"landscape painting",
+"religious art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Tahiti",
+"dog",
+"woman",
+"recorder",
+"paganism",
+"landscape"
+],
+"heightCm": 74.5,
+"widthCm": 93.5,
+"enwiki": "Arearea"
+},
+{
+"id": "Q4896868",
+"sitelinks": 10,
+"image": "Gauguin - La Belle Angèle (1889).jpg",
+"title": "La Belle Angèle",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1889",
+"collection": [
+"Musée d'Orsay",
+"Degas Collection"
+],
+"location": [
+"Musée d'Orsay"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"folk costume of Brittany",
+"bijou",
+"ceramic",
+"woman",
+"leaf",
+"Pont-Aven",
+"vase",
+"clothing"
+],
+"heightCm": 92.0,
+"widthCm": 73.0,
+"enwiki": "La Belle Angèle"
+},
+{
+"id": "Q7617093",
+"sitelinks": 10,
+"image": "Gauguin, Paul - Still Life with Profile of Laval - Google Art Project.jpg",
+"title": "Still Life with Profile of Laval",
+"description": "painting by Paul Gauguin (1886) Indianapolis Museum of Art",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1886",
+"collection": [],
+"location": [],
+"movement": [
+"cloisonnism",
+"Pont-Aven School"
+],
+"genre": [
+"still life",
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Charles Laval",
+"fruit",
+"table",
+"napkin",
+"wall",
+"crock (dishware)",
+"apple",
+"man"
+],
+"heightCm": 46.0375,
+"widthCm": 38.1,
+"enwiki": "Still Life with Profile of Laval"
+},
+{
+"id": "Q9162690",
+"sitelinks": 10,
+"image": "Gauguin - Self-Portrait with the Yellow Christ (1890-91).jpg",
+"title": "Portrait of the Artist with the Yellow Christ",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1890",
+"collection": [
+"Musée d'Orsay"
+],
+"location": [
+"Musée d'Orsay"
+],
+"movement": [],
+"genre": [
+"self-portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Paul Gauguin",
+"The Yellow Christ"
+],
+"heightCm": 38.0,
+"widthCm": 46.0,
+"enwiki": "Self-Portrait with the Yellow Christ"
+},
+{
+"id": "Q1422666",
+"sitelinks": 9,
+"image": "Paul Gauguin 135.jpg",
+"title": "Vairumati",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1897",
+"collection": [
+"Musée d'Orsay"
+],
+"location": [
+"Musée d'Orsay"
+],
+"movement": [],
+"genre": [
+"genre art",
+"figure painting",
+"portrait"
+],
+"medium": [
+"oil paint",
+"hessian"
+],
+"depicts": [
+"Tahiti",
+"woman",
+"lizard",
+"nudity",
+"bird",
+"sitting"
+],
+"heightCm": 73.0,
+"widthCm": 94.0,
+"enwiki": "Vairumati"
+},
+{
+"id": "Q2872722",
+"sitelinks": 9,
+"image": "Paul Gauguin 111.jpg",
+"title": "Self-portrait with hat",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1893",
+"collection": [
+"Musée d'Orsay"
+],
+"location": [
+"Musée d'Orsay"
+],
+"movement": [],
+"genre": [
+"self-portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Paul Gauguin",
+"man",
+"Manaò tupapaú",
+"painter",
+"hat",
+"musician",
+"painting"
+],
+"heightCm": 46.0,
+"widthCm": 38.0,
+"enwiki": "Self-Portrait in a Hat"
+},
+{
+"id": "Q19894296",
+"sitelinks": 8,
+"image": "Paul Gauguin - The Ancestors of Tehamana OR Tehamana Has Many Parents (Merahi metua no Tehamana) - Google Art Project.jpg",
+"title": "Merahi metua no Tehamana",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1893",
+"collection": [
+"Art Institute of Chicago"
+],
+"location": [
+"Art Institute of Chicago"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"flower",
+"Tahitians",
+"hand fan"
+],
+"heightCm": 76.3,
+"widthCm": 54.3,
+"enwiki": "Merahi metua no Tehamana"
+},
+{
+"id": "Q19984441",
+"sitelinks": 8,
+"image": "The Birth - Te tamari no atua Paul Gauguin 1896.jpg",
+"title": "Te tamari no atua",
+"description": "painting by Paul Gauguin in the Neue Pinakothek, Munich",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1896",
+"collection": [
+"Bavarian State Painting Collections"
+],
+"location": [
+"Neue Pinakothek"
+],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Christ Child",
+"Mary"
+],
+"heightCm": 96.0,
+"widthCm": 131.1,
+"enwiki": "Te tamari no atua"
+},
+{
+"id": "Q3212828",
+"sitelinks": 8,
+"image": "Gauguin - The Siesta (ca. 1892–94) MET DT1952.jpg",
+"title": "The Siesta",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "c.1893",
+"collection": [
+"Metropolitan Museum of Art"
+],
+"location": [
+"Metropolitan Museum of Art"
+],
+"movement": [],
+"genre": [
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman",
+"terrace",
+"picnic",
+"hat",
+"basket",
+"grass",
+"flower",
+"skirt",
+"clothes iron"
+],
+"heightCm": 88.9,
+"widthCm": 116.2,
+"enwiki": "The Siesta (Paul Gauguin)"
+},
+{
+"id": "Q3765980",
+"sitelinks": 8,
+"image": "Paul Gauguin - Mahana no atua (Day of the God) - 1926.198 - Art Institute of Chicago.jpg",
+"title": "Day of the God (Mahana no Atua)",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1894",
+"collection": [
+"Art Institute of Chicago",
+"Degas Collection"
+],
+"location": [
+"Art Institute of Chicago"
+],
+"movement": [
+"Post-impressionism"
+],
+"genre": [
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 68.0,
+"widthCm": 91.0,
+"enwiki": "Mahana no atua"
+},
+{
+"id": "Q6485108",
+"sitelinks": 8,
+"image": "Gauguin, Paul - Landscape near Arles - Google Art Project.jpg",
+"title": "Landscape near Arles",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1888",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"landscape painting"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"mas",
+"Cupressus",
+"haystack",
+"herb",
+"grass",
+"sky",
+"Crau"
+],
+"heightCm": 91.5,
+"widthCm": 72.5,
+"enwiki": "Landscape near Arles"
+},
+{
+"id": "Q9019180",
+"sitelinks": 8,
+"image": "Paul Gauguin 095.jpg",
+"title": "Conversation (Les Parau Parau)",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1891",
+"collection": [
+"Hermitage Museum"
+],
+"location": [
+"Hermitage Museum"
+],
+"movement": [],
+"genre": [
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 70.5,
+"widthCm": 90.3,
+"enwiki": null
+},
+{
+"id": "Q11790258",
+"sitelinks": 8,
+"image": "Paul Gauguin 068.jpg",
+"title": "Sacred Spring: Sweet Dreams (Nave nave moe)",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1894",
+"collection": [
+"Hermitage Museum"
+],
+"location": [
+"Hermitage Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 74.0,
+"widthCm": 100.0,
+"enwiki": "Nave nave moe"
+},
+{
+"id": "Q60024293",
+"sitelinks": 8,
+"image": "The Call (1902) by Paul Gauguin. Original from The Cleveland Museum of Art. Digitally enhanced by rawpixel. (50623698536).jpg",
+"title": "The Call",
+"description": "painting by Paul Gauguin (French, 1848-1903) (1943.392)",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1902",
+"collection": [
+"Cleveland Museum of Art"
+],
+"location": [
+"Cleveland Museum of Art"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman",
+"vegetation",
+"stream",
+"tree"
+],
+"heightCm": 131.3,
+"widthCm": 89.5,
+"enwiki": "The Call (painting)"
+},
+{
+"id": "Q20968648",
+"sitelinks": 7,
+"image": "Paul Gauguin 121.jpg",
+"title": "Still Life with Head-Shaped Vase and Japanese Woodcut",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1889",
+"collection": [
+"Tehran Museum of Contemporary Art"
+],
+"location": [
+"Tehran Museum of Contemporary Art"
 ],
 "movement": [],
 "genre": [
@@ -2345,121 +1089,204 @@
 ],
 "depicts": [
 "vase",
-"Syringa vulgaris"
+"flower"
 ],
-"heightCm": 54.0,
-"widthCm": 42.0,
-"enwiki": "White Lilacs in a Glass Vase"
+"heightCm": 72.4,
+"widthCm": 93.7,
+"enwiki": "Still Life with Head-Shaped Vase and Japanese Woodcut"
 },
 {
-"id": "Q23926235",
-"sitelinks": 6,
-"image": "Manet-Marguerite-Gauthier-Lyon.jpg",
-"title": "Portrait of Marguerite Gauthier-Lathuille",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1878",
+"id": "Q780986",
+"sitelinks": 7,
+"image": "Gauguin - Café at Arles (Night Café at Arles) 1888.jpg",
+"title": "The Night Café in Arles",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1888",
 "collection": [
-"Museum of Fine Arts of Lyon"
+"Pushkin Museum of Fine Arts"
 ],
 "location": [
-"Museum of Fine Arts of Lyon"
+"Pushkin Museum of Fine Arts"
 ],
-"movement": [],
+"movement": [
+"Post-impressionism"
+],
 "genre": [
-"portrait"
-],
-"medium": [
-"canvas",
-"oil paint"
-],
-"depicts": [
-"hat"
-],
-"heightCm": 61.0,
-"widthCm": 50.5,
-"enwiki": "Portrait of Marguerite Gauthier-Lathuille"
-},
-{
-"id": "Q28479786",
-"sitelinks": 6,
-"image": "MANET Le Christ Jardinier.jpg",
-"title": "The Christ as a Gardener",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "c.1856",
-"collection": [],
-"location": [],
-"movement": [],
-"genre": [
-"religious art"
+"genre art"
 ],
 "medium": [
 "oil paint",
 "canvas"
 ],
 "depicts": [
-"Jesus Christ"
+"woman",
+"French",
+"costume of Pays d'Arles",
+"sitting",
+"table",
+"soda siphon",
+"sugar",
+"cup with stem",
+"saucer",
+"café",
+"pool",
+"smoke"
 ],
-"heightCm": 68.072,
-"widthCm": 56.895999999999994,
-"enwiki": "Christ the Gardener"
+"heightCm": 72.0,
+"widthCm": 92.0,
+"enwiki": null
 },
 {
-"id": "Q51882612",
-"sitelinks": 6,
-"image": "Édouard Manet - Madame Manet in the Conservatory - NG.M.01286 - National Museum of Art, Architecture and Design.jpg",
-"title": "Madame Manet in the Conservatory",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1879",
+"id": "Q3208973",
+"sitelinks": 7,
+"image": "Paul Gauguin (French - Arii Matamoe (The Royal End) - Google Art Project.jpg",
+"title": "The Royal End",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1892",
 "collection": [
-"National Gallery of Norway",
-"National Museum of Art, Architecture and Design"
+"J. Paul Getty Museum"
 ],
 "location": [
-"National Museum of Art, Architecture and Design"
+"Getty Center"
 ],
 "movement": [],
 "genre": [
-"portrait"
+"catafalque portrait"
 ],
 "medium": [
 "oil paint",
 "canvas"
 ],
 "depicts": [
-"Suzanne Manet"
+"human head",
+"Tahitians",
+"cushion",
+"table",
+"palace"
 ],
-"heightCm": 81.5,
-"widthCm": 100.0,
-"enwiki": "Madame Manet in the Conservatory"
+"heightCm": 45.1,
+"widthCm": 74.3,
+"enwiki": "Arii Matamoe"
 },
 {
-"id": "Q978841",
-"sitelinks": 6,
-"image": "Édouard Manet - Effet de neige à Petit–Montrouge.jpg",
-"title": "Effect of Snow on Petit-Montrouge",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1870",
+"id": "Q3780813",
+"sitelinks": 7,
+"image": "Paul Gauguin 112.jpg",
+"title": "Self-portrait with Portrait of Bernard",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1888",
 "collection": [
-"Amgueddfa Cymru – Museum Wales"
+"Van Gogh Museum"
 ],
 "location": [
-"National Museum Cardiff"
+"Van Gogh Museum"
+],
+"movement": [],
+"genre": [
+"self-portrait",
+"double portrait",
+"historiated portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Paul Gauguin",
+"Émile Bernard"
+],
+"heightCm": 44.5,
+"widthCm": 50.3,
+"enwiki": null
+},
+{
+"id": "Q4179466",
+"sitelinks": 7,
+"image": "Gauguin, Paul - Woman Holding a Fruit (Eu haere ia oe).jpg",
+"title": "Eu haere ia oe",
+"description": "painting by Paul Gauguin at Hermitage Museum in Saint Petersburg, Russia",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1893",
+"collection": [
+"Hermitage Museum"
+],
+"location": [
+"Hermitage Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman"
+],
+"heightCm": 92.5,
+"widthCm": 73.5,
+"enwiki": null
+},
+{
+"id": "Q4182317",
+"sitelinks": 7,
+"image": "Gauguin Arearea no varua ino.jpg",
+"title": "Arearea no varua ino",
+"description": "Reclining Tahitian Women",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1894",
+"collection": [
+"Ny Carlsberg Glyptotek"
+],
+"location": [
+"Ny Carlsberg Glyptotek"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman"
+],
+"heightCm": 60.0,
+"widthCm": 98.0,
+"enwiki": "Arearea no varua ino"
+},
+{
+"id": "Q5412116",
+"sitelinks": 7,
+"image": "Paul Gauguin - Landscape with a Pig and a Horse (Hiva Oa) - Google Art Project.jpg",
+"title": "Hiva Oa",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1903",
+"collection": [
+"Finnish National Gallery"
+],
+"location": [
+"Ateneum"
 ],
 "movement": [],
 "genre": [
@@ -2470,32 +1297,79 @@
 "canvas"
 ],
 "depicts": [
-"snow",
-"Saint-Pierre-de-Montrouge"
+"Cheval des Marquises"
 ],
-"heightCm": 59.7,
-"widthCm": 49.7,
-"enwiki": "Effect of Snow on Petit-Montrouge"
+"heightCm": 75.0,
+"widthCm": 67.0,
+"enwiki": "Landscape with a Pig and a Horse"
 },
 {
-"id": "Q1810341",
-"sitelinks": 6,
-"image": "Édouard Manet - Le petit Lange.jpg",
-"title": "Little Lange",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1861",
+"id": "Q5745603",
+"sitelinks": 7,
+"image": "Paul Gauguin 016.jpg",
+"title": "Paysannes bretonnes",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1894",
 "collection": [
-"Staatliche Kunsthalle Karlsruhe"
+"Musée d'Orsay",
+"Department of Paintings of the Louvre"
 ],
 "location": [
-"Staatliche Kunsthalle Karlsruhe"
+"Musée d'Orsay"
 ],
 "movement": [
-"Impressionism"
+"Pont-Aven School"
+],
+"genre": [
+"figure painting",
+"genre art",
+"landscape painting"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"peasant",
+"woman",
+"Bretons",
+"dress",
+"apron",
+"coif",
+"rural area",
+"tree",
+"house",
+"sky",
+"Brittany",
+"field"
+],
+"heightCm": 66.5,
+"widthCm": 92.7,
+"enwiki": "Breton Peasant Women"
+},
+{
+"id": "Q9397534",
+"sitelinks": 7,
+"image": "Te Arii Vahine 1896 Paul Gauguin.jpg",
+"title": "The King's Wife",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1896",
+"collection": [
+"Pushkin Museum of Fine Arts"
+],
+"location": [
+"Pushkin Museum of Fine Arts"
+],
+"movement": [
+"Post-impressionism"
 ],
 "genre": [
 "portrait"
@@ -2505,34 +1379,475 @@
 "canvas"
 ],
 "depicts": [
-"boy",
-"hat",
-"Sunday best",
-"poncho",
-"shirt",
-"leggings",
-"standing"
+"woman"
 ],
-"heightCm": 117.0,
-"widthCm": 71.0,
-"enwiki": "Little Lange"
+"heightCm": 97.0,
+"widthCm": 130.0,
+"enwiki": "The King's Wife (painting)"
 },
 {
-"id": "Q2997933",
-"sitelinks": 6,
-"image": "Édouard Manet - Bullfight - 1937.1019 - Art Institute of Chicago.jpg",
-"title": "The Bullfight",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1865",
+"id": "Q11690352",
+"sitelinks": 7,
+"image": "Gauguin-christ-in-garden.jpg",
+"title": "Christ in the Garden of Olives",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1889",
 "collection": [
-"Art Institute of Chicago"
+"Norton Museum of Art"
 ],
 "location": [
-"Art Institute of Chicago"
+"Norton Museum of Art"
+],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 72.4,
+"widthCm": 91.4,
+"enwiki": "Christ in the Garden of Olives (Gauguin)"
+},
+{
+"id": "Q97730676",
+"sitelinks": 7,
+"image": "Nature morte de P. Gauguin (MAMC, Strasbourg) (29036905531).jpg",
+"title": "Still Life with a Sketch after Delacroix",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "c.1887",
+"collection": [
+"Strasbourg Museum of Modern and Contemporary Art"
+],
+"location": [
+"Strasbourg Museum of Modern and Contemporary Art"
+],
+"movement": [],
+"genre": [
+"still life"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"mango"
+],
+"heightCm": 45.0,
+"widthCm": 30.0,
+"enwiki": "Still Life with a Sketch after Delacroix"
+},
+{
+"id": "Q20190042",
+"sitelinks": 6,
+"image": "Paul Gauguin - Self-Portrait with Halo and Snake.jpg",
+"title": "Self-Portrait",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1889",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"self-portrait"
+],
+"medium": [
+"oil paint",
+"wood"
+],
+"depicts": [
+"Paul Gauguin",
+"aureola",
+"snake"
+],
+"heightCm": 79.2,
+"widthCm": 51.3,
+"enwiki": "Self-Portrait with Halo and Snake"
+},
+{
+"id": "Q28016569",
+"sitelinks": 6,
+"image": "Gauguin - Der Violoncellist Upaupa Schneklud 1894.jpg",
+"title": "The Player Schneklud",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1894",
+"collection": [
+"Baltimore Museum of Art"
+],
+"location": [
+"Baltimore Museum of Art"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Frédéric Guillaume Schneklüd"
+],
+"heightCm": 73.5,
+"widthCm": 52.5,
+"enwiki": "The Cellist (painting)"
+},
+{
+"id": "Q3203818",
+"sitelinks": 6,
+"image": "Paul Gauguin 029.jpg",
+"title": "The Woodcutter",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1891",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"axe",
+"pareo"
+],
+"heightCm": 92.7,
+"widthCm": 70.0,
+"enwiki": "A Man with an Axe"
+},
+{
+"id": "Q4177651",
+"sitelinks": 6,
+"image": "Gauguin - Vairumati tei oa (1892).jpg",
+"title": "Vairumati tei oa",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1892",
+"collection": [
+"Pushkin Museum of Fine Arts"
+],
+"location": [
+"Pushkin Museum of Fine Arts"
+],
+"movement": [],
+"genre": [
+"nude",
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman"
+],
+"heightCm": 91.0,
+"widthCm": 68.0,
+"enwiki": "Vairumati tei Oa"
+},
+{
+"id": "Q17492643",
+"sitelinks": 6,
+"image": "Paul Gauguin - Schuffenecker's Studio - Google Art Project.jpg",
+"title": "Schuffenecker's Studio",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1889",
+"collection": [
+"Musée d'Orsay"
+],
+"location": [
+"Musée d'Orsay"
+],
+"movement": [],
+"genre": [
+"family portrait",
+"still life"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Émile Schuffenecker",
+"atelier",
+"painter",
+"family",
+"woman",
+"window",
+"girl",
+"fruit",
+"house",
+"painting",
+"stove",
+"sleep"
+],
+"heightCm": 73.0,
+"widthCm": 92.0,
+"enwiki": "The Schuffenecker Family"
+},
+{
+"id": "Q18599180",
+"sitelinks": 6,
+"image": "Landscape from Bretagne (Paul Gauguin) - Nationalmuseum - 19216.tif",
+"title": "Landscape from Bretagne",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1889",
+"collection": [
+"Nationalmuseum"
+],
+"location": [
+"Nationalmuseum"
+],
+"movement": [],
+"genre": [
+"landscape painting"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"tree",
+"mountain",
+"Brittany"
+],
+"heightCm": 72.5,
+"widthCm": 91.0,
+"enwiki": "Fields by the Sea"
+},
+{
+"id": "Q67158981",
+"sitelinks": 6,
+"image": "Paul Gauguin - Te tiare farani (1891).jpg",
+"title": "The Bunch of Flowers",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1891",
+"collection": [
+"Pushkin Museum of Fine Arts"
+],
+"location": [
+"Pushkin Museum of Fine Arts"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 72.0,
+"widthCm": 92.0,
+"enwiki": "The Bunch of Flowers (Gauguin)"
+},
+{
+"id": "Q104243667",
+"sitelinks": 6,
+"image": "Paul Gauguin - Stillife with Parrots - Pushkin museum.jpg",
+"title": "Still Life with Parrots",
+"description": "painting by Paul Gauguin, Pushkin Museum",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1902",
+"collection": [
+"Pushkin Museum of Fine Arts"
+],
+"location": [
+"Pushkin Museum of Fine Arts"
+],
+"movement": [],
+"genre": [
+"still life"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"parrot"
+],
+"heightCm": 62.0,
+"widthCm": 76.0,
+"enwiki": "Still Life with Exotic Birds"
+},
+{
+"id": "Q48459043",
+"sitelinks": 6,
+"image": "Paul Gauguin - Madame Roulin - 5-1959 - Saint Louis Art Museum.jpg",
+"title": "Madame Roulin",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1888",
+"collection": [
+"Saint Louis Art Museum"
+],
+"location": [
+"Saint Louis Art Museum"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Augustine Roulin"
+],
+"heightCm": 50.5,
+"widthCm": 63.5,
+"enwiki": "Portrait of Madame Roulin"
+},
+{
+"id": "Q20190327",
+"sitelinks": 5,
+"image": "Paul Gauguin - Parau na te Varua ino (1892).jpg",
+"title": "Parau na te Varua ino (Words of the Devil)",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1892",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 91.7,
+"widthCm": 68.5,
+"enwiki": "Parau na te varua ino"
+},
+{
+"id": "Q3337235",
+"sitelinks": 5,
+"image": "Gauguin-Nave nave mahana-Lyon.jpg",
+"title": "Nave Nave Mahana",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1896",
+"collection": [
+"Museum of Fine Arts of Lyon"
+],
+"location": [
+"Museum of Fine Arts of Lyon"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint"
+],
+"depicts": [
+"tree",
+"woman",
+"flower",
+"man",
+"nudity",
+"sitting"
+],
+"heightCm": 95.0,
+"widthCm": 130.0,
+"enwiki": "Nave Nave Mahana"
+},
+{
+"id": "Q9081326",
+"sitelinks": 5,
+"image": "Paul Gauguin, 1892, Ta matete (Le Marché), oil on canvas, 73.2 x 91.5 cm, Kunstmuseum Basel.jpg",
+"title": "We Shall Not Go to the Market Today",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1892",
+"collection": [
+"Kunstmuseum Basel"
+],
+"location": [
+"Kunstmuseum Basel"
+],
+"movement": [
+"Post-impressionism"
+],
+"genre": [
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 73.0,
+"widthCm": 92.0,
+"enwiki": null
+},
+{
+"id": "Q11687700",
+"sitelinks": 5,
+"image": "Paul Gauguin - Hina te Fatou (The Moon and the Earth) 1893.jpg",
+"title": "The Moon and the Earth",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1893",
+"collection": [
+"Museum of Modern Art",
+"Degas Collection"
+],
+"location": [
+"Museum of Modern Art"
 ],
 "movement": [],
 "genre": [
@@ -2543,75 +1858,1404 @@
 "canvas"
 ],
 "depicts": [
-"bullfighting"
+"Hina",
+"Earth"
 ],
-"heightCm": 48.0,
-"widthCm": 60.4,
-"enwiki": "Bullfight – Death of the Bull"
+"heightCm": 114.3,
+"widthCm": 62.2,
+"enwiki": null
 },
 {
-"id": "Q3206709",
-"sitelinks": 6,
-"image": "Manet, Edouard - Blonde Woman with Bare Breasts.jpg",
-"title": "La Blonde aux seins nus",
-"description": "painting by Edouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "c.1878",
+"id": "Q18357854",
+"sitelinks": 5,
+"image": "Paul Gauguin 126.jpg",
+"title": "Woman of the Mango",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1892",
 "collection": [
-"Musée d'Orsay",
-"Department of Paintings of the Louvre"
+"Baltimore Museum of Art",
+"Degas Collection"
 ],
 "location": [
-"Musée des Arts Décoratifs"
+"Baltimore Museum of Art"
 ],
 "movement": [
-"Impressionism"
+"Post-impressionism"
 ],
 "genre": [
-"portrait",
-"nude"
+"portrait"
 ],
 "medium": [
 "oil paint",
 "canvas"
 ],
 "depicts": [
-"woman",
-"toplessness",
-"shirt",
-"standing",
-"chestnut hair",
-"blond hair",
-"waist-length hair",
-"hat",
-"veil",
-"flower",
-"breast",
-"areola"
+"mango",
+"woman"
 ],
-"heightCm": 62.5,
-"widthCm": 52.0,
-"enwiki": "Blonde Woman with Bare Breasts"
+"heightCm": 73.0,
+"widthCm": 45.1,
+"enwiki": "Vahine no te vi"
 },
 {
-"id": "Q3207826",
-"sitelinks": 6,
-"image": "Édouard Manet - La corrida.jpg",
-"title": "The Bullfight",
-"description": "Édouard Manet´s painting",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1864",
+"id": "Q67158982",
+"sitelinks": 5,
+"image": "Paul Gauguin - Eiaha 'ohipa (1896).jpg",
+"title": "Not to work",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1896",
 "collection": [
-"The Frick Collection"
+"Pushkin Museum of Fine Arts"
 ],
 "location": [
-"The Frick Collection"
+"Pushkin Museum of Fine Arts"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 65.0,
+"widthCm": 75.0,
+"enwiki": "Eiaha Ohipa"
+},
+{
+"id": "Q67158983",
+"sitelinks": 5,
+"image": "Paul Gauguin 083.jpg",
+"title": "Matamoe (Death), Landscape with Peacocks",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1892",
+"collection": [
+"Pushkin Museum of Fine Arts"
+],
+"location": [
+"Pushkin Museum of Fine Arts"
+],
+"movement": [],
+"genre": [
+"landscape painting"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 115.0,
+"widthCm": 86.0,
+"enwiki": "Landscape with Peacocks (Death)"
+},
+{
+"id": "Q67158985",
+"sitelinks": 5,
+"image": "Paul Gauguin 084.jpg",
+"title": "Landscape, Horse on the Road",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1899",
+"collection": [
+"Pushkin Museum of Fine Arts"
+],
+"location": [
+"Pushkin Museum of Fine Arts"
+],
+"movement": [],
+"genre": [
+"landscape painting"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 94.0,
+"widthCm": 73.0,
+"enwiki": "Landscape, Horse on the Road"
+},
+{
+"id": "Q52252830",
+"sitelinks": 5,
+"image": "Gauguin 1888 La Vague.jpg",
+"title": "The Wave",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1888",
+"collection": [],
+"location": [
+"private collection"
+],
+"movement": [],
+"genre": [
+"landscape painting"
+],
+"medium": [
+"oil paint"
+],
+"depicts": [
+"man",
+"wind wave",
+"beach",
+"rock"
+],
+"heightCm": 60.0,
+"widthCm": 73.0,
+"enwiki": "The Wave (Paul Gauguin)"
+},
+{
+"id": "Q5479918",
+"sitelinks": 4,
+"image": "Gauguin - Auto-retrato (Perto do Gólgota).JPG",
+"title": "Self-portrait (Near Golgotha)",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1896",
+"collection": [
+"São Paulo Museum of Art",
+"São Paulo Museum of Art"
+],
+"location": [
+"São Paulo Museum of Art"
+],
+"movement": [],
+"genre": [
+"self-portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Paul Gauguin",
+"man"
+],
+"heightCm": 75.5,
+"widthCm": 63.0,
+"enwiki": null
+},
+{
+"id": "Q5793788",
+"sitelinks": 4,
+"image": "Paul Gauguin - Contes barbares (1902).jpg",
+"title": "Barbarian Tales",
+"description": "painting by Paul Gauguin in the Museum Folkwang, Essen",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1902",
+"collection": [
+"Museum Folkwang"
+],
+"location": [
+"Museum Folkwang"
+],
+"movement": [],
+"genre": [
+"group portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 150.0,
+"widthCm": 109.0,
+"enwiki": null
+},
+{
+"id": "Q5849763",
+"sitelinks": 4,
+"image": "Gauguin - Bretonisches Dorf im Schnee -1894-95.jpg",
+"title": "Village breton sous la neige",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1894",
+"collection": [
+"Musée d'Orsay",
+"Pont-Aven museum"
+],
+"location": [
+"Pont-Aven museum"
+],
+"movement": [],
+"genre": [
+"landscape painting"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Pont-Aven",
+"Brittany",
+"snow",
+"landscape",
+"village"
+],
+"heightCm": 62.0,
+"widthCm": 87.0,
+"enwiki": null
+},
+{
+"id": "Q11918682",
+"sitelinks": 4,
+"image": "Paul Gauguin - The White Horse - Google Art Project.jpg",
+"title": "The White Horse",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1898",
+"collection": [
+"Musée d'Orsay"
+],
+"location": [
+"Musée d'Orsay"
+],
+"movement": [],
+"genre": [
+"animal art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"tree",
+"horse",
+"watercourse",
+"flower",
+"nudity",
+"landscape",
+"Tahiti"
+],
+"heightCm": 140.0,
+"widthCm": 91.5,
+"enwiki": null
+},
+{
+"id": "Q15875174",
+"sitelinks": 4,
+"image": "Paul Gauguin - Fatata te moua (1892).jpg",
+"title": "Fatata Te Moua (At the Foot of a Mountain)",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1892",
+"collection": [
+"Hermitage Museum"
+],
+"location": [
+"Hermitage Museum"
+],
+"movement": [],
+"genre": [
+"landscape painting"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 68.0,
+"widthCm": 92.0,
+"enwiki": null
+},
+{
+"id": "Q16246631",
+"sitelinks": 4,
+"image": "Gauguin Nature morte à la comtesse de Ninial.jpg",
+"title": "Fruit on a Table with a Small Dog",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1889",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"still life"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"table",
+"fruit"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": "Fruits on a Table"
+},
+{
+"id": "Q86187977",
+"sitelinks": 4,
+"image": "Paul Gauguin - Le Grand Boudha (1899) - Pushkin Museum.jpg",
+"title": "The Great Buddah",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1899",
+"collection": [
+"Pushkin Museum of Fine Arts"
+],
+"location": [
+"Pushkin Museum of Fine Arts"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 134.0,
+"widthCm": 95.0,
+"enwiki": "The Great Buddha (painting)"
+},
+{
+"id": "Q106472143",
+"sitelinks": 4,
+"image": "Gauguin-Rivière-blanche-Grenoble.jpg",
+"title": "The White River",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1888",
+"collection": [
+"Museum of Grenoble"
+],
+"location": [
+"Museum of Grenoble"
+],
+"movement": [
+"Post-impressionism"
+],
+"genre": [
+"landscape painting"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"tree",
+"river",
+"boat",
+"child"
+],
+"heightCm": 72.0,
+"widthCm": 60.0,
+"enwiki": "The White River"
+},
+{
+"id": "Q106823641",
+"sitelinks": 4,
+"image": "Paul Gauguin 093.jpg",
+"title": "Alone",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1893",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman"
+],
+"heightCm": 50.0,
+"widthCm": 73.0,
+"enwiki": "Otahi"
+},
+{
+"id": "Q44848418",
+"sitelinks": 4,
+"image": "Tahitian Woman and Boy.jpg",
+"title": "Tahitian Woman and Boy",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1899",
+"collection": [
+"Norton Simon Museum"
+],
+"location": [
+"Norton Simon Museum"
+],
+"movement": [],
+"genre": [
+"double portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 94.6,
+"widthCm": 61.9,
+"enwiki": "Tahitian Woman and Boy"
+},
+{
+"id": "Q19883440",
+"sitelinks": 3,
+"image": "Paul Gauguin - Te aa no areois - Google Art Project.jpg",
+"title": "The Seed of the Areoi",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1892",
+"collection": [
+"Museum of Modern Art"
+],
+"location": [
+"Museum of Modern Art"
+],
+"movement": [
+"Post-impressionism",
+"Impressionism",
+"primitivism"
+],
+"genre": [
+"portrait"
+],
+"medium": [
+"hessian",
+"oil paint"
+],
+"depicts": [],
+"heightCm": 92.1,
+"widthCm": 72.1,
+"enwiki": null
+},
+{
+"id": "Q21725060",
+"sitelinks": 3,
+"image": "Gauguin, Paul - Pastorales Tahitiennes.jpg",
+"title": "Pastorales tahitiennes",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1892",
+"collection": [
+"Hermitage Museum"
+],
+"location": [
+"Hermitage Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 87.5,
+"widthCm": 113.7,
+"enwiki": null
+},
+{
+"id": "Q21727829",
+"sitelinks": 3,
+"image": "Gauguin, Paul - Three Tahitian Women Against a Yellow Background.jpg",
+"title": "Three Tahitian Women Against a Yellow Background",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1899",
+"collection": [
+"Hermitage Museum"
+],
+"location": [
+"Hermitage Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 68.0,
+"widthCm": 73.5,
+"enwiki": null
+},
+{
+"id": "Q21727951",
+"sitelinks": 3,
+"image": "Gauguin Scène de la vie tahitienne.jpg",
+"title": "Scene from Tahitian Life",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1896",
+"collection": [
+"Hermitage Museum"
+],
+"location": [
+"Hermitage Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 89.0,
+"widthCm": 124.0,
+"enwiki": null
+},
+{
+"id": "Q26710055",
+"sitelinks": 3,
+"image": "Gauguin - Portrait de Madeleine Bernard (1888).jpeg",
+"title": "Portrait of Madeleine Bernard",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1888",
+"collection": [
+"Museum of Grenoble"
+],
+"location": [
+"Museum of Grenoble"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Madeleine Bernard"
+],
+"heightCm": 72.0,
+"widthCm": 58.0,
+"enwiki": "Portrait of Madeleine Bernard"
+},
+{
+"id": "Q27965123",
+"sitelinks": 3,
+"image": "'Piti Teina (Two Sisters)' by Paul Gauguin, 1892, Hermitage.jpg",
+"title": "Piti Teina",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1892",
+"collection": [
+"Hermitage Museum"
+],
+"location": [
+"Hermitage Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 90.5,
+"widthCm": 67.5,
+"enwiki": null
+},
+{
+"id": "Q27968629",
+"sitelinks": 3,
+"image": "Gauguin Tapera mahana.jpg",
+"title": "Taperaa Mahana",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1892",
+"collection": [
+"Hermitage Museum"
+],
+"location": [
+"Hermitage Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 72.3,
+"widthCm": 97.5,
+"enwiki": null
+},
+{
+"id": "Q2876091",
+"sitelinks": 3,
+"image": "Martinique Landscape Paul Gauguin, 1887.jpg",
+"title": "Martinique Landscape",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1887",
+"collection": [
+"National Galleries Scotland"
+],
+"location": [
+"Scottish National Gallery"
+],
+"movement": [],
+"genre": [
+"landscape painting",
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Saint-Pierre Bay"
+],
+"heightCm": 117.0,
+"widthCm": 89.8,
+"enwiki": null
+},
+{
+"id": "Q5550018",
+"sitelinks": 3,
+"image": "Paul Gauguin 045.jpg",
+"title": "The Brooding Woman",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1891",
+"collection": [
+"Worcester Art Museum",
+"Degas Collection"
+],
+"location": [
+"Worcester Art Museum"
+],
+"movement": [],
+"genre": [
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman"
+],
+"heightCm": 91.1,
+"widthCm": 68.7,
+"enwiki": null
+},
+{
+"id": "Q5644804",
+"sitelinks": 3,
+"image": "Paul Gauguin 004.jpg",
+"title": "Annah the Javanese, or The Child-woman Judith Is Not Yet Breached",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1894",
+"collection": [],
+"location": [],
+"movement": [
+"Post-impressionism"
+],
+"genre": [
+"nude",
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"fauteuil",
+"woman",
+"sitting",
+"nudity",
+"footstool",
+"monkey",
+"earring",
+"breast",
+"navel",
+"pubic hair"
+],
+"heightCm": 116.0,
+"widthCm": 81.0,
+"enwiki": null
+},
+{
+"id": "Q8352264",
+"sitelinks": 3,
+"image": "Four Breton Women Paul Gauguin 1886.jpg",
+"title": "Four Breton Women",
+"description": "painting by Paul Gauguin in the Neue Pinakothek, Munich",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1886",
+"collection": [
+"Bavarian State Painting Collections"
+],
+"location": [
+"Neue Pinakothek"
+],
+"movement": [],
+"genre": [
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"folk costume of Brittany"
+],
+"heightCm": 71.8,
+"widthCm": 91.4,
+"enwiki": null
+},
+{
+"id": "Q16993442",
+"sitelinks": 3,
+"image": "Gauguin, Paul - The Flageolet Player on the Cliff - Google Art Project.jpg",
+"title": "The Flageolet Player on the Cliff",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1889",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"genre art",
+"landscape painting"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"scythe",
+"cliff",
+"flageolet",
+"Clohars-Carnoët"
+],
+"heightCm": 70.96125,
+"widthCm": 91.28125,
+"enwiki": "The Flageolet Player on the Cliff"
+},
+{
+"id": "Q18688325",
+"sitelinks": 3,
+"image": "Paul Gauguin - Mata Mua (In Olden Times) - Google Art Project.jpg",
+"title": "Mata Mua",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1892",
+"collection": [
+"Thyssen-Bornemisza Museum"
+],
+"location": [
+"Thyssen-Bornemisza Museum"
+],
+"movement": [
+"Post-impressionism"
+],
+"genre": [
+"genre art",
+"landscape painting",
+"religious art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 91.0,
+"widthCm": 69.0,
+"enwiki": null
+},
+{
+"id": "Q73190657",
+"sitelinks": 3,
+"image": "Paul Gauguin - La Perte du Pucelage (1890–91).jpg",
+"title": "The Loss of Virginity",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1890",
+"collection": [
+"Chrysler Museum of Art"
+],
+"location": [
+"Chrysler Museum of Art"
+],
+"movement": [],
+"genre": [
+"nude",
+"allegory"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Juliette Huais"
+],
+"heightCm": 89.5,
+"widthCm": 130.2,
+"enwiki": null
+},
+{
+"id": "Q121096719",
+"sitelinks": 3,
+"image": "Gauguin Eve Bretonne.jpg",
+"title": "Breton Eve (I)",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1889",
+"collection": [
+"McNay Art Museum"
+],
+"location": [
+"McNay Art Museum"
+],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [
+"watercolor paint",
+"pastel",
+"paper"
+],
+"depicts": [],
+"heightCm": 33.7,
+"widthCm": 31.1,
+"enwiki": null
+},
+{
+"id": "Q28797047",
+"sitelinks": 3,
+"image": "Paul Gauguin - Te Nave Nave Fenua (1892).jpg",
+"title": "Delightful Land (Te Nave Nave Fenua)",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1892",
+"collection": [
+"Ohara Museum of Art"
+],
+"location": [
+"Ohara Museum of Art"
+],
+"movement": [],
+"genre": [
+"nude",
+"religious art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 91.3,
+"widthCm": 72.1,
+"enwiki": null
+},
+{
+"id": "Q21730498",
+"sitelinks": 2,
+"image": "Gauguin Tarari maruru.jpg",
+"title": "Landscape with Two Goats (Tarari Maruru)",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1897",
+"collection": [
+"Hermitage Museum"
+],
+"location": [
+"Hermitage Museum"
+],
+"movement": [],
+"genre": [
+"landscape painting"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"goat"
+],
+"heightCm": 92.5,
+"widthCm": 73.0,
+"enwiki": null
+},
+{
+"id": "Q23940261",
+"sitelinks": 2,
+"image": "Paul Gauguin 035.jpg",
+"title": "The Ham",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1889",
+"collection": [
+"The Phillips Collection"
+],
+"location": [
+"The Phillips Collection"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"ham",
+"onion",
+"platter",
+"table"
+],
+"heightCm": 50.0,
+"widthCm": 58.0,
+"enwiki": null
+},
+{
+"id": "Q27898401",
+"sitelinks": 2,
+"image": "Paul Gauguin 140.jpg",
+"title": "Christmas Night (The Blessing of the Oxen)",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1900",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 70.9676,
+"widthCm": 82.55,
+"enwiki": null
+},
+{
+"id": "Q17491350",
+"sitelinks": 2,
+"image": "Gauguin - Und das Gold ihrer Körper 1901.jpg",
+"title": "Et l'or de leur corps",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1901",
+"collection": [
+"Musée d'Orsay"
+],
+"location": [
+"Musée d'Orsay"
+],
+"movement": [],
+"genre": [
+"figure painting"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"tree",
+"woman",
+"flower",
+"nudity",
+"sitting"
+],
+"heightCm": 67.0,
+"widthCm": 76.5,
+"enwiki": null
+},
+{
+"id": "Q17493299",
+"sitelinks": 2,
+"image": "Paul Gauguin - The Meal - Google Art Project.jpg",
+"title": "The Meal (The Bananas)",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1891",
+"collection": [
+"Musée d'Orsay"
+],
+"location": [
+"Musée d'Orsay"
+],
+"movement": [],
+"genre": [
+"genre art"
+],
+"medium": [
+"oil paint",
+"paper"
+],
+"depicts": [
+"banana",
+"wood",
+"bowl",
+"ceramic",
+"lemon",
+"knife",
+"frieze",
+"fruit",
+"guava",
+"container",
+"meal",
+"Tahiti"
+],
+"heightCm": 72.5,
+"widthCm": 91.5,
+"enwiki": null
+},
+{
+"id": "Q17493569",
+"sitelinks": 2,
+"image": "Paul Gauguin 085.jpg",
+"title": "Les Alyscamps",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1888",
+"collection": [
+"Musée d'Orsay"
+],
+"location": [
+"Musée d'Orsay"
+],
+"movement": [],
+"genre": [
+"landscape painting"
+],
+"medium": [
+"canvas",
+"oil paint"
+],
+"depicts": [
+"The Alyscamps",
+"urban park",
+"watercourse",
+"poplar",
+"autumn",
+"path",
+"person",
+"plant",
+"broad-leaved tree",
+"sky",
+"Saint-Honorat des Alyscamps church",
+"lantern tower"
+],
+"heightCm": 91.6,
+"widthCm": 72.5,
+"enwiki": null
+},
+{
+"id": "Q17495199",
+"sitelinks": 2,
+"image": "Autoportrait à l'ami Daniel, par Paul Gauguin.jpg",
+"title": "Selfportrait, dedicated to his friend Daniel",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1896",
+"collection": [
+"Musée d'Orsay",
+"Musée Hyacinthe-Rigaud"
+],
+"location": [
+"Musée Hyacinthe-Rigaud"
+],
+"movement": [],
+"genre": [
+"self-portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Paul Gauguin",
+"painter"
+],
+"heightCm": 40.0,
+"widthCm": 32.0,
+"enwiki": null
+},
+{
+"id": "Q66025282",
+"sitelinks": 2,
+"image": "Paul Gauguin 009.jpg",
+"title": "Breton boys bathing",
+"description": "1888 painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1888",
+"collection": [
+"Hamburger Kunsthalle"
+],
+"location": [
+"Hamburger Kunsthalle"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 92.0,
+"widthCm": 73.0,
+"enwiki": null
+},
+{
+"id": "Q67609618",
+"sitelinks": 2,
+"image": "Gauguin Stillleben mit Fruchtschale und Zitronen.jpg",
+"title": "Still Life with Bowl of Fruit and Lemons",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1890",
+"collection": [
+"Museum Langmatt Sidney and Jenny Brown Foundation"
+],
+"location": [
+"Museum Langmatt Sidney and Jenny Brown Foundation"
+],
+"movement": [],
+"genre": [
+"still life"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"orange",
+"lemon"
+],
+"heightCm": 50.0,
+"widthCm": 61.0,
+"enwiki": null
+},
+{
+"id": "Q104445844",
+"sitelinks": 2,
+"image": "Paul Gauguin - Vieil homme au bâton (1888).jpg",
+"title": "Old Man with a Stick",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1888",
+"collection": [
+"Musée des Beaux-Arts de la ville de Paris"
+],
+"location": [
+"Petit Palais"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 70.0,
+"widthCm": 45.0,
+"enwiki": null
+},
+{
+"id": "Q106823788",
+"sitelinks": 2,
+"image": "Te Fare (La maison) Paul Gauguin 1892.jpg",
+"title": "Te Fare",
+"description": "painting by Paul Gaughin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1892",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"landscape painting"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Tahiti",
+"house"
+],
+"heightCm": 72.6,
+"widthCm": 91.8,
+"enwiki": "Te Fare"
+},
+{
+"id": "Q107311417",
+"sitelinks": 2,
+"image": "Paul Gauguin 047.jpg",
+"title": "The Boss's Daughter",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1886",
+"collection": [
+"Musée départemental Maurice-Denis"
+],
+"location": [
+"Musée départemental Maurice-Denis"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 55.0,
+"widthCm": 46.0,
+"enwiki": null
+},
+{
+"id": "Q107343185",
+"sitelinks": 2,
+"image": "Gauguin Jeunes Lutteurs.jpg",
+"title": "Young Wrestlers",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1888",
+"collection": [
+"Louvre Abu Dhabi"
+],
+"location": [
+"Louvre Abu Dhabi"
 ],
 "movement": [],
 "genre": [
@@ -2622,72 +3266,147 @@
 "canvas"
 ],
 "depicts": [],
-"heightCm": 47.9,
-"widthCm": 108.9,
-"enwiki": "The Bullfight"
+"heightCm": 93.0,
+"widthCm": 73.0,
+"enwiki": null
 },
 {
-"id": "Q3212521",
-"sitelinks": 6,
-"image": "Édouard Manet, The Rue Mosnier with Flags, 1878.jpg",
-"title": "The Rue Mosnier Dressed with Flags",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1878",
+"id": "Q117708478",
+"sitelinks": 2,
+"image": "Le Chapeau rouge.jpg",
+"title": "Red Hat",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1886",
 "collection": [
-"J. Paul Getty Museum"
+"Musée d'Orsay"
 ],
 "location": [
-"Getty Center"
+"Musée d'Orsay"
 ],
-"movement": [
-"Impressionism",
-"modernism"
-],
+"movement": [],
 "genre": [
-"cityscape"
+"still life"
 ],
 "medium": [
 "oil paint",
 "canvas"
 ],
 "depicts": [
-"rue de Berne",
-"Bastille Day",
-"flag of France",
-"June 30",
-"veteran",
-"crutch",
-"woman",
-"dress",
-"1878",
-"carriage",
-"worker",
-"ladder"
+"hat"
 ],
-"heightCm": 65.4,
-"widthCm": 80.0,
-"enwiki": "The Rue Mosnier Dressed with Flags"
+"heightCm": 44.5,
+"widthCm": 53.0,
+"enwiki": null
 },
 {
-"id": "Q16709550",
-"sitelinks": 6,
-"image": "Édouard Manet - Nina de Callais.jpg",
-"title": "Woman with Fans",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1873",
+"id": "Q35718272",
+"sitelinks": 2,
+"image": "Gauguin 1875 Mette Gauguin dormant sur un canapé.jpg",
+"title": "Mette Asleep on a Sofa",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1875",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Mette Sophie Gad",
+"couch"
+],
+"heightCm": 24.4,
+"widthCm": 32.7,
+"enwiki": "Mette Asleep on a Sofa"
+},
+{
+"id": "Q48977211",
+"sitelinks": 2,
+"image": "Paul Gauguin - Bonjour Monsieur Gauguin (II).jpg",
+"title": "Bonjour Monsieur Gauguin",
+"description": "painting by Paul Gauguin in the Trade Fair Palace, Prague",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1889",
 "collection": [
-"Musée d'Orsay"
+"National Gallery Prague"
 ],
 "location": [
-"Musée d'Orsay"
+"Trade Fair Palace"
+],
+"movement": [],
+"genre": [
+"genre art",
+"self-portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"man",
+"Paul Gauguin"
+],
+"heightCm": 93.0,
+"widthCm": 74.0,
+"enwiki": null
+},
+{
+"id": "Q20268617",
+"sitelinks": 1,
+"image": "Paul Gauguin, No te aha oe riri (Why Are You Angry?), 1896, 1933.1119, Art Institute of Chicago.jpg",
+"title": "Why Are You Angry? (No Te Aha Oe Riri)",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1896",
+"collection": [
+"Art Institute of Chicago"
+],
+"location": [
+"Art Institute of Chicago"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 95.3,
+"widthCm": 130.5,
+"enwiki": null
+},
+{
+"id": "Q20271979",
+"sitelinks": 1,
+"image": "Paul Gauguin - Woman in front of a Still Life by Cézanne - 1925.753 - Art Institute of Chicago.jpg",
+"title": "Woman in Front of a Still Life by Cézanne",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1890",
+"collection": [
+"Art Institute of Chicago"
+],
+"location": [
+"Art Institute of Chicago"
 ],
 "movement": [],
 "genre": [
@@ -2698,36 +3417,326 @@
 "canvas"
 ],
 "depicts": [
-"woman",
-"cushion",
-"gaze towards the viewer",
-"hand fan",
-"bed",
-"musician",
-"clothing",
-"Nina de Callias"
+"Still Life with Compotier",
+"Marie Lagadu"
 ],
-"heightCm": 113.5,
-"widthCm": 166.5,
+"heightCm": 65.3,
+"widthCm": 54.9,
 "enwiki": null
 },
 {
-"id": "Q17494570",
-"sitelinks": 6,
-"image": "Oeillets et clématite dans un vase de cristal (ca.1882) - Edouard Manet (Musée d'Orsay, Paris).jpg",
-"title": "Flowers in a Crystal Vase",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "c.1882",
+"id": "Q20272517",
+"sitelinks": 1,
+"image": "Paul Gauguin - Arlésiennes (Mistral) - 1934.391 - Art Institute of Chicago.jpg",
+"title": "Arlésiennes (Mistral)",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1888",
 "collection": [
-"Musée d'Orsay",
-"Musées Nationaux Récupération"
+"Art Institute of Chicago"
 ],
 "location": [
-"Musée d'Orsay"
+"Art Institute of Chicago"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"jute"
+],
+"depicts": [
+"Category:People from Arles",
+"mistral",
+"Hôtel-Dieu of Arles"
+],
+"heightCm": 73.0,
+"widthCm": 92.0,
+"enwiki": null
+},
+{
+"id": "Q21725228",
+"sitelinks": 1,
+"image": "Gauguin Rave te iti aamu.jpg",
+"title": "Rave te hiti aamu (The Idol)",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1898",
+"collection": [
+"Hermitage Museum"
+],
+"location": [
+"Hermitage Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 73.5,
+"widthCm": 92.0,
+"enwiki": null
+},
+{
+"id": "Q21727925",
+"sitelinks": 1,
+"image": "Gauguin La récolte.jpg",
+"title": "Man Picking Fruit from a Tree",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1897",
+"collection": [
+"Hermitage Museum"
+],
+"location": [
+"Hermitage Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 92.5,
+"widthCm": 73.3,
+"enwiki": null
+},
+{
+"id": "Q23948094",
+"sitelinks": 1,
+"image": "Paul Gauguin - Women Bathing - Google Art Project.jpg",
+"title": "Women Bathing",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1885",
+"collection": [
+"National Museum of Western Art",
+"Matsukata Collection"
+],
+"location": [
+"National Museum of Western Art"
+],
+"movement": [],
+"genre": [
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Beach of Dieppe"
+],
+"heightCm": 38.1,
+"widthCm": 46.2,
+"enwiki": null
+},
+{
+"id": "Q26515711",
+"sitelinks": 1,
+"image": "Gauguin 1890 Coupe de fruits et picher devant la fenètre.jpg",
+"title": "Bowl of Fruit and Tankard before a Window",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1890",
+"collection": [
+"National Gallery"
+],
+"location": [
+"National Gallery"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 50.8,
+"widthCm": 61.6,
+"enwiki": null
+},
+{
+"id": "Q26953397",
+"sitelinks": 1,
+"image": "Paul Gauguin, L'Eglise de Vaugirard, 1879.jpg",
+"title": "Vaugirard Church by Night",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1879",
+"collection": [
+"Groninger Museum"
+],
+"location": [
+"Groninger Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Église Saint-Lambert"
+],
+"heightCm": 50.0,
+"widthCm": 34.5,
+"enwiki": null
+},
+{
+"id": "Q27951003",
+"sitelinks": 1,
+"image": "Gauguin, Paul - Vahine no te miti (Femme a la mer) (Mujer del mar). - Google Art Project.jpg",
+"title": "Woman at the beach",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1892",
+"collection": [
+"National Museum of Fine Arts, Argentina"
+],
+"location": [
+"National Museum of Fine Arts, Argentina"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 92.5,
+"widthCm": 74.0,
+"enwiki": null
+},
+{
+"id": "Q27951004",
+"sitelinks": 1,
+"image": "Bañistas en Bretaña - Paul Gauguin.jpg",
+"title": "Two Bathers",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1887",
+"collection": [
+"National Museum of Fine Arts, Argentina"
+],
+"location": [
+"National Museum of Fine Arts, Argentina"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 97.5,
+"widthCm": 130.0,
+"enwiki": null
+},
+{
+"id": "Q27966875",
+"sitelinks": 1,
+"image": "Paul Gauguin - À la fenêtre, nature morte (1882).jpg",
+"title": "At the Window",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1882",
+"collection": [
+"Hermitage Museum"
+],
+"location": [
+"Hermitage Museum"
+],
+"movement": [],
+"genre": [
+"still life"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 54.0,
+"widthCm": 65.3,
+"enwiki": null
+},
+{
+"id": "Q27970625",
+"sitelinks": 1,
+"image": "Paul Gauguin 123.jpg",
+"title": "Sunflowers",
+"description": "painting by Paul Gauguin, Hermitage",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1901",
+"collection": [
+"Hermitage Museum"
+],
+"location": [
+"Hermitage Museum"
+],
+"movement": [],
+"genre": [
+"still life"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"flower"
+],
+"heightCm": 73.0,
+"widthCm": 92.0,
+"enwiki": null
+},
+{
+"id": "Q27970713",
+"sitelinks": 1,
+"image": "'Bouquet' by Paul Gauguin, 1884, Hermitage.jpg",
+"title": "Bouquet",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1884",
+"collection": [
+"Hermitage Museum"
+],
+"location": [
+"Hermitage Museum"
 ],
 "movement": [],
 "genre": [
@@ -2738,30 +3747,107 @@
 "canvas"
 ],
 "depicts": [
-"bouquet",
-"vase"
+"bouquet"
 ],
-"heightCm": 55.0,
-"widthCm": 34.0,
-"enwiki": "Flowers in a Crystal Vase"
+"heightCm": 65.3,
+"widthCm": 54.5,
+"enwiki": null
 },
 {
-"id": "Q72753447",
-"sitelinks": 5,
-"image": "'Portrait of Georges Clemenceau', Kimbell Art Museum.jpg",
-"title": "Portrait of Georges Clemenceau",
-"description": "painting by Édouard Manet in the Kimbell Art Museum",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "c.1879",
+"id": "Q27977235",
+"sitelinks": 1,
+"image": "Gauguin - Der Einbaum - 1996.jpg",
+"title": "Canoe; Tahitian Family (Te vaa)",
+"description": "painting by Gauguin, Paul",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1896",
 "collection": [
-"Kimbell Art Museum"
+"Hermitage Museum"
 ],
 "location": [
-"Kimbell Art Museum"
+"Hermitage Museum"
 ],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 95.5,
+"widthCm": 131.5,
+"enwiki": null
+},
+{
+"id": "Q2238331",
+"sitelinks": 1,
+"image": "Paul Gauguin - Te Poipoi.jpg",
+"title": "Te Poipoi",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1892",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 68.0,
+"widthCm": 92.0,
+"enwiki": null
+},
+{
+"id": "Q11826555",
+"sitelinks": 1,
+"image": "Paul Gauguin - Laveuses à Arles (Washerwomen in Arles) - Google Art Project.jpg",
+"title": "The Laundresses in Arles",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1888",
+"collection": [
+"Bilbao Fine Arts Museum"
+],
+"location": [
+"Bilbao Fine Arts Museum"
+],
+"movement": [],
+"genre": [
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 74.0,
+"widthCm": 92.0,
+"enwiki": null
+},
+{
+"id": "Q11918699",
+"sitelinks": 1,
+"image": "O Guitarrista.jpg",
+"title": "The Guitar Player",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1902",
+"collection": [],
+"location": [],
 "movement": [],
 "genre": [
 "portrait"
@@ -2771,61 +3857,84 @@
 "canvas"
 ],
 "depicts": [
-"Georges Clemenceau"
+"Francisco Durrio de Madrón"
 ],
-"heightCm": 116.0,
-"widthCm": 88.2,
-"enwiki": "Portrait of Clemenceau (Manet, Fort Worth)"
+"heightCm": 90.0,
+"widthCm": 72.0,
+"enwiki": null
 },
 {
-"id": "Q19882750",
-"sitelinks": 5,
-"image": "GUGG Portrait of Countess Albazzi.jpg",
-"title": "Portrait of Countess Albazzi",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1880",
+"id": "Q11930970",
+"sitelinks": 1,
+"image": "Gauguin - Die Hütte der Gesänge (Te Fare Hymenee) 1892.jpg",
+"title": "Hut of songs",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1892",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 51.0,
+"widthCm": 90.4,
+"enwiki": null
+},
+{
+"id": "Q15877817",
+"sitelinks": 1,
+"image": "Paul Gauguin 012.jpg",
+"title": "Blue roofs of Rouen",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1884",
 "collection": [
-"Solomon R. Guggenheim Museum",
-"Solomon R. Guggenheim Museum"
+"Museum collection Am Römerholz"
 ],
 "location": [
-"Solomon R. Guggenheim Museum"
+"Museum collection Am Römerholz"
 ],
 "movement": [],
-"genre": [
-"portrait"
-],
+"genre": [],
 "medium": [
-"pastel",
+"oil paint",
 "canvas"
 ],
 "depicts": [
-"gaze towards the viewer"
+"Rouen",
+"roof"
 ],
-"heightCm": 56.5,
-"widthCm": 46.5,
-"enwiki": "Portrait of Countess Albazzi"
+"heightCm": 74.0,
+"widthCm": 60.0,
+"enwiki": null
 },
 {
-"id": "Q19905377",
-"sitelinks": 5,
-"image": "Édouard Manet - Brioche.jpg",
-"title": "The Brioche",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1870",
+"id": "Q17494411",
+"sitelinks": 1,
+"image": "Paul Gauguin 122.jpg",
+"title": "Still Life with Chinese Peonies and Mandoline",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1885",
 "collection": [
-"Metropolitan Museum of Art"
+"Musée d'Orsay",
+"Musées Nationaux Récupération"
 ],
 "location": [
-"Metropolitan Museum of Art"
+"Musée d'Orsay"
 ],
 "movement": [],
 "genre": [
@@ -2836,1095 +3945,211 @@
 "canvas"
 ],
 "depicts": [
-"flower",
-"grape",
-"peach",
-"bread",
-"still life"
+"mandolin"
 ],
-"heightCm": 65.1,
-"widthCm": 81.0,
-"enwiki": "The Brioche"
+"heightCm": 61.0,
+"widthCm": 51.0,
+"enwiki": null
 },
 {
-"id": "Q19947331",
-"sitelinks": 5,
-"image": "Copie d'après La Barque de Dante de Delacroix - Edouard Manet (B 830).jpg",
-"title": "The Barque of Dante",
-"description": "painting by Édouard Manet after Eugène Delacroix",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1854",
+"id": "Q18688323",
+"sitelinks": 1,
+"image": "Paul Gauguin - Still Life with Horse's Head - Google Art Project.jpg",
+"title": "Still Life with Horse's Head",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1886",
 "collection": [
-"Museum of Fine Arts of Lyon"
+"Artizon Museum"
 ],
 "location": [
-"Museum of Fine Arts of Lyon"
+"Artizon Museum"
+],
+"movement": [],
+"genre": [
+"still life"
+],
+"medium": [
+"oil paint"
+],
+"depicts": [
+"uchiwa"
+],
+"heightCm": 49.0,
+"widthCm": 38.5,
+"enwiki": null
+},
+{
+"id": "Q18688328",
+"sitelinks": 1,
+"image": "Parau api, by Paul Gauguin.jpg",
+"title": "Parau Api. What's New?",
+"description": "painting by Paul Gauguin in the Galerie Neue Meister, Dresden",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1892",
+"collection": [
+"Staatliche Kunstsammlungen Dresden"
+],
+"location": [
+"Galerie Neue Meister"
+],
+"movement": [],
+"genre": [
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 67.0,
+"widthCm": 92.0,
+"enwiki": null
+},
+{
+"id": "Q19837991",
+"sitelinks": 1,
+"image": "Spinnend Bretons meisje - s0513S2006 - Van Gogh Museum.jpg",
+"title": "Breton Girl Spinning",
+"description": "painting by Paul Gauguin, 1889",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1889",
+"collection": [
+"Van Gogh Museum"
+],
+"location": [
+"Van Gogh Museum"
 ],
 "movement": [],
 "genre": [],
 "medium": [],
 "depicts": [
-"bark",
-"Dante Alighieri",
-"storm",
-"Virgil"
+"distaff"
 ],
-"heightCm": 36.0,
-"widthCm": 48.0,
-"enwiki": "The Barque of Dante (Manet)"
+"heightCm": 134.0,
+"widthCm": 62.9,
+"enwiki": null
 },
 {
-"id": "Q20183867",
-"sitelinks": 5,
-"image": "Édouard Manet - Portrait of Madame Brunet - The J. Paul Getty Museum.jpg",
-"title": "Portrait of Madame Brunet",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "c.1863",
-"collection": [
-"J. Paul Getty Museum"
-],
-"location": [
-"Getty Center"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 132.4,
-"widthCm": 100.0,
-"enwiki": "Portrait of Madame Brunet"
-},
-{
-"id": "Q43081847",
-"sitelinks": 5,
-"image": "Édouard Manet - Le repos.jpg",
-"title": "Repose",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "c.1871",
-"collection": [],
-"location": [],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Berthe Morisot"
-],
-"heightCm": 150.2,
-"widthCm": 114.0,
-"enwiki": "Repose (painting)"
-},
-{
-"id": "Q3290768",
-"sitelinks": 5,
-"image": "Augustins - Marguerite de Conflans - Édouard Manet D1986.1.jpg",
-"title": "Marguerite de Conflans",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "c.1876",
-"collection": [
-"Musée d'Orsay",
-"Musée des Augustins"
-],
-"location": [
-"Musée des Augustins"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Henri Cordier",
-"Marguerite de Conflans",
-"man",
-"woman",
-"reading",
-"mirror",
-"sitting"
-],
-"heightCm": 54.0,
-"widthCm": 65.0,
-"enwiki": "Portrait of Marguerite de Conflans"
-},
-{
-"id": "Q12900049",
-"sitelinks": 5,
-"image": "Édouard Manet - Portrait of George Clemeceau.jpg",
-"title": "Portrait of Georges Clemenceau",
-"description": "painting by Édouard Manet in the Musée d'Orsay",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1879",
-"collection": [
-"Department of Paintings of the Louvre",
-"Musée d'Orsay"
-],
-"location": [
-"Louvre Museum"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Georges Clemenceau",
-"man",
-"standing",
-"horseshoe moustache",
-"Musca",
-"eyebrow",
-"brown hair",
-"bald head",
-"white hair",
-"bow tie",
-"jacket",
-"dress shirt"
-],
-"heightCm": 94.5,
-"widthCm": 74.0,
-"enwiki": "Portrait of Clemenceau (Manet, Paris)"
-},
-{
-"id": "Q29253942",
-"sitelinks": 4,
-"image": "Edouard Manet - La Négresse.jpg",
-"title": "La Négresse",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1862",
-"collection": [
-"Pinacoteca Giovanni e Marella Agnelli",
-"Honolulu Museum of Art"
-],
-"location": [
-"Pinacoteca Giovanni e Marella Agnelli"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Laure",
-"head tie"
-],
-"heightCm": 61.0,
-"widthCm": 50.0,
-"enwiki": "La Négresse (Manet)"
-},
-{
-"id": "Q3220354",
-"sitelinks": 4,
-"image": "Édouard Manet - Tarring the Boat (Le Bateau goudronné) - BF166 - Barnes Foundation.jpg",
-"title": "Tarring the Boat",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1873",
-"collection": [
-"Barnes Foundation"
-],
-"location": [
-"Barnes Foundation"
-],
-"movement": [],
-"genre": [
-"marine art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"boat",
-"beach",
-"fire",
-"ocean",
-"man"
-],
-"heightCm": 61.2,
-"widthCm": 50.0,
-"enwiki": "Tarring a Boat"
-},
-{
-"id": "Q3223929",
-"sitelinks": 4,
-"image": "Édouard Manet - Laundry (Le Linge) - BF957 - Barnes Foundation.jpg",
-"title": "Laundry",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
+"id": "Q19869137",
+"sitelinks": 1,
+"image": "La Seine au Pont de Grenelle - Paul Gauguin - Wallraf-Richartz-Museum & Fondation Corboud-8631 (without frame).jpg",
+"title": "The Seine at Pont de Grenelle",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
 "date": "1875",
-"collection": [
-"Barnes Foundation"
-],
-"location": [
-"Barnes Foundation"
-],
-"movement": [],
-"genre": [
-"genre art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"woman",
-"mother",
-"toddler",
-"laundry",
-"hat",
-"bonnet",
-"flower"
-],
-"heightCm": 145.4,
-"widthCm": 114.9,
-"enwiki": null
-},
-{
-"id": "Q14159615",
-"sitelinks": 4,
-"image": "Édouard Manet - La Viennoise Irma Brunner.jpg",
-"title": "Irma Brunner",
-"description": "pastel by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1880",
-"collection": [
-"Musée d'Orsay",
-"Department of Prints and Drawings of the Louvre"
-],
-"location": [
-"Musée d'Orsay"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"pastel",
-"canvas"
-],
-"depicts": [
-"Irma Brunner",
-"woman",
-"hat",
-"dress",
-"eyebrow",
-"brown hair",
-"chignon",
-"lipstick"
-],
-"heightCm": 53.0,
-"widthCm": 44.0,
-"enwiki": null
-},
-{
-"id": "Q18599125",
-"sitelinks": 3,
-"image": "A Parisian Lady (Édouard Manet) - Nationalmuseum - 19127.tif",
-"title": "A Parisian Lady",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "c.1876",
-"collection": [
-"Nationalmuseum"
-],
-"location": [
-"Nationalmuseum"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"gaze towards the viewer",
-"Ellen Andrée"
-],
-"heightCm": 192.0,
-"widthCm": 125.0,
-"enwiki": null
-},
-{
-"id": "Q20188803",
-"sitelinks": 3,
-"image": "Édouard Manet - TAMA.jpg",
-"title": "Tama, the Japanese Dog",
-"description": "painting by Edouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1879",
-"collection": [],
-"location": [],
-"movement": [],
-"genre": [
-"animal art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 61.0,
-"widthCm": 50.0,
-"enwiki": null
-},
-{
-"id": "Q20746066",
-"sitelinks": 3,
-"image": "Édouard Manet - Marine, temps d’orage (RW 200).jpg",
-"title": "Sailing Ships at Sea",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "c.1864",
-"collection": [
-"Gurlitt hoard",
-"Kunstmuseum Bern"
-],
-"location": [],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 55.0,
-"widthCm": 72.5,
-"enwiki": null
-},
-{
-"id": "Q20809330",
-"sitelinks": 3,
-"image": "Édouard Manet, French - Le Bon Bock - Google Art Project.jpg",
-"title": "Le Bon Bock",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1873",
-"collection": [
-"Philadelphia Museum of Art"
-],
-"location": [
-"Philadelphia Museum of Art"
-],
-"movement": [],
-"genre": [
-"genre art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 94.691,
-"widthCm": 83.363,
-"enwiki": null
-},
-{
-"id": "Q21045326",
-"sitelinks": 3,
-"image": "Portrait of Alice Lecouvé dans un fauteuil, Édouard Manet (Hammer Museum).JPG",
-"title": "Portrait of Alice Legouvé",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1875",
-"collection": [
-"Hammer Museum"
-],
-"location": [
-"Hammer Museum"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 26.5,
-"widthCm": 30.0,
-"enwiki": null
-},
-{
-"id": "Q28128822",
-"sitelinks": 3,
-"image": "Èdouard Manet - The Bohemian.jpg",
-"title": "The Bohemian",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1861",
-"collection": [
-"Louvre Abu Dhabi"
-],
-"location": [
-"Louvre Abu Dhabi"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"man"
-],
-"heightCm": 90.5,
-"widthCm": 53.3,
-"enwiki": null
-},
-{
-"id": "Q30880017",
-"sitelinks": 3,
-"image": "Portrait of Zacharie Astruc (1866) - Edouard Manet (Kunsthalle Bremen).jpg",
-"title": "Portrait of Zacharie Astruc",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1866",
-"collection": [
-"Kunsthalle Bremen"
-],
-"location": [
-"Kunsthalle Bremen"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Zacharie Astruc"
-],
-"heightCm": 90.0,
-"widthCm": 116.0,
-"enwiki": null
-},
-{
-"id": "Q42310766",
-"sitelinks": 3,
-"image": "Édouard Manet - Reclining Young Woman in Spanish Costume - 1961.18.33 - Yale University Art Gallery.jpg",
-"title": "Young Woman Reclining in Spanish Costume",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1862",
-"collection": [
-"Yale University Art Gallery"
-],
-"location": [
-"Yale University Art Gallery"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 94.7,
-"widthCm": 113.7,
-"enwiki": null
-},
-{
-"id": "Q42319149",
-"sitelinks": 3,
-"image": "Édouard Manet - Cavaliers espagnols (RW 26).jpg",
-"title": "Spanish Cavaliers",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1859",
-"collection": [
-"Museum of Fine Arts of Lyon"
-],
-"location": [
-"Museum of Fine Arts of Lyon"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 45.5,
-"widthCm": 26.5,
-"enwiki": "Spanish Cavaliers"
-},
-{
-"id": "Q55422279",
-"sitelinks": 3,
-"image": "Édouard Manet - Fra Verdensutstillingen i Paris i 1867 - Google Art Project.jpg",
-"title": "View of the 1867 Exposition Universelle",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1867",
-"collection": [
-"National Museum of Art, Architecture and Design"
-],
-"location": [
-"National Museum of Art, Architecture and Design"
-],
-"movement": [],
-"genre": [
-"cityscape"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"International Exposition 1867"
-],
-"heightCm": 108.0,
-"widthCm": 196.0,
-"enwiki": "View of the 1867 Exposition Universelle"
-},
-{
-"id": "Q17492856",
-"sitelinks": 3,
-"image": "Édouard manet, il limone, 1880.JPG",
-"title": "The Lemon",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1880",
-"collection": [
-"Musée d'Orsay"
-],
-"location": [
-"Royal Museum of Fine Arts Antwerp"
-],
-"movement": [],
-"genre": [
-"still life"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"lemon",
-"goldsmithing",
-"platter"
-],
-"heightCm": 14.0,
-"widthCm": 22.0,
-"enwiki": null
-},
-{
-"id": "Q17591169",
-"sitelinks": 3,
-"image": "Édouard Manet - Le peintre animalier La Rochenoire.jpg",
-"title": "Portrait of Julien de la Rochenoire",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1882",
-"collection": [
-"J. Paul Getty Museum"
-],
-"location": [
-"Getty Center"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"pastel",
-"canvas"
-],
-"depicts": [
-"Émile Charles Julien de La Rochenoire"
-],
-"heightCm": 55.7,
-"widthCm": 35.3,
-"enwiki": null
-},
-{
-"id": "Q87780448",
-"sitelinks": 2,
-"image": "Edouard Manet - Roses in a Champagne Glass (13412514503).jpg",
-"title": "Roses in a Champagne Glass",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1882",
-"collection": [
-"Burrell Collection"
-],
-"location": [
-"Burrell Collection"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 32.4,
-"widthCm": 24.8,
-"enwiki": null
-},
-{
-"id": "Q19882749",
-"sitelinks": 2,
-"image": "Édouard Manet - Femme en robe de soirée (RW 341).jpg",
-"title": "Woman in Evening Dress",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "c.1850",
-"collection": [
-"Solomon R. Guggenheim Museum"
-],
-"location": [
-"Solomon R. Guggenheim Museum"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 174.3,
-"widthCm": 83.5,
-"enwiki": null
-},
-{
-"id": "Q19911640",
-"sitelinks": 2,
-"image": "Édouard Manet --The Monet Family in Their Garden at Argenteuil.jpg",
-"title": "The Monet Family in Their Garden at Argenteuil",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1874",
-"collection": [
-"Metropolitan Museum of Art",
-"Metropolitan Museum of Art"
-],
-"location": [
-"Metropolitan Museum of Art"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"woman",
-"man",
-"garden",
-"family"
-],
-"heightCm": 61.0,
-"widthCm": 99.7,
-"enwiki": null
-},
-{
-"id": "Q20188686",
-"sitelinks": 2,
-"image": "Philibert Rouvière as Hamlet.jpg",
-"title": "The Tragic Actor (Rouvière as Hamlet)",
-"description": "painting by Edouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1866",
-"collection": [],
-"location": [],
-"movement": [],
-"genre": [
-"historiated portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 187.2,
-"widthCm": 108.1,
-"enwiki": null
-},
-{
-"id": "Q20268621",
-"sitelinks": 2,
-"image": "Édouard Manet - Woman Reading - 1933.435 - Art Institute of Chicago.jpg",
-"title": "Woman Reading",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1878",
-"collection": [
-"Art Institute of Chicago"
-],
-"location": [
-"Art Institute of Chicago"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 61.0,
-"widthCm": 50.0,
-"enwiki": "Woman Reading (Manet)"
-},
-{
-"id": "Q20539197",
-"sitelinks": 2,
-"image": "Edouard Manet - Victorine Meurent - Google Art Project.jpg",
-"title": "Victorine Meurent",
-"description": "painting by Edouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1862",
-"collection": [
-"Museum of Fine Arts Boston"
-],
-"location": [
-"Museum of Fine Arts Boston"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Victorine Meurent"
-],
-"heightCm": 42.9,
-"widthCm": 43.8,
-"enwiki": "Portrait of Victorine Meurent"
-},
-{
-"id": "Q26692407",
-"sitelinks": 2,
-"image": "Édouard Manet - Eva Gonzalès.jpg",
-"title": "Eva Gonzalès",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1870",
-"collection": [
-"National Gallery",
-"Hugh Lane Gallery"
-],
-"location": [
-"National Gallery"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Eva Gonzalès"
-],
-"heightCm": 191.1,
-"widthCm": 133.4,
-"enwiki": null
-},
-{
-"id": "Q43293114",
-"sitelinks": 2,
-"image": "Manet Berthe Morisot (cropped).jpg",
-"title": "Berthe Morisot",
-"description": "painting by Édouard Manet (1873)",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1873",
-"collection": [
-"Musée Marmottan Monet"
-],
-"location": [
-"Musée Marmottan Monet"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Berthe Morisot"
-],
-"heightCm": 26.0,
-"widthCm": 34.0,
-"enwiki": null
-},
-{
-"id": "Q51882526",
-"sitelinks": 2,
-"image": "Édouard Manet - Roses dans un vase de verre (RWI 429).jpg",
-"title": "Roses in a Glas Vase",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1883",
-"collection": [],
-"location": [],
-"movement": [],
-"genre": [
-"still life"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 56.0,
-"widthCm": 35.0,
-"enwiki": null
-},
-{
-"id": "Q2481954",
-"sitelinks": 2,
-"image": "Edouard Manet - On the Beach - Google Art Project.jpg",
-"title": "On the beach",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1873",
-"collection": [
-"Musée d'Orsay"
-],
-"location": [
-"Ministry of Economics, Finance and Industrial and Digital Sovereignty"
-],
-"movement": [
-"Impressionism"
-],
-"genre": [
-"genre art",
-"portrait",
-"landscape painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"beach",
-"woman",
-"man",
-"dress",
-"coif",
-"sitting",
-"half reclining",
-"sea",
-"Berck",
-"English Channel",
-"wind wave",
-"sailboat"
-],
-"heightCm": 60.0,
-"widthCm": 73.5,
-"enwiki": null
-},
-{
-"id": "Q17490865",
-"sitelinks": 2,
-"image": "Édouard Manet - Berthe Morisot à l'éventail.jpg",
-"title": "Berthe Morisot with a fan",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1872",
-"collection": [
-"Musée d'Orsay"
-],
-"location": [
-"Musée d'Orsay"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Berthe Morisot",
-"hand fan",
-"painter",
-"woman",
-"sitting"
-],
-"heightCm": 60.0,
-"widthCm": 45.0,
-"enwiki": null
-},
-{
-"id": "Q17495098",
-"sitelinks": 2,
-"image": "Édouard Manet - Portrait d'Antonin Proust.jpg",
-"title": "Portrait of Antonin Proust",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1872",
 "collection": [
 "Wallraf–Richartz Museum",
-"Musées Nationaux Récupération"
+"Fondation Corboud"
 ],
 "location": [
 "Wallraf–Richartz Museum"
 ],
 "movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"panel"
+],
+"depicts": [
+"quai de Grenelle"
+],
+"heightCm": 30.0,
+"widthCm": 44.0,
+"enwiki": null
+},
+{
+"id": "Q19869150",
+"sitelinks": 1,
+"image": "Winter landscape Paul Gauguin.jpg",
+"title": "Garden under Snow",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1879",
+"collection": [
+"Museum of Fine Arts, Budapest",
+"Hungarian National Gallery"
+],
+"location": [
+"Museum of Fine Arts, Budapest"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"15th arrondissement of Paris"
+],
+"heightCm": 60.5,
+"widthCm": 81.0,
+"enwiki": null
+},
+{
+"id": "Q67089146",
+"sitelinks": 1,
+"image": "Gauguin Autoportrait à l'idole.jpg",
+"title": "Portrait of the Artist with the Idol",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "c.1893",
+"collection": [
+"McNay Art Museum"
+],
+"location": [
+"McNay Art Museum"
+],
+"movement": [],
 "genre": [
-"portrait"
+"self-portrait"
 ],
 "medium": [
 "oil paint",
 "canvas"
 ],
 "depicts": [
-"Antonin Proust"
+"Paul Gauguin"
 ],
-"heightCm": 182.0,
-"widthCm": 110.0,
+"heightCm": 43.8,
+"widthCm": 32.7,
 "enwiki": null
 },
 {
-"id": "Q65788412",
+"id": "Q67089147",
 "sitelinks": 1,
-"image": "Édouard Manet - Femme à l'ombrelle.jpg",
-"title": "La Femme à l'Ombrelle",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1872",
-"collection": [],
-"location": [],
+"image": "Gauguin La Soeur de charité.jpg",
+"title": "Sister of Charity",
+"description": "painting by Paul Gauguin, McNay Art Museum",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1902",
+"collection": [
+"McNay Art Museum"
+],
+"location": [
+"McNay Art Museum"
+],
 "movement": [],
 "genre": [],
 "medium": [
@@ -3932,58 +4157,21 @@
 "canvas"
 ],
 "depicts": [],
-"heightCm": null,
-"widthCm": null,
+"heightCm": 65.4,
+"widthCm": 76.2,
 "enwiki": null
 },
 {
-"id": "Q68118618",
+"id": "Q67091087",
 "sitelinks": 1,
-"image": "Manet, Édouard, Young Woman in a Round Hat.jpg",
-"title": "Young Woman in a Round Hat",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "c.1878",
-"collection": [
-"Henry and Rose Pearlman collection",
-"Princeton Art Museum"
-],
-"location": [
-"Princeton Art Museum"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"hat",
-"walking stick",
-"earring",
-"glove",
-"woman"
-],
-"heightCm": 54.6,
-"widthCm": 45.1,
-"enwiki": null
-},
-{
-"id": "Q70781248",
-"sitelinks": 1,
-"image": "Edouard Manet - Skating - 1951.50 - Fogg Museum.jpg",
-"title": "Skating",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1877",
+"image": "Paul Gauguin 096.jpg",
+"title": "Barbarian Poems",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1896",
 "collection": [
 "Fogg Museum",
 "Harvard Art Museums"
@@ -3998,332 +4186,81 @@
 "canvas"
 ],
 "depicts": [],
+"heightCm": 64.8,
+"widthCm": 48.3,
+"enwiki": null
+},
+{
+"id": "Q67157081",
+"sitelinks": 1,
+"image": "Paul Gauguin 074.jpg",
+"title": "Young Girl With Fan",
+"description": "painting by Paul Gauguin, Museum Folkwang",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1902",
+"collection": [
+"Museum Folkwang"
+],
+"location": [
+"Museum Folkwang"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
 "heightCm": 92.0,
-"widthCm": 71.5,
+"widthCm": 73.0,
 "enwiki": null
 },
 {
-"id": "Q79868509",
+"id": "Q68191526",
 "sitelinks": 1,
-"image": "Edouard Manet, Le Grand Canal à Venise.jpg",
-"title": "The grand canal of Venice (Blue Venice)",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1874",
+"image": "Te Fare Amu (The House for Eating) by Paul Gauguin, French, 1895 or 1897, polychromed wood carving - Princeton University Art Museum - DSC07024.jpg",
+"title": "Te Fare Amu",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "c.1896",
 "collection": [
-"Shelburne Museum"
-],
-"location": [
-"Electra Havemeyer Webb Memorial Building"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 54.0,
-"widthCm": 65.0,
-"enwiki": null
-},
-{
-"id": "Q88311936",
-"sitelinks": 1,
-"image": "Édouard Manet - Study for Le Déjeuner sur l'herbe.jpg",
-"title": "Study for Le Déjeuner sur l'herbe",
-"description": "painting by Eduard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "c.1865",
-"collection": [
-"Courtauld Gallery"
-],
-"location": [
-"Courtauld Gallery"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 89.5,
-"widthCm": 116.5,
-"enwiki": null
-},
-{
-"id": "Q96039132",
-"sitelinks": 1,
-"image": "Édouard Manet - Moss Roses in a Vase - 1955.556 - Clark Art Institute.tiff",
-"title": "Moss Roses in a Vase",
-"description": "painting by Edouard Manet at Clark Art Institute",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1882",
-"collection": [
-"Clark Art Institute"
-],
-"location": [
-"Clark Art Institute"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 55.9,
-"widthCm": 34.6,
-"enwiki": null
-},
-{
-"id": "Q18620606",
-"sitelinks": 1,
-"image": "Édouard Manet - Vaches au Pâturage.jpg",
-"title": "Vaches au Pâturage",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1873",
-"collection": [],
-"location": [],
-"movement": [],
-"genre": [
-"animal art"
-],
-"medium": [
-"oil paint",
-"panel"
-],
-"depicts": [
-"cow",
-"grazing",
-"pasture",
-"herd",
-"Église Saint-Jean-Baptiste de Berck",
-"Berck"
-],
-"heightCm": 12.5,
-"widthCm": 21.5,
-"enwiki": null
-},
-{
-"id": "Q18684767",
-"sitelinks": 1,
-"image": "Edouard Manet - Self-Portrait - Google Art Project.jpg",
-"title": "Self-Portrait",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1878",
-"collection": [
-"Artizon Museum"
-],
-"location": [
-"Artizon Museum"
-],
-"movement": [],
-"genre": [
-"self-portrait"
-],
-"medium": [
-"oil paint"
-],
-"depicts": [
-"Édouard Manet",
-"gaze towards the viewer"
-],
-"heightCm": 95.4,
-"widthCm": 63.4,
-"enwiki": null
-},
-{
-"id": "Q18684783",
-"sitelinks": 1,
-"image": "Edouard Manet - Landhaus in Rueil - Google Art Project.jpg",
-"title": "The House at Rueil",
-"description": "painting by Édouard Manet (Berlin version)",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1882",
-"collection": [
-"Alte Nationalgalerie"
-],
-"location": [
-"Alte Nationalgalerie"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 71.5,
-"widthCm": 92.3,
-"enwiki": null
-},
-{
-"id": "Q19278349",
-"sitelinks": 1,
-"image": "Édouard Manet - Chardons.jpg",
-"title": "The Thistle",
-"description": "Manet painting",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1858",
-"collection": [
-"Von der Heydt Museum"
-],
-"location": [
-"Von der Heydt Museum"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"thistle"
-],
-"heightCm": 65.0,
-"widthCm": 54.0,
-"enwiki": null
-},
-{
-"id": "Q19833784",
-"sitelinks": 1,
-"image": "De pier van Boulogne-sur-Mer - s0507S2002 - Van Gogh Museum.jpg",
-"title": "The Jetty of Boulogne-sur-Mer",
-"description": "painting by Edouard Manet, 1868",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1868",
-"collection": [
-"Van Gogh Museum"
-],
-"location": [
-"Van Gogh Museum"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 59.5,
-"widthCm": 73.3,
-"enwiki": null
-},
-{
-"id": "Q19912891",
-"sitelinks": 1,
-"image": "Edouard Manet Georges Moore.jpg",
-"title": "George Moore (1852–1933)",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1879",
-"collection": [
-"Metropolitan Museum of Art"
-],
-"location": [
-"Metropolitan Museum of Art"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"pastel",
-"canvas"
-],
-"depicts": [
-"man",
-"George Moore",
-"portrait"
-],
-"heightCm": 55.3,
-"widthCm": 35.3,
-"enwiki": null
-},
-{
-"id": "Q19965872",
-"sitelinks": 1,
-"image": "Édouard Manet - Gitane avec une cigarette.jpg",
-"title": "Gypsy with a Cigarette",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1862",
-"collection": [
+"Henry and Rose Pearlman collection",
 "Princeton Art Museum"
 ],
 "location": [
 "Princeton Art Museum"
 ],
 "movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"canvas",
-"oil paint"
-],
-"depicts": [
-"woman",
-"Romani people",
-"horse",
-"cigarette",
-"smoking",
-"black hair",
-"waist-length hair",
-"sky",
-"cloud"
-],
-"heightCm": 92.0,
-"widthCm": 73.5,
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": 25.0,
+"widthCm": 148.0,
 "enwiki": null
 },
 {
-"id": "Q20188630",
+"id": "Q76627696",
 "sitelinks": 1,
-"image": "Édouard Manet - Oysters.jpg",
-"title": "Oysters",
-"description": "painting by Edouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1862",
-"collection": [],
-"location": [],
+"image": "Gauguin 1899 Théière, cruche et fruits.jpg",
+"title": "Still Life",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1899",
+"collection": [
+"Israel Museum"
+],
+"location": [
+"Israel Museum"
+],
 "movement": [],
 "genre": [
 "still life"
@@ -4332,267 +4269,264 @@
 "oil paint",
 "canvas"
 ],
-"depicts": [],
-"heightCm": 39.2,
-"widthCm": 46.8,
-"enwiki": "Oysters (painting)"
+"depicts": [
+"fruit"
+],
+"heightCm": 45.5,
+"widthCm": 61.3,
+"enwiki": null
 },
 {
-"id": "Q20198758",
+"id": "Q76629891",
 "sitelinks": 1,
-"image": "Édouard Manet,At the Milliner's (La modiste), 1881. Oil on Canvas.jpg",
-"title": "At the Milliner's (La Modiste)",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1881",
+"image": "Gauguin Paysage avec chien.jpg",
+"title": "Landscape with Dog",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1903",
 "collection": [
-"Fine Arts Museums of San Francisco"
+"Israel Museum"
 ],
 "location": [
-"Legion of Honor"
+"Israel Museum"
 ],
 "movement": [],
 "genre": [
-"figure painting"
+"landscape painting"
 ],
 "medium": [
 "oil paint",
 "canvas"
 ],
 "depicts": [],
-"heightCm": 85.1,
-"widthCm": 73.7,
+"heightCm": 73.5,
+"widthCm": 92.5,
 "enwiki": null
 },
 {
-"id": "Q20268508",
+"id": "Q78689007",
 "sitelinks": 1,
-"image": "Édouard Manet - Beggar with a Duffle Coat (Philosopher) - 1910.304 - Art Institute of Chicago.jpg",
-"title": "Beggar with a Duffle Coat (Philosopher)",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1864",
+"image": "Paul Gauguin - Rue de Tahiti (1891).jpg",
+"title": "Street in Tahiti",
+"description": "painting by Paul Gauguin (Toledo Museum of Art)",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1891",
 "collection": [
-"Art Institute of Chicago"
+"Toledo Museum of Art"
 ],
 "location": [
-"Art Institute of Chicago"
+"Toledo Museum of Art"
 ],
 "movement": [],
 "genre": [],
 "medium": [
-"oil paint",
-"canvas"
+"canvas",
+"oil paint"
 ],
 "depicts": [],
-"heightCm": 187.7,
-"widthCm": 109.9,
+"heightCm": 115.5,
+"widthCm": 88.5,
 "enwiki": null
 },
 {
-"id": "Q20423282",
+"id": "Q80989478",
 "sitelinks": 1,
-"image": "Edouard Manet 027.jpg",
-"title": "The House at Rueil",
-"description": "painting by Édouard Manet (Victoria version)",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1882",
+"image": "Gauguin Baigneuses à Tahiti.jpg",
+"title": "Bathers at Tahiti",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1897",
 "collection": [
-"National Gallery of Victoria"
-],
-"location": [
-"National Gallery of Victoria"
-],
-"movement": [],
-"genre": [
-"cityscape"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 92.8,
-"widthCm": 73.5,
-"enwiki": null
-},
-{
-"id": "Q20809332",
-"sitelinks": 1,
-"image": "Manet Emilie Ambre as Carmen.jpg",
-"title": "Portrait of Émilie Ambre as Carmen",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1880",
-"collection": [
-"Philadelphia Museum of Art"
-],
-"location": [
-"Philadelphia Museum of Art"
-],
-"movement": [],
-"genre": [
-"historiated portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Émilie Ambre"
-],
-"heightCm": 92.4,
-"widthCm": 73.5,
-"enwiki": null
-},
-{
-"id": "Q20809334",
-"sitelinks": 1,
-"image": "The Steamboat, Seascape with Porpoises, by Édouard Manet.JPG",
-"title": "The Steamboat, Seascape with Porpoises",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1868",
-"collection": [
-"Philadelphia Museum of Art"
-],
-"location": [
-"Philadelphia Museum of Art"
-],
-"movement": [],
-"genre": [
-"marine art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 81.4,
-"widthCm": 100.3,
-"enwiki": null
-},
-{
-"id": "Q21050660",
-"sitelinks": 1,
-"image": "Dijon (Côte-d'Or) - Musée des Beaux-Arts - Méry Laurent au chapeau noir (Edouard Manet) (11747865535).jpg",
-"title": "Méry Laurent in a Black Hat",
-"description": "painting by Édouard Manet, Musée des Beaux-Arts de Dijon",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1882",
-"collection": [
-"Musée des Beaux-Arts de Dijon"
-],
-"location": [
-"Musée des Beaux-Arts de Dijon"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"pastel"
-],
-"depicts": [
-"Méry Laurent"
-],
-"heightCm": 54.0,
-"widthCm": 44.0,
-"enwiki": null
-},
-{
-"id": "Q21711332",
-"sitelinks": 1,
-"image": "'Summer' or 'The Amazon', by Edouard Manet.jpg",
-"title": "Horsewoman, Fullface",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1882",
-"collection": [
-"Thyssen-Bornemisza Museum"
-],
-"location": [
-"Thyssen-Bornemisza Museum"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 73.0,
-"widthCm": 52.0,
-"enwiki": null
-},
-{
-"id": "Q23948776",
-"sitelinks": 1,
-"image": "Édouard Manet - Boy in Flowers (Jacques Hoschedé) - Google Art Project.jpg",
-"title": "Boy in Flowers (Jacques Hoschedé)",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1876",
-"collection": [
-"National Museum of Western Art"
-],
-"location": [
-"National Museum of Western Art"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Jacques Hoschedé"
-],
-"heightCm": 60.0,
-"widthCm": 97.0,
-"enwiki": null
-},
-{
-"id": "Q23948777",
-"sitelinks": 1,
-"image": "Édouard Manet - Portrait of Monsieur Brun - Google Art Project.jpg",
-"title": "Portrait of Monsieur Brun",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1879",
-"collection": [
-"National Museum of Western Art",
+"Barber Institute of Fine Arts",
 "Degas Collection"
 ],
 "location": [
-"National Museum of Western Art"
+"Barber Institute of Fine Arts"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint"
+],
+"depicts": [],
+"heightCm": 73.3,
+"widthCm": 91.8,
+"enwiki": null
+},
+{
+"id": "Q83507928",
+"sitelinks": 1,
+"image": "Gauguin-Tête de jeune paysan-Fondation Bemberg.jpg",
+"title": "Portrait of a little boy",
+"description": "painting by Paul Gauguin, Fondation Bemberg",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1888",
+"collection": [
+"Collection Bemberg"
+],
+"location": [
+"Collection Bemberg"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 21.0,
+"widthCm": 22.0,
+"enwiki": null
+},
+{
+"id": "Q88022503",
+"sitelinks": 1,
+"image": "Gauguin 1881 Intérieur avec Aline.jpg",
+"title": "Interior with Aline",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1881",
+"collection": [
+"Sheffield Galleries and Museums Trust"
+],
+"location": [
+"Sheffield Galleries and Museums Trust"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 52.4,
+"widthCm": 60.3,
+"enwiki": null
+},
+{
+"id": "Q93162266",
+"sitelinks": 1,
+"image": "Paul Gauguin - Häuser in Le Pouldu - 2503 - Staatliche Kunsthalle Karlsruhe.jpg",
+"title": "Houses in Le Pouldu",
+"description": "painting by Paul Gauguin in the Staatliche Kunsthalle Karlsruhe",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1890",
+"collection": [
+"Staatliche Kunsthalle Karlsruhe"
+],
+"location": [
+"Staatliche Kunsthalle Karlsruhe"
+],
+"movement": [],
+"genre": [
+"landscape painting"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 92.0,
+"widthCm": 73.0,
+"enwiki": null
+},
+{
+"id": "Q97689823",
+"sitelinks": 1,
+"image": "1891 Gauguin Tahitianische Fischerinnen anagoria.JPG",
+"title": "Tahitian Fisherwomen",
+"description": "painting by Paul Gauguin in the Alte Nationalgalerie, Berlin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1891",
+"collection": [
+"Alte Nationalgalerie",
+"Ernst von Siemens Kunststiftung"
+],
+"location": [
+"Alte Nationalgalerie"
+],
+"movement": [],
+"genre": [
+"genre art"
+],
+"medium": [
+"canvas",
+"oil paint"
+],
+"depicts": [],
+"heightCm": 71.0,
+"widthCm": 90.0,
+"enwiki": null
+},
+{
+"id": "Q97691519",
+"sitelinks": 1,
+"image": "Gauguin - L'Oie.jpg",
+"title": "The Goose",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1889",
+"collection": [
+"Musée des Beaux-Arts de Quimper"
+],
+"location": [
+"Musée des Beaux-Arts de Quimper"
+],
+"movement": [],
+"genre": [
+"animal art"
+],
+"medium": [
+"oil paint",
+"plaster"
+],
+"depicts": [],
+"heightCm": 61.0,
+"widthCm": 79.0,
+"enwiki": null
+},
+{
+"id": "Q97769945",
+"sitelinks": 1,
+"image": "Paul Gauguin 102.jpg",
+"title": "Portrait of Suzanne Bambridge",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1891",
+"collection": [
+"Royal Museums of Fine Arts of Belgium"
+],
+"location": [
+"Fin-de-Siècle Museum"
 ],
 "movement": [],
 "genre": [
@@ -4603,23 +4537,52 @@
 "canvas"
 ],
 "depicts": [
-"man"
+"Suzanne Bambridge"
 ],
-"heightCm": 194.3,
-"widthCm": 126.0,
+"heightCm": 70.0,
+"widthCm": 50.0,
 "enwiki": null
 },
 {
-"id": "Q25381023",
+"id": "Q107493254",
 "sitelinks": 1,
-"image": "Édouard Manet - Femme aux chiens.jpg",
-"title": "Woman with dogs",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1858",
+"image": "Paul Gauguin (1848-1903) De tovenaar van Hiva Oa - La Boverie Luik 23-08-2018.jpg",
+"title": "Le sorcier d'Hiva-Oa",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1902",
+"collection": [
+"Liege Fine Arts Museum",
+"Musée d'Art moderne et d'Art contemporain"
+],
+"location": [
+"La Boverie"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 92.0,
+"widthCm": 73.0,
+"enwiki": null
+},
+{
+"id": "Q110247588",
+"sitelinks": 1,
+"image": "Paul Gauguin - Jeune homme à la fleur (1891).jpg",
+"title": "Tahitian Boy with Hair Ornament of Flower",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1891",
 "collection": [],
 "location": [],
 "movement": [],
@@ -4629,198 +4592,113 @@
 "canvas"
 ],
 "depicts": [],
-"heightCm": 92.0,
-"widthCm": 65.0,
+"heightCm": 45.4,
+"widthCm": 33.5,
 "enwiki": null
 },
 {
-"id": "Q104806107",
+"id": "Q114708955",
 "sitelinks": 1,
-"image": "Édouard manet Portrait of Jules de Jouy (Museum Cardiff).jpg",
-"title": "Portrait of Jules de Jouy",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1879",
+"image": "1889 Gauguin Bretonischer Junge anagoria.jpg",
+"title": "Young boy from Brittany",
+"description": "painting by Paul Gauguin in the Wallraf–Richartz Museum",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1889",
 "collection": [
-"Amgueddfa Cymru – Museum Wales",
-"Amgueddfa Cymru – Museum Wales"
+"Frans Buffa & sons",
+"Wallraf–Richartz Museum"
 ],
 "location": [
-"National Museum Cardiff"
+"Wallraf–Richartz Museum"
 ],
 "movement": [],
 "genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 79.0,
-"widthCm": 64.0,
-"enwiki": null
-},
-{
-"id": "Q117215045",
-"sitelinks": 1,
-"image": "Édouard Manet - Portrait of Antonio Proust - Google Art Project.jpg",
-"title": "Portrait of Antonio Proust",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1855",
-"collection": [
-"National Gallery Prague"
-],
-"location": [
-"National Gallery Prague"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 56.5,
-"widthCm": 47.0,
-"enwiki": null
-},
-{
-"id": "Q140465829",
-"sitelinks": 1,
-"image": "The Bugler - Edouard Manet (1882).jpg",
-"title": "The Bugler",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1882",
-"collection": [
-"Dallas Museum of Art"
-],
-"location": [
-"Dallas Museum of Art"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"musician",
-"soldier",
-"man"
-],
-"heightCm": 101.0,
-"widthCm": 81.0,
-"enwiki": null
-},
-{
-"id": "Q142345555",
-"sitelinks": 1,
-"image": "Édouard Manet - L'Espagnole.jpg",
-"title": "Spanish Woman",
-"description": "painting by Édouard Manet (approx. 1879)",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "c.1879",
-"collection": [
-"Kunsthaus Zürich"
-],
-"location": [],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q26756023",
-"sitelinks": 1,
-"image": "Édouard Manet - L‘exécution de l‘empereur Maximilien (1868).jpg",
-"title": "The Execution of Emperor Maximilian",
-"description": "1868 painting by Édouard Manet in the Kunsthalle Mannheim",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1868",
-"collection": [
-"Kunsthalle Mannheim"
-],
-"location": [
-"Kunsthalle Mannheim"
-],
-"movement": [],
-"genre": [
-"history painting"
+"genre art",
+"nude"
 ],
 "medium": [
 "oil paint",
 "canvas"
 ],
 "depicts": [
-"Maximilian I of Mexico"
+"boy"
 ],
-"heightCm": 252.0,
-"widthCm": 302.0,
+"heightCm": 93.0,
+"widthCm": 73.5,
 "enwiki": null
 },
 {
-"id": "Q28668567",
+"id": "Q115978453",
 "sitelinks": 1,
-"image": "Édouard Manet - Hirondelles.jpg",
-"title": "The Swallows",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1873",
+"image": "Gaugain Les arbres bleus.jpg",
+"title": "Blue Tree Trunks. Arles",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1888",
 "collection": [
-"Foundation E.G. Bührle Collection",
-"Kunsthaus Zürich"
+"Museum Ordrupgaard"
 ],
 "location": [
-"Foundation E.G. Bührle Collection"
+"Museum Ordrupgaard"
 ],
 "movement": [],
 "genre": [],
 "medium": [
 "oil paint",
-"canvas"
+"jute"
 ],
 "depicts": [],
-"heightCm": 65.0,
-"widthCm": 81.0,
+"heightCm": 93.0,
+"widthCm": 73.0,
 "enwiki": null
 },
 {
-"id": "Q28777943",
+"id": "Q116621219",
 "sitelinks": 1,
-"image": "Edouard Manet - Woman with a Fan - Google Art Project.jpg",
-"title": "Woman with a Fan",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1862",
+"image": "Gauguin 1889 La Barrière.jpg",
+"title": "The Gate",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1889",
+"collection": [
+"Kunsthaus Zürich"
+],
+"location": [
+"Kunsthaus Zürich"
+],
+"movement": [],
+"genre": [
+"landscape painting"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 92.5,
+"widthCm": 73.0,
+"enwiki": null
+},
+{
+"id": "Q28796011",
+"sitelinks": 1,
+"image": "Paul Gauguin - The Black Pigs - Google Art Project.jpg",
+"title": "The Black Pigs",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1891",
 "collection": [
 "Museum of Fine Arts, Budapest",
 "Hungarian National Gallery"
@@ -4829,36 +4707,32 @@
 "Museum of Fine Arts, Budapest"
 ],
 "movement": [],
-"genre": [
-"portrait"
-],
+"genre": [],
 "medium": [
 "oil paint",
 "canvas"
 ],
-"depicts": [
-"Jeanne Duval"
-],
-"heightCm": 89.5,
-"widthCm": 113.0,
+"depicts": [],
+"heightCm": 92.5,
+"widthCm": 72.2,
 "enwiki": null
 },
 {
-"id": "Q28797278",
+"id": "Q28797054",
 "sitelinks": 1,
-"image": "Édouard Manet - Antonin Proust - Google Art Project.jpg",
-"title": "Antonin Proust",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1880",
+"image": "Paul Gauguin - Upa Upa (The Fire Dance) - Google Art Project.jpg",
+"title": "Upa Upa (The Fire Dance)",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1891",
 "collection": [
-"Toledo Museum of Art"
+"Israel Museum"
 ],
 "location": [
-"Toledo Museum of Art"
+"Israel Museum"
 ],
 "movement": [],
 "genre": [],
@@ -4867,150 +4741,26 @@
 "canvas"
 ],
 "depicts": [],
-"heightCm": 129.5,
-"widthCm": 95.9,
+"heightCm": 72.6,
+"widthCm": 92.3,
 "enwiki": null
 },
 {
-"id": "Q30005095",
+"id": "Q28797055",
 "sitelinks": 1,
-"image": "Édouard Manet - Arcachon, beau temps.jpg",
-"title": "Seascape at Arcachon",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1871",
+"image": "Paul Gauguin - Village in Martinique (Femmes et Chevre dans le village) - Google Art Project.jpg",
+"title": "Village in Martinique (Femmes et Chevre dans le village)",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1887",
 "collection": [
-"Denver Art Museum"
+"Israel Museum"
 ],
 "location": [
-"Denver Art Museum"
-],
-"movement": [],
-"genre": [
-"landscape painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Arcachon"
-],
-"heightCm": 25.0,
-"widthCm": 42.0,
-"enwiki": null
-},
-{
-"id": "Q43292795",
-"sitelinks": 1,
-"image": "Monet in his Studio by Edouard Manet - Staatsgalerie - Stuttgart - Germany 2017.jpg",
-"title": "Monet in his Studio",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1874",
-"collection": [
-"Staatsgalerie Stuttgart"
-],
-"location": [
-"Staatsgalerie Stuttgart"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [],
-"depicts": [
-"Claude Monet",
-"Camille Doncieux"
-],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q43293677",
-"sitelinks": 1,
-"image": "The Amazon, Portrait of Marie Lefebure, by Edouard Manet, 1870-1875, oil on canvas - Museu de Arte de São Paulo - DSC07170.jpg",
-"title": "The Amazon, Portrait of Marie Lefebure",
-"description": "painting by Edouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1872",
-"collection": [
-"São Paulo Museum of Art"
-],
-"location": [
-"São Paulo Museum of Art"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 89.5,
-"widthCm": 116.0,
-"enwiki": null
-},
-{
-"id": "Q43294256",
-"sitelinks": 1,
-"image": "The Artist, Portrait of Marcellin Desboutin, by Edouard Manet, 1875, oil on canvas - Museu de Arte de São Paulo - DSC07193.jpg",
-"title": "Portrait of Marcellin Desboutin",
-"description": "painting by Edouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1875",
-"collection": [
-"São Paulo Museum of Art"
-],
-"location": [
-"São Paulo Museum of Art"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Marcellin Desboutin"
-],
-"heightCm": 195.5,
-"widthCm": 131.5,
-"enwiki": null
-},
-{
-"id": "Q43325394",
-"sitelinks": 1,
-"image": "Édouard Manet - Une allée de jardin de Rueil (RW 402).jpg",
-"title": "A garden path in Rueil",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1882",
-"collection": [
-"Kunstmuseum Bern"
-],
-"location": [
-"Kunstmuseum und Kunsthistorisches Seminar (building)"
+"Israel Museum"
 ],
 "movement": [],
 "genre": [],
@@ -5019,290 +4769,59 @@
 "canvas"
 ],
 "depicts": [],
-"heightCm": 82.0,
+"heightCm": 45.7,
+"widthCm": 71.0,
+"enwiki": null
+},
+{
+"id": "Q49870347",
+"sitelinks": 1,
+"image": "Gauguin - Pobre Pescador.jpg",
+"title": "Poor Fisherman",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1896",
+"collection": [
+"São Paulo Museum of Art"
+],
+"location": [
+"São Paulo Museum of Art"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"fisher",
+"sea",
+"beach",
+"canoe"
+],
+"heightCm": 74.0,
 "widthCm": 66.0,
 "enwiki": null
 },
 {
-"id": "Q45042508",
+"id": "Q56216668",
 "sitelinks": 1,
-"image": "Édouard Manet - La Vierge au lapin.jpg",
-"title": "Madonna of the Rabbit",
-"description": "painting by Édouard Manet after Titian",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1850",
+"image": "Paul Gauguin-Pont\"-Aven.jpg",
+"title": "Conversation in the fields. Pont-Aven",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1888",
 "collection": [
-"Department of Paintings of the Louvre"
+"Royal Museums of Fine Arts of Belgium"
 ],
 "location": [
-"Salle des États, Louvre"
-],
-"movement": [],
-"genre": [
-"religious art"
-],
-"medium": [
-"canvas"
-],
-"depicts": [],
-"heightCm": 71.0,
-"widthCm": 84.0,
-"enwiki": null
-},
-{
-"id": "Q46954716",
-"sitelinks": 1,
-"image": "Édouard Manet - Women at the Races - Google Art Project.jpg",
-"title": "Women at the Races",
-"description": "painting by Edouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1866",
-"collection": [
-"Cincinnati Art Museum"
-],
-"location": [
-"Cincinnati Art Museum"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 42.2,
-"widthCm": 32.1,
-"enwiki": null
-},
-{
-"id": "Q64174096",
-"sitelinks": 1,
-"image": "Édouard Manet - Oloron-Sainte-Marie.jpg",
-"title": "Oloron-Sainte-Marie",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1871",
-"collection": [
-"Foundation E.G. Bührle Collection",
-"Kunsthaus Zürich"
-],
-"location": [
-"Foundation E.G. Bührle Collection"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 42.5,
-"widthCm": 62.5,
-"enwiki": null
-},
-{
-"id": "Q64174099",
-"sitelinks": 1,
-"image": "Édouard Manet - La Sultane - 62 - Foundation E.G. Bührle Collection.jpg",
-"title": "Young Woman in Oriental Garb",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "c.1871",
-"collection": [
-"Foundation E.G. Bührle Collection",
-"Kunsthaus Zürich"
-],
-"location": [
-"Foundation E.G. Bührle Collection"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 96.0,
-"widthCm": 74.5,
-"enwiki": null
-},
-{
-"id": "Q2105269",
-"sitelinks": 1,
-"image": "Édouard Manet - Portrait Henri Rochefort2.jpg",
-"title": "Portrait of Henri Rochefort",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1881",
-"collection": [
-"Hamburger Kunsthalle"
-],
-"location": [
-"Hamburger Kunsthalle"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Henri Rochefort",
-"moustache",
-"goatee",
-"brown hair",
-"white hair",
-"syphilis",
-"bow tie",
-"man"
-],
-"heightCm": 81.5,
-"widthCm": 66.5,
-"enwiki": null
-},
-{
-"id": "Q2105271",
-"sitelinks": 1,
-"image": "Edouard Manet - Portrait of Mademoiselle Claus.jpg",
-"title": "Portrait of Mademoiselle Claus",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1868",
-"collection": [
-"Ashmolean Museum"
-],
-"location": [
-"Ashmolean Museum"
-],
-"movement": [
-"Impressionism"
-],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Fanny Claus",
-"dress",
-"fascinator",
-"balcony",
-"shoe",
-"bench",
-"sitting",
-"Berthe Morisot"
-],
-"heightCm": 70.0,
-"widthCm": 111.0,
-"enwiki": null
-},
-{
-"id": "Q2238976",
-"sitelinks": 1,
-"image": "Edouard Manet Faure as Hamlet.JPG",
-"title": "Portrait of Faure as Hamlet",
-"description": "painting by Édouard Manet at the Museum Folkwang, Essen, Germany",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1877",
-"collection": [
-"Museum Folkwang"
-],
-"location": [
-"Museum Folkwang"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Jean-Baptiste Faure",
-"Prince Hamlet",
-"man",
-"Hamlet"
-],
-"heightCm": 196.0,
-"widthCm": 131.0,
-"enwiki": null
-},
-{
-"id": "Q11904699",
-"sitelinks": 1,
-"image": "Im Café- Cabaret von Reichshoffen (1878) - Edouard Manet.jpg",
-"title": "At the Café",
-"description": "painting by Édouard Manet (1878)",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1878",
-"collection": [
-"Museum collection Am Römerholz",
-"National Gallery"
-],
-"location": [
-"Museum collection Am Römerholz"
-],
-"movement": [],
-"genre": [
-"genre art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"café",
-"gaze towards the viewer"
-],
-"heightCm": 78.0,
-"widthCm": 84.0,
-"enwiki": null
-},
-{
-"id": "Q12159335",
-"sitelinks": 1,
-"image": "Édouard Manet - Landscape with a Village Church.jpg",
-"title": "Landscape with a Village Church",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1870",
-"collection": [
-"Ashmolean Museum"
-],
-"location": [
-"Ashmolean Museum"
+"Fin-de-Siècle Museum"
 ],
 "movement": [],
 "genre": [
@@ -5312,170 +4831,32 @@
 "oil paint",
 "canvas"
 ],
-"depicts": [],
-"heightCm": 30.0,
-"widthCm": 44.0,
-"enwiki": null
-},
-{
-"id": "Q12858809",
-"sitelinks": 1,
-"image": "Edouard Manet 064.jpg",
-"title": "Lilacs and Roses",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1883",
-"collection": [],
-"location": [],
-"movement": [],
-"genre": [
-"floral painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
 "depicts": [
-"bouquet",
-"vase",
-"rose",
-"Syringa vulgaris"
+"human",
+"cattle",
+"tree",
+"pasture"
 ],
-"heightCm": 54.0,
-"widthCm": 45.0,
-"enwiki": null
-},
-{
-"id": "Q15792724",
-"sitelinks": 1,
-"image": "Édouard Manet - Jeune femme en rose (Rosita Mauri).jpg",
-"title": "Jeune Femme en rose",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1879",
-"collection": [
-"Pushkin Museum of Fine Arts"
-],
-"location": [
-"Pushkin Museum of Fine Arts"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Rosita Mauri",
-"woman",
-"black hair",
-"standing",
-"overcoat",
-"gaze towards the viewer"
-],
-"heightCm": 85.0,
-"widthCm": 65.0,
-"enwiki": null
-},
-{
-"id": "Q16648934",
-"sitelinks": 1,
-"image": "Edouard Manet - Rochefort's Escape - Google Art Project.jpg",
-"title": "Rochefort's Escape",
-"description": "painting by Édouard Manet (musée d'Orsay)",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1881",
-"collection": [
-"Musée d'Orsay"
-],
-"location": [
-"Musée d'Orsay"
-],
-"movement": [],
-"genre": [
-"marine art",
-"history painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"prison escape",
-"Penal colony of New Caledonia",
-"Henri Rochefort",
-"Charles Bastien",
-"Achille Ballière",
-"Paschal Grousset",
-"François Jourde",
-"bark",
-"oar",
-"sailing ship",
-"wind wave",
-"night"
-],
-"heightCm": 80.0,
+"heightCm": 92.5,
 "widthCm": 73.0,
 "enwiki": null
 },
 {
-"id": "Q17490851",
+"id": "Q61955682",
 "sitelinks": 1,
-"image": "Bateaux en mer, soleil couchant (Édouard Manet).jpg",
-"title": "Boats at Sea, Sunset",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1868",
+"image": "Gauguin - Fête Gloanec (1888).jpg",
+"title": "Fête Gloanec",
+"description": "painting by Paul Gauguin",
+"artist": "Paul Gauguin",
+"artistId": "Q37693",
+"artistBorn": "1848",
+"artistDied": "1903",
+"date": "1888",
 "collection": [
-"Musée d'Orsay",
-"MuMa Museum of modern art André Malraux"
+"Musée des Beaux-Arts d'Orléans"
 ],
 "location": [
-"MuMa Museum of modern art André Malraux"
-],
-"movement": [],
-"genre": [
-"landscape painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 42.0,
-"widthCm": 94.0,
-"enwiki": null
-},
-{
-"id": "Q17490935",
-"sitelinks": 1,
-"image": "Edouard Manet 069.jpg",
-"title": "Still Life",
-"description": "painting by Édouard Manet",
-"artist": "Édouard Manet",
-"artistId": "Q40599",
-"artistBorn": "1832",
-"artistDied": "1883",
-"date": "1864",
-"collection": [
-"Musée d'Orsay"
-],
-"location": [
-"Musée d'Orsay"
+"Musée des Beaux-Arts d'Orléans"
 ],
 "movement": [],
 "genre": [
@@ -5483,15 +4864,13 @@
 ],
 "medium": [
 "oil paint",
-"canvas"
+"panel"
 ],
 "depicts": [
-"Paeonia",
-"pruning shears",
-"physical tool"
+"pear"
 ],
-"heightCm": 31.8,
-"widthCm": 46.5,
+"heightCm": 49.0,
+"widthCm": 65.3,
 "enwiki": null
 }
 ]
