@@ -25,7 +25,7 @@ a{color:var(--gilt)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
-<body>
+<body class="showVisit">
 <style>
 #app{display:grid;grid-template-rows:auto 1fr;height:100%}
 header{display:flex;align-items:center;gap:14px;padding:12px max(2vw,14px);border-bottom:1px solid var(--line);flex-wrap:wrap}
@@ -307,7 +307,7 @@ main{display:grid;grid-template-columns:minmax(0,2fr) minmax(360px,1fr);min-heig
 #q{min-height:42px;font-size:15px}
 #bar select{min-height:42px;border-radius:10px;border:1px solid var(--line);background:var(--bg2);padding:0 8px;font-size:14px;color:var(--ink)}
 #countRow{display:flex;align-items:center;gap:8px;flex-wrap:wrap}#countRow #count{margin-right:auto}#countRow .chip{min-height:32px;font-size:13px;padding:0 12px}
-#fMv{width:176px}#fAr{width:146px}#fKw{width:132px}
+#fMv{width:208px}#fAr{width:176px}#fKw{width:160px}
 #bar select.on{border-color:var(--gilt);color:var(--gilt)}
 #bar select option{color:#111;background:#fff}
 #bar .chip{min-height:42px}
@@ -332,14 +332,15 @@ main{display:grid;grid-template-columns:minmax(0,2fr) minmax(360px,1fr);min-heig
 #tlBox input[type=range]::-moz-range-thumb{pointer-events:auto;width:10px;height:14px;border-radius:4px;background:var(--gilt);border:2px solid #1a140a;cursor:ew-resize}
 #tlTicks{position:relative;height:14px;font-size:11px;color:var(--mute)}
 #tlTicks span{position:absolute;transform:translateX(-50%);white-space:nowrap}
-#grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:18px 16px;padding-top:10px}
+#grid{grid-template-columns:repeat(5,minmax(0,1fr));gap:18px 16px;padding-top:10px}
 .tile{transition:transform .18s ease;z-index:0}
 .tile .im{height:200px;transition:box-shadow .18s ease,border-color .15s}
 .tile b{font-size:15px}
 .tile .lcb{top:168px}
 .tile .inf{bottom:62px}
 @media(hover:hover){.tile:hover,.tile:focus-visible{transform:scale(1.07);z-index:4}.tile:hover .im{box-shadow:0 14px 30px rgba(0,0,0,.6)}}
-@media(max-width:1250px){#grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:1400px){#grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:1100px){#grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:900px){#grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 12px}.tile .im{height:170px}.tile .lcb{top:138px}}
 @media(max-width:560px){#grid{grid-template-columns:repeat(2,minmax(0,1fr))}.tile .im{height:160px}.tile .lcb{top:128px}#fMv,#fAr,#fKw{width:46%}}
 </style>
@@ -422,24 +423,79 @@ body.planFull #app{grid-template-rows:1fr}
 @media(max-width:1100px){#planIn{grid-template-columns:1fr;grid-template-areas:"start" "rooms" "build" "hang" "mus" "credit"}#roomsWrap{grid-template-columns:1fr}#bpBox{position:static}}
 @media(max-width:900px){header{flex-wrap:wrap!important;row-gap:8px}header .btn{padding:0 12px;min-height:40px}#tabs{order:5;flex:1 1 100%;width:100%}#tabs button{flex:1;padding:0 8px;font-size:14px}#planBar{flex-wrap:wrap;padding-top:12px}#planSub{display:none}.presets{grid-template-columns:1fr 1fr}}
 </style>
+<style id="ui6">
+.fw{position:relative;display:inline-block;flex:none}
+.fx{display:none;position:absolute;right:26px;top:50%;transform:translateY(-50%);width:22px;height:22px;border-radius:50%;border:0;background:rgba(242,238,230,.14);color:var(--ink);font-size:11px;line-height:1;padding:0;align-items:center;justify-content:center}
+.fx:hover{background:var(--gilt);color:#1a140a}
+.set>.fx{display:inline-flex}
+#qw.set>.fx{right:8px}
+#qw.set #q{padding-right:34px}
+#q::-webkit-search-cancel-button{display:none}
+.fw select{padding-right:48px!important}.fw.set select{border-color:var(--gilt)}
+body.showVisit #lib,body.showVisit #plan{display:none}
+#visit{display:none;overflow-y:auto;flex-direction:column;background:radial-gradient(1200px 500px at 70% -10%,#2a2114 0,transparent 70%),var(--bg)}
+body.showVisit #visit{display:flex}
+#vHero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;align-items:center;padding:34px max(3vw,18px) 26px;max-width:1500px;margin:0 auto;width:100%}
+.vk{font:600 13px/1 system-ui;letter-spacing:.18em;text-transform:uppercase;color:var(--gilt)}
+#vHero h2{font:400 clamp(34px,5vw,60px)/1.05 Georgia,"Iowan Old Style",serif;margin:12px 0 14px;letter-spacing:-.01em}
+#vHero p{font-size:17px;line-height:1.55;color:var(--mute);max-width:56ch;margin:0 0 20px}
+.vcats{display:flex;gap:8px;flex-wrap:wrap}
+.vcats button{min-height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:none;color:var(--mute);font-size:14.5px}
+.vcats button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.vmos{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;height:260px}
+.vmos span{border-radius:6px;background:#241f17 center/cover;box-shadow:0 8px 22px rgba(0,0,0,.45)}
+.vmos span:nth-child(2n){transform:translateY(18px)}.vmos span:nth-child(2n+1){transform:translateY(-8px)}
+#vGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px;padding:10px max(3vw,18px) 20px;max-width:1500px;margin:0 auto;width:100%}
+.gc{display:grid;grid-template-rows:auto 1fr;border-radius:4px;background:#1a1610;border:1px solid #2f2819;overflow:hidden;cursor:pointer;text-align:left;color:inherit;padding:0;transition:transform .2s,box-shadow .2s;position:relative}
+.gc::before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:var(--ac);z-index:2}
+.gc:hover,.gc:focus-visible{transform:translateY(-4px);box-shadow:0 18px 36px rgba(0,0,0,.55)}
+.gcimg{display:grid;grid-template-columns:1.5fr 1fr;grid-template-rows:1fr 1fr;gap:3px;height:210px;background:#0f0d09}
+.gcimg span{background:#241f17 center/cover;display:block}.gcimg span:first-child{grid-row:1/3}
+.gcb{padding:16px 18px 18px;display:grid;gap:6px;align-content:start}
+.gck{font:600 11.5px/1 system-ui;letter-spacing:.14em;text-transform:uppercase;color:var(--ac);filter:brightness(1.5)}
+.gcb h3{font:400 24px/1.15 Georgia,"Iowan Old Style",serif;margin:2px 0 0}
+.gcb p{margin:0;color:var(--mute);font-size:14.5px;line-height:1.4}
+.gcm{display:flex;justify-content:space-between;gap:10px;margin-top:8px;font-size:13px;color:var(--mute)}.gcm b{color:var(--gilt);font-weight:600}
+.vnote{text-align:center;font-size:13px;color:var(--mute);padding:6px 18px 36px;margin:0}
+#gv .gvbox{width:min(980px,94vw);max-height:92vh;overflow-y:auto;background:var(--bg);border:1px solid #3a3020;border-radius:6px;position:relative}
+.gvh{padding:34px 34px 24px;background:linear-gradient(135deg,var(--ac),#15130f 85%);position:relative}
+.gvh .vk{color:#fff;opacity:.85}
+.gvh h2{font:400 clamp(30px,4.4vw,46px)/1.08 Georgia,"Iowan Old Style",serif;margin:10px 0 6px}
+.gvh .st{font-size:18px;color:#f1e6d0;margin:0 0 12px}
+.gvh .bl{max-width:62ch;line-height:1.55;color:#e8dfce;margin:0 0 18px}
+.gvx{position:absolute;right:14px;top:14px;width:40px;height:40px;border-radius:50%;border:0;background:rgba(0,0,0,.4);color:#fff;font-size:18px}
+.gvbtn{display:flex;gap:10px;flex-wrap:wrap}
+.gvrooms{padding:22px 34px 34px;display:grid;gap:18px}
+.gvrooms h3{margin:0 0 4px;font:400 22px Georgia,serif}.gvrooms small{color:var(--mute)}
+.gvr{display:grid;gap:8px}
+.gvt{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px}
+.gvt span{flex:none;width:110px;height:84px;border-radius:4px;background:#241f17 center/cover}
+@media(max-width:1100px){#vGrid{grid-template-columns:repeat(2,minmax(0,1fr))}#vHero{grid-template-columns:1fr}.vmos{height:180px}}
+@media(max-width:640px){#vGrid{grid-template-columns:1fr}.gvh,.gvrooms{padding-left:18px;padding-right:18px}}
+</style>
 <div id="app">
  <header>
   <h1>Gallery <span>Maker</span></h1>
-  <nav id="tabs" aria-label="Sections"><button id="tLib" aria-pressed="true">Browse paintings</button><button id="tPlan" aria-pressed="false">Design a gallery <b id="tCount"></b></button></nav>
+  <nav id="tabs" aria-label="Sections"><button id="tVisit" aria-pressed="true">Visit galleries</button><button id="tLib" aria-pressed="false">Browse paintings</button><button id="tPlan" aria-pressed="false">Design a gallery <b id="tCount"></b></button></nav>
   <div class="sp"></div>
   <select id="langSel" class="btn" aria-label="Language" title="Translate the page"></select>
   <button class="btn" id="shareBtn" disabled>Share</button>
   <button class="btn main" id="walkBtn" disabled>Walk through ›</button>
  </header>
  <main>
+  <section id="visit" aria-label="Visit galleries">
+   <div id="vHero"><div class="vtxt"><span class="vk">Gallery Maker presents</span><h2>Step inside a gallery</h2><p>Thirty imaginary galleries, each hung with real public-domain paintings at their true sizes. Walk through one, or copy it into the designer and make it your own.</p><div class="vcats" id="vCats" role="group" aria-label="Kinds of gallery"></div></div><div class="vmos" id="vMos" aria-hidden="true"></div></div>
+   <div id="vGrid"></div>
+   <p class="vnote">Every gallery here is imaginary. The paintings come from Wikimedia Commons and are in the public domain.</p>
+  </section>
   <section id="lib" aria-label="Painting library">
    <div id="tools">
     <div id="bar">
-     <div id="qw"><input id="q" type="search" placeholder="Search…" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="sug" aria-label="Search paintings, artists and subjects"><div id="sug" role="listbox"></div></div>
+     <div id="qw"><input id="q" type="search" placeholder="Search…" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="sug" aria-label="Search paintings, artists and subjects"><div id="sug" role="listbox"></div><button class="fx" type="button" data-clr="q" aria-label="Clear search">✕</button></div>
      <button class="chip" id="fAll" aria-pressed="true">All</button>
-     <select id="fMv" aria-label="Movement"></select>
-     <select id="fAr" aria-label="Artist"></select>
-     <select id="fKw" aria-label="Keyword"></select>
+     <span class="fw" id="fwMv"><select id="fMv" aria-label="Movement"></select><button class="fx" type="button" data-clr="mv" aria-label="Clear movement filter">✕</button></span>
+     <span class="fw" id="fwAr"><select id="fAr" aria-label="Artist"></select><button class="fx" type="button" data-clr="ar" aria-label="Clear artist filter">✕</button></span>
+     <span class="fw" id="fwKw"><select id="fKw" aria-label="Keyword"></select><button class="fx" type="button" data-clr="kw" aria-label="Clear keyword filter">✕</button></span>
     </div>
     <div id="tl" aria-label="Timeline">
      <div id="tlHead"><b>Timeline</b><span id="tlTxt"></span><button id="tlReset" hidden>Reset</button></div>
@@ -474,6 +530,7 @@ body.planFull #app{grid-template-rows:1fr}
  </main>
 </div>
 
+<div class="modal" id="gv" role="dialog" aria-modal="true" aria-labelledby="gvT"><div class="gvbox" id="gvBox"></div></div>
 <div id="tip" class="det" role="tooltip"></div>
 <div id="toast" role="status"></div>
 
@@ -749,6 +806,7 @@ function renderFilters(){
  fillSelect("fMv","All movements",MVORDER.filter(m=>cm.get(m)||m===F.mv).map(m=>[m,m,cm.get(m)||0]),F.mv);
  fillSelect("fAr","All artists",[...ca.keys()].filter(Boolean).map(a=>[a,artLabel(a),ca.get(a)]).sort((x,y)=>x[1].localeCompare(y[1],"en",{sensitivity:"base"})).concat(F.ar&&!ca.has(F.ar)?[[F.ar,artLabel(F.ar),0]]:[]),F.ar);
  fillSelect("fKw","All keywords",[...ck.keys()].map(k=>[k,k,ck.get(k)]).sort((x,y)=>x[0].localeCompare(y[0],"en",{sensitivity:"base"})).concat(F.kw&&!ck.has(F.kw)?[[F.kw,F.kw,0]]:[]),F.kw);
+ for(const [k,id] of [["mv","fwMv"],["ar","fwAr"],["kw","fwKw"]])$(id).classList.toggle("set",!!F[k]);$("qw").classList.toggle("set",!!F.q);
  $("fDet").setAttribute("aria-pressed",F.det);$("fMine").setAttribute("aria-pressed",F.mine);
  $("fAll").setAttribute("aria-pressed",!(F.mv||F.ar||F.kw||F.q||F.det||F.mine||F.y0!==null||F.y1!==null));
  renderTimeline()}
@@ -769,6 +827,7 @@ $("tlReset").onclick=()=>{F.y0=F.y1=null;refresh()};
 // selects, toggles
 $("fMv").onchange=e=>{F.mv=e.target.value;refresh()};$("fAr").onchange=e=>{F.ar=e.target.value;refresh()};$("fKw").onchange=e=>{F.kw=e.target.value;refresh()};
 $("fDet").onclick=()=>{F.det=!F.det;refresh()};$("fMine").onclick=()=>{F.mine=!F.mine;refresh()};
+document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-clr]");if(!b)return;const k=b.dataset.clr;F[k]="";if(k==="q"){$("q").value="";hideSug()}refresh();if(k==="q")$("q").focus()});
 $("fAll").onclick=()=>{Object.assign(F,{mv:"",ar:"",kw:"",y0:null,y1:null,det:false,mine:false,q:""});$("q").value="";hideSug();refresh()};
 // search with suggestions
 let SUG=[],sugI=-1;
@@ -837,6 +896,29 @@ function renderStyles(){
 $("hangs").onclick=e=>{const b=e.target.closest("[data-hg]");if(!b)return;G.hang=b.dataset.hg;for(const R of G.rooms){if(!R.hang){delete R.pos;delete R.lab}}save();renderPlan()};
 $("stys").onclick=e=>{const b=e.target.closest("[data-sty]");if(!b)return;G.style=b.dataset.sty;save();renderStyles()};
 const PRESETS=()=>{const out=[];(STARTERS||[]).forEach((s,i)=>s.rooms.forEach((R,j)=>out.push({k:i+":"+j,label:R.name+" ("+s.title+")",R})));return out};
+
+function useGallery(s,go){G={title:s.title,style:s.style||G.style||"ng",hang:s.hang||G.hang||"classic",forN:G.forN,fromN:G.fromN,rooms:s.rooms.map(R=>Object.assign({},R,{items:R.items.filter(id=>BY[id])}))};act=0;$("gTitle").value=G.title;changed();setStart("own");if(go)setTab("plan");toast(`“${s.title}” is copied. Change anything you like.`)}
+let VCAT="All";
+const gcount=g=>g.rooms.reduce((a,r)=>a+r.items.filter(id=>BY[id]).length,0);
+const thSp=id=>`<span style="background-image:url('${TH[id]||""}')"></span>`;
+function renderVisit(){
+ if(!STARTERS.length)return;
+ const cats=["All",...new Set(STARTERS.map(g=>g.cat).filter(Boolean))];
+ $("vCats").innerHTML=cats.map(c=>`<button type="button" data-vc="${esc(c)}" aria-pressed="${c===VCAT}">${esc(c)}</button>`).join("");
+ const seen=new Set(),mos=[0,5,6,14,17,20,24,2,9,4,10,13].map(i=>STARTERS[i]).filter(Boolean).map(g=>g.rooms[g.rooms.length-1].items.find(id=>BY[id]&&!seen.has(id)&&seen.add(id)));
+ $("vMos").innerHTML=mos.slice(0,8).map(id=>id?thSp(id):"").join("");
+ $("vGrid").innerHTML=STARTERS.map((g,i)=>({g,i})).filter(x=>VCAT==="All"||x.g.cat===VCAT).map(({g,i})=>{const ids=g.rooms.flatMap(r=>r.items).filter(id=>BY[id]),n=Math.floor(ids.length/3),pick=[ids[0],ids[n],ids[2*n]];
+  return `<button class="gc" type="button" data-g="${i}" style="--ac:${g.accent||"#8a5a2b"}"><div class="gcimg">${pick.map(thSp).join("")}</div><div class="gcb"><span class="gck">${esc(g.cat||"")}</span><h3>${esc(g.title)}</h3><p>${esc(g.strap||"")}</p><div class="gcm"><span>${g.rooms.length} room${g.rooms.length>1?"s":""} · ${ids.length} paintings</span><b>Step inside ›</b></div></div></button>`}).join("")}
+$("vCats").onclick=e=>{const b=e.target.closest("[data-vc]");if(!b)return;VCAT=b.dataset.vc;renderVisit()};
+function openGV(i){const g=STARTERS[i];if(!g)return;const ids=g.rooms.flatMap(r=>r.items).filter(id=>BY[id]);
+ $("gvBox").style.setProperty("--ac",g.accent||"#8a5a2b");
+ $("gvBox").innerHTML=`<div class="gvh"><button class="gvx" type="button" id="gvX" aria-label="Close">✕</button><span class="vk">${esc(g.cat||"Gallery")}</span><h2 id="gvT">${esc(g.title)}</h2><p class="st">${esc(g.strap||"")}</p><p class="bl">${esc(g.blurb||"")}</p><div class="gvbtn"><button class="btn main" type="button" id="gvWalk">Walk through ›</button><button class="btn" type="button" id="gvCopy">Copy into my designer</button></div></div><div class="gvrooms">${g.rooms.map((R,k)=>`<div class="gvr"><h3>${k+1}. ${esc(R.name)} <small>${R.items.filter(id=>BY[id]).length} paintings</small></h3><div class="gvt">${R.items.filter(id=>BY[id]).map(thSp).join("")}</div></div>`).join("")}</div>`;
+ $("gv").classList.add("show");
+ $("gvX").onclick=()=>$("gv").classList.remove("show");
+ $("gvWalk").onclick=()=>{$("gv").classList.remove("show");const c=JSON.parse(JSON.stringify(g));c.rooms=c.rooms.map(R=>Object.assign(R,{items:R.items.filter(id=>BY[id])}));openWalk(c,"visit");try{sessionStorage.removeItem("gm-walk")}catch(e){}if(MUS.mode!=="off")musStart()};
+ $("gvCopy").onclick=()=>{$("gv").classList.remove("show");useGallery(g,true)}}
+$("vGrid").onclick=e=>{const b=e.target.closest("[data-g]");if(b)openGV(+b.dataset.g)};
+$("gv").addEventListener("click",e=>{if(e.target===$("gv"))$("gv").classList.remove("show")});
 function renderStarters(){$("starters").innerHTML=STARTERS.map((s,i)=>{const ids=s.rooms.flatMap(r=>r.items).filter(id=>BY[id]),th=[0,1,2].map(k=>ids[Math.floor(k*ids.length/3)]).filter(Boolean);return `<button data-s="${i}" title="${esc(s.title)}"><span class="st">${th.map(id=>`<span style="background-image:url('${TH[id]||""}')"></span>`).join("")}</span><b>${esc(s.title)}</b><small>${s.rooms.length} rooms · ${ids.length} pictures</small></button>`}).join("")}
 function renderBP(){
  const svg=$("bp"),Wpx=Math.max(260,svg.clientWidth||340),n=G.rooms.length;
@@ -973,8 +1055,8 @@ $("planFull").onclick=()=>setFull(!document.body.classList.contains("planFull"))
 document.addEventListener("keydown",e=>{if(e.key==="Escape"&&document.body.classList.contains("planFull")&&!document.querySelector(".modal.show,.modal.open"))setFull(false)});
 document.addEventListener("fullscreenchange",()=>{if(!document.fullscreenElement&&document.body.classList.contains("planFull"))setFull(false)});
 
-$("tLib").onclick=()=>{setFull(false);document.body.classList.remove("showPlan");$("tLib").setAttribute("aria-pressed",true);$("tPlan").setAttribute("aria-pressed",false)};
-$("tPlan").onclick=()=>{document.body.classList.add("showPlan");$("tLib").setAttribute("aria-pressed",false);$("tPlan").setAttribute("aria-pressed",true)};
+function setTab(t){setFull(false);document.body.classList.toggle("showVisit",t==="visit");document.body.classList.toggle("showPlan",t==="plan");$("tVisit").setAttribute("aria-pressed",t==="visit");$("tLib").setAttribute("aria-pressed",t==="lib");$("tPlan").setAttribute("aria-pressed",t==="plan")}
+$("tVisit").onclick=()=>setTab("visit");$("tLib").onclick=()=>setTab("lib");$("tPlan").onclick=()=>setTab("plan");
 
 // ---------- sharing: gallery packed into the link ----------
 const B32="abcdefghijklmnopqrstuvwxyz234567";
@@ -1172,7 +1254,7 @@ function openWalk(gal,visitor){
  $("wDed").textContent=gal.forN&&gal.fromN?`For ${gal.forN}, from ${gal.fromN}`:gal.forN?`For ${gal.forN}`:gal.fromN?`From ${gal.fromN}`:"";
  const n=rooms.reduce((a,R)=>a+R.items.length,0);
  $("wSub").textContent=`${n} painting${n>1?"s":""} in ${rooms.length} room${rooms.length>1?"s":""}, hung at their real sizes.`;
- $("wExit").textContent=visitor?"Make your own gallery":"✕ Back to editing";
+ $("wExit").textContent=visitor==="visit"?"✕ Leave the gallery":visitor?"Make your own gallery":"✕ Back to editing";
  if(matchMedia("(pointer:coarse)").matches)$("wHint").textContent="Drag to look around · tap the floor to walk · tap a painting to step up to it, double-tap to study it close up · pinch to zoom · ▲▼ or the ↑ ↓ keys raise or lower your view · ‹ › for the tour";
  if(!W3){W3=engine();window.__W3=W3}setSpots(SPOTS);W3.build(rooms,gal);setEye(EYE_M);setTimeout(()=>$("wEnter").focus(),50);try{sessionStorage.setItem("gm-walk","1")}catch(e){}if(MUS.mode!=="off"&&!MUS.playing)musStart()}
 $("wEnter").onclick=()=>{$("wIntro").classList.add("gone");W3&&W3.entered()};
@@ -1780,18 +1862,17 @@ fetch("library.json",{cache:"no-cache"}).then(r=>r.json()).then(async data=>{
  try{NOTES=await (await fetch("notes.json",{cache:"no-cache"})).json()}catch(e){NOTES={}}
  try{INTROS=await (await fetch("intros.json",{cache:"no-cache"})).json()}catch(e){}
  try{TAGS=await (await fetch("tags.json",{cache:"no-cache"})).json()}catch(e){TAGS={}}
- LIB=data.paintings;STARTERS=(data.starters||[]).concat(await fetch("presets.json").then(r=>r.ok?r.json():[]).catch(()=>[]));$("q").placeholder="Search…";
+ LIB=data.paintings;STARTERS=await fetch("galleries.json").then(r=>r.ok?r.json():[]).catch(()=>[]);if(!STARTERS.length)STARTERS=data.starters||[];$("q").placeholder="Search…";
  for(const r of LIB){BY[r.id]=r;if(r.a&&!BY_ARTIST[r.a])BY_ARTIST[r.a]={ab:r.ab,ad:r.ad};r.y=(String(r.d||"").match(/\d{3,4}/)||[""])[0];{const t=TAGS[r.id]||{};r.yr=t.y??1800;r.m=t.m||[];r.k=t.k||[]}r.s=[r.t,r.a,r.p,...r.m,...r.k,...(r.mv||[]),...(r.dp||[]),...(r.g||[]),...(r.c||[]),r.d].join(" ").toLowerCase()}
  LIB.sort((x,y)=>x.yr-y.yr);
  for(const R of G.rooms)R.items=R.items.filter(id=>BY[id]);
- renderStarters();
- $("starters").onclick=e=>{const b=e.target.closest("[data-s]");if(!b)return;const s=STARTERS[+b.dataset.s];
-  G={title:s.title,style:s.style||G.style||"ng",hang:s.hang||G.hang||"classic",forN:G.forN,fromN:G.fromN,rooms:s.rooms.map(R=>Object.assign({},R,{items:R.items.filter(id=>BY[id])}))};act=0;
-  $("gTitle").value=G.title;changed();setStart("own");toast(`“${s.title}” is copied. Change anything you like.`)};
+ renderStarters();renderVisit();
+  $("starters").onclick=e=>{const b=e.target.closest("[data-s]");if(!b)return;const s=STARTERS[+b.dataset.s];
+  useGallery(s)};
  renderFilters();renderGrid(true);renderPlan();
  const packs=(data.packs||[]).map(u=>fetch(u).then(r=>r.json()).then(p=>{for(const [id,b64] of Object.entries(p)){const bin=atob(b64),a=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)a[i]=bin.charCodeAt(i);TH[id]=URL.createObjectURL(new Blob([a],{type:"image/jpeg"}))}
   for(const im of document.querySelectorAll("#grid .tile")){const id=im.dataset.id,img=im.querySelector("img");if(TH[id]&&!img.src.startsWith("blob:"))img.src=TH[id]}
-  renderPlan();renderChips();renderStarters()}).catch(()=>{}));
+  renderPlan();renderChips();renderStarters();renderVisit()}).catch(()=>{}));
  const h=location.hash.slice(1);
  if(h.startsWith("g-"))await Promise.race([Promise.all(packs),new Promise(r=>setTimeout(r,6000))]);
  if(h.startsWith("g-")){try{await document.fonts.ready;const gal=await unpack(h);if(gal.rooms.length)openWalk(gal,true)}catch(e){toast("That gallery link could not be opened")}}

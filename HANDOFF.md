@@ -116,3 +116,5 @@ x, y = fractions of the image, r = radius as a fraction of max(w,h). `src` is op
 - Planner: notebook look, numbered sections (ready-made galleries, rooms, building, hanging, music).
 - Music: nine tracks, all synthesised in `index.html` (`musTick`); nothing needs a licence.
 - Library is 1174 paintings (Van Gogh done; Toulouse-Lautrec candidates fetched, nothing selected). The Claude artifact is still a frozen snapshot: do not update it.
+
+- Tabs: Visit galleries (30 imaginary galleries from `app/galleries.json`, built by `python3 scripts/galleries.py`; replaces presets), Browse paintings (5 columns, clear buttons on filters), Design a gallery. Run `scripts/galleries.py` after adding paintings.

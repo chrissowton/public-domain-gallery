@@ -1,0 +1,98 @@
+"""Build app/galleries.json: 30 imaginary galleries chosen from tags.json. Run after adding paintings."""
+import json
+lib={p['id']:p for p in json.load(open('app/library.json'))['paintings']}
+tags=json.load(open('app/tags.json'))
+def pick(n,skip,mv=None,kw=None,art=None,y0=-9999,y1=9999):
+    out=[]
+    for i,p in lib.items():
+        t=tags.get(i)
+        if not t or i in skip: continue
+        if mv and not set(mv)&set(t['m']): continue
+        if kw and not set(kw)&set(t['k']): continue
+        if art and not any(a in (p['a'] or '') for a in art): continue
+        if not(y0<=t['y']<=y1): continue
+        out.append((-(100 if p.get('wk') else 0)-(p.get('w') or 0)/100,i))
+    out.sort()
+    ids=[i for _,i in out[:n]]
+    ids.sort(key=lambda i:tags[i]['y'])
+    return ids
+def G(title,cat,strap,blurb,accent,style,hang,*rooms):
+    used=set();R=[]
+    for r in rooms:
+        name,c=r[0],r[1];k=dict(r[2]);n=k.pop('n',8)
+        ids=pick(n,used,**k);used.update(ids)
+        if ids:R.append({"name":name,"c":c,"items":ids})
+    return {"title":title,"cat":cat,"strap":strap,"blurb":blurb,"accent":accent,"style":style,"hang":hang,"rooms":R}
+L="Grand collections";A="Artist rooms";T="Themes";M="Periods and movements"
+IMP=["Impressionism"]
+GAL=[
+G("The Meridian Gallery",L,"Seven centuries of painting, in order","A walk through European painting from the gold-ground altarpieces of the 1200s to the first abstract canvases, one room for each great change of direction.","#8a5a2b","louvre","centre",
+ ("Gold and devotion",0,dict(n=8,y1=1450)),("The Renaissance",1,dict(n=10,y0=1451,y1=1560)),("Light and drama",2,dict(n=10,y0=1561,y1=1700)),("Grace and reason",3,dict(n=8,y0=1701,y1=1800)),("Romantics and realists",4,dict(n=10,y0=1801,y1=1869)),("Impressionist light",1,dict(n=10,y0=1870,y1=1889)),("Colour unleashed",2,dict(n=10,y0=1890,y1=1920)),("Into the modern",0,dict(n=6,y0=1921))),
+G("Halcyon House",L,"A private collection of favourites","Wood-panelled rooms, a few chosen pictures in each, and a little of everything from Renaissance portraits to Post-Impressionist landscapes.","#6b4a3a","frick","classic",
+ ("The Drawing Room",2,dict(n=8,kw=["portrait"],y1=1800)),("The Library",0,dict(n=8,kw=["interior","window","book"])),("The Garden Room",3,dict(n=8,kw=["garden","flowers","roses"])),("The Long Gallery",1,dict(n=8,kw=["river","sea","harbour","bridge"]))),
+G("The Northgate Collection",L,"Masterpieces from the Renaissance to Cézanne","Grand rooms for the painters everyone has heard of, arranged so you can follow how one generation answered the last.","#2f4a6b","ng","centre",
+ ("Early masters",0,dict(n=10,y1=1600,art=["Leonardo","Raphael","Titian","Botticelli","Michelangelo","Dürer","Bosch","Bruegel","Giorgione","van Eyck"])),("The Dutch and Spanish",1,dict(n=10,art=["Rembrandt","Vermeer","Velázquez","Hals","Rubens","Caravaggio","El Greco","Van Dyck"])),("Revolutions",2,dict(n=10,art=["Goya","Delacroix","Courbet","Turner","Friedrich","David","Ingres"])),("Light and colour",3,dict(n=10,art=["Monet","Renoir","Degas","Cézanne","Manet","Van Gogh","Gauguin"]))),
+G("The Fairweather Museum of Modern Art",L,"Colour, form and the end of realism","Fauves, Cubists, Futurists and the first abstract painters, with the Post-Impressionists who led the way.","#c24a2a","modern","centre",
+ ("Where it began",0,dict(n=8,mv=["Post-Impressionism","Neo-Impressionism"],y0=1880)),("Wild colour",1,dict(n=8,mv=["Fauvism","Expressionism"])),("Breaking the picture",2,dict(n=8,mv=["Cubism","Futurism","Vorticism"])),("Pure abstraction",0,dict(n=8,mv=["Suprematism","De Stijl","Neoplasticism","Abstract art","Constructivism"]))),
+G("The Brotherhood House",M,"The Pre-Raphaelites and their circle","Jewel-bright colour, medieval and literary subjects, and painstaking detail from the artists who rebelled against the Royal Academy.","#a8324a","ng","classic",
+ ("The Brotherhood",0,dict(n=8,mv=["Pre-Raphaelite Brotherhood"])),("Aesthetes and enchantresses",3,dict(n=8,mv=["Aesthetic Movement","Symbolism","Pre-Raphaelite Brotherhood"],y0=1850,y1=1910,kw=["woman","myth","allegory"]))),
+G("The Seine Pavilion",M,"Impressionism by the river","Boats, bridges, bathers and riverside lunches: the painters who left the studio to work in front of the water.","#3d7a8c","ng","centre",
+ ("Boats and bridges",1,dict(n=8,mv=IMP,kw=["Seine","boat","bridge","river"])),("Gardens and flowers",3,dict(n=8,mv=IMP,kw=["garden","flowers","roses"])),("Paris at leisure",0,dict(n=8,mv=IMP,kw=["café","street","umbrella","theatre","dance","dancer"]))),
+G("Atelier Vincent",A,"Van Gogh from the Netherlands to Auvers","Dark early studies, the colour he found in Paris, the light of Arles and the swirling last years, hung in the order he painted them.","#d9a21b","modern","classic",
+ ("The Dutch years",0,dict(n=8,art=["Van Gogh"],y1=1885)),("Paris",1,dict(n=8,art=["Van Gogh"],y0=1886,y1=1887)),("Arles",2,dict(n=10,art=["Van Gogh"],y0=1888,y1=1888)),("Saint-Rémy and Auvers",3,dict(n=10,art=["Van Gogh"],y0=1889))),
+G("The Giverny Room",A,"Monet, from Argenteuil to the water garden","Water, gardens and shifting weather: one painter returning to the same places in changing light.","#4f8a6b","ng","centre",
+ ("Early Monet",0,dict(n=8,art=["Monet"],y1=1879)),("Light and weather",1,dict(n=8,art=["Monet"],y0=1880,y1=1899)),("The garden years",2,dict(n=8,art=["Monet"],y0=1900))),
+G("The Renoir Pavilion",A,"Warm light and open-air parties","Dancers, gardens, flowers and portraits painted with soft, glowing colour.","#d0705a","frick","classic",
+ ("People and parties",0,dict(n=8,art=["Renoir"],kw=["woman","dance","portrait","children","couple","hat"])),("Gardens and flowers",1,dict(n=8,art=["Renoir"],kw=["flowers","roses","garden","tree","river"]))),
+G("The Cézanne Studio",A,"The painter who rebuilt the picture","Still lifes, Provençal landscapes and portraits by the artist both Cubists and Fauves claimed as their master.","#7a8c4a","modern","centre",
+ ("Still life",0,dict(n=8,art=["Cézanne"],kw=["still life","fruit","vase","bottle"])),("Provence",1,dict(n=8,art=["Cézanne"],kw=["mountain","tree","house","road","Provence","field"])),("People",2,dict(n=8,art=["Cézanne"],kw=["portrait","woman","man","self-portrait"]))),
+G("The Degas Rooms",A,"Dancers, racehorses and the city","Dancers, horses and city life, caught from unexpected angles.","#9a5a8a","frick","centre",
+ ("Dance",0,dict(n=8,art=["Degas"],kw=["dancer","dance"])),("Races and the city",1,dict(n=8,art=["Degas"],kw=["horse","café","theatre","music","woman"]))),
+G("The Pissarro and Sisley Gallery",A,"Villages, fields and rivers at the edge of Paris","Two quiet masters of Impressionist landscape: roads, orchards, floods and snow.","#6d8a5a","ng","classic",
+ ("Camille Pissarro",0,dict(n=10,art=["Pissarro"])),("Alfred Sisley",1,dict(n=10,art=["Sisley"]))),
+G("The Manet and Morisot Salon",A,"Modern life, painted fast","Two friends who showed Paris itself to Paris: cafés, balconies, gardens and family life.","#5a5a7a","frick","centre",
+ ("Édouard Manet",0,dict(n=10,art=["Manet"])),("Berthe Morisot",3,dict(n=10,art=["Morisot"]))),
+G("The Gauguin and Friends Room",A,"Brittany, Tahiti and the Symbolist circle","Bold flat colour, far-off places and a new idea of what painting could mean.","#c07a3a","modern","centre",
+ ("Gauguin",0,dict(n=10,art=["Gauguin"])),("Their circle",1,dict(n=8,mv=["Nabis","Symbolism","Neo-Impressionism"],y0=1880))),
+G("The Dutch Golden Age Room",M,"Interiors, portraits and wide skies","Rembrandt, Vermeer, Hals and their neighbours: quiet rooms, sharp likenesses and the Dutch landscape.","#7a5a2a","frick","centre",
+ ("Portraits",0,dict(n=8,kw=["portrait","self-portrait"],y0=1580,y1=1700)),("Rooms and still life",1,dict(n=8,kw=["interior","still life","window"],y0=1580,y1=1720)),("Dutch landscape",2,dict(n=8,kw=["field","river","clouds","harbour","village"],y0=1580,y1=1720))),
+G("The Renaissance Hall",M,"Italy and the North, 1400 to 1600","From Botticelli and Leonardo to Titian and Bruegel: faith, myth, portraits and the invention of perspective.","#a8782a","louvre","centre",
+ ("Italy",0,dict(n=10,mv=["Renaissance"],y1=1600)),("The northern Renaissance",1,dict(n=8,art=["van Eyck","Dürer","Bruegel","Bosch","Holbein","van der Weyden"])),("Mannerists",2,dict(n=8,mv=["Mannerism"]))),
+G("The Romantic Age Gallery",M,"Storms, ruins and the sublime","Wild weather, solitary figures and passionate history painting from Goya and Turner to Friedrich and Delacroix.","#4a5a7a","louvre","classic",
+ ("Nature as drama",0,dict(n=8,mv=["Romanticism"],kw=["sea","mountain","clouds","night","sunset"])),("History and passion",1,dict(n=8,mv=["Romanticism","Neoclassicism"],kw=["history","horse","myth","allegory","religion"]))),
+G("The Symbolist Gallery",M,"Dreams, myth and the inner life","Painters of the 1880s to 1900s who left reality behind: Klimt, Munch and others.","#6a3a6a","frick","centre",
+ ("Dream and myth",0,dict(n=8,mv=["Symbolism"],kw=["myth","allegory","woman"])),("Art Nouveau and Vienna",1,dict(n=8,mv=["Art Nouveau"])),("Expressionist cries",2,dict(n=8,mv=["Expressionism"],y1=1925))),
+G("The Botanical Cabinet",T,"Flowers drawn from life","Hand-coloured plates and flower paintings by Merian, Ehret, Redouté, Thornton and others: botany as art.","#3f7a4a","frick","grid",
+ ("Roses and lilies",0,dict(n=8,mv=["Botanical illustration"],kw=["roses","flowers"])),("Insects and exotics",1,dict(n=8,mv=["Botanical illustration"],kw=["butterfly","bird","fruit"])),("The herbarium",2,dict(n=8,mv=["Botanical illustration"]))),
+G("The Portrait Gallery of Europe",T,"Faces from the 1400s to the 1900s","Sitters, self-portraits and imaginary faces, from Renaissance princes to Post-Impressionist friends.","#5a3a2a","louvre","centre",
+ ("Self-portraits",0,dict(n=10,kw=["self-portrait"])),("Before 1700",1,dict(n=10,kw=["portrait"],y1=1700)),("1700 to 1850",2,dict(n=10,kw=["portrait"],y0=1701,y1=1850)),("After 1850",3,dict(n=10,kw=["portrait"],y0=1851))),
+G("The Harbour Gallery",T,"Seas, shores and ships","Fishing boats, beaches, harbours and open water from Dutch calm to Impressionist glitter.","#2a6a8a","modern","classic",
+ ("The open sea",0,dict(n=8,kw=["sea","beach","boat"])),("Harbours and ports",1,dict(n=8,kw=["harbour","Venice","Holland"])),("Rivers and lakes",2,dict(n=8,kw=["river","lake","Seine","bridge"]))),
+G("The Winter Light Gallery",T,"Snow, frost and short days","Snow, bare trees and the turn of the seasons, painted from the 1500s to the 1900s.","#7a9ab0","modern","centre",
+ ("Snow",0,dict(n=8,kw=["snow","winter"])),("Late autumn",1,dict(n=8,kw=["autumn"])),("Spring returns",2,dict(n=8,kw=["spring","orchard","summer"]))),
+G("The Still Life Gallery",T,"Fruit, flowers and the objects of daily life","Tables, bottles, bowls and bouquets: small worlds arranged to be looked at slowly.","#8a6a3a","frick","classic",
+ ("The table",0,dict(n=8,kw=["still life","fruit","bottle","vase"])),("Flowers",1,dict(n=8,kw=["flowers","roses","vase"])),("Rooms and windows",2,dict(n=8,kw=["interior","window","mirror"]))),
+G("The Paris Nights Gallery",T,"Cafés, theatres and the electric city","After-dark Paris and its entertainments: dancers, musicians, lamplight and crowds.","#6a2a4a","ng","centre",
+ ("Cafés and streets",0,dict(n=8,kw=["café","street","Paris","night"])),("On stage",1,dict(n=8,kw=["theatre","dancer","dance","musician","music"]))),
+G("The Hall of Myth and Faith",T,"Gods, saints and allegories","Altarpieces, Madonnas, mythological scenes and allegories from the Middle Ages to the 1900s.","#8a2a2a","louvre","centre",
+ ("Sacred pictures",0,dict(n=10,kw=["religion"],y1=1700)),("Myths and legends",1,dict(n=10,kw=["myth"])),("History and allegory",2,dict(n=8,kw=["allegory","history"]))),
+G("The Country Life Gallery",T,"Fields, farms and the people who worked them","Fields, farm workers, wheat and village roads: the countryside as painters from the Dutch to the Impressionists saw it.","#8a8a3a","ng","classic",
+ ("Fields and harvests",0,dict(n=8,kw=["field","wheat","peasant","cow","worker"])),("Villages and roads",1,dict(n=8,kw=["village","road","house","orchard","church"]))),
+G("The Children's Gallery",T,"Childhood, family and play","Mothers and children, young sitters and family scenes from across five centuries.","#d08a8a","frick","centre",
+ ("Children",0,dict(n=10,kw=["children"])),("Family and home",1,dict(n=8,kw=["family","couple","interior"]))),
+G("The Music and Dance Gallery",T,"Players, singers and dancers","Players, singers and dancers: pictures you can almost hear.","#4a3a7a","frick","centre",
+ ("Music",0,dict(n=8,kw=["musician","music"])),("Dance",1,dict(n=8,kw=["dancer","dance"]))),
+G("The Animal Gallery",T,"Horses, hounds, birds and cattle","Horses, dogs, cattle and birds, painted with affection and a sharp eye.","#6a5a3a","ng","classic",
+ ("Horses",0,dict(n=8,kw=["horse"])),("Dogs and cattle",1,dict(n=8,kw=["dog","cow","cat"])),("Birds and butterflies",2,dict(n=8,kw=["bird","butterfly"]))),
+G("The Eastern Horizons Gallery",T,"Japan, the East and the artists who looked there","Japanese and other non-Western works beside the Western painters who borrowed from them.","#b04a3a","modern","centre",
+ ("Japan",0,dict(n=8,kw=["Japan"])),("Orientalism and the East",1,dict(n=8,mv=["Orientalism","Non-Western art"]))),
+G("The Landscape Gallery",T,"Trees, roads, mountains and big skies","Landscape from the Renaissance to Post-Impressionism: wide views, quiet lanes and changing weather.","#5a7a4a","louvre","centre",
+ ("Mountains and skies",0,dict(n=8,kw=["mountain","clouds","sunset"])),("Trees and fields",1,dict(n=8,kw=["tree","field","forest"])),("Roads and villages",2,dict(n=8,kw=["road","village","house","orchard"]))),
+G("The Classical Court",T,"Sculpture from antiquity","Marbles from ancient Greece and Rome, seen in the round.","#9a9a8a","louvre","classic",
+ ("Greek and Roman marbles",0,dict(n=10,mv=["Classical antiquity"]))),
+]
+GAL=[g for g in GAL if sum(len(r['items']) for r in g['rooms'])>=6]
+for i,g in enumerate(GAL): g['id']=i
+json.dump(GAL,open('app/galleries.json','w'),ensure_ascii=False,separators=(',',':'))
+for g in GAL:print(g['id'],g['title'],[len(r['items']) for r in g['rooms']])
+print(len(GAL))
