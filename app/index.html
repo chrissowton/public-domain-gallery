@@ -312,6 +312,7 @@ main{display:grid;grid-template-columns:minmax(0,2fr) minmax(360px,1fr);min-heig
  <header>
   <h1>Gallery <span>Maker</span></h1>
   <div class="sp"></div>
+  <select id="langSel" class="btn" aria-label="Language" title="Translate the page"></select>
   <button class="btn" id="shareBtn" disabled>Share</button>
   <button class="btn main" id="walkBtn" disabled>Walk through ›</button>
  </header>
@@ -333,6 +334,7 @@ main{display:grid;grid-template-columns:minmax(0,2fr) minmax(360px,1fr);min-heig
        <div class="field"><label for="gFor">For</label><input id="gFor" maxlength="40" placeholder="Optional"></div>
        <div class="field"><label for="gFrom">From</label><input id="gFrom" maxlength="40" placeholder="Optional"></div>
       </div>
+      <div class="field"><label for="musSel">Background music (all music is synthesised here and the tunes are out of copyright)</label><div class="two"><select id="musSel"><option value="off">Off</option><option value="bach">Bach: Prelude in C (1722)</option><option value="satie">Slow waltz, in the style of Satie</option><option value="pad">Quiet ambient hall</option></select><label class="vol">Volume <input id="musVol" type="range" min="0" max="100" step="5"></label></div></div>
       <div class="field"><label>Start from a ready-made gallery</label><div class="starters" id="starters"></div></div>
       <div class="field"><label>Gallery building</label><div class="tiles" id="stys"></div><p class="tdesc" id="styD"></p></div>
       <div class="field"><label>How the pictures are hung</label><div class="tiles" id="hangs"></div><p class="tdesc" id="hangD"></p></div>
@@ -411,6 +413,9 @@ main{display:grid;grid-template-columns:minmax(0,2fr) minmax(360px,1fr);min-heig
 #wFx{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse 75% 70% at 50% 48%,rgba(0,0,0,0) 55%,rgba(8,5,2,.38) 100%)}
 #wFx::after{content:"";position:absolute;inset:0;opacity:.07;mix-blend-mode:overlay;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='160' height='160' filter='url(%23n)'/></svg>")}
 #wLoupe{position:fixed;z-index:30;width:250px;height:250px;border-radius:50%;overflow:hidden;pointer-events:none;border:3px solid #d4ab55;box-shadow:0 10px 34px rgba(0,0,0,.6),inset 0 0 0 2px rgba(0,0,0,.35);background:#1a1612;display:none}
+#langSel{padding:0 8px;max-width:140px;color:inherit;background:transparent}#langSel option{color:#111}#musSel{min-height:40px}.vol{display:flex;align-items:center;gap:8px;font-size:13px}
+#gt_el,.goog-te-banner-frame,iframe.skiptranslate,.goog-te-balloon-frame,#goog-gt-tt{display:none!important}body{top:0!important}.goog-text-highlight{background:none!important;box-shadow:none!important}
+#wMagG{position:absolute;left:50%;bottom:92px;transform:translateX(-50%);display:none;align-items:center;gap:8px;padding:6px 12px;z-index:4;font-size:13px}#wMagG.show{display:flex}#wMagG input{width:160px}#wMagG button{width:32px;height:32px;border-radius:50%;border:1px solid var(--line);background:#0006;color:inherit;font-size:18px;cursor:pointer}
 #wLoupe.show{display:block}#wLoupe img{position:absolute;max-width:none;user-select:none}
 @media(max-width:700px){#wLoupe{width:190px;height:190px}}
 #cv.mag{cursor:none}#cv.mag.hot{cursor:none}
@@ -461,8 +466,9 @@ main{display:grid;grid-template-columns:minmax(0,2fr) minmax(360px,1fr);min-heig
  <div id="wHt" class="panel" role="group" aria-label="Eye height"><button id="wHtUp" aria-label="Raise your view" title="Raise your view (↑)">▲</button><span id="wHtV">1.6 m</span><button id="wHtDn" aria-label="Lower your view" title="Lower your view (↓)">▼</button></div>
  <div id="wZoom" class="panel"><span>Zoom <b id="wZoomV">×1</b></span><button id="wZoomR">Reset</button></div>
  <div id="wRoom" class="panel"><small id="wRoomNo"></small><b id="wRoomName"></b></div>
- <div id="wTop"><button id="wOpts" class="btn panel" aria-expanded="false">☰ Options</button><button id="wMag" class="btn panel" aria-pressed="false" title="Magnifying glass: move it over a painting to look closely. Scroll to change the strength.">🔍 Magnify</button><div id="wZoomG" class="panel" role="group" aria-label="Zoom"><button id="wZOut" aria-label="Zoom out" title="Zoom out (−)">−</button><button id="wZIn" aria-label="Zoom in" title="Zoom in (+)">+</button></div><button id="wEye" class="btn panel opt" hidden>👁 Standing</button><button id="wArr" class="btn panel opt" hidden aria-pressed="false">✥ Arrange</button><button id="wHang" class="btn panel opt" hidden aria-haspopup="true"></button><button id="wLab" class="btn panel opt" hidden></button><button id="wSpots" class="btn panel opt" aria-pressed="true">✦ Details on</button><button id="wExit" class="btn panel">✕ Back to editing</button></div>
- <div id="wMagHint" class="panel">Move the magnifying glass over a painting. Scroll (or use + −) to change the strength. Press 🔍 again or Esc to stop.</div>
+ <div id="wTop"><button id="wOpts" class="btn panel" aria-expanded="false">☰ Options</button><button id="wMag" class="btn panel" aria-pressed="false" title="Magnifying glass: move it over a painting to look closely. Scroll to change the strength.">🔍 Magnify</button><div id="wZoomG" class="panel" role="group" aria-label="Zoom"><button id="wZOut" aria-label="Zoom out" title="Zoom out (−)">−</button><button id="wZIn" aria-label="Zoom in" title="Zoom in (+)">+</button></div><button id="wMus" class="btn panel" aria-pressed="false" title="Background music (choose the piece in Gallery settings)">♪ Music</button><button id="wLang" class="btn panel" title="Translate the page">🌐 Language</button><button id="wTab" class="btn panel opt" title="Open this gallery in a new browser tab">↗ New tab</button><button id="wEye" class="btn panel opt" hidden>👁 Standing</button><button id="wArr" class="btn panel opt" hidden aria-pressed="false">✥ Arrange</button><button id="wHang" class="btn panel opt" hidden aria-haspopup="true"></button><button id="wLab" class="btn panel opt" hidden></button><button id="wSpots" class="btn panel opt" aria-pressed="true">✦ Details on</button><button id="wExit" class="btn panel">✕ Back to editing</button></div>
+ <div id="wMagG" class="panel"><span>Size</span><button id="wMagMinus" aria-label="Smaller magnifier">−</button><input id="wMagSz" type="range" min="90" max="500" step="5" aria-label="Magnifier size"><button id="wMagPlus" aria-label="Larger magnifier">+</button></div>
+ <div id="wMagHint" class="panel">Move the magnifying glass over a painting. Scroll to change the strength; Shift+scroll or the Size slider changes its size. Press 🔍 again or Esc to stop.</div>
  <aside id="wCard" class="panel" aria-live="polite"><button class="x" id="wCardX" aria-label="Close details">×</button><div class="det" id="wDet"></div></aside>
  <div id="wBar" class="panel"><button id="wPrev" aria-label="Previous painting">‹</button><div id="wNow">Start the tour →</div><button id="wNext" aria-label="Next painting">›</button></div>
  <div id="wIntro"><div>
@@ -526,7 +532,7 @@ function placeTip(x,y,av,an){const w=tip.offsetWidth,h=tip.offsetHeight,W=innerW
  tip.style.left=best[0]+"px";tip.style.top=best[1]+"px"}
 function showTip(r,x,y,av,an){tip.innerHTML=detailsHTML(r,false);tip.classList.add("show");placeTip(x,y,av,an)}
 function hideTip(){tip.classList.remove("show")}
-function showSpotTip(r,sp,x,y,av){tip.innerHTML=`<h3>${esc(sp.t)}</h3><div class="about"><p>${esc(sp.d)}</p></div><div class="hasd">${esc(r.t)} · click to look closer</div>`;tip.classList.add("show");placeTip(x,y,av&&{left:x-60,right:x+60,top:y-60,bottom:y+60})}
+function showSpotTip(r,sp,x,y,av){tip.innerHTML=`<h3>${esc(sp.t)}</h3><div class="about"><p>${esc(sp.d)}</p></div><div class="hasd">Click to look closer</div>`;tip.classList.add("show");placeTip(x,y,av&&{left:x-60,right:x+60,top:y-60,bottom:y+60})}
 document.addEventListener("click",e=>{const b=e.target.closest("[data-lcgo]");if(b)openLC(b.dataset.lcgo,b.dataset.spot?+b.dataset.spot:-1)});
 
 // ---------- look closer viewer ----------
@@ -872,7 +878,7 @@ $("lcAdd").onclick=()=>{if(LC.id){toggle(LC.id);updLcAdd()}};
 // ---------- walk-through ----------
 let W3=null;
 $("walkBtn").onclick=()=>openWalk(G,false);
-$("wExit").onclick=()=>{setArrMode(false);$("walk").classList.remove("show");renderPlan();if(W3)W3.stop();hideTip();try{if(location.hash.startsWith("#g-"))history.replaceState(null,"",location.pathname+location.search)}catch(e){}};
+$("wExit").onclick=()=>{try{sessionStorage.removeItem("gm-walk")}catch(e){}musStop();setArrMode(false);$("walk").classList.remove("show");renderPlan();if(W3)W3.stop();hideTip();try{if(location.hash.startsWith("#g-"))history.replaceState(null,"",location.pathname+location.search)}catch(e){}};
 let WG=null,WR=null,WV=false;
 window.onRoomChange=k=>{const R=WR&&WR[k];if(!R)return;const hg=roomHang(R,WG),lab=roomLabels(R,WG);$("wHang").hidden=$("wLab").hidden=$("wArr").hidden=false;$("wHang").textContent="▦ "+HANG_NAME[hg]+" ▾";$("wHang").title="Rehang this room";$("wLab").textContent=lab?"Labels off":"Labels on";
  $("wHangM").innerHTML=HANG_LIST.map(([v,t,d])=>`<button data-wh="${v}" aria-pressed="${hg===v}"><b>${t}</b><span>${d}</span></button>`).join("")};
@@ -888,6 +894,40 @@ $("wOpts").onclick=()=>{const t=$("wTop"),o=!t.classList.contains("open");t.clas
 $("wArr").onclick=()=>setArrMode($("wArr").getAttribute("aria-pressed")!=="true");
 window.onArranged=k=>{if(!WV)save()};
 $("wLab").onclick=()=>rehang(R=>{R.lab=!roomLabels(R,WG)});
+// ---------- background music (synthesised: no recordings, so nothing to license) ----------
+const MUS={ctx:null,gain:null,mode:"off",timer:null,vol:.5,i:0,next:0};
+try{const m=localStorage.getItem("gm-music");if(m)MUS.mode=m;const v=localStorage.getItem("gm-musvol");if(v!==null)MUS.vol=+v/100}catch(e){}
+const MF=n=>440*Math.pow(2,(n-69)/12);
+function mNote(n,t,d,v,type,att){const c=MUS.ctx,o=c.createOscillator(),g=c.createGain(),f=c.createBiquadFilter();o.type=type||"triangle";o.frequency.value=MF(n);f.type="lowpass";f.frequency.value=type==="sine"?2400:1800;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(v,t+(att||.012));g.gain.exponentialRampToValueAtTime(.0008,t+d);o.connect(f);f.connect(g);g.connect(MUS.gain);o.start(t);o.stop(t+d+.05)}
+const BACH=[[48,52,55,60,64],[48,50,57,62,65],[47,50,55,62,65],[48,52,55,60,64],[48,52,57,64,69],[48,50,54,57,62],[47,50,55,62,67],[47,48,55,60,64]];
+const SATIE=[[43,[59,62,66]],[38,[57,62,66]],[43,[59,62,66]],[38,[57,62,66]],[43,[59,62,66]],[38,[57,62,66]],[45,[57,61,64]],[40,[56,61,64]]];
+const PAD=[[50,57,62,66],[47,54,59,62],[43,50,55,59],[45,52,57,61]];
+function musTick(){const c=MUS.ctx;if(!c||MUS.mode==="off")return;
+ while(MUS.next<c.currentTime+1.2){const t=Math.max(MUS.next,c.currentTime+.05);
+  if(MUS.mode==="bach"){const b=BACH[MUS.i%BACH.length],st=.2;
+   const seq=[0,1,2,3,4,2,3,4];for(let h=0;h<2;h++)for(let k=0;k<8;k++){const n=b[seq[k]];mNote(n,t+(h*8+k)*st,2.4,k===0&&h===0?.2:.13)}mNote(b[0]-12,t,3.2,.16);MUS.next=t+16*st;MUS.i++}
+  else if(MUS.mode==="satie"){const bar=SATIE[MUS.i%SATIE.length],b=.95;mNote(bar[0],t,2.6,.17,"sine",.02);for(const k of [1,2])for(const n of bar[1])mNote(n,t+b*k,1.7,.075,"sine",.03);if(MUS.i%8>=4){const mel=[78,76,74,73,71,73,74,76][(MUS.i%8)-4];mNote(mel,t+b,2.2,.1,"sine",.03)}MUS.next=t+3*b;MUS.i++}
+  else{const ch=PAD[MUS.i%PAD.length];for(const n of ch)mNote(n,t,9,.05,"sine",3);MUS.next=t+7;MUS.i++}}
+}
+function musApply(){if(MUS.gain)MUS.gain.gain.value=MUS.vol*.8;const b=$("wMus");if(b){b.setAttribute("aria-pressed",MUS.mode!=="off"&&MUS.playing);b.classList.toggle("on",MUS.mode!=="off"&&!!MUS.playing)}}
+function musStart(){if(MUS.mode==="off")return;try{if(!MUS.ctx){const C=window.AudioContext||window.webkitAudioContext;MUS.ctx=new C();MUS.gain=MUS.ctx.createGain();MUS.gain.connect(MUS.ctx.destination)}MUS.ctx.resume();MUS.next=MUS.ctx.currentTime+.1;MUS.i=0;clearInterval(MUS.timer);MUS.timer=setInterval(musTick,400);MUS.playing=true;musApply();musTick()}catch(e){}}
+function musStop(){clearInterval(MUS.timer);MUS.playing=false;if(MUS.ctx&&MUS.ctx.state==="running")MUS.ctx.suspend();musApply()}
+$("musSel").value=MUS.mode;$("musVol").value=Math.round(MUS.vol*100);
+$("musSel").onchange=()=>{MUS.mode=$("musSel").value;try{localStorage.setItem("gm-music",MUS.mode)}catch(e){}if(MUS.mode==="off")musStop();else{if(MUS.ctx){musStop();MUS.ctx.resume()}musStart()}};
+$("musVol").oninput=()=>{MUS.vol=+$("musVol").value/100;try{localStorage.setItem("gm-musvol",$("musVol").value)}catch(e){}musApply()};
+$("wMus").onclick=()=>{if(MUS.mode==="off"){MUS.mode="bach";$("musSel").value="bach";try{localStorage.setItem("gm-music","bach")}catch(e){}musStart();toast("Music on. Choose another piece in Gallery settings.");return}if(MUS.playing)musStop();else musStart()};
+
+// ---------- translation (Google Translate widget, loaded only when a language is chosen) ----------
+const LANGS=[["en","English"],["fr","Français"],["de","Deutsch"],["es","Español"],["it","Italiano"],["pt","Português"],["nl","Nederlands"],["ru","Русский"],["uk","Українська"],["pl","Polski"],["tr","Türkçe"],["ar","العربية"],["hi","हिन्दी"],["zh-CN","中文 (简体)"],["zh-TW","中文 (繁體)"],["ja","日本語"],["ko","한국어"],["el","Ελληνικά"],["sv","Svenska"],["cy","Cymraeg"]];
+let LANG="en",gtLoaded=false;
+$("langSel").innerHTML=`<option value="en">🌐 Language</option>`+LANGS.slice(1).map(([c,n])=>`<option value="${c}">${n}</option>`).join("");
+function gtApply(){const cb=document.querySelector(".goog-te-combo");if(!cb){setTimeout(gtApply,300);return}cb.value=LANG;cb.dispatchEvent(new Event("change"))}
+function setLang(c){LANG=c;$("langSel").value=c;document.documentElement.lang=c;if(c==="en"&&!gtLoaded)return;
+ if(!gtLoaded){gtLoaded=true;const d=document.createElement("div");d.id="gt_el";document.body.appendChild(d);window.gtInit=()=>{new google.translate.TranslateElement({pageLanguage:"en",autoDisplay:false},"gt_el");gtApply()};const sc=document.createElement("script");sc.src="https://translate.google.com/translate_a/element.js?cb=gtInit";sc.onerror=()=>toast("Translation could not be loaded");document.head.appendChild(sc)}else gtApply()}
+$("langSel").onchange=()=>setLang($("langSel").value);
+$("wLang").onclick=()=>{const l=$("langSel");l.focus();try{l.showPicker()}catch(e){}if($("walk").classList.contains("show")){const m=$("wLangM")||(()=>{const x=document.createElement("select");x.id="wLangM";x.className="btn panel";x.innerHTML=l.innerHTML;x.style.cssText="position:fixed;right:14px;top:62px;z-index:60";x.onchange=()=>{setLang(x.value);x.remove()};x.onblur=()=>setTimeout(()=>x.remove(),200);return x})();m.value=LANG;$("walk").appendChild(m);m.focus();try{m.showPicker()}catch(e){}}};
+$("wTab").onclick=async()=>{try{let code=location.hash.startsWith("#g-")?location.hash.slice(1):await pack();const u=(BASE_URL.startsWith("http")?BASE_URL:location.href.split("#")[0])+"#"+code;window.open(u,"_blank","noopener")}catch(e){toast("Could not open a new tab")}};
+
 function openWalk(gal,visitor){
  const rooms=gal.rooms.filter(R=>R.items.length);if(!rooms.length)return;WG=gal;WR=rooms;WV=visitor;$("wHang").hidden=$("wLab").hidden=$("wArr").hidden=true;setArrMode(false);
  $("walk").classList.add("show");$("wIntro").classList.remove("gone");$("wZIn").onclick=()=>W3&&W3.zoom(1.5);$("wZOut").onclick=()=>W3&&W3.zoom(1/1.5);$("wZoomR").onclick=()=>W3&&W3.zoom(-1);
@@ -897,7 +937,7 @@ function openWalk(gal,visitor){
  $("wSub").textContent=`${n} painting${n>1?"s":""} in ${rooms.length} room${rooms.length>1?"s":""}, hung at their real sizes.`;
  $("wExit").textContent=visitor?"Make your own gallery":"✕ Back to editing";
  if(matchMedia("(pointer:coarse)").matches)$("wHint").textContent="Drag to look around · tap the floor to walk · tap a painting to step up to it, double-tap to study it close up · pinch to zoom · ▲▼ or the ↑ ↓ keys raise or lower your view · ‹ › for the tour";
- if(!W3){W3=engine();window.__W3=W3}setSpots(SPOTS);W3.build(rooms,gal);setEye(EYE_M);setTimeout(()=>$("wEnter").focus(),50)}
+ if(!W3){W3=engine();window.__W3=W3}setSpots(SPOTS);W3.build(rooms,gal);setEye(EYE_M);setTimeout(()=>$("wEnter").focus(),50);try{sessionStorage.setItem("gm-walk","1")}catch(e){}if(MUS.mode!=="off"&&!MUS.playing)musStart()}
 $("wEnter").onclick=()=>{$("wIntro").classList.add("gone");W3&&W3.entered()};
 
 // ---------- room layout (shared by the 3D gallery and the wall editor) ----------
@@ -1045,6 +1085,7 @@ function engine(){
  const pmrem=new THREE.PMREMGenerator(R);
  const ENV=THREE.RoomEnvironment?pmrem.fromScene(new THREE.RoomEnvironment(),.04).texture:null;
  const cam=new THREE.PerspectiveCamera(65,1,.05,160);cam.rotation.order="YXZ";
+ cv.addEventListener("webglcontextlost",e=>e.preventDefault());
  const loader=new THREE.TextureLoader(),aniso=R.capabilities.getMaxAnisotropy();
  let zoomK=1,zoomT=1,scene,arts=[],signs=[],walls=[],floor,stops=[],placed=[],bounds=[],roomsC=[],yaw=0,pitch=0,path=null,cur=-1,running=false,inside=false,cardFor=-1,shownRoom=-1,ringGroups=[];
  const keys={};
@@ -1375,15 +1416,17 @@ function engine(){
  function doorAt(e,hd){const r=cv.getBoundingClientRect();ndc.set((e.clientX-r.left)/r.width*2-1,-(e.clientY-r.top)/r.height*2+1);ray.setFromCamera(ndc,cam);const o=ray.ray.origin,d=ray.ray.direction;let best=null;
   for(let k=1;k<bounds.length-1;k++){if(Math.abs(d.z)<1e-4)continue;const t=(bounds[k]-o.z)/d.z;if(t<=.2||(hd!==undefined&&t>hd+.25))continue;const p=o.clone().addScaledVector(d,t),S=RS[k]||ST;if(Math.abs(p.x)<S.door/2-.05&&p.y>0&&p.y<S.doorH-.05&&(!best||t<best.t))best={k,t}}return best}
  function goDoor(k){const fwd=cam.position.z>bounds[k],S=fwd?bounds[k]-Math.min(3,(bounds[k]-bounds[k+1])/2):bounds[k]+Math.min(3,(bounds[k-1]-bounds[k])/2);path=null;zoomT=1;travel(new THREE.Vector3(0,EYE,S),{yaw:fwd?0:Math.PI,noCard:true})}
+ const TOUR_S=1.2;let bob=0;
  function travel(dest,stop){zoomT=1;const raw=[],a=roomOf(cam.position.z),b=roomOf(dest.z);const pts=raw;
   if(a!==b){const s=b>a?1:-1;for(let k=a;k!==b;k+=s){const zb=bounds[s>0?k+1:k];pts.push(new THREE.Vector3(0,EYE,zb+1.3*s),new THREE.Vector3(0,EYE,zb-1.3*s))}}
-  pts.push(dest.clone());const route=[];let prev=cam.position.clone();for(const p of pts){detour(prev,p,route);prev=p}path={pts:route,stop};hideCard()}
+  pts.push(dest.clone());const route=[];let prev=cam.position.clone();for(const p of pts){detour(prev,p,route);prev=p}path={pts:route,stop};if(stop&&!stop.noCard&&stop.yaw!==undefined){const P=[cam.position.clone(),...route],cum=[0];for(let i=1;i<P.length;i++)cum.push(cum[i-1]+Math.hypot(P[i].x-P[i-1].x,P[i].z-P[i-1].z));path.tm={t:0,dur:TOUR_S,P,cum,L:cum[cum.length-1]||1e-6,y0:yaw,ye:stop.yaw}}hideCard()}
  function fitDist(ow,oh){const tv=Math.tan(baseFov*Math.PI/360),th=tv*cam.aspect;return Math.max(.6,oh/2/tv/.86,ow/2/th/.86)}
  function closeBase(s){if(placed[s.idx]&&placed[s.idx].sculpt)return;let d=fitDist(s.ow,s.oh);const p=new THREE.Vector3();for(let k=0;k<40;k++){p.copy(s.wp).addScaledVector(s.n,d);p.y=EYE;if(ok(p.x,p.z))break;d=d>1.2?d-.1:d+.05}s.base.copy(p)}
  function go(i,direct){if(!stops.length)return;cur=(i+stops.length)%stops.length;const s=stops[cur],wide=false;closeBase(s);s.pos.copy(s.base);{const it=placed[cur],H=it&&RS[it.k]?RS[it.k].H:ST.H;eyeT=Math.max(EYE,Math.min(H-.4,s.cy));if(window.onEyeChange)onEyeChange(eyeT)}let k=0;while(!ok(s.pos.x,s.pos.z)&&k++<10)s.pos.addScaledVector(s.rt,-s.shift/10);travel(s.pos,s);setNow()}
  const angD=(a,b)=>{let d=b-a;while(d>Math.PI)d-=2*Math.PI;while(d<-Math.PI)d+=2*Math.PI;return d};
  function setNow(){const el=$("wNow");if(cur<0){el.textContent="Start the tour →";return}el.innerHTML=`${cur+1} / ${stops.length} · <b></b>`;el.querySelector("b").textContent=placed[cur].r.t}
- function showCard(i,open,si=-1){const r=placed[i].r,n=NOTES[r.id];const sr=screenRect(i),c0=$("wCard");c0.classList.toggle("left",!!sr&&innerWidth>700&&(sr.left+sr.right)/2>innerWidth*.55);$("wDet").innerHTML=(si>=0&&n?`<div class="spotbox"><b>✦ ${esc(n.spots[si].t)}</b>${esc(n.spots[si].d)}</div>`:"")+detailsHTML(r,true)+`<button class="more" id="wMore">Show details</button>`;const lg=$("wDet").querySelector("[data-lcgo]");if(lg&&si>=0)lg.dataset.spot=si;const c=$("wCard");c.classList.toggle("min",!open&&innerWidth<=700);c.classList.add("show");cardFor=i;$("wMore").onclick=()=>c.classList.remove("min")}
+ function showCard(i,open,si=-1){const r=placed[i].r,n=NOTES[r.id];const sr=screenRect(i),c0=$("wCard");c0.classList.toggle("left",!!sr&&innerWidth>700&&(sr.left+sr.right)/2>innerWidth*.55);if(si>=0&&n){$("wDet").innerHTML=`<div class="spotbox"><b>✦ ${esc(n.spots[si].t)}</b>${esc(n.spots[si].d)}</div><div class="sumb"><button class="lcgo" data-lcgo="${esc(r.id)}" data-spot="${si}">✦ Look closer</button><button class="lcgo" id="wSpotFull">Full details</button></div>`;const c=$("wCard");c.classList.remove("min");c.classList.add("show");cardFor=i;$("wSpotFull").onclick=()=>showCard(i,true);return}
+  $("wDet").innerHTML=detailsHTML(r,true)+`<button class="more" id="wMore">Show details</button>`;const c=$("wCard");c.classList.toggle("min",!open&&innerWidth<=700);c.classList.add("show");cardFor=i;$("wMore").onclick=()=>c.classList.remove("min")}
  function showIntroCard(k){const a=introAt[k];if(!a)return;$("wDet").innerHTML=`<h3>${esc(a.intro.title)}</h3><div class="about">${a.intro.text.split("\n").map(p=>`<p>${esc(p)}</p>`).join("")}</div>`;const c=$("wCard");c.classList.remove("min","left");c.classList.add("show");cardFor=-2}
  // a short summary (about 50–75 words) for the pop-up on the wall label
  function summaryOf(r){const n=NOTES[r.id];if(n&&n.about){const ps=n.about.split("\n").map(x=>x.trim()).filter(Boolean),sent=ps.join(" ").split(/(?<=[.!?])\s+(?=[A-Z"'(‘“])/);let out="",w=0;
@@ -1420,15 +1463,16 @@ function engine(){
   const g=it.g,u=it.wall==="E"?g.position.x+RW[k]/2:it.wall==="F"?RW[k]/2-g.position.x:bounds[k]-g.position.z;{const old=R.pos[it.r.id];R.pos[it.r.id]=[it.wall,+u.toFixed(3),+g.position.y.toFixed(3)].concat(old&&old[3]?[old[3]]:[])}
   it.world.copy(g.position);stops[i]=mkStop(i,new THREE.Vector3(g.position.x,0,g.position.z),g.rotation.y,it.ow,it.oh,g.position.y);it.wall=null;if(window.onArranged)onArranged(k)}
  const pts=new Map();let pinch=null,lastTap={t:0,i:-1};
- const MAG={on:false,z:3,id:null,el:null,img:null};
+ const MAG={on:false,z:3,id:null,el:null,img:null,s:(()=>{let v=0;try{v=+localStorage.getItem("gm-magsize")||0}catch(e){}return v||(innerWidth<=700?190:250)})()};
+ const magSize=v=>{MAG.s=Math.max(90,Math.min(500,Math.round(v)));try{localStorage.setItem("gm-magsize",MAG.s)}catch(e){}const r=$("wMagSz");if(r)r.value=MAG.s;if(MAG.el){MAG.el.style.width=MAG.el.style.height=MAG.s+"px"}};
  function setMag(v){MAG.on=v;const b=$("wMag");if(b){b.setAttribute("aria-pressed",v);b.classList.toggle("on",v)}cv.classList.toggle("mag",v);if(!MAG.el){MAG.el=document.createElement("div");MAG.el.id="wLoupe";MAG.img=document.createElement("img");MAG.img.alt="";MAG.img.referrerPolicy="no-referrer";MAG.el.appendChild(MAG.img);$("walk").appendChild(MAG.el)}
-  MAG.el.classList.remove("show");if(v){hideTip();const t=$("wMagHint");if(t){t.classList.add("show");clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove("show"),3200)}if(innerWidth<=700)hideCard();const cx=innerWidth/2,cy=innerHeight/2;loupeAt(cx,cy,coarse)}}
+  $("wMagG").classList.toggle("show",v);MAG.el.classList.remove("show");if(v){hideTip();const t=$("wMagHint");if(t){t.classList.add("show");clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove("show"),3200)}if(innerWidth<=700)hideCard();const cx=innerWidth/2,cy=innerHeight/2;loupeAt(cx,cy,coarse)}}
  function loupeAt(x,y,touch){const r=cv.getBoundingClientRect();ndc.set((x-r.left)/r.width*2-1,-(y-r.top)/r.height*2+1);ray.setFromCamera(ndc,cam);const h=ray.intersectObjects(arts)[0],L=MAG.el;
   if(!h||!h.uv||!placed[h.object.userData.idx]||placed[h.object.userData.idx].sculpt||h.object.geometry.type!=="PlaneGeometry"){L.classList.remove("show");return}
   const it=placed[h.object.userData.idx],m=h.object,P=(a,b)=>{const v=new THREE.Vector3(a,b,0);m.localToWorld(v);v.project(cam);return[(v.x+1)/2*r.width,(1-v.y)/2*r.height]};
   const [lx,ly]=P(-it.w/2,0),[rx,ry]=P(it.w/2,0),[tx,ty]=P(0,it.h/2),[bx,by]=P(0,-it.h/2),pw=Math.hypot(rx-lx,ry-ly),ph=Math.hypot(bx-tx,by-ty);
   if(MAG.id!==it.r.id){MAG.id=it.r.id;const id=it.r.id,rr=it.r;MAG.img.src=TH[id]||"";imgURL(id).then(u=>{if(u&&MAG.id===id)MAG.img.src=u;if(rr.f&&typeof hiURL==="function"){const hi=new Image();hi.referrerPolicy="no-referrer";hi.onload=()=>{if(MAG.id===id&&hi.naturalWidth>1500)MAG.img.src=hi.src};hi.src=hiURL(rr)}})}
-  const R=L.offsetWidth/2||120,Z=MAG.z,u=h.uv.x,v=1-h.uv.y;MAG.img.style.width=pw*Z+"px";MAG.img.style.height=ph*Z+"px";MAG.img.style.left=(R-u*pw*Z)+"px";MAG.img.style.top=(R-v*ph*Z)+"px";
+  L.style.width=L.style.height=MAG.s+"px";const R=MAG.s/2,Z=MAG.z,u=h.uv.x,v=1-h.uv.y;MAG.img.style.width=pw*Z+"px";MAG.img.style.height=ph*Z+"px";MAG.img.style.left=(R-u*pw*Z)+"px";MAG.img.style.top=(R-v*ph*Z)+"px";
   L.style.left=(x+r.left-R)+"px";L.style.top=(y+r.top-R-(touch?R+30:0))+"px";L.classList.add("show")}
  cv.addEventListener("pointerdown",e=>{if(MAG.on){e.preventDefault();cv.setPointerCapture(e.pointerId);down={lx:e.clientX,ly:e.clientY,moved:99};loupeAt(e.clientX,e.clientY,e.pointerType!=="mouse");return}pts.set(e.pointerId,{x:e.clientX,y:e.clientY});cv.setPointerCapture(e.pointerId);hideTip();if(pts.size===2){const [a,b]=[...pts.values()];pinch={d:Math.hypot(a.x-b.x,a.y-b.y)};down=null;adrag=null;return}
   if(arranging){const h=pick(e);if(h&&h.object.userData.idx!==undefined){const it=placed[h.object.userData.idx];adrag={i:h.object.userData.idx,dy:h.point.y-it.g.position.y,moved:false};cv.classList.add("drag");hideCard();down=null;return}}down={lx:e.clientX,ly:e.clientY,moved:0}});
@@ -1447,7 +1491,7 @@ function engine(){
   else if(pt&&!placed[h.object.userData.idx].lab&&h.distance<9){const i=h.object.userData.idx;showTip(placed[i].r,e.clientX,e.clientY,screenRect(i))}
   else if(h.object.userData.intro!==undefined){hideTip()}
   else hideTip()});
- cv.addEventListener("pointerleave",()=>{hideTip();if(MAG.on&&MAG.el)MAG.el.classList.remove("show")});{const b=$("wMag");if(b)b.onclick=()=>setMag(!MAG.on)}
+ cv.addEventListener("pointerleave",()=>{hideTip();if(MAG.on&&MAG.el)MAG.el.classList.remove("show")});{const b=$("wMag");if(b)b.onclick=()=>setMag(!MAG.on)}{const r=$("wMagSz");if(r){r.value=MAG.s;r.oninput=()=>magSize(+r.value);$("wMagMinus").onclick=()=>magSize(MAG.s-40);$("wMagPlus").onclick=()=>magSize(MAG.s+40)}}
  const lift=e=>{pts.delete(e.pointerId);if(pts.size<2)pinch=null};cv.addEventListener("pointercancel",e=>{lift(e);down=null;if(adrag)dropDrag()});
  cv.addEventListener("pointerup",e=>{lift(e);if(adrag){dropDrag();return}cv.classList.remove("drag");if(!down)return;const quick=down.moved<8;down=null;if(!quick)return;if(MAG.on)return;const h=pick(e);if(!h){const dh=doorAt(e);if(dh)goDoor(dh.k);return}
   if(h.object.userData.intro!==undefined){goIntro(h.object.userData.intro);return}
@@ -1457,7 +1501,7 @@ function engine(){
   if(floors.includes(h.object)){const ww=RW[roomOf(h.point.z)]||WD;let x=Math.max(-ww/2+.6,Math.min(ww/2-.6,h.point.x)),z=Math.max(bounds[bounds.length-1]+.6,Math.min(-.6,h.point.z));
    for(let k=1;k<bounds.length-1;k++)if(Math.abs(z-bounds[k])<.85&&Math.abs(x)>DOOR/2-.35)z=bounds[k]+(z>bounds[k]?.95:-.95);
    travel(new THREE.Vector3(x,EYE,z),null)}});
- cv.addEventListener("wheel",e=>{e.preventDefault();if(MAG.on){MAG.z=Math.max(1.5,Math.min(10,MAG.z*Math.exp(-e.deltaY*.003)));loupeAt(e.clientX,e.clientY,false);return}if(e.ctrlKey||e.altKey||zoomT>1.01&&e.shiftKey){zoomT=Math.max(1,Math.min(6,zoomT*Math.exp(-e.deltaY*.01)));return}path=null;if(zoomT>1.01){zoomT=Math.max(1,zoomT*Math.exp(-e.deltaY*.004));return}move(0,-Math.sign(e.deltaY)*.6)},{passive:false});
+ cv.addEventListener("wheel",e=>{e.preventDefault();if(MAG.on){if(e.shiftKey)magSize(MAG.s*Math.exp(-e.deltaY*.002));else MAG.z=Math.max(1.5,Math.min(10,MAG.z*Math.exp(-e.deltaY*.003)));loupeAt(e.clientX,e.clientY,false);return}if(e.ctrlKey||e.altKey||zoomT>1.01&&e.shiftKey){zoomT=Math.max(1,Math.min(6,zoomT*Math.exp(-e.deltaY*.01)));return}path=null;if(zoomT>1.01){zoomT=Math.max(1,zoomT*Math.exp(-e.deltaY*.004));return}move(0,-Math.sign(e.deltaY)*.6)},{passive:false});
  addEventListener("keydown",e=>{if(!running||LC.id||e.target.tagName==="INPUT")return;if(e.target.tagName==="BUTTON"&&(e.key===" "||e.key==="Enter"))return;keys[e.key.toLowerCase()]=true;
   if(e.key==="Escape"){if(MAG.on)setMag(false);else if(zoomT>1.01)zoomT=1;else hideCard()}if(e.key==="+"||e.key==="=")zoomT=Math.min(6,zoomT*1.35);if(e.key==="-"||e.key==="_")zoomT=Math.max(1,zoomT/1.35);if(e.key==="n"||e.key==="]")go(cur+1);if(e.key==="p"||e.key==="[")go(cur<0?stops.length-1:cur-1);
   if(["arrowup","arrowdown","arrowleft","arrowright"," "].includes(e.key.toLowerCase()))e.preventDefault()});
@@ -1474,7 +1518,12 @@ function engine(){
   const ev=(keys.arrowup?1:0)-(keys.arrowdown?1:0);if(ev)setEyeT(eyeT+ev*1.1*dt);const f=(keys.w?1:0)-(keys.s?1:0),st=(keys.d?1:0)-(keys.a?1:0),tr=(keys.arrowright?1:0)-(keys.arrowleft?1:0);
   if(Math.abs(zoomT-zoomK)>.001){zoomK+=(zoomT-zoomK)*Math.min(1,dt*8);if(Math.abs(zoomT-zoomK)<.002)zoomK=zoomT;cam.fov=baseFov/zoomK;cam.updateProjectionMatrix();$("wZoom").classList.toggle("show",zoomK>1.05);$("wZoomV").textContent="×"+zoomK.toFixed(1)}
   if(f||st||tr){path=null;zoomT=1;yaw-=tr*1.8*dt;move(st*3*dt,f*3.2*dt)}
-  if(path){const tgt=path.pts[0],p=cam.position,v=new THREE.Vector3(tgt.x-p.x,0,tgt.z-p.z),d=v.length(),fin=path.pts.length===1,sp=Math.min(6,1+d*2.2)*dt;
+  bob=0;
+  if(path&&path.tm){const m=path.tm,p=cam.position;m.t=Math.min(1,m.t+dt/m.dur);const e=m.t*m.t*m.t*(m.t*(m.t*6-15)+10),d=e*m.L;let i=1;while(i<m.P.length-1&&m.cum[i]<d)i++;const a=m.P[i-1],b=m.P[i],sl=(m.cum[i]-m.cum[i-1])||1e-6,u=Math.max(0,Math.min(1,(d-m.cum[i-1])/sl));p.x=a.x+(b.x-a.x)*u;p.z=a.z+(b.z-a.z)*u;
+   const ey=Math.min(1,m.t*1.25),ee=ey*ey*(3-2*ey);yaw=m.y0+angD(m.y0,m.ye)*ee;pitch+=(0-pitch)*Math.min(1,dt*4);
+   bob=Math.sin(m.t*Math.PI*2*Math.max(1,Math.min(5,m.L/1.6)))*.018*Math.sin(m.t*Math.PI);
+   if(m.t>=1){p.x=m.P[m.P.length-1].x;p.z=m.P[m.P.length-1].z;yaw=m.ye;if(path.stop&&!path.stop.noCard)showSum(path.stop.idx);path=null}}
+  else if(path){const tgt=path.pts[0],p=cam.position,v=new THREE.Vector3(tgt.x-p.x,0,tgt.z-p.z),d=v.length(),fin=path.pts.length===1,sp=Math.min(6,1+d*2.2)*dt;
    let wy=yaw,wp=0;if(fin&&path.stop){wy=path.stop.yaw}else if(d>.3)wy=Math.atan2(-v.x,-v.z);
    yaw+=angD(yaw,wy)*Math.min(1,dt*(fin?3.2:5));pitch+=(wp-pitch)*Math.min(1,dt*3);
    if(d<=sp){p.x=tgt.x;p.z=tgt.z;if(!fin)path.pts.shift();else if(Math.abs(angD(yaw,wy))<.02){if(path.stop&&!path.stop.noCard)showSum(path.stop.idx);path=null}}else{p.x+=v.x/d*sp;p.z+=v.z/d*sp}
@@ -1484,7 +1533,7 @@ function engine(){
   if(inside){const k=roomOf(cam.position.z);if(k!==shownRoom){shownRoom=k;$("wRoomNo").textContent=`Room ${k+1} of ${roomsC.length}`;$("wRoomName").textContent=roomsC[k].name||`Room ${k+1}`;$("wRoom").style.visibility="visible";if(window.onRoomChange)onRoomChange(k)}}
   if((chk+=dt)>.4){chk=0;upgrade()}
   ringM.opacity=.75+.25*Math.sin(now/380);
-  {const ty=Math.min(eyeT,roomH()-.35);cam.position.y+=(ty-cam.position.y)*Math.min(1,dt*3)}
+  {const ty=Math.min(eyeT,roomH()-.35);cam.position.y+=(ty+bob-cam.position.y)*Math.min(1,dt*(bob?12:3))}
   cam.rotation.set(pitch,yaw,0);R.render(scene,cam)}
  return{build,stop,eye(v){setEyeT(v===undefined?EYE:v)},eyeBy(d){setEyeT(eyeT+d)},eyeH(){return eyeT},magOff(){if(MAG.on)setMag(false)},dbg(x,y){const e={clientX:x,clientY:y};const h=pick(e);return{x:cam.position.x,yaw,pts:path&&path.pts.map(p=>[+p.x.toFixed(2),+p.z.toFixed(2)]),intro:h&&h.object.userData.intro,z:cam.position.z,b:bounds.slice(),h:h&&{d:h.distance,o:h.object.type,w:walls.includes(h.object),f:floors.includes(h.object)},door:doorAt(e,h&&h.distance),path:!!path}},arrange(v){if(MAG.on)setMag(false);arranging=v;adrag=null;hideTip();hideCard();path=null},room(){return roomOf(cam.position.z)},zoom(v){if(MAG.on){MAG.z=v<0?3:Math.max(1.5,Math.min(10,MAG.z*v));return}zoomT=v<0?1:Math.max(1,Math.min(6,zoomT*v))},entered(){inside=true;shownRoom=-1},refreshSpots(){upgrade()}}
 }
@@ -1507,6 +1556,7 @@ fetch("library.json").then(r=>r.json()).then(async data=>{
  const h=location.hash.slice(1);
  if(h.startsWith("g-"))await Promise.race([Promise.all(packs),new Promise(r=>setTimeout(r,6000))]);
  if(h.startsWith("g-")){try{await document.fonts.ready;const gal=await unpack(h);if(gal.rooms.length)openWalk(gal,true)}catch(e){toast("That gallery link could not be opened")}}
+ else{try{if(sessionStorage.getItem("gm-walk")==="1"&&G.rooms.some(r=>r.items.length)){openWalk(G,false);$("wIntro").classList.add("gone");W3&&W3.entered()}}catch(e){}}
 }).catch(()=>{$("count").textContent="The library could not be loaded. Try reloading the page."});
 renderPlan();
 }
