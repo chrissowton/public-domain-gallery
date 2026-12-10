@@ -87,7 +87,6 @@ main{display:grid;grid-template-columns:minmax(0,2fr) minmax(360px,1fr);min-heig
 .hintline{font-size:13px;color:var(--mute)}
 #addRoom{min-height:44px;border-radius:10px;border:1px dashed var(--line);background:none;color:var(--mute)}
 #addRoom:hover{color:var(--ink);border-color:var(--gilt)}
-#tabs{display:none}
 #tip{position:fixed;z-index:40;width:320px;max-width:calc(100vw - 24px);background:rgba(24,21,16,.97);border:1px solid var(--line);border-radius:12px;padding:16px;box-shadow:0 18px 40px rgba(0,0,0,.5);pointer-events:none;opacity:0;transition:opacity .12s}
 #tip.show{opacity:1}
 #tip.pin{pointer-events:auto}
@@ -292,14 +291,7 @@ main{display:grid;grid-template-columns:minmax(0,2fr) minmax(360px,1fr);min-heig
 #shareLink{width:100%;min-height:44px;border-radius:8px;border:1px solid var(--line);background:var(--bg);padding:0 12px;font-size:14px}
 .row{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap}
 @media(max-width:900px){
- main{grid-template-columns:1fr}
- #plan{display:none}
- body.showPlan #plan{display:flex}
- body.showPlan #lib{display:none}
- #tabs{display:flex;gap:6px;padding:8px;border-top:1px solid var(--line);background:var(--bg)}
- #tabs button{flex:1;min-height:44px;border-radius:10px;border:1px solid var(--line);background:none}
- #tabs button[aria-pressed=true]{background:var(--bg3);border-color:var(--gilt)}
- #app{grid-template-rows:auto 1fr auto}
+ #tabs{order:5;width:100%;justify-content:stretch}#tabs button{flex:1}
  header{flex-wrap:nowrap;gap:8px;padding:10px 12px}
  header h1{font-size:18px;white-space:nowrap}
  header .btn{padding:0 12px;font-size:15px}
@@ -369,31 +361,71 @@ main{display:grid;grid-template-columns:minmax(0,2fr) minmax(360px,1fr);min-heig
 @media(min-width:801px){#lcInfo h3,#lcInfo .dl{display:none}}
 @media(max-width:800px){#lcLab,#lcLines{display:none}}
 </style>
-<style id="ui4">
-#plan{background:#120f0a}
-#planIn{position:relative;margin:14px 14px 14px 30px;padding:22px 20px 26px 34px;border-radius:6px 14px 14px 6px;gap:18px;
- background:linear-gradient(90deg,transparent 33px,rgba(190,90,80,.45) 33px,rgba(190,90,80,.45) 34px,transparent 34px),repeating-linear-gradient(#1f1a12 0 27px,#2a2417 27px 28px);
- border:1px solid #3d3322;box-shadow:0 10px 30px rgba(0,0,0,.5),inset 0 0 40px rgba(0,0,0,.35)}
-#planIn::before{content:"";position:absolute;left:4px;top:18px;bottom:18px;width:26px;background:radial-gradient(circle at 13px 11px,#0d0b07 0 6px,#8a7648 6.5px 8.5px,transparent 9px) 0 0/26px 38px repeat-y;pointer-events:none}
-.nbKick{font:italic 600 14px Georgia,serif;color:var(--gilt);letter-spacing:.04em}
-.nbHead{display:grid;gap:10px}
-.nbs{display:grid;gap:10px;padding-top:16px;border-top:2px dashed #4a3f29}
-.nbs>h3{margin:0;font:600 20px/1.2 Georgia,"Iowan Old Style",serif;display:flex;align-items:center;gap:10px;color:#f4e9cf}
-.nbs>h3 i{font:700 13px system-ui;font-style:normal;width:26px;height:26px;border-radius:50%;background:var(--gilt);color:#1a140a;display:grid;place-items:center;flex:none}
-.nbp{margin:0;font-size:13.5px;color:var(--mute)}
-.presets{display:grid;grid-auto-flow:column;grid-template-rows:repeat(2,auto);grid-auto-columns:minmax(148px,1fr);gap:8px;overflow-x:auto;padding-bottom:6px;scroll-snap-type:x proximity}.presets button{scroll-snap-align:start}
-.presets button{display:grid;gap:6px;text-align:left;padding:8px;border-radius:10px;border:1px solid var(--line);background:rgba(21,19,15,.85);color:var(--ink)}
-.presets button:hover{border-color:var(--gilt);transform:translateY(-1px)}
-.presets .st{display:flex;gap:3px;height:44px}.presets .st span{flex:1;border-radius:4px;background:#2a261f center/cover}
-.presets b{font-size:13.5px;line-height:1.25}.presets small{font-size:12px;color:var(--mute)}
-#bpHead h2{display:none}#bpHead{justify-content:flex-end}
-#bpBox,#rp{background:rgba(21,19,15,.7)}
-#bpBox{padding:10px;border:1px solid var(--line);border-radius:12px}
-@media(max-width:800px){#planIn{margin:8px 8px 8px 22px;padding:16px 12px 20px 24px}#planIn::before{left:-14px;width:20px}}
+<style id="ui5">
+#tabs{display:flex;gap:4px;padding:4px;border-radius:999px;background:var(--bg2);border:1px solid var(--line)}
+#tabs button{min-height:38px;padding:0 16px;border-radius:999px;border:0;background:none;color:var(--mute);font-weight:600}
+#tabs button[aria-pressed=true]{background:var(--gilt);color:#1a140a}
+#lib{border-right:0}
+main{grid-template-columns:1fr}
+#plan{display:none}
+body.showPlan #plan{display:flex}
+body.showPlan #lib{display:none}
+/* design area: light, cool, rounded sans-serif so it reads as the workshop, not the gallery */
+#plan{--bg:#eef3fa;--bg2:#fff;--bg3:#dfe8f5;--ink:#1b2a41;--mute:#586a85;--gilt:#2f6bed;--line:#c9d6ea;background:#eef3fa;color:var(--ink);overflow-y:auto;font-family:ui-rounded,"SF Pro Rounded","Nunito","Quicksand","Avenir Next","Segoe UI",system-ui,sans-serif}
+#plan *{font-family:inherit}
+#plan input,#plan select,#plan textarea{color:var(--ink)}
+#plan .btn.main,#plan .stepper button:hover{color:#fff}
+#plan .btn{background:#fff;color:var(--ink)}#plan .btn.main{background:var(--gilt);color:#fff}
+#planBar{display:flex;align-items:center;gap:14px;padding:16px max(2vw,18px) 0;max-width:1500px;margin:0 auto;width:100%}
+#planBar h2{margin:0;font-size:26px;letter-spacing:-.01em}
+#planSub{font-size:14px;color:var(--mute)}
+#planIn{overflow:visible;display:grid;grid-template-columns:minmax(300px,380px) minmax(0,1fr);grid-template-areas:"start rooms" "build rooms" "hang rooms" "mus rooms" "credit credit";gap:20px 28px;padding:18px max(2vw,18px) 40px;max-width:1500px;margin:0 auto;width:100%;align-content:start}
+#secStart{grid-area:start}#secRooms{grid-area:rooms;align-content:start}#secBuild{grid-area:build}#secHang{grid-area:hang}#secMus{grid-area:mus}#planIn .credit{grid-area:credit}
+.nbs{display:grid;gap:12px;padding:20px;background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:0 2px 10px rgba(27,42,65,.06)}
+#secStart>.two{grid-template-columns:1fr}
+.nbs>h3{margin:0;font-size:19px;font-weight:700;display:flex;align-items:center;gap:10px;color:var(--ink)}
+.nbs>h3 i{font-style:normal;font-size:14px;font-weight:700;width:28px;height:28px;border-radius:50%;background:var(--gilt);color:#fff;display:grid;place-items:center;flex:none}
+.field label{color:var(--mute);font-weight:600}
+#plan .field input,#plan #rp input,#plan #rp select,#plan #musSel{background:#f7f9fd;border-color:var(--line)}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:4px;padding:4px;border-radius:12px;background:var(--bg3)}
+.seg button{min-height:42px;border:0;border-radius:9px;background:none;font-weight:600;color:var(--mute);font-size:14px}
+.seg button[aria-pressed=true]{background:#fff;color:var(--gilt);box-shadow:0 1px 4px rgba(27,42,65,.18)}
+.rowc{display:flex;align-items:center;justify-content:space-between;gap:12px;font-weight:600}
+#plan .stepper{background:#f7f9fd}#plan .stepper button{background:#f7f9fd;color:var(--ink)}
+.presets{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;max-height:380px;overflow-y:auto;grid-auto-flow:row;grid-template-rows:none;grid-auto-columns:auto}
+.presets button{background:#f7f9fd;color:var(--ink);border:1px solid var(--line)}
+.presets button:hover{border-color:var(--gilt);box-shadow:0 2px 8px rgba(47,107,237,.2)}
+.presets small{color:var(--mute)}
+#roomsWrap{display:grid;grid-template-columns:minmax(300px,1fr) minmax(320px,1fr);gap:18px;align-items:start}
+#bpBox{background:#e4ecf8;border:1px solid var(--line);border-radius:14px;padding:12px;position:sticky;top:8px}
+#rp{background:#f7f9fd;border:1px solid var(--line);border-radius:14px}
+#plan .tiles button{background:#f7f9fd;color:var(--ink);border-color:var(--line)}
+#plan .tiles button[aria-pressed=true]{background:#e3edff;border-color:var(--gilt);box-shadow:0 0 0 1px var(--gilt);color:var(--gilt);font-weight:600}
+#plan .tiles button[data-tip]:hover::after{background:#1b2a41;color:#fff}
+#plan .credit{color:var(--mute);border-top:1px solid var(--line)}
+
+:where(#plan) button{color:inherit}
+#plan .rwalls{background:#fff;border-color:var(--line)}
+#plan .rwalls .sech h3{color:var(--gilt)}
+#plan .rwside small,#plan .dims span,#plan .rwalls .rst{color:var(--mute)}
+#plan .dims button,#plan .rwbtns button,#plan #rp .ic{background:#f7f9fd;color:var(--ink)}
+#plan .mvmenu{background:#f7f9fd}
+#plan #rp .top input{background:#fff}
+#plan .rwalls .bad{color:#b4501f}
+/* info buttons */
+.ib{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;border:1.5px solid var(--gilt);background:#fff;color:var(--gilt);font:italic 700 13px Georgia,serif;cursor:pointer;padding:0;flex:none;line-height:1}
+.ib:hover,.ib.open{background:var(--gilt);color:#fff}
+#ibPop{position:fixed;z-index:400;max-width:300px;padding:10px 12px;border-radius:10px;background:#1b2a41;color:#fff;font:400 14px/1.45 ui-rounded,"Nunito","Segoe UI",system-ui,sans-serif;box-shadow:0 8px 24px rgba(0,0,0,.35);display:none;pointer-events:none}
+/* full screen */
+body.planFull header{display:none}
+body.planFull #app{grid-template-rows:1fr}
+@media(max-width:1100px){#planIn{grid-template-columns:1fr;grid-template-areas:"start" "rooms" "build" "hang" "mus" "credit"}#roomsWrap{grid-template-columns:1fr}#bpBox{position:static}}
+@media(max-width:900px){header{flex-wrap:wrap!important;row-gap:8px}header .btn{padding:0 12px;min-height:40px}#tabs{order:5;flex:1 1 100%;width:100%}#tabs button{flex:1;padding:0 8px;font-size:14px}#planBar{flex-wrap:wrap;padding-top:12px}#planSub{display:none}.presets{grid-template-columns:1fr 1fr}}
 </style>
 <div id="app">
  <header>
   <h1>Gallery <span>Maker</span></h1>
+  <nav id="tabs" aria-label="Sections"><button id="tLib" aria-pressed="true">Browse paintings</button><button id="tPlan" aria-pressed="false">Design a gallery <b id="tCount"></b></button></nav>
   <div class="sp"></div>
   <select id="langSel" class="btn" aria-label="Language" title="Translate the page"></select>
   <button class="btn" id="shareBtn" disabled>Share</button>
@@ -418,30 +450,28 @@ main{display:grid;grid-template-columns:minmax(0,2fr) minmax(360px,1fr);min-heig
    </div>
    <div id="grid"></div>
   </section>
-  <section id="plan" aria-label="Your gallery">
+  <section id="plan" aria-label="Design your gallery">
+   <div id="planBar"><div><h2>Design your gallery</h2><span id="planSub">Everything here is about your own gallery. The paintings are on the other tab.</span></div><div class="sp"></div><button class="btn" id="planFull" type="button" aria-pressed="false"><span id="planFullT">⤢ Full screen</span></button></div>
    <div id="planIn">
-    <div class="nbHead"><span class="nbKick">My gallery notebook</span>
-     <div class="field"><label for="gTitle">Gallery name</label><input id="gTitle" maxlength="70" placeholder="My gallery"></div>
-     <div class="two"><div class="field"><label for="gFor">For</label><input id="gFor" maxlength="40" placeholder="Optional"></div><div class="field"><label for="gFrom">From</label><input id="gFrom" maxlength="40" placeholder="Optional"></div></div>
-    </div>
-    <section class="nbs" id="secStart"><h3><i>1</i>Start from a ready-made gallery</h3><p class="nbp">Pick one to fill your rooms at once, then change anything you like.</p><div class="presets" id="starters"></div></section>
-    <section class="nbs" id="secRooms"><h3><i>2</i>Your rooms</h3>
-<div id="bpBox">
-     <div id="bpHead"><h2>Your rooms</h2><div class="stepper" role="group" aria-label="Number of rooms"><button id="rMinus" aria-label="Remove the last room">−</button><b id="rN"></b><button id="rPlus" aria-label="Add a room">+</button></div></div>
-     <svg id="bp" role="img" aria-label="Floor plan of your gallery"></svg>
-     <p class="hintline">Click a room to work on it. Use + on a picture in the library to hang it in the selected room, or click the picture to see it large. Drag a picture from the room list onto another room to move it.</p>
-    </div>
-    <div id="rp"></div>
+    <section class="nbs" id="secStart"><h3><i>1</i>Start your gallery <button class="ib" type="button" aria-label="More information" data-t="Type a name, then either design your own gallery room by room, or copy one of the ready-made galleries and change anything you like.">i</button></h3>
+     <div class="two"><div class="field"><label for="gTitle">Gallery name</label><input id="gTitle" maxlength="70" placeholder="My gallery"></div>
+     <div class="two"><div class="field"><label for="gFor">For</label><input id="gFor" maxlength="40" placeholder="Optional"></div><div class="field"><label for="gFrom">From</label><input id="gFrom" maxlength="40" placeholder="Optional"></div></div></div>
+     <div class="seg" role="group" aria-label="How to start"><button type="button" id="stOwn" aria-pressed="true">Design my own</button><button type="button" id="stCopy" aria-pressed="false">Copy a ready-made gallery</button></div>
+     <div id="stOwnP"><div class="rowc"><span>How many rooms?</span><div class="stepper" role="group" aria-label="Number of rooms"><button id="rMinus" aria-label="Remove the last room">−</button><b id="rN"></b><button id="rPlus" aria-label="Add a room">+</button></div></div></div>
+     <div id="stCopyP" hidden><div class="presets" id="starters"></div></div>
     </section>
-    <section class="nbs"><h3><i>3</i>The building</h3><div class="tiles" id="stys"></div><p class="tdesc" id="styD"></p></section>
-    <section class="nbs"><h3><i>4</i>How the pictures are hung</h3><div class="tiles" id="hangs"></div><p class="tdesc" id="hangD"></p></section>
-    <section class="nbs"><h3><i>5</i>Music</h3><p class="nbp">Every tune is made here from scratch, so none of it is anyone's recording.</p><div class="two"><select id="musSel" aria-label="Background music"><option value="off">Off</option><option value="bach">Bach: Prelude in C (1722)</option><option value="satie">Slow waltz, in the style of Satie</option><option value="pad">Quiet ambient hall</option><option value="harp">Slow harp arpeggios</option><option value="box">Music box</option><option value="dance">Old court dance (D dorian)</option><option value="lull">Lullaby</option><option value="noct">Night piece</option><option value="drops">Water and bells</option></select><label class="vol">Volume <input id="musVol" type="range" min="0" max="100" step="5"></label></div></section>
+    <section class="nbs" id="secRooms"><h3><i>▦</i>Your rooms and floor plan <button class="ib" type="button" aria-label="More information" data-t="Click a room on the plan to work on it. Use + on a picture in the Browse tab to hang it in the selected room, or click a picture to see it large. Drag a picture from the room list onto another room to move it.">i</button></h3>
+     <div id="roomsWrap"><div id="bpBox"><svg id="bp" role="img" aria-label="Floor plan of your gallery"></svg></div>
+     <div id="rp"></div></div>
+    </section>
+    <section class="nbs" id="secBuild"><h3><i>2</i>The building <span class="ib" id="styI" role="button" tabindex="0" aria-label="More information" data-t="">i</span></h3><div class="tiles" id="stys"></div></section>
+    <section class="nbs" id="secHang"><h3><i>3</i>How the pictures are hung <span class="ib" id="hangI" role="button" tabindex="0" aria-label="More information" data-t="">i</span></h3><div class="tiles" id="hangs"></div></section>
+    <section class="nbs" id="secMus"><h3><i>4</i>Music <button class="ib" type="button" aria-label="More information" data-t="Every tune is made here from scratch, so none of it is anyone's recording.">i</button></h3><div class="two"><select id="musSel" aria-label="Background music"><option value="off">Off</option><option value="bach">Bach: Prelude in C (1722)</option><option value="satie">Slow waltz, in the style of Satie</option><option value="pad">Quiet ambient hall</option><option value="harp">Slow harp arpeggios</option><option value="box">Music box</option><option value="dance">Old court dance (D dorian)</option><option value="lull">Lullaby</option><option value="noct">Night piece</option><option value="drops">Water and bells</option></select><label class="vol">Volume <input id="musVol" type="range" min="0" max="100" step="5"></label></div></section>
     <span id="gsum" hidden></span>
     <p class="credit">Facts: Wikidata. Images: Wikimedia Commons (public domain). Notes and close-up details: written by Claude and checked against museum and scholarly sources, listed with each painting. Room introductions: written by Claude.</p>
    </div>
   </section>
  </main>
- <nav id="tabs"><button id="tLib" aria-pressed="true">Library</button><button id="tPlan" aria-pressed="false">Your gallery <b id="tCount"></b></button></nav>
 </div>
 
 <div id="tip" class="det" role="tooltip"></div>
@@ -802,7 +832,7 @@ function renderStyles(){
  $("hangs").innerHTML=HANG_LIST.map(([k,t,d])=>`<button data-hg="${k}" data-tip="${esc(d)}" aria-pressed="${hg===k}">${t}</button>`).join("");
  $("stys").innerHTML=STYLES.map(([k,t,d])=>`<button data-sty="${k}" data-tip="${esc(d)}" aria-pressed="${st===k}">${t}</button>`).join("");
  const S=STYLES.find(x=>x[0]===st)||STYLES[0],H=HANG_LIST.find(x=>x[0]===hg)||HANG_LIST[0];
- $("styD").textContent=S[2];$("hangD").textContent=H[2]+" Each room can also be hung its own way.";
+ $("styI").dataset.t=S[2];$("hangI").dataset.t=H[2]+" Each room can also be hung its own way.";
  $("gsum").textContent=S[1]+" · "+H[1]}
 $("hangs").onclick=e=>{const b=e.target.closest("[data-hg]");if(!b)return;G.hang=b.dataset.hg;for(const R of G.rooms){if(!R.hang){delete R.pos;delete R.lab}}save();renderPlan()};
 $("stys").onclick=e=>{const b=e.target.closest("[data-sty]");if(!b)return;G.style=b.dataset.sty;save();renderStyles()};
@@ -926,7 +956,24 @@ $("rp").addEventListener("change",e=>{const R=G.rooms[act];if(!R)return;const t=
  if(t.matches("[data-preset]")&&t.value){const p=PRESETS().find(x=>x.k===t.value);if(!p)return;const S=p.R,keep=new Set(G.rooms.flatMap((r,i)=>i===act?[]:r.items));
   const items=S.items.filter(id=>BY[id]&&!keep.has(id)).slice(0,MAXP);G.rooms[act]=Object.assign({},S,{items});changed();toast(`“${S.name}” hung in room ${act+1}`)}});
 $("rp").addEventListener("input",e=>{if(e.target.matches("[data-name]")){G.rooms[act].name=e.target.value;save();renderBP()}});
-$("tLib").onclick=()=>{document.body.classList.remove("showPlan");$("tLib").setAttribute("aria-pressed",true);$("tPlan").setAttribute("aria-pressed",false)};
+
+/* info popovers */
+(()=>{const pop=document.createElement("div");pop.id="ibPop";document.body.appendChild(pop);let cur=null;
+ const show=b=>{const t=b.dataset.t;if(!t)return;cur=b;pop.textContent=t;pop.style.display="block";const r=b.getBoundingClientRect(),w=pop.offsetWidth,h=pop.offsetHeight;let x=Math.min(innerWidth-w-8,Math.max(8,r.left+r.width/2-w/2)),y=r.bottom+8;if(y+h>innerHeight-8)y=r.top-h-8;pop.style.left=x+"px";pop.style.top=y+"px";b.classList.add("open")};
+ const hide=()=>{pop.style.display="none";if(cur)cur.classList.remove("open");cur=null};
+ document.addEventListener("mouseover",e=>{const b=e.target.closest&&e.target.closest(".ib");if(b&&matchMedia("(hover:hover)").matches)show(b)});
+ document.addEventListener("mouseout",e=>{if(e.target.closest&&e.target.closest(".ib")&&!cur?.dataset.pin)hide()});
+ document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest(".ib");if(b){e.preventDefault();if(cur===b&&b.dataset.pin){delete b.dataset.pin;hide()}else{hide();show(b);b.dataset.pin=1}}else{if(cur)delete cur.dataset.pin;hide()}});
+ document.addEventListener("keydown",e=>{if(e.key==="Escape"){if(cur)delete cur.dataset.pin;hide()}if((e.key==="Enter"||e.key===" ")&&e.target.classList&&e.target.classList.contains("ib")){e.preventDefault();e.target.click()}})})();
+/* start choice and full screen */
+const setStart=m=>{$("stOwn").setAttribute("aria-pressed",m==="own");$("stCopy").setAttribute("aria-pressed",m==="copy");$("stOwnP").hidden=m!=="own";$("stCopyP").hidden=m!=="copy"};
+$("stOwn").onclick=()=>setStart("own");$("stCopy").onclick=()=>setStart("copy");
+const setFull=on=>{document.body.classList.toggle("planFull",on);$("planFull").setAttribute("aria-pressed",on);$("planFullT").textContent=on?"✕ Exit full screen":"⤢ Full screen";try{if(on&&document.documentElement.requestFullscreen)document.documentElement.requestFullscreen().catch(()=>{});else if(!on&&document.fullscreenElement)document.exitFullscreen()}catch(e){}};
+$("planFull").onclick=()=>setFull(!document.body.classList.contains("planFull"));
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&document.body.classList.contains("planFull")&&!document.querySelector(".modal.show,.modal.open"))setFull(false)});
+document.addEventListener("fullscreenchange",()=>{if(!document.fullscreenElement&&document.body.classList.contains("planFull"))setFull(false)});
+
+$("tLib").onclick=()=>{setFull(false);document.body.classList.remove("showPlan");$("tLib").setAttribute("aria-pressed",true);$("tPlan").setAttribute("aria-pressed",false)};
 $("tPlan").onclick=()=>{document.body.classList.add("showPlan");$("tLib").setAttribute("aria-pressed",false);$("tPlan").setAttribute("aria-pressed",true)};
 
 // ---------- sharing: gallery packed into the link ----------
@@ -1740,7 +1787,7 @@ fetch("library.json",{cache:"no-cache"}).then(r=>r.json()).then(async data=>{
  renderStarters();
  $("starters").onclick=e=>{const b=e.target.closest("[data-s]");if(!b)return;const s=STARTERS[+b.dataset.s];
   G={title:s.title,style:s.style||G.style||"ng",hang:s.hang||G.hang||"classic",forN:G.forN,fromN:G.fromN,rooms:s.rooms.map(R=>Object.assign({},R,{items:R.items.filter(id=>BY[id])}))};act=0;
-  $("gTitle").value=G.title;changed();toast(`“${s.title}” is hung. Change anything you like.`)};
+  $("gTitle").value=G.title;changed();setStart("own");toast(`“${s.title}” is copied. Change anything you like.`)};
  renderFilters();renderGrid(true);renderPlan();
  const packs=(data.packs||[]).map(u=>fetch(u).then(r=>r.json()).then(p=>{for(const [id,b64] of Object.entries(p)){const bin=atob(b64),a=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)a[i]=bin.charCodeAt(i);TH[id]=URL.createObjectURL(new Blob([a],{type:"image/jpeg"}))}
   for(const im of document.querySelectorAll("#grid .tile")){const id=im.dataset.id,img=im.querySelector("img");if(TH[id]&&!img.src.startsWith("blob:"))img.src=TH[id]}
