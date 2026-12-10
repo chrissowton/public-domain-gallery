@@ -1,186 +1,340 @@
 [
 {
-"id": "Q5966403",
-"sitelinks": 11,
-"image": "Berthe Morisot - Le berceau.jpg",
-"title": "The Cradle",
-"description": "painting by Berthe Morisot",
-"artist": "Berthe Morisot",
-"artistId": "Q105320",
-"artistBorn": "1841",
-"artistDied": "1895",
-"date": "1872",
+"id": "Q1452762",
+"sitelinks": 22,
+"image": "Gustave Caillebotte - Paris Street, Rainy Day - 1964.336 - Art Institute of Chicago.jpg",
+"title": "Paris Street; Rainy Day",
+"description": "painting by Gustave Caillebotte in the Art Institute of Chicago",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1877",
 "collection": [
-"Musée d'Orsay",
-"Department of Paintings of the Louvre"
+"Art Institute of Chicago"
+],
+"location": [
+"Art Institute of Chicago"
+],
+"movement": [
+"Impressionism"
+],
+"genre": [
+"cityscape"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"rue de Turin",
+"rue Clapeyron",
+"rue de Moscou",
+"rain",
+"man",
+"woman"
+],
+"heightCm": 212.2,
+"widthCm": 276.2,
+"enwiki": "Paris Street; Rainy Day"
+},
+{
+"id": "Q1766454",
+"sitelinks": 19,
+"image": "Gustave Caillebotte - The Floor Planers - Google Art Project.jpg",
+"title": "Les raboteurs de parquet",
+"description": "painting by Gustave Caillebotte",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1875",
+"collection": [
+"Musée d'Orsay"
 ],
 "location": [
 "Musée d'Orsay"
 ],
 "movement": [
-"Impressionism"
+"French Realism"
 ],
 "genre": [
-"genre art",
-"portrait"
-],
-"medium": [
-"canvas",
-"oil paint"
-],
-"depicts": [
-"Edma Morisot",
-"Blanche Pontillon",
-"bassinet",
-"mother",
-"toddler",
-"net curtain",
-"sleep",
-"mosquito net",
-"sitting",
-"chestnut hair",
-"dress",
-"choker"
-],
-"heightCm": 56.0,
-"widthCm": 46.5,
-"enwiki": "The Cradle (Morisot)"
-},
-{
-"id": "Q14942039",
-"sitelinks": 11,
-"image": "Berthe Morisot - Jour d'été, 1879.jpg",
-"title": "Summer's Day",
-"description": "painting by Berthe Morisot",
-"artist": "Berthe Morisot",
-"artistId": "Q105320",
-"artistBorn": "1841",
-"artistDied": "1895",
-"date": "1879",
-"collection": [
-"National Gallery",
-"Hugh Lane Gallery"
-],
-"location": [
-"National Gallery"
-],
-"movement": [
-"Impressionism"
-],
-"genre": [
-"Impressionism"
+"genre art"
 ],
 "medium": [
 "oil paint",
 "canvas"
 ],
 "depicts": [
-"summer",
-"bark",
-"bois de Boulogne",
-"lake",
-"duck",
-"woman",
-"sitting",
-"banquette",
-"straw hat",
-"red hair",
-"chestnut hair",
-"chignon"
+"bottle",
+"window",
+"carpentry",
+"physical tool",
+"laborer",
+"parquetry"
 ],
-"heightCm": 45.7,
-"widthCm": 75.2,
-"enwiki": "Summer's Day"
+"heightCm": 102.0,
+"widthCm": 146.5,
+"enwiki": "Les raboteurs de parquet"
 },
 {
-"id": "Q80112683",
-"sitelinks": 7,
-"image": "Morisot - Dans le parc, Vers 1874.jpg",
-"title": "In a Park",
-"description": "painting by Berthe Morisot",
-"artist": "Berthe Morisot",
-"artistId": "Q105320",
-"artistBorn": "1841",
-"artistDied": "1895",
-"date": "c.1874",
+"id": "Q1857132",
+"sitelinks": 13,
+"image": "Gustave Caillebotte - Rooftops in the Snow (snow effect) - Google Art Project.jpg",
+"title": "Vue de toits",
+"description": "painting by Gustave Caillebotte",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1878",
 "collection": [
-"Musée des Beaux-Arts de la ville de Paris"
+"Department of Paintings of the Louvre",
+"Musée d'Orsay"
 ],
 "location": [
-"Petit Palais"
+"Musée d'Orsay"
+],
+"movement": [],
+"genre": [
+"cityscape"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"roof",
+"snow",
+"Paris",
+"chimney",
+"dormer",
+"winter",
+"sky",
+"tree",
+"mansard roof",
+"landscape",
+"roofs of Paris"
+],
+"heightCm": 64.0,
+"widthCm": 82.0,
+"enwiki": "Vue de toits (Effet de neige)"
+},
+{
+"id": "Q2335560",
+"sitelinks": 12,
+"image": "Caillebotte-PontdeL'Europe-Geneva.jpg",
+"title": "Le Pont de l'Europe",
+"description": "painting by Gustave Caillebotte",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1876",
+"collection": [
+"Musée du Petit Palais"
+],
+"location": [
+"Musée du Petit Palais"
+],
+"movement": [],
+"genre": [
+"cityscape"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"pont de l'Europe",
+"man",
+"woman",
+"dog"
+],
+"heightCm": 125.0,
+"widthCm": 181.0,
+"enwiki": "Le Pont de l'Europe"
+},
+{
+"id": "Q4067988",
+"sitelinks": 11,
+"image": "Gustave Caillebotte - The Orange Trees - Google Art Project.jpg",
+"title": "Les orangers",
+"description": "painting by Gustave Caillebotte",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1878",
+"collection": [
+"Museum of Fine Arts, Houston"
+],
+"location": [
+"Audrey Jones Beck Building"
+],
+"movement": [],
+"genre": [
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 154.94,
+"widthCm": 116.84,
+"enwiki": "Les Orangers"
+},
+{
+"id": "Q8058274",
+"sitelinks": 11,
+"image": "Gustave Caillebotte - Jeune homme à sa fenêtre (B 32).jpg",
+"title": "Young Man at His Window",
+"description": "painting by Gustave Caillebotte",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1876",
+"collection": [
+"J. Paul Getty Museum",
+"Cox Collection"
+],
+"location": [
+"rue de Miromesnil"
+],
+"movement": [],
+"genre": [
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 117.0,
+"widthCm": 82.0,
+"enwiki": "Young Man at His Window"
+},
+{
+"id": "Q16995784",
+"sitelinks": 10,
+"image": "Gustave Caillebotte -Man at His Bath.jpg",
+"title": "Man at His Bath",
+"description": "painting by Gustave Caillebotte",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1884",
+"collection": [
+"Museum of Fine Arts Boston"
+],
+"location": [
+"Museum of Fine Arts Boston"
+],
+"movement": [],
+"genre": [
+"nude",
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"man",
+"bathtub",
+"chair",
+"nudity",
+"buttocks",
+"heel",
+"barefoot",
+"intergluteal cleft",
+"back",
+"dimples of Venus",
+"malleolus"
+],
+"heightCm": 144.8,
+"widthCm": 114.3,
+"enwiki": "Homme au bain (painting)"
+},
+{
+"id": "Q28110219",
+"sitelinks": 7,
+"image": "G. Caillebotte - La Partie de Bâteau.jpg",
+"title": "Boating Party",
+"description": "painting by Gustave Caillebotte",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1878",
+"collection": [
+"Musée d'Orsay"
+],
+"location": [
+"Musée d'Orsay"
 ],
 "movement": [],
 "genre": [],
 "medium": [
-"pastel",
-"paper"
+"oil paint",
+"canvas"
 ],
 "depicts": [],
-"heightCm": 72.5,
-"widthCm": 91.8,
-"enwiki": "In a Park"
+"heightCm": 89.5,
+"widthCm": 116.7,
+"enwiki": "Boating Party"
 },
 {
-"id": "Q9498617",
-"sitelinks": 7,
-"image": "Berthe Morisot - Psyché.JPG",
-"title": "The Psyche mirror",
-"description": "painting by Berthe Morisot",
-"artist": "Berthe Morisot",
-"artistId": "Q105320",
-"artistBorn": "1841",
-"artistDied": "1895",
-"date": "1876",
+"id": "Q15877625",
+"sitelinks": 6,
+"image": "G. Caillebotte - L'Yerres, pluie.jpg",
+"title": "The Yerres, Effect of Rain",
+"description": "painting by Gustave Caillebotte",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1875",
 "collection": [
-"Thyssen-Bornemisza Museum"
+"Eskenazi Museum of Art"
 ],
 "location": [
-"Thyssen-Bornemisza Museum"
+"Eskenazi Museum of Art"
 ],
-"movement": [
-"Impressionism"
-],
-"genre": [
-"Impressionism"
-],
+"movement": [],
+"genre": [],
 "medium": [
 "oil paint",
 "canvas"
 ],
 "depicts": [
-"woman",
-"psyche",
-"chestnut hair",
-"mule",
-"specular reflection",
-"carpet",
-"couch",
-"window",
-"curtain",
-"net curtain",
-"washing",
-"shirt"
+"rain"
 ],
-"heightCm": 65.0,
-"widthCm": 54.0,
-"enwiki": "The Psyche Mirror"
+"heightCm": 80.3,
+"widthCm": 59.1,
+"enwiki": null
 },
 {
-"id": "Q3225805",
+"id": "Q17496121",
 "sitelinks": 6,
-"image": "Berthe Morisot, The Harbor at Lorient, 1869, NGA 52192.jpg",
-"title": "The Port at Lorient",
-"description": "painting by Berthe Morisot, 1869",
-"artist": "Berthe Morisot",
-"artistId": "Q105320",
-"artistBorn": "1841",
-"artistDied": "1895",
-"date": "1869",
-"collection": [],
-"location": [],
-"movement": [
-"Impressionism"
+"image": "Caillebotte, Gustave - Sailboats at Argenteuil - Musée d’Orsay RF 1954 31.jpg",
+"title": "Voiliers à Argenteuil",
+"description": "painting by Gustave Caillebotte, Musée d’Orsay",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "c.1888",
+"collection": [
+"Musée d'Orsay"
 ],
+"location": [
+"Musée d'Orsay"
+],
+"movement": [],
 "genre": [
 "landscape painting",
 "marine art"
@@ -190,60 +344,67 @@
 "canvas"
 ],
 "depicts": [
-"Lorient",
-"Edma Morisot",
-"boat",
-"port"
+"Argenteuil",
+"landscape",
+"Seine",
+"sailing ship"
 ],
-"heightCm": 43.5,
-"widthCm": 73.0,
-"enwiki": "The Harbor at Lorient"
+"heightCm": 65.0,
+"widthCm": 55.0,
+"enwiki": null
 },
 {
-"id": "Q20188721",
+"id": "Q28110217",
 "sitelinks": 6,
-"image": "Berthe Morisot 006.jpg",
-"title": "The Mother and Sister of the Artist",
-"description": "painting by Berthe Morisot",
-"artist": "Berthe Morisot",
-"artistId": "Q105320",
-"artistBorn": "1841",
-"artistDied": "1895",
-"date": "c.1869",
-"collection": [],
-"location": [],
-"movement": [],
+"image": "La-partie-de-bésigue.jpg",
+"title": "The Bezique Game",
+"description": "painting by Gustave Caillebotte",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1881",
+"collection": [
+"Louvre Abu Dhabi"
+],
+"location": [
+"Louvre Abu Dhabi"
+],
+"movement": [
+"Impressionism"
+],
 "genre": [
-"double portrait"
+"genre art"
 ],
 "medium": [
 "oil paint",
 "canvas"
 ],
 "depicts": [
-"Edma Morisot",
-"Marie Joséphine Cornélie Thomas"
+"Bezique",
+"Sofa",
+"Martial Caillebotte"
 ],
-"heightCm": 101.0,
-"widthCm": 81.8,
-"enwiki": "The Mother and Sister of the Artist"
+"heightCm": 125.3,
+"widthCm": 165.6,
+"enwiki": "The Bezique Game"
 },
 {
-"id": "Q26164546",
+"id": "Q62700218",
 "sitelinks": 6,
-"image": "Berthe Morisot - Eugène Manet on the Isle of Wight (1875, Musée Marmottan Monet, Paris).jpg",
-"title": "Eugène Manet on Isle of Wight",
-"description": "painting by Berthe Morisot",
-"artist": "Berthe Morisot",
-"artistId": "Q105320",
-"artistBorn": "1841",
-"artistDied": "1895",
-"date": "1875",
+"image": "Gustave Caillebotte Boating on the Yerres.jpg",
+"title": "Boating on the Yerres",
+"description": "painting by Gustave Caillebotte",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1877",
 "collection": [
-"Musée Marmottan Monet"
+"Milwaukee Art Museum"
 ],
 "location": [
-"Musée Marmottan Monet"
+"Milwaukee Art Museum"
 ],
 "movement": [],
 "genre": [
@@ -255,108 +416,30 @@
 ],
 "depicts": [
 "man",
-"window",
-"girl",
-"woman"
+"Yerres",
+"canoe",
+"tree"
 ],
-"heightCm": 38.0,
-"widthCm": 46.0,
-"enwiki": "Eugène Manet on the Isle of Wight"
+"heightCm": 103.51,
+"widthCm": 155.89,
+"enwiki": "Skiffs (painting)"
 },
 {
-"id": "Q14940548",
+"id": "Q15230340",
 "sitelinks": 5,
-"image": "Morisot Jeune fille dans un parc (RO 708).jpg",
-"title": "Young girl in a park",
-"description": "painting by Berthe Morisot",
-"artist": "Berthe Morisot",
-"artistId": "Q105320",
-"artistBorn": "1841",
-"artistDied": "1895",
-"date": "1893",
-"collection": [
-"Musée des Augustins",
-"Musée des Augustins"
-],
-"location": [
-"Salon rouge du Musée des Augustins de Toulouse"
-],
+"image": "G. Caillebotte - Baigneur s'apprêtant à plonger.jpg",
+"title": "Bathers",
+"description": "painting by Gustave Caillebotte, 1878",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1878",
+"collection": [],
+"location": [],
 "movement": [
 "Impressionism"
 ],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"woman",
-"public bench",
-"straw hat",
-"garden",
-"flower",
-"sitting",
-"red hair",
-"waist-length hair",
-"bracelet",
-"ring",
-"blue",
-"dress"
-],
-"heightCm": 90.0,
-"widthCm": 81.0,
-"enwiki": "Young Girl in a Park"
-},
-{
-"id": "Q17491778",
-"sitelinks": 4,
-"image": "Berthe Morisot - Young Girl in a Ball Gown - Google Art Project.jpg",
-"title": "Young Girl in a Ball Gown",
-"description": "painting by Berthe Morisot",
-"artist": "Berthe Morisot",
-"artistId": "Q105320",
-"artistBorn": "1841",
-"artistDied": "1895",
-"date": "1879",
-"collection": [
-"Musée d'Orsay"
-],
-"location": [
-"Musée d'Orsay"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"woman",
-"flower",
-"dress"
-],
-"heightCm": 71.5,
-"widthCm": 54.0,
-"enwiki": null
-},
-{
-"id": "Q19973935",
-"sitelinks": 4,
-"image": "Berthe Morisot 003.jpg",
-"title": "In the Dining Room",
-"description": "painting by Berthe Morisot",
-"artist": "Berthe Morisot",
-"artistId": "Q105320",
-"artistBorn": "1841",
-"artistDied": "1895",
-"date": "1886",
-"collection": [],
-"location": [],
-"movement": [],
 "genre": [
 "genre art"
 ],
@@ -364,113 +447,131 @@
 "oil paint",
 "canvas"
 ],
-"depicts": [],
-"heightCm": 61.3,
-"widthCm": 50.0,
-"enwiki": "In the Dining Room"
+"depicts": [
+"bathing",
+"swimsuit",
+"barefoot",
+"watercourse",
+"diving",
+"broad-leaved tree",
+"trunk",
+"bark",
+"boating",
+"oar",
+"man",
+"brown hair"
+],
+"heightCm": 156.9974,
+"widthCm": 116.9924,
+"enwiki": null
 },
 {
-"id": "Q23926250",
-"sitelinks": 4,
-"image": "La petite Niçoise (1889) Berthe Morisot.JPG",
-"title": "The Little Girl from Nice",
-"description": "painting by Berthe Morisot",
-"artist": "Berthe Morisot",
-"artistId": "Q105320",
-"artistBorn": "1841",
-"artistDied": "1895",
-"date": "1889",
-"collection": [
-"Museum of Fine Arts of Lyon"
-],
-"location": [
-"Museum of Fine Arts of Lyon"
-],
+"id": "Q16837275",
+"sitelinks": 5,
+"image": "Caillebotte a-balcony-in-paris-1881.jpg",
+"title": "A Balcony in Paris",
+"description": "painting by Gustave Caillebotte",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1880",
+"collection": [],
+"location": [],
 "movement": [],
 "genre": [],
 "medium": [
-"oil paint"
+"oil paint",
+"canvas"
 ],
 "depicts": [],
-"heightCm": null,
-"widthCm": null,
-"enwiki": "La Petite Niçoise"
+"heightCm": 55.3,
+"widthCm": 38.4,
+"enwiki": "A Balcony in Paris"
 },
 {
-"id": "Q85225074",
-"sitelinks": 3,
-"image": "Morisot - Jeune Femme arrosant un arbuste, 1876.jpg",
-"title": "Young Woman Watering a Shrub",
-"description": "painting by Berthe Morisot",
-"artist": "Berthe Morisot",
-"artistId": "Q105320",
-"artistBorn": "1841",
-"artistDied": "1895",
+"id": "Q28494290",
+"sitelinks": 5,
+"image": "Gustave Caillebotte, 1881 - Chemin montant.jpg",
+"title": "The Uphill Path",
+"description": "painting by Gustave Caillebotte",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1882",
+"collection": [
+"Impressionism: The Hasso Plattner Collection"
+],
+"location": [
+"Museum Barberini"
+],
+"movement": [],
+"genre": [
+"landscape painting",
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"man",
+"woman",
+"umbrella"
+],
+"heightCm": 99.6,
+"widthCm": 125.2,
+"enwiki": null
+},
+{
+"id": "Q116878627",
+"sitelinks": 4,
+"image": "Young Man Playing the Piano - Gustave Caillebotte - Artizon Museum Tokyo.jpg",
+"title": "Young Man Playing the Piano (Martial Caillebotte)",
+"description": "painting by Gustave Caillebotte",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
 "date": "1876",
 "collection": [
-"Virginia Museum of Fine Arts"
+"Artizon Museum"
 ],
 "location": [
-"Virginia Museum of Fine Arts"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 40.0,
-"widthCm": 31.75,
-"enwiki": null
-},
-{
-"id": "Q19275001",
-"sitelinks": 3,
-"image": "Berthe Morisot - Bergère nue couchée.jpg",
-"title": "Reclining Nude Shepherdess",
-"description": "painting by Berthe Morisot",
-"artist": "Berthe Morisot",
-"artistId": "Q105320",
-"artistBorn": "1841",
-"artistDied": "1895",
-"date": "1891",
-"collection": [
-"Thyssen-Bornemisza Museum",
-"Carmen Thyssen Collection"
-],
-"location": [
-"Thyssen-Bornemisza Museum"
+"Artizon Museum"
 ],
 "movement": [],
 "genre": [
-"nude"
+"portrait"
 ],
 "medium": [
 "oil paint",
 "canvas"
 ],
-"depicts": [],
-"heightCm": 57.5,
-"widthCm": 86.4,
+"depicts": [
+"Martial Caillebotte"
+],
+"heightCm": 80.0,
+"widthCm": 116.0,
 "enwiki": null
 },
 {
-"id": "Q20268114",
-"sitelinks": 3,
-"image": "Berthe Morisot - Woman at Her Toilette - 1924.127 - Art Institute of Chicago.jpg",
-"title": "Woman at Her Toilette",
-"description": "painting by Berthe Morisot",
-"artist": "Berthe Morisot",
-"artistId": "Q105320",
-"artistBorn": "1841",
-"artistDied": "1895",
-"date": "c.1877",
+"id": "Q18809850",
+"sitelinks": 4,
+"image": "Les Périssoires by Gustave Caillebotte.JPG",
+"title": "Les Périssoires",
+"description": "painting by Gustave Caillebotte",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1878",
 "collection": [
-"Art Institute of Chicago"
+"Musée des Beaux-Arts de Rennes"
 ],
 "location": [
-"Art Institute of Chicago"
+"Musée des Beaux-Arts de Rennes"
 ],
 "movement": [],
 "genre": [
@@ -481,261 +582,33 @@
 "canvas"
 ],
 "depicts": [
-"woman"
+"périssoire",
+"Yerres",
+"man",
+"hat",
+"broad-leaved tree",
+"canoe"
 ],
-"heightCm": 60.3,
-"widthCm": 80.4,
-"enwiki": "Woman at her Toilette"
-},
-{
-"id": "Q139864601",
-"sitelinks": 2,
-"image": "Julie rêveuse, par Berthe Morisot.jpg",
-"title": "Julie Daydreaming",
-"description": "painting by Berthe Morisot",
-"artist": "Berthe Morisot",
-"artistId": "Q105320",
-"artistBorn": "1841",
-"artistDied": "1895",
-"date": "1893",
-"collection": [],
-"location": [],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Julie Manet"
-],
-"heightCm": 65.2,
-"widthCm": 54.5,
+"heightCm": 155.5,
+"widthCm": 108.5,
 "enwiki": null
 },
 {
-"id": "Q116143395",
-"sitelinks": 2,
-"image": "Child among the Hollyhocks - Berthe Morisot - Paris 1863 – 1874- Revolution in der Kunst-9810 (without frame).jpg",
-"title": "Child among the Hollyhocks",
-"description": "painting by Berthe Morisot",
-"artist": "Berthe Morisot",
-"artistId": "Q105320",
-"artistBorn": "1841",
-"artistDied": "1895",
-"date": "1881",
+"id": "Q20268467",
+"sitelinks": 4,
+"image": "Gustave Caillebotte - Calf's Head and Ox Tongue - 1999.561 - Art Institute of Chicago.jpg",
+"title": "Calf's Head and Ox Tongue",
+"description": "painting by Gustave Caillebotte",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "c.1882",
 "collection": [
-"Wallraf–Richartz Museum",
-"Fondation Corboud"
+"Art Institute of Chicago"
 ],
 "location": [
-"Wallraf–Richartz Museum"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"child",
-"Alcea"
-],
-"heightCm": 50.5,
-"widthCm": 42.0,
-"enwiki": null
-},
-{
-"id": "Q15906838",
-"sitelinks": 2,
-"image": "Berthe morisot femme et enfant au balcon.jpg",
-"title": "Woman and child on a balcony",
-"description": "painting by Berthe Morisot",
-"artist": "Berthe Morisot",
-"artistId": "Q105320",
-"artistBorn": "1841",
-"artistDied": "1895",
-"date": "1872",
-"collection": [
-"Artizon Museum"
-],
-"location": [
-"Artizon Museum"
-],
-"movement": [],
-"genre": [
-"genre art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 61.0,
-"widthCm": 50.0,
-"enwiki": null
-},
-{
-"id": "Q17493923",
-"sitelinks": 2,
-"image": "Portrait de Louise Riesener (Morisot).jpg",
-"title": "Louise Riesener",
-"description": "painting by Berthe Morisot",
-"artist": "Berthe Morisot",
-"artistId": "Q105320",
-"artistBorn": "1841",
-"artistDied": "1895",
-"date": "1888",
-"collection": [
-"Musée d'Orsay"
-],
-"location": [
-"Musée de l'Évêché de Limoges"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"woman",
-"sitting",
-"tableware",
-"Louise Riesener"
-],
-"heightCm": 73.3,
-"widthCm": 92.0,
-"enwiki": null
-},
-{
-"id": "Q59773478",
-"sitelinks": 2,
-"image": "Jeune Fille au divan.jpg",
-"title": "Young girl on the couch",
-"description": "painting by Berthe Morisot",
-"artist": "Berthe Morisot",
-"artistId": "Q105320",
-"artistBorn": "1841",
-"artistDied": "1895",
-"date": "1893",
-"collection": [
-"Musée Léon-Dierx"
-],
-"location": [
-"Musée Léon-Dierx"
-],
-"movement": [],
-"genre": [
-"figure painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"girl",
-"divan"
-],
-"heightCm": 45.9,
-"widthCm": 55.1,
-"enwiki": null
-},
-{
-"id": "Q63928690",
-"sitelinks": 2,
-"image": "Berthe Morisot - Girl with Greyhound - 1893.jpg",
-"title": "Julie Manet and her Greyhound, Laertes",
-"description": "painting by Berthe Morisot",
-"artist": "Berthe Morisot",
-"artistId": "Q105320",
-"artistBorn": "1841",
-"artistDied": "1895",
-"date": "1893",
-"collection": [
-"Musée Marmottan Monet"
-],
-"location": [
-"Musée Marmottan Monet"
-],
-"movement": [
-"Impressionism"
-],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Julie Manet",
-"sighthound"
-],
-"heightCm": 73.0,
-"widthCm": 80.0,
-"enwiki": null
-},
-{
-"id": "Q65966433",
-"sitelinks": 2,
-"image": "Berthe Morisot - Le corsage rouge - Ordrupgaard.jpg",
-"title": "Young Girl with Cage",
-"description": "painting by Berthe Morisot",
-"artist": "Berthe Morisot",
-"artistId": "Q105320",
-"artistBorn": "1841",
-"artistDied": "1895",
-"date": "1885",
-"collection": [
-"Museum Ordrupgaard"
-],
-"location": [
-"Museum Ordrupgaard"
-],
-"movement": [],
-"genre": [
-"figure painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"girl",
-"cage",
-"straw hat",
-"dress",
-"birdcage",
-"flower",
-"plant",
-"garden",
-"woman"
-],
-"heightCm": 73.5,
-"widthCm": 60.0,
-"enwiki": null
-},
-{
-"id": "Q73295242",
-"sitelinks": 2,
-"image": "Berthe Morisot - The Cage, 1885.jpg",
-"title": "The Cage",
-"description": "painting by Berthe Morisot",
-"artist": "Berthe Morisot",
-"artistId": "Q105320",
-"artistBorn": "1841",
-"artistDied": "1895",
-"date": "1885",
-"collection": [
-"National Museum of Women in the Arts"
-],
-"location": [
-"National Museum of Women in the Arts"
+"Art Institute of Chicago"
 ],
 "movement": [],
 "genre": [
@@ -746,26 +619,665 @@
 "canvas"
 ],
 "depicts": [],
-"heightCm": 50.5,
-"widthCm": 38.1,
+"heightCm": 73.0,
+"widthCm": 54.0,
 "enwiki": null
 },
 {
-"id": "Q77975918",
-"sitelinks": 1,
-"image": "Berthe Morisot Seattle 02.JPG",
-"title": "Lucie Léon at the Piano",
-"description": "painting by Berthe Morisot",
-"artist": "Berthe Morisot",
-"artistId": "Q105320",
-"artistBorn": "1841",
-"artistDied": "1895",
-"date": "1892",
+"id": "Q26836142",
+"sitelinks": 4,
+"image": "'On the Pont de l’Europe', oil on canvas painting by Gustave Caillebotte, 1876-77, Kimbell Art Museum.jpg",
+"title": "On the Pont de l’Europe",
+"description": "painting by Gustave Caillebotte, Kimbell Art Museum",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1870",
 "collection": [
-"Seattle Art Museum"
+"Kimbell Art Museum"
 ],
 "location": [
-"Seattle Art Museum"
+"Kimbell Art Museum"
+],
+"movement": [
+"Impressionism"
+],
+"genre": [
+"cityscape",
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"pont de l'Europe",
+"bridge",
+"Gare Saint-Lazare",
+"rail",
+"man"
+],
+"heightCm": 105.7,
+"widthCm": 130.8,
+"enwiki": null
+},
+{
+"id": "Q28494204",
+"sitelinks": 4,
+"image": "Gustave Caillebotte- Homme s’essuyant la jambe.jpg",
+"title": "Man dries his leg",
+"description": "painting by Gustave Caillebotte",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1884",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"nude"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"nudity",
+"man"
+],
+"heightCm": 125.0,
+"widthCm": 100.0,
+"enwiki": null
+},
+{
+"id": "Q28494210",
+"sitelinks": 4,
+"image": "Portrait of Richard Gallo, Gustave Caillebotte, 1881 - Nelson-Atkins Museum of Art - DSC08993.JPG",
+"title": "Portrait of Richard Gallo",
+"description": "painting by Gustave Caillebotte",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1881",
+"collection": [
+"The Nelson-Atkins Museum of Art"
+],
+"location": [
+"The Nelson-Atkins Museum of Art"
+],
+"movement": [
+"Impressionism"
+],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Richard Gallo",
+"couch",
+"Le Figaro"
+],
+"heightCm": 97.16,
+"widthCm": 116.52,
+"enwiki": "Portrait of Richard Gallo"
+},
+{
+"id": "Q32904847",
+"sitelinks": 4,
+"image": "Gustave Caillebotte - Le Déjeuner.jpg",
+"title": "Le Déjeuner",
+"description": "painting by Gustave Caillebotte",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1876",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 52.2,
+"widthCm": 76.0,
+"enwiki": null
+},
+{
+"id": "Q105162144",
+"sitelinks": 3,
+"image": "CasinCaillebotte.jpg",
+"title": "Portraits in the Countryside",
+"description": "painting by Gustave Caillebotte",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1876",
+"collection": [
+"Museum of Art and History Baron Gérard"
+],
+"location": [
+"Museum of Art and History Baron Gérard"
+],
+"movement": [],
+"genre": [
+"genre art",
+"family portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 95.0,
+"widthCm": 111.0,
+"enwiki": null
+},
+{
+"id": "Q15526285",
+"sitelinks": 3,
+"image": "Gustave Caillebotte - Henri Cordier - Google Art Project.jpg",
+"title": "Henri Cordier",
+"description": "painting by Gustave Caillebotte",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1883",
+"collection": [
+"Musée d'Orsay"
+],
+"location": [
+"Musée d'Orsay"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Henri Cordier",
+"man",
+"sitting",
+"writing",
+"beard",
+"white hair",
+"home office",
+"office",
+"rack with shelves",
+"book",
+"desk",
+"desk lamp"
+],
+"heightCm": 65.0,
+"widthCm": 82.0,
+"enwiki": null
+},
+{
+"id": "Q20188834",
+"sitelinks": 3,
+"image": "Caillebotte oarsmen.jpg",
+"title": "Skiffs",
+"description": "painting by Gustave Caillebotte",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1877",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"périssoire",
+"Yerres",
+"man",
+"forest"
+],
+"heightCm": 88.9,
+"widthCm": 116.2,
+"enwiki": null
+},
+{
+"id": "Q20539993",
+"sitelinks": 3,
+"image": "Gustave Caillebotte - Fruit Displayed on a Stand - Google Art Project.jpg",
+"title": "Fruit Displayed on a Stand",
+"description": "painting by Gustave Caillebotte",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "c.1881",
+"collection": [
+"Museum of Fine Arts Boston"
+],
+"location": [
+"Museum of Fine Arts Boston"
+],
+"movement": [],
+"genre": [
+"still life"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"fruit"
+],
+"heightCm": 76.5,
+"widthCm": 100.6,
+"enwiki": null
+},
+{
+"id": "Q28110216",
+"sitelinks": 3,
+"image": "Gustave Caillebotte Richard Gallo and his Dog at Petit Gennevilliers.jpg",
+"title": "Richard Gallo and His Dog at Petit Gennevilliers",
+"description": "painting by Gustave Caillebotte",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1884",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [
+"color",
+"canvas"
+],
+"depicts": [
+"bowler hat",
+"Seine",
+"poodle",
+"Gennevilliers",
+"Argenteuil",
+"Richard Gallo"
+],
+"heightCm": 89.0,
+"widthCm": 116.0,
+"enwiki": null
+},
+{
+"id": "Q60604755",
+"sitelinks": 3,
+"image": "Gustave Caillebotte - L'entrée du jardin, petit-Gennevilliers - Musée Léon-Dierx.jpg",
+"title": "Garden entrance, Petit Gennevilliers",
+"description": "painting by Gustave Caillebotte, Musée Léon-Dierx",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1893",
+"collection": [
+"Musée Léon-Dierx"
+],
+"location": [
+"Musée Léon-Dierx"
+],
+"movement": [],
+"genre": [
+"landscape painting"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 70.8,
+"widthCm": 90.5,
+"enwiki": null
+},
+{
+"id": "Q63986331",
+"sitelinks": 3,
+"image": "Gustave Caillebotte - La Leçon de piano - Musée Marmottan-Monet.jpg",
+"title": "The Piano Lesson",
+"description": "painting by Gustave Caillebotte",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "c.1879",
+"collection": [
+"Musée Marmottan Monet"
+],
+"location": [
+"Musée Marmottan Monet"
+],
+"movement": [],
+"genre": [
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman",
+"piano",
+"candle",
+"dress",
+"hat",
+"door",
+"musical notation",
+"flower"
+],
+"heightCm": 81.0,
+"widthCm": 65.0,
+"enwiki": null
+},
+{
+"id": "Q63986335",
+"sitelinks": 3,
+"image": "Chrysanthèmes blancs et jaunes, jardin du Petit Gennevilliers, par Gustave Caillebotte.jpg",
+"title": "White and yellow chrysanthemums. Petit Gennevilliers garden",
+"description": "painting by Gustave Caillebotte",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1893",
+"collection": [
+"Musée Marmottan Monet"
+],
+"location": [
+"Musée Marmottan Monet"
+],
+"movement": [],
+"genre": [
+"still life"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Chrysanthemum"
+],
+"heightCm": 73.0,
+"widthCm": 62.0,
+"enwiki": null
+},
+{
+"id": "Q66896825",
+"sitelinks": 3,
+"image": "Gustave Caillebotte - Rue Halévy, vue d'un sixième étage.jpg",
+"title": "Halévy Street, View from the Seventh Floor",
+"description": "painting by Gustave Caillebotte",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1878",
+"collection": [
+"Impressionism: The Hasso Plattner Collection",
+"Museum Barberini"
+],
+"location": [
+"Museum Barberini"
+],
+"movement": [],
+"genre": [
+"cityscape"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"rue Halévy"
+],
+"heightCm": 59.5,
+"widthCm": 73.0,
+"enwiki": null
+},
+{
+"id": "Q123862904",
+"sitelinks": 2,
+"image": "Caillbotte Le Plongeur.jpg",
+"title": "The Swimmer",
+"description": null,
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1877",
+"collection": [
+"Musée d'Orsay"
+],
+"location": [
+"Musée d'Orsay"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"pastel",
+"paper"
+],
+"depicts": [],
+"heightCm": 69.0,
+"widthCm": 88.5,
+"enwiki": null
+},
+{
+"id": "Q105160401",
+"sitelinks": 2,
+"image": "Arbre en fleurs de Gustave Caillebotte - Sans cadre.jpg",
+"title": "Blossoming Tree",
+"description": "painting by Gustave Caillebotte",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1882",
+"collection": [
+"Musée d'Orsay"
+],
+"location": [
+"Musée d'Orsay"
+],
+"movement": [
+"Impressionism"
+],
+"genre": [
+"landscape painting"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"tree"
+],
+"heightCm": 82.0,
+"widthCm": 66.0,
+"enwiki": null
+},
+{
+"id": "Q110730232",
+"sitelinks": 2,
+"image": "G. Caillebotte - Les jardiniers.jpg",
+"title": "Gardeners",
+"description": "painting by Gustave Caillebotte",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1875",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 90.0,
+"widthCm": 117.0,
+"enwiki": null
+},
+{
+"id": "Q116143377",
+"sitelinks": 2,
+"image": "Caillebotte Gustave Trocknende Waesche am Ufer der Seine 1892.jpg",
+"title": "Drying laundry at the bank of the Seine, Petit Gennevilliers",
+"description": "painting by Gustave Caillebotte, Wallraf-Richartz-Museum & Fondation Corboud",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1888",
+"collection": [
+"Brame & Lorenceau Gallery",
+"Wildenstein & Company"
+],
+"location": [
+"Wallraf–Richartz Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 105.5,
+"widthCm": 150.5,
+"enwiki": null
+},
+{
+"id": "Q116143385",
+"sitelinks": 2,
+"image": "Jardin à Trouville - Gustave Caillebotte - Wallraf-Richartz-Museum & Fondation Corboud (without frame)-6022.jpg",
+"title": "Garden at Trouville",
+"description": "painting by Gustave Caillebotte, Wallraf-Richartz-Museum & Fondation Corboud",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "c.1882",
+"collection": [
+"Wallraf–Richartz Museum",
+"Fondation Corboud"
+],
+"location": [
+"Wallraf–Richartz Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"garden"
+],
+"heightCm": 27.5,
+"widthCm": 35.5,
+"enwiki": null
+},
+{
+"id": "Q116143436",
+"sitelinks": 2,
+"image": "Bords de Seine - Gustave Caillebotte - Wallraf-Richartz-Museum & Fondation Corboud-8548 (without frame).jpg",
+"title": "The banks of the Seine",
+"description": "painting by Gustave Caillebotte",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1891",
+"collection": [
+"Wallraf–Richartz Museum",
+"Fondation Corboud"
+],
+"location": [
+"Wallraf–Richartz Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 45.7,
+"widthCm": 60.8,
+"enwiki": null
+},
+{
+"id": "Q17495204",
+"sitelinks": 2,
+"image": "Caillebotteautoportrait.jpg",
+"title": "Self-portrait",
+"description": "painting by Gustave Caillebotte, Musée d’Orsay",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "c.1892",
+"collection": [
+"Musée d'Orsay"
+],
+"location": [
+"Musée d'Orsay"
+],
+"movement": [],
+"genre": [
+"self-portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"painter",
+"Gustave Caillebotte"
+],
+"heightCm": 40.5,
+"widthCm": 32.5,
+"enwiki": null
+},
+{
+"id": "Q19833783",
+"sitelinks": 2,
+"image": "Uitzicht door een balkon - s0508S2003 - Van Gogh Museum.jpg",
+"title": "View Seen Through a Balcony",
+"description": "painting by Gustave Caillebotte, 1880",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1880",
+"collection": [
+"Van Gogh Museum",
+"Wildenstein & Company"
+],
+"location": [
+"Van Gogh Museum"
 ],
 "movement": [],
 "genre": [],
@@ -779,21 +1291,21 @@
 "enwiki": null
 },
 {
-"id": "Q77994413",
-"sitelinks": 1,
-"image": "Morisot - Le Corsage Noir, 1878.jpg",
-"title": "Le Corsage Noir",
-"description": "painting by Berthe Morisot",
-"artist": "Berthe Morisot",
-"artistId": "Q105320",
-"artistBorn": "1841",
-"artistDied": "1895",
-"date": "1878",
+"id": "Q19858556",
+"sitelinks": 2,
+"image": "Gustave Caillebotte - The Seine and the Railroad Bridge at Argenteuil (La Seine et le pont du chemin de fer dArgenteuil) - Google Art Project.jpg",
+"title": "The Seine and the Railroad Bridge at Argenteuil",
+"description": "painting by Gustave Caillebotte",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "c.1885",
 "collection": [
-"National Gallery of Ireland"
+"Brooklyn Museum"
 ],
 "location": [
-"National Gallery of Ireland"
+"Brooklyn Museum"
 ],
 "movement": [],
 "genre": [],
@@ -802,56 +1314,163 @@
 "canvas"
 ],
 "depicts": [],
-"heightCm": 73.0,
-"widthCm": 65.0,
-"enwiki": "Le Corsage Noir"
+"heightCm": 115.6,
+"widthCm": 154.9,
+"enwiki": null
 },
 {
-"id": "Q79158918",
-"sitelinks": 1,
-"image": "Berthe Morisot Winter aka Woman with a Muff.jpg",
-"title": "Winter",
-"description": "painting by Berthe Morisot",
-"artist": "Berthe Morisot",
-"artistId": "Q105320",
-"artistBorn": "1841",
-"artistDied": "1895",
-"date": "1880",
+"id": "Q28039712",
+"sitelinks": 2,
+"image": "Gustave Caillebotte - Mademoiselle Boissière Knitting - 98.272 - Museum of Fine Arts.jpg",
+"title": "Mademoiselle Boissière Knitting",
+"description": "painting by Gustave Caillebotte",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1877",
 "collection": [
-"Dallas Museum of Art"
+"Museum of Fine Arts, Houston"
 ],
 "location": [
-"Dallas Museum of Art"
+"Audrey Jones Beck Building"
 ],
-"movement": [
-"Impressionism"
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
 ],
+"depicts": [],
+"heightCm": 65.1,
+"widthCm": 80.0,
+"enwiki": null
+},
+{
+"id": "Q28494297",
+"sitelinks": 2,
+"image": "Gustave Caillebotte - Bouquet de roses dans un vase de christal.jpg",
+"title": "bouquet of roses in a cristal vase",
+"description": "painting by Gustave Caillebotte",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1883",
+"collection": [],
+"location": [],
+"movement": [],
 "genre": [
-"portrait",
-"allegory"
+"still life"
 ],
 "medium": [
 "oil paint",
 "canvas"
 ],
 "depicts": [
-"woman"
+"Rosa",
+"vase",
+"bouquet"
 ],
-"heightCm": 74.9,
-"widthCm": 61.6,
+"heightCm": 61.0,
+"widthCm": 50.5,
 "enwiki": null
 },
 {
-"id": "Q105639010",
-"sitelinks": 1,
-"image": "1879 Morisot Boote auf der Seine anagoria.jpg",
-"title": "Boats on the River Seine",
-"description": "painting by Berthe Morisot",
-"artist": "Berthe Morisot",
-"artistId": "Q105320",
-"artistBorn": "1841",
-"artistDied": "1895",
-"date": "1879",
+"id": "Q28952739",
+"sitelinks": 2,
+"image": "Gustave Caillebotte, c.1880, L'homme au balcon, Man on a Balcony, oil on canvas, 116 x 97 cm, private collection.jpg",
+"title": "Man on a Balcony",
+"description": "painting by Gustave Caillebotte",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "c.1880",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q66205061",
+"sitelinks": 2,
+"image": "G. Caillebotte - Canotiers ramant sur l'Yerres.jpg",
+"title": "Oarsmen Rowing on the Yerres",
+"description": "painting by Gustave Caillebotte",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1877",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"genre art"
+],
+"medium": [],
+"depicts": [
+"rower",
+"skiff"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q66289013",
+"sitelinks": 2,
+"image": "Gustave Caillebotte (French, 1848-1894) - Villas at Trouville (Villas à Trouville) - 2020.105 - Cleveland Museum of Art.jpg",
+"title": "Villas at Trouville",
+"description": "painting by Gustave Caillebotte",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1884",
+"collection": [
+"Cleveland Museum of Art"
+],
+"location": [
+"Cleveland Museum of Art"
+],
+"movement": [],
+"genre": [
+"landscape painting"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"villa",
+"sea",
+"Trouville-sur-Mer"
+],
+"heightCm": 64.0,
+"widthCm": 81.0,
+"enwiki": null
+},
+{
+"id": "Q66310589",
+"sitelinks": 2,
+"image": "La plaine de Gennevilliers, Champs jaune - Gustave Caillebotte - Wallraf-Richartz-Museum & Fondation Corboud-6024 (without frame).jpg",
+"title": "The Yellow Fields at Gennevilliers",
+"description": "painting by Gustave Caillebotte",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1884",
 "collection": [
 "Wallraf–Richartz Museum",
 "Fondation Corboud"
@@ -860,26 +1479,459 @@
 "Wallraf–Richartz Museum"
 ],
 "movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": 27.0,
-"widthCm": 50.7,
+"genre": [
+"landscape painting"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"field"
+],
+"heightCm": 54.5,
+"widthCm": 65.4,
 "enwiki": null
 },
 {
-"id": "Q108479186",
-"sitelinks": 1,
-"image": "MB-Mori-01 Morisot Die-Themse 1.jpg",
-"title": "The Thames",
-"description": "painting by Berthe Morisot",
-"artist": "Berthe Morisot",
-"artistId": "Q105320",
-"artistBorn": "1841",
-"artistDied": "1895",
-"date": "1875",
+"id": "Q78000123",
+"sitelinks": 2,
+"image": "Gustave Caillebotte - Bord de canal, près de Naples.jpg",
+"title": "Banks of a Canal, near Naples",
+"description": "painting by Gustave Caillebotte",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "c.1872",
 "collection": [
-"Impressionism: The Hasso Plattner Collection"
+"National Gallery of Ireland"
+],
+"location": [
+"National Gallery of Ireland"
+],
+"movement": [],
+"genre": [
+"landscape painting"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 39.7,
+"widthCm": 59.7,
+"enwiki": null
+},
+{
+"id": "Q85225084",
+"sitelinks": 2,
+"image": "Gustave Caillebotte Boater Pulling on His Perissoire.jpg",
+"title": "A Man Docking His Skiff",
+"description": "painting by Gustave Caillebotte",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1878",
+"collection": [
+"Virginia Museum of Fine Arts"
+],
+"location": [
+"Virginia Museum of Fine Arts"
+],
+"movement": [],
+"genre": [
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 73.7,
+"widthCm": 92.7,
+"enwiki": null
+},
+{
+"id": "Q123859846",
+"sitelinks": 1,
+"image": "Gustave Caillebotte - The Wall of the Kitchen Garden, Yerres.jpg",
+"title": "The Wall of the Kitchen Garden, Yerres\"",
+"description": null,
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1877",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q123859859",
+"sitelinks": 1,
+"image": "Gustave Caillebotte - Le jardin potager, Petit Gennevilliers.jpg",
+"title": "Kitchen Garden, Petit Gennevilliers\"",
+"description": null,
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1882",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q123859862",
+"sitelinks": 1,
+"image": "Gustave Caillebotte - The Gardener.jpg",
+"title": "The Gardener",
+"description": null,
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1877",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q123860041",
+"sitelinks": 1,
+"image": "Caillebotte, Parc.jpg",
+"title": "The Park on the Caillebotte Property at Yerres",
+"description": "painting by Gustave Caillebotte",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1875",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 65.0,
+"widthCm": 92.0,
+"enwiki": null
+},
+{
+"id": "Q123860050",
+"sitelinks": 1,
+"image": "Gustave Caillebotte - Promenade d'Argenteuil.jpg",
+"title": "Promenade at Argenteuil",
+"description": "painting by Gustave Caillebotte",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1883",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q123861743",
+"sitelinks": 1,
+"image": "Caillebotte 1892 Portrait de Pierre Rabot.jpg",
+"title": "Portrait of Pierre Rabot",
+"description": "painting by Pierre Rabot",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1892",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [],
+"depicts": [
+"Pierre Rabot"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q123862051",
+"sitelinks": 1,
+"image": "Eugène Lamy, by Gustave Caillebotte.jpg",
+"title": "Portrait Eugène Lamy",
+"description": "painting by Gustave Caillebotte, 1888",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1888",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q123862058",
+"sitelinks": 1,
+"image": "Gustave Caillebotte - Portrait d'Eugène Lamy.jpg",
+"title": "Portrait of Eugène Lamy",
+"description": "painting by Gustave Caillebotte",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "c.1889",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q123862070",
+"sitelinks": 1,
+"image": "Caillebotte Hugot.jpg",
+"title": "Portrait of Paul Hugot",
+"description": "painting by Gustave Caillebotte",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1878",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q123862082",
+"sitelinks": 1,
+"image": "Caillebotte Portrait de Jules Dubois.jpg",
+"title": "Portrait of Jules Dubois",
+"description": "painting by Gustave Caillebotte",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1885",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [],
+"depicts": [],
+"heightCm": 117.0,
+"widthCm": 89.0,
+"enwiki": null
+},
+{
+"id": "Q123862741",
+"sitelinks": 1,
+"image": "Caillebotte Portrait de Jules Richemont.jpg",
+"title": "Portrait Jules Richemont",
+"description": "painting by Gustave Caillebotte",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1879",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q123862894",
+"sitelinks": 1,
+"image": "Gustave Caillebotte - Portrait d'homme (MB1994-184).jpg",
+"title": "Portrait of a Man",
+"description": "painting by Gustave Caillebotte",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1881",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 45.7,
+"widthCm": 38.1,
+"enwiki": null
+},
+{
+"id": "Q123862929",
+"sitelinks": 1,
+"image": "Caillebotte Portrait de Monsieur R 1877.jpg",
+"title": "Portrait of Monsieur R",
+"description": "painting by Gustave Caillebotte",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1877",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q123862942",
+"sitelinks": 1,
+"image": "Gustave Caillebotte - Un soldat.jpg",
+"title": "A Soldier",
+"description": "painting by Gustave Caillebotte",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "c.1879",
+"collection": [
+"Collection of A. Jerrold Perenchio",
+"Los Angeles County Museum of Art"
+],
+"location": [
+"Los Angeles County Museum of Art"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 106.7,
+"widthCm": 74.9,
+"enwiki": null
+},
+{
+"id": "Q123821979",
+"sitelinks": 1,
+"image": "Gustave Caillebotte - Study for Les Dahlias, jardin du Petit Gennevilliers.jpg",
+"title": "Study for Dahlias, garden in Petit Gennevilliers",
+"description": "painting by Gustave Caillebotte",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": null,
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q98702934",
+"sitelinks": 1,
+"image": "G. Caillebotte - Le pont d'Argenteuil.jpg",
+"title": "The Argenteuil Bridge and the Seine",
+"description": "painting by Gustave Caillebotte",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "c.1883",
+"collection": [
+"Impressionism: The Hasso Plattner Collection",
+"Museum Barberini"
 ],
 "location": [
 "Museum Barberini"
@@ -891,53 +1943,393 @@
 "canvas"
 ],
 "depicts": [],
-"heightCm": 46.0,
-"widthCm": 38.0,
+"heightCm": 65.0,
+"widthCm": 82.0,
 "enwiki": null
 },
 {
-"id": "Q115660118",
+"id": "Q108479140",
 "sitelinks": 1,
-"image": "Jeune femme près d'une fenêtre, ou L'été - Morisot.jpg",
-"title": "l'Été",
-"description": "painting by Berthe Morisot",
-"artist": "Berthe Morisot",
-"artistId": "Q105320",
-"artistBorn": "1841",
-"artistDied": "1895",
-"date": "1879",
+"image": "Gustave Caillebotte - Lilas et pivoines dans deux vases.jpg",
+"title": "Lilacs and Peonies in Two Vases",
+"description": "painting by Gustave Caillebotte",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1883",
 "collection": [
-"Musée Fabre"
+"Impressionism: The Hasso Plattner Collection"
 ],
 "location": [
-"Musée Fabre"
+"Museum Barberini"
 ],
 "movement": [],
-"genre": [
-"portrait"
+"genre": [],
+"medium": [
+"canvas",
+"oil paint"
 ],
+"depicts": [],
+"heightCm": 92.0,
+"widthCm": 73.0,
+"enwiki": null
+},
+{
+"id": "Q108886512",
+"sitelinks": 1,
+"image": "Caillebotte - Rib of Beef, circa 1882.jpg",
+"title": "rib of beef",
+"description": null,
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1882",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q110916898",
+"sitelinks": 1,
+"image": "Gustave Caillebotte - La femme à la rose.jpg",
+"title": "The Woman with Roses",
+"description": "painting by Gustave Caillebotte",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1884",
+"collection": [
+"Chimei Museum"
+],
+"location": [
+"Chimei Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 72.7,
+"widthCm": 60.3,
+"enwiki": null
+},
+{
+"id": "Q114833817",
+"sitelinks": 1,
+"image": "Gustave Caillebotte - Une villa à Trouville.jpg",
+"title": "Villa at Trouville",
+"description": "painting by Gustave Caillebotte",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1882",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [],
 "medium": [
 "oil paint",
 "canvas"
 ],
 "depicts": [
-"woman"
+"Trouville-sur-Mer",
+"villa"
 ],
-"heightCm": 76.0,
-"widthCm": 61.0,
+"heightCm": null,
+"widthCm": null,
 "enwiki": null
 },
 {
-"id": "Q116143439",
+"id": "Q114833845",
 "sitelinks": 1,
-"image": "Nice Harbour - Berthe Morisot - Paris 1863 – 1874- Revolution in der Kunst-9808 (without frame).jpg",
-"title": "Nice Harbour",
-"description": "painting by Berthe Morisot (WRM Dep. FC 710)",
-"artist": "Berthe Morisot",
-"artistId": "Q105320",
-"artistBorn": "1841",
-"artistDied": "1895",
+"image": "Gustave Caillebotte - Un jardin à Trouville.jpg",
+"title": "Garden at Trouville",
+"description": "painting by Gustave Caillebotte",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
 "date": "1882",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"garden",
+"Trouville-sur-Mer"
+],
+"heightCm": 65.0,
+"widthCm": 81.5,
+"enwiki": null
+},
+{
+"id": "Q114833894",
+"sitelinks": 1,
+"image": "Gustave Caillebotte, 1882 - Chaumière à Trouville.jpg",
+"title": "Cottage in Trouville",
+"description": "painting by Gustave Caillebotte (Cornelis Hoogendijk)",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1882",
+"collection": [
+"Art Institute of Chicago",
+"Rijksmuseum"
+],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [
+"thatched cottage",
+"Trouville-sur-Mer",
+"garden",
+"thatched roof"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q114853500",
+"sitelinks": 1,
+"image": "Caillebotte - Pêche à la ligne.jpg",
+"title": "Angling",
+"description": "painting by Gustave Caillebotte, Musée des Beaux-Arts, Rennes",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1878",
+"collection": [
+"Musée des Beaux-Arts de Rennes"
+],
+"location": [
+"Musée des Beaux-Arts de Rennes"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"fisher",
+"stream bank",
+"tree"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q114853541",
+"sitelinks": 1,
+"image": "Gustave Caillebotte - Bords de l'Yerres.jpg",
+"title": "Banks of the Yerres",
+"description": "painting by Gustave Caillebotte, Gustave Caillebotte catalogue raisonné, 1994 125",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "c.1878",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": 15.6,
+"widthCm": 22.5,
+"enwiki": null
+},
+{
+"id": "Q114853546",
+"sitelinks": 1,
+"image": "Gustave Caillebotte - Le bateau jaune.jpg",
+"title": "The Yellow Boat",
+"description": "painting by Gustave Caillebotte",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1891",
+"collection": [
+"Norton Simon Museum"
+],
+"location": [
+"Norton Simon Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 73.0,
+"widthCm": 92.5,
+"enwiki": null
+},
+{
+"id": "Q114853584",
+"sitelinks": 1,
+"image": "Gustave caillebotte la place saint-augustin temps brumeux.jpg",
+"title": "La Place Saint-Augustin in the fog",
+"description": "painting by Gustave Caillebotte",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1878",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 54.0,
+"widthCm": 65.0,
+"enwiki": null
+},
+{
+"id": "Q114853589",
+"sitelinks": 1,
+"image": "Gustave Caillebotte - La Place Saint-Georges.jpg",
+"title": "La Place Saint-Augustin",
+"description": "painting by Gustave Caillebotte",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1880",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 73.0,
+"widthCm": 92.0,
+"enwiki": null
+},
+{
+"id": "Q114863377",
+"sitelinks": 1,
+"image": "'Display of Chickens and Game Birds' by Gustave Caillebotte, 1882.JPG",
+"title": "Display of Chickens and Game Birds",
+"description": "painting by Gustave Caillebotte",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "c.1882",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q115171187",
+"sitelinks": 1,
+"image": "Gustave Caillebotte, 1888, La plaine de Gennevilliers vue des coteaux d'Argenteuil.jpg",
+"title": "The Plain of Gennevilliers from the Hills of Argenteuil",
+"description": "painting by Gustave Caillebotte",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1888",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 65.0,
+"widthCm": 81.0,
+"enwiki": null
+},
+{
+"id": "Q116143398",
+"sitelinks": 1,
+"image": "Voilier sur la Seine à Argenteuil - Gustave Caillebotte- Wallraf-Richartz-Museum & Fondation Corboud-8555 (without frame).jpg",
+"title": "Sailing ship on the Seine at Argenteuil",
+"description": "painting by Gustave Caillebotte, Wallraf-Richartz-Museum & Fondation Corboud",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1893",
+"collection": [
+"Wallraf–Richartz Museum",
+"Kuratorium und Fördergesellschaft Wallraf-Richartz-Museum und Museum Ludwig e. V."
+],
+"location": [
+"Wallraf–Richartz Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"sailboat",
+"Seine"
+],
+"heightCm": 65.5,
+"widthCm": 54.3,
+"enwiki": null
+},
+{
+"id": "Q116143422",
+"sitelinks": 1,
+"image": "Gustave Caillebotte, Petit bras de la Seine, effet d'automne. 1890.jpg",
+"title": "Branch of the seine, effect in autumn",
+"description": "painting by Gustave Caillebotte, Wallraf-Richartz-Museum & Fondation Corboud",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1890",
 "collection": [
 "Wallraf–Richartz Museum",
 "Fondation Corboud"
@@ -952,27 +2344,60 @@
 "canvas"
 ],
 "depicts": [],
-"heightCm": null,
-"widthCm": null,
+"heightCm": 65.2,
+"widthCm": 54.0,
 "enwiki": null
 },
 {
-"id": "Q123810026",
+"id": "Q116143444",
 "sitelinks": 1,
-"image": "The Shuttlecock.jpg",
-"title": "The Shuttlecock",
-"description": "painting by Berthe Morisot",
-"artist": "Berthe Morisot",
-"artistId": "Q105320",
-"artistBorn": "1841",
-"artistDied": "1895",
-"date": "1888",
-"collection": [],
-"location": [],
+"image": "Le coteau de Colombes - Gustave Caillebotte - Wallraf-Richartz-Museum & Fondation Corboud-6018 (without frame).jpg",
+"title": "The Hill of Colombes",
+"description": "painting by Gustave Caillebotte, Wallraf-Richartz-Museum & Fondation Corboud",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1884",
+"collection": [
+"Wallraf–Richartz Museum",
+"Fondation Corboud"
+],
+"location": [
+"Wallraf–Richartz Museum"
+],
 "movement": [],
 "genre": [
-"portrait"
+"landscape painting"
 ],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 60.2,
+"widthCm": 73.3,
+"enwiki": null
+},
+{
+"id": "Q116878421",
+"sitelinks": 1,
+"image": "G. Caillebotte - Un balcon (1880).jpg",
+"title": "Balcony, Boulevard Haussmann",
+"description": "painting by Gustave Caillebotte",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1880",
+"collection": [
+"Thyssen-Bornemisza Museum"
+],
+"location": [
+"Thyssen-Bornemisza Museum"
+],
+"movement": [],
+"genre": [],
 "medium": [
 "oil paint",
 "canvas"
@@ -983,16 +2408,16 @@
 "enwiki": null
 },
 {
-"id": "Q127946823",
+"id": "Q116878476",
 "sitelinks": 1,
-"image": "Berthe Morisot - Study at the Water's Edge - Paris 1863 – 1874- Revolution in der Kunst-9835 (cropped).jpg",
-"title": "Study at the Water's Edge",
-"description": "painting by Berthe Morisot",
-"artist": "Berthe Morisot",
-"artistId": "Q105320",
-"artistBorn": "1841",
-"artistDied": "1895",
-"date": "1864",
+"image": "G. Caillebotte - Nasturces.jpg",
+"title": "Nasturces",
+"description": null,
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1892",
 "collection": [],
 "location": [],
 "movement": [],
@@ -1004,251 +2429,152 @@
 "enwiki": null
 },
 {
-"id": "Q17491014",
+"id": "Q123821893",
 "sitelinks": 1,
-"image": "Berthe Morisot Chasse aux papillons.jpg",
-"title": "The butterfly hunt",
-"description": "painting by Berthe Morisot",
-"artist": "Berthe Morisot",
-"artistId": "Q105320",
-"artistBorn": "1841",
-"artistDied": "1895",
-"date": "1874",
-"collection": [
-"Musée d'Orsay"
-],
-"location": [
-"Musée d'Orsay"
-],
-"movement": [
-"Impressionism"
-],
-"genre": [
-"genre art",
-"family portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"woman",
-"broad-leaved tree",
-"girl",
-"Maurecourt"
-],
-"heightCm": 46.0,
-"widthCm": 56.0,
-"enwiki": null
-},
-{
-"id": "Q17491784",
-"sitelinks": 1,
-"image": "Jeune Femme se poudrant, par Berthe Morisot.jpg",
-"title": "Young woman powdering",
-"description": "painting by Berthe Morisot",
-"artist": "Berthe Morisot",
-"artistId": "Q105320",
-"artistBorn": "1841",
-"artistDied": "1895",
-"date": "1877",
-"collection": [
-"Musée d'Orsay"
-],
-"location": [
-"Musée d'Orsay"
-],
+"image": "Caillebotte Autoportrait au chapeau de paille.jpg",
+"title": "self-portrait with  straw hat",
+"description": "painting by Gustave Caillebotte",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1873",
+"collection": [],
+"location": [],
 "movement": [],
 "genre": [
-"portrait"
+"self-portrait"
 ],
-"medium": [
-"oil paint",
-"canvas"
-],
+"medium": [],
 "depicts": [
-"woman",
-"make-up",
-"mirror",
-"sitting"
+"self-portrait",
+"straw hat",
+"Gustave Caillebotte"
 ],
-"heightCm": 46.0,
-"widthCm": 39.0,
+"heightCm": 44.0,
+"widthCm": 33.0,
 "enwiki": null
 },
 {
-"id": "Q17493685",
+"id": "Q123821953",
 "sitelinks": 1,
-"image": "Les enfants de Gabriel Thomas.jpg",
-"title": "The Children of Gabriel Thomas",
-"description": "painting by Berthe Morisot",
-"artist": "Berthe Morisot",
-"artistId": "Q105320",
-"artistBorn": "1841",
-"artistDied": "1895",
-"date": "1894",
-"collection": [
-"Musée d'Orsay"
-],
-"location": [
-"Musée de l'Évêché de Limoges"
-],
+"image": "Caillebotte Orchidées jaunes 1893.jpg",
+"title": "yellow orchids",
+"description": "painting by Gustave Caillebotte",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1893",
+"collection": [],
+"location": [],
 "movement": [],
-"genre": [
-"double portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"dog",
-"girl",
-"boy",
-"sitting"
-],
-"heightCm": 100.0,
-"widthCm": 81.2,
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
 "enwiki": null
 },
 {
-"id": "Q17493865",
+"id": "Q123856106",
 "sitelinks": 1,
-"image": "Morisot - L'hortensia, 1894.jpg",
-"title": "The Hydrangea",
-"description": "painting by Berthe Morisot",
-"artist": "Berthe Morisot",
-"artistId": "Q105320",
-"artistBorn": "1841",
-"artistDied": "1895",
-"date": "1894",
-"collection": [
-"Musée d'Orsay"
-],
-"location": [
-"Musée d'Orsay"
-],
-"movement": [
-"Impressionism"
-],
-"genre": [
-"double portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"hairstyle",
-"Hydrangea"
-],
-"heightCm": 73.1,
-"widthCm": 60.4,
-"enwiki": null
-},
-{
-"id": "Q18600994",
-"sitelinks": 1,
-"image": "In the Bois de Boulogne (Berthe Morisot) - Nationalmuseum - 22575.tif",
-"title": "In the Bois de Boulogne",
-"description": "painting by Berthe Morisot",
-"artist": "Berthe Morisot",
-"artistId": "Q105320",
-"artistBorn": "1841",
-"artistDied": "1895",
-"date": "c.1880",
-"collection": [
-"Nationalmuseum"
-],
-"location": [
-"Nationalmuseum"
-],
+"image": "Gustave Caillebotte-Floor-scrapers (1876).jpg",
+"title": "The Floor Scrapers",
+"description": "painting by Gustave Caillebotte (1848–1894)",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1876",
+"collection": [],
+"location": [],
 "movement": [],
 "genre": [],
 "medium": [
 "oil paint",
 "canvas"
 ],
-"depicts": [
-"bois de Boulogne"
-],
-"heightCm": 61.0,
-"widthCm": 73.5,
+"depicts": [],
+"heightCm": 80.0,
+"widthCm": 100.0,
 "enwiki": null
 },
 {
-"id": "Q20188714",
+"id": "Q123856121",
 "sitelinks": 1,
-"image": "The Artist's Sister at a Window A16570.jpg",
-"title": "The Artist's Sister at a Window",
-"description": "painting by Berthe Morisot",
-"artist": "Berthe Morisot",
-"artistId": "Q105320",
-"artistBorn": "1841",
-"artistDied": "1895",
-"date": "1869",
+"image": "Caillebotte Melon.jpg",
+"title": "Melon",
+"description": "painting by Gustave Caillebotte",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1882",
 "collection": [],
 "location": [],
 "movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Edma Morisot"
-],
-"heightCm": 54.8,
-"widthCm": 46.3,
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
 "enwiki": null
 },
 {
-"id": "Q20188724",
+"id": "Q18670064",
 "sitelinks": 1,
-"image": "Berthe Morisot, The Sisters, 1869, NGA 42285.jpg",
-"title": "The Sisters",
-"description": "painting by Berthe Morisot, National Gallery of Art",
-"artist": "Berthe Morisot",
-"artistId": "Q105320",
-"artistBorn": "1841",
-"artistDied": "1895",
-"date": "1869",
-"collection": [],
-"location": [],
-"movement": [],
-"genre": [
-"group portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Berthe Morisot",
-"Edma Morisot"
-],
-"heightCm": 52.1,
-"widthCm": 81.3,
-"enwiki": null
-},
-{
-"id": "Q20272561",
-"sitelinks": 1,
-"image": "Berthe Morisot - Woman in a Garden - 1999.363 - Art Institute of Chicago.jpg",
-"title": "Woman in a Garden",
-"description": "painting by Berthe Morisot",
-"artist": "Berthe Morisot",
-"artistId": "Q105320",
-"artistBorn": "1841",
-"artistDied": "1895",
+"image": "Cailebotte - Nature Morte.jpg",
+"title": "Yellow Roses in a Vase",
+"description": "painting by Gustave Caillebotte",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
 "date": "1882",
 "collection": [
-"Art Institute of Chicago"
+"Dallas Museum of Art",
+"Degas Collection"
 ],
 "location": [
-"Art Institute of Chicago"
+"Dallas Museum of Art"
+],
+"movement": [
+"Impressionism"
+],
+"genre": [
+"floral painting"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"flower",
+"Rosa",
+"vase",
+"table"
+],
+"heightCm": 53.0,
+"widthCm": 46.0,
+"enwiki": null
+},
+{
+"id": "Q19858530",
+"sitelinks": 1,
+"image": "Brooklyn Museum - Apple Tree in Bloom (Pommier en fleurs) - Gustave Caillebotte.jpg",
+"title": "Apple Tree in Bloom",
+"description": "painting by Gustave Caillebotte",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "c.1885",
+"collection": [
+"Brooklyn Museum"
+],
+"location": [
+"Brooklyn Museum"
 ],
 "movement": [],
 "genre": [],
@@ -1257,26 +2583,85 @@
 "canvas"
 ],
 "depicts": [],
-"heightCm": 123.0,
-"widthCm": 94.0,
+"heightCm": 73.3,
+"widthCm": 60.0,
 "enwiki": null
 },
 {
-"id": "Q23940222",
+"id": "Q19963593",
 "sitelinks": 1,
-"image": "Berthe Morisot -Deux femmes à leur toilette.jpg",
-"title": "Two Girls",
-"description": "painting by Berthe Morisot",
-"artist": "Berthe Morisot",
-"artistId": "Q105320",
-"artistBorn": "1841",
-"artistDied": "1895",
-"date": "c.1894",
+"image": "Gustave Caillebotte - Intérieur d'atelier au poéle.jpg",
+"title": "Studio Interior with a Stove",
+"description": "painting by Gustave Caillebotte",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1873",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"interior view"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"studio",
+"painting",
+"stove"
+],
+"heightCm": 81.0,
+"widthCm": 65.0,
+"enwiki": null
+},
+{
+"id": "Q20200868",
+"sitelinks": 1,
+"image": "Caillebotte Tournesols au bord de la Seine1885.jpg",
+"title": "Sunflowers along the Seine",
+"description": "painting by Gustave Caillebotte",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1885",
 "collection": [
-"The Phillips Collection"
+"Fine Arts Museums of San Francisco"
 ],
 "location": [
-"The Phillips Collection"
+"Legion of Honor"
+],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [
+"Seine",
+"common sunflower",
+"flag of France"
+],
+"heightCm": 90.2,
+"widthCm": 71.1,
+"enwiki": null
+},
+{
+"id": "Q20426243",
+"sitelinks": 1,
+"image": "Gustave Caillebotte - The plain of Gennevilliers, yellow fields - Google Art Project.jpg",
+"title": "The plain of Gennevilliers, yellow fields",
+"description": "painting by Gustave Caillebotte",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1884",
+"collection": [
+"National Gallery of Victoria"
+],
+"location": [
+"National Gallery of Victoria"
 ],
 "movement": [],
 "genre": [],
@@ -1285,27 +2670,169 @@
 "canvas"
 ],
 "depicts": [],
-"heightCm": 2.5629999999999997,
-"widthCm": 2.125,
+"heightCm": 65.9,
+"widthCm": 81.7,
 "enwiki": null
 },
 {
-"id": "Q27954346",
+"id": "Q20891064",
 "sitelinks": 1,
-"image": "Berthe Morisot - La Coiffure, 1894.jpg",
-"title": "The Coiffure",
-"description": "painting by Berthe Marie Pauline Morisot",
-"artist": "Berthe Morisot",
-"artistId": "Q105320",
-"artistBorn": "1841",
-"artistDied": "1895",
-"date": "1894",
+"image": "Gustave Caillebotte - Nude on a Couch - Google Art Project.jpg",
+"title": "Nude on a Couch",
+"description": "painting by Gustave Caillebotte",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1875",
 "collection": [
-"National Museum of Fine Arts, Argentina"
+"Minneapolis Institute of Art"
 ],
 "location": [
-"National Museum of Fine Arts, Argentina"
+"Minneapolis Institute of Art"
 ],
+"movement": [],
+"genre": [
+"nude"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman",
+"couch",
+"nudity",
+"pubic hair",
+"underarm hair",
+"lying",
+"cushion",
+"boot",
+"toe",
+"breast",
+"mons pubis"
+],
+"heightCm": 129.54,
+"widthCm": 195.58,
+"enwiki": null
+},
+{
+"id": "Q44861071",
+"sitelinks": 1,
+"image": "Gustave Caillebotte - Bateau au mouillage sur la Seine à Argenteuil.jpg",
+"title": "Boat moored on the Seine at Argenteuil",
+"description": "painting by Gustave Caillebotte, Nelson-Atkins Museum of Art",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "c.1884",
+"collection": [
+"The Nelson-Atkins Museum of Art"
+],
+"location": [
+"The Nelson-Atkins Museum of Art"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 65.41,
+"widthCm": 54.29,
+"enwiki": null
+},
+{
+"id": "Q46631916",
+"sitelinks": 1,
+"image": "Gustave Caillebotte - Dahlias, Garden at Petit Gennevilliers - 2016.48.1 - National Gallery of Art.jpg",
+"title": "Dahlias, Garden at Petit Gennevilliers",
+"description": "painting by Gustave Caillebotte",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1893",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 157.0,
+"widthCm": 114.0,
+"enwiki": null
+},
+{
+"id": "Q47466453",
+"sitelinks": 1,
+"image": "G. Caillebotte - Le pont de l'Europe.jpg",
+"title": "Le pont de l'Europe",
+"description": "painting by Gustave Caillebotte",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1876",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q63952938",
+"sitelinks": 1,
+"image": "Gustave Caillebotte - Rue de Paris. Temps de pluie (étude) - Musée Marmottan-Monet.jpg",
+"title": "Paris Street. Raining (study)",
+"description": "painting by Gustave Caillbotte",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1877",
+"collection": [
+"Musée Marmottan Monet"
+],
+"location": [
+"Musée Marmottan Monet"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 54.0,
+"widthCm": 65.0,
+"enwiki": null
+},
+{
+"id": "Q66194024",
+"sitelinks": 1,
+"image": "Caillebotte Esquisse Peintres.jpg",
+"title": "Peintres en bâtiment",
+"description": "painting by Gustave Caillebotte",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1877",
+"collection": [],
+"location": [],
 "movement": [],
 "genre": [
 "genre art"
@@ -1315,51 +2842,144 @@
 "canvas"
 ],
 "depicts": [],
-"heightCm": 55.0,
-"widthCm": 46.0,
+"heightCm": 60.0,
+"widthCm": 73.0,
 "enwiki": null
 },
 {
-"id": "Q55432230",
+"id": "Q66207502",
 "sitelinks": 1,
-"image": "Berthe Morisot - On the Banks of the Seine at Bougival - NG.M.01544 - National Museum of Art, Architecture and Design.jpg",
-"title": "Banks of the Seine",
-"description": "painting by Berthe Morisot",
-"artist": "Berthe Morisot",
-"artistId": "Q105320",
-"artistBorn": "1841",
-"artistDied": "1895",
+"image": "Gustave Caillebotte - Allée de la Villa des Fleurs à Trouville.jpg",
+"title": "Avenue of the Villa des Fleurs in Trouville",
+"description": "painting by Gustave Caillebotte",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
 "date": "1883",
 "collection": [
-"National Museum of Art, Architecture and Design"
+"Impressionism: The Hasso Plattner Collection"
 ],
 "location": [
-"National Museum of Art, Architecture and Design"
+"Museum Barberini"
 ],
 "movement": [],
 "genre": [
-"cityscape"
+"landscape painting"
+],
+"medium": [
+"oil paint",
+"canvas",
+"oil paint"
+],
+"depicts": [
+"avenue",
+"Trouville-sur-Mer"
+],
+"heightCm": 60.0,
+"widthCm": 73.0,
+"enwiki": null
+},
+{
+"id": "Q66292848",
+"sitelinks": 1,
+"image": "Gustave Caillebotte - Canoë sur la rivière Yerres.jpg",
+"title": "Canoe on the Yerres River",
+"description": "painting by Gustave Caillebotte",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1878",
+"collection": [
+"Norton Simon Museum"
+],
+"location": [
+"Norton Simon Museum"
+],
+"movement": [],
+"genre": [
+"genre art"
 ],
 "medium": [
 "oil paint",
 "canvas"
 ],
-"depicts": [],
-"heightCm": 55.5,
-"widthCm": 46.0,
+"depicts": [
+"Yerres",
+"canoe",
+"canoeist",
+"river",
+"jetty",
+"house"
+],
+"heightCm": 65.7,
+"widthCm": 81.0,
 "enwiki": null
 },
 {
-"id": "Q67123715",
+"id": "Q66310090",
 "sitelinks": 1,
-"image": "Berthe Morisot - Jeune fille à la poupée.jpg",
-"title": "Young girl with a doll",
-"description": "1884 painting by Berthe Morisot",
-"artist": "Berthe Morisot",
-"artistId": "Q105320",
-"artistBorn": "1841",
-"artistDied": "1895",
+"image": "Brooklyn Caillebotte cliffs-in-normandy.jpg",
+"title": "Cliffs in Normandy",
+"description": "painting by Gustave Caillebotte",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1880",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"landscape painting"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"cliff",
+"Normandy"
+],
+"heightCm": 60.0,
+"widthCm": 73.0,
+"enwiki": null
+},
+{
+"id": "Q66310100",
+"sitelinks": 1,
+"image": "G. Caillebotte - Homme portant une blouse.jpg",
+"title": "Old Magloire on the Chemin de Saint-Clair at Étretat",
+"description": "painting by Gustave Caillebotte",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
 "date": "1884",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"genre art"
+],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q66501584",
+"sitelinks": 1,
+"image": "'Portrait of A. Cassabois' by Gustave Caillebotte, 1877.JPG",
+"title": "portrait of A. Cassabois",
+"description": "painting by Gustave Caillebotte",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1877",
 "collection": [],
 "location": [],
 "movement": [],
@@ -1370,11 +2990,165 @@
 "oil paint",
 "canvas"
 ],
-"depicts": [
-"Julie Manet"
-],
+"depicts": [],
 "heightCm": null,
 "widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q66564535",
+"sitelinks": 1,
+"image": "Gustave Caillebotte Boulevard des Italiens.jpg",
+"title": "Boulevard des Italiens.",
+"description": "painting by Gustave Caillebotte",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "c.1880",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 54.0,
+"widthCm": 65.0,
+"enwiki": null
+},
+{
+"id": "Q66712130",
+"sitelinks": 1,
+"image": "Gustave Caillebotte - Iris bleus, jardin du Petit Gennevilliers.jpg",
+"title": "Iris bleus, jardin du Petit Gennevilliers",
+"description": "painting by Gustave Caillebotte",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1892",
+"collection": [
+"Art Gallery of Ontario"
+],
+"location": [
+"Art Gallery of Ontario"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 55.2,
+"widthCm": 46.3,
+"enwiki": null
+},
+{
+"id": "Q66845494",
+"sitelinks": 1,
+"image": "Gustave Caillebotte – Intérieur, femme à la fenêtre.jpg",
+"title": "Interior.Woman at the Window",
+"description": "painting by Gustave Caillebotte",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "c.1880",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 116.0,
+"widthCm": 89.0,
+"enwiki": null
+},
+{
+"id": "Q77975916",
+"sitelinks": 1,
+"image": "Caillebotte Seattle.JPG",
+"title": "Woman Seated on a Red-Flowered Sofa",
+"description": "painting by Gustave Caillebotte",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1882",
+"collection": [
+"Seattle Art Museum"
+],
+"location": [
+"Seattle Art Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman",
+"couch"
+],
+"heightCm": 78.74,
+"widthCm": 88.9,
+"enwiki": null
+},
+{
+"id": "Q95892396",
+"sitelinks": 1,
+"image": "Gustave Caillebotte - Une Route à Naples.jpg",
+"title": "A Road in Naples",
+"description": "painting by Gustave Caillebotte",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1872",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 40.0,
+"widthCm": 60.0,
+"enwiki": null
+},
+{
+"id": "Q95903607",
+"sitelinks": 1,
+"image": "Gustave Caillebotte-Femme nue-etendue sur un-divan-(1873.jpg",
+"title": "Naked Woman Lying on a Couch",
+"description": "painting by Gustave Caillebotte",
+"artist": "Gustave Caillebotte",
+"artistId": "Q295144",
+"artistBorn": "1848",
+"artistDied": "1894",
+"date": "1873",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [
+"pastel"
+],
+"depicts": [],
+"heightCm": 87.0,
+"widthCm": 113.0,
 "enwiki": null
 }
 ]
