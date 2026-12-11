@@ -1,233 +1,564 @@
 [
 {
-"id": "Q18177323",
-"sitelinks": 8,
-"image": "Raden Saleh - Diponegoro arrest.jpg",
-"title": "The Arrest of Pangeran Diponegoro",
-"description": "painting by Raden Saleh",
-"artist": "Raden Saleh",
-"artistId": "Q1375979",
-"artistBorn": "1811",
-"artistDied": "1880",
-"date": "1857",
+"id": "Q7769644",
+"sitelinks": 22,
+"image": "Osman Hamdi Bey - The Tortoise Trainer - Google Art Project.jpg",
+"title": "The Tortoise Trainer",
+"description": "painting by Osman Hamdi Bey, Pera Museum",
+"artist": "Osman Hamdi Bey",
+"artistId": "Q1190012",
+"artistBorn": "1842",
+"artistDied": "1910",
+"date": "1906",
 "collection": [
-"Gedung Agung"
+"Pera Museum",
+"Suna and İnan Kıraç Foundation"
 ],
 "location": [
-"Gedung Agung"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint"
-],
-"depicts": [
-"Diponegoro",
-"Hendrik Merkus de Kock",
-"Raden Saleh"
-],
-"heightCm": 112.0,
-"widthCm": 179.0,
-"enwiki": "The Arrest of Pangeran Diponegoro"
-},
-{
-"id": "Q20982926",
-"sitelinks": 6,
-"image": "狩野永徳《檜図屏風》1590年、16世紀、桃山時代、東京国立博物館.jpg",
-"title": "Cypress Trees",
-"description": "Kanō-school byōbu attributed to Kanō Eitoku",
-"artist": "Kanō Eitoku",
-"artistId": "Q536696",
-"artistBorn": "1543",
-"artistDied": "1590",
-"date": "1590",
-"collection": [
-"Tokyo National Museum"
-],
-"location": [
-"Tokyo National Museum"
+"Pera Museum"
 ],
 "movement": [],
 "genre": [
-"byōbu-e"
+"satire"
 ],
-"medium": [],
+"medium": [
+"oil paint",
+"canvas"
+],
 "depicts": [
-"Chamaecyparis obtusa"
+"man",
+"Testudinidae",
+"ney"
 ],
-"heightCm": 17.03,
-"widthCm": 46.05,
-"enwiki": "Cypress Trees"
+"heightCm": 221.5,
+"widthCm": 120.0,
+"enwiki": "The Tortoise Trainer"
 },
 {
-"id": "Q48389039",
-"sitelinks": 4,
-"image": "Summer and Autumn Flower Plants (left).jpg",
-"title": "Flowering Plants of Summer and Autumn",
-"description": "painting by Sakai Hōitsu",
-"artist": "Sakai Hōitsu",
-"artistId": "Q3469342",
-"artistBorn": "1761",
-"artistDied": "1828",
-"date": "1821",
+"id": "Q706846",
+"sitelinks": 16,
+"image": "富春山居圖(無用師卷).jpg",
+"title": "Dwelling in the Fuchun Mountains",
+"description": "historically significant Chinese landscape painting by Huang Gongwang (1269-1354)",
+"artist": "Huang Gongwang",
+"artistId": "Q702525",
+"artistBorn": "1269",
+"artistDied": "1354",
+"date": "1348",
 "collection": [
-"Tokyo National Museum"
+"National Palace Museum",
+"Zhejiang Provincial Museum"
+],
+"location": [],
+"movement": [],
+"genre": [
+"landscape painting"
+],
+"medium": [
+"paper"
+],
+"depicts": [
+"Qiantang River",
+"mountain",
+"tree"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": "Dwelling in the Fuchun Mountains"
+},
+{
+"id": "Q3348220",
+"sitelinks": 12,
+"image": "Spoliarium.jpg",
+"title": "Spoliarium",
+"description": "painting by Juan Luna",
+"artist": "Juan Luna",
+"artistId": "Q28867",
+"artistBorn": "1857",
+"artistDied": "1899",
+"date": "1884",
+"collection": [
+"National Museum of the Philippines"
 ],
 "location": [
-"Tokyo National Museum"
+"National Museum of Fine Arts"
+],
+"movement": [
+"academic art"
+],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 400.0,
+"widthCm": 800.0,
+"enwiki": "Spoliarium"
+},
+{
+"id": "Q5136665",
+"sitelinks": 7,
+"image": "早春图轴.北宋.郭熙绘.绢本浅设色.宋神宗熙宁五年.台北故宫博物院藏.tif",
+"title": "Early Spring",
+"description": "painting",
+"artist": "Guo Xi",
+"artistId": "Q536645",
+"artistBorn": "1020",
+"artistDied": "1090",
+"date": "c.1072",
+"collection": [
+"National Palace Museum"
+],
+"location": [
+"National Palace Museum"
 ],
 "movement": [],
 "genre": [],
 "medium": [],
 "depicts": [],
-"heightCm": 164.5,
-"widthCm": 181.8,
-"enwiki": "Flowering Plants of Summer and Autumn"
+"heightCm": 158.3,
+"widthCm": 108.1,
+"enwiki": "Early Spring (painting)"
 },
 {
-"id": "Q109621099",
+"id": "Q7729422",
+"sitelinks": 7,
+"image": "The Death of Cleopatra by Juan Luna1881.jpg",
+"title": "The Death of Cleopatra",
+"description": "painting by Juan Luna",
+"artist": "Juan Luna",
+"artistId": "Q28867",
+"artistBorn": "1857",
+"artistDied": "1899",
+"date": "1881",
+"collection": [],
+"location": [
+"Museo del Prado"
+],
+"movement": [
+"academic art",
+"Egyptian Revival"
+],
+"genre": [
+"history painting"
+],
+"medium": [],
+"depicts": [
+"Cleopatra",
+"suicide",
+"woman"
+],
+"heightCm": 250.0,
+"widthCm": null,
+"enwiki": "The Death of Cleopatra (Juan Luna)"
+},
+{
+"id": "Q10985764",
+"sitelinks": 6,
+"image": "Juan Luna - La Batalla de Lepanto.jpg",
+"title": "The Battle of Lepanto",
+"description": "painting by Juan Luna",
+"artist": "Juan Luna",
+"artistId": "Q28867",
+"artistBorn": "1857",
+"artistDied": "1899",
+"date": "1887",
+"collection": [
+"Senate of Spain"
+],
+"location": [
+"Senate of Spain"
+],
+"movement": [
+"academic art"
+],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Battle of Lepanto"
+],
+"heightCm": 550.0,
+"widthCm": 350.0,
+"enwiki": "The Battle of Lepanto (Luna painting)"
+},
+{
+"id": "Q12810868",
+"sitelinks": 5,
+"image": "Osman hamdi bey mihrap.jpg",
+"title": "Mihrab",
+"description": "painting by Osman Hamdi Bey",
+"artist": "Osman Hamdi Bey",
+"artistId": "Q1190012",
+"artistBorn": "1842",
+"artistDied": "1910",
+"date": "1901",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": "Mihrab (painting)"
+},
+{
+"id": "Q12588609",
+"sitelinks": 5,
+"image": "Sehando.jpg",
+"title": "Sehando",
+"description": "painting by Kim Jeong-hui",
+"artist": "Kim Jeong-hui",
+"artistId": "Q626484",
+"artistBorn": "1786",
+"artistDied": "1856",
+"date": "1844",
+"collection": [
+"National Museum of Korea"
+],
+"location": [
+"National Museum of Korea"
+],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q22959711",
+"sitelinks": 4,
+"image": "Ni Zan - Six Gentlemen.jpg",
+"title": "Six Gentlemen",
+"description": "painting by Ni Zan",
+"artist": "Ni Zan",
+"artistId": "Q731030",
+"artistBorn": "1301",
+"artistDied": "1374",
+"date": "1345",
+"collection": [
+"Shanghai Museum"
+],
+"location": [
+"Shanghai Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [
+"landscape painting",
+"tree",
+"mountain",
+"calligraphy",
+"seal",
+"water"
+],
+"heightCm": 61.9,
+"widthCm": 33.3,
+"enwiki": "Six Gentlemen (painting)"
+},
+{
+"id": "Q64491318",
+"sitelinks": 4,
+"image": "Osman hamdy bey, vecchio davanti alle tombe di bambini, 1903.JPG",
+"title": "Old man in front of children's graves",
+"description": "painting by Osman Hamdi Bey",
+"artist": "Osman Hamdi Bey",
+"artistId": "Q1190012",
+"artistBorn": "1842",
+"artistDied": "1910",
+"date": "1903",
+"collection": [
+"Musée d'Orsay"
+],
+"location": [
+"Musée d'Orsay"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"child",
+"lamp",
+"oratory",
+"door",
+"prayer",
+"tomb"
+],
+"heightCm": 202.0,
+"widthCm": 150.7,
+"enwiki": "Keeper of the Mausoleum (1903)"
+},
+{
+"id": "Q7756124",
+"sitelinks": 4,
+"image": "The Parisian Life by Juan Luna.jpg",
+"title": "The Parisian Life",
+"description": "1892 painting by Juan Luna",
+"artist": "Juan Luna",
+"artistId": "Q28867",
+"artistBorn": "1857",
+"artistDied": "1899",
+"date": "1892",
+"collection": [
+"National Museum of the Philippines"
+],
+"location": [
+"Old Legislative Building"
+],
+"movement": [
+"academic art"
+],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": "The Parisian Life (painting)"
+},
+{
+"id": "Q15907822",
 "sitelinks": 3,
-"image": "Hokusai, Tiger in the Snow.jpg",
-"title": "Tiger in the Snow",
-"description": "painting by Hokusai",
-"artist": "Katsushika Hokusai",
-"artistId": "Q5586",
-"artistBorn": "1760",
-"artistDied": "1849",
-"date": "1849",
+"image": "谿山行旅图轴.溪山行旅图.宋.范宽.绢本浅设色.台北故宫博物院藏.jpg",
+"title": "Travelers Among Mountains and Streams",
+"description": "painting by Fan Kuan",
+"artist": "Fan Kuan",
+"artistId": "Q1278559",
+"artistBorn": "956",
+"artistDied": "1026",
+"date": "c.1000",
+"collection": [
+"National Palace Museum"
+],
+"location": [
+"National Palace Museum"
+],
+"movement": [],
+"genre": [
+"shan shui"
+],
+"medium": [
+"silk",
+"ink"
+],
+"depicts": [],
+"heightCm": 206.3,
+"widthCm": 103.3,
+"enwiki": null
+},
+{
+"id": "Q23702843",
+"sitelinks": 3,
+"image": "Osman Hamdi Bey - Kahve Ocağı (2B low resolution).jpg",
+"title": "Coffee Table",
+"description": "painting by Osman Hamdi Bey",
+"artist": "Osman Hamdi Bey",
+"artistId": "Q1190012",
+"artistBorn": "1842",
+"artistDied": "1910",
+"date": "1879",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q23702876",
+"sitelinks": 3,
+"image": "Osman Hamdi Bey - Two Musician Girls - Google Art Project.jpg",
+"title": "Two Musician Girls",
+"description": "painting by Osman Hamdi Bey",
+"artist": "Osman Hamdi Bey",
+"artistId": "Q1190012",
+"artistBorn": "1842",
+"artistDied": "1910",
+"date": "1880",
+"collection": [
+"Pera Museum"
+],
+"location": [
+"Pera Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"musical instrument"
+],
+"heightCm": 58.0,
+"widthCm": 39.0,
+"enwiki": null
+},
+{
+"id": "Q23710122",
+"sitelinks": 3,
+"image": "Osman Hamdi Bey - Mimozalı Kadın.jpg",
+"title": "Woman with a Mimos",
+"description": "painting by Osman Hamdi Bey",
+"artist": "Osman Hamdi Bey",
+"artistId": "Q1190012",
+"artistBorn": "1842",
+"artistDied": "1910",
+"date": "1906",
 "collection": [],
 "location": [],
 "movement": [],
 "genre": [
-"ukiyo-e"
+"portrait"
 ],
-"medium": [
-"silk product"
-],
+"medium": [],
 "depicts": [
-"tiger",
-"Bambuseae",
-"snow",
-"snow storm"
+"woman"
 ],
-"heightCm": 39.0,
-"widthCm": 50.0,
-"enwiki": "Tiger in the Snow"
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
 },
 {
-"id": "Q42195954",
+"id": "Q25479049",
 "sitelinks": 3,
-"image": "Salmon by Takahashi Yuichi (Geidai Museum).jpg",
-"title": "Salmon",
-"description": "oil painting by Takahashi Yuichi",
-"artist": "Takahashi Yuichi",
-"artistId": "Q3514137",
-"artistBorn": "1828",
-"artistDied": "1894",
-"date": "1870",
+"image": "Osman Hamdi Bey Dame turque de Constantinople 1881.jpg",
+"title": "A Lady of Constantinople",
+"description": "painting by Osman Hamdi Bey",
+"artist": "Osman Hamdi Bey",
+"artistId": "Q1190012",
+"artistBorn": "1842",
+"artistDied": "1910",
+"date": "1881",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q25479053",
+"sitelinks": 3,
+"image": "Osman Hamdi Bey - Kur’an Tilaveti , Reciting the Quran - Google Art Project.jpg",
+"title": "Kur’an Tilaveti / Reciting the Quran",
+"description": "painting by Osman Hamdi Bey",
+"artist": "Osman Hamdi Bey",
+"artistId": "Q1190012",
+"artistBorn": "1842",
+"artistDied": "1910",
+"date": "1910",
 "collection": [
-"The University Art Museum, Tokyo University of the Arts"
+"Sakıp Sabancı Museum"
 ],
 "location": [
-"The University Art Museum, Tokyo University of the Arts"
+"Sakıp Sabancı Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [
+"Osman Hamdi Bey",
+"Qur’an",
+"reading",
+"carpet"
+],
+"heightCm": 72.5,
+"widthCm": 53.0,
+"enwiki": null
+},
+{
+"id": "Q31188374",
+"sitelinks": 3,
+"image": "1888 Bey Persischer Teppichhändler auf der Straße anagoria.JPG",
+"title": "Turkish Street Scene",
+"description": "painting by Osman Hamdy Bey",
+"artist": "Osman Hamdi Bey",
+"artistId": "Q1190012",
+"artistBorn": "1842",
+"artistDied": "1910",
+"date": "1888",
+"collection": [
+"Alte Nationalgalerie"
+],
+"location": [
+"Alte Nationalgalerie"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 60.0,
+"widthCm": 122.0,
+"enwiki": null
+},
+{
+"id": "Q69257018",
+"sitelinks": 3,
+"image": "Young woman reading (1880), by Osman Hamdi Bey.jpg",
+"title": "Girl Reciting Qur'an",
+"description": "painting by Osman Hamdi Bey",
+"artist": "Osman Hamdi Bey",
+"artistId": "Q1190012",
+"artistBorn": "1842",
+"artistDied": "1910",
+"date": "1880",
+"collection": [
+"Islamic Arts Museum Malaysia"
+],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman",
+"reading (computer)",
+"Qur’an"
+],
+"heightCm": 41.1,
+"widthCm": 51.0,
+"enwiki": null
+},
+{
+"id": "Q99486841",
+"sitelinks": 3,
+"image": "Osman Hamdi Bey - Beyaz Vazoda Çiçekler , Flowers in a White Vase - Google Art Project.jpg",
+"title": "Flowers in a White Vase",
+"description": "painting by Osman Hamdi Bey",
+"artist": "Osman Hamdi Bey",
+"artistId": "Q1190012",
+"artistBorn": "1842",
+"artistDied": "1910",
+"date": "1876",
+"collection": [],
+"location": [
+"Sakıp Sabancı Museum"
 ],
 "movement": [],
 "genre": [
 "still life"
 ],
-"medium": [
-"paper",
-"oil paint"
-],
-"depicts": [
-"aramaki"
-],
-"heightCm": 140.0,
-"widthCm": 46.5,
-"enwiki": null
-},
-{
-"id": "Q30681588",
-"sitelinks": 3,
-"image": "Suzuki Kiitsu - Mountain Stream in Summer and Autumn.jpg",
-"title": "Mountain Streams in Summer and Autumn",
-"description": "painting by Kiitsu Suzuki",
-"artist": "Suzuki Kiitsu",
-"artistId": "Q3196514",
-"artistBorn": "1796",
-"artistDied": "1858",
-"date": "c.1859",
-"collection": [
-"Nezu Museum"
-],
-"location": [
-"Nezu Museum"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [
-"Lilium auratum",
-"cherry blossom",
-"summer",
-"autumn",
-"watercourse",
-"bark"
-],
-"heightCm": 166.4,
-"widthCm": 726.6,
-"enwiki": null
-},
-{
-"id": "Q43603464",
-"sitelinks": 3,
-"image": "朝顔図屏風-Morning Glories MET DT1587.jpg",
-"title": "Morning Glories",
-"description": "pair of six-panel screens by Suzuki Kiitsu",
-"artist": "Suzuki Kiitsu",
-"artistId": "Q3196514",
-"artistBorn": "1796",
-"artistDied": "1858",
-"date": "c.1850",
-"collection": [
-"Metropolitan Museum of Art"
-],
-"location": [
-"Metropolitan Museum of Art"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [
-"Ipomoea nil",
-"leaf",
-"flower"
-],
-"heightCm": 178.3,
-"widthCm": 379.7,
-"enwiki": null
-},
-{
-"id": "Q61390796",
-"sitelinks": 2,
-"image": "Hokusai-fuji-koryuu.png",
-"title": "Dragon flying over Mount Fuji",
-"description": "painting by Katsushika Hokusai",
-"artist": "Katsushika Hokusai",
-"artistId": "Q5586",
-"artistBorn": "1760",
-"artistDied": "1849",
-"date": "1849",
-"collection": [
-"Hokusai Museum"
-],
-"location": [
-"Hokusai Museum"
-],
-"movement": [],
-"genre": [
-"ukiyo-e"
-],
 "medium": [],
 "depicts": [],
 "heightCm": null,
@@ -235,68 +566,22 @@
 "enwiki": null
 },
 {
-"id": "Q115669936",
-"sitelinks": 2,
-"image": "Raden Saleh - Chasse au cerf dans l'île de Java (1847) - Louvre.jpg",
-"title": "Deer hunting in Java Island",
-"description": "painting by Raden Saleh Ben Jaggia",
-"artist": "Raden Saleh",
-"artistId": "Q1375979",
-"artistBorn": "1811",
-"artistDied": "1880",
-"date": "1847",
+"id": "Q6461392",
+"sitelinks": 3,
+"image": "La Bulaquena by Juan Luna.jpg",
+"title": "La Bulaqueña",
+"description": "1895 painting by Juan Luna",
+"artist": "Juan Luna",
+"artistId": "Q28867",
+"artistBorn": "1857",
+"artistDied": "1899",
+"date": "1895",
 "collection": [
-"Department of Paintings of the Louvre",
-"Saint-Amand-Montrond town hall"
+"National Museum of the Philippines"
 ],
 "location": [
-"Saint-Amand-Montrond"
+"Old Legislative Building"
 ],
-"movement": [],
-"genre": [],
-"medium": [
-"canvas",
-"oil paint"
-],
-"depicts": [],
-"heightCm": 239.0,
-"widthCm": 346.0,
-"enwiki": null
-},
-{
-"id": "Q108739881",
-"sitelinks": 2,
-"image": "La Pintura Félix Resurrección Hidalgo.jpg",
-"title": "La Pintura",
-"description": "painting by Félix Resurrección Hidalgo",
-"artist": "Félix Resurrección Hidalgo",
-"artistId": "Q2391230",
-"artistBorn": "1855",
-"artistDied": "1913",
-"date": null,
-"collection": [],
-"location": [],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": null,
-"widthCm": null,
-"enwiki": "La Pintura"
-},
-{
-"id": "Q6464290",
-"sitelinks": 2,
-"image": "La Parisienne - Hidalgo.jpg",
-"title": "La Parisienne",
-"description": "painting by Félix Resurrección Hidalgo",
-"artist": "Félix Resurrección Hidalgo",
-"artistId": "Q2391230",
-"artistBorn": "1855",
-"artistDied": "1913",
-"date": "1889",
-"collection": [],
-"location": [],
 "movement": [],
 "genre": [],
 "medium": [
@@ -306,50 +591,21 @@
 "depicts": [],
 "heightCm": null,
 "widthCm": null,
-"enwiki": "La Parisienne (Hidalgo)"
+"enwiki": "La Bulaqueña"
 },
 {
-"id": "Q6465971",
-"sitelinks": 2,
-"image": "La Barca de Aqueronte by Felix Resurreccion Hidalgo 1887.jpg",
-"title": "La barca de Aqueronte",
-"description": "painting by Félix Resurrección Hidalgo",
-"artist": "Félix Resurrección Hidalgo",
-"artistId": "Q2391230",
-"artistBorn": "1855",
-"artistDied": "1913",
-"date": "1887",
-"collection": [
-"Lopez Museum"
-],
-"location": [
-"Lopez Museum"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": null,
-"widthCm": null,
-"enwiki": "La barca de Aqueronte"
-},
-{
-"id": "Q6492696",
-"sitelinks": 2,
-"image": "Las Virgenes Cristianas Expuestas Al Populacho (The Christian Virgins Being Exposed to the Populace) by Felix Ressureccion Hidalgo 1884.jpg",
-"title": "Las Virgenes Cristianas Expuestas al Populacho",
-"description": "painting by Félix Resurrección Hidalgo",
-"artist": "Félix Resurrección Hidalgo",
-"artistId": "Q2391230",
-"artistBorn": "1855",
-"artistDied": "1913",
-"date": "1884",
-"collection": [
-"Metropolitan Museum of Manila"
-],
-"location": [
-"Metropolitan Museum of Manila"
-],
+"id": "Q6492182",
+"sitelinks": 3,
+"image": "Luna damas-romanas.jpg",
+"title": "Las Damas Romanas",
+"description": "painting by Juan Luna",
+"artist": "Juan Luna",
+"artistId": "Q28867",
+"artistBorn": "1857",
+"artistDied": "1899",
+"date": "1882",
+"collection": [],
+"location": [],
 "movement": [],
 "genre": [],
 "medium": [
@@ -357,790 +613,677 @@
 "canvas"
 ],
 "depicts": [],
-"heightCm": 157.0,
-"widthCm": 115.0,
-"enwiki": "Las Virgenes Cristianas Expuestas al Populacho"
+"heightCm": 100.0,
+"widthCm": 170.0,
+"enwiki": "Las Damas Romanas"
 },
 {
-"id": "Q107044831",
-"sitelinks": 2,
-"image": "Kanō Eitoku - Rakuchū rakugai zu (Uesugi) - left screen.jpg",
-"title": "Rakuchū rakugai zu (Uesugi)",
-"description": null,
-"artist": "Kanō Eitoku",
-"artistId": "Q536696",
-"artistBorn": "1543",
-"artistDied": "1590",
-"date": "c.1600",
-"collection": [
-"Yonezawa City Uesugi Museum"
+"id": "Q7681820",
+"sitelinks": 3,
+"image": "Tampuhan by Juan Luna.jpg",
+"title": "Tampuhan",
+"description": "painting by Juan Luna",
+"artist": "Juan Luna",
+"artistId": "Q28867",
+"artistBorn": "1857",
+"artistDied": "1899",
+"date": "1895",
+"collection": [],
+"location": [],
+"movement": [
+"academic art"
 ],
-"location": [
-"Yonezawa City Uesugi Museum"
-],
-"movement": [],
-"genre": [
-"Rakuchū Rakugai zu",
-"byōbu-e"
-],
-"medium": [],
-"depicts": [],
-"heightCm": 160.4,
-"widthCm": 364.2,
-"enwiki": null
-},
-{
-"id": "Q61389508",
-"sitelinks": 1,
-"image": "Katsushika Hokusai - TWO BEAUTIES - Google Art Project.jpg",
-"title": "Two Beauties",
-"description": "painting by Katsushika Hokusai",
-"artist": "Katsushika Hokusai",
-"artistId": "Q5586",
-"artistBorn": "1760",
-"artistDied": "1849",
-"date": null,
-"collection": [
-"MOA Museum of Art"
-],
-"location": [
-"MOA Museum of Art"
-],
-"movement": [],
-"genre": [
-"ukiyo-e",
-"bijin-ga"
-],
-"medium": [],
-"depicts": [],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q61394072",
-"sitelinks": 1,
-"image": "Hokusai Phoenix.jpg",
-"title": "Matsuri Yatai Phoenix",
-"description": "painting on the ceiling by Katsushika Hokusai",
-"artist": "Katsushika Hokusai",
-"artistId": "Q5586",
-"artistBorn": "1760",
-"artistDied": "1849",
-"date": "1844",
-"collection": [
-"Hokusai Museum"
-],
-"location": [
-"Hokusai Museum"
-],
-"movement": [],
-"genre": [
-"ukiyo-e"
-],
+"genre": [],
 "medium": [],
 "depicts": [
-"fenghuang"
-],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q61394670",
-"sitelinks": 1,
-"image": "Hokusai Dragon.jpg",
-"title": "Matsuri Yatai Dragon",
-"description": "painting on the ceiling by Katsushika Hokusai",
-"artist": "Katsushika Hokusai",
-"artistId": "Q5586",
-"artistBorn": "1760",
-"artistDied": "1849",
-"date": "1844",
-"collection": [
-"Hokusai Museum"
-],
-"location": [
-"Hokusai Museum"
-],
-"movement": [],
-"genre": [
-"ukiyo-e"
-],
-"medium": [],
-"depicts": [
-"Loong",
-"dragon"
-],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q24862612",
-"sitelinks": 1,
-"image": "Suika-zu by Katsushika Hokusai.jpg",
-"title": "Watermelon",
-"description": null,
-"artist": "Katsushika Hokusai",
-"artistId": "Q5586",
-"artistBorn": "1760",
-"artistDied": "1849",
-"date": "1839",
-"collection": [
-"Museum of the Imperial Collections"
-],
-"location": [
-"Museum of the Imperial Collections"
-],
-"movement": [],
-"genre": [
-"nikuhitsu-ga"
-],
-"medium": [],
-"depicts": [
-"watermelon",
-"washi",
-"nakiri bōchō"
-],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q10296754",
-"sitelinks": 1,
-"image": "文徵明惠山茶会图卷.png",
-"title": "Huishan tea party",
-"description": "painting by Wen Zhengming",
-"artist": "Wen Zhengming",
-"artistId": "Q306673",
-"artistBorn": "1470",
-"artistDied": "1559",
-"date": "1518",
-"collection": [
-"The Palace Museum"
-],
-"location": [
-"The Palace Museum"
-],
-"movement": [],
-"genre": [
-"ink and color painting"
-],
-"medium": [
-"paper"
-],
-"depicts": [],
-"heightCm": 21.9,
-"widthCm": 67.0,
-"enwiki": null
-},
-{
-"id": "Q78852251",
-"sitelinks": 1,
-"image": "Wen Zhengming - The Cassia Grove Studio - 1989.303 - Metropolitan Museum of Art.jpg",
-"title": "The Cassia Grove Studio",
-"description": "painting by Wen Zhengming",
-"artist": "Wen Zhengming",
-"artistId": "Q306673",
-"artistBorn": "1470",
-"artistDied": "1559",
-"date": "c.1532",
-"collection": [
-"Metropolitan Museum of Art"
-],
-"location": [
-"Metropolitan Museum of Art"
-],
-"movement": [],
-"genre": [
-"landscape painting"
-],
-"medium": [],
-"depicts": [
-"building",
-"landscape painting"
-],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q47544982",
-"sitelinks": 1,
-"image": "清 石濤 (朱若極) 十六羅漢圖 卷-The Sixteen Luohans MET DP153677.jpg",
-"title": "The Sixteen Luohans",
-"description": "handscroll by Shitao",
-"artist": "Shitao",
-"artistId": "Q469439",
-"artistBorn": "1642",
-"artistDied": "1707",
-"date": "1667",
-"collection": [
-"Metropolitan Museum of Art"
-],
-"location": [
-"Metropolitan Museum of Art"
-],
-"movement": [],
-"genre": [
-"landscape painting"
-],
-"medium": [],
-"depicts": [
-"tree",
+"woman",
 "man",
-"landscape painting"
+"balcony",
+"chair",
+"crowd",
+"sitting",
+"vine",
+"fence"
 ],
 "heightCm": null,
 "widthCm": null,
-"enwiki": null
+"enwiki": "Tampuhan (painting)"
 },
 {
-"id": "Q60469622",
-"sitelinks": 1,
-"image": "Shitao - Reminiscences of Qinhuai River - 1966.31 - Cleveland Museum of Art.tif",
-"title": "Reminiscences of Qinhuai River",
-"description": "painting by Shitao (Chinese, 1642-1707) (1966.31)",
-"artist": "Shitao",
-"artistId": "Q469439",
-"artistBorn": "1642",
-"artistDied": "1707",
-"date": "c.1674",
+"id": "Q97332659",
+"sitelinks": 3,
+"image": "Reminiscence of the Tempyo Era (Fujishima Takeji).jpg",
+"title": "Reminiscence of the Tempyō Era",
+"description": "1902 painting by Fujishima Takeji",
+"artist": "Fujishima Takeji",
+"artistId": "Q347220",
+"artistBorn": "1867",
+"artistDied": "1943",
+"date": "1902",
 "collection": [
-"Cleveland Museum of Art"
+"Artizon Museum"
 ],
 "location": [
-"Cleveland Museum of Art"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q115924268",
-"sitelinks": 1,
-"image": "Forest fire, by Raden Saleh.jpg",
-"title": "Forest fire",
-"description": "painting by Raden Saleh",
-"artist": "Raden Saleh",
-"artistId": "Q1375979",
-"artistBorn": "1811",
-"artistDied": "1880",
-"date": "1849",
-"collection": [
-"National Gallery Singapore"
-],
-"location": [
-"National Gallery Singapore"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 300.0,
-"widthCm": 396.0,
-"enwiki": null
-},
-{
-"id": "Q115924398",
-"sitelinks": 1,
-"image": "National Gallery Singapore-Raden Saleh-Wounded Lion-16 (cropped).jpg",
-"title": "Wounded Lion",
-"description": "painting by Raden Saleh",
-"artist": "Raden Saleh",
-"artistId": "Q1375979",
-"artistBorn": "1811",
-"artistDied": "1880",
-"date": "c.1838",
-"collection": [
-"National Gallery Singapore"
-],
-"location": [
-"National Gallery Singapore"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 88.0,
-"widthCm": 108.5,
-"enwiki": null
-},
-{
-"id": "Q111939240",
-"sitelinks": 1,
-"image": "Tiger, by Nagasawa Rosetsu.jpg",
-"title": "Tiger Fusuma",
-"description": "painting by Nagasawa Rosetsu",
-"artist": "Nagasawa Rosetsu",
-"artistId": "Q1632536",
-"artistBorn": "1754",
-"artistDied": "1799",
-"date": "1786",
-"collection": [
-"Kushimoto Ōkyo Rosetsu Art Museum"
-],
-"location": [
-"Kushimoto Ōkyo Rosetsu Art Museum"
-],
-"movement": [],
-"genre": [
-"fusuma-e"
-],
-"medium": [],
-"depicts": [
-"tiger"
-],
-"heightCm": null,
-"widthCm": null,
-"enwiki": "Tiger Fusuma"
-},
-{
-"id": "Q123413928",
-"sitelinks": 1,
-"image": "Muryoji dragon 2000px.jpg",
-"title": "Dragon Fusuma",
-"description": "painting by Nagasawa Rosetsu",
-"artist": "Nagasawa Rosetsu",
-"artistId": "Q1632536",
-"artistBorn": "1754",
-"artistDied": "1799",
-"date": "1786",
-"collection": [
-"Kushimoto Ōkyo Rosetsu Art Museum"
-],
-"location": [
-"Kushimoto Ōkyo Rosetsu Art Museum"
-],
-"movement": [],
-"genre": [
-"fusuma-e"
-],
-"medium": [],
-"depicts": [
-"Japanese dragon"
-],
-"heightCm": null,
-"widthCm": null,
-"enwiki": "Dragon Fusuma"
-},
-{
-"id": "Q124340520",
-"sitelinks": 1,
-"image": "Bijin Oiran.jpg",
-"title": "Beauty(Courtesan)",
-"description": null,
-"artist": "Takahashi Yuichi",
-"artistId": "Q3514137",
-"artistBorn": "1828",
-"artistDied": "1894",
-"date": "1872",
-"collection": [
-"The University Art Museum, Tokyo University of the Arts"
-],
-"location": [
-"The University Art Museum, Tokyo University of the Arts"
-],
-"movement": [],
-"genre": [
-"figure painting"
-],
-"medium": [
-"canvas",
-"oil paint"
-],
-"depicts": [],
-"heightCm": 77.0,
-"widthCm": 54.8,
-"enwiki": null
-},
-{
-"id": "Q59859319",
-"sitelinks": 1,
-"image": "El pescador de Sacag (Félix Resurrección Hidalgo).jpg",
-"title": "The Fisher from Sacag",
-"description": "painting by Félix Resurrección Hidalgo y Padilla",
-"artist": "Félix Resurrección Hidalgo",
-"artistId": "Q2391230",
-"artistBorn": "1855",
-"artistDied": "1913",
-"date": "1875",
-"collection": [
-"Museo del Prado",
-"National Museum of Anthropology"
-],
-"location": [
-"Museo del Prado"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 108.0,
-"widthCm": 68.5,
-"enwiki": null
-},
-{
-"id": "Q60469294",
-"sitelinks": 1,
-"image": "Shen Zhou - Twelve Views of Tiger Hill - 1964.371 - Cleveland Museum of Art.tiff",
-"title": "Twelve Views of Tiger Hill",
-"description": "painting by Shen Zhou (Chinese, 1427-1509) (1964.371)",
-"artist": "Shen Zhou",
-"artistId": "Q558863",
-"artistBorn": "1427",
-"artistDied": "1509",
-"date": "c.1500",
-"collection": [
-"Cleveland Museum of Art"
-],
-"location": [
-"Cleveland Museum of Art"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q47515117",
-"sitelinks": 1,
-"image": "Spring Mountains over Warm Greenery-MET, 1989.363.jpg",
-"title": "Spring Mountains over Warm Greenery",
-"description": "painting by Dong Qichang in the Metropolitan Museum",
-"artist": "Dong Qichang",
-"artistId": "Q537211",
-"artistBorn": "1555",
-"artistDied": "1636",
-"date": "1630",
-"collection": [
-"Metropolitan Museum of Art"
-],
-"location": [
-"Metropolitan Museum of Art"
+"Ishibashi Foundation Art Research Center"
 ],
 "movement": [],
 "genre": [],
 "medium": [],
 "depicts": [
-"tree",
-"mountain"
+"woman",
+"kugo"
 ],
 "heightCm": null,
 "widthCm": null,
-"enwiki": null
+"enwiki": "Reminiscence of the Tempyō Era"
 },
 {
-"id": "Q78833581",
-"sitelinks": 1,
-"image": "Dong Qichang - Landscapes after old masters - 1986.266.5a–k - Metropolitan Museum of Art.jpg",
-"title": "Landscapes after old masters",
-"description": "painting by Dong Qichang",
-"artist": "Dong Qichang",
-"artistId": "Q537211",
-"artistBorn": "1555",
-"artistDied": "1636",
-"date": "1630",
+"id": "Q7962508",
+"sitelinks": 2,
+"image": "名绘集珍册 13 南宋 马远 山径春行.jpg",
+"title": "Walking on a Mountain Path in Spring",
+"description": "painting by Ma Yuan",
+"artist": "Ma Yuan",
+"artistId": "Q433603",
+"artistBorn": "1160",
+"artistDied": "1225",
+"date": "1190",
 "collection": [
-"Metropolitan Museum of Art"
+"National Palace Museum"
 ],
 "location": [
-"Metropolitan Museum of Art"
+"National Palace Museum"
 ],
 "movement": [],
-"genre": [
-"landscape painting"
-],
-"medium": [],
-"depicts": [
-"mountain"
-],
-"heightCm": 24.4,
-"widthCm": 16.0,
-"enwiki": null
-},
-{
-"id": "Q81818937",
-"sitelinks": 1,
-"image": "Kano Eitoku 002.jpg",
-"title": "Chinese Lions",
-"description": "painting by Kanō Eitoku",
-"artist": "Kanō Eitoku",
-"artistId": "Q536696",
-"artistBorn": "1543",
-"artistDied": "1590",
-"date": "c.1550",
-"collection": [
-"Museum of the Imperial Collections"
-],
-"location": [
-"Museum of the Imperial Collections"
-],
-"movement": [],
-"genre": [
-"byōbu-e"
-],
-"medium": [],
-"depicts": [
-"Karajishi"
-],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q116489272",
-"sitelinks": 1,
-"image": "董其昌赠敬韬仿古山水册.jpg",
-"title": "Landscape Album after Ancient Masters",
-"description": null,
-"artist": "Dong Qichang",
-"artistId": "Q537211",
-"artistBorn": "1555",
-"artistDied": "1636",
-"date": "1611",
-"collection": [
-"The Palace Museum"
-],
-"location": [
-"The Palace Museum"
-],
-"movement": [],
-"genre": [
-"ink wash painting"
-],
+"genre": [],
 "medium": [
 "silk"
 ],
 "depicts": [],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
+"heightCm": 27.4,
+"widthCm": 43.1,
+"enwiki": "Walking on a Mountain Path in Spring"
 },
 {
-"id": "Q134595911",
-"sitelinks": 1,
-"image": "Birds and flowers of the four seasons.jpg",
-"title": "Birds and Flowers of the Four Seasons",
-"description": "painting by Kanō Eitoku (Jukō-in)",
-"artist": "Kanō Eitoku",
-"artistId": "Q536696",
-"artistBorn": "1543",
-"artistDied": "1590",
-"date": "1566",
+"id": "Q109365291",
+"sitelinks": 2,
+"image": "Madaraneko by Takeuchi Seiho.jpg",
+"title": "Tabby Cat",
+"description": null,
+"artist": "Takeuchi Seihō",
+"artistId": "Q3514329",
+"artistBorn": "1864",
+"artistDied": "1942",
+"date": "1924",
 "collection": [
-"Jukō-in"
+"Yamatane Museum of Art"
 ],
 "location": [
-"Jukō-in"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"ink",
-"paper"
-],
-"depicts": [],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q19937982",
-"sitelinks": 1,
-"image": "Spring Morning in the Han Palace.jpg",
-"title": "Spring Morning in the Han Palace",
-"description": "painting by Qiu Ying",
-"artist": "Qiu Ying",
-"artistId": "Q769372",
-"artistBorn": "1494",
-"artistDied": "1552",
-"date": "c.1552",
-"collection": [
-"National Palace Museum"
-],
-"location": [
-"National Palace Museum"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": 30.6,
-"widthCm": 574.1,
-"enwiki": null
-},
-{
-"id": "Q113883626",
-"sitelinks": 1,
-"image": "南都繁會圖 01.jpg",
-"title": "The Bustling and Hustling of Nanjing",
-"description": "item from the collection of National Museum of China",
-"artist": "Qiu Ying",
-"artistId": "Q769372",
-"artistBorn": "1494",
-"artistDied": "1552",
-"date": null,
-"collection": [
-"National Museum of China"
-],
-"location": [
-"National Museum of China"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": 44.0,
-"widthCm": 350.0,
-"enwiki": null
-},
-{
-"id": "Q85393416",
-"sitelinks": 1,
-"image": "Poet on a Mountaintop.jpg",
-"title": "Poet on a Mountaintop",
-"description": "painting by Shen Zhou",
-"artist": "Shen Zhou",
-"artistId": "Q558863",
-"artistBorn": "1427",
-"artistDied": "1509",
-"date": null,
-"collection": [],
-"location": [],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": null,
-"widthCm": null,
-"enwiki": "Poet on a Mountaintop"
-},
-{
-"id": "Q120661591",
-"sitelinks": 1,
-"image": "Emaciated Horse and Groom.png",
-"title": "Majnun and the emaciated horse",
-"description": "Artist: Basawan. Gouache on paper, Mughal painting, 1612 CE",
-"artist": "Basawan",
-"artistId": "Q728311",
-"artistBorn": "1560",
-"artistDied": "1600",
-"date": "1612",
-"collection": [
-"Indian Museum"
-],
-"location": [
-"Indian Museum"
+"Yamatane Museum of Art"
 ],
 "movement": [],
 "genre": [
-"Mughal painting"
+"animal art"
 ],
-"medium": [
-"paper"
-],
-"depicts": [
-"Qays Ibn al-Mulawwah"
-],
-"heightCm": 26.8,
-"widthCm": 35.8,
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
 "enwiki": null
 },
 {
-"id": "Q20503317",
-"sitelinks": 1,
-"image": "Raden Saleh - Javanese Temple in Ruins - 1985.66.328,263 - Smithsonian American Art Museum.jpg",
-"title": "Javanese Temple in Ruins",
-"description": "painting by Raden Saleh",
-"artist": "Raden Saleh",
-"artistId": "Q1375979",
-"artistBorn": "1811",
-"artistDied": "1880",
-"date": "1860",
-"collection": [
-"Smithsonian American Art Museum"
-],
-"location": [
-"Smithsonian American Art Museum"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"tree"
-],
-"heightCm": 187.0075,
-"widthCm": 105.41,
-"enwiki": null
-},
-{
-"id": "Q20503324",
-"sitelinks": 1,
-"image": "Raden Saleh - Six Horsemen Chasing Deer, 1860.jpg",
-"title": "Six Horsemen Chasing Deer",
-"description": "painting by Raden Saleh",
-"artist": "Raden Saleh",
-"artistId": "Q1375979",
-"artistBorn": "1811",
-"artistDied": "1880",
-"date": "1860",
-"collection": [
-"Smithsonian American Art Museum"
-],
-"location": [
-"Smithsonian American Art Museum"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"horse",
-"man",
-"deer",
-"landscape",
-"mountain"
-],
-"heightCm": 187.96,
-"widthCm": 106.045,
-"enwiki": null
-},
-{
-"id": "Q48454248",
-"sitelinks": 1,
-"image": "Raden Saleh La Chasse au taureau sauvage.jpg",
-"title": "The Wild Bull Hunting",
-"description": "painting by Raden Saleh",
-"artist": "Raden Saleh",
-"artistId": "Q1375979",
-"artistBorn": "1811",
-"artistDied": "1880",
-"date": "1855",
+"id": "Q42195679",
+"sitelinks": 2,
+"image": "浦上玉堂《東雲篩雪図》19世紀、川端康成記念会.jpg",
+"title": "Snow Sifted Through Frozen Clouds",
+"description": null,
+"artist": "Uragami Gyokudō",
+"artistId": "Q737819",
+"artistBorn": "1745",
+"artistDied": "1820",
+"date": null,
 "collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"Nanga"
+],
+"medium": [
+"washi",
+"inkstick"
+],
+"depicts": [],
+"heightCm": 133.5,
+"widthCm": 56.2,
+"enwiki": null
+},
+{
+"id": "Q6074944",
+"sitelinks": 2,
+"image": "Osman Hamdi Bey - Naile Hanım Portresi , Portrait of Naile Hanım - Google Art Project.jpg",
+"title": "Naile Hanım Portresi / Portrait of Naile Hanım",
+"description": "painting by Osman Hamdi Bey",
+"artist": "Osman Hamdi Bey",
+"artistId": "Q1190012",
+"artistBorn": "1842",
+"artistDied": "1910",
+"date": "1910",
+"collection": [
+"Sakıp Sabancı Museum"
+],
+"location": [
+"Sakıp Sabancı Museum"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [],
+"depicts": [],
+"heightCm": 52.0,
+"widthCm": 41.0,
+"enwiki": null
+},
+{
+"id": "Q20470708",
+"sitelinks": 2,
+"image": "Osman Hamdi Bey - Arzuhalci , Public Scribe - Google Art Project.jpg",
+"title": "Arzuhalci / Public Scribe",
+"description": "painting by Osman Hamdi Bey",
+"artist": "Osman Hamdi Bey",
+"artistId": "Q1190012",
+"artistBorn": "1842",
+"artistDied": "1910",
+"date": "1910",
+"collection": [
+"Sakıp Sabancı Museum"
+],
+"location": [
+"Sakıp Sabancı Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [
+"scrivener"
+],
+"heightCm": 110.0,
+"widthCm": 77.0,
+"enwiki": null
+},
+{
+"id": "Q25473610",
+"sitelinks": 2,
+"image": "Osman Hamdi Bey 002.jpg",
+"title": "Ladies Taking A Walk",
+"description": "painting of 9 women in the courtyard of a mosque",
+"artist": "Osman Hamdi Bey",
+"artistId": "Q1190012",
+"artistBorn": "1842",
+"artistDied": "1910",
+"date": "1887",
+"collection": [
+"Osman Hamdi Bey Museum"
+],
+"location": [
+"Osman Hamdi Bey Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q25479050",
+"sitelinks": 2,
+"image": "Osman Hamdi Bey - Leylak Toplayan Kız.jpg",
+"title": "Lilac Collecting Girl",
+"description": "painting by Osman Hamdi Bey",
+"artist": "Osman Hamdi Bey",
+"artistId": "Q1190012",
+"artistBorn": "1842",
+"artistDied": "1910",
+"date": "1881",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [
+"Syringa vulgaris"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q25975637",
+"sitelinks": 2,
+"image": "Pembe Başlıklı Kız.png",
+"title": "Girl With Pink Cap",
+"description": "painting by Osman Hamdi Bey",
+"artist": "Osman Hamdi Bey",
+"artistId": "Q1190012",
+"artistBorn": "1842",
+"artistDied": "1910",
+"date": "1904",
+"collection": [
+"Pera Museum"
+],
+"location": [
+"Pera Museum"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q31188051",
+"sitelinks": 2,
+"image": "Kökenoğlu Rıza Efendi.png",
+"title": "Kökenoğlu Rıza Efendi",
+"description": "painting by Osman Hamdi Bey",
+"artist": "Osman Hamdi Bey",
+"artistId": "Q1190012",
+"artistBorn": "1842",
+"artistDied": "1910",
+"date": "1871",
+"collection": [
+"Pera Museum"
+],
+"location": [
+"Pera Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": 51.0,
+"widthCm": 41.0,
+"enwiki": null
+},
+{
+"id": "Q50113263",
+"sitelinks": 2,
+"image": "Berlin, Alte Nationalgalerie, Osman Hamdi Bey, der Wunderbrunnen.JPG",
+"title": "Fountain of Youth",
+"description": "painting by Osman Hamdi Bey",
+"artist": "Osman Hamdi Bey",
+"artistId": "Q1190012",
+"artistBorn": "1842",
+"artistDied": "1910",
+"date": "1904",
+"collection": [
+"Alte Nationalgalerie"
+],
+"location": [
+"Alte Nationalgalerie"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 200.0,
+"widthCm": 151.0,
+"enwiki": null
+},
+{
+"id": "Q5380064",
+"sitelinks": 2,
+"image": "Ensuenos de Amor by Juan Luna.jpg",
+"title": "Ensueños de Amor",
+"description": "painting by Juan Luna",
+"artist": "Juan Luna",
+"artistId": "Q28867",
+"artistBorn": "1857",
+"artistDied": "1899",
+"date": "1890",
+"collection": [
+"Lopez Museum"
+],
+"location": [
+"Lopez Museum"
+],
+"movement": [
+"academic art"
+],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": "Ensueños de Amor"
+},
+{
+"id": "Q6463593",
+"sitelinks": 2,
+"image": "La Madrilena (En el Balcon) by Juan Luna.jpg",
+"title": "La Madrileña (En el Balcon)",
+"description": "painting by Juan Luna",
+"artist": "Juan Luna",
+"artistId": "Q28867",
+"artistBorn": "1857",
+"artistDied": "1899",
+"date": "1880",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": "La Madrileña (En el Balcón)"
+},
+{
+"id": "Q7718659",
+"sitelinks": 2,
+"image": "The Blood Compact by Juan Luna.jpg",
+"title": "The Blood Compact",
+"description": "painting by Juan Luna",
+"artist": "Juan Luna",
+"artistId": "Q28867",
+"artistBorn": "1857",
+"artistDied": "1899",
+"date": "1886",
+"collection": [
+"Malacañang Palace"
+],
+"location": [
+"Malacañang Palace"
+],
+"movement": [
+"academic art"
+],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": "The Blood Compact"
+},
+{
+"id": "Q7882126",
+"sitelinks": 2,
+"image": "Una Mestiza by Juan Luna.jpg",
+"title": "Una Mestiza",
+"description": "painting by Juan Luna",
+"artist": "Juan Luna",
+"artistId": "Q28867",
+"artistBorn": "1857",
+"artistDied": "1899",
+"date": "1887",
+"collection": [
+"Biblioteca Museu Víctor Balaguer"
+],
+"location": [
+"Biblioteca Museu Víctor Balaguer"
+],
+"movement": [
+"academic art"
+],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": "Una Mestiza"
+},
+{
+"id": "Q16835669",
+"sitelinks": 2,
+"image": "Espana y Filpinas Juan Luna y Novicio Lopez Museum and Library.jpg",
+"title": "España y Filipinas",
+"description": "painting by Juan Luna",
+"artist": "Juan Luna",
+"artistId": "Q28867",
+"artistBorn": "1857",
+"artistDied": "1899",
+"date": "1886",
+"collection": [
+"Lopez Museum",
+"Museo del Prado"
+],
+"location": [
+"Lopez Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"wood"
+],
+"depicts": [
+"Spain",
+"Philippines"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": "España y Filipinas"
+},
+{
+"id": "Q17040708",
+"sitelinks": 2,
+"image": "Odalisque painting by Juan Luna 1885.jpg",
+"title": "Odalisque",
+"description": "painting by Juan Luna",
+"artist": "Juan Luna",
+"artistId": "Q28867",
+"artistBorn": "1857",
+"artistDied": "1899",
+"date": "1885",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [
+"odalisque"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": "Odalisque (painting)"
+},
+{
+"id": "Q29383298",
+"sitelinks": 1,
+"image": "北宋 郭熙 樹色平遠圖 卷 -Old Trees, Level Distance MET DP167812.jpg",
+"title": "Old Trees, Level Distance",
+"description": "painting by Guo Xi",
+"artist": "Guo Xi",
+"artistId": "Q536645",
+"artistBorn": "1020",
+"artistDied": "1090",
+"date": "1080",
+"collection": [
+"Metropolitan Museum of Art"
+],
+"location": [
+"Metropolitan Museum of Art"
+],
+"movement": [],
+"genre": [
+"landscape painting"
+],
+"medium": [],
+"depicts": [
+"tree",
+"mountain",
+"pavilion",
+"man",
+"landscape painting"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": "Old Trees, Level Distance"
+},
+{
+"id": "Q107045014",
+"sitelinks": 1,
+"image": "Wind and Rain.jpg",
+"title": "Landscape in Wind and Rain",
+"description": null,
+"artist": "Ma Yuan",
+"artistId": "Q433603",
+"artistBorn": "1160",
+"artistDied": "1225",
+"date": null,
+"collection": [
+"Seikadō Bunko Library"
+],
+"location": [
+"Seikadō Bunko Library"
+],
+"movement": [],
+"genre": [
+"shan shui"
+],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q6071462",
+"sitelinks": 1,
+"image": "Dömeke Harbi Zonaro.jpg",
+"title": "Battle of Domokos (1897)",
+"description": "painting by Fausto Zonaro",
+"artist": "Fausto Zonaro",
+"artistId": "Q1398809",
+"artistBorn": "1854",
+"artistDied": "1929",
+"date": "1897",
+"collection": [
+"Dolmabahçe Palace"
+],
+"location": [
+"Dolmabahçe Palace"
+],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [
+"Battle of Domokos"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q20471872",
+"sitelinks": 1,
+"image": "10 Muharram.jpg",
+"title": "10 Muharrem",
+"description": "painting by Fausto Zonaro",
+"artist": "Fausto Zonaro",
+"artistId": "Q1398809",
+"artistBorn": "1854",
+"artistDied": "1929",
+"date": "1909",
+"collection": [
+"İstanbul Modern"
+],
+"location": [
+"İstanbul Modern"
+],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [
+"Ashura"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q28001265",
+"sitelinks": 1,
+"image": "Osman Hamdi Bey - Islamischer Theologe mit Koran - 3077 - Kunsthistorisches Museum.jpg",
+"title": "Islamic theologian with Koran",
+"description": "painting by Osman Hamdi Bey",
+"artist": "Osman Hamdi Bey",
+"artistId": "Q1190012",
+"artistBorn": "1842",
+"artistDied": "1910",
+"date": "1902",
+"collection": [
+"Belvedere",
+"Kunsthistorisches Museum"
+],
+"location": [
+"Belvedere"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 145.0,
+"widthCm": 171.0,
+"enwiki": null
+},
+{
+"id": "Q107044988",
+"sitelinks": 1,
+"image": "A portrait of Takami Senseki by Watanabe Kazan.jpg",
+"title": "Portrait of Takami Senseki",
+"description": null,
+"artist": "Watanabe Kazan",
+"artistId": "Q3130609",
+"artistBorn": "1793",
+"artistDied": "1841",
+"date": "1837",
+"collection": [
+"Tokyo National Museum"
+],
+"location": [
+"Tokyo National Museum"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [],
+"depicts": [
+"Takami Senseki"
+],
+"heightCm": 115.0,
+"widthCm": 57.2,
+"enwiki": null
+},
+{
+"id": "Q112971979",
+"sitelinks": 1,
+"image": "Koranic Instruction by Osman Hamdy Bey, 1890.jpg",
+"title": "Koranic Instruction",
+"description": "painting by Osman Hamdi Bey",
+"artist": "Osman Hamdi Bey",
+"artistId": "Q1190012",
+"artistBorn": "1842",
+"artistDied": "1910",
+"date": "1890",
+"collection": [
+"Najd Collection"
+],
 "location": [],
 "movement": [],
 "genre": [],
@@ -1149,6 +1292,242 @@
 "canvas"
 ],
 "depicts": [],
+"heightCm": 80.0,
+"widthCm": 60.0,
+"enwiki": null
+},
+{
+"id": "Q15904093",
+"sitelinks": 1,
+"image": "溪山清远图.jpg",
+"title": "Pure and Remote View of Streams and Mountains",
+"description": "Chinese ink wash painting",
+"artist": "Xia Gui",
+"artistId": "Q1360244",
+"artistBorn": "1195",
+"artistDied": "1224",
+"date": null,
+"collection": [
+"National Palace Museum"
+],
+"location": [
+"National Palace Museum"
+],
+"movement": [],
+"genre": [
+"shan shui",
+"ink wash painting"
+],
+"medium": [
+"paper"
+],
+"depicts": [],
+"heightCm": 46.5,
+"widthCm": 889.1,
+"enwiki": null
+},
+{
+"id": "Q121362966",
+"sitelinks": 1,
+"image": "长江万里图.jpg",
+"title": "Myriad Miles of the Yangtze River",
+"description": null,
+"artist": "Xia Gui",
+"artistId": "Q1360244",
+"artistBorn": "1195",
+"artistDied": "1224",
+"date": null,
+"collection": [
+"National Palace Museum"
+],
+"location": [
+"National Palace Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": 26.8,
+"widthCm": 1115.3,
+"enwiki": null
+},
+{
+"id": "Q78827118",
+"sitelinks": 1,
+"image": "清 王翬 倣巨然燕文貴山水圖 卷-Landscape in the Style of Juran and Yan Wengui MET DP204417 CRD.jpg",
+"title": "Landscape in the Style of Juran and Yan Wengui",
+"description": "painting by Wang Hui",
+"artist": "Wang Hui",
+"artistId": "Q15923778",
+"artistBorn": "1428",
+"artistDied": "1510",
+"date": "1713",
+"collection": [
+"Metropolitan Museum of Art"
+],
+"location": [
+"Metropolitan Museum of Art"
+],
+"movement": [],
+"genre": [
+"landscape painting"
+],
+"medium": [],
+"depicts": [
+"boat",
+"mountain",
+"landscape painting"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q115419419",
+"sitelinks": 1,
+"image": "Qingming in Brief.jpg",
+"title": "Qingming in Brief",
+"description": "painting attributed to Zhang Zeduan",
+"artist": "Zhang Zeduan",
+"artistId": "Q197342",
+"artistBorn": "1085",
+"artistDied": "1145",
+"date": null,
+"collection": [
+"National Palace Museum"
+],
+"location": [
+"National Palace Museum"
+],
+"movement": [],
+"genre": [
+"panoramic painting",
+"landscape painting"
+],
+"medium": [],
+"depicts": [],
+"heightCm": 38.0,
+"widthCm": 673.4,
+"enwiki": null
+},
+{
+"id": "Q124211991",
+"sitelinks": 1,
+"image": "Museo de Intramuros Exhibits (Centro Manila; 07-01-2023) E911a 38.jpg",
+"title": "Minerva",
+"description": "painting by Juan Luna",
+"artist": "Juan Luna",
+"artistId": "Q28867",
+"artistBorn": "1857",
+"artistDied": "1899",
+"date": null,
+"collection": [
+"Museo de Intramuros"
+],
+"location": [
+"Museo de Intramuros"
+],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [
+"Minerva"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q5956406",
+"sitelinks": 1,
+"image": "Hymen, oh Hyménée! - Juan Luna - Ayala Museum.jpg",
+"title": "Hymen, oh Hyménée!",
+"description": "1889 painting by Juan Luna",
+"artist": "Juan Luna",
+"artistId": "Q28867",
+"artistBorn": "1857",
+"artistDied": "1899",
+"date": "1889",
+"collection": [
+"Ayala Museum"
+],
+"location": [],
+"movement": [
+"academic art"
+],
+"genre": [],
+"medium": [
+"canvas",
+"oil paint"
+],
+"depicts": [
+"Roman deity"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": "Hymen, oh Hyménée!"
+},
+{
+"id": "Q19162715",
+"sitelinks": 1,
+"image": "BMVB - Joan Luna Novicio - La mestissa - 3828.tif",
+"title": "The Mixed",
+"description": "painting by Joan Luna Novicio",
+"artist": "Juan Luna",
+"artistId": "Q28867",
+"artistBorn": "1857",
+"artistDied": "1899",
+"date": "1887",
+"collection": [
+"Biblioteca Museu Víctor Balaguer"
+],
+"location": [
+"Biblioteca Museu Víctor Balaguer"
+],
+"movement": [
+"Art Nouveau"
+],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"washing",
+"woman",
+"chair",
+"shawl",
+"mestizo"
+],
+"heightCm": 111.8,
+"widthCm": 75.2,
+"enwiki": null
+},
+{
+"id": "Q111974621",
+"sitelinks": 1,
+"image": "Kanō Hōgai - Hibo kannon (Avalokitesvara as a Merciful Mother).jpg",
+"title": "Avalokitesvara as a Merciful Mother",
+"description": null,
+"artist": "Kanō Hōgai",
+"artistId": "Q2384056",
+"artistBorn": "1828",
+"artistDied": "1888",
+"date": "1888",
+"collection": [
+"The University Art Museum, Tokyo University of the Arts"
+],
+"location": [
+"The University Art Museum, Tokyo University of the Arts"
+],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [
+"Sudhana"
+],
 "heightCm": null,
 "widthCm": null,
 "enwiki": null
