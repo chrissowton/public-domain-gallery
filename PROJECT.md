@@ -98,3 +98,6 @@ Visitors can add their own pictures (Browse, "Add my painting"). They are resize
 
 ## Painted walls and roped plinth (2026-12-11)
 Classical, Grand, Heritage and Eclectic rooms use wall kind `paint` (`paintTex`, hex in the style/variant `paint` key): deep red, green, navy, ochre, plum, teal. Satin sheen, light brush variation, no wallpaper. `roped()` builds a plinth with an urn behind four brass rope stanchions (flag `rope:1`, rooms 9 m or deeper). Gilt frames were already moulded in code.
+
+## Walk-through tools (2026-12-11)
+In-gallery rearranging, rehanging and the new-tab button were removed; arranging stays in the editor. `Blueprint` (openBlueprint) opens a printable plan in a separate window. Music has an on/off button (bold while playing), a track menu and a volume slider; Language is an inline menu. `Labels` and `Notes` toggles hide wall labels and room boards (remembered in localStorage, `gm-labels` / `gm-notes`). Wall labels are 0.6 m wide with a brass edge. Room board click opens a card with facts and a list of the works.
