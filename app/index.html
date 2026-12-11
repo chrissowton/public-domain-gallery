@@ -323,6 +323,10 @@ body:has(#lc.show) #toast{bottom:84px}
 #bar select{min-height:42px;border-radius:10px;border:1px solid var(--line);background:var(--bg2);padding:0 8px;font-size:14px;color:var(--ink)}
 #countRow{display:flex;align-items:center;gap:8px;flex-wrap:wrap}#countRow #count{margin-right:auto}#countRow .chip{min-height:32px;font-size:13px;padding:0 12px}
 #fMv{width:208px}#fAr{width:176px}#fKw{width:160px}
+#rec{display:grid;gap:8px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--bg2)}#rec[hidden]{display:none}#rec>label{font-size:13.5px;color:var(--mute);line-height:1.4}
+.recrow{display:flex;gap:10px;flex-wrap:wrap;align-items:center}#rq{flex:1;min-width:220px;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:0 14px;font-size:16px}
+.recn{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--ink)}#rn{width:78px;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:0 10px;font-size:16px}
+#recMsg{font-size:13.5px;color:var(--gilt);min-height:1em}.tile small.why{color:var(--gilt)}
 .msb{min-height:42px;border-radius:10px;border:1px solid var(--line);background:var(--bg2);padding:0 34px 0 12px;font-size:14px;color:var(--ink);text-align:left;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;position:relative}
 .msb::after{content:"▾";position:absolute;right:11px;top:50%;transform:translateY(-50%);font-size:12px;color:var(--mute)}
 .msb.on{border-color:var(--gilt);color:var(--gilt)}
@@ -525,6 +529,12 @@ body.showVisit #visit{display:flex}
      <span class="fw ms" id="fwMv"><button type="button" class="msb" id="fMv" aria-haspopup="true" aria-expanded="false" aria-label="Movement (you can pick several)">All movements</button><div class="msp" id="pMv" hidden><input class="msq" type="search" placeholder="Find…" aria-label="Find in list"><div class="msl"></div></div><button class="fx" type="button" data-clr="mv" aria-label="Clear movement filter">✕</button></span>
      <span class="fw ms" id="fwAr"><button type="button" class="msb" id="fAr" aria-haspopup="true" aria-expanded="false" aria-label="Artist (you can pick several)">All artists</button><div class="msp" id="pAr" hidden><input class="msq" type="search" placeholder="Find…" aria-label="Find in list"><div class="msl"></div></div><button class="fx" type="button" data-clr="ar" aria-label="Clear artist filter">✕</button></span>
      <span class="fw ms" id="fwKw"><button type="button" class="msb" id="fKw" aria-haspopup="true" aria-expanded="false" aria-label="Keyword (you can pick several)">All keywords</button><div class="msp" id="pKw" hidden><input class="msq" type="search" placeholder="Find…" aria-label="Find in list"><div class="msl"></div></div><button class="fx" type="button" data-clr="kw" aria-label="Clear keyword filter">✕</button></span>
+     <button class="chip" id="fRec" aria-pressed="false" aria-controls="rec" title="Type some words and get the paintings that match them best">✨ Find by words</button>
+    </div>
+    <div id="rec" hidden>
+     <label for="rq">Type some words or names, separated by commas. We search titles, artists, descriptions and every close-up note, and show the best matches.</label>
+     <div class="recrow"><input id="rq" type="text" placeholder="love, Paris, van gogh" autocomplete="off" maxlength="200"><label class="recn">Show the top <input id="rn" type="number" min="1" max="200" value="20" inputmode="numeric" aria-label="How many paintings to show"></label><button class="btn main" id="rGo" type="button">Find</button><button class="btn" id="rClr" type="button">Clear</button></div>
+     <div id="recMsg" role="status"></div>
     </div>
     <div id="tl" aria-label="Timeline">
      <div id="tlHead"><b>Timeline</b><span id="tlTxt"></span><button id="tlReset" hidden>Reset</button></div>
@@ -830,7 +840,7 @@ addEventListener("keydown",e=>{if(!LC.id)return;const n=NOTES[LC.id],hmOpen=$("h
 
 // ---------- library ----------
 let TAGS={};
-const F={mv:[],ar:[],kw:[],y0:null,y1:null,det:false,mine:false,q:""};
+const F={rec:null,mv:[],ar:[],kw:[],y0:null,y1:null,det:false,mine:false,q:""};
 const YMIN=1250,YMAX=1935,BIN=25;
 const MVORDER=["Medieval and Gothic","Renaissance","Mannerism","Baroque","Ukiyo-e","Rococo","Neoclassicism","Romanticism","Pre-Raphaelite Brotherhood","Realism","Academic art","Orientalism","Barbizon School","Aesthetic Movement","Arts and Crafts Movement","Impressionism","Symbolism","Neo-Impressionism","Pointillism","Post-Impressionism","Nabis","Art Nouveau","Naïve art","Fauvism","Expressionism","Cubism","Futurism","Vorticism","Suprematism","Constructivism","Dadaism","De Stijl","Neoplasticism","Bauhaus","Art Deco","Modernism","Abstract art","Harlem Renaissance","New Objectivity","Regionalism","Surrealism","Social Realism","Abstract Expressionism","Botanical illustration","Classical antiquity","Non-Western art"];
 const PART=new Set(["van","von","de","da","del","della","di","le","la","du","der","den","ten","ter","el","al"]);
@@ -844,7 +854,7 @@ const PK=Object.keys(pass);
 const matches=r=>PK.every(k=>pass[k](r));
 const listWithout=ex=>LIB.filter(r=>PK.every(k=>k===ex||pass[k](r)));
 function tally(list,f){const c=new Map();for(const r of list)for(const v of f(r))c.set(v,(c.get(v)||0)+1);return c}
-const anyFilter=()=>!!(F.mv.length||F.ar.length||F.kw.length||F.q||F.det||F.mine||F.y0!==null||F.y1!==null);
+const anyFilter=()=>!!(F.rec||F.mv.length||F.ar.length||F.kw.length||F.q||F.det||F.mine||F.y0!==null||F.y1!==null);
 function renderFilters(){
  const cm=tally(listWithout("mv"),r=>r.m),ca=tally(listWithout("ar"),r=>[r.a]),ck=tally(listWithout("kw"),r=>r.k);
  setMS("mv","All movements",MVORDER.filter(m=>cm.get(m)||F.mv.includes(m)).map(m=>[m,m,cm.get(m)||0]));
@@ -893,7 +903,7 @@ addEventListener("keydown",e=>{if(e.key==="Escape"&&document.querySelector(".msp
 $("fHang").onclick=()=>openHang(gridList.map(r=>r.id));
 $("fDet").onclick=()=>{F.det=!F.det;refresh()};$("fMine").onclick=()=>{F.mine=!F.mine;refresh()};
 document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-clr]");if(!b)return;const k=b.dataset.clr;F[k]=Array.isArray(F[k])?[]:"";if(k==="q"){$("q").value="";hideSug()}refresh();if(k==="q")$("q").focus()});
-$("fAll").onclick=()=>{Object.assign(F,{mv:[],ar:[],kw:[],y0:null,y1:null,det:false,mine:false,q:""});$("q").value="";hideSug();refresh()};
+$("fAll").onclick=()=>{F.rec=null;$("rq").value="";Object.assign(F,{mv:[],ar:[],kw:[],y0:null,y1:null,det:false,mine:false,q:""});$("q").value="";hideSug();refresh()};
 // search with suggestions
 let SUG=[],sugI=-1;
 function hideSug(){$("sug").classList.remove("show");$("q").setAttribute("aria-expanded","false");sugI=-1}
@@ -921,12 +931,30 @@ document.addEventListener("pointerdown",e=>{if(!e.target.closest("#qw"))hideSug(
 // grid (rendered in chunks so 1000+ paintings stay fast)
 let gridList=[],gridN=0;const CHUNK=120;
 function renderChips(){}
-function tileHTML(r){const k=roomOfItem(r.id);return `<button class="tile${k>=0?" on":""}" data-id="${r.id}" aria-label="${esc(r.t)} by ${esc(r.a||"unknown artist")}${k>=0?", in room "+(k+1):""}"><div class="im"><img src="${th(r.id)}" alt="" loading="lazy" decoding="async"></div>${k>=0?`<span class="badge">Room ${k+1}</span>`:""}<span class="add" data-add="1" role="button" title="${k>=0?"Take down":"Hang in the selected room"}">${k>=0?"−":"+"}</span><span class="inf" data-inf="1" aria-hidden="true">i</span>${NOTES[r.id]?`<span class="lcb" data-lc="1" role="button" aria-label="Look closer">✦ ${NOTES[r.id].spots.length}</span>`:""}<b>${esc(r.t)}</b><small>${esc(r.a||"Unknown artist")}${r.yr<0?" · "+yrText(r.yr):r.y?" · "+esc(r.y):""}</small></button>`}
+function tileHTML(r){const k=roomOfItem(r.id);return `<button class="tile${k>=0?" on":""}" data-id="${r.id}" aria-label="${esc(r.t)} by ${esc(r.a||"unknown artist")}${k>=0?", in room "+(k+1):""}"><div class="im"><img src="${th(r.id)}" alt="" loading="lazy" decoding="async"></div>${k>=0?`<span class="badge">Room ${k+1}</span>`:""}<span class="add" data-add="1" role="button" title="${k>=0?"Take down":"Hang in the selected room"}">${k>=0?"−":"+"}</span><span class="inf" data-inf="1" aria-hidden="true">i</span>${NOTES[r.id]?`<span class="lcb" data-lc="1" role="button" aria-label="Look closer">✦ ${NOTES[r.id].spots.length}</span>`:""}<b>${esc(r.t)}</b><small>${esc(r.a||"Unknown artist")}${r.yr<0?" · "+yrText(r.yr):r.y?" · "+esc(r.y):""}</small>${RECINFO.has(r.id)?`<small class="why">Matches: ${esc(RECINFO.get(r.id).join(", "))}</small>`:""}</button>`}
+// ---------- find by words ----------
+const norm=t=>String(t||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+function corpus(r){if(r._c)return r._c;const n=NOTES[r.id]||{spots:[]};
+ return r._c={title:norm(r.t),artist:norm(r.a),tags:norm([...r.m,...r.k].join(" | ")),meta:norm([r.p,...(r.mv||[]),...(r.dp||[]),...(r.g||[]),...(r.c||[]),...(r.md||[]),r.d].join(" | ")),about:norm(n.about),st:norm((n.spots||[]).map(x=>x.t).join(" | ")),sd:norm((n.spots||[]).map(x=>x.d).join(" | "))}}
+const RECW={title:6,artist:6,tags:3,meta:2,st:3,about:2,sd:1};
+function recTerms(txt){const parts=txt.split(/[,;\n]+/).map(x=>norm(x).replace(/\s+/g," ").trim()).filter(Boolean);return(parts.length===1&&/\s/.test(parts[0])&&!/,/.test(txt)?parts[0].split(" "):parts).filter((x,i,a)=>x.length>1&&a.indexOf(x)===i).slice(0,12)}
+function recRank(list){const terms=F.rec.terms,res=RECINFO=new Map(),res2=[];
+ const rx=terms.map(t=>new RegExp("(?:^|[^a-z0-9])"+t.replace(/[.*+?^${}()|[\]\\]/g,"\\$&"),"g"));
+ for(const r of list){const c=corpus(r);let sc=0;const hits=[];
+  rx.forEach((re,i)=>{let ts=0;for(const f in RECW){const m=c[f].match(re);if(m)ts+=RECW[f]*Math.min(3,m.length)}if(ts){hits.push(terms[i]);sc+=ts}});
+  if(hits.length){sc+=hits.length*hits.length*4;res.set(r.id,hits);res2.push([r,sc])}}
+ res2.sort((a,b)=>b[1]-a[1]||a[0].yr-b[0].yr);F.rec.found=res2.length;return res2.slice(0,F.rec.n).map(x=>x[0])}
+let RECINFO=new Map();
+function recGo(){const terms=recTerms($("rq").value);if(!terms.length){$("recMsg").textContent="Type at least one word first.";return}
+ const n=Math.max(1,Math.min(200,Math.round(+$("rn").value)||20));$("rn").value=n;F.rec={terms,n,found:0};refresh()}
+$("fRec").onclick=()=>{const o=$("rec").hidden;$("rec").hidden=!o;$("fRec").setAttribute("aria-pressed",o);if(o)$("rq").focus()};
+$("rGo").onclick=recGo;$("rClr").onclick=()=>{F.rec=null;$("rq").value="";refresh()};$("rq").onkeydown=e=>{if(e.key==="Enter"){e.preventDefault();recGo()}};$("rn").onkeydown=e=>{if(e.key==="Enter"){e.preventDefault();recGo()}};
 function renderGrid(reset){
- gridList=LIB.filter(matches);const g=$("grid");
+ gridList=LIB.filter(matches);if(F.rec)gridList=recRank(gridList);else RECINFO=new Map();
+ $("recMsg").textContent=F.rec?(gridList.length?`Showing the best ${gridList.length} of ${F.rec.found} painting${F.rec.found===1?"":"s"} that mention ${F.rec.terms.map(t=>"“"+t+"”").join(", ")}. Matching more of your words ranks higher.`:"Nothing matches those words with the filters you have set. Try other words or press Reset all."):"";const g=$("grid");
  if(reset){gridN=CHUNK;g.scrollTop=0}else gridN=Math.max(gridN,CHUNK);
  gridN=Math.min(gridN,gridList.length);const st=g.scrollTop;
- const bits=[];if(F.q)bits.push(`matching “${F.q}”`);if(F.mv.length)bits.push(F.mv.join(" or "));if(F.ar.length)bits.push(F.ar.map(artLabel).join(" or "));if(F.kw.length)bits.push(F.kw.join(" or "));if(F.y0!==null||F.y1!==null)bits.push($("tlTxt").textContent);
+ const bits=[];if(F.rec)bits.unshift(`best matches for “${F.rec.terms.join(", ")}”`);if(F.q)bits.push(`matching “${F.q}”`);if(F.mv.length)bits.push(F.mv.join(" or "));if(F.ar.length)bits.push(F.ar.map(artLabel).join(" or "));if(F.kw.length)bits.push(F.kw.join(" or "));if(F.y0!==null||F.y1!==null)bits.push($("tlTxt").textContent);
  $("count").textContent=`${gridList.length} painting${gridList.length===1?"":"s"}`+(bits.length?" · "+bits.join(" · "):"");
  {const h=$("fHang"),n=gridList.length;h.hidden=!n;h.textContent=n>CAP?`＋ Hang the first ${CAP} of these ${n} in a gallery…`:n===1?"＋ Hang this one in a gallery…":`＋ Hang all ${n} in a gallery…`}
  g.innerHTML=gridList.slice(0,gridN).map(tileHTML).join("")||`<div class="empty" style="grid-column:1/-1">No paintings match. Try loosening a filter, or press “All”.</div>`;g.scrollTop=st}
