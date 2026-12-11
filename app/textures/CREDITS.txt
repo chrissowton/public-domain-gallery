@@ -1,0 +1,3 @@
+Surface textures (floors, walls, carpets, leather, metal) are CC0 1.0 Universal sets from ambientCG (https://ambientcg.com):
+WoodFloor020, WoodFloor052, WoodFloor057, WoodFloor064, Concrete010, Concrete012, Concrete034, Concrete036, Marble001, Marble012, Plaster001, Bricks018, Bricks059, Fabric023, Fabric037, Fabric040, Leather021, Leather033B, Leather033C, Leather035D, Metal015, Metal038, Metal055A, DiamondPlate006C.
+Each folder holds c.jpg (colour), n.jpg (normal, OpenGL), r.jpg (roughness) and, for metals, m.jpg (metalness), resized from the 1K downloads.

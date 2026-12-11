@@ -87,3 +87,6 @@ Headless check: serve the repo with a local server, map the three.js r128 CDN UR
 ## Visitors' own paintings
 
 Visitors can add their own pictures (Browse, "Add my painting"). They are resized in the browser and kept only in that browser's IndexedDB: the site never uploads, publishes or commits them, so the public-domain-only rule for the library is unaffected. They carry a visible "Mine" badge, are excluded from shared gallery links (links cannot carry images) and travel only in the studio export file. Keep the on-screen rights note in the add form.
+
+## Photographic textures (2026-12-11)
+`app/textures/<Set>/` holds ambientCG CC0 sets (see CREDITS.txt). `PHOTO` in `index.html` maps style floor/wall kinds, carpets, benches and ceiling steel to sets; they load lazily per gallery and the procedural textures remain as the fallback if a file fails. Carpet012 was supplied but is not used.
