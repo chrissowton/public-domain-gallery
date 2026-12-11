@@ -1,7 +1,9 @@
 name: Deploy to Hostinger
 
-# Copies only changed files to Hostinger over SSH (rsync).
-# Needs repo secrets: HOSTINGER_HOST, HOSTINGER_PORT, HOSTINGER_USER, HOSTINGER_SSH_KEY, HOSTINGER_PATH
+# Uploads over FTPS with lftp, so it works on any Hostinger plan (no SSH needed).
+# Images: only files whose size differs are uploaded. Other files are re-sent (small).
+# Nothing is ever deleted on the server.
+# Repo secrets: HOSTINGER_FTP_HOST, HOSTINGER_FTP_USER, HOSTINGER_FTP_PASSWORD, HOSTINGER_FTP_DIR
 on:
   push:
     branches: [main]
@@ -20,39 +22,27 @@ concurrency:
 jobs:
   deploy:
     runs-on: ubuntu-latest
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - run: python scripts/build_pages.py
-      - name: Set up SSH
+      - run: sudo apt-get install -y lftp
+      - name: Upload
         env:
-          KEY: ${{ secrets.HOSTINGER_SSH_KEY }}
-          HOST: ${{ secrets.HOSTINGER_HOST }}
-          PORT: ${{ secrets.HOSTINGER_PORT }}
+          H: ${{ secrets.HOSTINGER_FTP_HOST }}
+          U: ${{ secrets.HOSTINGER_FTP_USER }}
+          P: ${{ secrets.HOSTINGER_FTP_PASSWORD }}
+          D: ${{ secrets.HOSTINGER_FTP_DIR }}
         run: |
-          mkdir -p ~/.ssh
-          printf '%s\n' "$KEY" > ~/.ssh/id_deploy
-          chmod 600 ~/.ssh/id_deploy
-          ssh-keyscan -p "${PORT:-65002}" "$HOST" >> ~/.ssh/known_hosts
-      - name: Sync images (only files whose size changed)
-        env:
-          HOST: ${{ secrets.HOSTINGER_HOST }}
-          PORT: ${{ secrets.HOSTINGER_PORT }}
-          USER_: ${{ secrets.HOSTINGER_USER }}
-          DEST: ${{ secrets.HOSTINGER_PATH }}
-        run: |
-          rsync -rt --size-only --partial --stats \
-            -e "ssh -i ~/.ssh/id_deploy -p ${PORT:-65002}" \
-            _site/img/ "$USER_@$HOST:$DEST/img/"
-      - name: Sync the rest of the site
-        env:
-          HOST: ${{ secrets.HOSTINGER_HOST }}
-          PORT: ${{ secrets.HOSTINGER_PORT }}
-          USER_: ${{ secrets.HOSTINGER_USER }}
-          DEST: ${{ secrets.HOSTINGER_PATH }}
-        run: |
-          rsync -rtc --partial --stats --exclude '/img/' --exclude '.nojekyll' \
-            -e "ssh -i ~/.ssh/id_deploy -p ${PORT:-65002}" \
-            _site/ "$USER_@$HOST:$DEST/"
+          lftp -u "$U","$P" "$H" <<EOF
+          set ftp:ssl-force true
+          set net:max-retries 5
+          set net:timeout 30
+          set cmd:fail-exit true
+          mirror -R --ignore-time --parallel=4 --verbose=1 _site/img "$D/img"
+          mirror -R --parallel=4 --exclude-glob .nojekyll --exclude-glob img/ --verbose=1 _site "$D"
+          bye
+          EOF
