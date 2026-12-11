@@ -513,7 +513,7 @@ body.showVisit #lib,body.showVisit #plan,body.showGames #lib,body.showGames #pla
 .gg h3{margin:0}.gpick{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}@media(max-width:600px){.gpick{grid-template-columns:repeat(3,1fr)}}
 .gt{position:relative;aspect-ratio:1;padding:0;border:3px solid transparent;border-radius:10px;overflow:hidden;background:#111;cursor:pointer}.gt img{width:100%;height:100%;object-fit:cover;display:block}.gt.sel{border-color:var(--gilt);box-shadow:0 0 0 2px var(--gilt)}.gt.ok{border-color:#58b368}.gt.bad{border-color:#e8607a}.gt.miss{border-color:#e0a030;border-style:dashed}
 .gcap{position:absolute;left:0;right:0;bottom:0;background:rgba(10,8,5,.85);color:#fff;font-size:11px;line-height:1.25;padding:3px 5px;text-align:left}.gcap small{color:#bbb}
-#gRes{display:flex;gap:14px;align-items:center;flex-wrap:wrap;background:var(--bg2);border:1px solid var(--gilt);border-radius:12px;padding:12px 16px}#gRes[hidden]{display:none}#gRes p{margin:0;flex:1;min-width:200px}.gend{text-align:center;display:grid;gap:10px;justify-items:center;padding:24px}
+#gRes{display:flex;gap:14px;align-items:center;flex-wrap:wrap;background:var(--bg2);border:1px solid var(--gilt);border-radius:12px;padding:12px 16px}#gRes[hidden]{display:none}#gRes p{margin:0;flex:1;min-width:200px}.mfr{display:flex;gap:14px;flex-wrap:wrap;margin-top:12px;align-items:center}.mf{border-radius:4px;cursor:grab;background:#111}.mf.used{opacity:.25;cursor:default}.mf.shake{animation:shk .35s}@keyframes shk{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}.gend{text-align:center;display:grid;gap:10px;justify-items:center;padding:24px}
 #visit{display:none;overflow-y:auto;flex-direction:column;background:radial-gradient(1200px 500px at 70% -10%,#2a2114 0,transparent 70%),var(--bg)}
 body.showVisit #visit{display:flex}
 #vHero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;align-items:center;padding:34px max(3vw,18px) 26px;max-width:1500px;margin:0 auto;width:100%}
@@ -2609,6 +2609,35 @@ async function roundArtist(body,finish){
   if(e.target.closest("#gCheck")&&!checked){checked=true;$("gCheck").hidden=true;let ok=0,bad=0,miss=0;body.querySelectorAll(".gt").forEach((b,i)=>{const isM=tiles[i].a===a,p=sel.has(i);b.classList.remove("sel");b.querySelector(".gcap").hidden=false;
     if(isM&&p){ok++;b.classList.add("ok")}else if(!isM&&p){bad++;b.classList.add("bad")}else if(isM){miss++;b.classList.add("miss")}});
    finish(Math.max(0,ok-bad),k,`You found ${ok} of ${k}${bad?`, with ${bad} wrong pick${bad>1?"s":""}`:""}${miss?` and missed ${miss} (outlined in amber)`:""}. Score: ${Math.max(0,ok-bad)}.`)}}}
+// ----- game: spot the missing piece -----
+GAMES.push({id:"missing",icon:"🕳️",title:"Spot the missing piece",blurb:"A piece is cut out of a famous painting. Drag the right fragment back into the hole.",open:h=>gameRun(h,{id:"missing",title:"🕳️ Spot the missing piece",rounds:5,intro:"Drag the fragment that belongs in the hole (or tap it). 3 points for the first try, 2 for the second, 1 for the third.",round:roundMissing})});
+function gVar(img,x,y,w,h){const c=gVar.c||(gVar.c=document.createElement("canvas"));c.width=c.height=16;const k=c.getContext("2d",{willReadFrequently:true});k.drawImage(img,x,y,w,h,0,0,16,16);const d=k.getImageData(0,0,16,16).data;let s=0,s2=0;for(let i=0;i<d.length;i+=4){const l=.3*d[i]+.59*d[i+1]+.11*d[i+2];s+=l;s2+=l*l}const n=d.length/4,m=s/n;return s2/n-m*m}
+async function roundMissing(body,finish){
+ const P=gPool(),r=P[Math.floor(Math.random()*P.length)],img=await gLoad(r.id),W=img.naturalWidth,H=img.naturalHeight;
+ const fw=Math.round(Math.min(W,H*1.1)*.2),fh=Math.round(fw*(.85+Math.random()*.3)),c=[];
+ for(let i=0;i<60;i++){const x=Math.floor(Math.random()*(W-fw)),y=Math.floor(Math.random()*(H-fh));c.push({x,y,v:gVar(img,x,y,fw,fh)})}
+ c.sort((a,b)=>b.v-a.v);const pool=c.slice(0,Math.max(8,c.length>>1)),right=pool[Math.floor(Math.random()*pool.length)],opts=[right];
+ const ov=(a,b)=>Math.max(0,Math.min(a.x+fw,b.x+fw)-Math.max(a.x,b.x))*Math.max(0,Math.min(a.y+fh,b.y+fh)-Math.max(a.y,b.y))/(fw*fh);
+ for(const q of shuf(pool)){if(opts.length>=4)break;if(opts.every(o=>ov(o,q)<.15))opts.push(q)}
+ const order=shuf(opts),dw=Math.max(240,Math.min(body.clientWidth||760,820,innerHeight*.5*W/H)),cs=dw/W,dh=Math.round(H*cs);
+ body.innerHTML=`<h3>Which fragment fills the hole?</h3><canvas id="mCv" width="${Math.round(dw*1.5)}" height="${Math.round(dh*1.5)}" style="width:${dw}px;height:${dh}px;max-width:100%;border-radius:8px;touch-action:none"></canvas>
+ <div class="mfr">${order.map((o,i)=>`<canvas class="mf" data-i="${i}" width="${Math.round(fw*cs*1.5)}" height="${Math.round(fh*cs*1.5)}" style="width:${fw*cs}px;height:${fh*cs}px;touch-action:none"></canvas>`).join("")}</div>`;
+ const cv=$("mCv"),k=cv.getContext("2d"),f=cv.width/W;let tries=0,over=false;
+ const paint=(reveal)=>{k.setTransform(f,0,0,f,0,0);k.drawImage(img,0,0,W,H);if(!reveal){k.fillStyle="#15120d";k.fillRect(right.x,right.y,fw,fh);k.strokeStyle="#d4ab55";k.lineWidth=3/f;k.setLineDash([10/f,7/f]);k.strokeRect(right.x,right.y,fw,fh);k.setLineDash([])}};
+ paint(false);
+ body.querySelectorAll(".mf").forEach((el,i)=>{const o=order[i],x=el.getContext("2d");x.drawImage(img,o.x,o.y,fw,fh,0,0,el.width,el.height);x.strokeStyle="rgba(0,0,0,.6)";x.lineWidth=2;x.strokeRect(0,0,el.width,el.height)});
+ const answer=(el)=>{if(over||el.classList.contains("used"))return;const o=order[+el.dataset.i];
+  if(o===right){over=true;paint(true);el.classList.add("used");const pts=3-tries;finish(pts,3,`Yes, that is the one. ${esc(r.t)}, ${esc(r.a)}${r.d?" ("+esc(r.d)+")":""}. Score: ${pts}.`)}
+  else{tries++;el.classList.add("used","shake");if(tries>=3){over=true;paint(true);k.setTransform(f,0,0,f,0,0);k.strokeStyle="#58b368";k.lineWidth=5/f;k.strokeRect(right.x,right.y,fw,fh);finish(0,3,`Not this time. The piece is outlined in green. ${esc(r.t)}, ${esc(r.a)}. Score: 0.`)}}};
+ let fl=null,st=null;
+ body.onpointerdown=e=>{const el=e.target.closest(".mf");if(!el||over||el.classList.contains("used"))return;e.preventDefault();el.setPointerCapture(e.pointerId);const b=el.getBoundingClientRect();
+  fl=el.cloneNode(true);fl.className="mfloat";fl.getContext("2d").drawImage(el,0,0);fl.style.cssText=`position:fixed;left:${b.left}px;top:${b.top}px;width:${b.width}px;height:${b.height}px;pointer-events:none;z-index:60;box-shadow:0 8px 24px rgba(0,0,0,.6)`;document.body.appendChild(fl);st={el,x:e.clientX,y:e.clientY,l:b.left,t:b.top,mv:0}};
+ body.onpointermove=e=>{if(!st)return;st.mv=Math.max(st.mv,Math.hypot(e.clientX-st.x,e.clientY-st.y));fl.style.left=st.l+e.clientX-st.x+"px";fl.style.top=st.t+e.clientY-st.y+"px"};
+ const end=e=>{if(!st)return;const {el,mv}=st,b=fl.getBoundingClientRect(),h=cv.getBoundingClientRect(),hx=h.left+right.x*cs,hy=h.top+right.y*cs,cx=b.left+b.width/2,cy=b.top+b.height/2;fl.remove();fl=null;st=null;
+  const inHole=cx>hx-fw*cs*.25&&cx<hx+fw*cs*1.25&&cy>hy-fh*cs*.25&&cy<hy+fh*cs*1.25,onPic=cx>h.left&&cx<h.right&&cy>h.top&&cy<h.bottom;
+  if(mv<8||onPic)answer(el)};
+ body.onpointerup=end;body.onpointercancel=end;
+ return()=>{if(fl)fl.remove()}}
 // ---------- my own paintings: kept only in this browser (IndexedDB), never uploaded ----------
 const MY_MAX=30,UIDRE=/^U[0-9a-z]{6,16}$/,MTH={};let MYDB=null;
 const myStr=(v,m)=>String(v??"").replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f<>]/g,"").trim().slice(0,m);
