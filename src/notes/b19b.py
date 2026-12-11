@@ -78,7 +78,7 @@ sp(0.1,0.55,0.12,"Orange shawl on the double bass","An orange shawl and the dark
 sp(0.56,0.55,0.12,"Seated figure in pink shawl","A seated figure in a pink shawl sits on a wooden chair in the centre. The soft pink and the pale skirts make a gentle centre."),
 sp(0.78,0.1,0.12,"Window at the right","A tall window at the right lets bright daylight into the room. The light picks out the group at the far right and gives the room depth."),
 sp(0.4,0.3,0.25,"A frieze format","Degas painted it about 1879, at 38 by 88 centimetres, the first of about 40 pictures in this long horizontal format. The dark red band on the wall strengthens the frieze-like feeling."),
-sp(0.47,0.12,0.04,"A hidden violin case","A violin case, painted out, can still be seen beneath the surface. Degas changed his composition as he worked, as X-rays and the paint's own changes show."),
+sp(0.47,0.12,0.04,"A hidden violin case","A violin case, painted out, can still be seen beneath the surface. Degas changed his composition as he worked, and such painted-out details are called pentimenti."),
 sp(0.5,0.8,0.25,"Tilted floor","The wide floor is painted in browns and greys, with boards that seem to rise towards the back. This steep perspective comes from Japanese prints."),
 sp(0.92,0.2,0.1,"Japanese influence","The picture shows the influence of Japanese prints in its off-centre figures and sharp cropping. Paul Mellon bought it in 1957 and donated it to the National Gallery of Art in 1995.")])
 
@@ -87,5 +87,5 @@ sp(0.4,0.45,0.25,"Cluster of tutus","The pale tutus make a bright, soft mass in 
 sp(0.58,0.8,0.12,"Behind the scenes","In the picture he turns to the world behind the scenes, with rehearsals and training instead of performance. By around 1889 he had spent about thirty years on dance subjects."),
 sp(0.05,0.3,0.07,"Figure at the left edge","A small dark-blue figure is cut off at the far left edge. It shows the cropping that Degas took from Japanese prints and from photographs."),
 sp(0.5,0.1,0.3,"Orange-brown backdrop","The top of the picture is a backdrop in orange, red and brown strokes. Its warm, rough texture is a rich contrast with the pale tutus."),
-sp(0.3,0.72,0.15,"Artificial light","Degas was interested in artificial light and the ceaseless effort of the dancers. The painting is in the Mus\u00e9e des Beaux-Arts de Lyon."),
+sp(0.3,0.72,0.15,"Artificial light","Degas was interested in artificial light and the ceaseless effort of the dancers, who rehearsed far more than they performed. The painting is in the Mus\u00e9e des Beaux-Arts de Lyon."),
 sp(0.85,0.6,0.12,"Dark shapes at the right","Dark clothing and strokes in the right of the picture overlap with the dancers. They darken the edge and push the light shapes inward.")])
