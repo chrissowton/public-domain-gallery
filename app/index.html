@@ -1653,12 +1653,12 @@ $("wEnter").onclick=()=>{$("wIntro").classList.add("gone");W3&&W3.entered()};
 
 // ---------- room layout (shared by the 3D gallery and the wall editor) ----------
 const STY={
- ng:{H:3.6,door:1.8,doorH:2.6,arch:false,floor:"boards",wall:"damask",ceil:"cove",frame:"gilt",bench:"ottoman",sofa:"sofa_02",leather:"lea21",doorcase:"wood",wash:.2,expo:.8,amb:.55,
-  variants:[{},{floor:"herring",dado:true,panel:"#3a2418",rug:true},{floor:"carpet",carpet:"#4d1f26"},{floor:"checker",wall:"fabric"}]},
- louvre:{H:4.2,door:2.4,doorH:3.2,arch:true,floor:"chevron",wall:"plaster",ceil:"vault",frame:"gilt",bench:"ottoman",sofa:"sofa_02",leather:"lea33c",columns:true,wash:.16,expo:.82,amb:.58,
-  variants:[{},{floor:"checker"},{floor:"marble"},{floor:"chevron",wall:"fabric"}]},
- frick:{H:3.4,door:1.6,doorH:2.4,arch:false,floor:"darkboards",wall:"fabric",dado:true,ceil:"flat",frame:"gilt",bench:"settee",sofa:"sofa_02",leather:"lea33b",doorcase:"wood",rug:true,wash:.24,expo:.78,amb:.62,
-  variants:[{},{floor:"carpet",carpet:"#2f3d33",rug:false,panel:"#2b372e"},{floor:"herring",wall:"paper",panel:"#5a4a38",sofa:"painted_wooden_bench"},{floor:"checker",dado:false,wall:"damask"}]},
+ ng:{H:3.6,door:1.8,doorH:2.6,arch:false,floor:"boards",wall:"paint",paint:"#7a1f2a",rope:1,ceil:"cove",frame:"gilt",bench:"ottoman",sofa:"sofa_02",leather:"lea21",doorcase:"wood",wash:.2,expo:.8,amb:.55,
+  variants:[{},{floor:"herring",dado:true,panel:"#3a2418",rug:true,paint:"#1f4635"},{floor:"carpet",carpet:"#4d1f26",paint:"#1d2d57"},{floor:"checker",paint:"#a9792a"}]},
+ louvre:{H:4.2,door:2.4,doorH:3.2,arch:true,floor:"chevron",wall:"plaster",ceil:"vault",frame:"gilt",bench:"ottoman",sofa:"sofa_02",leather:"lea33c",columns:true,rope:1,wash:.16,expo:.82,amb:.58,
+  variants:[{},{floor:"checker",wall:"paint",paint:"#2b4a43"},{floor:"marble"},{floor:"chevron",wall:"paint",paint:"#7a2a2c"}]},
+ frick:{H:3.4,door:1.6,doorH:2.4,arch:false,floor:"darkboards",wall:"paint",paint:"#1f4a3d",rope:1,dado:true,ceil:"flat",frame:"gilt",bench:"settee",sofa:"sofa_02",leather:"lea33b",doorcase:"wood",rug:true,wash:.24,expo:.78,amb:.62,
+  variants:[{},{floor:"carpet",carpet:"#2f3d33",rug:false,panel:"#2b372e",paint:"#1c2c4f"},{floor:"herring",paint:"#6e1d27",panel:"#5a4a38",sofa:"painted_wooden_bench"},{floor:"checker",dado:false,paint:"#a8782a"}]},
  modern:{H:3.6,door:2.2,doorH:2.8,arch:false,floor:"polished",wall:"white",ceil:"track",frame:"black",bench:"slab",plain:true,wash:.2,expo:.74,amb:.75,
   variants:[{},{wall:"chalk",floor:"oak"},{floor:"concrete"}]},
  industrial:{H:4.6,door:2.2,doorH:3,arch:false,floor:"concrete",wall:"brick",ceil:"beams",frame:"black",bench:"steel",plain:true,wash:.2,expo:.88,amb:.66,
@@ -1669,8 +1669,8 @@ const STY={
   variants:[{},{wall:"travertine",floor:"travertine"},{wall:"concrete",floor:"terrazzo2"}]},
  scandinavian:{H:3.4,door:2,doorH:2.5,arch:false,floor:"oak",wall:"chalk",ceil:"slats",frame:"oak",bench:"timber",sofa:"painted_wooden_sofa",plain:true,feat:"plants",wash:.18,expo:.76,amb:.82,
   variants:[{},{wall:"timber"},{wall:"white",floor:"herring"}]},
- eclectic:{H:3.5,door:2,doorH:2.6,arch:false,floor:"encaustic",wall:"paper",ceil:"pend",frame:"gilt",bench:"pouf",sofa:"painted_wooden_sofa",pillows:true,plantM:["potted_plant_02"],doorcase:"paint",rug:true,feat:"plants",wash:.24,expo:.8,amb:.66,
-  variants:[{},{floor:"terrazzo",wall:"plaster",dado:true,panel:"#2f5d62"},{floor:"carpet",carpet:"#2d4a6b",rug:false,frame:"black"},{floor:"zigzag",wall:"damask",frame:"oak"}]}
+ eclectic:{H:3.5,door:2,doorH:2.6,arch:false,floor:"encaustic",wall:"paint",paint:"#8c2d55",ceil:"pend",frame:"gilt",bench:"pouf",sofa:"painted_wooden_sofa",pillows:true,plantM:["potted_plant_02"],doorcase:"paint",rug:true,feat:"plants",wash:.24,expo:.8,amb:.66,
+  variants:[{},{floor:"terrazzo",wall:"paint",paint:"#c9962b",dado:true,panel:"#2f5d62"},{floor:"carpet",carpet:"#2d4a6b",rug:false,frame:"black",wall:"paint",paint:"#2a6b52"},{floor:"zigzag",wall:"paint",paint:"#c4533a",frame:"oak"}]}
 };
 const WLUM={white:.93,chalk:.9,whitebrick:.9,brick:.3,oldbrick:.5,concrete:.5,timber:.68,travertine:.8};
 function roomIdx(R,gal){const rs=gal.rooms||[];let i=rs.indexOf(R);if(i<0)i=rs.findIndex(x=>x&&R&&x.name===R.name&&x.items&&R.items&&x.items[0]===R.items[0]);return Math.max(0,i)}
@@ -1684,7 +1684,8 @@ const introOn=R=>R.intro!==false;
 const OW=dm=>dm.w+2*(dm.m||0)+2*dm.f,OH=dm=>dm.h+2*(dm.my!==undefined?dm.my:(dm.m||0))+2*dm.f;
 const roomColour=R=>typeof R.c==="string"?R.c:(COLORS[R.c]||COLORS[0])[1];
 // the building's style, adjusted by this room's own size and frame choices
-function roomST(R,gal){const B0=STY[gal.style]||STY.ng,V=B0.variants&&B0.variants.length?B0.variants[roomIdx(R,gal)%B0.variants.length]:null,B=Object.assign({},B0,V||{}),S=Object.assign({},B);delete S.variants;S.wl=WLUM[S.wall];
+const lumHx=hex=>{const n=parseInt(hex.slice(1),16);return(.299*(n>>16&255)+.587*(n>>8&255)+.114*(n&255))/255};
+function roomST(R,gal){const B0=STY[gal.style]||STY.ng,V=B0.variants&&B0.variants.length?B0.variants[roomIdx(R,gal)%B0.variants.length]:null,B=Object.assign({},B0,V||{}),S=Object.assign({},B);delete S.variants;S.wl=S.wall==="paint"?lumHx(S.paint):WLUM[S.wall];
  if(R.ht)S.H=Math.max(B.doorH+.9,Math.min(9,R.ht));if(R.fr&&R.fr!=="auto")S.frame=R.fr;S.mount=!!R.mt;S.even=R.lt==="even";S.WD=Math.max(B.door+1.6,Math.min(18,R.wd||WD));return S}
 function dims(r,ST){const ar=r.ar||.75;const SH=r.h||(r.sz&&r.sz[0]),SW=r.w||(r.sz&&r.sz[1]);let h=(SH&&SW)?Math.sqrt(SH*SW/ar)/100:(ar<1?1.2:1.2/ar),w=h*ar;
  const s=Math.max(1,.55/Math.max(w,h));w*=s;h*=s;const maxH=ST.dado?ST.H-1.95:ST.H-1.15;if(h>maxH){w*=maxH/h;h=maxH}if(w>6.2){h*=6.2/w;w=6.2}
@@ -1837,7 +1838,13 @@ function floorTex(kind,hex){const key="f"+kind+(hex||"");if(TX[key])return TX[ke
   else if(kind==="carpet"){g.fillStyle=hex||"#5b2326";g.fillRect(0,0,1024,1024);noise(g,1024,1024,.16,110000);for(let y=0;y<1024;y+=3){g.fillStyle=`rgba(0,0,0,${rnd(0,.05)})`;g.fillRect(0,y,1024,1)}g.strokeStyle="rgba(255,255,255,.05)";g.lineWidth=1}
   else{const dark=kind==="darkboards",pale=kind==="oak",nb=pale?5:7,pw=1024/nb;for(let i=0;i<nb;i++){let y=-rnd(0,400);while(y<1024){const len=rnd(300,700),l=dark?rnd(13,19):pale?rnd(58,68):rnd(24,33);g.fillStyle=`hsl(${dark?22:pale?34:28}, ${pale?rnd(38,50):rnd(26,38)}%, ${l}%)`;g.fillRect(i*pw,y,pw,len);for(let k=0;k<14;k++){g.strokeStyle=`rgba(0,0,0,${rnd(.04,pale?.09:.12)})`;g.lineWidth=rnd(.5,1.5);const xx=i*pw+rnd(3,pw-3);g.beginPath();g.moveTo(xx,y);g.bezierCurveTo(xx+rnd(-6,6),y+len*.3,xx+rnd(-6,6),y+len*.7,xx+rnd(-3,3),y+len);g.stroke()}g.fillStyle="rgba(10,5,0,.45)";g.fillRect(i*pw,y,pw,2);y+=len}g.fillStyle="rgba(10,5,0,.4)";g.fillRect(i*pw,0,2,1024)}noise(g,1024,1024,.05,20000)}
   const t=tex(c);return TX[key]=t}
- function wallTex(kind,col){if(kind==="oldbrick")kind="brick";if(kind==="travertine")kind="chalk";const key="w"+kind+col;if(TX[key])return TX[key];const c=cnv(512,512),g=c.getContext("2d");
+ function paintTex(col){const key="wpaint"+col;if(TX[key])return TX[key];const c=cnv(512,512),g=c.getContext("2d");g.fillStyle=col;g.fillRect(0,0,512,512);
+  // soft cloudy variation of a hand-mixed colour wash
+  for(let i=0;i<46;i++){const x=rnd(0,512),y=rnd(0,512),r=rnd(60,200),dk=Math.random()<.5,gr=g.createRadialGradient(x,y,0,x,y,r);gr.addColorStop(0,dk?`rgba(0,0,0,${rnd(.03,.09)})`:`rgba(255,255,255,${rnd(.015,.05)})`);gr.addColorStop(1,"rgba(0,0,0,0)");g.fillStyle=gr;for(const ox of [-512,0,512])for(const oy of [-512,0,512]){if(ox&&Math.abs(x+ox-256)>400)continue;g.save();g.translate(ox,oy);g.fillRect(0,0,512,512);g.restore()}}
+  // long roller and brush strokes, mostly vertical with a slight lean
+  for(let i=0;i<140;i++){const x=rnd(0,512),w=rnd(6,30),l=rnd(120,420),y=rnd(-100,512),lean=rnd(-10,10),a=rnd(.006,.018),lt=Math.random()<.5;g.fillStyle=lt?`rgba(255,255,255,${a})`:`rgba(0,0,0,${a*1.4})`;for(const ox of [0,-512,512]){g.beginPath();g.moveTo(x+ox,y);g.lineTo(x+ox+w,y);g.lineTo(x+ox+w+lean,y+l);g.lineTo(x+ox+lean,y+l);g.fill()}}
+  noise(g,512,512,.02,22000);const t=tex(c);return TX[key]=t}
+ function wallTex(kind,col){if(kind==="oldbrick")kind="brick";if(kind==="travertine")kind="chalk";if(kind==="paint")return paintTex(col);const key="w"+kind+col;if(TX[key])return TX[key];const c=cnv(512,512),g=c.getContext("2d");
   const fixed={white:"#eeece7",chalk:"#f0ebe1",brick:"#8a4a34",whitebrick:"#e9e6df",concrete:"#8e8c88",timber:"#cdb48c",travertine:"#e3d8c2"};
   g.fillStyle=fixed[kind]||col;g.fillRect(0,0,512,512);
   if(kind==="damask"){const dk=shade(col,-.09),lt=shade(col,.045);
@@ -2071,13 +2078,26 @@ function floorTex(kind,hex){const key="f"+kind+(hex||"");if(TX[key])return TX[ke
 
  let loaded=0,want=0;function prog(){loaded++;$("wProg").textContent=loaded<want?`Hanging the pictures… ${loaded} of ${want}`:`All ${want} paintings are on the walls.`}
  let roomHangNow="classic",roomK=0;
+ // ---------- plinth with urn, behind rope stanchions ----------
+ function roped(pz){const wx=WD/2,px=wx-.42,om=(c,r,m)=>{const q=std({color:c,roughness:r,metalness:m||0});q.userData.own=1;return q};
+  const st=om("#e6e0d3",.35),urn=om("#d8d0c0",.45);
+  add(new THREE.BoxGeometry(.58,.1,.58),st,px,.05,pz);add(new THREE.BoxGeometry(.46,.7,.46),st,px,.45,pz);add(new THREE.BoxGeometry(.58,.07,.58),st,px,.835,pz);
+  const pr=[[0,0],[.12,0],[.15,.04],[.11,.1],[.17,.2],[.2,.32],[.17,.44],[.1,.52],[.08,.58],[.13,.62],[.13,.65]].map(a=>new THREE.Vector2(a[0]+.001,a[1]));
+  const u=add(new THREE.LatheGeometry(pr,28),urn,px,.87,pz);u.scale.setScalar(1.05);
+  const sp=new THREE.SpotLight(0xfff1dc,1.6,0,.5,.7,0);sp.position.set(px-1.6,ST.H-.2,pz);sp.target.position.set(px,1.1,pz);scene.add(sp);scene.add(sp.target);
+  const P=[[wx-1.45,pz-.8],[wx-1.45,pz+.8],[wx-.3,pz+.8],[wx-.3,pz-.8]],rm=om("#6b1420",.85);
+  const post=(x,z)=>{add(new THREE.CylinderGeometry(.16,.18,.03,24),giltM,x,.015,z);add(new THREE.CylinderGeometry(.03,.04,.12,12),giltM,x,.09,z);add(new THREE.CylinderGeometry(.018,.022,.72,12),giltM,x,.5,z);add(new THREE.SphereGeometry(.04,14,10),giltM,x,.9,z)};
+  P.forEach(a=>post(a[0],a[1]));
+  const rope=(a,b)=>{const m=new THREE.Vector3((a[0]+b[0])/2,.74,(a[1]+b[1])/2),cv=new THREE.CatmullRomCurve3([new THREE.Vector3(a[0],.88,a[1]),new THREE.Vector3((a[0]*3+b[0])/4,.8,(a[1]*3+b[1])/4),m,new THREE.Vector3((a[0]+b[0]*3)/4,.8,(a[1]+b[1]*3)/4),new THREE.Vector3(b[0],.88,b[1])]);add(new THREE.TubeGeometry(cv,24,.016,8),rm,0,0,0)};
+  rope(P[0],P[1]);rope(P[1],P[2]);rope(P[3],P[0]);
+  OBST.push({x:wx-.9,z:pz,r:1.15})}
  // ---------- room architecture ----------
- function buildRoom(k,Rm,gal,col,lay){CURCOL=col;roomHangNow=lay.hang;roomK=k;ST=lay.ST;WD=lay.W;DOOR=ST.door;RW[k]=WD;RS[k]=ST;
+ function buildRoom(k,Rm,gal,col,lay){if(lay.ST.wall==="paint"&&lay.ST.paint)col=lay.ST.paint;CURCOL=col;roomHangNow=lay.hang;roomK=k;ST=lay.ST;WD=lay.W;DOOR=ST.door;RW[k]=WD;RS[k]=ST;
   const H=ST.H,z0=bounds[k],z1=bounds[k+1],D=z0-z1,cz=(z0+z1)/2,last=k===roomsC.length-1,first=k===0;
   const wph=({concrete:"wconcrete",plaster:"wplaster",chalk:"wchalk",brick:"wbrick",oldbrick:"woldbrick",white:"wwhite",timber:"wtimber",travertine:"wtravertine"})[ST.wall];
-  const wt=wallTex(ST.wall,col),wm=std({map:wt,roughness:ST.wall==="damask"?.78:ST.wall==="timber"?.6:.92,envMapIntensity:.55});wm.userData.own=1;
-  {const tile=wph?PHOTO[wph].tile:({damask:.7,fabric:1.2,paper:1.4,concrete:3,brick:2,oldbrick:2,whitebrick:2,timber:2,travertine:2})[ST.wall]||2;UVK=1/tile;
-  const bs=({brick:1.1,oldbrick:1.1,whitebrick:.9,concrete:.3,timber:.7,damask:.5,fabric:.6,paper:.5,plaster:.5})[ST.wall];if(bs){wm.bumpMap=wt;wm.bumpScale=bs}
+  const wt=wallTex(ST.wall,col),wm=std({map:wt,roughness:ST.wall==="paint"?.5:ST.wall==="damask"?.78:ST.wall==="timber"?.6:.92,envMapIntensity:ST.wall==="paint"?.7:.55});wm.userData.own=1;
+  {const tile=wph?PHOTO[wph].tile:({damask:.7,fabric:1.2,paper:1.4,concrete:3,brick:2,oldbrick:2,whitebrick:2,timber:2,travertine:2,paint:2.4})[ST.wall]||2;UVK=1/tile;
+  const bs=({brick:1.1,oldbrick:1.1,whitebrick:.9,concrete:.3,timber:.7,damask:.5,fabric:.6,paper:.5,plaster:.5,paint:.05})[ST.wall];if(bs){wm.bumpMap=wt;wm.bumpScale=bs}
   if(wph)usePhoto(wm,wph,col)}
   for(const s of [-1,1]){const m=shapeWall(D,H,null,wm);if(s<0){m.rotation.y=Math.PI/2;m.position.set(-WD/2-.2,0,cz)}else{m.rotation.y=-Math.PI/2;m.position.set(WD/2+.2,0,cz)}scene.add(m);walls.push(m)}
   for(const [zw,hasDoor,front] of [[z0,!first,true],[z1,!last,false]]){const m=shapeWall(WD+.4,H,hasDoor?{w:DOOR,h:ST.doorH,arch:ST.arch}:null,wm);m.position.set(0,0,front?zw-.2:zw);scene.add(m);walls.push(m);
@@ -2108,6 +2128,7 @@ function floorTex(kind,hex){const key="f"+kind+(hex||"");if(TX[key])return TX[ke
   if(ST.rug&&ST.floor!=="carpet"&&D>=8){const rm=std({map:rugTex(roomK),roughness:1});rm.userData.own=1;const rug=add(new THREE.PlaneGeometry(3.2,Math.min(5.5,D-3)),rm,0,.006,cz);rug.rotation.x=-Math.PI/2}
   if(D>=8&&!(lay.floor&&lay.floor.length)){const SF=ST.sofa&&SOFA[ST.sofa];if(SF){const l=[{m:ST.sofa,len:SF,x:0,z:cz,ry:Math.PI/2,long:1}];if(ST.pillows)l.push({m:"throw_pillows_01",len:.62,x:0,z:cz-.55,y:.42,ry:Math.PI/2,long:1});swapModels(()=>bench(cz),l)}else bench(cz)}
   if(ST.feat==="plants"&&D>=7){const pm=ST.plantM||["potted_plant_02","potted_plant_04"];const pp=[[-(WD/2-.5),z0-.55,1.3],[-(WD/2-.5),z1+.55,1.1]];pp.forEach((p,i)=>{const m=pm[i%pm.length];swapModels(()=>plant(p[0],p[1],p[2]),[{m,h:m==="potted_plant_04"?.8:1.25,x:p[0],z:p[1]}])})}
+  if(ST.rope&&D>=9)roped(k%2?z0-1.5:z1+1.5);
   if(!ST.noGrime){for(const sd of [-1,1]){const gm=new THREE.MeshBasicMaterial({map:grimeTex(),transparent:true,depthWrite:false,opacity:.5,polygonOffset:true,polygonOffsetFactor:-2,polygonOffsetUnits:-2});gm.userData.own=1;const gp=new THREE.Mesh(new THREE.PlaneGeometry(D,H),gm);gp.position.set(sd*(WD/2-.0012),H/2,cz);gp.rotation.y=-sd*Math.PI/2;gp.renderOrder=-2;scene.add(gp)}}
   if(THREE.RectAreaLightUniformsLib){const lw=ST.ceil==="vault"?2.6:ST.ceil==="cove"?WD*.55:WD*.6,ll=D*.75;const L=new THREE.RectAreaLight(ST.ceil==="track"?0xfff6ea:0xfff1dc,(({flat:3.4,pend:3.8,track:4.2,beams:4.2,coffer:4.4,slats:4.6,facet:4.4})[ST.ceil]||5)*ST.amb,lw,ll);L.position.set(0,ST.ceil==="vault"?H+WD/2-.6:H+(ST.ceil==="cove"?.85:0)-.05,cz);L.lookAt(0,0,cz);scene.add(L)}
   else{const L=new THREE.PointLight(0xfff1dc,1.2,18,2);L.position.set(0,H-.4,cz);scene.add(L)}

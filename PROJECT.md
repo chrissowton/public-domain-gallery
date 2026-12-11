@@ -95,3 +95,6 @@ Visitors can add their own pictures (Browse, "Add my painting"). They are resize
 - `app/models/*.glb`: Poly Haven CC0 models converted from .blend with Blender (bpy): decimated above 16000 triangles, textures 512px JPEG. Loaded lazily by GLTFLoader (`swapModels`); the procedural bench, plants and lamps stay as fallback and are removed once the model loads. potted_plant_01 was left out (4 MB after conversion).
 - `app/env/*.hdr`: reflection environment per style (`HDRS` map in index.html): entrance_hall for Classical, Grand, Heritage, Eclectic; art_studio for the rest. Falls back to the built-in room environment.
 - Extra textures follow the same `PHOTO` table as above. Unused so far: Plaster004, Metal034, Metal048A, Carpet012.
+
+## Painted walls and roped plinth (2026-12-11)
+Classical, Grand, Heritage and Eclectic rooms use wall kind `paint` (`paintTex`, hex in the style/variant `paint` key): deep red, green, navy, ochre, plum, teal. Satin sheen, light brush variation, no wallpaper. `roped()` builds a plinth with an urn behind four brass rope stanchions (flag `rope:1`, rooms 9 m or deeper). Gilt frames were already moulded in code.
