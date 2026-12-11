@@ -1,129 +1,714 @@
 [
 {
-"id": "Q5598238",
-"sitelinks": 11,
-"image": "Gray Tree 1911.jpg",
-"title": "Gray Tree",
-"description": "painting by Piet Mondrian",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1911",
+"id": "Q11531476",
+"sitelinks": 12,
+"image": "Hasegawa Tohaku - Pine Trees (Shōrin-zu byōbu) - left hand screen.jpg",
+"title": "Pine Trees",
+"description": "couple of folding screens by Hasegawa Tōhaku",
+"artist": "Hasegawa Tōhaku",
+"artistId": "Q719668",
+"artistBorn": "1539",
+"artistDied": "1610",
+"date": "c.1600",
 "collection": [
-"Kunstmuseum Den Haag"
+"Tokyo National Museum"
 ],
 "location": [
-"Kunstmuseum Den Haag"
+"Tokyo National Museum"
+],
+"movement": [
+"Hasegawa school"
+],
+"genre": [
+"ink wash painting",
+"byōbu-e"
+],
+"medium": [
+"wood",
+"ink",
+"paper"
+],
+"depicts": [
+"Pinus",
+"fog"
+],
+"heightCm": 156.8,
+"widthCm": 356.0,
+"enwiki": "Shōrin-zu byōbu"
+},
+{
+"id": "Q31892412",
+"sitelinks": 10,
+"image": "KORIN-Irises-L.jpg",
+"title": "Irises screen",
+"description": "pair of folding screens Ogata Kōrin",
+"artist": "Ogata Kōrin",
+"artistId": "Q952938",
+"artistBorn": "1658",
+"artistDied": "1716",
+"date": null,
+"collection": [
+"Nezu Museum"
+],
+"location": [
+"Nezu Museum"
+],
+"movement": [
+"Rimpa school"
+],
+"genre": [],
+"medium": [],
+"depicts": [
+"Iris laevigata"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": "Irises screen"
+},
+{
+"id": "Q29385121",
+"sitelinks": 7,
+"image": "Reza Abbasi - Two Lovers (1630).jpg",
+"title": "The Lovers",
+"description": "painting by Reza Abbasi, Metropolitan Museum of Art",
+"artist": "Reza Abbasi",
+"artistId": "Q380726",
+"artistBorn": "1565",
+"artistDied": "1635",
+"date": "1630",
+"collection": [
+"Metropolitan Museum of Art"
+],
+"location": [
+"Metropolitan Museum of Art"
+],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [
+"woman",
+"couple",
+"man"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": "The Lovers (Abbasi)"
+},
+{
+"id": "Q28154824",
+"sitelinks": 7,
+"image": "Ogata Kōrin - Red and White Plum Blossoms.jpg",
+"title": "Red and White Plum Blossoms",
+"description": "painting by Ogata Kōrin",
+"artist": "Ogata Kōrin",
+"artistId": "Q952938",
+"artistBorn": "1658",
+"artistDied": "1716",
+"date": "1715",
+"collection": [
+"MOA Museum of Art"
+],
+"location": [
+"MOA Museum of Art"
 ],
 "movement": [],
 "genre": [
-"landscape painting"
+"byōbu-e"
 ],
+"medium": [],
+"depicts": [
+"Prunus mume"
+],
+"heightCm": 156.0,
+"widthCm": 172.2,
+"enwiki": "Red and White Plum Blossoms"
+},
+{
+"id": "Q48389324",
+"sitelinks": 7,
+"image": "Wind God and Thunder God Screens by Ogata Korin.png",
+"title": "Wind God and Thunder God",
+"description": "painting by Ogata Kōrin",
+"artist": "Ogata Kōrin",
+"artistId": "Q952938",
+"artistBorn": "1658",
+"artistDied": "1716",
+"date": "c.1800",
+"collection": [
+"Tokyo National Museum"
+],
+"location": [
+"Tokyo National Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [
+"Fūjin",
+"Raijin"
+],
+"heightCm": 421.6,
+"widthCm": 464.8,
+"enwiki": "Wind God and Thunder God (Kōrin)"
+},
+{
+"id": "Q7487097",
+"sitelinks": 6,
+"image": "Raja Ravi Varma - Mahabharata - Shakuntala.jpg",
+"title": "Shakuntala",
+"description": "painting of Indian epic by Raja Ravi Varma",
+"artist": "Raja Ravi Varma",
+"artistId": "Q333453",
+"artistBorn": "1848",
+"artistDied": "1906",
+"date": "1898",
+"collection": [
+"Sree Chitra Art Gallery"
+],
+"location": [
+"Sree Chitra Art Gallery"
+],
+"movement": [],
+"genre": [],
 "medium": [
 "oil paint",
 "canvas"
 ],
 "depicts": [
+"Śakuntalā",
+"woman",
 "tree"
 ],
-"heightCm": 79.7,
-"widthCm": 109.1,
-"enwiki": "Gray Tree"
+"heightCm": 110.0,
+"widthCm": 181.0,
+"enwiki": "Shakuntala (Raja Ravi Varma)"
 },
 {
-"id": "Q19609193",
-"sitelinks": 11,
-"image": "Piet Mondriaan, 1930 - Mondrian Composition II in Red, Blue, and Yellow.jpg",
-"title": "Composition II in Red, Blue, and Yellow",
-"description": "painting by Piet Mondrian",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1930",
+"id": "Q29383342",
+"sitelinks": 5,
+"image": "波濤図屏風-Rough Waves MET DT1615.jpg",
+"title": "Rough Waves",
+"description": "screens highlighted in The MET collection",
+"artist": "Ogata Kōrin",
+"artistId": "Q952938",
+"artistBorn": "1658",
+"artistDied": "1716",
+"date": "c.1706",
 "collection": [
-"Kunsthaus Zürich"
+"Metropolitan Museum of Art"
 ],
 "location": [
-"Kunsthaus Zürich"
+"Metropolitan Museum of Art"
 ],
-"movement": [
-"neoplasticism",
-"De Stijl"
-],
+"movement": [],
 "genre": [
-"abstract art"
+"byōbu-e"
+],
+"medium": [
+"inkstick",
+"distemper",
+"gold leaf",
+"washi"
+],
+"depicts": [
+"wind wave"
+],
+"heightCm": 146.5,
+"widthCm": 165.4,
+"enwiki": "Rough Waves"
+},
+{
+"id": "Q107045370",
+"sitelinks": 4,
+"image": "SesshuToyo.jpg",
+"title": "Autumn and Winter Landscapes",
+"description": "national Treasure Landscape by Sesshu",
+"artist": "Sesshū Tōyō",
+"artistId": "Q48514",
+"artistBorn": "1420",
+"artistDied": "1506",
+"date": null,
+"collection": [
+"Tokyo National Museum"
+],
+"location": [
+"Tokyo National Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": "Autumn and Winter Landscapes"
+},
+{
+"id": "Q55373382",
+"sitelinks": 4,
+"image": "Raja Ravi Varma, There Comes Papa (1893).jpg",
+"title": "There Comes Papa",
+"description": "1893 painting by Raja Ravi Varma",
+"artist": "Raja Ravi Varma",
+"artistId": "Q333453",
+"artistBorn": "1848",
+"artistDied": "1906",
+"date": "1893",
+"collection": [
+"Kowdiar Palace"
+],
+"location": [
+"Kowdiar Palace"
+],
+"movement": [],
+"genre": [
+"double portrait"
 ],
 "medium": [
 "oil paint",
 "canvas"
 ],
 "depicts": [
-"square",
-"square",
-"rectangle",
-"rectangle",
-"rectangle",
-"line"
+"woman",
+"infant",
+"dog"
 ],
-"heightCm": 45.0,
-"widthCm": null,
-"enwiki": "Composition with Red, Blue and Yellow"
+"heightCm": 125.0,
+"widthCm": 81.0,
+"enwiki": "There Comes Papa"
 },
 {
-"id": "Q3793426",
-"sitelinks": 8,
-"image": "Odilon Redon - The Cyclops, c. 1914.jpg",
-"title": "The Cyclops",
-"description": "painting by Odilon Redon",
-"artist": "Odilon Redon",
-"artistId": "Q154349",
-"artistBorn": "1840",
-"artistDied": "1916",
-"date": "c.1914",
+"id": "Q5554841",
+"sitelinks": 4,
+"image": "Jeong Seon-Geumgangjeondo.jpg",
+"title": "Geumgang jeondo",
+"description": "painting by Jeong Seon",
+"artist": "Jeong Seon",
+"artistId": "Q489785",
+"artistBorn": "1676",
+"artistDied": "1759",
+"date": "1734",
 "collection": [
-"Kröller-Müller Museum"
+"Ho-Am Art Museum",
+"Leeum, Samsung Museum of Art"
 ],
 "location": [
-"Kröller-Müller Museum"
+"Ho-Am Art Museum"
 ],
-"movement": [
-"Symbolism",
-"Post-impressionism"
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [
+"Mount Kumgang"
 ],
+"heightCm": 130.7,
+"widthCm": 94.1,
+"enwiki": "Geumgang jeondo"
+},
+{
+"id": "Q15631050",
+"sitelinks": 4,
+"image": "DushanTappe.jpg",
+"title": "The Doshan Tappeh Street",
+"description": "painting by Kamal-ol-molk",
+"artist": "Kamal-ol-molk",
+"artistId": "Q1659496",
+"artistBorn": "1847",
+"artistDied": "1940",
+"date": "1885",
+"collection": [
+"Golestan Palace"
+],
+"location": [
+"Golestan Palace"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Piruzi Street"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": "The Doshan Tappeh Street"
+},
+{
+"id": "Q33104438",
+"sitelinks": 4,
+"image": "Mirror Hall.jpg",
+"title": "Mirror Hall",
+"description": "painting by Kamal-ol-Molk",
+"artist": "Kamal-ol-molk",
+"artistId": "Q1659496",
+"artistBorn": "1847",
+"artistDied": "1940",
+"date": "1896",
+"collection": [],
+"location": [
+"Golestan Palace"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Golestan Palace"
+],
+"heightCm": 91.0,
+"widthCm": 119.0,
+"enwiki": "Mirror Hall"
+},
+{
+"id": "Q7736328",
+"sitelinks": 3,
+"image": "Oyuki.jpg",
+"title": "The Ghost of Oyuki",
+"description": "painting by Maruyama Ōkyo",
+"artist": "Maruyama Ōkyo",
+"artistId": "Q405444",
+"artistBorn": "1733",
+"artistDied": "1795",
+"date": "1750",
+"collection": [],
+"location": [
+"Berkeley Art Museum and Pacific Film Archive"
+],
+"movement": [],
 "genre": [
-"mythological painting",
-"landscape painting"
+"yūrei-zu"
+],
+"medium": [],
+"depicts": [
+"yūrei"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": "The Ghost of Oyuki"
+},
+{
+"id": "Q52252533",
+"sitelinks": 3,
+"image": "Nair Lady Adorning Her Hair.jpg",
+"title": "Nair lady Adorning Her Hair",
+"description": "1873 painting by Raja Ravi Varma",
+"artist": "Raja Ravi Varma",
+"artistId": "Q333453",
+"artistBorn": "1848",
+"artistDied": "1906",
+"date": "1873",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": "Nair Lady Adorning Her Hair (Varma)"
+},
+{
+"id": "Q55373282",
+"sitelinks": 3,
+"image": "Raja Ravi Varma, Galaxy of Musicians.jpg",
+"title": "Galaxy of Musicians",
+"description": "painting by Raja Ravi Varma",
+"artist": "Raja Ravi Varma",
+"artistId": "Q333453",
+"artistBorn": "1848",
+"artistDied": "1906",
+"date": "1889",
+"collection": [
+"Jaganmohan Palace"
+],
+"location": [
+"Jaganmohan Palace"
+],
+"movement": [],
+"genre": [
+"genre art"
 ],
 "medium": [
 "oil paint",
-"cardboard"
+"canvas"
 ],
 "depicts": [
-"Polyphemus",
-"Galatea"
+"woman",
+"violin",
+"veena"
 ],
-"heightCm": 65.8,
-"widthCm": 52.7,
-"enwiki": "The Cyclops (Redon)"
+"heightCm": null,
+"widthCm": null,
+"enwiki": "Galaxy of Musicians"
 },
 {
-"id": "Q18710645",
-"sitelinks": 8,
-"image": "Mondrian, Evolution (Triptychon), 1911.jpg",
-"title": "Evolution",
-"description": "painting by Piet Mondriaan",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1911",
+"id": "Q55465440",
+"sitelinks": 3,
+"image": "Raja Ravi Varma, Reclining Woman.jpg",
+"title": "Reclining Woman",
+"description": "painting by Raja Ravi Varma",
+"artist": "Raja Ravi Varma",
+"artistId": "Q333453",
+"artistBorn": "1848",
+"artistDied": "1906",
+"date": "1902",
+"collection": [],
+"location": [
+"private collection"
+],
+"movement": [],
+"genre": [
+"genre art"
+],
+"medium": [
+"oil paint"
+],
+"depicts": [
+"woman"
+],
+"heightCm": 73.66,
+"widthCm": 104.44,
+"enwiki": "Reclining Nayar lady"
+},
+{
+"id": "Q12615728",
+"sitelinks": 3,
+"image": "Inwangjesaekdo.jpg",
+"title": "Inwang jesaekdo",
+"description": "painting by Jeong Seon",
+"artist": "Jeong Seon",
+"artistId": "Q489785",
+"artistBorn": "1676",
+"artistDied": "1759",
+"date": "1751",
 "collection": [
-"Kunstmuseum Den Haag"
+"Ho-Am Art Museum",
+"National Museum of Korea"
 ],
 "location": [
-"Kunstmuseum Den Haag"
+"Ho-Am Art Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [
+"Inwangsan",
+"cloud",
+"hanok"
+],
+"heightCm": 79.2,
+"widthCm": 138.2,
+"enwiki": "Inwang jesaekdo"
+},
+{
+"id": "Q85843025",
+"sitelinks": 2,
+"image": "Bodhidharma.and.Huike-Sesshu.Toyo.jpg",
+"title": "Huike Offering His Arm to Bodhidharma",
+"description": "painting by Sesshū Tōyō",
+"artist": "Sesshū Tōyō",
+"artistId": "Q48514",
+"artistBorn": "1420",
+"artistDied": "1506",
+"date": "1496",
+"collection": [],
+"location": [
+"Kyoto National Museum"
+],
+"movement": [],
+"genre": [
+"ink wash painting"
+],
+"medium": [
+"ink",
+"paper"
+],
+"depicts": [
+"Dazu Huike",
+"Bodhidharma",
+"zazen"
+],
+"heightCm": 199.9,
+"widthCm": 113.6,
+"enwiki": null
+},
+{
+"id": "Q55465267",
+"sitelinks": 2,
+"image": "Raja Ravi Varma, Sakunthala Pathralekhan.jpg",
+"title": "Shakuntala Patra-lekhan",
+"description": "painting by Raja Ravi Varma",
+"artist": "Raja Ravi Varma",
+"artistId": "Q333453",
+"artistBorn": "1848",
+"artistDied": "1906",
+"date": "1876",
+"collection": [],
+"location": [
+"private collection"
+],
+"movement": [],
+"genre": [
+"mythological painting"
+],
+"medium": [
+"oil paint"
+],
+"depicts": [
+"woman",
+"Abhigyanashakuntalam",
+"Śakuntalā"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": "Shakuntala Patra-lekhan"
+},
+{
+"id": "Q140456776",
+"sitelinks": 2,
+"image": "Young Woman with a Fan, Iran, Isfahan; 1590-1600.jpg",
+"title": "Young Woman with a Fan",
+"description": "painting by Reza Abbasi",
+"artist": "Reza Abbasi",
+"artistId": "Q380726",
+"artistBorn": "1565",
+"artistDied": "1635",
+"date": "1600",
+"collection": [
+"David Collection"
+],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": 15.2,
+"widthCm": 23.5,
+"enwiki": "Young Woman with a Fan"
+},
+{
+"id": "Q140467993",
+"sitelinks": 2,
+"image": "Radha in the Moonlight.jpg",
+"title": "Radha in the Moonlight",
+"description": "An 1890 painting by Raja Ravi Varma",
+"artist": "Raja Ravi Varma",
+"artistId": "Q333453",
+"artistBorn": "1848",
+"artistDied": "1906",
+"date": "1890",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": "Radha in the Moonlight"
+},
+{
+"id": "Q61091057",
+"sitelinks": 2,
+"image": "Jeong Seon-PungakNaesanChongramDo.jpg",
+"title": "Geumgang in autumn",
+"description": "18th century Korean landscape painting",
+"artist": "Jeong Seon",
+"artistId": "Q489785",
+"artistBorn": "1676",
+"artistDied": "1759",
+"date": null,
+"collection": [
+"Kansong Art Museum"
+],
+"location": [
+"Kansong Art Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": "Geumgang in autumn"
+},
+{
+"id": "Q121544312",
+"sitelinks": 2,
+"image": "A-12124 E0078531-whole.jpg",
+"title": "Morning Glories and Puppies",
+"description": null,
+"artist": "Maruyama Ōkyo",
+"artistId": "Q405444",
+"artistBorn": "1733",
+"artistDied": "1795",
+"date": "1784",
+"collection": [
+"Tokyo National Museum"
+],
+"location": [
+"Tokyo National Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"sugi",
+"Iwaenogu"
+],
+"depicts": [
+"Ipomoea nil",
+"puppy"
+],
+"heightCm": 168.0,
+"widthCm": 162.8,
+"enwiki": null
+},
+{
+"id": "Q123052842",
+"sitelinks": 2,
+"image": "Cherry trees at night by Katsushika Ōi.jpg",
+"title": "Cherry Blossoms at Night",
+"description": null,
+"artist": "Katsushika Ōi",
+"artistId": "Q11621076",
+"artistBorn": "c.1800",
+"artistDied": "c.1866",
+"date": "1831",
+"collection": [
+"Menard Art Museum"
+],
+"location": [
+"Menard Art Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [
+"Ōme Shūshiki"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q15633457",
+"sitelinks": 2,
+"image": "Zoka-ol-Molk - Kamal-ol-molk - Islamic Consultative Assembly Museum of Iran.jpg",
+"title": "The Zoka-ol-Molk I",
+"description": "painting by Kamal-ol-molk",
+"artist": "Kamal-ol-molk",
+"artistId": "Q1659496",
+"artistBorn": "1847",
+"artistDied": "1940",
+"date": "1913",
+"collection": [
+"Islamic Consultative Assembly Museum of Iran"
+],
+"location": [
+"Islamic Consultative Assembly Museum of Iran"
 ],
 "movement": [],
 "genre": [
@@ -133,3922 +718,778 @@
 "oil paint",
 "canvas"
 ],
-"depicts": [],
-"heightCm": 183.0,
-"widthCm": 87.5,
-"enwiki": "Evolution (Mondrian)"
+"depicts": [
+"Mohammad Hossein Foroughi"
+],
+"heightCm": 64.0,
+"widthCm": 53.0,
+"enwiki": "The Zoka-ol-Molk I"
 },
 {
-"id": "Q22570122",
-"sitelinks": 8,
-"image": "Paula Moderson-Becker - Selbstbildnis am 6 Hochzeitstag (1906).jpg",
-"title": "Selfportrait at 6th wedding anniversary",
-"description": "painting by Paula Modersohn-Becker",
-"artist": "Paula Modersohn-Becker",
-"artistId": "Q234370",
-"artistBorn": "1876",
-"artistDied": "1907",
-"date": "1906",
+"id": "Q140078414",
+"sitelinks": 2,
+"image": "Elephant and Whale Screens by Ito Jakuchu (Miho Museum)R.jpg",
+"title": "Elephant and Whale",
+"description": null,
+"artist": "Itō Jakuchū",
+"artistId": "Q1240575",
+"artistBorn": "1716",
+"artistDied": "1800",
+"date": "1795",
 "collection": [
-"Paula Modersohn-Becker Museum"
+"Miho Museum"
 ],
 "location": [
-"Paula Modersohn-Becker Museum"
+"Miho Museum"
 ],
 "movement": [],
 "genre": [
-"self-portrait"
+"byōbu-e",
+"ink wash painting"
 ],
 "medium": [
-"tempera",
+"washi",
+"inkstick"
+],
+"depicts": [
+"elephant",
+"whale"
+],
+"heightCm": 159.4,
+"widthCm": 354.0,
+"enwiki": null
+},
+{
+"id": "Q122766582",
+"sitelinks": 2,
+"image": "Yoshiwara Kōshisakinozu.jpg",
+"title": "Night Scene in the Yoshiwara",
+"description": null,
+"artist": "Katsushika Ōi",
+"artistId": "Q11621076",
+"artistBorn": "c.1800",
+"artistDied": "c.1866",
+"date": "c.1900",
+"collection": [
+"Ōta Memorial Museum of Art"
+],
+"location": [
+"Ōta Memorial Museum of Art"
+],
+"movement": [],
+"genre": [
+"nikuhitsu-ga",
+"ukiyo-e"
+],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q44368963",
+"sitelinks": 2,
+"image": "MET DP-12232-076.jpg",
+"title": "Hotei",
+"description": "painting",
+"artist": "Ogata Kōrin",
+"artistId": "Q952938",
+"artistBorn": "1658",
+"artistDied": "1716",
+"date": "1704",
+"collection": [
+"Metropolitan Museum of Art"
+],
+"location": [
+"Metropolitan Museum of Art"
+],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [
+"Budai"
+],
+"heightCm": 28.5,
+"widthCm": 36.8,
+"enwiki": null
+},
+{
+"id": "Q44462164",
+"sitelinks": 2,
+"image": "Flowers of Spring and Autumn.jpg",
+"title": "Flowers of Spring and Autumn",
+"description": "painting by Ogata Kōrin",
+"artist": "Ogata Kōrin",
+"artistId": "Q952938",
+"artistBorn": "1658",
+"artistDied": "1716",
+"date": "c.1750",
+"collection": [
+"Metropolitan Museum of Art"
+],
+"location": [
+"New York City"
+],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [
+"flower"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q107046817",
+"sitelinks": 1,
+"image": "Snowclad houses in the night.jpg",
+"title": "Snowclad Houses in the Night",
+"description": null,
+"artist": "Yosa Buson",
+"artistId": "Q31523",
+"artistBorn": "1716",
+"artistDied": "1784",
+"date": "c.1780",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [
+"Kyōto"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q107046887",
+"sitelinks": 1,
+"image": "Sesshu - View of Ama-no-Hashidate.jpg",
+"title": "View of Amanohashidate",
+"description": null,
+"artist": "Sesshū Tōyō",
+"artistId": "Q48514",
+"artistBorn": "1420",
+"artistDied": "1506",
+"date": "1503",
+"collection": [
+"Kyoto National Museum"
+],
+"location": [
+"Kyoto National Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [
+"Amanohashidate"
+],
+"heightCm": 90.0,
+"widthCm": 178.2,
+"enwiki": null
+},
+{
+"id": "Q20880949",
+"sitelinks": 1,
+"image": "Cranes LACMA M.2011.106a-b (1 of 20).jpg",
+"title": "Cranes",
+"description": "painting by Maruyama Ōkyo",
+"artist": "Maruyama Ōkyo",
+"artistId": "Q405444",
+"artistBorn": "1733",
+"artistDied": "1795",
+"date": null,
+"collection": [
+"Los Angeles County Museum of Art"
+],
+"location": [
+"Los Angeles County Museum of Art"
+],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q15835409",
+"sitelinks": 1,
+"image": "Mizu-nomi no Tora Zu\".png",
+"title": "Mizu-nomi no Tora Zu",
+"description": "painting by Maruyama Ōkyo (1733–1795)",
+"artist": "Maruyama Ōkyo",
+"artistId": "Q405444",
+"artistBorn": "1733",
+"artistDied": "1795",
+"date": "1782",
+"collection": [
+"Cui-daore"
+],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [
+"tiger"
+],
+"heightCm": 96.5,
+"widthCm": 141.0,
+"enwiki": null
+},
+{
+"id": "Q124393512",
+"sitelinks": 1,
+"image": "Half-clothed Tilottama flying in the sky playing with a red Wellcome V0045104.jpg",
+"title": "Tilottama",
+"description": "1896 paintings by Raja Ravi Varma",
+"artist": "Raja Ravi Varma",
+"artistId": "Q333453",
+"artistBorn": "1848",
+"artistDied": "1906",
+"date": "1896",
+"collection": [
+"Wellcome Collection"
+],
+"location": [
+"Mumbai"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"chromolithograph"
+],
+"depicts": [
+"Tilottama"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q124393623",
+"sitelinks": 1,
+"image": "A seated Indian woman plays a sitar next to a garden pond. Wellcome V0046370.jpg",
+"title": "Kadambari",
+"description": "painting by Raja Ravi Varma",
+"artist": "Raja Ravi Varma",
+"artistId": "Q333453",
+"artistBorn": "1848",
+"artistDied": "1906",
+"date": "1910",
+"collection": [
+"Wellcome Collection"
+],
+"location": [
+"Wellcome Collection"
+],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q112304102",
+"sitelinks": 1,
+"image": "Itō Jakuchū - Rooster and Hen with Hydrangeas (Colorful Realm of Living Beings).jpg",
+"title": "Rooster and Hen with Hydrangeas",
+"description": "painting by Itō Jakuchū",
+"artist": "Itō Jakuchū",
+"artistId": "Q1240575",
+"artistBorn": "1716",
+"artistDied": "1800",
+"date": "1759",
+"collection": [
+"Museum of the Imperial Collections"
+],
+"location": [
+"Museum of the Imperial Collections"
+],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": 142.9,
+"widthCm": 79.7,
+"enwiki": null
+},
+{
+"id": "Q112340275",
+"sitelinks": 1,
+"image": "Itō Jakuchū - Rooster and Sunflowers (Colorful Realm of Living Beings).jpg",
+"title": "Rooster and Sunflowers",
+"description": "painting by Itō Jakuchū",
+"artist": "Itō Jakuchū",
+"artistId": "Q1240575",
+"artistBorn": "1716",
+"artistDied": "1800",
+"date": "1759",
+"collection": [
+"Museum of the Imperial Collections"
+],
+"location": [
+"Museum of the Imperial Collections"
+],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": 142.3,
+"widthCm": 79.7,
+"enwiki": null
+},
+{
+"id": "Q112340509",
+"sitelinks": 1,
+"image": "Itō Jakuchū - White fowl and pine (Colorful Realm of Living Beings).jpg",
+"title": "White fowl and pine",
+"description": "painting by Itō Jakuchū",
+"artist": "Itō Jakuchū",
+"artistId": "Q1240575",
+"artistBorn": "1716",
+"artistDied": "1800",
+"date": "c.1800",
+"collection": [
+"Museum of the Imperial Collections"
+],
+"location": [
+"Museum of the Imperial Collections"
+],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": 142.6,
+"widthCm": 79.7,
+"enwiki": null
+},
+{
+"id": "Q112340845",
+"sitelinks": 1,
+"image": "Itō Jakuchū - Blossoming plum under the moon (Colorful Realm of Living Beings).jpg",
+"title": "Blossoming plum under the moon",
+"description": "painting by Itō Jakuchū",
+"artist": "Itō Jakuchū",
+"artistId": "Q1240575",
+"artistBorn": "1716",
+"artistDied": "1800",
+"date": "c.1800",
+"collection": [
+"Museum of the Imperial Collections"
+],
+"location": [
+"Museum of the Imperial Collections"
+],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q112420577",
+"sitelinks": 1,
+"image": "Itō Jakuchū - Birds on blossoming plum (Colorful Realm of Living Beings).jpg",
+"title": "Birds on blossoming plum",
+"description": "painting by Itō Jakuchū",
+"artist": "Itō Jakuchū",
+"artistId": "Q1240575",
+"artistBorn": "1716",
+"artistDied": "1800",
+"date": "c.1800",
+"collection": [
+"Museum of the Imperial Collections"
+],
+"location": [
+"Museum of the Imperial Collections"
+],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q112421197",
+"sitelinks": 1,
+"image": "Itō Jakuchū - Rooster and hen (Colorful Realm of Living Beings).jpg",
+"title": "Rooster and hen",
+"description": "painting by Itō Jakuchū",
+"artist": "Itō Jakuchū",
+"artistId": "Q1240575",
+"artistBorn": "1716",
+"artistDied": "1800",
+"date": "c.1800",
+"collection": [
+"Museum of the Imperial Collections"
+],
+"location": [
+"Museum of the Imperial Collections"
+],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q112421542",
+"sitelinks": 1,
+"image": "Itō Jakuchū -Rose mallows and fowl (Colorful Realm of Living Beings).jpg",
+"title": "Rose mallows and fowl",
+"description": "painting by Itō Jakuchū",
+"artist": "Itō Jakuchū",
+"artistId": "Q1240575",
+"artistBorn": "1716",
+"artistDied": "1800",
+"date": "c.1800",
+"collection": [
+"Museum of the Imperial Collections"
+],
+"location": [
+"Museum of the Imperial Collections"
+],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [
+"Hibiscus mutabilis",
+"chicken"
+],
+"heightCm": 143.4,
+"widthCm": 79.9,
+"enwiki": null
+},
+{
+"id": "Q112422022",
+"sitelinks": 1,
+"image": "Itō Jakuchū - Cockatoos in an old pine (Colorful Realm of Living Beings).jpg",
+"title": "Cockatoos in an old pine",
+"description": "painting by Itō Jakuchū",
+"artist": "Itō Jakuchū",
+"artistId": "Q1240575",
+"artistBorn": "1716",
+"artistDied": "1800",
+"date": "c.1800",
+"collection": [
+"Museum of the Imperial Collections"
+],
+"location": [
+"Museum of the Imperial Collections"
+],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": 142.6,
+"widthCm": 79.7,
+"enwiki": null
+},
+{
+"id": "Q131244692",
+"sitelinks": 1,
+"image": "'Old Pine Tree and Peacock' from the 'Colorful Realm of Living Beings' by Ito Jakuchu.jpg",
+"title": "White peacock and peonies under a pine",
+"description": "painting by Itō Jakuchū",
+"artist": "Itō Jakuchū",
+"artistId": "Q1240575",
+"artistBorn": "1716",
+"artistDied": "1800",
+"date": null,
+"collection": [
+"Museum of the Imperial Collections"
+],
+"location": [
+"Museum of the Imperial Collections"
+],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [
+"peafowl",
+"Pinus"
+],
+"heightCm": 142.9,
+"widthCm": 79.6,
+"enwiki": null
+},
+{
+"id": "Q138034582",
+"sitelinks": 1,
+"image": "Ito Fusuma-e.jpg",
+"title": "Cactus and Domestic Fowls",
+"description": "painting by Ito Jakuchu",
+"artist": "Itō Jakuchū",
+"artistId": "Q1240575",
+"artistBorn": "1716",
+"artistDied": "1800",
+"date": null,
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q107046850",
+"sitelinks": 1,
+"image": "長谷川等伯《松に秋草図》1592年頃、16世紀、桃山時代、智積院、京都.jpg",
+"title": "Pine Tree and Autumn Plants",
+"description": null,
+"artist": "Hasegawa Tōhaku",
+"artistId": "Q719668",
+"artistBorn": "1539",
+"artistDied": "1610",
+"date": null,
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q110263240",
+"sitelinks": 1,
+"image": "Hishida shunso - Cat and Plum Blossoms - Google Art Project.jpg",
+"title": "Cat and Plum Blossoms",
+"description": "painting by Hishida Shunsō",
+"artist": "Hishida Shunsō",
+"artistId": "Q2113595",
+"artistBorn": "1874",
+"artistDied": "1911",
+"date": "1906",
+"collection": [
+"Adachi Museum of Art"
+],
+"location": [
+"Adachi Museum of Art"
+],
+"movement": [],
+"genre": [
+"Nihonga"
+],
+"medium": [],
+"depicts": [
+"cat",
+"blossom"
+],
+"heightCm": 118.0,
+"widthCm": 49.8,
+"enwiki": null
+},
+{
+"id": "Q107045354",
+"sitelinks": 1,
+"image": "Okyo Pines left.jpg",
+"title": "Pine Trees in the Snow",
+"description": null,
+"artist": "Maruyama Ōkyo",
+"artistId": "Q405444",
+"artistBorn": "1733",
+"artistDied": "1795",
+"date": null,
+"collection": [
+"Mitsui Memorial Museum"
+],
+"location": [
+"Mitsui Memorial Museum"
+],
+"movement": [],
+"genre": [
+"byōbu-e"
+],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q5937103",
+"sitelinks": 1,
+"image": "Golestan palace springhouse.JPG",
+"title": "Golestan palace springhouse",
+"description": "painting by Kamal-ol-molk",
+"artist": "Kamal-ol-molk",
+"artistId": "Q1659496",
+"artistBorn": "1847",
+"artistDied": "1940",
+"date": "1889",
+"collection": [
+"Golestan Palace"
+],
+"location": [
+"Golestan Palace"
+],
+"movement": [],
+"genre": [
+"genre art"
+],
+"medium": [
+"oil paint",
 "canvas"
 ],
 "depicts": [
-"Paula Modersohn-Becker",
-"pregnant person"
+"Golestan Palace",
+"spring"
 ],
-"heightCm": 101.8,
-"widthCm": 70.2,
-"enwiki": "Self-Portrait at 6th Wedding Anniversary"
+"heightCm": 65.0,
+"widthCm": 52.5,
+"enwiki": null
 },
 {
-"id": "Q3139726",
-"sitelinks": 7,
-"image": "Maurice Denis Homage to Cezanne 1900.jpg",
-"title": "Homage to Cézanne",
-"description": "painting by Maurice Denis",
-"artist": "Maurice Denis",
-"artistId": "Q440369",
-"artistBorn": "1870",
-"artistDied": "1943",
-"date": "1900",
+"id": "Q15631045",
+"sitelinks": 1,
+"image": "Damavand village by Kamal-ol-molk.jpg",
+"title": "Damavand Village",
+"description": "painting by Kamal-ol-molk",
+"artist": "Kamal-ol-molk",
+"artistId": "Q1659496",
+"artistBorn": "1847",
+"artistDied": "1940",
+"date": "1915",
 "collection": [
-"Musée d'Orsay"
+"Library, Museum and Document Center of Iran Parliament"
 ],
 "location": [
-"Musée d'Orsay"
+"Library, Museum and Document Center of Iran Parliament"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 43.0,
+"widthCm": 58.0,
+"enwiki": null
+},
+{
+"id": "Q15631226",
+"sitelinks": 1,
+"image": "Azod al-Molk by Kamal-ol-molk.jpg",
+"title": "The Azod al-Molk",
+"description": "painting by Kamal-ol-molk",
+"artist": "Kamal-ol-molk",
+"artistId": "Q1659496",
+"artistBorn": "1847",
+"artistDied": "1940",
+"date": "c.1905",
+"collection": [
+"Library, Museum and Document Center of Iran Parliament"
+],
+"location": [
+"Library, Museum and Document Center of Iran Parliament"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Ali Reza Khan Azod al-Molk"
+],
+"heightCm": 116.0,
+"widthCm": 89.0,
+"enwiki": null
+},
+{
+"id": "Q15631273",
+"sitelinks": 1,
+"image": "Kamal-ol-molk.JPG",
+"title": "The Kamal-ol-molk (Profile portrait)",
+"description": "painting by Kamal-ol-molk",
+"artist": "Kamal-ol-molk",
+"artistId": "Q1659496",
+"artistBorn": "1847",
+"artistDied": "1940",
+"date": "1927",
+"collection": [],
+"location": [
+"Sa'dabad Palace"
 ],
 "movement": [],
 "genre": [
 "self-portrait",
-"group portrait"
+"portrait"
 ],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Still Life with Compotier",
-"Maurice Denis",
-"Odilon Redon",
-"Édouard Vuillard",
-"Ambroise Vollard",
-"Paul Sérusier",
-"Paul Ranson",
-"Ker-Xavier Roussel",
-"Pierre Bonnard",
-"man",
-"painter",
-"cat"
-],
-"heightCm": 182.0,
-"widthCm": 243.5,
-"enwiki": "Homage to Cézanne"
-},
-{
-"id": "Q19271282",
-"sitelinks": 6,
-"image": "Toorop Dame in wit.jpg",
-"title": "Lady in white",
-"description": "painting by Jan Toorop",
-"artist": "Jan Toorop",
-"artistId": "Q369416",
-"artistBorn": "1858",
-"artistDied": "1928",
-"date": "1886",
-"collection": [
-"Stedelijk Museum Amsterdam"
-],
-"location": [
-"Stedelijk Museum Amsterdam"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 100.0,
-"widthCm": 73.0,
-"enwiki": "Lady in White (Toorop)"
-},
-{
-"id": "Q18710650",
-"sitelinks": 5,
-"image": "Mondriaan Rode Molen.jpg",
-"title": "The Red Mill",
-"description": "painting by Piet Mondriaan",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1910",
-"collection": [
-"Kunstmuseum Den Haag"
-],
-"location": [
-"Kunstmuseum Den Haag"
-],
-"movement": [],
-"genre": [
-"landscape painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"windmill"
-],
-"heightCm": 150.0,
-"widthCm": 86.0,
-"enwiki": null
-},
-{
-"id": "Q19609196",
-"sitelinks": 5,
-"image": "Mondrian - Composition 10 in Black and White (1915).jpg",
-"title": "Composition 10 in Black and White",
-"description": "painting by Piet Mondrian, Kröller-Müller Museum",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1915",
-"collection": [
-"Kröller-Müller Museum"
-],
-"location": [
-"Kröller-Müller Museum"
-],
-"movement": [],
-"genre": [
-"abstract art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 85.8,
-"widthCm": 108.4,
-"enwiki": "Composition 10 in Black and White"
-},
-{
-"id": "Q60482460",
-"sitelinks": 5,
-"image": "Фешин. Обливание (1914).jpg",
-"title": "Pouring",
-"description": "painting by Nicolai Fechin",
-"artist": "Nicolai Fechin",
-"artistId": "Q12057561",
-"artistBorn": "1881",
-"artistDied": "1955",
-"date": "1914",
-"collection": [
-"Tatarstan State Museum of Fine Arts"
-],
-"location": [
-"Tatarstan State Museum of Fine Arts"
-],
-"movement": [],
-"genre": [],
 "medium": [],
-"depicts": [],
-"heightCm": 236.0,
-"widthCm": 329.0,
-"enwiki": "Pouring (Fechin)"
-},
-{
-"id": "Q24046529",
-"sitelinks": 4,
-"image": "Piet Mondriaan - De rode wolk (authentiek) - 0333219 - Kunstmuseum Den Haag.jpg",
-"title": "The red cloud",
-"description": "painting by Piet Mondriaan",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1907",
-"collection": [
-"Kunstmuseum Den Haag"
-],
-"location": [
-"Kunstmuseum Den Haag"
-],
-"movement": [],
-"genre": [
-"landscape painting"
-],
-"medium": [
-"oil paint",
-"cardboard"
-],
-"depicts": [],
-"heightCm": 64.0,
-"widthCm": 75.0,
-"enwiki": "The Red Cloud"
-},
-{
-"id": "Q3211037",
-"sitelinks": 4,
-"image": "Odilon redon birth of venus.jpg",
-"title": "The Birth of Venus",
-"description": "painting by Odilon Redon  (1912)",
-"artist": "Odilon Redon",
-"artistId": "Q154349",
-"artistBorn": "1840",
-"artistDied": "1916",
-"date": "1912",
-"collection": [
-"Museum of Modern Art"
-],
-"location": [
-"Museum of Modern Art"
-],
-"movement": [],
-"genre": [
-"nude",
-"mythological painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
 "depicts": [
-"contrapposto",
-"nudity",
-"woman",
-"Venus",
-"Aphrodite",
-"sea",
-"seashell",
-"sky",
-"shore",
-"waist-length hair",
-"red hair",
-"pubic hair removal"
+"Kamal-ol-molk"
 ],
 "heightCm": null,
 "widthCm": null,
 "enwiki": null
 },
 {
-"id": "Q18710641",
-"sitelinks": 4,
-"image": "Vuurtoren bij Westkapelle, 1908.jpg",
-"title": "Lighthouse in Westkapelle",
-"description": "painting by Piet Mondriaan (1908 - Gemeentemuseum Den Haag 0334285)",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1908",
-"collection": [
-"Kunstmuseum Den Haag"
-],
-"location": [
-"Kunstmuseum Den Haag"
-],
-"movement": [],
-"genre": [
-"landscape painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Westkapelle Hoog"
-],
-"heightCm": 71.0,
-"widthCm": 52.0,
-"enwiki": "The Lighthouse in Westkapelle"
-},
-{
-"id": "Q18710647",
-"sitelinks": 4,
-"image": "Mondriaan Molen bij zonlicht.jpg",
-"title": "Mill in Sunlight",
-"description": "painting by Piet Mondriaan",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1908",
-"collection": [
-"Kunstmuseum Den Haag"
-],
-"location": [
-"Kunstmuseum Den Haag"
-],
-"movement": [],
-"genre": [
-"landscape painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"De Winkelse Molen"
-],
-"heightCm": 114.0,
-"widthCm": 87.0,
-"enwiki": null
-},
-{
-"id": "Q18710661",
-"sitelinks": 4,
-"image": "Piet Mondriaan, 1921 - Composition en rouge, jaune, bleu et noir.jpg",
-"title": "Composition with Large Red Plane, Yellow, Black, Grey and Blue",
-"description": "painting by Piet Mondriaan",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1921",
-"collection": [
-"Kunstmuseum Den Haag"
-],
-"location": [
-"Kunstmuseum Den Haag"
-],
-"movement": [
-"De Stijl"
-],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 59.5,
-"widthCm": 59.5,
-"enwiki": "Composition with Large Red Plane, Yellow, Black, Grey and Blue"
-},
-{
-"id": "Q17493749",
-"sitelinks": 4,
-"image": "Les Muses, par Maurice Denis.jpg",
-"title": "Les Muses",
-"description": "painting by Maurice Denis",
-"artist": "Maurice Denis",
-"artistId": "Q440369",
-"artistBorn": "1870",
-"artistDied": "1943",
-"date": "1893",
-"collection": [
-"Musée d'Orsay"
-],
-"location": [
-"Musée d'Orsay"
-],
-"movement": [],
-"genre": [
-"mythological painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"broad-leaved tree",
-"book",
-"park",
-"seat",
-"landscape"
-],
-"heightCm": 171.0,
-"widthCm": 137.5,
-"enwiki": null
-},
-{
-"id": "Q25645230",
-"sitelinks": 4,
-"image": "Bearing Away the Bride.jpg",
-"title": "Bearing Away the Bride",
-"description": "painting by artist Nikolai Feshin (1908)",
-"artist": "Nicolai Fechin",
-"artistId": "Q12057561",
-"artistBorn": "1881",
-"artistDied": "1955",
-"date": "1908",
-"collection": [],
-"location": [],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 282.0,
-"widthCm": 111.0,
-"enwiki": "Bearing Away the Bride"
-},
-{
-"id": "Q60481787",
-"sitelinks": 4,
-"image": "Fechin adoratskaya.jpg",
-"title": "Portrait of Varya Adoratskaya",
-"description": "painting by Nicolai Fechin",
-"artist": "Nicolai Fechin",
-"artistId": "Q12057561",
-"artistBorn": "1881",
-"artistDied": "1955",
-"date": "1914",
-"collection": [
-"Tatarstan State Museum of Fine Arts"
-],
-"location": [
-"Tatarstan State Museum of Fine Arts"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [],
-"depicts": [],
-"heightCm": 135.0,
-"widthCm": 145.0,
-"enwiki": "Portrait of Varya Adoratskaya"
-},
-{
-"id": "Q98931996",
-"sitelinks": 4,
-"image": "Slaughterhouse - Fechin.JPG",
-"title": "The Slaughterhouse",
-"description": "painting by Nikolay Feshin",
-"artist": "Nicolai Fechin",
-"artistId": "Q12057561",
-"artistBorn": "1881",
-"artistDied": "1955",
-"date": "1910",
-"collection": [
-"Tatarstan State Museum of Fine Arts"
-],
-"location": [
-"Khazinė"
-],
-"movement": [],
-"genre": [
-"genre art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"slaughterhouse",
-"butcher",
-"bull",
-"slaughter"
-],
-"heightCm": 220.0,
-"widthCm": 289.0,
-"enwiki": "Slaughterhouse (painting)"
-},
-{
-"id": "Q2321345",
-"sitelinks": 3,
-"image": "Mondriaan Compositie XIV.jpg",
-"title": "Composition XIV",
-"description": "painting by Piet Mondrian",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1913",
-"collection": [
-"Van Abbemuseum"
-],
-"location": [
-"Van Abbemuseum"
-],
-"movement": [],
-"genre": [
-"abstract art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"abstraction"
-],
-"heightCm": 94.0,
-"widthCm": 65.0,
-"enwiki": null
-},
-{
-"id": "Q3685295",
-"sitelinks": 3,
-"image": "Composition A by Piet Mondrian Galleria Nazionale d'Arte Moderna e Contemporanea.jpg",
-"title": "Composition A: Composition with Black, Red, Gray, Yellow, and Blue",
-"description": "painting by Piet Mondrian",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1920",
-"collection": [
-"Galleria Nazionale d'Arte Moderna e Contemporanea di Roma",
-"Sidney Janis Gallery"
-],
-"location": [
-"Galleria Nazionale d'Arte Moderna e Contemporanea di Roma"
-],
-"movement": [],
-"genre": [
-"abstract art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"abstraction"
-],
-"heightCm": 91.5,
-"widthCm": 92.0,
-"enwiki": null
-},
-{
-"id": "Q18710646",
-"sitelinks": 3,
-"image": "Mondrian, Still Life with Gingerpot II.jpg",
-"title": "Still Life with Gingerpot 2",
-"description": "painting by Piet Mondriaan",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1912",
-"collection": [
-"Kunstmuseum Den Haag",
-"Solomon R. Guggenheim Museum"
-],
-"location": [
-"Solomon R. Guggenheim Museum"
-],
-"movement": [],
-"genre": [
-"still life"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 91.5,
-"widthCm": 120.0,
-"enwiki": null
-},
-{
-"id": "Q18710652",
-"sitelinks": 3,
-"image": "Devotion, by Piet Mondriaan.jpg",
-"title": "Devotion",
-"description": "painting by Piet Mondriaan",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1908",
-"collection": [
-"Kunstmuseum Den Haag",
-"Jan Esser collection"
-],
-"location": [
-"Kunstmuseum Den Haag"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"girl",
-"sitting",
-"shirt",
-"waist-length hair",
-"gaze"
-],
-"heightCm": 94.0,
-"widthCm": 61.0,
-"enwiki": "Devotion (Piet Mondrian)"
-},
-{
-"id": "Q18710664",
-"sitelinks": 3,
-"image": "Piet Mondrian - Composition with Grid ^1 - 63.16 - Museum of Fine Arts, Houston.jpg",
-"title": "Composition with Grid 1",
-"description": "painting by Piet Mondriaan",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1918",
-"collection": [
-"Museum of Fine Arts, Houston"
-],
-"location": [
-"Museum of Fine Arts, Houston"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 80.2,
-"widthCm": 49.9,
-"enwiki": "Composition with Grid No. 1"
-},
-{
-"id": "Q18710666",
-"sitelinks": 3,
-"image": "Piet Mondrian, 1909, View from the Dunes with Beach and Piers, Domburg, MoMA.jpg",
-"title": "View from the Dunes with Beach and Piers, Domburg",
-"description": "painting by Piet Mondriaan",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1909",
-"collection": [
-"Museum of Modern Art",
-"Jan Esser collection"
-],
-"location": [
-"Museum of Modern Art"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"pencil",
-"cardboard"
-],
-"depicts": [
-"Domburg"
-],
-"heightCm": 28.5,
-"widthCm": 38.5,
-"enwiki": null
-},
-{
-"id": "Q21648031",
-"sitelinks": 3,
-"image": "Zelfportret met blauw schetsboek, Léon Spilliaert, 1907, Koninklijk Museum voor Schone Kunsten Antwerpen, 2697.jpg",
-"title": "Self-portrait with a Blue Sketchbook",
-"description": "watercolor painting by Léon Spilliaert, Museum voor Schone Kunsten - KMSKA",
-"artist": "Léon Spilliaert",
-"artistId": "Q1394505",
-"artistBorn": "1881",
-"artistDied": "1946",
-"date": "1907",
-"collection": [
-"Royal Museum of Fine Arts Antwerp"
-],
-"location": [
-"Royal Museum of Fine Arts Antwerp"
-],
-"movement": [],
-"genre": [
-"self-portrait"
-],
-"medium": [
-"watercolor paint",
-"paper",
-"India ink"
-],
-"depicts": [
-"Léon Spilliaert"
-],
-"heightCm": 49.0,
-"widthCm": 36.0,
-"enwiki": "Self-Portrait with a Blue Sketchbook"
-},
-{
-"id": "Q24046475",
-"sitelinks": 2,
-"image": "Piet Mondriaan - Duinen bij Domburg (authentiek) - 0333338 - Kunstmuseum Den Haag.jpg",
-"title": "Dunes near Domburg",
-"description": "painting by Piet Mondriaan",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1910",
-"collection": [
-"Kunstmuseum Den Haag"
-],
-"location": [
-"Kunstmuseum Den Haag"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 65.5,
-"widthCm": 96.0,
-"enwiki": null
-},
-{
-"id": "Q3236211",
-"sitelinks": 2,
-"image": "Odilon Redon - Closed Eyes - Google Art Project.jpg",
-"title": "Les Yeux clos",
-"description": "painting by Odilon Redon",
-"artist": "Odilon Redon",
-"artistId": "Q154349",
-"artistBorn": "1840",
-"artistDied": "1916",
-"date": "1890",
-"collection": [
-"Musée d'Orsay"
-],
-"location": [
-"Musée d'Orsay"
-],
-"movement": [],
-"genre": [
-"portrait",
-"figure painting"
-],
-"medium": [
-"oil paint",
-"canvas",
-"cardboard"
-],
-"depicts": [
-"man"
-],
-"heightCm": 44.0,
-"widthCm": 36.0,
-"enwiki": null
-},
-{
-"id": "Q102260387",
-"sitelinks": 2,
-"image": "Piet Mondriaan - A farmhouse behind a fence - A361a (addition 2015) - Piet Mondrian, catalogue raisonné.jpg",
-"title": "A Farmhouse Behind a Fence",
-"description": "painting by Piet Mondrian",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "c.1904",
-"collection": [
-"Kunstmuseum Den Haag"
-],
-"location": [],
-"movement": [],
-"genre": [
-"landscape painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 20.5,
-"widthCm": 29.1,
-"enwiki": "A Farmhouse Behind A Fence"
-},
-{
-"id": "Q22115239",
-"sitelinks": 2,
-"image": "Composition No IV, by Piet Mondriaan.jpg",
-"title": "Composition No.IV / Composition 6",
-"description": "painting by Piet Mondrian",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1914",
-"collection": [
-"Kunstmuseum Den Haag"
-],
-"location": [
-"Kunstmuseum Den Haag"
-],
-"movement": [],
-"genre": [
-"abstract art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"abstraction"
-],
-"heightCm": 88.0,
-"widthCm": 61.0,
-"enwiki": null
-},
-{
-"id": "Q22115250",
-"sitelinks": 2,
-"image": "Compositie in kleur B - Mondriaan.jpg",
-"title": "Composition in Color B",
-"description": "painting by Piet Mondrian",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1917",
-"collection": [
-"Kröller-Müller Museum"
-],
-"location": [
-"Kröller-Müller Museum"
-],
-"movement": [],
-"genre": [
-"abstract art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"abstraction"
-],
-"heightCm": 50.5,
-"widthCm": 45.0,
-"enwiki": null
-},
-{
-"id": "Q22115296",
-"sitelinks": 2,
-"image": "Piet Mondriaan - Farm building with haystack viewed along the horizon - A159 - Piet Mondrian, catalogue raisonné.jpg",
-"title": "Farmhouse with Haystack",
-"description": "painting by Piet Mondrian",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
+"id": "Q15633390",
+"sitelinks": 1,
+"image": "Egyptian man by Kamal-ol-molk.jpg",
+"title": "The Egyptian man",
+"description": "painting by Kamal-ol-molk",
+"artist": "Kamal-ol-molk",
+"artistId": "Q1659496",
+"artistBorn": "1847",
+"artistDied": "1940",
 "date": "1898",
 "collection": [
-"Kunstmuseum Den Haag"
+"Library, Museum and Document Center of Iran Parliament"
 ],
 "location": [
-"Kunstmuseum Den Haag"
-],
-"movement": [],
-"genre": [
-"landscape painting"
-],
-"medium": [
-"oil paint",
-"paper"
-],
-"depicts": [
-"farmhouse",
-"haystack"
-],
-"heightCm": 36.5,
-"widthCm": 54.0,
-"enwiki": null
-},
-{
-"id": "Q24021121",
-"sitelinks": 2,
-"image": "Otterloo kroller muller mondrian composition couleur A.jpg",
-"title": "Composition in colour A",
-"description": "1917 painting by Piet Mondriaan",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1917",
-"collection": [
-"Kröller-Müller Museum"
-],
-"location": [
-"Kröller-Müller Museum"
-],
-"movement": [],
-"genre": [
-"abstract art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 50.3,
-"widthCm": 45.3,
-"enwiki": null
-},
-{
-"id": "Q2223877",
-"sitelinks": 2,
-"image": "Mondriaan Compositie in lijn.jpg",
-"title": "Composition in line, second state",
-"description": "painting by Piet Mondrian",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1916",
-"collection": [
-"Kröller-Müller Museum"
-],
-"location": [
-"Kröller-Müller Museum"
-],
-"movement": [],
-"genre": [
-"abstract art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 108.0,
-"widthCm": 108.0,
-"enwiki": null
-},
-{
-"id": "Q2797623",
-"sitelinks": 2,
-"image": "Mondriaan Molen aan t Gein.jpg",
-"title": "Windmill at the Gein",
-"description": "painting by Piet Mondrian",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1905",
-"collection": [
-"Frans Buffa & sons"
-],
-"location": [],
-"movement": [],
-"genre": [
-"landscape painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Broekzijder molen",
-"windmill",
-"sky",
-"cloud",
-"grass",
-"pasture",
-"wetland"
-],
-"heightCm": 34.6,
-"widthCm": 46.3,
-"enwiki": null
-},
-{
-"id": "Q7673433",
-"sitelinks": 2,
-"image": "Tableau I, by Piet Mondriaan.jpg",
-"title": "Tableau I",
-"description": "painting by Piet Mondrian, 1921, Gemeentemuseum Den Haag",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1921",
-"collection": [
-"Kunstmuseum Den Haag"
-],
-"location": [
-"Kunstmuseum Den Haag"
-],
-"movement": [],
-"genre": [
-"abstract art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 103.0,
-"widthCm": 100.0,
-"enwiki": null
-},
-{
-"id": "Q18608141",
-"sitelinks": 2,
-"image": "Oostzijdse molen aan het Gein bij maanlicht.jpg",
-"title": "Oostzijdse Mill along the River Gein by Moonlight",
-"description": "painting by Piet Mondriaan, Rijksmuseum Amsterdam",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1903",
-"collection": [
-"Rijksmuseum"
-],
-"location": [
-"Rijksmuseum"
-],
-"movement": [],
-"genre": [
-"landscape painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Oostzijdse Molen",
-"Moon",
-"sky",
-"cloud",
-"windmill",
-"moonlight",
-"tree",
-"wetland",
-"specular reflection",
-"aquatic plant",
-"pollard willow",
-"pasture"
-],
-"heightCm": 63.0,
-"widthCm": 75.4,
-"enwiki": null
-},
-{
-"id": "Q18710651",
-"sitelinks": 2,
-"image": "Piet Mondriaan - Paysage 1.jpg",
-"title": "Trees by the Gein at Moonrise",
-"description": "painting by Piet Mondriaan",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1907",
-"collection": [
-"Kunstmuseum Den Haag"
-],
-"location": [
-"Kunstmuseum Den Haag"
-],
-"movement": [],
-"genre": [
-"landscape painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"tree",
-"Moon",
-"Gein"
-],
-"heightCm": 79.0,
-"widthCm": 92.5,
-"enwiki": null
-},
-{
-"id": "Q18710673",
-"sitelinks": 2,
-"image": "Mondriaan Windmill-in-the-gein-1907.jpg",
-"title": "Windmolen at the Gein",
-"description": "painting by Piet Mondriaan",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "c.1907",
-"collection": [
-"Sidney Janis Gallery"
-],
-"location": [],
-"movement": [],
-"genre": [
-"landscape painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"windmill"
-],
-"heightCm": 99.0,
-"widthCm": 120.7,
-"enwiki": null
-},
-{
-"id": "Q18710677",
-"sitelinks": 2,
-"image": "Mondrian - Stammer Mill with Streaked Sky, 1905-1907.png",
-"title": "Stammer Mill with Streaked Sky",
-"description": "painting by Piet Mondriaan",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1906",
-"collection": [
-"The Nelson-Atkins Museum of Art"
-],
-"location": [
-"The Nelson-Atkins Museum of Art"
-],
-"movement": [],
-"genre": [
-"landscape painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"windmill"
-],
-"heightCm": 74.3,
-"widthCm": 96.5,
-"enwiki": null
-},
-{
-"id": "Q19607726",
-"sitelinks": 2,
-"image": "Mondrian, Piet - Self-portrait 1918.jpg",
-"title": "Self-portrait",
-"description": "painting by Piet Mondrian (1918), Kunstmuseum Den Haag",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1918",
-"collection": [
-"Kunstmuseum Den Haag",
-"Kunstmuseum Den Haag"
-],
-"location": [
-"Kunstmuseum Den Haag"
-],
-"movement": [],
-"genre": [
-"self-portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Piet Mondrian"
-],
-"heightCm": 88.0,
-"widthCm": 71.0,
-"enwiki": null
-},
-{
-"id": "Q19609192",
-"sitelinks": 2,
-"image": "Mondrian Rastercompositie 9.jpg",
-"title": "Rastercompositie 9: dambordcompositie heldere kleuren",
-"description": "painting by Piet Mondrian",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1919",
-"collection": [
-"Kunstmuseum Den Haag"
-],
-"location": [
-"Kunstmuseum Den Haag"
-],
-"movement": [],
-"genre": [
-"abstract art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"abstraction"
-],
-"heightCm": 86.0,
-"widthCm": 106.0,
-"enwiki": null
-},
-{
-"id": "Q19787479",
-"sitelinks": 2,
-"image": "Brabant Farmyard by Piet Mondrian.jpg",
-"title": "Brabants boerenerf",
-"description": "painting by Piet Mondrian, Allen Memorial Art Museum",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1904",
-"collection": [
-"Allen Memorial Art Museum",
-"Sidney Janis Gallery"
-],
-"location": [
-"Allen Memorial Art Museum"
+"Library, Museum and Document Center of Iran Parliament"
 ],
 "movement": [],
 "genre": [],
 "medium": [
 "oil paint",
 "canvas"
-],
-"depicts": [],
-"heightCm": 40.0,
-"widthCm": 48.2,
-"enwiki": null
-},
-{
-"id": "Q19882852",
-"sitelinks": 2,
-"image": "Mondrian, Still Life with Gingerpot I.jpg",
-"title": "Still Life with Gingerpot I",
-"description": "painting by Piet Mondrian",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1911",
-"collection": [
-"Solomon R. Guggenheim Museum",
-"Kunstmuseum Den Haag"
-],
-"location": [
-"Solomon R. Guggenheim Museum"
-],
-"movement": [],
-"genre": [
-"still life"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 65.5,
-"widthCm": 75.0,
-"enwiki": null
-},
-{
-"id": "Q20087574",
-"sitelinks": 2,
-"image": "Piet Mondriaan - Moulin 2.jpg",
-"title": "Windmill by Moonlight",
-"description": "painting by Piet Mondrian",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "c.1907",
-"collection": [
-"Kunstmuseum Den Haag"
-],
-"location": [
-"Kunstmuseum Den Haag"
-],
-"movement": [],
-"genre": [
-"landscape painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"windmill"
-],
-"heightCm": 99.5,
-"widthCm": 125.5,
-"enwiki": null
-},
-{
-"id": "Q4973215",
-"sitelinks": 2,
-"image": "Toorop-broek.jpg",
-"title": "Broek in Waterland",
-"description": "painting by Jan Toorop",
-"artist": "Jan Toorop",
-"artistId": "Q369416",
-"artistBorn": "1858",
-"artistDied": "1928",
-"date": "1889",
-"collection": [],
-"location": [],
-"movement": [],
-"genre": [
-"landscape painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Broek in Waterland"
-],
-"heightCm": 66.0,
-"widthCm": 76.0,
-"enwiki": "Broek in Waterland (painting)"
-},
-{
-"id": "Q17493115",
-"sitelinks": 2,
-"image": "Maurice denis, il paradiso, 1912, 02.JPG",
-"title": "Paradise",
-"description": "painting by Maurice Denis",
-"artist": "Maurice Denis",
-"artistId": "Q440369",
-"artistBorn": "1870",
-"artistDied": "1943",
-"date": "1912",
-"collection": [
-"Musée d'Orsay"
-],
-"location": [
-"Musée d'Orsay"
-],
-"movement": [],
-"genre": [
-"religious art"
-],
-"medium": [
-"oil paint",
-"panel"
-],
-"depicts": [
-"paradise",
-"angel",
-"garden",
-"Garden of Eden",
-"prostrate shrub",
-"flower"
-],
-"heightCm": 50.0,
-"widthCm": 75.0,
-"enwiki": null
-},
-{
-"id": "Q17494727",
-"sitelinks": 2,
-"image": "Maurice Denis (9376285403) - 'Les arbres verts' ou 'Les hêtres de Kerduel' (1893) (cropped).jpg",
-"title": "Paysage aux arbres verts",
-"description": "painting by Maurice Denis",
-"artist": "Maurice Denis",
-"artistId": "Q440369",
-"artistBorn": "1870",
-"artistDied": "1943",
-"date": "1893",
-"collection": [
-"Musée d'Orsay"
-],
-"location": [
-"Musée d'Orsay"
-],
-"movement": [],
-"genre": [
-"landscape painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"angel",
-"tree",
-"landscape",
-"Pleumeur-Bodou",
-"procession"
-],
-"heightCm": 46.3,
-"widthCm": 42.8,
-"enwiki": null
-},
-{
-"id": "Q17495219",
-"sitelinks": 2,
-"image": "115 Maurice Denis Portrait de l'artiste à l'âge de 18 ans.jpg",
-"title": "Portrait of the artist at the age of 18 years",
-"description": "painting by Maurice Denis",
-"artist": "Maurice Denis",
-"artistId": "Q440369",
-"artistBorn": "1870",
-"artistDied": "1943",
-"date": "1889",
-"collection": [
-"Musée d'Orsay"
-],
-"location": [
-"Musée départemental Maurice-Denis"
-],
-"movement": [],
-"genre": [
-"self-portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"painter",
-"paintbrush",
-"Maurice Denis"
-],
-"heightCm": 33.5,
-"widthCm": 25.0,
-"enwiki": null
-},
-{
-"id": "Q24022088",
-"sitelinks": 2,
-"image": "Redon - Pégase et l'hydre, c. 1907.jpg",
-"title": "Pegasus and the Hydra",
-"description": "painting by Odilon Redon",
-"artist": "Odilon Redon",
-"artistId": "Q154349",
-"artistBorn": "1840",
-"artistDied": "1916",
-"date": "c.1907",
-"collection": [
-"Kröller-Müller Museum"
-],
-"location": [
-"Kröller-Müller Museum"
-],
-"movement": [],
-"genre": [
-"mythological painting"
-],
-"medium": [
-"oil paint",
-"cardboard"
-],
-"depicts": [
-"Pegasus"
-],
-"heightCm": 47.0,
-"widthCm": 63.0,
-"enwiki": null
-},
-{
-"id": "Q120491846",
-"sitelinks": 2,
-"image": "Paula Modersohn-Becker 016.jpg",
-"title": "Portrait of Rainer Maria Rilke",
-"description": "painting by Paula Modersohn-Becker",
-"artist": "Paula Modersohn-Becker",
-"artistId": "Q234370",
-"artistBorn": "1876",
-"artistDied": "1907",
-"date": "1906",
-"collection": [
-"Ludwig Roselius Museum"
-],
-"location": [
-"Ludwig Roselius Museum"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [],
-"depicts": [
-"Rainer Maria Rilke"
-],
-"heightCm": 32.3,
-"widthCm": 25.4,
-"enwiki": "Portrait of Rainer Maria Rilke"
-},
-{
-"id": "Q93731220",
-"sitelinks": 2,
-"image": "Baigneuses à Port-Blanc.jpg",
-"title": "Bathers at Port-Blanc",
-"description": "painting by Maurice Denis",
-"artist": "Maurice Denis",
-"artistId": "Q440369",
-"artistBorn": "1870",
-"artistDied": "1943",
-"date": "1925",
-"collection": [
-"Pont-Aven museum"
-],
-"location": [
-"Pont-Aven museum"
-],
-"movement": [],
-"genre": [
-"genre art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Port-Blanc",
-"woman",
-"bathing"
-],
-"heightCm": 85.0,
-"widthCm": 56.0,
-"enwiki": null
-},
-{
-"id": "Q47498728",
-"sitelinks": 2,
-"image": "Léon Spilliaert - The Absinth Drinker.jpg",
-"title": "The Absinth Drinker",
-"description": "painting of Léon Spilliaert",
-"artist": "Léon Spilliaert",
-"artistId": "Q1394505",
-"artistBorn": "1881",
-"artistDied": "1946",
-"date": "1907",
-"collection": [
-"King Baudouin Foundation",
-"Heritage Fund"
-],
-"location": [
-"Museum of Fine Arts Ghent (MSK)"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"gouache paint",
-"India ink",
-"pastel",
-"paper"
-],
-"depicts": [
-"woman"
-],
-"heightCm": 105.0,
-"widthCm": 77.0,
-"enwiki": null
-},
-{
-"id": "Q24035276",
-"sitelinks": 2,
-"image": "Werefkin, Marianne von - Selfportrait I - Google Art Project.jpg",
-"title": "Selfportrait I",
-"description": "painting by Marianne von Werefkin",
-"artist": "Marianne von Werefkin",
-"artistId": "Q464016",
-"artistBorn": "1860",
-"artistDied": "1938",
-"date": "1910",
-"collection": [
-"Lenbachhaus"
-],
-"location": [
-"Lenbachhaus"
-],
-"movement": [],
-"genre": [
-"self-portrait"
-],
-"medium": [
-"tempera",
-"paper"
-],
-"depicts": [
-"Marianne von Werefkin"
-],
-"heightCm": 51.0,
-"widthCm": 34.0,
-"enwiki": null
-},
-{
-"id": "Q65233616",
-"sitelinks": 2,
-"image": "Der rote Baum, 1910.jpg",
-"title": "The red tree",
-"description": "painting by Marianne von Werefkin",
-"artist": "Marianne von Werefkin",
-"artistId": "Q464016",
-"artistBorn": "1860",
-"artistDied": "1938",
-"date": "1910",
-"collection": [
-"Fondazione Marianne Werefkin"
-],
-"location": [
-"Museo comunale d'arte moderna"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q65238680",
-"sitelinks": 2,
-"image": "Marianne von Werefkin - In die Nacht hinein (ca.1911).jpg",
-"title": "Into the Night",
-"description": "painting by Marianne von Werefkin",
-"artist": "Marianne von Werefkin",
-"artistId": "Q464016",
-"artistBorn": "1860",
-"artistDied": "1938",
-"date": "1910",
-"collection": [
-"Lenbachhaus"
-],
-"location": [
-"Lenbachhaus"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"tempera",
-"paper",
-"cardboard"
-],
-"depicts": [],
-"heightCm": 75.3,
-"widthCm": 102.3,
-"enwiki": null
-},
-{
-"id": "Q65246017",
-"sitelinks": 2,
-"image": "TragischeStimmung.jpg",
-"title": "Tragic Mood",
-"description": "painting by Marianne von Werefkin",
-"artist": "Marianne von Werefkin",
-"artistId": "Q464016",
-"artistBorn": "1860",
-"artistDied": "1938",
-"date": "1909",
-"collection": [
-"Fondazione Marianne Werefkin"
-],
-"location": [
-"Museo comunale d'arte moderna"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": 46.8,
-"widthCm": 58.2,
-"enwiki": null
-},
-{
-"id": "Q97162870",
-"sitelinks": 2,
-"image": "Marianne von Werefkin - Police Post in Wilna.jpg",
-"title": "Police station in Vilnius",
-"description": "painting by Marianne von Werefkin",
-"artist": "Marianne von Werefkin",
-"artistId": "Q464016",
-"artistBorn": "1860",
-"artistDied": "1938",
-"date": "1914",
-"collection": [
-"Fondazione Marianne Werefkin"
-],
-"location": [
-"Fondazione Marianne Werefkin"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q97362470",
-"sitelinks": 2,
-"image": "Marianne von Werefkin - The Ragpicker.jpg",
-"title": "Le Chiffonier",
-"description": "Title of a painting",
-"artist": "Marianne von Werefkin",
-"artistId": "Q464016",
-"artistBorn": "1860",
-"artistDied": "1938",
-"date": "1917",
-"collection": [],
-"location": [
-"Fondazione Marianne Werefkin"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q121272783",
-"sitelinks": 2,
-"image": "Régates à Perros-Guirec Maurice Denis PMD 988.7.1 (cropped).jpg",
-"title": "Regatta in Perros-Guirec, view of the West pier\"",
-"description": null,
-"artist": "Maurice Denis",
-"artistId": "Q440369",
-"artistBorn": "1870",
-"artistDied": "1943",
-"date": "1897",
-"collection": [
-"Musée départemental Maurice-Denis"
-],
-"location": [
-"Musée départemental Maurice-Denis"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"cardboard"
-],
-"depicts": [],
-"heightCm": 73.0,
-"widthCm": 100.0,
-"enwiki": null
-},
-{
-"id": "Q64576296",
-"sitelinks": 1,
-"image": "Piet Mondriaan - Sunflower in a vase - 1991.214 - Detroit Institute of Arts.jpg",
-"title": "Still Life with Sunflower",
-"description": "painting by Piet Mondrian",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1907",
-"collection": [
-"Detroit Institute of Arts"
-],
-"location": [
-"Detroit Institute of Arts"
-],
-"movement": [],
-"genre": [
-"still life"
-],
-"medium": [
-"oil paint",
-"cardboard"
-],
-"depicts": [
-"flower"
-],
-"heightCm": 54.0,
-"widthCm": 57.2,
-"enwiki": null
-},
-{
-"id": "Q78686758",
-"sitelinks": 1,
-"image": "Piet Mondriaan - Composition with red, blue, yellow, black and gray - B137 - Piet Mondrian, catalogue raisonné.jpg",
-"title": "Composition with Red, Blue, Yellow, Black, and Gray",
-"description": "painting by Piet Mondrian",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1922",
-"collection": [
-"Toledo Museum of Art"
-],
-"location": [
-"Toledo Museum of Art"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 41.9,
-"widthCm": 48.6,
-"enwiki": null
-},
-{
-"id": "Q102254259",
-"sitelinks": 1,
-"image": "Piet Mondriaan - Sinaasappelen (authentiek) - A97 - Piet Mondrian, catalogue raisonné.jpg",
-"title": "Oranges and decorated plate",
-"description": "painting by Piet Mondrian",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1900",
-"collection": [],
-"location": [],
-"movement": [],
-"genre": [
-"still life"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 45.0,
-"widthCm": 29.0,
-"enwiki": null
-},
-{
-"id": "Q17491567",
-"sitelinks": 1,
-"image": "Fuite en Égypte (Odilon Redon) (Musée d'Orsay)-WUS-07516 (cropped).jpg",
-"title": "Escape to Egypt",
-"description": "painting by Odilon Redon",
-"artist": "Odilon Redon",
-"artistId": "Q154349",
-"artistBorn": "1840",
-"artistDied": "1916",
-"date": null,
-"collection": [
-"Musée d'Orsay"
-],
-"location": [
-"Musée d'Orsay"
-],
-"movement": [],
-"genre": [
-"religious art"
-],
-"medium": [
-"oil paint",
-"paper"
-],
-"depicts": [
-"broad-leaved tree",
-"Flight into Egypt"
-],
-"heightCm": 45.4,
-"widthCm": 38.0,
-"enwiki": null
-},
-{
-"id": "Q24046429",
-"sitelinks": 1,
-"image": "Piet Mondriaan - Compositie met rood, blauw, zwart, geel en grijs - 0334328 - Kunstmuseum Den Haag.jpg",
-"title": "Composition with red, blue, black, yellow and grey",
-"description": "painting by Piet Mondriaan",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1921",
-"collection": [
-"Kunstmuseum Den Haag"
-],
-"location": [
-"Kunstmuseum Den Haag"
-],
-"movement": [],
-"genre": [
-"abstract art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 39.5,
-"widthCm": 35.0,
-"enwiki": null
-},
-{
-"id": "Q24046493",
-"sitelinks": 1,
-"image": "Piet Mondriaan - Composition with red, black, yellow, blue and grey - 0333163 - Kunstmuseum Den Haag.jpg",
-"title": "Composition with red, black, yellow, blue and grey",
-"description": "painting by Piet Mondriaan",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1921",
-"collection": [
-"Kunstmuseum Den Haag"
-],
-"location": [
-"Kunstmuseum Den Haag"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 80.0,
-"widthCm": 50.0,
-"enwiki": null
-},
-{
-"id": "Q24046513",
-"sitelinks": 1,
-"image": "Mondrian, Piet - House in Sunlight.jpg",
-"title": "House in sunlight",
-"description": "painting by Piet Mondriaan, Kunstmuseum Den Haag",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1909",
-"collection": [
-"Kunstmuseum Den Haag"
-],
-"location": [
-"Kunstmuseum Den Haag"
-],
-"movement": [],
-"genre": [
-"architectural painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"small house"
-],
-"heightCm": 52.5,
-"widthCm": 68.0,
-"enwiki": null
-},
-{
-"id": "Q24050848",
-"sitelinks": 1,
-"image": "Piet Mondriaan - Oostzijdse mill viewed from downstream with mill at center - 0334247 - Kunstmuseum Den Haag.jpg",
-"title": "Oostzijdse mill viewed from downstream with mill at center",
-"description": "painting by Piet Mondriaan (GM 0334247)",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1905",
-"collection": [
-"Kunstmuseum Den Haag"
-],
-"location": [
-"Kunstmuseum Den Haag"
-],
-"movement": [],
-"genre": [
-"landscape painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Oostzijdse Molen"
-],
-"heightCm": 27.5,
-"widthCm": 45.5,
-"enwiki": null
-},
-{
-"id": "Q24050853",
-"sitelinks": 1,
-"image": "Piet Mondriaan - Composition with red, yellow, black, blue, and gray - 1038646 - Kunstmuseum Den Haag.jpg",
-"title": "Composition with red, yellow, black, blue, and gray",
-"description": "painting by Piet Mondriaan",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1921",
-"collection": [
-"Kunstmuseum Den Haag"
-],
-"location": [
-"Kunstmuseum Den Haag"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 48.0,
-"widthCm": 38.0,
-"enwiki": null
-},
-{
-"id": "Q24050948",
-"sitelinks": 1,
-"image": "Piet Mondriaan - Brown and white heifer - 0334212 - Kunstmuseum Den Haag.jpg",
-"title": "Brown and white heifer",
-"description": "painting by Piet Mondriaan",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1904",
-"collection": [
-"Kunstmuseum Den Haag"
-],
-"location": [
-"Kunstmuseum Den Haag"
-],
-"movement": [],
-"genre": [
-"animal art"
-],
-"medium": [
-"oil paint",
-"paper",
-"panel"
-],
-"depicts": [],
-"heightCm": 26.5,
-"widthCm": 32.0,
-"enwiki": null
-},
-{
-"id": "Q24058797",
-"sitelinks": 1,
-"image": "Composition with blue, yellow, red, black, and gray by Piet Mondrian Stedelijk Museum Amsterdam A 1996.jpg",
-"title": "Composition with Blue, Yellow, Red, Black, and Gray",
-"description": "painting by Piet Mondriaan",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1922",
-"collection": [
-"Stedelijk Museum Amsterdam"
-],
-"location": [
-"Stedelijk Museum Amsterdam"
-],
-"movement": [],
-"genre": [
-"abstract art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 42.0,
-"widthCm": 50.0,
-"enwiki": null
-},
-{
-"id": "Q24062722",
-"sitelinks": 1,
-"image": "Landschap met wilgen aan het Gein.jpg",
-"title": "Landscape with willows on the Gein",
-"description": "painting by Piet Mondriaan",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1903",
-"collection": [
-"Centraal Museum",
-"Frans Buffa & sons"
-],
-"location": [
-"Centraal Museum"
-],
-"movement": [],
-"genre": [
-"landscape painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 40.5,
-"widthCm": 60.3,
-"enwiki": null
-},
-{
-"id": "Q42882585",
-"sitelinks": 1,
-"image": "Trees, 1912, Mondrian.jpg",
-"title": "Trees",
-"description": "painting by Piet Mondrian",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1912",
-"collection": [
-"Carnegie Museum of Art"
-],
-"location": [
-"Carnegie Museum of Art"
-],
-"movement": [],
-"genre": [
-"landscape painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 94.0,
-"widthCm": 70.8,
-"enwiki": null
-},
-{
-"id": "Q49221884",
-"sitelinks": 1,
-"image": "By the Sea, Piet Mondrian, 1909.jpg",
-"title": "By the Sea",
-"description": "painting by Piet Mondrian",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1909",
-"collection": [
-"Yale University Art Gallery"
-],
-"location": [
-"Yale University Art Gallery"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"cardboard"
-],
-"depicts": [
-"landscape",
-"sea",
-"sky",
-"horizon",
-"cloud"
-],
-"heightCm": 40.0,
-"widthCm": 45.5,
-"enwiki": "By the Sea (painting)"
-},
-{
-"id": "Q17341103",
-"sitelinks": 1,
-"image": "Ophélie, la cape bleue sur les eaux Rijksmuseum SK-A-4840.jpeg",
-"title": "Ophelia with a Blue Wimple in the Water",
-"description": "painting by Odilon Redon",
-"artist": "Odilon Redon",
-"artistId": "Q154349",
-"artistBorn": "1840",
-"artistDied": "1916",
-"date": "1900",
-"collection": [
-"Rijksmuseum"
-],
-"location": [
-"Rijksmuseum"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"paper"
 ],
 "depicts": [],
 "heightCm": 54.5,
-"widthCm": 49.5,
+"widthCm": 27.5,
 "enwiki": null
 },
 {
-"id": "Q17490837",
+"id": "Q15633522",
 "sitelinks": 1,
-"image": "Odilon Redon - Baroness Robert de Domecy - Google Art Project.jpg",
-"title": "Baronne Robert de Domecy",
-"description": "painting by Odilon Redon",
-"artist": "Odilon Redon",
-"artistId": "Q154349",
-"artistBorn": "1840",
-"artistDied": "1916",
-"date": "1900",
-"collection": [
-"Musée d'Orsay"
-],
-"location": [
-"Musée d'Orsay"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 74.5,
-"widthCm": 68.5,
-"enwiki": null
-},
-{
-"id": "Q22114591",
-"sitelinks": 1,
-"image": "Boerderij met wasgoed aan de lijn by Piet Mondriaan.jpg",
-"title": "Boerderij met wasgoed aan de lijn",
-"description": "painting by Piet Mondrian",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1894",
-"collection": [
-"Kunstmuseum Den Haag"
-],
-"location": [
-"Kunstmuseum Den Haag"
-],
-"movement": [],
-"genre": [
-"genre art"
-],
-"medium": [
-"oil paint",
-"cardboard"
-],
-"depicts": [],
-"heightCm": 31.5,
-"widthCm": 37.5,
-"enwiki": null
-},
-{
-"id": "Q22114592",
-"sitelinks": 1,
-"image": "Chrysanthemum by Piet Mondrian (Cleveland).jpg",
-"title": "Chrysanthemum",
-"description": "painting by Piet Mondrian (Dutch, 1872-1944) (1958.38)",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1906",
-"collection": [
-"Cleveland Museum of Art"
-],
-"location": [
-"Cleveland Museum of Art"
-],
-"movement": [],
-"genre": [
-"floral painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Chrysanthemum",
-"flower"
-],
-"heightCm": 41.5,
-"widthCm": 38.5,
-"enwiki": null
-},
-{
-"id": "Q22114595",
-"sitelinks": 1,
-"image": "Compositie met raster 5 - ruit, compositie met kleuren, Piet Mondriaan, 1919 01.jpg",
-"title": "Composition: Light Color Planes with Grey Lines",
-"description": "painting by Piet Mondrian",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1919",
-"collection": [
-"Kröller-Müller Museum"
-],
-"location": [
-"Kröller-Müller Museum"
-],
-"movement": [],
-"genre": [
-"abstract art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 60.0,
-"widthCm": 60.0,
-"enwiki": null
-},
-{
-"id": "Q22115191",
-"sitelinks": 1,
-"image": "Mondrian Compositie Dambord, donkere Kleuren.jpg",
-"title": "Composition Checkerboard, Dark Colors",
-"description": "painting by Piet Mondrian",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1919",
-"collection": [
-"Kunstmuseum Den Haag"
-],
-"location": [
-"Kunstmuseum Den Haag"
-],
-"movement": [],
-"genre": [
-"abstract art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"checkerboard",
-"abstraction"
-],
-"heightCm": 84.0,
-"widthCm": 102.0,
-"enwiki": null
-},
-{
-"id": "Q22115204",
-"sitelinks": 1,
-"image": "Mondrian, Compositie nr.2 met swarte lijnen.jpg",
-"title": "Composition II with Black Lines",
-"description": "painting by Piet Mondrian",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1930",
-"collection": [
-"Van Abbemuseum"
-],
-"location": [
-"Van Abbemuseum"
-],
-"movement": [],
-"genre": [
-"abstract art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 61.0,
-"widthCm": 61.0,
-"enwiki": null
-},
-{
-"id": "Q22115206",
-"sitelinks": 1,
-"image": "Mondriaan - No. 11.jpg",
-"title": "Composition No. 11",
-"description": "painting by Piet Mondrian",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1913",
-"collection": [
-"Kröller-Müller Museum"
-],
-"location": [
-"Kröller-Müller Museum"
-],
-"movement": [],
-"genre": [
-"abstract art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 88.0,
-"widthCm": 115.0,
-"enwiki": null
-},
-{
-"id": "Q22115288",
-"sitelinks": 1,
-"image": "Mondrian Light Color Planes with Grey Contours.jpg",
-"title": "Composition 7: Light Color Planes with Grey Contours",
-"description": "painting by Piet Mondrian",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1919",
-"collection": [
-"Kunstmuseum Basel"
-],
-"location": [
-"Kunstmuseum Basel"
-],
-"movement": [],
-"genre": [
-"abstract art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"abstraction"
-],
-"heightCm": 48.5,
-"widthCm": 48.5,
-"enwiki": null
-},
-{
-"id": "Q22115312",
-"sitelinks": 1,
-"image": "Mondrian Losangique met grijze lijnen.jpg",
-"title": "Composition with Gray Lines",
-"description": "painting by Piet Mondrian",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1918",
-"collection": [
-"Kunstmuseum Den Haag"
-],
-"location": [
-"Kunstmuseum Den Haag"
-],
-"movement": [],
-"genre": [
-"abstract art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 84.5,
-"widthCm": 84.5,
-"enwiki": null
-},
-{
-"id": "Q22115327",
-"sitelinks": 1,
-"image": "Mondrian Meisjesportret met bloemen.jpg",
-"title": "Portrait of a Girl with Flowers",
-"description": "painting by Piet Mondrian",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1900",
-"collection": [
-"Kunstmuseum Den Haag"
-],
-"location": [
-"Kunstmuseum Den Haag"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"canvas",
-"oil paint"
-],
-"depicts": [
-"girl",
-"flower"
-],
-"heightCm": 53.0,
-"widthCm": 44.0,
-"enwiki": null
-},
-{
-"id": "Q22115346",
-"sitelinks": 1,
-"image": "Piet Mondrian - Spring Sun (Lentezon), Castle Ruin, Brederode - 1982.24.FA - Dallas Museum of Art.jpg",
-"title": "Spring Sun (Lentezon): Castle Ruin Brederode",
-"description": "painting by Piet Mondrian",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1909",
-"collection": [
-"Dallas Museum of Art",
-"Sidney Janis Gallery"
-],
-"location": [
-"Dallas Museum of Art"
-],
-"movement": [],
-"genre": [
-"landscape painting"
-],
-"medium": [
-"oil paint",
-"masonite"
-],
-"depicts": [
-"tree",
-"ruins",
-"castle",
-"Castle Brederode"
-],
-"heightCm": 62.2,
-"widthCm": 72.3,
-"enwiki": null
-},
-{
-"id": "Q22115358",
-"sitelinks": 1,
-"image": "Mondrian Tableau III.jpg",
-"title": "Tableau III: Oval Composition",
-"description": "painting by Piet Mondrian",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1914",
-"collection": [
-"Stedelijk Museum Amsterdam"
-],
-"location": [
-"Stedelijk Museum Amsterdam"
-],
-"movement": [],
-"genre": [
-"abstract art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 140.0,
-"widthCm": 101.0,
-"enwiki": null
-},
-{
-"id": "Q22115367",
-"sitelinks": 1,
-"image": "Piet Mondrian - The Winkel Mill, Pointillist Version - 1982.25.FA - Dallas Museum of Art.jpg",
-"title": "The Winkel Mill, Pointillist Version",
-"description": "painting by Piet Mondrian",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1908",
-"collection": [
-"Dallas Museum of Art",
-"Sidney Janis Gallery"
-],
-"location": [
-"Dallas Museum of Art"
-],
-"movement": [],
-"genre": [
-"landscape painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"windmill"
-],
-"heightCm": 44.45,
-"widthCm": 34.29,
-"enwiki": null
-},
-{
-"id": "Q23939355",
-"sitelinks": 1,
-"image": "Piet Mondriaan - Tableau no. III - 1376 - The Phillips Collection.jpg",
-"title": "Composition No. III",
-"description": "painting by Piet Mondrian",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "c.1921",
-"collection": [
-"The Phillips Collection"
-],
-"location": [
-"The Phillips Collection"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 49.2,
-"widthCm": 49.2,
-"enwiki": null
-},
-{
-"id": "Q24021136",
-"sitelinks": 1,
-"image": "Compositie met rood, geel en blauw.jpg",
-"title": "Composition with red, yellow, and blue",
-"description": "painting by Piet Mondriaan",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1927",
-"collection": [
-"Kröller-Müller Museum"
-],
-"location": [
-"Kröller-Müller Museum"
-],
-"movement": [],
-"genre": [
-"abstract art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 40.0,
-"widthCm": 52.0,
-"enwiki": null
-},
-{
-"id": "Q24046237",
-"sitelinks": 1,
-"image": "Piet Mondriaan - Farm at Duivendrecht - 0334249 - Kunstmuseum Den Haag.jpg",
-"title": "Farm at Duivendrecht",
-"description": "painting by Piet Mondriaan",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "c.1905",
-"collection": [
-"Kunstmuseum Den Haag"
-],
-"location": [
-"Kunstmuseum Den Haag"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 46.0,
-"widthCm": 59.0,
-"enwiki": null
-},
-{
-"id": "Q24046285",
-"sitelinks": 1,
-"image": "Zeegezicht, Piet Mondriaan, 1909.jpg",
-"title": "Seascape",
-"description": "painting by Piet Mondriaan",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1909",
-"collection": [
-"Kunstmuseum Den Haag"
-],
-"location": [
-"Kunstmuseum Den Haag"
-],
-"movement": [],
-"genre": [
-"landscape painting"
-],
-"medium": [
-"oil paint",
-"cardboard"
-],
-"depicts": [],
-"heightCm": 34.5,
-"widthCm": 50.5,
-"enwiki": null
-},
-{
-"id": "Q24046286",
-"sitelinks": 1,
-"image": "Piet Mondriaan - Pointillist dune study, crest at right - 0334292 - Kunstmuseum Den Haag.jpg",
-"title": "Pointillist dune study, crest at right",
-"description": "painting by Piet Mondriaan",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1909",
-"collection": [
-"Kunstmuseum Den Haag"
-],
-"location": [
-"Kunstmuseum Den Haag"
-],
-"movement": [],
-"genre": [
-"landscape painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 37.5,
-"widthCm": 46.5,
-"enwiki": null
-},
-{
-"id": "Q24046288",
-"sitelinks": 1,
-"image": "Piet Mondriaan - Aäronskelken (authentiek) - 0334297 - Kunstmuseum Den Haag.jpg",
-"title": "Arum lilies",
-"description": "painting by Piet Mondriaan",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1910",
-"collection": [
-"Kunstmuseum Den Haag"
-],
-"location": [
-"Kunstmuseum Den Haag"
-],
-"movement": [],
-"genre": [
-"still life"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Arum"
-],
-"heightCm": 50.0,
-"widthCm": 33.5,
-"enwiki": null
-},
-{
-"id": "Q24046289",
-"sitelinks": 1,
-"image": "Piet Mondriaan - Zeeuws(ch)e boer (authentiek) - 0334298 - Kunstmuseum Den Haag.jpg",
-"title": "Zeeland farmer",
-"description": "painting by Piet Mondriaan",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1909",
-"collection": [
-"Kunstmuseum Den Haag",
-"Jan Esser collection"
-],
-"location": [
-"Kunstmuseum Den Haag"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 69.0,
-"widthCm": 53.0,
-"enwiki": null
-},
-{
-"id": "Q24046347",
-"sitelinks": 1,
-"image": "Duinlandschap bij Domburg, Piet Mondriaan, 1911.jpg",
-"title": "Dune landscape at Domburg",
-"description": "painting by Piet Mondriaan",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1911",
-"collection": [
-"Kunstmuseum Den Haag"
-],
-"location": [
-"Kunstmuseum Den Haag"
-],
-"movement": [],
-"genre": [
-"landscape painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"dune",
-"sea",
-"sailboat"
-],
-"heightCm": 141.0,
-"widthCm": 239.0,
-"enwiki": null
-},
-{
-"id": "Q24046374",
-"sitelinks": 1,
-"image": "Piet Mondriaan - Paysage - 0334308 - Kunstmuseum Den Haag.jpg",
-"title": "Paysage",
-"description": "painting by Piet Mondriaan",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1912",
-"collection": [
-"Kunstmuseum Den Haag"
-],
-"location": [
-"Kunstmuseum Den Haag"
-],
-"movement": [],
-"genre": [
-"landscape painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 63.0,
-"widthCm": 78.0,
-"enwiki": null
-},
-{
-"id": "Q24046402",
-"sitelinks": 1,
-"image": "Piet Mondriaan - Landscape with trees - 0334309 - Kunstmuseum Den Haag.jpg",
-"title": "Landscape with trees",
-"description": "painting by Piet Mondriaan",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1912",
-"collection": [
-"Kunstmuseum Den Haag"
-],
-"location": [
-"Kunstmuseum Den Haag"
-],
-"movement": [],
-"genre": [
-"landscape painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 120.0,
-"widthCm": 100.0,
-"enwiki": null
-},
-{
-"id": "Q24046413",
-"sitelinks": 1,
-"image": "Piet mondrian, tableau n. 4, 1913, 01.jpg",
-"title": "tableau n. 4",
-"description": "painting by Piet Mondriaan",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1913",
-"collection": [
-"Kunstmuseum Den Haag"
-],
-"location": [
-"Kunstmuseum Den Haag"
-],
-"movement": [],
-"genre": [
-"abstract art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 95.0,
-"widthCm": 80.0,
-"enwiki": null
-},
-{
-"id": "Q24046414",
-"sitelinks": 1,
-"image": "Compositie in ovaal met kleurvlakken 2, 1914.jpg",
-"title": "Composition in oval with color panes 2",
-"description": "painting by Piet Mondriaan",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1914",
-"collection": [
-"Kunstmuseum Den Haag"
-],
-"location": [
-"Kunstmuseum Den Haag"
-],
-"movement": [],
-"genre": [
-"abstract art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 113.0,
-"widthCm": 84.5,
-"enwiki": null
-},
-{
-"id": "Q24046426",
-"sitelinks": 1,
-"image": "Piet Mondriaan - Farm near Duivendrecht - 0334321 - Kunstmuseum Den Haag.jpg",
-"title": "Farm near Duivendrecht",
-"description": "painting by Piet Mondriaan (GM 0334321)",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1916",
-"collection": [
-"Kunstmuseum Den Haag"
-],
-"location": [
-"Kunstmuseum Den Haag"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 85.5,
-"widthCm": 108.5,
-"enwiki": null
-},
-{
-"id": "Q24046427",
-"sitelinks": 1,
-"image": "Piet Mondriaan - Two arum lilies - 0334322 - Kunstmuseum Den Haag.jpg",
-"title": "Two arum lilies",
-"description": "painting by Piet Mondriaan",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1918",
-"collection": [
-"Kunstmuseum Den Haag"
-],
-"location": [
-"Kunstmuseum Den Haag"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 80.0,
-"widthCm": 50.0,
-"enwiki": null
-},
-{
-"id": "Q102256298",
-"sitelinks": 1,
-"image": "Piet Mondriaan - Sailboat moored in a river - A502 (Welsh) - C10a (Joosten) - Piet Mondrian, catalogue raisonné.jpg",
-"title": "Sailboat moored in a river",
-"description": "painting by Piet Mondrian",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "c.1907",
-"collection": [],
-"location": [],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 65.5,
-"widthCm": 102.0,
-"enwiki": null
-},
-{
-"id": "Q102256642",
-"sitelinks": 1,
-"image": "MondriaanAnemonen.jpg",
-"title": "Anemones in a vase",
-"description": "painting by Piet Mondrian",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "c.1908",
-"collection": [
-"Singer Laren"
-],
-"location": [
-"Singer Laren"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 29.0,
-"widthCm": 22.0,
-"enwiki": null
-},
-{
-"id": "Q18667174",
-"sitelinks": 1,
-"image": "Piet Mondrian - Apple Tree, Pointillist Version - 1982.26.FA - Dallas Museum of Art.jpg",
-"title": "Apple Tree, Pointillist Version",
-"description": "painting by Piet Mondrian, Dallas Museum of Art",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1908",
-"collection": [
-"Dallas Museum of Art"
-],
-"location": [
-"Dallas Museum of Art"
-],
-"movement": [],
-"genre": [
-"landscape painting"
-],
-"medium": [
-"oil paint",
-"composition board"
-],
-"depicts": [
-"apple tree"
-],
-"heightCm": 56.8,
-"widthCm": 74.9,
-"enwiki": null
-},
-{
-"id": "Q18668417",
-"sitelinks": 1,
-"image": "Piet Mondrian - Windmill - 1989.142 - Dallas Museum of Art.jpg",
-"title": "Windmill",
-"description": "painting by Piet Mondrian",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1917",
-"collection": [
-"Dallas Museum of Art"
-],
-"location": [
-"Dallas Museum of Art"
-],
-"movement": [
-"Impressionism"
-],
-"genre": [
-"landscape painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"windmill",
-"Weltevreden"
-],
-"heightCm": 99.5,
-"widthCm": 94.6,
-"enwiki": null
-},
-{
-"id": "Q18674429",
-"sitelinks": 1,
-"image": "Piet Mondrian - Farm Near Duivendrecht, in the Evening - 1987.359 - Dallas Museum of Art.jpg",
-"title": "Farm Near Duivendrecht, in the Evening",
-"description": "painting by Piet Mondrian",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1916",
-"collection": [
-"Dallas Museum of Art",
-"Sidney Janis Gallery"
-],
-"location": [
-"Dallas Museum of Art"
-],
-"movement": [],
-"genre": [
-"landscape painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"twilight",
-"farmhouse",
-"tree",
-"Duivendrecht",
-"river"
-],
-"heightCm": 80.0,
-"widthCm": 106.0,
-"enwiki": null
-},
-{
-"id": "Q18710642",
-"sitelinks": 1,
-"image": "Vuurtoren bij Westkapelle, 1909-1910.jpg",
-"title": "Lighthouse in Westkapelle",
-"description": "painting by Piet Mondriaan (1909 - Gemeentemuseum Den Haag 0334300)",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1909",
-"collection": [
-"Kunstmuseum Den Haag"
-],
-"location": [
-"Kunstmuseum Den Haag"
-],
-"movement": [],
-"genre": [
-"architectural painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"lighthouse",
-"Westkapelle"
-],
-"heightCm": 45.0,
-"widthCm": 35.5,
-"enwiki": null
-},
-{
-"id": "Q18710644",
-"sitelinks": 1,
-"image": "Vuurtoren bij Westkapelle.jpg",
-"title": "Lighthouse in Westkapelle",
-"description": "painting by Piet Mondriaan (1910 - Gemeentemuseum Den Haag 0334301)",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1910",
-"collection": [
-"Kunstmuseum Den Haag"
-],
-"location": [
-"Kunstmuseum Den Haag"
-],
-"movement": [],
-"genre": [
-"landscape painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Westkapelle Hoog"
-],
-"heightCm": 135.0,
-"widthCm": 75.0,
-"enwiki": null
-},
-{
-"id": "Q18710648",
-"sitelinks": 1,
-"image": "Mondriaan Molen bij Domburg.jpg",
-"title": "Mill at Domburg",
-"description": "painting by Piet Mondriaan",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1908",
-"collection": [
-"Kunstmuseum Den Haag"
-],
-"location": [
-"Kunstmuseum Den Haag"
-],
-"movement": [],
-"genre": [
-"landscape painting"
-],
-"medium": [
-"oil paint",
-"cardboard"
-],
-"depicts": [
-"windmill"
-],
-"heightCm": 76.5,
-"widthCm": 63.5,
-"enwiki": null
-},
-{
-"id": "Q18710655",
-"sitelinks": 1,
-"image": "Piet Mondriaan - Forest.jpg",
-"title": "Woods near Oele",
-"description": "painting by Piet Mondriaan",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1908",
-"collection": [
-"Kunstmuseum Den Haag"
-],
-"location": [
-"Kunstmuseum Den Haag"
-],
-"movement": [],
-"genre": [
-"landscape painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"tree"
-],
-"heightCm": 128.0,
-"widthCm": 158.0,
-"enwiki": null
-},
-{
-"id": "Q18710658",
-"sitelinks": 1,
-"image": "Zeeuwsche kerktoren, Mondriaan, 1911.jpg",
-"title": "Zeeuwsche Church Tower",
-"description": "painting by Piet Mondriaan",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1911",
-"collection": [
-"Kunstmuseum Den Haag"
-],
-"location": [
-"Kunstmuseum Den Haag"
-],
-"movement": [],
-"genre": [
-"landscape painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"church building",
-"Kerk Domburg"
-],
-"heightCm": 114.0,
-"widthCm": 75.0,
-"enwiki": null
-},
-{
-"id": "Q18710659",
-"sitelinks": 1,
-"image": "Metamorfose, Mondriaan.jpg",
-"title": "Metamorphosis",
-"description": "painting by Piet Mondriaan",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1908",
-"collection": [
-"Kunstmuseum Den Haag"
-],
-"location": [
-"Kunstmuseum Den Haag"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 84.5,
-"widthCm": 54.0,
-"enwiki": null
-},
-{
-"id": "Q18710667",
-"sitelinks": 1,
-"image": "Mill-of-heeswijk-sun.jpg",
-"title": "Mill at Heeswijk",
-"description": "painting by Piet Mondriaan",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1904",
-"collection": [
-"Noordbrabants Museum"
-],
-"location": [
-"Noordbrabants Museum"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"windmill"
-],
-"heightCm": 36.2,
-"widthCm": 26.0,
-"enwiki": null
-},
-{
-"id": "Q18710670",
-"sitelinks": 1,
-"image": "Piet mondrian, composizione con griglia 4 (losanga), 1919.JPG",
-"title": "Composition with Grid 4 (Lozenge)",
-"description": "painting by Piet Mondriaan",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1919",
-"collection": [
-"Philadelphia Museum of Art"
-],
-"location": [
-"Philadelphia Museum of Art"
-],
-"movement": [],
-"genre": [
-"abstract art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 60.0,
-"widthCm": 60.0,
-"enwiki": null
-},
-{
-"id": "Q18710672",
-"sitelinks": 1,
-"image": "Mondrian, Composition with color planes and gray lines, 1918.jpg",
-"title": "Composition with Color Planes and Gray Lines",
-"description": "painting by Piet Mondriaan",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1916",
-"collection": [],
-"location": [],
-"movement": [],
-"genre": [
-"abstract art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"abstraction"
-],
-"heightCm": 49.0,
-"widthCm": 60.5,
-"enwiki": null
-},
-{
-"id": "Q18710675",
-"sitelinks": 1,
-"image": "Piet Mondrian - Lozenge Composition with Yellow, Black, Blue, Red, and Gray - 1957.307 - Art Institute of Chicago.jpg",
-"title": "Lozenge Composition with Yellow, Black, Blue, Red, and Gray",
-"description": "painting by Piet Mondriaan",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1921",
-"collection": [
-"Art Institute of Chicago",
-"Sidney Janis Gallery"
-],
-"location": [
-"Art Institute of Chicago"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 60.1,
-"widthCm": 60.1,
-"enwiki": null
-},
-{
-"id": "Q19607725",
-"sitelinks": 1,
-"image": "Mondrian, Piet - Self-portret c. 1900 A137.jpg",
-"title": "Self-portrait",
-"description": "painting by Piet Mondrian, Phillips Collection",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "c.1900",
-"collection": [
-"The Phillips Collection",
-"Sidney Janis Gallery"
-],
-"location": [
-"The Phillips Collection"
-],
-"movement": [],
-"genre": [
-"self-portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Piet Mondrian"
-],
-"heightCm": 50.8,
-"widthCm": 39.4,
-"enwiki": null
-},
-{
-"id": "Q19757946",
-"sitelinks": 1,
-"image": "Dune III, by Piet Mondriaan.jpg",
-"title": "Dune III",
-"description": "painting by Piet Mondrian",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1909",
-"collection": [
-"Kunstmuseum Den Haag"
-],
-"location": [
-"Kunstmuseum Den Haag"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"dune"
-],
-"heightCm": 29.5,
-"widthCm": 39.0,
-"enwiki": null
-},
-{
-"id": "Q19882854",
-"sitelinks": 1,
-"image": "Composition 8, Piet Mondrian, 1914.jpg",
-"title": "Composition 8",
-"description": "painting by Piet Mondrian",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1914",
-"collection": [
-"Solomon R. Guggenheim Museum",
-"Sidney Janis Gallery"
-],
-"location": [
-"Solomon R. Guggenheim Museum"
-],
-"movement": [],
-"genre": [
-"abstract art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"abstraction"
-],
-"heightCm": 94.4,
-"widthCm": 55.5,
-"enwiki": null
-},
-{
-"id": "Q19882855",
-"sitelinks": 1,
-"image": "Composition, Piet Mondrian, 1916.jpg",
-"title": "Composition",
-"description": "painting by Piet Mondrian (1916)",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1916",
-"collection": [
-"Solomon R. Guggenheim Museum",
-"Sidney Janis Gallery"
-],
-"location": [
-"Solomon R. Guggenheim Museum"
-],
-"movement": [],
-"genre": [
-"abstract art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"abstraction"
-],
-"heightCm": 119.0,
-"widthCm": 75.1,
-"enwiki": null
-},
-{
-"id": "Q19882859",
-"sitelinks": 1,
-"image": "Mondrian - Composition No. 1 Lozenge with Four Lines.jpg",
-"title": "Composition No. 1: Lozenge with Four Lines",
-"description": "painting by Piet Mondrian",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1930",
-"collection": [
-"Solomon R. Guggenheim Museum"
-],
-"location": [
-"Solomon R. Guggenheim Museum"
-],
-"movement": [],
-"genre": [
-"abstract art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 107.0,
-"widthCm": 107.0,
-"enwiki": null
-},
-{
-"id": "Q19883472",
-"sitelinks": 1,
-"image": "Truncated View of the Broekzijdse Molen on the Gein by Piet Mondrian.jpg",
-"title": "Truncated View of the Broekzijder Mill on the Gein Wings Facing West",
-"description": "painting by Piet Mondrian",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1902",
-"collection": [
-"Museum of Modern Art"
-],
-"location": [
-"Museum of Modern Art"
-],
-"movement": [],
-"genre": [
-"landscape painting"
-],
-"medium": [
-"oil paint",
-"canvas",
-"cardboard"
-],
-"depicts": [
-"Broekzijder molen"
-],
-"heightCm": 30.2,
-"widthCm": 38.1,
-"enwiki": null
-},
-{
-"id": "Q19883783",
-"sitelinks": 1,
-"image": "Piet Mondriaan - Compositie no.5 - 1774.1967 - Museum of Modern Art.jpg",
-"title": "Composition with Color Planes 5",
-"description": "painting by Piet Mondrian",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1917",
-"collection": [
-"Museum of Modern Art",
-"Sidney Janis Gallery"
-],
-"location": [
-"Museum of Modern Art"
-],
-"movement": [],
-"genre": [
-"abstract art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 49.0,
-"widthCm": 61.2,
-"enwiki": null
-},
-{
-"id": "Q19917693",
-"sitelinks": 1,
-"image": "Windmill with Summerhouse II, Piet Mondriaan.jpg",
-"title": "Windmill with Summerhouse II",
-"description": "painting by Piet Mondrian",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "c.1906",
-"collection": [
-"Metropolitan Museum of Art"
-],
-"location": [
-"Metropolitan Museum of Art"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"cardboard"
-],
-"depicts": [
-"house",
-"windmill"
-],
-"heightCm": 37.1,
-"widthCm": 56.5,
-"enwiki": null
-},
-{
-"id": "Q19928631",
-"sitelinks": 1,
-"image": "Composition with Color Fields by Piet Mondrian.jpg",
-"title": "Composition with colour fields",
-"description": "painting by Piet Mondriaan",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1917",
-"collection": [
-"Museum Boijmans Van Beuningen"
-],
-"location": [
-"Museum Boijmans Van Beuningen"
-],
-"movement": [],
-"genre": [
-"abstract art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"square",
-"rectangle"
-],
-"heightCm": 48.0,
-"widthCm": 60.5,
-"enwiki": null
-},
-{
-"id": "Q19973868",
-"sitelinks": 1,
-"image": "Mondriaan - grazende kalfjes.jpg",
-"title": "Grazende kalfjes",
-"description": "painting by Piet Mondrian",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
+"image": "Goldsmith from Baghdad.jpg",
+"title": "The Baqdadi goldsmith",
+"description": "painting by Kamal-ol-molk",
+"artist": "Kamal-ol-molk",
+"artistId": "Q1659496",
+"artistBorn": "1847",
+"artistDied": "1940",
 "date": "1901",
 "collection": [
-"The Mondriaan House"
+"Library, Museum and Document Center of Iran Parliament"
 ],
 "location": [
-"The Mondriaan House"
-],
-"movement": [],
-"genre": [
-"landscape painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"cow",
-"tree"
-],
-"heightCm": 50.2,
-"widthCm": 69.3,
-"enwiki": null
-},
-{
-"id": "Q19973899",
-"sitelinks": 1,
-"image": "Landscape by Night by Piet Mondrian.jpg",
-"title": "Landscape at Night",
-"description": "painting by Piet Mondrian",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1906",
-"collection": [
-"Kunstmuseum Den Haag"
-],
-"location": [
-"Kunstmuseum Den Haag"
-],
-"movement": [],
-"genre": [
-"landscape painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"tree",
-"Moon",
-"river",
-"night"
-],
-"heightCm": 71.0,
-"widthCm": 110.5,
-"enwiki": null
-},
-{
-"id": "Q20192533",
-"sitelinks": 1,
-"image": "Tableay no, iv; lozenge composition.png",
-"title": "Tableau No. IV; Lozenge Composition with Red, Gray, Blue, Yellow, and Black",
-"description": "painting by Piet Mondrian",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "c.1924",
-"collection": [
-"Sidney Janis Gallery"
-],
-"location": [],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 142.8,
-"widthCm": 142.5,
-"enwiki": null
-},
-{
-"id": "Q20267929",
-"sitelinks": 1,
-"image": "Piet Mondrian - Farm near Duivendrecht - 2001.479 - Art Institute of Chicago.jpg",
-"title": "Farm near Duivendrecht",
-"description": "painting by Piet Mondrian",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "c.1916",
-"collection": [
-"Art Institute of Chicago"
-],
-"location": [
-"Art Institute of Chicago"
+"Library, Museum and Document Center of Iran Parliament"
 ],
 "movement": [],
 "genre": [],
@@ -4057,1032 +1498,124 @@
 "canvas"
 ],
 "depicts": [
-"farm",
-"tree",
-"specular reflection"
+"goldsmith"
 ],
-"heightCm": 86.6,
-"widthCm": 108.5,
+"heightCm": 43.5,
+"widthCm": 53.5,
 "enwiki": null
 },
 {
-"id": "Q20816676",
+"id": "Q16074716",
 "sitelinks": 1,
-"image": "Mondrian - Composition with Blue, 1926.jpg",
-"title": "Composition with Blue",
-"description": "painting by Piet Mondrian",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1926",
-"collection": [
-"Philadelphia Museum of Art",
-"\"degenerate art\" collection"
-],
-"location": [
-"Philadelphia Museum of Art"
-],
-"movement": [],
-"genre": [
-"abstract art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 61.1,
-"widthCm": 61.1,
-"enwiki": null
-},
-{
-"id": "Q21618955",
-"sitelinks": 1,
-"image": "Mondrian, Piet - Dead Hare.jpg",
-"title": "Dead Hare",
-"description": "painting by Piet Mondrian, Kunstmuseum Den Haag",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1891",
-"collection": [
-"Kunstmuseum Den Haag"
-],
-"location": [
-"Kunstmuseum Den Haag"
-],
-"movement": [],
-"genre": [
-"animal art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"hare"
-],
-"heightCm": 80.0,
-"widthCm": 51.0,
-"enwiki": null
-},
-{
-"id": "Q13048273",
-"sitelinks": 1,
-"image": "Annie Hall te Lissadell, Surrey Rijksmuseum SK-C-1666.jpeg",
-"title": "Portrait of Annie Hall",
-"description": "painting by Jan Toorop, 1885",
-"artist": "Jan Toorop",
-"artistId": "Q369416",
-"artistBorn": "1858",
-"artistDied": "1928",
-"date": "1885",
-"collection": [
-"Rijksmuseum",
-"Stedelijk Museum Amsterdam"
-],
-"location": [
-"Rijksmuseum"
-],
-"movement": [
-"Amsterdam Impressionism"
-],
-"genre": [
-"portrait"
-],
-"medium": [
-"canvas",
-"oil paint"
-],
-"depicts": [
-"Annie Toorop-Hall"
-],
-"heightCm": 99.0,
-"widthCm": 73.0,
-"enwiki": null
-},
-{
-"id": "Q17347774",
-"sitelinks": 1,
-"image": "Jan Toorop - Misty Sea - SK-C-1726 - Rijksmuseum.jpg",
-"title": "Misty Sea",
-"description": "painting by Jan Toorop",
-"artist": "Jan Toorop",
-"artistId": "Q369416",
-"artistBorn": "1858",
-"artistDied": "1928",
-"date": "1899",
-"collection": [
-"Rijksmuseum"
-],
-"location": [
-"Rijksmuseum"
-],
-"movement": [
-"pointillism"
-],
-"genre": [
-"landscape painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 39.5,
-"widthCm": 43.5,
-"enwiki": null
-},
-{
-"id": "Q24046511",
-"sitelinks": 1,
-"image": "Paula Modersohn-Becker - Self-portrait with hat and veil - Google Art Project.jpg",
-"title": "Self-portrait with hat and veil",
-"description": "painting by Paula Modersohn-Becker",
-"artist": "Paula Modersohn-Becker",
-"artistId": "Q234370",
-"artistBorn": "1876",
-"artistDied": "1907",
-"date": "1906",
-"collection": [
-"Kunstmuseum Den Haag"
-],
-"location": [
-"Kunstmuseum Den Haag"
-],
-"movement": [],
-"genre": [
-"self-portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Paula Modersohn-Becker"
-],
-"heightCm": 89.6,
-"widthCm": 79.8,
-"enwiki": "Self-Portrait with Hat and Veil"
-},
-{
-"id": "Q64575784",
-"sitelinks": 1,
-"image": "Paula Modersohn-Becker - Old Peasant Woman (c1905).jpg",
-"title": "Old Peasant Woman",
-"description": "painting by Paula Modersohn-Becker at the Detroit Institute of Arts, Michigan, USA",
-"artist": "Paula Modersohn-Becker",
-"artistId": "Q234370",
-"artistBorn": "1876",
-"artistDied": "1907",
-"date": "1905",
-"collection": [
-"Hamburger Kunsthalle",
-"\"degenerate art\" collection"
-],
-"location": [
-"Hamburger Kunsthalle"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 75.6,
-"widthCm": 57.8,
-"enwiki": "Old Peasant Woman"
-},
-{
-"id": "Q116167893",
-"sitelinks": 1,
-"image": "Odilon Redon - Saint Georges et le dragon - Wallraf-Richartz.jpg",
-"title": "Battle with the dragon",
-"description": "painting by Odilon Redon",
-"artist": "Odilon Redon",
-"artistId": "Q154349",
-"artistBorn": "1840",
-"artistDied": "1916",
-"date": "1907",
-"collection": [
-"Wallraf–Richartz Museum"
-],
-"location": [
-"Wallraf–Richartz Museum"
-],
-"movement": [],
-"genre": [
-"religious art"
-],
-"medium": [
-"oil paint",
-"panel"
-],
-"depicts": [],
-"heightCm": 29.5,
-"widthCm": 27.0,
-"enwiki": null
-},
-{
-"id": "Q135409690",
-"sitelinks": 1,
-"image": "Brooklyn Museum - Jacob Wrestling with the Angel (La Lutte de Jacob avec l'Ange) - Odilon Redon.jpg",
-"title": "Jacob Wrestling with the Angel",
-"description": "painting by Odilon Redon (1840–1916)",
-"artist": "Odilon Redon",
-"artistId": "Q154349",
-"artistBorn": "1840",
-"artistDied": "1916",
-"date": "c.1907",
-"collection": [
-"Brooklyn Museum"
-],
-"location": [
-"Brooklyn Museum"
-],
-"movement": [],
-"genre": [
-"religious art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 143.5,
-"widthCm": 62.2,
-"enwiki": null
-},
-{
-"id": "Q17491206",
-"sitelinks": 1,
-"image": "75 - Musée d'Orsay - Degas et son modèle, vers 1906 - Maurice Denis - RF1992-414.jpg",
-"title": "Degas and his model",
-"description": "painting by Maurice Denis",
-"artist": "Maurice Denis",
-"artistId": "Q440369",
-"artistBorn": "1870",
-"artistDied": "1943",
-"date": "1906",
-"collection": [
-"Musée d'Orsay"
-],
-"location": [
-"Musée d'Orsay"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Edgar Degas"
-],
-"heightCm": 38.0,
-"widthCm": 46.0,
-"enwiki": null
-},
-{
-"id": "Q17492600",
-"sitelinks": 1,
-"image": "Maurice Denis -Annunciation.jpg",
-"title": "Annunciation 1912",
-"description": "painting by Maurice Denis",
-"artist": "Maurice Denis",
-"artistId": "Q440369",
-"artistBorn": "1870",
-"artistDied": "1943",
-"date": "1913",
-"collection": [
-"Musée d'Orsay",
-"MUba Eugène-Leroy"
-],
-"location": [
-"MUba Eugène-Leroy"
-],
-"movement": [],
-"genre": [
-"religious art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Annunciation",
-"lily",
-"door",
-"garden",
-"flower"
-],
-"heightCm": 98.0,
-"widthCm": 124.0,
-"enwiki": null
-},
-{
-"id": "Q17494323",
-"sitelinks": 1,
-"image": "Maurice Denis, 1889, Le Calvaire (Climbing to Calvary), oil on canvas, 41 x 32.5 cm, Musée d'Orsay.jpg",
-"title": "The Climb to Calvary",
-"description": "painting by Maurice Denis",
-"artist": "Maurice Denis",
-"artistId": "Q440369",
-"artistBorn": "1870",
-"artistDied": "1943",
-"date": "1889",
-"collection": [
-"Musée d'Orsay"
-],
-"location": [
-"Musée d'Orsay"
-],
-"movement": [],
-"genre": [
-"religious art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 41.0,
-"widthCm": 33.0,
-"enwiki": null
-},
-{
-"id": "Q17495388",
-"sitelinks": 1,
-"image": "Denis yvonne lerolle.jpg",
-"title": "Portrait of Yvonne Lerolle in three views",
-"description": "painting by Maurice Denis",
-"artist": "Maurice Denis",
-"artistId": "Q440369",
-"artistBorn": "1870",
-"artistDied": "1943",
-"date": "1897",
-"collection": [
-"Musée d'Orsay"
-],
-"location": [
-"Musée d'Orsay"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Yvonne Rouart",
-"woman"
-],
-"heightCm": 170.0,
-"widthCm": 110.0,
-"enwiki": null
-},
-{
-"id": "Q17496164",
-"sitelinks": 1,
-"image": "75 - Musée d'Orsay - Vue du Forum, 1904 - Maurice Denis -Joconde000PE018153.jpg",
-"title": "Musée d'Orsay - Vue du Forum, 1904 - Maurice Denis",
-"description": "painting by Maurice Denis",
-"artist": "Maurice Denis",
-"artistId": "Q440369",
-"artistBorn": "1870",
-"artistDied": "1943",
-"date": "1904",
-"collection": [
-"Musée d'Orsay"
-],
-"location": [
-"Musée d'Orsay"
-],
-"movement": [],
-"genre": [
-"architectural view"
-],
-"medium": [
-"oil paint",
-"panel"
-],
-"depicts": [
-"column",
-"woman",
-"Rome",
-"ruins",
-"temple",
-"city"
-],
-"heightCm": 46.5,
-"widthCm": 71.0,
-"enwiki": null
-},
-{
-"id": "Q17583670",
-"sitelinks": 1,
-"image": "Augustins - Nativité - Maurice Denis 68 15 1.jpg",
-"title": "Nativity",
-"description": "painting by Maurice Denis",
-"artist": "Maurice Denis",
-"artistId": "Q440369",
-"artistBorn": "1870",
-"artistDied": "1943",
-"date": "1894",
-"collection": [
-"Musée des Augustins"
-],
-"location": [
-"Musée des Augustins"
-],
-"movement": [
-"Les Nabis"
-],
-"genre": [
-"religious art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Christ Child",
-"Mary",
-"sheep",
-"donkey",
-"ox",
-"Saint Joseph",
-"night",
-"star",
-"mare",
-"foal",
-"wheel",
-"lantern"
-],
-"heightCm": 89.0,
-"widthCm": 95.0,
-"enwiki": null
-},
-{
-"id": "Q140391849",
-"sitelinks": 1,
-"image": "Fatalisme, januari 1893 - Jan Toorop - Krijt, potlood en verf op papier - Kroller-Muller - KM 123.620.jpg",
-"title": "Fatalism",
-"description": "artwork by Jan Toorop",
-"artist": "Jan Toorop",
-"artistId": "Q369416",
-"artistBorn": "1858",
-"artistDied": "1928",
-"date": "1893",
-"collection": [
-"Kröller-Müller Museum"
-],
-"location": [
-"Kröller-Müller Museum"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"chalk stick",
-"pencil",
-"paint",
-"paper"
-],
-"depicts": [],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q17495553",
-"sitelinks": 1,
-"image": "Redon, Saint Sébastien.jpg",
-"title": "Saint Sebastian",
-"description": "painting by Odilon Redon (ca. 1900)",
-"artist": "Odilon Redon",
-"artistId": "Q154349",
-"artistBorn": "1840",
-"artistDied": "1916",
-"date": "c.1900",
-"collection": [
-"Musée d'Orsay",
-"Strasbourg Museum of Modern and Contemporary Art"
-],
-"location": [
-"Strasbourg Museum of Modern and Contemporary Art"
-],
-"movement": [],
-"genre": [
-"religious art"
-],
-"medium": [
-"oil paint",
-"panel"
-],
-"depicts": [
-"tree",
-"arrow",
-"flower",
-"death"
-],
-"heightCm": 29.0,
-"widthCm": 17.3,
-"enwiki": null
-},
-{
-"id": "Q17496116",
-"sitelinks": 1,
-"image": "Odilon Redon - La prière, visage, fleurs 02.jpg",
-"title": "The Prayer",
-"description": "painting by Odilon Redon",
-"artist": "Odilon Redon",
-"artistId": "Q154349",
-"artistBorn": "1840",
-"artistDied": "1916",
-"date": "1893",
-"collection": [
-"Musée d'Orsay",
-"Musée des Beaux-Arts de Bordeaux"
-],
-"location": [
-"Musée des Beaux-Arts de Bordeaux"
-],
-"movement": [],
-"genre": [
-"figure painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 32.5,
-"widthCm": 24.0,
-"enwiki": null
-},
-{
-"id": "Q18001840",
-"sitelinks": 1,
-"image": "Pandora by Odilon Redon.JPG",
-"title": "Pandora",
-"description": "painting by Odilon Redon (NGA)",
-"artist": "Odilon Redon",
-"artistId": "Q154349",
-"artistBorn": "1840",
-"artistDied": "1916",
-"date": "1912",
-"collection": [],
-"location": [],
-"movement": [
-"Symbolism"
-],
-"genre": [
-"mythological painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Pandora",
-"woman",
-"standing",
-"blond hair",
-"headband",
-"dress",
-"drapery",
-"Pandora's box",
-"rural area",
-"flower",
-"mountain",
-"sky"
-],
-"heightCm": 143.5,
-"widthCm": 62.9,
-"enwiki": null
-},
-{
-"id": "Q18822484",
-"sitelinks": 1,
-"image": "Redon winged-man.jpg",
-"title": "The Winged Man",
-"description": "painting by Odilon Redon",
-"artist": "Odilon Redon",
-"artistId": "Q154349",
-"artistBorn": "1840",
-"artistDied": "1916",
-"date": "1890",
-"collection": [
-"Musée des Beaux-Arts de Bordeaux"
-],
-"location": [
-"Musée des Beaux-Arts de Bordeaux"
-],
-"movement": [],
-"genre": [
-"nude",
-"portrait"
-],
-"medium": [
-"oil paint",
-"cardboard"
-],
-"depicts": [
-"wing",
-"sky",
-"cloud",
-"nudity",
-"man",
-"angel"
-],
-"heightCm": 24.0,
-"widthCm": 33.5,
-"enwiki": null
-},
-{
-"id": "Q19838015",
-"sitelinks": 1,
-"image": "De rode boom by Odilon Redon (Van Gogh Museum).jpg",
-"title": "The Red Tree",
-"description": "painting by Odilon Redon, 1905",
-"artist": "Odilon Redon",
-"artistId": "Q154349",
-"artistBorn": "1840",
-"artistDied": "1916",
-"date": "1905",
-"collection": [
-"Van Gogh Museum"
-],
-"location": [
-"Van Gogh Museum"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q19838016",
-"sitelinks": 1,
-"image": "De Boeddha - Odilon Redon (Van Gogh Museum).jpg",
-"title": "The Buddha",
-"description": "painting by Odilon Redon, 1904",
-"artist": "Odilon Redon",
-"artistId": "Q154349",
-"artistBorn": "1840",
-"artistDied": "1916",
-"date": "1904",
-"collection": [
-"Van Gogh Museum"
-],
-"location": [
-"Van Gogh Museum"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q19838027",
-"sitelinks": 1,
-"image": "Gesloten ogen - Odlion Redon (Van Gogh Museum.)jpg.jpg",
-"title": "Closed Eyes",
-"description": "painting by Odilon Redon (1899)",
-"artist": "Odilon Redon",
-"artistId": "Q154349",
-"artistBorn": "1840",
-"artistDied": "1916",
-"date": "1889",
-"collection": [
-"Van Gogh Museum"
-],
-"location": [
-"Van Gogh Museum"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q19883485",
-"sitelinks": 1,
-"image": "WLA moma Odilon Redon Apparition c 1905 4.jpg",
-"title": "Apparition",
-"description": "painting by Odilon Redon (1905)",
-"artist": "Odilon Redon",
-"artistId": "Q154349",
-"artistBorn": "1840",
-"artistDied": "1916",
-"date": "1905",
-"collection": [
-"Museum of Modern Art"
-],
-"location": [
-"Museum of Modern Art"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q19883571",
-"sitelinks": 1,
-"image": "Odilon Redon - Butterflies - Google Art Project.jpg",
-"title": "Butterflies",
-"description": "painting by Odilon Redon",
-"artist": "Odilon Redon",
-"artistId": "Q154349",
-"artistBorn": "1840",
-"artistDied": "1916",
-"date": "c.1910",
-"collection": [
-"Museum of Modern Art"
-],
-"location": [
-"Museum of Modern Art"
-],
-"movement": [],
-"genre": [
-"animal art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"butterfly"
-],
-"heightCm": 73.9,
-"widthCm": 54.9,
-"enwiki": null
-},
-{
-"id": "Q19883634",
-"sitelinks": 1,
-"image": "Redon, Apollo-s-chariot-1912.jpg",
-"title": "Chariot of Apollo",
-"description": "painting by Odilon Redon (1912)",
-"artist": "Odilon Redon",
-"artistId": "Q154349",
-"artistBorn": "1840",
-"artistDied": "1916",
-"date": "1912",
-"collection": [
-"Museum of Modern Art"
-],
-"location": [
-"Museum of Modern Art"
-],
-"movement": [],
-"genre": [
-"mythological painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"butterfly"
-],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q19912418",
-"sitelinks": 1,
-"image": "Pandora, 1914 - Odilon Redon.jpg",
-"title": "Pandora",
-"description": "painting by Odilon Redon (MET, 60.19.1)",
-"artist": "Odilon Redon",
-"artistId": "Q154349",
-"artistBorn": "1840",
-"artistDied": "1916",
-"date": "1914",
-"collection": [
-"Metropolitan Museum of Art"
-],
-"location": [
-"Metropolitan Museum of Art"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"flower",
-"nude"
-],
-"heightCm": 143.5,
-"widthCm": 62.2,
-"enwiki": null
-},
-{
-"id": "Q19914239",
-"sitelinks": 1,
-"image": "The Chariot of Apollo, 1905 - Odilon Redon.jpg",
-"title": "The Chariot of Apollo",
-"description": "painting by Odilon Redon",
-"artist": "Odilon Redon",
-"artistId": "Q154349",
-"artistBorn": "1840",
-"artistDied": "1916",
-"date": "1905",
-"collection": [
-"Metropolitan Museum of Art"
-],
-"location": [
-"Metropolitan Museum of Art"
-],
-"movement": [],
-"genre": [
-"mythological painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"horse",
-"Apollo",
-"sky",
-"chariot"
-],
-"heightCm": 66.0,
-"widthCm": 81.3,
-"enwiki": null
-},
-{
-"id": "Q20191637",
-"sitelinks": 1,
-"image": "Evocation of Roussel by Odilon Redon (National Gallery of Art).jpg",
-"title": "Evocation of Roussel",
-"description": "painting by Odilon Redon",
-"artist": "Odilon Redon",
-"artistId": "Q154349",
-"artistBorn": "1840",
-"artistDied": "1916",
-"date": "c.1912",
+"image": "BaghShah.jpg",
+"title": "Bagh Shah Square",
+"description": "painting by Kamal-ol-molk",
+"artist": "Kamal-ol-molk",
+"artistId": "Q1659496",
+"artistBorn": "1847",
+"artistDied": "1940",
+"date": "1888",
 "collection": [],
 "location": [],
 "movement": [],
 "genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 73.0,
-"widthCm": 54.0,
-"enwiki": null
-},
-{
-"id": "Q23939867",
-"sitelinks": 1,
-"image": "Odilon Redon - Mystery - Google Art Project.jpg",
-"title": "Mystery",
-"description": "painting by Odilon Redon",
-"artist": "Odilon Redon",
-"artistId": "Q154349",
-"artistBorn": "1840",
-"artistDied": "1916",
-"date": "c.1910",
-"collection": [
-"The Phillips Collection"
-],
-"location": [
-"The Phillips Collection"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 2.875,
-"widthCm": 2.138,
-"enwiki": null
-},
-{
-"id": "Q26708420",
-"sitelinks": 1,
-"image": "Odilon Redon, Ophelia among the Flowers, The National Gallery, London.jpg",
-"title": "Ophelia Among the Flowers",
-"description": "painting by Odilon Redon",
-"artist": "Odilon Redon",
-"artistId": "Q154349",
-"artistBorn": "1840",
-"artistDied": "1916",
-"date": "c.1905",
-"collection": [
-"National Gallery"
-],
-"location": [
-"National Gallery"
-],
-"movement": [],
-"genre": [],
 "medium": [],
-"depicts": [],
-"heightCm": 64.0,
-"widthCm": 91.0,
-"enwiki": null
-},
-{
-"id": "Q27897822",
-"sitelinks": 1,
-"image": "The Gothic Window, Odilon Redon - Indianapolis Museum of Art - DSC00651.JPG",
-"title": "The Gothic Window",
-"description": "painting by Odilon Redon",
-"artist": "Odilon Redon",
-"artistId": "Q154349",
-"artistBorn": "1840",
-"artistDied": "1916",
-"date": "1900",
-"collection": [],
-"location": [],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
 "depicts": [],
 "heightCm": null,
 "widthCm": null,
 "enwiki": null
 },
 {
-"id": "Q28039822",
+"id": "Q113632072",
 "sitelinks": 1,
-"image": "Odilon Redon - Two Young Girls among Flowers - 85.308 - Museum of Fine Arts.jpg",
-"title": "Two Young Girls among Flowers",
-"description": "painting by Odilon Redon",
-"artist": "Odilon Redon",
-"artistId": "Q154349",
-"artistBorn": "1840",
-"artistDied": "1916",
-"date": "1912",
+"image": "Itō Jakuchū - Herbaceous peonies and butterflies (Colorful Realm of Living Beings).jpg",
+"title": "Herbaceous peonies and butterflies",
+"description": "painting by Itō Jakuchū",
+"artist": "Itō Jakuchū",
+"artistId": "Q1240575",
+"artistBorn": "1716",
+"artistDied": "1800",
+"date": "c.1758",
 "collection": [
-"Museum of Fine Arts, Houston"
+"Museum of the Imperial Collections"
 ],
 "location": [
-"Audrey Jones Beck Building"
+"Museum of the Imperial Collections"
 ],
 "movement": [],
 "genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
+"medium": [],
 "depicts": [],
-"heightCm": 62.2,
-"widthCm": 51.4,
+"heightCm": 142.1,
+"widthCm": 79.7,
 "enwiki": null
 },
 {
-"id": "Q28798032",
+"id": "Q113632250",
 "sitelinks": 1,
-"image": "Odilon Redon - Woman in a gothic arcade- woman with flowers - Google Art Project.jpg",
-"title": "Woman in a gothic arcade- woman with flowers",
-"description": "painting by Odilon Redon",
-"artist": "Odilon Redon",
-"artistId": "Q154349",
-"artistBorn": "1840",
-"artistDied": "1916",
-"date": "1905",
+"image": "Itō Jakuchū - Mandarin ducks in the snow (Colorful Realm of Living Beings).jpg",
+"title": "Mandarin ducks in the snow",
+"description": "painting by Itō Jakuchū",
+"artist": "Itō Jakuchū",
+"artistId": "Q1240575",
+"artistBorn": "1716",
+"artistDied": "1800",
+"date": "1759",
 "collection": [
-"Van Gogh Museum"
+"Museum of the Imperial Collections"
 ],
 "location": [
-"Van Gogh Museum"
+"Museum of the Imperial Collections"
+],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": 141.8,
+"widthCm": 79.0,
+"enwiki": null
+},
+{
+"id": "Q131010308",
+"sitelinks": 1,
+"image": "Autumn Millet and Sparrows by Ito Jakuchu (Sannomaru Shozokan).jpg",
+"title": "Autumn Millet and Sparrows",
+"description": "painting by Itō Jakuchū",
+"artist": "Itō Jakuchū",
+"artistId": "Q1240575",
+"artistBorn": "1716",
+"artistDied": "1800",
+"date": "1759",
+"collection": [
+"Museum of the Imperial Collections"
+],
+"location": [
+"Museum of the Imperial Collections"
+],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": 142.2,
+"widthCm": 80.1,
+"enwiki": null
+},
+{
+"id": "Q112071165",
+"sitelinks": 1,
+"image": "Three Women Playing Musical Instruments.jpg",
+"title": "Three Women Playing Musical Instruments",
+"description": "painting by Katsushika Ōi",
+"artist": "Katsushika Ōi",
+"artistId": "Q11621076",
+"artistBorn": "c.1800",
+"artistDied": "c.1866",
+"date": "1800",
+"collection": [
+"Museum of Fine Arts Boston"
+],
+"location": [
+"Museum of Fine Arts Boston"
 ],
 "movement": [],
 "genre": [],
@@ -5093,41 +1626,16 @@
 "enwiki": null
 },
 {
-"id": "Q43133054",
+"id": "Q60477606",
 "sitelinks": 1,
-"image": "WLANL - adagio808 - Odilon Redon, Panneau décoratif (ca 1902).jpg",
-"title": "Panneau décoratif",
-"description": "painting by Odilon Redon",
-"artist": "Odilon Redon",
-"artistId": "Q154349",
-"artistBorn": "1840",
-"artistDied": "1916",
-"date": "c.1902",
-"collection": [
-"Rijksmuseum Twenthe"
-],
-"location": [
-"Rijksmuseum Twenthe"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": 183.8,
-"widthCm": 254.0,
-"enwiki": null
-},
-{
-"id": "Q60513952",
-"sitelinks": 1,
-"image": "Clevelandart 1935.233.jpg",
-"title": "Vase of Flowers",
-"description": "painting by Odilon Redon (French, 1840-1916) (1935.233)",
-"artist": "Odilon Redon",
-"artistId": "Q154349",
-"artistBorn": "1840",
-"artistDied": "1916",
-"date": "c.1905",
+"image": "Katsushika Ōi - Operating on Guan Yu's Arm.jpg",
+"title": "Operating on Guan Yu's Arm",
+"description": "painting by Katsushika Ōi (Japanese, about 1800-after 1857) (1998.178)",
+"artist": "Katsushika Ōi",
+"artistId": "Q11621076",
+"artistBorn": "c.1800",
+"artistDied": "c.1866",
+"date": "1844",
 "collection": [
 "Cleveland Museum of Art"
 ],
@@ -5138,1310 +1646,129 @@
 "genre": [],
 "medium": [],
 "depicts": [
-"flower"
+"Guan Yu",
+"Hua Tuo"
 ],
-"heightCm": 73.0,
-"widthCm": 59.0,
+"heightCm": null,
+"widthCm": null,
 "enwiki": null
 },
 {
-"id": "Q64799851",
+"id": "Q11530118",
 "sitelinks": 1,
-"image": "1895 Redon Christus und Samariterin anagoria.JPG",
-"title": "Christ and the Samaritan Woman (The White Flower Bouquet)",
-"description": "painting by Odilon Redon at the Städel Museum, Frankfurt, Germany",
-"artist": "Odilon Redon",
-"artistId": "Q154349",
-"artistBorn": "1840",
-"artistDied": "1916",
-"date": "c.1895",
+"image": "Soutatsu Matsushima.jpg",
+"title": "Waves at Matsushima",
+"description": "paintings by Tawaraya Sōtatsu and Ogata Kōrin",
+"artist": "Tawara Sōtatsu",
+"artistId": "Q1281252",
+"artistBorn": "c.1570",
+"artistDied": "c.1643",
+"date": "c.1650",
 "collection": [
-"Städel Museum"
+"Freer Gallery of Art",
+"Museum of Fine Arts Boston"
 ],
 "location": [
-"Städel Museum"
+"Freer Gallery of Art"
 ],
-"movement": [
-"Symbolism"
-],
+"movement": [],
 "genre": [
-"religious art"
+"byōbu-e"
 ],
 "medium": [
-"oil paint",
-"canvas"
+"folding screen"
 ],
-"depicts": [
-"Christ",
-"Samaritan woman at the well"
-],
-"heightCm": 64.8,
-"widthCm": 50.0,
-"enwiki": null
-},
-{
-"id": "Q67609603",
-"sitelinks": 1,
-"image": "Redon - Fishing Boats Memory of Venice, circa 1908.jpg",
-"title": "Fishing Boats: Memory of Venice",
-"description": "painting by Odilon Redon",
-"artist": "Odilon Redon",
-"artistId": "Q154349",
-"artistBorn": "1840",
-"artistDied": "1916",
-"date": "c.1908",
-"collection": [
-"Museum Langmatt Sidney and Jenny Brown Foundation"
-],
-"location": [
-"Museum Langmatt Sidney and Jenny Brown Foundation"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"panel"
-],
-"depicts": [],
-"heightCm": 40.0,
-"widthCm": 73.5,
-"enwiki": null
-},
-{
-"id": "Q68041467",
-"sitelinks": 1,
-"image": "Redon - At the Bottom of the Sea (Au fond de la mer), c. 1905.jpg",
-"title": "At the Bottom of the Sea",
-"description": "painting by Odilon Redon",
-"artist": "Odilon Redon",
-"artistId": "Q154349",
-"artistBorn": "1840",
-"artistDied": "1916",
-"date": "c.1905",
-"collection": [
-"Kreeger Museum"
-],
-"location": [
-"Kreeger Museum"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 58.0,
-"widthCm": 48.0,
-"enwiki": null
-},
-{
-"id": "Q24018754",
-"sitelinks": 1,
-"image": "Odilon Redon, La palme, 1905.jpg",
-"title": "La palme",
-"description": "painting by Odilon Redon",
-"artist": "Odilon Redon",
-"artistId": "Q154349",
-"artistBorn": "1840",
-"artistDied": "1916",
-"date": null,
-"collection": [
-"Kröller-Müller Museum"
-],
-"location": [
-"Kröller-Müller Museum"
-],
-"movement": [],
-"genre": [],
-"medium": [],
 "depicts": [],
 "heightCm": null,
 "widthCm": null,
 "enwiki": null
 },
 {
-"id": "Q43093143",
+"id": "Q33162756",
 "sitelinks": 1,
-"image": "Odilon Redon - Composition, Fleurs - 2609 - Rijksmuseum Twenthe.jpg",
-"title": "Composition: Flowers",
-"description": "painting by Odilon Redon",
-"artist": "Odilon Redon",
-"artistId": "Q154349",
-"artistBorn": "1840",
-"artistDied": "1916",
-"date": null,
+"image": "Waves at Matsushima.jpg",
+"title": "Waves at Matsushima",
+"description": "painting by Ogata Kōrin",
+"artist": "Ogata Kōrin",
+"artistId": "Q952938",
+"artistBorn": "1658",
+"artistDied": "1716",
+"date": "c.1800",
 "collection": [
-"Rijksmuseum Twenthe"
+"Museum of Fine Arts Boston"
 ],
 "location": [
-"Rijksmuseum Twenthe"
+"Museum of Fine Arts Boston"
+],
+"movement": [],
+"genre": [
+"byōbu-e"
+],
+"medium": [
+"folding screen"
+],
+"depicts": [
+"wind wave"
+],
+"heightCm": 150.2,
+"widthCm": 367.8,
+"enwiki": null
+},
+{
+"id": "Q83562223",
+"sitelinks": 1,
+"image": "Yatsuhashi-zu Byōbu stuck up.jpg",
+"title": "Irises at Yatsuhashi (Eight Bridges)",
+"description": "folding screen by Ogata Kōrin (MET, 53.7.1, .2)",
+"artist": "Ogata Kōrin",
+"artistId": "Q952938",
+"artistBorn": "1658",
+"artistDied": "1716",
+"date": "c.1750",
+"collection": [
+"Metropolitan Museum of Art"
+],
+"location": [
+"Metropolitan Museum of Art"
 ],
 "movement": [],
 "genre": [],
 "medium": [],
-"depicts": [],
-"heightCm": 53.5,
-"widthCm": 49.6,
-"enwiki": null
-},
-{
-"id": "Q102257623",
-"sitelinks": 1,
-"image": "Piet Mondriaan - Composition with yellow, blue, black, red, and gray - B116 - Piet Mondrian, catalogue raisonné.jpg",
-"title": "Composition with yellow, blue, black, red, and gray",
-"description": "painting by Piet Mondrian",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1921",
-"collection": [],
-"location": [],
-"movement": [],
-"genre": [
-"abstract art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 88.5,
-"widthCm": 72.5,
-"enwiki": null
-},
-{
-"id": "Q102257838",
-"sitelinks": 1,
-"image": "Piet Mondriaan - Tableau no. XI - B163 - Piet Mondrian, catalogue raisonné.jpg",
-"title": "Tableau no. XI",
-"description": "painting by Piet Mondrian",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1922",
-"collection": [
-"Kaiser Wilhelm Museum"
-],
-"location": [
-"Kaiser Wilhelm Museum"
-],
-"movement": [],
-"genre": [
-"abstract art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 38.5,
-"widthCm": 34.5,
-"enwiki": null
-},
-{
-"id": "Q102258072",
-"sitelinks": 1,
-"image": "Mondrian, Compositie met rood, geel en blauw.jpg",
-"title": "Composition with red, black, blue, and yellow",
-"description": "painting by Piet Mondrian",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1928",
-"collection": [],
-"location": [],
-"movement": [],
-"genre": [
-"abstract art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 45.0,
-"widthCm": 45.0,
-"enwiki": null
-},
-{
-"id": "Q102258092",
-"sitelinks": 1,
-"image": "'Composition' by Piet Mondrian, 1929, Solomon R. Guggenheim Museum.JPG",
-"title": "Composition",
-"description": "painting by Piet Mondrian (B206)",
-"artist": "Piet Mondrian",
-"artistId": "Q151803",
-"artistBorn": "1872",
-"artistDied": "1944",
-"date": "1929",
-"collection": [
-"Solomon R. Guggenheim Museum"
-],
-"location": [
-"Solomon R. Guggenheim Museum"
-],
-"movement": [],
-"genre": [
-"abstract art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 45.1,
-"widthCm": 45.3,
-"enwiki": null
-},
-{
-"id": "Q94637061",
-"sitelinks": 1,
-"image": "Redon - La sirène, um 1900.jpg",
-"title": "Siren",
-"description": "painting by Odilon Redon",
-"artist": "Odilon Redon",
-"artistId": "Q154349",
-"artistBorn": "1840",
-"artistDied": "1916",
-"date": "1900",
-"collection": [
-"Im Obersteg Foundation collection",
-"Kunstmuseum Basel"
-],
-"location": [
-"Kunstmuseum Basel"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": 27.0,
-"widthCm": 22.0,
-"enwiki": null
-},
-{
-"id": "Q106769185",
-"sitelinks": 1,
-"image": "Odilon Redon - Apparition - y1944-64 - Princeton University Art Museum.jpg",
-"title": "Apparition",
-"description": "painting by Odilon Redon (1905-10)",
-"artist": "Odilon Redon",
-"artistId": "Q154349",
-"artistBorn": "1840",
-"artistDied": "1916",
-"date": "c.1907",
-"collection": [
-"Princeton Art Museum"
-],
-"location": [
-"Princeton Art Museum"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 65.0,
-"widthCm": 50.0,
-"enwiki": null
-},
-{
-"id": "Q112074854",
-"sitelinks": 1,
-"image": "Odilon Redon - Ophelia.JPG",
-"title": "Ophelia",
-"description": "painting by Odilon Redon (c. 1900-'05)",
-"artist": "Odilon Redon",
-"artistId": "Q154349",
-"artistBorn": "1840",
-"artistDied": "1916",
-"date": null,
-"collection": [
-"Ian Woodner Family Collection"
-],
-"location": [],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": 50.5,
-"widthCm": 67.3,
-"enwiki": null
-},
-{
-"id": "Q24050910",
-"sitelinks": 1,
-"image": "JanToorop-trio-fleuri-1886.jpg",
-"title": "Trio Fleuri",
-"description": "painting by Jan Toorop",
-"artist": "Jan Toorop",
-"artistId": "Q369416",
-"artistBorn": "1858",
-"artistDied": "1928",
-"date": "1885",
-"collection": [
-"Kunstmuseum Den Haag"
-],
-"location": [
-"Kunstmuseum Den Haag"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 110.0,
-"widthCm": 95.0,
-"enwiki": null
-},
-{
-"id": "Q26953141",
-"sitelinks": 1,
-"image": "Jan Toorop-Düne und Meer-04031 (cropped).jpg",
-"title": "Dune and Sea",
-"description": "painting by Jan Th. Toorop",
-"artist": "Jan Toorop",
-"artistId": "Q369416",
-"artistBorn": "1858",
-"artistDied": "1928",
-"date": "c.1899",
-"collection": [
-"Groninger Museum"
-],
-"location": [
-"Groninger Museum"
-],
-"movement": [],
-"genre": [
-"landscape painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 30.5,
-"widthCm": 33.0,
-"enwiki": null
-},
-{
-"id": "Q29645156",
-"sitelinks": 1,
-"image": "Jan Toorop, Selfportrait.jpg",
-"title": "Selfportrait",
-"description": "painting by Jan Toorop",
-"artist": "Jan Toorop",
-"artistId": "Q369416",
-"artistBorn": "1858",
-"artistDied": "1928",
-"date": "1883",
-"collection": [
-"Van Gogh Museum"
-],
-"location": [
-"Van Gogh Museum"
-],
-"movement": [],
-"genre": [
-"self-portrait"
-],
-"medium": [
-"oil paint",
-"panel"
-],
 "depicts": [
-"Jan Toorop"
+"Eight Bridges",
+"Iris laevigata"
 ],
-"heightCm": 52.0,
-"widthCm": 35.0,
+"heightCm": null,
+"widthCm": null,
 "enwiki": null
 },
 {
-"id": "Q17492363",
+"id": "Q123468762",
 "sitelinks": 1,
-"image": "Henri Le Sidaner - La Table 02.jpg",
-"title": "Table",
-"description": "painting by Henri Le Sidaner",
-"artist": "Henri Le Sidaner",
-"artistId": "Q577050",
-"artistBorn": "1862",
-"artistDied": "1939",
-"date": "1901",
-"collection": [
-"Musée d'Orsay",
-"musée Petiet de Limoux"
-],
-"location": [
-"musée Petiet de Limoux"
-],
-"movement": [],
-"genre": [
-"landscape painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"house",
-"table",
-"chair",
-"garden"
-],
-"heightCm": 73.0,
-"widthCm": 70.0,
-"enwiki": null
-},
-{
-"id": "Q21674945",
-"sitelinks": 1,
-"image": "Henri Le Sidaner - The Table in the White Garden at Gerberoy - 1493 - Collectie Vlaamse Gemeenschap.jpg",
-"title": "The Table in the White Garden at Gerberoy",
-"description": "painting by Henri Eugène Le Sidaner",
-"artist": "Henri Le Sidaner",
-"artistId": "Q577050",
-"artistBorn": "1862",
-"artistDied": "1939",
-"date": "c.1900",
-"collection": [
-"Museum of Fine Arts Ghent (MSK)",
-"Collectie Vlaamse Gemeenschap"
-],
-"location": [
-"Museum of Fine Arts Ghent (MSK)"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 89.5,
-"widthCm": 117.0,
-"enwiki": null
-},
-{
-"id": "Q29108219",
-"sitelinks": 1,
-"image": "Le Sidaner, Le table bleue, Gerberoy.jpg",
-"title": "The blue table",
-"description": "painting by Henri Le Sidaner",
-"artist": "Henri Le Sidaner",
-"artistId": "Q577050",
-"artistBorn": "1862",
-"artistDied": "1939",
-"date": "1885",
-"collection": [
-"Singer Laren"
-],
-"location": [
-"Singer Laren"
-],
-"movement": [],
-"genre": [
-"still life"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 73.5,
-"widthCm": 92.5,
-"enwiki": null
-},
-{
-"id": "Q72589374",
-"sitelinks": 1,
-"image": "Lille PdBA le sidaner eglise gerberoy.JPG",
-"title": "The Rectory and the Church of Gerberoy",
-"description": "painting by Henri Le Sidaner",
-"artist": "Henri Le Sidaner",
-"artistId": "Q577050",
-"artistBorn": "1862",
-"artistDied": "1939",
-"date": "1903",
-"collection": [
-"Palais des Beaux-Arts de Lille"
-],
-"location": [
-"Palais des Beaux-Arts de Lille"
-],
-"movement": [
-"Post-impressionism"
-],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"bell tower",
-"flower",
-"house",
-"landscape",
-"meadow"
-],
-"heightCm": 59.0,
-"widthCm": 62.0,
-"enwiki": null
-},
-{
-"id": "Q121365773",
-"sitelinks": 1,
-"image": "Le Sidaner, le table d'automne.jpg",
-"title": "The Table in the Sun",
+"image": "Érable entouré d'herbes d'automne (détail) par Hasegawa Tōhaku.jpg",
+"title": "Maple Tree",
 "description": null,
-"artist": "Henri Le Sidaner",
-"artistId": "Q577050",
-"artistBorn": "1862",
-"artistDied": "1939",
-"date": "1911",
+"artist": "Hasegawa Tōhaku",
+"artistId": "Q719668",
+"artistBorn": "1539",
+"artistDied": "1610",
+"date": "1593",
 "collection": [
-"Nantes Museum of Arts"
+"Chishaku-in Temple"
 ],
 "location": [
-"Nantes Museum of Arts"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 65.5,
-"widthCm": 81.5,
-"enwiki": null
-},
-{
-"id": "Q136500357",
-"sitelinks": 1,
-"image": "Le jardin blanc au crépuscule a Gerberoy, Henri Le Sidaner (Dep. 0587 FC).jpg",
-"title": "The „White Garden“ of Gerberoy at dusk",
-"description": "painting by Henri Le Sidaner, Wallraf-Richartz-Museum & Fondation Corboud",
-"artist": "Henri Le Sidaner",
-"artistId": "Q577050",
-"artistBorn": "1862",
-"artistDied": "1939",
-"date": "c.1912",
-"collection": [
-"Wallraf–Richartz Museum"
-],
-"location": [
-"Wallraf–Richartz Museum"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"paper",
-"panel"
-],
-"depicts": [],
-"heightCm": 77.0,
-"widthCm": 119.0,
-"enwiki": null
-},
-{
-"id": "Q19925166",
-"sitelinks": 1,
-"image": "Jan Toorop - The New Generation - Google Art Project.jpg",
-"title": "The new Generation",
-"description": "painting by Jan Toorop",
-"artist": "Jan Toorop",
-"artistId": "Q369416",
-"artistBorn": "1858",
-"artistDied": "1928",
-"date": "1892",
-"collection": [
-"Museum Boijmans Van Beuningen"
-],
-"location": [
-"Museum Boijmans Van Beuningen"
-],
-"movement": [
-"Symbolism"
-],
-"genre": [
-"landscape painting"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Charley Toorop"
-],
-"heightCm": 96.5,
-"widthCm": 110.0,
-"enwiki": null
-},
-{
-"id": "Q21679128",
-"sitelinks": 1,
-"image": "De dame in het wit, Jan Toorop, 1885, Koninklijk Museum voor Schone Kunsten Gent, 1941-U.jpg",
-"title": "Woman_in_White",
-"description": "painting by Jan Toorop",
-"artist": "Jan Toorop",
-"artistId": "Q369416",
-"artistBorn": "1858",
-"artistDied": "1928",
-"date": "c.1885",
-"collection": [
-"Museum of Fine Arts Ghent (MSK)"
-],
-"location": [
-"Museum of Fine Arts Ghent (MSK)"
+"Chishaku-in Temple"
 ],
 "movement": [],
 "genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 43.3,
-"widthCm": 70.6,
-"enwiki": null
-},
-{
-"id": "Q111799341",
-"sitelinks": 1,
-"image": "Paula Modersohn-Becker - Selbstbildnis nach halblinks.jpg",
-"title": "Self-Portrait Looking Slightly Left",
-"description": "painting by Paula Modersohn-Becker (1876 - 1907)",
-"artist": "Paula Modersohn-Becker",
-"artistId": "Q234370",
-"artistBorn": "1876",
-"artistDied": "1907",
-"date": "1906",
-"collection": [
-"\"degenerate art\" collection",
-"Museum Behnhaus Drägerhaus"
-],
-"location": [],
-"movement": [],
-"genre": [
-"self-portrait"
-],
-"medium": [
-"oil paint",
-"paper"
-],
-"depicts": [],
-"heightCm": 26.8,
-"widthCm": 21.4,
-"enwiki": "Self-Portrait Looking Slightly Left"
-},
-{
-"id": "Q96890762",
-"sitelinks": 1,
-"image": "Verger à l'Ermitage, Maurice Denis.jpg",
-"title": "Fruit Garden in the Hermitage",
-"description": "painting by Maurice Denis",
-"artist": "Maurice Denis",
-"artistId": "Q440369",
-"artistBorn": "1870",
-"artistDied": "1943",
-"date": "c.1892",
-"collection": [
-"Clemens Sels Museum Neuss"
-],
-"location": [
-"Clemens Sels Museum Neuss"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"cardboard"
-],
-"depicts": [],
-"heightCm": 57.0,
-"widthCm": 47.0,
-"enwiki": null
-},
-{
-"id": "Q104454170",
-"sitelinks": 1,
-"image": "Maurice Denis - Baigneuses à Perros-Guirec - PPP621 - Petit Palais.jpg",
-"title": "Baigneuses à Perros-Guirec",
-"description": "painting by Maurice Denis",
-"artist": "Maurice Denis",
-"artistId": "Q440369",
-"artistBorn": "1870",
-"artistDied": "1943",
-"date": "c.1910",
-"collection": [
-"Musée des Beaux-Arts de la ville de Paris"
-],
-"location": [
-"Petit Palais"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 98.0,
-"widthCm": 122.0,
-"enwiki": null
-},
-{
-"id": "Q12138783",
-"sitelinks": 1,
-"image": "Н.Фешин Пані в бузковому (1908).jpg",
-"title": "Lady in lilac",
-"description": "painting by Nicolai Fechin",
-"artist": "Nicolai Fechin",
-"artistId": "Q12057561",
-"artistBorn": "1881",
-"artistDied": "1955",
-"date": "1908",
-"collection": [
-"Russian Museum"
-],
-"location": [
-"Russian Museum"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q99669561",
-"sitelinks": 1,
-"image": "Marianne von Werefkin - Portrait of a Girl in Russian Costume.jpg",
-"title": "Girl in Russian Costume",
-"description": "painting by Marianne von Werefkin",
-"artist": "Marianne von Werefkin",
-"artistId": "Q464016",
-"artistBorn": "1860",
-"artistDied": "1938",
-"date": null,
-"collection": [],
-"location": [],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q138828261",
-"sitelinks": 1,
-"image": "Denis-Die Weinlaube DSC8903.jpg",
-"title": "Vine Arbour",
-"description": "painting by Maurice Denis",
-"artist": "Maurice Denis",
-"artistId": "Q440369",
-"artistBorn": "1870",
-"artistDied": "1943",
-"date": "1905",
-"collection": [
-"Klassik Stiftung Weimar",
-"Neues Museum Weimar"
-],
-"location": [
-"Neues Museum Weimar"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas",
-"woven fabric"
-],
-"depicts": [],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q30005098",
-"sitelinks": 1,
-"image": "Marianne von Werefkin - Schwarze Frauen (1910).jpg",
-"title": "Women in Black",
-"description": "painting by Marianne von Werefkin",
-"artist": "Marianne von Werefkin",
-"artistId": "Q464016",
-"artistBorn": "1860",
-"artistDied": "1938",
-"date": "1910",
-"collection": [
-"Sprengel Museum"
-],
-"location": [
-"Sprengel Museum"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"gouache paint",
-"cardboard"
-],
-"depicts": [],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q75422638",
-"sitelinks": 1,
-"image": "Marianne von Werefkin - Prerowstrom.jpg",
-"title": "Prerowstrom",
-"description": "painting by Marianne von Werefkin in the Lenbachhaus, Munich",
-"artist": "Marianne von Werefkin",
-"artistId": "Q464016",
-"artistBorn": "1860",
-"artistDied": "1938",
-"date": "1911",
-"collection": [
-"Lenbachhaus"
-],
-"location": [
-"Lenbachhaus"
-],
-"movement": [],
-"genre": [
-"landscape painting"
-],
-"medium": [
-"tempera",
-"paper"
-],
-"depicts": [
-"Prerower Strom"
-],
-"heightCm": 55.0,
-"widthCm": 74.2,
-"enwiki": null
-},
-{
-"id": "Q75422910",
-"sitelinks": 1,
-"image": "Marianne von Werefkin - Bildnis Alexej von Jawlensky - G 13582 - Lenbachhaus.jpg",
-"title": "Portrait of Alexej von Jawlensky",
-"description": "painting by Marianne von Werefkin",
-"artist": "Marianne von Werefkin",
-"artistId": "Q464016",
-"artistBorn": "1860",
-"artistDied": "1938",
-"date": "1896",
-"collection": [
-"Lenbachhaus"
-],
-"location": [
-"Lenbachhaus"
-],
-"movement": [],
-"genre": [
-"portrait"
+"fusuma-e"
 ],
 "medium": [],
 "depicts": [
-"Alexej von Jawlensky"
-],
-"heightCm": 42.8,
-"widthCm": 24.7,
-"enwiki": null
-},
-{
-"id": "Q83381282",
-"sitelinks": 1,
-"image": "Marianne von Werekin, Der Tänzer Sacharoff, 1909.jpg",
-"title": "The Dancer Alexander Sakharoff",
-"description": "painting by Marianne von Werefkin",
-"artist": "Marianne von Werefkin",
-"artistId": "Q464016",
-"artistBorn": "1860",
-"artistDied": "1938",
-"date": "1909",
-"collection": [
-"Fondazione Marianne Werefkin"
-],
-"location": [],
-"movement": [],
-"genre": [],
-"medium": [
-"tempera"
-],
-"depicts": [
-"Alexander Sakharoff"
+"Acer"
 ],
 "heightCm": null,
 "widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q84928205",
-"sitelinks": 1,
-"image": "Marianne von Werefkin - Portrait of Vera Repin.jpg",
-"title": "Portrait of Vera Repin",
-"description": "painting by Marianne von Werefkin",
-"artist": "Marianne von Werefkin",
-"artistId": "Q464016",
-"artistBorn": "1860",
-"artistDied": "1938",
-"date": "1881",
-"collection": [
-"Schlossmuseum Murnau"
-],
-"location": [
-"Schlossmuseum Murnau"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint"
-],
-"depicts": [
-"woman"
-],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q85171534",
-"sitelinks": 1,
-"image": "Marianne von Werefkin - Jawlensky in a Private Room.jpg",
-"title": "Jawlensky in a Private Booth",
-"description": "painting by Marianne von Werefkin",
-"artist": "Marianne von Werefkin",
-"artistId": "Q464016",
-"artistBorn": "1860",
-"artistDied": "1938",
-"date": "1909",
-"collection": [],
-"location": [],
-"movement": [],
-"genre": [
-"genre art"
-],
-"medium": [
-"oil paint"
-],
-"depicts": [
-"man",
-"woman",
-"kitchen table",
-"Alexej von Jawlensky"
-],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q85203716",
-"sitelinks": 1,
-"image": "Marianne von Werefkin - Twins.jpg",
-"title": "Twins",
-"description": "painting by Marianne von Werefkin",
-"artist": "Marianne von Werefkin",
-"artistId": "Q464016",
-"artistBorn": "1860",
-"artistDied": "1938",
-"date": "1909",
-"collection": [
-"Museo comunale d'arte moderna"
-],
-"location": [
-"Museo comunale d'arte moderna"
-],
-"movement": [],
-"genre": [
-"genre art"
-],
-"medium": [
-"tempera",
-"cardboard"
-],
-"depicts": [
-"woman",
-"infant"
-],
-"heightCm": 27.5,
-"widthCm": 36.5,
-"enwiki": null
-},
-{
-"id": "Q85391212",
-"sitelinks": 1,
-"image": "Marianne von Werefkin - Cliff at Ahrenshoop.jpg",
-"title": "Cliff at Ahrenshoop",
-"description": "painting by Marianne von Werefkin",
-"artist": "Marianne von Werefkin",
-"artistId": "Q464016",
-"artistBorn": "1860",
-"artistDied": "1938",
-"date": "1911",
-"collection": [
-"Fondazione Marianne Werefkin"
-],
-"location": [],
-"movement": [],
-"genre": [],
-"medium": [
-"tempera",
-"cardboard"
-],
-"depicts": [],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q97162032",
-"sitelinks": 1,
-"image": "Marianne von Werefkin - Corpus Christi.jpg",
-"title": "Corpus Christi",
-"description": "painting by Marianne von Werefkin",
-"artist": "Marianne von Werefkin",
-"artistId": "Q464016",
-"artistBorn": "1860",
-"artistDied": "1938",
-"date": "c.1911",
-"collection": [
-"Fondazione Marianne Werefkin"
-],
-"location": [
-"Museo comunale d'arte moderna"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q97164210",
-"sitelinks": 1,
-"image": "Marianne von Werefkin - Summer Stage.jpg",
-"title": "Summer Stage",
-"description": "painting by Marianne von Werefkin",
-"artist": "Marianne von Werefkin",
-"artistId": "Q464016",
-"artistBorn": "1860",
-"artistDied": "1938",
-"date": "1910",
-"collection": [
-"Fondazione Marianne Werefkin"
-],
-"location": [
-"Fondazione Marianne Werefkin"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q97166417",
-"sitelinks": 1,
-"image": "Marianne von Werefkin - The Way of the Cross II.jpg",
-"title": "The Way of the Cross II",
-"description": "painting by Marianne von Werefkin",
-"artist": "Marianne von Werefkin",
-"artistId": "Q464016",
-"artistBorn": "1860",
-"artistDied": "1938",
-"date": "c.1927",
-"collection": [
-"Fondazione Marianne Werefkin"
-],
-"location": [
-"Fondazione Marianne Werefkin"
-],
-"movement": [],
-"genre": [
-"religious art"
-],
-"medium": [],
-"depicts": [],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q97168255",
-"sitelinks": 1,
-"image": "Werefkin Ave Maria 1927.jpg",
-"title": "Ave Maria",
-"description": "painting by Werefkin",
-"artist": "Marianne von Werefkin",
-"artistId": "Q464016",
-"artistBorn": "1860",
-"artistDied": "1938",
-"date": "1927",
-"collection": [
-"Fondazione Marianne Werefkin"
-],
-"location": [
-"Fondazione Marianne Werefkin"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"tempera",
-"cardboard"
-],
-"depicts": [],
-"heightCm": 75.0,
-"widthCm": 57.0,
-"enwiki": null
-},
-{
-"id": "Q97170597",
-"sitelinks": 1,
-"image": "Marianne von Werefkin - Circus.jpg",
-"title": "Circus (Before the Performance)",
-"description": "painting by Marianne von Werefkin",
-"artist": "Marianne von Werefkin",
-"artistId": "Q464016",
-"artistBorn": "1860",
-"artistDied": "1938",
-"date": "1910",
-"collection": [
-"Leopold-Hoesch-Museum"
-],
-"location": [
-"Leopold-Hoesch-Museum"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [
-"circus",
-"arena",
-"big top"
-],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q97172570",
-"sitelinks": 1,
-"image": "Marianne von Werefkin - Female Figure.jpg",
-"title": "Female figure",
-"description": "work by Marianne von Werefkin",
-"artist": "Marianne von Werefkin",
-"artistId": "Q464016",
-"artistBorn": "1860",
-"artistDied": "1938",
-"date": "1909",
-"collection": [],
-"location": [],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q104224618",
-"sitelinks": 1,
-"image": "Ballsaal1908.jpg",
-"title": "Ballroom",
-"description": "painting by Marianne von Werefkin",
-"artist": "Marianne von Werefkin",
-"artistId": "Q464016",
-"artistBorn": "1860",
-"artistDied": "1938",
-"date": "1908",
-"collection": [],
-"location": [],
-"movement": [],
-"genre": [],
-"medium": [
-"tempera",
-"cardboard"
-],
-"depicts": [],
-"heightCm": 56.0,
-"widthCm": 76.0,
-"enwiki": null
-},
-{
-"id": "Q104776818",
-"sitelinks": 1,
-"image": "Marianne von Werefkin - Bahnhof Prerow.jpg",
-"title": "Prerow Station",
-"description": "painting by Marianne von Werefkin",
-"artist": "Marianne von Werefkin",
-"artistId": "Q464016",
-"artistBorn": "1860",
-"artistDied": "1938",
-"date": "1911",
-"collection": [],
-"location": [],
-"movement": [],
-"genre": [
-"landscape painting"
-],
-"medium": [
-"gouache paint",
-"paper",
-"cardboard"
-],
-"depicts": [],
-"heightCm": 56.0,
-"widthCm": 73.5,
-"enwiki": null
-},
-{
-"id": "Q105475451",
-"sitelinks": 1,
-"image": "RHYTHMEN (RHYTHMS).PNG",
-"title": "Rhythms",
-"description": "painting by Marianne von Werefkin",
-"artist": "Marianne von Werefkin",
-"artistId": "Q464016",
-"artistBorn": "1860",
-"artistDied": "1938",
-"date": "1910",
-"collection": [],
-"location": [],
-"movement": [],
-"genre": [],
-"medium": [
-"tempera",
-"cardboard"
-],
-"depicts": [],
-"heightCm": 58.0,
-"widthCm": 75.0,
 "enwiki": null
 }
 ]
