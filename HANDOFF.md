@@ -119,3 +119,8 @@ x, y = fractions of the image, r = radius as a fraction of max(w,h). `src` is op
 - Library is 1174 paintings (Van Gogh done; Toulouse-Lautrec candidates fetched, nothing selected). The Claude artifact is still a frozen snapshot: do not update it.
 
 - Tabs: Visit galleries (30 imaginary galleries from `app/galleries.json`, built by `python3 scripts/galleries.py`; replaces presets), Browse paintings (5 columns, clear buttons on filters), Design a gallery. Run `scripts/galleries.py` after adding paintings.
+
+## Update: hotspot rewrite (Dec 2026)
+- Hotspots in b9a-b26c had been padded with stock position sentences ("It sits in the upper left...", "The marker here highlights...") and position-only text. These were rewritten so every spot says something beyond what is visible (history, technique, meaning, provenance), not where it is in the picture.
+- When a rewritten spot's text no longer matches its title, retitle it (title and text must agree).
+- Rule for new batches: never describe position or add filler to reach 24 words; add a real fact instead.
