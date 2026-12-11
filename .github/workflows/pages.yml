@@ -1,14 +1,8 @@
 name: Publish site to GitHub Pages
 
+# Disabled: the site now deploys to makeyourown.gallery (hostinger.yml).
+# Run manually from the Actions tab if the GitHub Pages fallback is needed.
 on:
-  push:
-    branches: [main]
-    paths:
-      - "app/**"
-      - "library/img/**"
-      - "library/sculpt/**"
-      - "scripts/build_pages.py"
-      - ".github/workflows/pages.yml"
   workflow_dispatch:
 
 permissions:
