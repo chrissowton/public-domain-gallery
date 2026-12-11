@@ -2590,8 +2590,8 @@ function gameRun(host,o){let n=0,score=0,max=0,clean=null,alive=true;
  const body=$("gBody"),res=$("gRes"),stopClean=()=>{if(clean){try{clean()}catch(e){}clean=null}};
  const upd=()=>{$("gScore").textContent=`Round ${Math.min(n,o.rounds)} of ${o.rounds} · ${score} points`};
  async function next(){stopClean();res.hidden=true;if(n>=o.rounds){end();return}n++;upd();body.innerHTML=`<p class="edhint">Loading…</p>`;
-  try{let done=false;const c=await o.round(body,(pts,mx,msg)=>{if(done||!alive)return;done=true;score+=pts;max+=mx;upd();res.hidden=false;res.innerHTML=`<p>${msg}</p><button type="button" class="btn main" data-gnext>${n>=o.rounds?"See my score":"Next round →"}</button>`});clean=c||null}
-  catch(e){body.innerHTML=`<p>Something went wrong loading a picture.</p><button type="button" class="btn" data-gnext>Try another</button>`;n--}}
+  try{let done=false,c=null;for(let tr=0;tr<3;tr++){try{c=await o.round(body,(pts,mx,msg)=>{if(done||!alive)return;done=true;score+=pts;max+=mx;upd();res.hidden=false;res.innerHTML=`<p>${msg}</p><button type="button" class="btn main" data-gnext>${n>=o.rounds?"See my score":"Next round →"}</button>`});break}catch(er){if(tr===2)throw er;body.innerHTML=`<p class="edhint">Loading…</p>`}}clean=c||null}
+  catch(e){console.warn("game round failed",e);body.innerHTML=`<p>Something went wrong loading a picture.</p><button type="button" class="btn" data-gnext>Try another</button>`;n--}}
  function end(){const b=gBestGet(),prev=b[o.id]||0,nb=score>prev;if(nb){b[o.id]=score;try{localStorage.setItem("gm-games-best",JSON.stringify(b))}catch(e){}}
   body.innerHTML=`<div class="gend"><h3>🎉 ${score} points</h3><p>out of a possible ${max}.${nb?" That is your best so far.":prev?` Your best is ${prev}.`:""}</p><button type="button" class="btn main" data-gagain>Play again</button></div>`}
  host.onclick=e=>{const t=e.target;if(t.closest("[data-gback]")){alive=false;stopClean();renderGames();return}if(t.closest("[data-gnext]")){next();return}if(t.closest("[data-gagain]")){n=0;score=0;max=0;next()}};
