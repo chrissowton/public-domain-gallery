@@ -682,7 +682,7 @@ body.showVisit #visit{display:flex}
 @media(max-width:700px){#walk:has(#wCard.show) #wHt{display:none}}
 #wHt{position:absolute;left:14px;bottom:20px;z-index:6;display:flex;flex-direction:row-reverse;align-items:center;padding:2px;gap:2px}@media(max-width:700px){#wHt{bottom:86px}}#wHt button{width:44px;height:44px;border:0;background:transparent;color:inherit;font-size:16px;border-radius:8px}#wHt button:hover{background:rgba(212,171,85,.15)}#wHt span{font-size:12px;opacity:.85;padding:0 2px;min-width:44px;text-align:center}#walk.arranging #wHt{display:none}
 #wPad{position:absolute;right:14px;bottom:20px;z-index:6;display:grid;grid-template-columns:repeat(3,44px);grid-template-rows:repeat(3,44px);gap:2px;padding:4px;touch-action:none;user-select:none;-webkit-user-select:none}
-#wPad button{border:0;background:rgba(212,171,85,.08);color:inherit;border-radius:8px;font:600 14px Georgia,serif;padding:0;touch-action:none}
+#wPad button{border:0;background:rgba(212,171,85,.08);color:inherit;border-radius:8px;font:600 14px "Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;padding:0;touch-action:none}
 #wPad button:hover,#wPad button.on{background:rgba(212,171,85,.3)}
 #wPad .n{grid-area:1/2}#wPad .w{grid-area:2/1}#wPad .c{grid-area:2/2;font-size:22px;color:var(--gilt)}#wPad .e{grid-area:2/3}#wPad .s{grid-area:3/2}
 @media(max-width:700px){#wPad{bottom:86px}#walk:has(#wCard.show) #wPad{display:none}}
@@ -691,8 +691,29 @@ body.showVisit #visit{display:flex}
 #wZoomG button:hover{background:rgba(212,171,85,.15)}
 #wZoom{position:absolute;left:50%;top:16px;transform:translate(-50%,-8px);padding:6px 6px 6px 14px;display:flex;align-items:center;gap:10px;font-size:14px;opacity:0;pointer-events:none;transition:.2s}
 @media(max-width:700px){#wZoomG{display:none}}
+
+/* walk-through layout: tools and tour on the left, details on the right, painting framed in the middle */
+#wLeft{display:contents}
+@media(max-width:700px){#wBar{left:14px;top:76px;bottom:auto;transform:none;width:min(calc(100% - 28px),380px)}#wPad,#wHt{bottom:20px}}
+@media(min-width:701px){
+#wLeft{display:flex;flex-direction:column;gap:8px;position:absolute;left:14px;top:14px;bottom:14px;width:236px;z-index:5;pointer-events:none}
+#wLeft>*{pointer-events:auto}
+#wLeft #wRoom{position:static;max-width:none;padding:9px 14px;flex:none;pointer-events:none}
+#wLeft #wBar{position:static;transform:none;width:auto;flex:none;padding:4px;gap:2px}
+#wLeft #wBar button{min-height:40px;min-width:36px;padding:0 8px}
+#wLeft #wNow{font-size:13px;line-height:1.25;white-space:normal;max-height:2.6em}
+#wLeft #wTop{position:static;max-width:none;display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:8px;flex:1 1 auto;min-height:0;overflow:auto;align-content:start;background:rgba(20,17,13,.84);border:1px solid rgba(212,171,85,.4);border-radius:10px;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+#wLeft #wTop .btn,#wLeft #wTop #wZoomG{min-height:38px;padding:0 8px;font-size:13px;justify-content:center;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;border-radius:8px;background:rgba(255,255,255,.05);border:1px solid rgba(212,171,85,.25)}
+#wLeft #wTop #wZoomG button{min-height:36px;flex:1}
+#wLeft #wTop #wExit,#wLeft #wTop #wHang{grid-column:1/-1}
+#wLeft #wMove{display:flex;gap:8px;align-items:flex-end;flex:none}
+#wLeft #wHt{position:static;flex-direction:column-reverse;padding:2px}
+#wLeft #wHt button{width:44px;height:40px}
+#wLeft #wPad{position:static}
+#walk #wCard.left{left:auto;right:14px;transform:translate(calc(100% + 40px),-50%)}#walk #wCard.left.show{transform:translate(0,-50%)}
+}
 #wOpts{display:none}#wTop .opt[hidden]{display:none!important}
-@media(max-width:700px){#wOpts{display:inline-flex;align-items:center}#wTop .opt{display:none}#wTop.open .opt{display:inline-flex;align-items:center}#wTop.open{flex-direction:column;align-items:flex-end}}
+@media(max-width:700px){#wOpts{display:inline-flex;align-items:center}#wTop .opt{display:none}#wTop>.btn:not(#wOpts),#wTop>#wZoomG{display:none}#wTop.open>.btn:not(#wOpts),#wTop.open>#wZoomG{display:inline-flex}#wTop.open .opt{display:inline-flex;align-items:center}#wTop.open{flex-direction:column;align-items:flex-end}}
 #wHangM{position:absolute;right:14px;top:70px;z-index:4;width:min(360px,calc(100% - 28px));padding:6px;display:none;max-height:calc(100% - 160px);overflow:auto}#wHangM.show{display:grid;gap:4px}
 #wHangM button{text-align:left;border:0;background:none;border-radius:8px;padding:9px 12px;display:grid;gap:2px;color:inherit}#wHangM button:hover{background:rgba(212,171,85,.15)}#wHangM button[aria-pressed=true]{background:rgba(212,171,85,.25)}#wHangM b{font-size:14px;font-weight:600}#wHangM span{font-size:12px;color:var(--mute)}
 #walk.arranging #wArr{background:var(--gilt);color:#1a140a;border-color:var(--gilt)}
@@ -712,7 +733,7 @@ body.showVisit #visit{display:flex}
 #wIntro .hint{font-size:14px;color:var(--mute);margin:16px auto 0;max-width:46ch}
 #wProg{font-size:13px;color:var(--mute);margin-top:10px}
 @media(max-width:700px){
- #wCard{left:10px;right:10px;top:auto;bottom:80px;width:auto;max-height:46vh;transform:translateY(calc(100% + 120px))}
+ #wCard{left:10px;right:10px;top:auto;bottom:10px;width:auto;max-height:38vh;transform:translateY(calc(100% + 120px))}
  #wCard.show{transform:none}
  #wRoom b{font-size:17px}
  #wCard{padding:16px}
@@ -722,15 +743,19 @@ body.showVisit #visit{display:flex}
  <canvas id="cv"></canvas>
  <div id="wFx"></div>
  <div id="wHangM" class="panel" role="menu"></div>
+ <div id="wLeft">
+ <div id="wRoom" class="panel"><small id="wRoomNo"></small><b id="wRoomName"></b></div>
+ <div id="wBar" class="panel"><button id="wPrev" aria-label="Previous painting">‹</button><div id="wNow">Start the tour →</div><button id="wNext" aria-label="Next painting">›</button></div>
+ <div id="wTop"><button id="wOpts" class="btn panel" aria-expanded="false">☰ Options</button><button id="wMag" class="btn panel" aria-pressed="false" title="Magnifying glass: move it over a painting to look closely. Scroll to change the strength.">🔍 Magnify</button><div id="wZoomG" class="panel" role="group" aria-label="Zoom"><button id="wZOut" aria-label="Zoom out" title="Zoom out (−)">−</button><button id="wZIn" aria-label="Zoom in" title="Zoom in (+)">+</button></div><button id="wFs" class="btn panel" aria-pressed="false" title="Full screen (F). Esc to leave.">⛶ Full screen</button><button id="wMus" class="btn panel" aria-pressed="false" title="Background music (choose the piece in Gallery settings)">♪ Music</button><button id="wLang" class="btn panel" title="Translate the page">🌐 Language</button><button id="wTab" class="btn panel opt" title="Open this gallery in a new browser tab">↗ New tab</button><button id="wEye" class="btn panel opt" hidden>👁 Standing</button><button id="wArr" class="btn panel opt" hidden aria-pressed="false">✥ Arrange</button><button id="wHang" class="btn panel opt" hidden aria-haspopup="true"></button><button id="wLab" class="btn panel opt" hidden></button><button id="wSpots" class="btn panel opt" aria-pressed="true">✦ Details on</button><button id="wExit" class="btn panel">✕ Back to editing</button></div>
+ <div id="wMove">
  <div id="wHt" class="panel" role="group" aria-label="Eye height"><button id="wHtUp" aria-label="Raise your view" title="Raise your view (↑)">▲</button><span id="wHtV">1.6 m</span><button id="wHtDn" aria-label="Lower your view" title="Lower your view (↓)">▼</button></div>
  <div id="wPad" class="panel" role="group" aria-label="Move around the room"><button data-pd="N" class="n" aria-label="Walk north, towards the far end" title="Walk towards the far end (hold)">N</button><button data-pd="W" class="w" aria-label="Walk west, to the left" title="Walk to the left (hold)">W</button><button id="wCentre" class="c" aria-label="Centre me in this room" title="Stand in the centre of this room">⌖</button><button data-pd="E" class="e" aria-label="Walk east, to the right" title="Walk to the right (hold)">E</button><button data-pd="S" class="s" aria-label="Walk south, back towards the entrance" title="Walk back towards the entrance (hold)">S</button></div>
+ </div>
+ </div>
  <div id="wZoom" class="panel"><span>Zoom <b id="wZoomV">×1</b></span><button id="wZoomR">Reset</button></div>
- <div id="wRoom" class="panel"><small id="wRoomNo"></small><b id="wRoomName"></b></div>
- <div id="wTop"><button id="wOpts" class="btn panel" aria-expanded="false">☰ Options</button><button id="wMag" class="btn panel" aria-pressed="false" title="Magnifying glass: move it over a painting to look closely. Scroll to change the strength.">🔍 Magnify</button><div id="wZoomG" class="panel" role="group" aria-label="Zoom"><button id="wZOut" aria-label="Zoom out" title="Zoom out (−)">−</button><button id="wZIn" aria-label="Zoom in" title="Zoom in (+)">+</button></div><button id="wFs" class="btn panel" aria-pressed="false" title="Full screen (F). Esc to leave.">⛶ Full screen</button><button id="wMus" class="btn panel" aria-pressed="false" title="Background music (choose the piece in Gallery settings)">♪ Music</button><button id="wLang" class="btn panel" title="Translate the page">🌐 Language</button><button id="wTab" class="btn panel opt" title="Open this gallery in a new browser tab">↗ New tab</button><button id="wEye" class="btn panel opt" hidden>👁 Standing</button><button id="wArr" class="btn panel opt" hidden aria-pressed="false">✥ Arrange</button><button id="wHang" class="btn panel opt" hidden aria-haspopup="true"></button><button id="wLab" class="btn panel opt" hidden></button><button id="wSpots" class="btn panel opt" aria-pressed="true">✦ Details on</button><button id="wExit" class="btn panel">✕ Back to editing</button></div>
  <div id="wMagG" class="panel"><span>Size</span><button id="wMagMinus" aria-label="Smaller magnifier">−</button><input id="wMagSz" type="range" min="90" max="500" step="5" aria-label="Magnifier size"><button id="wMagPlus" aria-label="Larger magnifier">+</button></div>
  <div id="wMagHint" class="panel">Move the magnifying glass over a painting. Scroll to change the strength; Shift+scroll or the Size slider changes its size. Press 🔍 again or Esc to stop.</div>
  <aside id="wCard" class="panel" aria-live="polite"><button class="x" id="wCardX" aria-label="Close details">×</button><div class="det" id="wDet"></div></aside>
- <div id="wBar" class="panel"><button id="wPrev" aria-label="Previous painting">‹</button><div id="wNow">Start the tour →</div><button id="wNext" aria-label="Next painting">›</button></div>
  <div id="wIntro"><div>
   <div class="ded" id="wDed"></div>
   <h2 id="wTitle"></h2>
@@ -2181,9 +2206,9 @@ function floorTex(kind,hex){const key="f"+kind+(hex||"");if(TX[key])return TX[ke
  function travel(dest,stop){zoomT=1;if(MAG.on)setMag(false);const raw=[],a=roomOf(cam.position.z),b=roomOf(dest.z);const pts=raw;
   if(a!==b){const s=b>a?1:-1;for(let k=a;k!==b;k+=s){const zb=bounds[s>0?k+1:k];pts.push(new THREE.Vector3(0,EYE,zb+1.3*s),new THREE.Vector3(0,EYE,zb-1.3*s))}}
   pts.push(dest.clone());const route=[];let prev=cam.position.clone();for(const p of pts){detour(prev,p,route);prev=p}path={pts:route,stop};if(stop&&!stop.noCard&&stop.yaw!==undefined){const P=[cam.position.clone(),...route],cum=[0];for(let i=1;i<P.length;i++)cum.push(cum[i-1]+Math.hypot(P[i].x-P[i-1].x,P[i].z-P[i-1].z));path.tm={t:0,dur:TOUR_S,P,cum,L:cum[cum.length-1]||1e-6,y0:yaw,ye:stop.yaw}}hideCard()}
- function fitDist(ow,oh){const tv=Math.tan(baseFov*Math.PI/360),th=tv*cam.aspect;return Math.max(.6,oh/2/tv/.86,ow/2/th/.86)}
+ function fitDist(ow,oh){const tv=Math.tan(baseFov*Math.PI/360),th=tv*Math.min(cam.aspect,freeAsp);return Math.max(.6,oh/2/(tv*freeV)/.92,ow/2/th/.92)}
  function closeBase(s){if(placed[s.idx]&&placed[s.idx].sculpt)return;let d=fitDist(s.ow,s.oh);const p=new THREE.Vector3();for(let k=0;k<40;k++){p.copy(s.wp).addScaledVector(s.n,d);p.y=EYE;if(ok(p.x,p.z))break;d=d>1.2?d-.1:d+.05}s.base.copy(p)}
- function go(i,direct){if(!stops.length)return;cur=(i+stops.length)%stops.length;const s=stops[cur],wide=false;closeBase(s);s.pos.copy(s.base);{const it=placed[cur],H=it&&RS[it.k]?RS[it.k].H:ST.H;eyeT=Math.max(EYE,Math.min(H-.4,s.cy));if(window.onEyeChange)onEyeChange(eyeT)}let k=0;while(!ok(s.pos.x,s.pos.z)&&k++<10)s.pos.addScaledVector(s.rt,-s.shift/10);travel(s.pos,s);setNow()}
+ function go(i,direct){if(!stops.length)return;cur=(i+stops.length)%stops.length;const s=stops[cur],wide=false;closeBase(s);s.pos.copy(s.base);{const it=placed[cur],H=it&&RS[it.k]?RS[it.k].H:ST.H;eyeT=Math.max(1,Math.min(H-.4,s.cy));if(window.onEyeChange)onEyeChange(eyeT)}let k=0;while(!ok(s.pos.x,s.pos.z)&&k++<10)s.pos.addScaledVector(s.rt,-s.shift/10);travel(s.pos,s);setNow()}
  const angD=(a,b)=>{let d=b-a;while(d>Math.PI)d-=2*Math.PI;while(d<-Math.PI)d+=2*Math.PI;return d};
  function setNow(){const el=$("wNow");if(cur<0){el.textContent="Start the tour →";return}el.innerHTML=`${cur+1} / ${stops.length} · <b></b>`;el.querySelector("b").textContent=placed[cur].r.t}
  function showCard(i,open,si=-1){const r=placed[i].r,n=NOTES[r.id];const sr=screenRect(i),c0=$("wCard");c0.classList.toggle("left",!!sr&&innerWidth>700&&(sr.left+sr.right)/2>innerWidth*.55);if(si>=0&&n){$("wDet").innerHTML=`<div class="spotbox"><b>✦ ${esc(n.spots[si].t)}</b>${esc(n.spots[si].d)}</div><div class="sumb"><button class="lcgo" data-lcgo="${esc(r.id)}" data-spot="${si}">✦ Look closer</button><button class="lcgo" id="wSpotFull">Full details</button></div>`;const c=$("wCard");c.classList.remove("min");c.classList.add("show");cardFor=i;$("wSpotFull").onclick=()=>showCard(i,true);return}
@@ -2270,7 +2295,7 @@ function floorTex(kind,hex){const key="f"+kind+(hex||"");if(TX[key])return TX[ke
  const PADV={N:[0,-1,0],S:[0,1,Math.PI],E:[1,0,-Math.PI/2],W:[-1,0,Math.PI/2]};let padDir=null;
  function centreMe(){const k=roomOf(cam.position.z),cz=(bounds[k]+bounds[k+1])/2;let z=cz;for(const d of [0,.8,-.8,1.6,-1.6,2.4,-2.4]){if(ok(0,cz+d)){z=cz+d;break}}zoomT=1;hideCard();travel(new THREE.Vector3(0,EYE,z),null)}
  function move(st,fw){const sx=Math.sin(yaw),cz=Math.cos(yaw),dx=-sx*fw+cz*st,dz=-cz*fw-sx*st,p=cam.position;if(ok(p.x+dx,p.z+dz)){p.x+=dx;p.z+=dz}else if(ok(p.x+dx,p.z))p.x+=dx;else if(ok(p.x,p.z+dz))p.z+=dz}
- let baseFov=65;function resize(){const w=innerWidth,h=innerHeight;R.setSize(w,h,false);cam.aspect=w/h;baseFov=w<h?78:65;cam.fov=baseFov/zoomK;cam.updateProjectionMatrix()}
+ let freeAsp=1.5,freeV=1,baseFov=65;function resize(){const w=innerWidth,h=innerHeight,lay=w>700,L=lay?250:0,Rr=lay?374:0;freeAsp=Math.max(.5,(w-L-Rr)/h);freeV=lay?1:.37;if(lay)cam.setViewOffset(w,h,-Math.round((L-Rr)/2),0,w,h);else cam.setViewOffset(w,h,0,Math.round(h*.165),w,h);R.setSize(w,h,false);cam.aspect=w/h;baseFov=w<h?78:65;cam.fov=baseFov/zoomK;cam.updateProjectionMatrix()}
  addEventListener("resize",resize);
  let last=0,chk=0;
  function start(){running=true;last=performance.now();R.setAnimationLoop(tick)}
