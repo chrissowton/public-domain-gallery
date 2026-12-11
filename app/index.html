@@ -273,6 +273,7 @@ main{display:grid;grid-template-columns:minmax(0,2fr) minmax(360px,1fr);min-heig
 @media (pointer:coarse){.tile .fav{opacity:1}}
 #fFav[aria-pressed=true]{background:#e8607a;border-color:#e8607a;color:#fff}#fFav b{font-weight:600}
 #lcAct #lcFav.on{border-color:#e8607a;color:#e8607a}
+.smlist{display:grid;gap:8px;max-height:40vh;overflow-y:auto}.smrow{display:grid;grid-template-columns:1fr auto auto;gap:8px;align-items:center;border:1px solid var(--line);border-radius:10px;padding:8px 10px}.smrow small{display:block;color:var(--mute);font-size:12.5px}.smrow .btn{min-height:38px;padding:0 12px}#sm .box{width:min(620px,100%);max-height:92vh;overflow-y:auto}
 .stud{margin:12px 0 0;padding:10px 12px;border:1px solid var(--gilt);border-radius:10px;background:rgba(212,171,85,.08)}.studt{font-weight:700;color:var(--gilt);font-size:14px}.stud p,.edit>p{margin:4px 0 8px;color:var(--mute);font-size:13px}
 .seg2{display:flex;gap:6px;flex-wrap:wrap}.seg2 button,.stbtn{min-height:38px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--bg2);color:var(--ink);font-size:13.5px}.seg2 button[aria-pressed=true]{background:var(--gilt);color:#1a140c;border-color:var(--gilt)}.stbtn.main{background:var(--gilt);color:#1a140c;border-color:var(--gilt);font-weight:600}.stbtn:disabled{opacity:.4}.stud .stbtn{margin-top:8px}
 .edit{margin-top:12px;display:grid;gap:10px}.ef{display:grid;gap:4px;font-size:13px;color:var(--mute)}.ef textarea,.ef input,.edspot textarea,.edspot input.edt{width:100%;border-radius:8px;border:1px solid var(--line);background:var(--bg2);color:var(--ink);padding:8px 10px;font-size:14px;font-family:inherit}
@@ -568,7 +569,7 @@ body.showVisit #visit{display:flex}
      <div id="tlBox"><svg id="tlSvg" viewBox="0 0 280 40" preserveAspectRatio="none" aria-hidden="true"></svg><input type="range" id="tlA" aria-label="From year"><input type="range" id="tlB" aria-label="To year"></div>
      <div id="tlTicks" aria-hidden="true"></div>
     </div>
-    <div id="countRow"><div id="count">Loading the library…</div><button class="chip" id="fFav" aria-pressed="false" title="Only the paintings you have marked as favourites">♥ Favourites <b id="favN"></b></button><button class="chip" id="fHang" title="Hang every painting that matches the filters in one of your galleries">＋ Hang all in a gallery…</button><button class="chip" id="fDet" aria-pressed="false" title="Only paintings with close-up details">✦ Close-ups only</button><button class="chip" id="fMine" aria-pressed="false" title="Only paintings hung in your gallery">In my gallery</button></div>
+    <div id="countRow"><div id="count">Loading the library…</div><button class="chip" id="fStudio" title="Your own notes and hotspots: see, back up and share them">✎ My studio <b id="stN"></b></button><button class="chip" id="fFav" aria-pressed="false" title="Only the paintings you have marked as favourites">♥ Favourites <b id="favN"></b></button><button class="chip" id="fHang" title="Hang every painting that matches the filters in one of your galleries">＋ Hang all in a gallery…</button><button class="chip" id="fDet" aria-pressed="false" title="Only paintings with close-up details">✦ Close-ups only</button><button class="chip" id="fMine" aria-pressed="false" title="Only paintings hung in your gallery">In my gallery</button></div>
    </div>
    <div id="grid"></div>
   </section>
@@ -621,6 +622,7 @@ body.showVisit #visit{display:flex}
    <div id="arrIntroAuto"></div><textarea id="arrIntroOwn" maxlength="900" placeholder="Write a short introduction for this room. It appears on a panel by the entrance."></textarea></div>
  </div>
 </div>
+<div class="modal" id="sm" role="dialog" aria-modal="true" aria-labelledby="smT"><div class="box" id="smBox"></div></div>
 <div class="modal" id="hm" role="dialog" aria-modal="true" aria-labelledby="hmT"><div class="box" id="hmBox"></div></div>
 <div class="modal" id="shareM" role="dialog" aria-modal="true" aria-labelledby="shH">
  <div class="box">
@@ -833,7 +835,35 @@ const clampN=(v,a,b,d)=>{v=+v;return Number.isFinite(v)?Math.min(b,Math.max(a,v)
 function cleanStudio(o){if(!o||typeof o!=="object")return null;const str=(v,m)=>String(v??"").replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f]/g,"").slice(0,m);
  const spots=(Array.isArray(o.spots)?o.spots:[]).slice(0,12).map(x=>({x:clampN(x&&x.x,0,1,.5),y:clampN(x&&x.y,0,1,.5),r:clampN(x&&x.r,.015,.3,.06),t:str(x&&x.t,70).trim(),d:str(x&&x.d,600).trim()})).filter(x=>x.t||x.d);
  const about=str(o.about,2500).trim();if(!about&&!spots.length)return null;return{about,spots,author:str(o.author,40).trim(),t:clampN(o.t,0,9e15,Date.now())}}
-function saveStudio(){try{localStorage.setItem("gm-studio",JSON.stringify(STUDIO));if(navigator.storage&&navigator.storage.persist)navigator.storage.persist()}catch(e){toast("This browser would not let the studio save. Use Export to keep a copy.")}}
+const codeOf=async o=>{const j=JSON.stringify({i:o.id,a:o.about,s:o.spots.map(x=>[x.x,x.y,x.r,x.t,x.d]),n:o.author||""}),b=new TextEncoder().encode(j);
+ try{return "z"+b32(await pipe(b,CompressionStream))}catch(e){return "p"+b32(b)}};
+const decodeCode=async c=>{let b=unb32(c.slice(1));if(c[0]==="z")b=await pipe(b,DecompressionStream);const o=JSON.parse(new TextDecoder().decode(b));return{id:String(o.i||""),note:cleanStudio({about:o.a,spots:(o.s||[]).map(x=>({x:x[0],y:x[1],r:x[2],t:x[3],d:x[4]})),author:o.n})}};
+const studioURL=async id=>BASE_URL+"#s-"+await codeOf({id,...STUDIO[id]});
+function downloadJSON(name,obj){const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([JSON.stringify(obj,null,1)],{type:"application/json"}));a.download=name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},500)}
+const stamp=()=>new Date().toISOString().slice(0,10);
+function exportStudio(ids){const st={};for(const id of ids||Object.keys(STUDIO))if(STUDIO[id])st[id]=STUDIO[id];downloadJSON(`gallery-studio-${stamp()}.json`,{app:"gallery-maker-studio",version:1,exported:new Date().toISOString(),favourites:ids?[]:[...FAVS],studio:st})}
+function importStudio(text){let o;try{o=JSON.parse(text)}catch(e){return"That file is not a studio file."}
+ if(!o||o.app!=="gallery-maker-studio"||typeof o.studio!=="object")return"That file is not a studio file.";
+ let added=0,newer=0,kept=0,skipped=0;for(const [id,v] of Object.entries(o.studio||{})){if(!BY[id]){skipped++;continue}const c=cleanStudio(v);if(!c){skipped++;continue}
+  const mine=STUDIO[id];if(!mine){STUDIO[id]=c;added++}else if(c.t>mine.t){STUDIO[id]=c;newer++}else kept++}
+ let fv=0;if(Array.isArray(o.favourites))for(const id of o.favourites)if(BY[id]&&!FAVS.has(id)){FAVS.add(id);fv++}
+ saveStudio();saveFavs();for(const id in STUDIO)syncNote(id);return`Imported: ${added} new, ${newer} replaced with the newer copy, ${kept} kept because yours was newer`+(fv?`, ${fv} favourites added`:"")+(skipped?`, ${skipped} skipped`:"")+"."}
+function renderSM(msg){const ids=Object.keys(STUDIO).filter(id=>BY[id]).sort((a,b)=>STUDIO[b].t-STUDIO[a].t);
+ $("smBox").innerHTML=`<h2 id="smT">My studio</h2><p>Your own introductions and hotspots, and your favourites. They are kept in this browser on this device. They stay until you clear this browser's site data, so use <b>Export</b> to keep a copy and to move them to another device. There is no account.</p>
+ ${msg?`<p class="hmn">${esc(msg)}</p>`:""}
+ <div class="smlist">${ids.length?ids.map(id=>`<div class="smrow"><div><b>${esc(BY[id].t)}</b><small>${esc(BY[id].a||"")} · edited ${esc(new Date(STUDIO[id].t).toLocaleDateString())} · ${STUDIO[id].spots.length} hotspot${STUDIO[id].spots.length===1?"":"s"}</small></div><button type="button" class="btn" data-smopen="${esc(id)}">Open</button><button type="button" class="btn" data-smdel="${esc(id)}" aria-label="Delete">🗑</button></div>`).join(""):`<p class="edhint">Nothing here yet. Open a painting and press “✎ Studio”.</p>`}</div>
+ <p>${FAVS.size} favourite${FAVS.size===1?"":"s"} saved.</p>
+ <div class="row" style="justify-content:flex-start"><button type="button" class="btn main" id="smExp"${ids.length||FAVS.size?"":" disabled"}>⬇ Export everything</button><label class="btn" for="smFile" style="display:inline-flex;align-items:center;cursor:pointer">⬆ Import a file</label><input type="file" id="smFile" accept=".json,application/json" hidden><button type="button" class="btn" id="smClose" style="margin-left:auto">Close</button></div>`}
+function openSM(msg){renderSM(msg);$("sm").classList.add("show")}
+$("fStudio").onclick=()=>openSM();
+$("sm").addEventListener("click",e=>{const t=e.target;if(t===$("sm")||t.closest("#smClose")){$("sm").classList.remove("show");return}
+ if(t.closest("#smExp")){exportStudio();return}
+ const o=t.closest("[data-smopen]");if(o){$("sm").classList.remove("show");openLC(o.dataset.smopen,-1);return}
+ const d=t.closest("[data-smdel]");if(d){if(!d.dataset.sure){d.dataset.sure=1;d.textContent="Sure?";return}delete STUDIO[d.dataset.smdel];syncNote(d.dataset.smdel);saveStudio();renderSM();renderGrid();updStN()}});
+$("sm").addEventListener("change",e=>{if(e.target.id!=="smFile"||!e.target.files[0])return;const f=e.target.files[0];if(f.size>5e6){renderSM("That file is too large.");return}
+ f.text().then(t=>{const m=importStudio(t);renderSM(m);renderGrid();updStN();if(LC.id)lcRender()})});
+function updStN(){const n=Object.keys(STUDIO).length;$("stN").textContent=n?`(${n})`:""}
+function saveStudio(){try{updStN();localStorage.setItem("gm-studio",JSON.stringify(STUDIO));if(navigator.storage&&navigator.storage.persist)navigator.storage.persist()}catch(e){toast("This browser would not let the studio save. Use Export to keep a copy.")}}
 const asNote=o=>({about:o.about||"",spots:o.spots,studio:true,src:[],author:o.author||""});
 function noteFor(id){if(EDIT&&EDIT.id===id)return EDIT.draft;if(SHARED&&SHARED.id===id&&!VIEWSTD.has(id))return SHARED.note;if(STUDIO[id]&&!VIEWSTD.has(id)&&!(SHARED&&SHARED.id===id))return asNote(STUDIO[id]);return STD[id]||null}
 function syncNote(id){const n=noteFor(id);if(n)NOTES[id]=n;else delete NOTES[id]}
@@ -902,7 +932,7 @@ function printSheet(id){const r=BY[id],n=NOTES[id];if(!r)return;let el=$("printS
    <div class="pf">${srcs?`Sources: ${srcs}. `:""}Images: Wikimedia Commons (public domain). Gallery Maker, ${esc(BASE_URL)}</div>`;
   const im=el.querySelector("img"),go=()=>{setTimeout(()=>window.print(),150)};if(im.complete)go();else{im.onload=go;im.onerror=go}})}
 function shMenu(id){const r=BY[id],t=`${r.t}, ${r.a||"unknown artist"}`,u=paintURL(id),eu=encodeURIComponent(u),et=encodeURIComponent(t),m=BASE_URL+"img/"+id+".jpg";
- return (navigator.share?`<button type="button" data-sh="native">Share…</button>`:"")+`<button type="button" data-sh="copy">Copy link</button>
+ return (STUDIO[id]?`<button type="button" data-sh="studio">Copy link to my studio version</button><button type="button" data-sh="studiofile">Download my studio version (file)</button>`:"")+(navigator.share?`<button type="button" data-sh="native">Share…</button>`:"")+`<button type="button" data-sh="copy">Copy link</button>
  <a target="_blank" rel="noopener" href="https://bsky.app/intent/compose?text=${encodeURIComponent(t+" "+u)}">Bluesky</a>
  <a target="_blank" rel="noopener" href="https://twitter.com/intent/tweet?text=${et}&url=${eu}">X (Twitter)</a>
  <a target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u=${eu}">Facebook</a>
@@ -914,6 +944,8 @@ $("lcInfo").addEventListener("click",e=>{if(!LC.id)return;const id=LC.id;
  if(e.target.closest("#lcPrint")){printSheet(id);return}
  if(e.target.closest("#lcShare")){e.stopPropagation();const m=$("shMenu");if(m.classList.contains("show")){m.classList.remove("show");return}m.innerHTML=shMenu(id);m.classList.add("show");return}
  const b=e.target.closest("[data-sh]");if(b){const r=BY[id],u=paintURL(id);$("shMenu").classList.remove("show");
+  if(b.dataset.sh==="studio"){studioURL(id).then(u=>{(navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(()=>toast(u.length>6000?"Link copied, but it is very long. Sharing the file may work better.":"Link to your studio version copied")).catch(()=>prompt("Copy this link",u))});return}
+  if(b.dataset.sh==="studiofile"){exportStudio([id]);return}
   if(b.dataset.sh==="native"){navigator.share({title:r.t,text:`${r.t}, ${r.a||""}`,url:u}).catch(()=>{})}
   else{(navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(()=>toast("Link copied")).catch(()=>{$("shMenu").classList.remove("show");prompt("Copy this link",u)})}}},true);
 document.addEventListener("pointerdown",e=>{if(!e.target.closest("#lcAct")){const m=$("shMenu");if(m)m.classList.remove("show")}});
@@ -2151,7 +2183,7 @@ function engine(){
 // ---------- start ----------
 fetch("library.json",{cache:"no-cache"}).then(r=>r.json()).then(async data=>{
  try{NOTES=await (await fetch("notes.json",{cache:"no-cache"})).json()}catch(e){NOTES={}}
- STD=Object.assign({},NOTES);for(const id of Object.keys(STUDIO)){const o=cleanStudio(STUDIO[id]);if(o){STUDIO[id]=o;syncNote(id)}else delete STUDIO[id]}
+ STD=Object.assign({},NOTES);for(const id of Object.keys(STUDIO)){const o=cleanStudio(STUDIO[id]);if(o){STUDIO[id]=o;syncNote(id)}else delete STUDIO[id]};updStN()
  try{INTROS=await (await fetch("intros.json",{cache:"no-cache"})).json()}catch(e){}
  try{TAGS=await (await fetch("tags.json",{cache:"no-cache"})).json()}catch(e){TAGS={}}
  LIB=data.paintings;STARTERS=await fetch("galleries.json").then(r=>r.ok?r.json():[]).catch(()=>[]);if(!STARTERS.length)STARTERS=data.starters||[];$("q").placeholder="Search…";
@@ -2166,6 +2198,7 @@ fetch("library.json",{cache:"no-cache"}).then(r=>r.json()).then(async data=>{
   for(const im of document.querySelectorAll("#grid .tile")){const id=im.dataset.id,img=im.querySelector("img");if(TH[id]&&!img.src.startsWith("blob:"))img.src=TH[id]}
   renderPlan();renderChips();renderStarters();renderVisit()}).catch(()=>{}));
  const h=location.hash.slice(1);
+ if(h.startsWith("s-")){try{const d=await decodeCode(h.slice(2));if(BY[d.id]&&d.note){SHARED={id:d.id,note:asNote(d.note)};openLC(d.id,-1)}else toast("That studio link could not be opened")}catch(e){toast("That studio link could not be opened")}}
  if(h.startsWith("p-")){const pid=decodeURIComponent(h.slice(2));if(BY[pid])openLC(pid,-1)}
  if(h.startsWith("g-"))await Promise.race([Promise.all(packs),new Promise(r=>setTimeout(r,6000))]);
  if(h.startsWith("g-")){try{await document.fonts.ready;const gal=await unpack(h);if(gal.rooms.length)openWalk(gal,true)}catch(e){toast("That gallery link could not be opened")}}
