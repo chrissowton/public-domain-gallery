@@ -336,8 +336,8 @@ main{display:grid;grid-template-columns:minmax(0,2fr) minmax(360px,1fr);min-heig
 #tlHead b{color:var(--ink);font-weight:600}
 #tlTxt{color:var(--gilt)}
 #tlReset{margin-left:auto;border:0;background:none;color:var(--mute);font-size:13px;text-decoration:underline}
-#tlBox{position:relative;height:56px}
-#tlSvg{position:absolute;inset:0 0 14px 0;width:100%;height:calc(100% - 14px)}
+#tlBox{position:relative;height:80px}
+#tlSvg{position:absolute;inset:0 0 14px 0;width:100%;height:calc(100% - 14px)}#tlSvg .tld{cursor:pointer}#tlSvg .tld:hover{stroke:#fff;stroke-width:1.4}
 #tlBox input[type=range]{position:absolute;left:0;right:0;bottom:0;width:100%;height:18px;margin:0;background:none;pointer-events:none;-webkit-appearance:none;appearance:none}
 #tlBox input[type=range]::-webkit-slider-runnable-track{height:2px;background:var(--line)}
 #tlBox input[type=range]::-moz-range-track{height:2px;background:var(--line)}
@@ -826,17 +826,25 @@ function renderFilters(){
  renderTimeline()}
 // timeline
 function renderTimeline(){
- const nb=Math.ceil((YMAX-YMIN)/BIN),bins=new Array(nb).fill(0);
- for(const r of listWithout("yr")){bins[Math.max(0,Math.min(nb-1,Math.floor((r.yr-YMIN)/BIN)))]++}
- const mx=Math.max(1,...bins),lo=F.y0===null?YMIN:F.y0,hi=F.y1===null?YMAX:F.y1;
- $("tlSvg").setAttribute("viewBox",`0 0 ${nb*10} 40`);
- $("tlSvg").innerHTML=bins.map((n,i)=>{const h=n?Math.max(2,38*Math.sqrt(n/mx)):0,y0=YMIN+i*BIN,on=y0+BIN>lo&&y0<=hi;return h?`<rect x="${i*10+1}" y="${40-h}" width="8" height="${h}" rx="1.5" fill="${on?"#d4ab55":"#4a4333"}"><title>${i===0?"Before "+(y0+BIN):y0+"–"+(y0+BIN-1)}: ${n}</title></rect>`:""}).join("");
+ // one dot for each year that has paintings; the dot's area follows the number of paintings in that year.
+ // Dots that would overlap are nudged up or down so busy years stay readable.
+ const W=Math.max(120,$("tlBox").clientWidth),H=66,cy=H/2,lo=F.y0===null?YMIN:F.y0,hi=F.y1===null?YMAX:F.y1;
+ const per=new Map();for(const r of listWithout("yr")){const y=Math.max(YMIN,Math.min(YMAX,Math.round(r.yr)));per.set(y,(per.get(y)||0)+1)}
+ const mx=Math.max(2,...per.values()),RMIN=2.4,RMAX=9,xOf=y=>8+(y-YMIN)/(YMAX-YMIN)*(W-16);
+ const dots=[...per].map(([y,n])=>({y,n,x:xOf(y),r:RMIN+(RMAX-RMIN)*Math.sqrt((n-1)/(mx-1))})).sort((p,q)=>q.r-p.r||p.x-q.x),placed=[];
+ for(const d of dots){let best=0,bs=1e9;const lim=cy-d.r-.5;
+  search:for(let k=0;k<=30;k++)for(const sg of k?[-1,1]:[1]){const off=sg*k*1.4;if(Math.abs(off)>lim)break;let pen=0;for(const o of placed){if(Math.abs(o.x-d.x)>=d.r+o.r)continue;const ov=d.r+o.r-Math.hypot(o.x-d.x,o.cy-(cy+off));if(ov>0)pen+=ov}if(pen<bs-1e-6){bs=pen;best=off}if(bs===0)break search}
+  d.cy=cy+best;placed.push(d)}
+ $("tlSvg").setAttribute("viewBox",`0 0 ${W} ${H}`);$("tlSvg").setAttribute("preserveAspectRatio","xMinYMid meet");
+ $("tlSvg").innerHTML=dots.map(d=>{const on=d.y>=lo&&d.y<=hi;return `<circle class="tld" data-y="${d.y}" cx="${d.x.toFixed(1)}" cy="${d.cy.toFixed(1)}" r="${d.r.toFixed(1)}" fill="${on?"#d4ab55":"#5a5240"}" fill-opacity="${on?.9:.7}" stroke="#15130f" stroke-width=".8"><title>${d.y<=YMIN?"1250 or earlier":d.y}: ${d.n} painting${d.n===1?"":"s"}</title></circle>`}).join("");
  const a=$("tlA"),b=$("tlB");a.min=b.min=YMIN;a.max=b.max=YMAX;a.step=b.step=5;if(document.activeElement!==a)a.value=lo;if(document.activeElement!==b)b.value=hi;
  $("tlTxt").textContent=(F.y0===null&&F.y1===null)?"All dates":`${F.y0===null?"Earliest":yrText(F.y0)} to ${F.y1===null?"1930s":yrText(F.y1)}`;
  $("tlReset").hidden=F.y0===null&&F.y1===null}
 {let tk="";for(let y=1300;y<=1900;y+=100)tk+=`<span style="left:${(y-YMIN)/(YMAX-YMIN)*100}%">${y}</span>`;$("tlTicks").innerHTML=tk}
 function tlInput(e){let lo=+$("tlA").value,hi=+$("tlB").value;if(lo>hi){if(e.target.id==="tlA"){lo=hi;$("tlA").value=lo}else{hi=lo;$("tlB").value=hi}}F.y0=lo<=YMIN?null:lo;F.y1=hi>=YMAX?null:hi;refresh(true)}
 $("tlA").oninput=tlInput;$("tlB").oninput=tlInput;
+$("tlSvg").addEventListener("click",e=>{const c=e.target.closest(".tld");if(!c)return;const y=+c.dataset.y;F.y0=y<=YMIN?null:y;F.y1=y>=YMAX?null:y;refresh(true)});
+addEventListener("resize",()=>{if($("tlBox").clientWidth)renderTimeline()});
 $("tlReset").onclick=()=>{F.y0=F.y1=null;refresh()};
 // selects, toggles
 // multi-select dropdowns: ticking several values in one list matches any of them; different lists are combined
@@ -1081,7 +1089,7 @@ $("planFull").onclick=()=>setFull(!document.body.classList.contains("planFull"))
 document.addEventListener("keydown",e=>{if(e.key==="Escape"&&document.body.classList.contains("planFull")&&!document.querySelector(".modal.show,.modal.open"))setFull(false)});
 document.addEventListener("fullscreenchange",()=>{if(!document.fullscreenElement&&document.body.classList.contains("planFull"))setFull(false)});
 
-function setTab(t){setFull(false);document.body.classList.toggle("showVisit",t==="visit");document.body.classList.toggle("showPlan",t==="plan");$("tVisit").setAttribute("aria-pressed",t==="visit");$("tLib").setAttribute("aria-pressed",t==="lib");$("tPlan").setAttribute("aria-pressed",t==="plan")}
+function setTab(t){setFull(false);document.body.classList.toggle("showVisit",t==="visit");document.body.classList.toggle("showPlan",t==="plan");$("tVisit").setAttribute("aria-pressed",t==="visit");$("tLib").setAttribute("aria-pressed",t==="lib");if(t==="lib")renderTimeline();$("tPlan").setAttribute("aria-pressed",t==="plan")}
 $("tVisit").onclick=()=>setTab("visit");$("tLib").onclick=()=>setTab("lib");$("tPlan").onclick=()=>setTab("plan");
 
 // ---------- sharing: gallery packed into the link ----------
