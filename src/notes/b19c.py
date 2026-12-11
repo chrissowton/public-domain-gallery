@@ -37,7 +37,7 @@ N['Q3663927']=dict(src=[["Le D\u00e9fil\u00e9 - Mus\u00e9e d'Orsay", "https://ww
 sp(0.35,0.35,0.1,"Orange jockey","A jockey in an orange jacket and cap sits on a chestnut horse at the left, seen from behind. His bright colour is the first accent that draws the eye along the track."),
 sp(0.88,0.4,0.14,"Riders at right","Two jockeys, one in red and one in green, ride close to the right edge on dark horses. The frame cuts them off, which adds the look of a chance view."),
 sp(0.1,0.28,0.14,"Grandstand","A pink-orange stand with a pointed tower and a crowd of tiny spectators fills the left edge. Specks of parasols and hats show that the course is a fashionable social place."),
-sp(0.65,0.75,0.2,"Long shadows","Blue-violet shadows of the horses stretch across the pale sand. They strengthen the perspective toward the vanishing point and show the low sun. Degas keeps it simple, which suits the mood of the scene."),
+sp(0.65,0.75,0.2,"Light and drawing","The Mus\u00e9e d'Orsay says Degas gave priority to light and drawing, preferring the silhouettes of riders and horses to the start of the race. It dates the picture 1866 to 1868, and the shadows show how low the sun is."),
 sp(0.55,0.52,0.1,"Distant riders","A line of small horses and riders recedes to the centre of the picture. Their diminishing size gives the track depth and leads the eye to the last jockey."),
 sp(0.65,0.3,0.1,"Chimneys and sky","Thin factory chimneys rise in the pale sky above the horizon at the right. They place the racecourse near the modern city in a quiet detail.")])
 
@@ -53,7 +53,7 @@ N['Q3937721']=dict(src=[["Portrait de jeune femme - POP, French Ministry of Cult
 sp(0.45,0.5,0.2,"Face","The face is modelled in soft pink and ochre with a clear shadow along the cheek. The eyes look to the left, away from the viewer, giving a thoughtful, private mood."),
 sp(0.32,0.16,0.18,"Brown hat or hair","A rich chestnut mass crowns the head, with warm orange strokes and a few darker accents. It is the most saturated colour in the picture and frames the face."),
 sp(0.4,0.9,0.2,"Dark dress","The dress at the bottom is a thin grey-brown with a stiff collar. Its dark, loose strokes stand against the pale skin and close the composition."),
-sp(0.78,0.04,0.08,"Signature","The artist's signature appears in pink-red strokes at the top right. Its light colour echoes the pink in the face and ground. It sits in the upper right of the picture."),
+sp(0.78,0.04,0.08,"Portrait studies","It is among Degas's portrait studies of the 1860s, painted when he worked from friends and relatives rather than commissions. The Mus\u00e9e d'Orsay inventory number is RF 2430, and the sitter is not named."),
 sp(0.3,0.67,0.07,"Earring","A small dark ear ornament hangs below the hair at the left. It is a tiny, crisp detail in a picture otherwise painted loosely."),
 sp(0.9,0.2,0.1,"Pale ground","The ground at right is a thin grey-pink with the canvas grain showing. The unworked surface lets the head stand out without a setting.")])
 
@@ -62,7 +62,7 @@ sp(0.5,0.17,0.15,"Raised black glove","The long black glove stretches up in a st
 sp(0.86,0.38,0.12,"Head and open mouth","Her head tips back with the mouth open and a bright red accent on the lips. The upward-lit face is chalky white and gives the picture its focus."),
 sp(0.55,0.68,0.25,"Fur collar and sleeve","A dark fluffy fur trim and pale grey sleeve wrap the upper body. Quick pastel strokes make the texture soft and give a contrast of black and white."),
 sp(0.28,0.25,0.15,"Striped backdrop","Vertical bands of red, green and cream rise behind her, with a yellowish glow. They suggest the stage fittings and bring bright colour to the left side."),
-sp(0.75,0.12,0.1,"Dark upper right","A band of deep grey-black fills the upper right corner. It limits the space and makes the white face and glove look brighter. It sits in the upper right of the picture."),
+sp(0.75,0.12,0.1,"Caf\u00e9-concert series","Degas made this pastel in 1878 as part of a series of caf\u00e9-concert singers; he was a regular at the Caf\u00e9 des Ambassadeurs. It has been in the Fogg Museum collection since 1951."),
 sp(0.5,0.93,0.15,"White paper edge","The lower body is cropped at the base, where pale pastel merges with the white margin. The cut makes the image feel close and unposed.")])
 
 N['Q3614243']=dict(src=[["Ludovic Hal\u00e9vy et Albert Boulanger-Cav\u00e9 - Mus\u00e9e d'Orsay", "https://www.musee-orsay.fr/fr/oeuvres/3002"]],about="Two men in dark coats and tall black hats stand in the wings of the Paris Opera, one in full view at the left with a cane, the other cut off by a pillar at the right, with a haze of bright blue-green scenery behind them.\nThis pastel and tempera drawing of 1879 shows his friends the librettist Ludovic Hal\u00e9vy and Albert Boulanger-Cav\u00e9, a theatre official; Orsay says it was made at a pantomime exam at the Op\u00e9ra. Degas later gave it to Hal\u00e9vy. It is 79 by 55 centimetres, and was shown at the fourth Impressionist exhibition. The tall format, the strong vertical edge and the pale painted scenery make the two men look as if they were walking out of the scenery.",spots=[
@@ -75,7 +75,7 @@ sp(0.15,0.72,0.1,"Cane","A thin cane slants down at the lower left from the man'
 
 N['Q3660766']=dict(src=[["The Racecourse, Amateur Jockeys - The Met", "https://www.metmuseum.org/art/collection/search/851715"]],about="A group of gentleman jockeys in coloured silks pause on their horses at a green racecourse, with a carriage cut off at the lower right and a woman in a bonnet at the right edge, while a smoke puff hangs over the distant field.\nDegas worked on this oil on canvas, 66 by 81 centimetres, over a long period, so it is dated between 1876 and 1887 and held in the Mus\u00e9e d'Orsay. The cropped carriage and the riders turned in different directions make the scene look like a snapshot, and the open, flat landscape with a small town on the horizon places it in the countryside near Paris. The colours of the silks are the bright points.",spots=[
 sp(0.67,0.3,0.1,"Red-capped jockey","A jockey in a red cap and pale jacket sits on his horse near the centre. His bright cap and light breeches are the strongest accent among the riders."),
-sp(0.57,0.36,0.09,"Dark red jockey","Next to him another jockey in a dark red jacket and orange cap faces left. The two overlap, making a tight group. It sits near the centre of the picture."),
+sp(0.57,0.36,0.09,"Gentleman jockeys","The riders are gentleman jockeys, amateurs who raced for pleasure. Degas worked on the oil over a long period, so it is dated between 1876 and 1887."),
 sp(0.78,0.25,0.07,"Blue jockey","A jockey in a pale blue cap and jacket stands behind the group at the right. The cool colour contrasts with the reds nearby."),
 sp(0.1,0.3,0.12,"Jockey at left","At the far left a jockey in yellow rides on a bay horse across the grass. A faint puff of smoke hangs above him, and he gives the scene breadth."),
 sp(0.9,0.8,0.15,"Carriage wheel","A big yellow wheel and a dark carriage body cut across the lower right. The cut-off view puts us beside the carriage, as if we were part of the crowd."),
