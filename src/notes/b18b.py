@@ -53,7 +53,7 @@ N['Q19820317']=dict(src=[["Wikipedia: Villeneuve-la-Garenne (painting)", "https:
 sp(0.7,0.6,0.2,"Big tree trunk","A thick, dark trunk rises at the right in the foreground. Its heavy shape frames the view and sets off the bright village behind it."),
 sp(0.4,0.1,0.25,"Canopy of leaves","Leaves and branches hang over the top of the picture in dark and mid greens. They form a roof over the scene and filter the light."),
 sp(0.4,0.5,0.15,"Villeneuve-la-Garenne","Sisley visited Villeneuve-la-Garenne in 1872 and painted at least five pictures there. Durand-Ruel bought this one on 24 August 1872, soon after it was finished."),
-sp(0.4,0.7,0.2,"The Shchukin collection","Pyotr Shchukin acquired it in 1898 and Sergei Shchukin in 1912, and after the revolution it went to the Museum of Western Modern Art and in 1948 to the Hermitage."),
+sp(0.1,0.94,0.07,"Signature and date","Sisley signed and dated the canvas 1872. It later went to Moscow, owned first by Pyotr Shchukin and from 1912 by his brother Sergei; after the revolution it was nationalised, and since 1948 it has belonged to the Hermitage."),
 sp(0.3,0.72,0.07,"A sheltered view","The pale boat at the left adds a note of leisure. The still water between the trees and the village makes the far bank feel distant and private."),
 sp(0.5,0.92,0.12,"Shaded bank","The foreground bank is painted in shaded greens and warm browns with spots of sun. It gives a quiet, dappled frame below the water.")])
 
@@ -61,7 +61,7 @@ N['Q19820448']=dict(src=[["Wikipedia: View of Montmartre from Cit\u00e9 des Fleu
 sp(0.65,0.35,0.2,"A new district","The young trees held up by stakes show a district still being planted. Sisley painted it in spring 1869 from his apartment at 27 Cit\u00e9 des Fleurs in Batignolles."),
 sp(0.2,0.42,0.08,"Skyline","A tall tower and a few pale houses mark the skyline. It is one of the first Impressionist paintings to show Montmartre, surrounded by green."),
 sp(0.6,0.55,0.2,"Hill of Montmartre","The hill of Montmartre rises as a low, soft shape of houses and trees in the distance. Sisley shows it as a green, almost rural place."),
-sp(0.2,0.55,0.06,"Rousselin's gift","His friend Joseph-Auguste Rousselin gave it to the Mus\u00e9e de Grenoble in 1901, two years after Sisley's death. The cart and driver give life to the lawn."),
+sp(0.07,0.9,0.06,"Signature and date","The canvas is signed and dated 1869, painted from the flat in the Cit\u00e9 des Fleurs where Sisley lived with Eug\u00e9nie Lescouezec. His friend Joseph-Auguste Rousselin gave it to the Mus\u00e9e de Grenoble in 1901, two years after Sisley died."),
 sp(0.5,0.85,0.2,"Green lawn","A wide green lawn fills the foreground in lively strokes of green and brown. Its open space shows that the view is of a suburb on the edge of the city."),
 sp(0.5,0.15,0.3,"Cloudy sky","Scattered clouds float in a sky of blue and grey. Sisley gives it more attention than the buildings, in keeping with his interest in water and sky.")])
 

@@ -46,7 +46,7 @@ sp(0.51,0.13,0.1,"Top hat","A tall black hat sits on the head of the standing ma
 sp(0.52,0.23,0.08,"Face","The man's face is small and shadowed, with a brown beard and a pale patch on the cheek. He gazes slightly down and to the side."),
 sp(0.5,0.45,0.25,"A rag-picker","The sitter was a rag-picker named Collardet who haunted the area near the Louvre. Manet painted it about 1859, and it is often seen as his first major original painting."),
 sp(0.1,0.53,0.07,"Added later","Manet added the glass of absinthe later, to explain the picture's title. The painting is now in the Ny Carlsberg Glyptotek in Copenhagen, far from Paris."),
-sp(0.17,0.94,0.1,"Courbet's influence","Manet, a pupil of Thomas Couture who had set up his own studio in 1856, painted it in muted brown, grey and black tones, influenced by Courbet. The empty bottle is a plain sign of the man's habit."),
+sp(0.17,0.94,0.1,"Empty bottle","The bottle dropped at his feet is the plainest sign of his habit, and absinthe was then seen as morally ruinous. The Salon of 1859 rejected the picture, with only Delacroix voting for it, and Manet's old teacher Couture reportedly told him he had lost his moral sense."),
 sp(0.55,0.84,0.1,"Shoes","The man's dark shoes stand on a pale strip of floor, one turned out. They fix the figure to the ground and show his stance.")])
 
 N['Q2529703']=dict(src=[["Wikipedia: Portrait of Emile Zola", "https://en.wikipedia.org/wiki/Portrait_of_Emile_Zola"]],about="The writer \u00c9mile Zola sits sideways at a desk in a dark suit, turned from us toward an open book, with a crowded wall behind him: a Japanese screen at the left, a print of a Japanese wrestler, a reproduction of Manet's Olympia, and an inkwell, books and papers on the desk.\nManet submitted it to the 1868 Salon. At that time Zola was known as an art critic and as the author of the novel Th\u00e9r\u00e8se Raquin. The objects were chosen to speak of the two men's shared tastes: Spanish art, shown by an engraving after Vel\u00e1zquez, and Japanese prints, and the Olympia print recalls Zola's defence of Manet. It is in the Mus\u00e9e d'Orsay.",spots=[
@@ -61,7 +61,6 @@ N['Q2024709']=dict(src=[["Wikipedia: The Spanish Singer", "https://en.wikipedia.
 sp(0.5,0.12,0.1,"A first success","It was accepted at the 1861 Salon, where it was praised by Baudelaire and Gautier. The picture shows the influence of Vel\u00e1zquez and Spanish art."),
 sp(0.55,0.22,0.08,"Painted in the studio","Manet painted The Spanish Singer in 1860, in his studio, using a model and costume that he used again in another picture. It is also called Guitarrero."),
 sp(0.48,0.46,0.15,"Guitar","The guitar is held across his body, with its warm wood body and dark sound hole. It is the picture's central object and shows the subject."),
-sp(0.26,0.77,0.08,"Metropolitan Museum","The picture has belonged to the Metropolitan Museum of Art since 1949. The sharp lighting against the dark ground makes the figure stand out."),
 sp(0.9,0.84,0.07,"Props at his feet","A few props lie at his feet: a jug and onions, detail typical of Spanish still lifes. Manet painted them in a few warm strokes."),
 sp(0.82,0.94,0.06,"Onions","A few small onions and skins lie on the floor beside the jug. They are tiny still-life details that Manet painted in a few warm strokes.")])
 
