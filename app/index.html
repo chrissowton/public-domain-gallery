@@ -197,6 +197,7 @@ main{display:grid;grid-template-columns:minmax(0,2fr) minmax(360px,1fr);min-heig
 #grid .tile .im{cursor:zoom-in}
 #lcAdd{min-height:44px;padding:0 14px;border-radius:10px;border:1px solid var(--gilt);background:rgba(20,17,13,.85);color:var(--gilt);font-size:14px;font-weight:600}
 #lcAdd.on{background:var(--gilt);color:#1a140c}
+#lcOff{min-height:44px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:rgba(20,17,13,.85);color:var(--mute);font-size:14px}#lcOff[hidden]{display:none}
 #gsetIn{gap:10px}#gsetIn .field>label{margin-bottom:4px}
 .starters{gap:5px}.starters button{min-height:30px;padding:0 10px;font-size:13px;border-style:solid;border-color:var(--line)}
 .tiles{gap:5px}.tiles button{min-height:32px;padding:0 10px;font-size:13px;border-radius:999px}
@@ -295,6 +296,13 @@ body:has(#lc.show) #toast{bottom:84px}
 .modal .box{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:22px;width:min(520px,100%);display:grid;gap:12px}
 .modal h2{font-size:22px}
 .modal p{margin:0;color:var(--mute);font-size:15px}
+#hm .box{width:min(560px,100%);max-height:92vh;overflow-y:auto}#hm h3{margin:6px 0 0;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);font-weight:600}
+.hml{display:grid;gap:6px}.hmo{display:grid;grid-template-columns:24px 1fr;align-items:center;gap:4px 10px;border:1px solid var(--line);border-radius:10px;padding:9px 12px;cursor:pointer;min-height:44px}
+.hmo:has(input:checked){border-color:var(--gilt);background:rgba(212,171,85,.12)}.hmo.off{opacity:.45;cursor:not-allowed}
+.hmo input{margin:0;width:18px;height:18px;accent-color:var(--gilt)}.hmo b{font-weight:600}.hmo small{grid-column:2;color:var(--mute);font-size:13px;margin-top:-2px}
+#hm .hmf{display:grid;gap:4px;font-size:14px;color:var(--mute)}#hm .hmf input{min-height:42px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:0 12px;font-size:15px}
+#hm .hmn{color:var(--ink);background:rgba(212,171,85,.1);border-radius:10px;padding:10px 12px;font-size:14px;line-height:1.45}
+#galSw{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:10px}#galSw>span{font-weight:600}#galSw select{flex:1;min-width:150px;min-height:40px;border-radius:8px;border:1px solid var(--line);background:var(--bg2);padding:0 8px;font-size:14px;color:var(--ink)}#galSw button{min-height:40px;padding:0 14px}
 #shareLink{width:100%;min-height:44px;border-radius:8px;border:1px solid var(--line);background:var(--bg);padding:0 12px;font-size:14px}
 .row{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap}
 @media(max-width:900px){
@@ -523,7 +531,7 @@ body.showVisit #visit{display:flex}
      <div id="tlBox"><svg id="tlSvg" viewBox="0 0 280 40" preserveAspectRatio="none" aria-hidden="true"></svg><input type="range" id="tlA" aria-label="From year"><input type="range" id="tlB" aria-label="To year"></div>
      <div id="tlTicks" aria-hidden="true"></div>
     </div>
-    <div id="countRow"><div id="count">Loading the library…</div><button class="chip" id="fDet" aria-pressed="false" title="Only paintings with close-up details">✦ Close-ups only</button><button class="chip" id="fMine" aria-pressed="false" title="Only paintings hung in your gallery">In my gallery</button></div>
+    <div id="countRow"><div id="count">Loading the library…</div><button class="chip" id="fHang" title="Hang every painting that matches the filters in one of your galleries">＋ Hang all in a gallery…</button><button class="chip" id="fDet" aria-pressed="false" title="Only paintings with close-up details">✦ Close-ups only</button><button class="chip" id="fMine" aria-pressed="false" title="Only paintings hung in your gallery">In my gallery</button></div>
    </div>
    <div id="grid"></div>
   </section>
@@ -531,6 +539,7 @@ body.showVisit #visit{display:flex}
    <div id="planBar"><div><h2>Design your gallery</h2><span id="planSub">Everything here is about your own gallery. The paintings are on the other tab.</span></div><div class="sp"></div><button class="btn" id="planFull" type="button" aria-pressed="false"><span id="planFullT">⤢ Full screen</span></button></div>
    <div id="planIn">
     <section class="nbs" id="secStart"><h3><i>1</i>Start your gallery <button class="ib" type="button" aria-label="More information" data-t="Type a name, then either design your own gallery room by room, or copy one of the ready-made galleries and change anything you like.">i</button></h3>
+     <div id="galSw"><span>Your galleries</span><select id="gSel" aria-label="Switch to another of your galleries"></select><button class="btn" id="gNew" type="button">＋ New gallery</button><button class="btn" id="gDel" type="button" title="Delete this gallery" aria-label="Delete this gallery">🗑</button></div>
      <div class="two"><div class="field"><label for="gTitle">Gallery name</label><input id="gTitle" maxlength="70" placeholder="My gallery"></div>
      <div class="two"><div class="field"><label for="gFor">For</label><input id="gFor" maxlength="40" placeholder="Optional"></div><div class="field"><label for="gFrom">From</label><input id="gFrom" maxlength="40" placeholder="Optional"></div></div></div>
      <div class="seg" role="group" aria-label="How to start"><button type="button" id="stOwn" aria-pressed="true">Design my own</button><button type="button" id="stCopy" aria-pressed="false">Copy a ready-made gallery</button></div>
@@ -575,6 +584,7 @@ body.showVisit #visit{display:flex}
    <div id="arrIntroAuto"></div><textarea id="arrIntroOwn" maxlength="900" placeholder="Write a short introduction for this room. It appears on a panel by the entrance."></textarea></div>
  </div>
 </div>
+<div class="modal" id="hm" role="dialog" aria-modal="true" aria-labelledby="hmT"><div class="box" id="hmBox"></div></div>
 <div class="modal" id="shareM" role="dialog" aria-modal="true" aria-labelledby="shH">
  <div class="box">
   <h2 id="shH">Send your gallery</h2>
@@ -587,7 +597,7 @@ body.showVisit #visit{display:flex}
 
 <div id="lc" role="dialog" aria-modal="true" aria-label="Look closer">
  <div id="lcStage"><div id="lcWrap"><img id="lcImg" alt=""><div id="lcRing" class="ring"></div><div id="lcMk"></div></div>
-  <svg id="lcLines" aria-hidden="true"></svg><div id="lcLab"></div><div id="lcTools"><button id="lcIn" aria-label="Zoom in">+</button><button id="lcOut" aria-label="Zoom out">−</button><button id="lcFit" aria-label="Show whole painting" style="font-size:14px;padding:0 12px">Whole painting</button><button id="lcSpots" aria-pressed="true" style="font-size:14px;padding:0 12px">✦ Markers on</button><button id="lcMag" aria-pressed="false" style="font-size:14px;padding:0 12px" title="Magnifying glass: move it over the painting. Scroll to change the strength.">🔍 Magnify</button><button id="lcAdd" hidden></button><a id="lcFull" target="_blank" rel="noopener" title="Opens the original, full-resolution file on Wikimedia Commons">Full size ↗</a></div></div>
+  <svg id="lcLines" aria-hidden="true"></svg><div id="lcLab"></div><div id="lcTools"><button id="lcIn" aria-label="Zoom in">+</button><button id="lcOut" aria-label="Zoom out">−</button><button id="lcFit" aria-label="Show whole painting" style="font-size:14px;padding:0 12px">Whole painting</button><button id="lcSpots" aria-pressed="true" style="font-size:14px;padding:0 12px">✦ Markers on</button><button id="lcMag" aria-pressed="false" style="font-size:14px;padding:0 12px" title="Magnifying glass: move it over the painting. Scroll to change the strength.">🔍 Magnify</button><button id="lcAdd" hidden></button><button id="lcOff" hidden>− Take down</button><a id="lcFull" target="_blank" rel="noopener" title="Opens the original, full-resolution file on Wikimedia Commons">Full size ↗</a></div></div>
  <div id="lcLoupe" aria-hidden="true"></div>
  <aside id="lcSide"><button id="lcX" aria-label="Close">×</button><div id="lcInfo"></div></aside>
 </div>
@@ -695,11 +705,14 @@ let SPOTS=true;try{SPOTS=localStorage.getItem("gm-spots")!=="off"}catch(e){}
 const STYLES=[["ng","Victorian picture gallery","Damask walls, gilded frames and a skylit cove ceiling, like a great 19th-century picture gallery."],["louvre","Grand gallery","Marble columns, arched doorways and a long vaulted skylight, like a palace gallery."],["frick","Townhouse collection","Wood panelling, rugs and a chandelier, like a private collector's house."],["modern","Modern white gallery","White walls, polished concrete and track lighting."]];
 const th=id=>TH[id]||"data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7";
 let G=load()||blank();
+// All of the visitor's galleries live in this browser. G is the one open in the Design tab.
+let GALS=[G],AI=0;
+try{const gs=JSON.parse(localStorage.getItem("gm-gals")||"null");if(gs&&Array.isArray(gs.list)&&gs.list.length&&gs.ai>=0&&gs.ai<gs.list.length){GALS=gs.list;AI=gs.ai;G=GALS[AI]}}catch(e){}
 let act=0;
 
 function blank(){return{title:"",forN:"",fromN:"",style:"ng",hang:"classic",rooms:[{name:"Room one",c:0,items:[]}]}}
 function load(){try{const s=localStorage.getItem("gm-draft");return s?JSON.parse(s):null}catch(e){return null}}
-function save(){try{localStorage.setItem("gm-draft",JSON.stringify(G))}catch(e){}}
+function save(){GALS[AI]=G;try{localStorage.setItem("gm-draft",JSON.stringify(G));localStorage.setItem("gm-gals",JSON.stringify({list:GALS,ai:AI}))}catch(e){}}
 function toast(t){const e=$("toast");e.textContent=t;e.classList.add("show");clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove("show"),2200)}
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const total=()=>G.rooms.reduce((n,r)=>n+r.items.length,0);
@@ -810,7 +823,8 @@ $("lcMag").onclick=()=>lcMagSet(!LM.on);
  const up=e=>{pts.delete(e.pointerId);if(pts.size<2)pinch=null;if(!pts.size)st.classList.remove("drag")};
  st.addEventListener("pointerup",up);st.addEventListener("pointercancel",up)}
 addEventListener("resize",()=>{if(LC.id){lcLayout();lcSel(LC.sel,false)}});
-addEventListener("keydown",e=>{if(!LC.id)return;const n=NOTES[LC.id];if(e.key==="Escape"){if(LM.on)lcMagSet(false);else closeLC();e.stopPropagation()}
+addEventListener("keydown",e=>{if(!LC.id)return;const n=NOTES[LC.id],hmOpen=$("hm").classList.contains("show");if(e.key==="Escape"){if(hmOpen)closeHM();else if(LM.on)lcMagSet(false);else closeLC();e.stopPropagation()}
+ else if(hmOpen||e.target.closest&&e.target.closest("input,select,textarea")){}
  else if(n&&(e.key==="ArrowRight"||e.key==="ArrowDown")){e.preventDefault();lcSel((LC.sel+1)%n.spots.length)}
  else if(n&&(e.key==="ArrowLeft"||e.key==="ArrowUp")){e.preventDefault();lcSel(LC.sel<=0?n.spots.length-1:LC.sel-1)}},true);
 
@@ -876,6 +890,7 @@ for(const k in MSK){$(MSK[k][0]).onclick=()=>msOpen(k,$(MSK[k][1]).hidden);
  $(MSK[k][1]).addEventListener("change",e=>{const c=e.target;if(!c.matches("input[type=checkbox]"))return;const i=F[k].indexOf(c.value);if(c.checked&&i<0)F[k].push(c.value);else if(!c.checked&&i>=0)F[k].splice(i,1);refresh()})}
 document.addEventListener("pointerdown",e=>{if(!e.target.closest(".ms"))msOpen(null,false)});
 addEventListener("keydown",e=>{if(e.key==="Escape"&&document.querySelector(".msp:not([hidden])")){msOpen(null,false);e.stopPropagation()}},true);
+$("fHang").onclick=()=>openHang(gridList.map(r=>r.id));
 $("fDet").onclick=()=>{F.det=!F.det;refresh()};$("fMine").onclick=()=>{F.mine=!F.mine;refresh()};
 document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-clr]");if(!b)return;const k=b.dataset.clr;F[k]=Array.isArray(F[k])?[]:"";if(k==="q"){$("q").value="";hideSug()}refresh();if(k==="q")$("q").focus()});
 $("fAll").onclick=()=>{Object.assign(F,{mv:[],ar:[],kw:[],y0:null,y1:null,det:false,mine:false,q:""});$("q").value="";hideSug();refresh()};
@@ -913,6 +928,7 @@ function renderGrid(reset){
  gridN=Math.min(gridN,gridList.length);const st=g.scrollTop;
  const bits=[];if(F.q)bits.push(`matching “${F.q}”`);if(F.mv.length)bits.push(F.mv.join(" or "));if(F.ar.length)bits.push(F.ar.map(artLabel).join(" or "));if(F.kw.length)bits.push(F.kw.join(" or "));if(F.y0!==null||F.y1!==null)bits.push($("tlTxt").textContent);
  $("count").textContent=`${gridList.length} painting${gridList.length===1?"":"s"}`+(bits.length?" · "+bits.join(" · "):"");
+ {const h=$("fHang"),n=gridList.length;h.hidden=!n;h.textContent=n>CAP?`＋ Hang the first ${CAP} of these ${n} in a gallery…`:n===1?"＋ Hang this one in a gallery…":`＋ Hang all ${n} in a gallery…`}
  g.innerHTML=gridList.slice(0,gridN).map(tileHTML).join("")||`<div class="empty" style="grid-column:1/-1">No paintings match. Try loosening a filter, or press “All”.</div>`;g.scrollTop=st}
 $("grid").addEventListener("scroll",()=>{const g=$("grid");if(gridN<gridList.length&&g.scrollTop+g.clientHeight>g.scrollHeight-700){const a=gridN;gridN=Math.min(gridList.length,gridN+CHUNK);g.insertAdjacentHTML("beforeend",gridList.slice(a,gridN).map(tileHTML).join(""))}},{passive:true});
 function refresh(keepSlider){renderFilters();renderGrid(true)}
@@ -933,9 +949,70 @@ function toggle(id){
  else{const R=G.rooms[act];if(R.items.length>=MAXP){toast("This room is full. Add a new room for more.");return}R.items.push(id);toast("Hung in "+(R.name||"room "+(act+1)))}
  changed()}
 function changed(){save();renderFilters();renderGrid();renderPlan()}
+// ---------- your galleries, and the "Hang in…" picker ----------
+const ORD=["one","two","three","four","five","six","seven","eight"],CAP=48;
+const gcnt=g=>g.rooms.reduce((n,r)=>n+r.items.length,0),isEmptyG=g=>!(g.title||"").trim()&&g.rooms.length<=1&&gcnt(g)===0;
+const gname=(g,i)=>(g.title||"").trim()||"Untitled gallery"+(GALS.length>1?" "+(i+1):"");
+const rname=(g,k)=>(g.rooms[k]&&g.rooms[k].name)||"Room "+(k+1);
+function newRoomIn(g){g.rooms.push({name:"Room "+ORD[g.rooms.length],c:g.rooms.length%COLORS.length,items:[]});return g.rooms.length-1}
+function syncInputs(){$("gTitle").value=G.title||"";$("gFor").value=G.forN||"";$("gFrom").value=G.fromN||""}
+function renderGalSw(){$("gSel").innerHTML=GALS.map((g,i)=>`<option value="${i}">${esc(gname(g,i))} (${gcnt(g)} painting${gcnt(g)===1?"":"s"})</option>`).join("");$("gSel").value=AI;$("gDel").disabled=GALS.length<=1&&isEmptyG(G)}
+function setActive(i){GALS[AI]=G;AI=i;G=GALS[i];act=0;syncInputs();changed()}
+$("gSel").onchange=()=>setActive(+$("gSel").value);
+$("gNew").onclick=()=>{if(isEmptyG(G)){toast("This gallery is still empty. Start hanging paintings in it.");return}if(GALS.length>=12){toast("That is the most galleries you can keep. Delete one first.");return}GALS[AI]=G;GALS.push(blank());setActive(GALS.length-1);toast("A new gallery is open. Your other one is kept in the list.")};
+$("gDel").onclick=e=>{if(gcnt(G)&&!confirmInline(e.currentTarget))return;GALS.splice(AI,1);if(!GALS.length)GALS.push(blank());AI=Math.min(AI,GALS.length-1);G=GALS[AI];act=0;syncInputs();changed();toast("Gallery deleted")};
+// work out what hanging these paintings would do (nothing is changed here)
+function planHang(g,ri,ids){const single=ids.length===1,have=new Set(g.rooms.flatMap(r=>r.items));
+ let list=single?ids:ids.filter(id=>!have.has(id));const dupe=ids.length-list.length;let capped=0;if(!single&&list.length>CAP){capped=list.length-CAP;list=list.slice(0,CAP)}
+ const sim=g.rooms.map(r=>r.items.length),names=g.rooms.map((r,k)=>rname(g,k)),place=[];let k=ri;
+ if(k<0){sim.push(0);names.push("Room "+ORD[g.rooms.length]);k=sim.length-1}
+ for(const id of list){if(single&&g.rooms[k]&&g.rooms[k].items.includes(id))continue;
+  while(k>=0&&sim[k]>=MAXP){if(sim.length>=MAXR){k=-1;break}sim.push(0);names.push("Room "+ORD[sim.length-1]);k=sim.length-1}
+  if(k<0)break;sim[k]++;place.push([id,k])}
+ return{single,list,place,dupe,capped,over:list.length-place.length,names,sim,fresh:g.rooms.length}}
+const HM={ids:[],gi:0,ri:0};
+function hmSummary(g,pl){if(!pl.place.length)return pl.single?"This painting is already in that room.":"Nothing to hang: every one of these is already in this gallery, or there is no room left.";
+ const by=new Map();for(const [id,k] of pl.place)by.set(k,(by.get(k)||0)+1);
+ let t=pl.single?`It will hang in ${pl.names[pl.place[0][1]]}${pl.place[0][1]>=pl.fresh?" (a new room)":""}.`:`${pl.place.length} paintings: `+[...by].map(([k,n])=>`${n} in ${pl.names[k]}${k>=pl.fresh?" (new room)":""}`).join(", ")+".";
+ if(pl.dupe)t+=` ${pl.dupe} already in this gallery ${pl.dupe===1?"is":"are"} left as they are.`;
+ if(pl.capped)t+=` To keep a gallery manageable, one go hangs at most ${CAP}; ${pl.capped} more ${pl.capped===1?"was":"were"} left out. Narrow the filters or hang them in a second go.`;
+ if(pl.over)t+=` There is no space for ${pl.over} more (a gallery holds up to ${MAXR} rooms of ${MAXP}).`;
+ return t}
+function renderHM(){
+ const ids=HM.ids,single=ids.length===1,none=GALS.every(isEmptyG),canNew=!GALS.some(isEmptyG)&&GALS.length<12,isNew=HM.gi<0;
+ const g=isNew?blank():GALS[HM.gi];
+ if(isNew)HM.ri=0;else if(HM.ri>=g.rooms.length)HM.ri=0;
+ const pl=planHang(g,HM.ri,ids),needName=isNew||!(g.title||"").trim();
+ const old=$("hmName")?$("hmName").value:"";
+ $("hmBox").innerHTML=`<h2 id="hmT">Hang ${single?`“${esc(BY[ids[0]].t)}”`:ids.length>CAP?`the first ${CAP} of these ${ids.length} paintings`:`these ${ids.length} paintings`} in…</h2>`+
+  (none?`<p class="hmn">You haven't started a gallery yet, so this will start one for you. You can rename it and add more rooms in the Design tab.</p>`:"")+
+  `<h3>Which gallery</h3><div class="hml" role="radiogroup">`+GALS.map((x,i)=>`<label class="hmo"><input type="radio" name="hmg" value="${i}"${HM.gi===i?" checked":""}><b>${esc(gname(x,i))}${i===AI?" (open now)":""}</b><small>${isEmptyG(x)?"Empty":`${x.rooms.length} room${x.rooms.length>1?"s":""} · ${gcnt(x)} painting${gcnt(x)===1?"":"s"}`}</small></label>`).join("")+
+  (canNew?`<label class="hmo"><input type="radio" name="hmg" value="-1"${isNew?" checked":""}><b>＋ A new gallery</b><small>Your other galleries are kept</small></label>`:"")+`</div>`+
+  (needName?`<label class="hmf">Name for the gallery <input id="hmName" maxlength="70" placeholder="My gallery" value="${esc(old)}"></label>`:"")+
+  `<h3>Which room</h3><div class="hml" role="radiogroup">`+(isNew?`<label class="hmo"><input type="radio" name="hmr" value="0" checked><b>Room one</b><small>The first room of the new gallery</small></label>`
+   :g.rooms.map((R,k)=>{const full=R.items.length>=MAXP;return `<label class="hmo${full&&single?" off":""}"><input type="radio" name="hmr" value="${k}"${HM.ri===k?" checked":""}${full&&single?" disabled":""}><b>${esc(rname(g,k))}</b><small>${R.items.length} of ${MAXP} paintings${full?single?" · full":" · full, the rest will go into a new room":""}</small></label>`}).join("")+
+   (g.rooms.length<MAXR?`<label class="hmo"><input type="radio" name="hmr" value="-1"${HM.ri===-1?" checked":""}><b>＋ A new room</b><small>Room ${ORD[g.rooms.length]}</small></label>`:""))+`</div>`+
+  `<p class="hmn" id="hmPlan">${esc(hmSummary(g,pl))}</p><div class="row"><button class="btn" id="hmCancel" type="button">Cancel</button><button class="btn main" id="hmGo" type="button"${pl.place.length?"":" disabled"}>Hang ${single?"it":pl.place.length}</button></div>`;
+ const nm=$("hmName");if(nm)nm.oninput=()=>{}}
+function openHang(ids){ids=[...new Set(ids)].filter(id=>BY[id]);if(!ids.length)return;HM.ids=ids;HM.gi=AI;HM.ri=Math.min(act,G.rooms.length-1);
+ if(ids.length===1&&G.rooms[HM.ri]&&G.rooms[HM.ri].items.length>=MAXP)HM.ri=G.rooms.findIndex(r=>r.items.length<MAXP);renderHM();$("hm").classList.add("show");const b=$("hmGo");if(b)b.focus()}
+const closeHM=()=>$("hm").classList.remove("show");
+$("hm").addEventListener("click",e=>{if(e.target===$("hm")||e.target.closest("#hmCancel"))closeHM()});
+$("hm").addEventListener("change",e=>{const t=e.target;if(t.name==="hmg"){HM.gi=+t.value;HM.ri=HM.gi<0?0:Math.min(act,GALS[HM.gi].rooms.length-1);if(HM.gi>=0&&HM.ids.length===1&&GALS[HM.gi].rooms[HM.ri].items.length>=MAXP)HM.ri=Math.max(0,GALS[HM.gi].rooms.findIndex(r=>r.items.length<MAXP));renderHM()}else if(t.name==="hmr"){HM.ri=+t.value;renderHM()}});
+$("hm").addEventListener("click",e=>{if(!e.target.closest("#hmGo"))return;let g;
+ if(HM.gi<0){if(GALS.length>=12)return;g=blank();GALS[AI]=G;GALS.push(g);AI=GALS.length-1;G=g;HM.gi=AI;HM.ri=0}else g=GALS[HM.gi];
+ const nm=$("hmName"),typed=nm?nm.value.trim():"";if(typed&&!(g.title||"").trim())g.title=typed;
+ const pl=planHang(g,HM.ri,HM.ids);if(!pl.place.length){closeHM();return}
+ while(g.rooms.length<pl.names.length)newRoomIn(g);
+ for(const [id,k] of pl.place){for(const r of g.rooms){const j=r.items.indexOf(id);if(j>=0)r.items.splice(j,1)}g.rooms[k].items.push(id)}
+ const first=pl.place[0][1],where=`${rname(g,first)} of “${gname(g,GALS.indexOf(g))}”`;
+ if(g===G){act=first;syncInputs()}
+ closeHM();changed();if(LC.id)updLcAdd();
+ toast(pl.single?`Hung in ${where}`:`Hung ${pl.place.length} paintings, starting in ${where}`+(pl.capped||pl.over?`. ${pl.capped+pl.over} left out.`:""))});
+addEventListener("keydown",e=>{if(e.key==="Escape"&&!LC.id&&$("hm").classList.contains("show"))closeHM()});
 
 // ---------- hanging plan ----------
-["gTitle","gFor","gFrom"].forEach((k,i)=>{const f=["title","forN","fromN"][i];$(k).value=G[f]||"";$(k).oninput=e=>{G[f]=e.target.value;save()}});
+["gTitle","gFor","gFrom"].forEach((k,i)=>{const f=["title","forN","fromN"][i];$(k).value=G[f]||"";$(k).oninput=e=>{G[f]=e.target.value;save();renderGalSw()}});
 function renderStyles(){
  const hg=G.hang||"classic",st=G.style||"ng";
  $("hangs").innerHTML=HANG_LIST.map(([k,t,d])=>`<button data-hg="${k}" data-tip="${esc(d)}" aria-pressed="${hg===k}">${t}</button>`).join("");
@@ -947,7 +1024,7 @@ $("hangs").onclick=e=>{const b=e.target.closest("[data-hg]");if(!b)return;G.hang
 $("stys").onclick=e=>{const b=e.target.closest("[data-sty]");if(!b)return;G.style=b.dataset.sty;save();renderStyles()};
 const PRESETS=()=>{const out=[];(STARTERS||[]).forEach((s,i)=>s.rooms.forEach((R,j)=>out.push({k:i+":"+j,label:R.name+" ("+s.title+")",R})));return out};
 
-function useGallery(s,go){G={title:s.title,style:s.style||G.style||"ng",hang:s.hang||G.hang||"classic",forN:G.forN,fromN:G.fromN,rooms:s.rooms.map(R=>Object.assign({},R,{items:R.items.filter(id=>BY[id])}))};act=0;$("gTitle").value=G.title;changed();setStart("own");if(go)setTab("plan");toast(`“${s.title}” is copied. Change anything you like.`)}
+function useGallery(s,go){const had=!isEmptyG(G);if(had){GALS[AI]=G;GALS.push(null);AI=GALS.length-1}G={title:s.title,style:s.style||G.style||"ng",hang:s.hang||G.hang||"classic",forN:G.forN,fromN:G.fromN,rooms:s.rooms.map(R=>Object.assign({},R,{items:R.items.filter(id=>BY[id])}))};act=0;GALS[AI]=G;syncInputs();changed();setStart("own");if(go)setTab("plan");toast(had?`“${s.title}” is copied as a new gallery. Your other gallery is kept.`:`“${s.title}” is copied. Change anything you like.`)}
 let VCAT="All";
 const gcount=g=>g.rooms.reduce((a,r)=>a+r.items.filter(id=>BY[id]).length,0);
 const thSp=id=>`<span style="background-image:url('${TH[id]||""}')"></span>`;
@@ -1065,7 +1142,7 @@ function addRoomQuiet(){G.rooms.push({name:"Room "+["one","two","three","four","
 $("rp").addEventListener("input",e=>{if(e.target.matches("[data-setq]")){ARRI.q=e.target.value;const pos=e.target.selectionStart;renderRoom();const i=$("rp").querySelector("[data-setq]");if(i){i.focus();i.setSelectionRange(pos,pos)}}});
 $("rp").addEventListener("dragstart",e=>{const t=e.target.closest&&e.target.closest(".t[data-tid]");if(!t)return;e.dataTransfer.setData("text/plain","mv:"+act+":"+t.dataset.tid);e.dataTransfer.effectAllowed="move"});
 function renderPlan(){
- const n=total();renderStyles();$("tCount").textContent=n?`(${n})`:"";
+ const n=total();renderStyles();renderGalSw();$("tCount").textContent=n?`(${n})`:"";
  $("walkBtn").disabled=$("shareBtn").disabled=n===0;
  if(act>=G.rooms.length)act=G.rooms.length-1;
  $("rN").textContent=G.rooms.length+(G.rooms.length>1?" rooms":" room");
@@ -1234,10 +1311,12 @@ $("arrIntroMode").onclick=e=>{const b=e.target.closest("[data-im]");if(!b)return
 $("arrIntroOwn").oninput=e=>{G.rooms[ARR.k].intro=e.target.value;save()};
 addEventListener("resize",()=>{if(ARR.k>=0)renderArr()});
 
-function updLcAdd(){const b=$("lcAdd");if(!b)return;const id=LC.id,inWalk=$("walk").classList.contains("show");if(!id||inWalk){b.hidden=true;return}
- const k=roomOfItem(id),nm=i=>G.rooms[i]&&G.rooms[i].name?`“${G.rooms[i].name}”`:"room "+(i+1);b.hidden=false;b.classList.toggle("on",k>=0);b.textContent=k>=0?`− Take down from ${nm(k)}`:`+ Hang in ${nm(act)}`}
+function updLcAdd(){const b=$("lcAdd"),o=$("lcOff");if(!b)return;const id=LC.id,inWalk=$("walk").classList.contains("show");if(!id||inWalk){b.hidden=o.hidden=true;return}
+ const k=roomOfItem(id),nm=i=>G.rooms[i]&&G.rooms[i].name?`“${G.rooms[i].name}”`:"room "+(i+1);b.hidden=false;b.classList.toggle("on",k>=0);o.hidden=k<0;
+ b.textContent=k>=0?`✓ Hung in ${nm(k)} · change…`:"+ Hang in…"}
 {const _o=openLC;openLC=function(id,spot){_o(id,spot);updLcAdd()}}
-$("lcAdd").onclick=()=>{if(LC.id){toggle(LC.id);updLcAdd()}};
+$("lcAdd").onclick=()=>{if(LC.id)openHang([LC.id])};
+$("lcOff").onclick=()=>{if(LC.id){toggle(LC.id);updLcAdd()}};
 // ---------- walk-through ----------
 let W3=null;
 $("walkBtn").onclick=()=>openWalk(G,false);
