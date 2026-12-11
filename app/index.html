@@ -271,7 +271,7 @@ main{display:grid;grid-template-columns:minmax(0,2fr) minmax(360px,1fr);min-heig
 .tile .fav{position:absolute;left:8px;top:166px;width:32px;height:32px;border-radius:50%;background:rgba(21,19,15,.85);display:grid;place-items:center;font-size:18px;line-height:1;color:var(--ink);opacity:0;transition:opacity .15s}
 .tile:hover .fav,.tile:focus-visible .fav,.tile .fav.on{opacity:1}.tile .fav.on{color:#e8607a}
 @media (pointer:coarse){.tile .fav{opacity:1}}
-#fFav[aria-pressed=true]{background:#e8607a;border-color:#e8607a;color:#fff}#fFav b{font-weight:600}
+.colw{display:inline-flex;align-items:center;gap:6px;color:var(--mute);font-size:13px}.colw select{background:var(--bg2);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:7px 12px;font:inherit;font-size:14px}.colw select.set{border-color:var(--gilt);color:var(--gilt)}#fFav[aria-pressed=true]{background:#e8607a;border-color:#e8607a;color:#fff}#fFav b{font-weight:600}
 #lcAct #lcFav.on{border-color:#e8607a;color:#e8607a}
 .smlist{display:grid;gap:8px;max-height:40vh;overflow-y:auto}.smrow{display:grid;grid-template-columns:1fr auto auto;gap:8px;align-items:center;border:1px solid var(--line);border-radius:10px;padding:8px 10px}.smrow small{display:block;color:var(--mute);font-size:12.5px}.smrow .btn{min-height:38px;padding:0 12px}#sm .box{width:min(620px,100%);max-height:92vh;overflow-y:auto}
 .stud{margin:12px 0 0;padding:10px 12px;border:1px solid var(--gilt);border-radius:10px;background:rgba(212,171,85,.08)}.studt{font-weight:700;color:var(--gilt);font-size:14px}.stud p,.edit>p{margin:4px 0 8px;color:var(--mute);font-size:13px}
@@ -574,7 +574,7 @@ body.showVisit #visit{display:flex}
      <div id="tlBox"><svg id="tlSvg" viewBox="0 0 280 40" preserveAspectRatio="none" aria-hidden="true"></svg><input type="range" id="tlA" aria-label="From year"><input type="range" id="tlB" aria-label="To year"></div>
      <div id="tlTicks" aria-hidden="true"></div>
     </div>
-    <div id="countRow"><div id="count">Loading the library…</div><button class="chip" id="fStudio" title="Your own notes and hotspots: see, back up and share them">✎ My studio <b id="stN"></b></button><button class="chip" id="fFav" aria-pressed="false" title="Only the paintings you have marked as favourites">♥ Favourites <b id="favN"></b></button><button class="chip" id="fHang" title="Hang every painting that matches the filters in one of your galleries">＋ Hang all in a gallery…</button><button class="chip" id="fMy" aria-pressed="false" hidden title="Only the paintings you added yourself">🖼 My paintings <b id="myN"></b></button><button class="chip" id="fSc" aria-pressed="false" title="Only statues and other sculptures, which you can walk round in 3D">🗿 Statues only</button><button class="chip" id="fDet" aria-pressed="false" title="Only paintings with close-up details">✦ Close-ups only</button><button class="chip" id="fMine" aria-pressed="false" title="Only paintings hung in your gallery">In my gallery</button></div>
+    <div id="countRow"><div id="count">Loading the library…</div><label class="colw" title="Show everything, or only the paintings you have collected or changed"><span>Show</span><select id="fCol" aria-label="Show"></select></label><button class="chip" id="fHang" title="Hang every painting that matches the filters in one of your galleries">＋ Hang all in a gallery…</button><button class="chip" id="fSc" aria-pressed="false" title="Only statues and other sculptures, which you can walk round in 3D">🗿 Statues only</button><button class="chip" id="fStudio" title="Back up or restore your favourites, notes and uploaded paintings">⚙ Backup &amp; restore</button></div>
    </div>
    <div id="grid"></div>
   </section>
@@ -900,7 +900,7 @@ async function importStudio(text){let o;try{o=JSON.parse(text)}catch(e){return"T
  let fv=0;if(Array.isArray(o.favourites))for(const id of o.favourites)if(BY[id]&&!FAVS.has(id)){FAVS.add(id);fv++}
  saveStudio();saveFavs();for(const id in STUDIO)syncNote(id);return`Imported: ${pAdded?pAdded+" of your paintings, ":""}${added} notes new, ${newer} replaced with the newer copy, ${kept} kept because yours was newer`+(fv?`, ${fv} favourites added`:"")+(skipped?`, ${skipped} skipped`:"")+(pSkip?`, ${pSkip} paintings skipped`:"")+"."}
 function renderSM(msg){const ids=Object.keys(STUDIO).filter(id=>BY[id]).sort((a,b)=>STUDIO[b].t-STUDIO[a].t);
- $("smBox").innerHTML=`<h2 id="smT">My studio</h2><p>Your own introductions and hotspots, and your favourites. They are kept in this browser on this device. They stay until you clear this browser's site data, so use <b>Export</b> to keep a copy and to move them to another device. There is no account.</p>
+ $("smBox").innerHTML=`<h2 id="smT">Backup &amp; restore</h2><p>Your own introductions and hotspots, and your favourites. They are kept in this browser on this device. They stay until you clear this browser's site data, so use <b>Export</b> to keep a copy and to move them to another device. There is no account.</p>
  ${msg?`<p class="hmn">${esc(msg)}</p>`:""}
  <div class="smlist">${ids.length?ids.map(id=>`<div class="smrow"><div><b>${esc(BY[id].t)}</b><small>${esc(BY[id].a||"")} · edited ${esc(new Date(STUDIO[id].t).toLocaleDateString())} · ${STUDIO[id].spots.length} hotspot${STUDIO[id].spots.length===1?"":"s"}</small></div><button type="button" class="btn" data-smopen="${esc(id)}">Open</button><button type="button" class="btn" data-smdel="${esc(id)}" aria-label="Delete">🗑</button></div>`).join(""):`<p class="edhint">Nothing here yet. Open a painting and press “✎ Studio”.</p>`}</div>
  <p>${FAVS.size} favourite${FAVS.size===1?"":"s"} saved. ${myCount()} of your own painting${myCount()===1?"":"s"} (the pictures too are kept only in this browser and are included in Export).</p>
@@ -914,7 +914,7 @@ $("sm").addEventListener("click",e=>{const t=e.target;if(t===$("sm")||t.closest(
  const d=t.closest("[data-smdel]");if(d){if(!d.dataset.sure){d.dataset.sure=1;d.textContent="Sure?";return}delete STUDIO[d.dataset.smdel];syncNote(d.dataset.smdel);saveStudio();renderSM();renderGrid();updStN()}});
 $("sm").addEventListener("change",e=>{if(e.target.id!=="smFile"||!e.target.files[0])return;const f=e.target.files[0];if(f.size>80e6){renderSM("That file is too large.");return}
  f.text().then(importStudio).then(m=>{renderSM(m);renderGrid();updStN();if(LC.id)lcRender()})});
-function updStN(){const n=Object.keys(STUDIO).length;$("stN").textContent=n?`(${n})`:""}
+function updStN(){updCol()}
 function saveStudio(){try{updStN();localStorage.setItem("gm-studio",JSON.stringify(STUDIO));if(navigator.storage&&navigator.storage.persist)navigator.storage.persist()}catch(e){toast("This browser would not let the studio save. Use Export to keep a copy.")}}
 const asNote=o=>({about:o.about||"",spots:o.spots,studio:true,src:[],author:o.author||""});
 function noteFor(id){if(EDIT&&EDIT.id===id)return EDIT.draft;if(SHARED&&SHARED.id===id&&!VIEWSTD.has(id))return SHARED.note;if(STUDIO[id]&&!VIEWSTD.has(id)&&!(SHARED&&SHARED.id===id))return asNote(STUDIO[id]);return STD[id]||null}
@@ -1047,7 +1047,7 @@ addEventListener("keydown",e=>{if(!LC.id)return;const n=NOTES[LC.id],hmOpen=$("h
 
 // ---------- library ----------
 let TAGS={};
-const F={my:false,sc:false,fav:false,rec:null,mv:[],ar:[],kw:[],y0:null,y1:null,det:false,mine:false,q:""};
+const F={notes:false,my:false,sc:false,fav:false,rec:null,mv:[],ar:[],kw:[],y0:null,y1:null,det:false,mine:false,q:""};
 const YMIN=-500,YMAX=1935,BIN=25,YKNEE=1400,PKNEE=.16,YLOG=60;
 // Timeline scale: 1400 onwards is linear; before 1400 the years are squeezed on a log-style scale so antiquity fits at the left.
 const yPos=y=>{y=Math.max(YMIN,Math.min(YMAX,y));return y>=YKNEE?PKNEE+(1-PKNEE)*(y-YKNEE)/(YMAX-YKNEE):PKNEE*(1-Math.log1p((YKNEE-y)/YLOG)/Math.log1p((YKNEE-YMIN)/YLOG))};
@@ -1059,19 +1059,19 @@ function nameParts(a){if(NAMEFIX[a])return NAMEFIX[a];let t=a.split(" "),suf="";
 const cap1=x=>x.charAt(0).toUpperCase()+x.slice(1);
 const artLabel=a=>{const [sn,gv]=nameParts(a);return cap1(sn)+(gv?", "+gv:"")};
 const yrText=y=>y<0?`${-y} BC`:String(y);
-const pass={my:r=>!F.my||r.u,sc:r=>!F.sc||r.sc,fav:r=>!F.fav||FAVS.has(r.id),mv:r=>!F.mv.length||F.mv.some(m=>r.m.includes(m)),ar:r=>!F.ar.length||F.ar.includes(r.a),kw:r=>!F.kw.length||F.kw.some(k=>r.k.includes(k)),yr:r=>(F.y0===null||r.yr>=F.y0)&&(F.y1===null||r.yr<=F.y1),det:r=>!F.det||!!NOTES[r.id],mine:r=>!F.mine||roomOfItem(r.id)>=0,q:r=>!F.q||r.s.includes(F.q)};
+const pass={notes:r=>!F.notes||!!STUDIO[r.id],my:r=>!F.my||r.u,sc:r=>!F.sc||r.sc,fav:r=>!F.fav||FAVS.has(r.id),mv:r=>!F.mv.length||F.mv.some(m=>r.m.includes(m)),ar:r=>!F.ar.length||F.ar.includes(r.a),kw:r=>!F.kw.length||F.kw.some(k=>r.k.includes(k)),yr:r=>(F.y0===null||r.yr>=F.y0)&&(F.y1===null||r.yr<=F.y1),det:r=>!F.det||!!NOTES[r.id],mine:r=>!F.mine||roomOfItem(r.id)>=0,q:r=>!F.q||r.s.includes(F.q)};
 const PK=Object.keys(pass);
 const matches=r=>PK.every(k=>pass[k](r));
 const listWithout=ex=>LIB.filter(r=>PK.every(k=>k===ex||pass[k](r)));
 function tally(list,f){const c=new Map();for(const r of list)for(const v of f(r))c.set(v,(c.get(v)||0)+1);return c}
-const anyFilter=()=>!!(F.my||F.sc||F.fav||F.rec||F.mv.length||F.ar.length||F.kw.length||F.q||F.det||F.mine||F.y0!==null||F.y1!==null);
+const anyFilter=()=>!!(F.notes||F.my||F.sc||F.fav||F.rec||F.mv.length||F.ar.length||F.kw.length||F.q||F.det||F.mine||F.y0!==null||F.y1!==null);
 function renderFilters(){
  const cm=tally(listWithout("mv"),r=>r.m),ca=tally(listWithout("ar"),r=>[r.a]),ck=tally(listWithout("kw"),r=>r.k);
  setMS("mv","All movements",MVORDER.filter(m=>cm.get(m)||F.mv.includes(m)).map(m=>[m,m,cm.get(m)||0]));
  setMS("ar","All artists",[...new Set([...ca.keys(),...F.ar])].filter(Boolean).map(a=>[a,artLabel(a),ca.get(a)||0]).sort((x,y)=>x[1].localeCompare(y[1],"en",{sensitivity:"base"})));
  setMS("kw","All keywords",[...new Set([...ck.keys(),...F.kw])].map(k=>[k,k,ck.get(k)||0]).sort((x,y)=>x[0].localeCompare(y[0],"en",{sensitivity:"base"})));
  for(const [k,id] of [["mv","fwMv"],["ar","fwAr"],["kw","fwKw"]])$(id).classList.toggle("set",F[k].length>0);$("qw").classList.toggle("set",!!F.q);
- $("fDet").setAttribute("aria-pressed",F.det);$("fSc").setAttribute("aria-pressed",F.sc);$("fMy").setAttribute("aria-pressed",F.my);$("fFav").setAttribute("aria-pressed",F.fav);$("favN").textContent=FAVS.size?`(${FAVS.size})`:"";$("fMine").setAttribute("aria-pressed",F.mine);
+ $("fSc").setAttribute("aria-pressed",F.sc);updCol();
  $("fAll").disabled=!anyFilter();
  renderTimeline()}
 // timeline
@@ -1112,10 +1112,15 @@ document.addEventListener("pointerdown",e=>{if(!e.target.closest(".ms"))msOpen(n
 addEventListener("keydown",e=>{if(e.key==="Escape"&&document.querySelector(".msp:not([hidden])")){msOpen(null,false);e.stopPropagation()}},true);
 $("fHang").onclick=()=>openHang(gridList.map(r=>r.id));
 $("fSc").onclick=()=>{F.sc=!F.sc;refresh()};
-$("fFav").onclick=()=>{F.fav=!F.fav;refresh()};
-$("fDet").onclick=()=>{F.det=!F.det;refresh()};$("fMine").onclick=()=>{F.mine=!F.mine;refresh()};
+const COLS=[["","All paintings"],["fav","♥ My favourites"],["up","⬆ My uploads"],["notes","✎ With my own notes"],["gal","In the gallery I am designing"]];
+const colOf=()=>F.fav?"fav":F.my?"up":F.notes?"notes":F.mine?"gal":"";
+function setCol(v){F.fav=v==="fav";F.my=v==="up";F.notes=v==="notes";F.mine=v==="gal";refresh()}
+function updCol(){const sel=$("fCol");if(!sel)return;const n={fav:[...FAVS].filter(id=>BY[id]).length,up:myCount(),notes:Object.keys(STUDIO).filter(id=>BY[id]&&!BY[id].u).length,gal:G.rooms.reduce((a,R)=>a+R.items.length,0)};
+ const sig=JSON.stringify(n)+colOf();if(sel.dataset.sig===sig)return;sel.dataset.sig=sig;sel.innerHTML=COLS.map(([v,l])=>`<option value="${v}"${colOf()===v?" selected":""}>${l}${v?` (${n[v]})`:""}</option>`).join("");sel.classList.toggle("set",!!colOf())}
+$("fCol").onchange=e=>setCol(e.target.value);
+
 document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-clr]");if(!b)return;const k=b.dataset.clr;F[k]=Array.isArray(F[k])?[]:"";if(k==="q"){$("q").value="";hideSug()}refresh();if(k==="q")$("q").focus()});
-$("fAll").onclick=()=>{F.rec=null;$("rq").value="";Object.assign(F,{my:false,sc:false,fav:false,mv:[],ar:[],kw:[],y0:null,y1:null,det:false,mine:false,q:""});$("q").value="";hideSug();refresh()};
+$("fAll").onclick=()=>{F.rec=null;$("rq").value="";Object.assign(F,{notes:false,my:false,sc:false,fav:false,mv:[],ar:[],kw:[],y0:null,y1:null,det:false,mine:false,q:""});$("q").value="";hideSug();refresh()};
 // search with suggestions
 let SUG=[],sugI=-1;
 function hideSug(){$("sug").classList.remove("show");$("q").setAttribute("aria-expanded","false");sugI=-1}
@@ -1133,7 +1138,7 @@ function buildSug(q){
 function showSug(){const q=$("q").value.trim().toLowerCase();if(!q){hideSug();return}SUG=buildSug(q);const el=$("sug");
  el.innerHTML=SUG.map((x,i)=>x.head?`<h4>${x.head}</h4>`:`<button role="option" data-i="${i}">${hl(x.t,q)}${x.sub?`<small>${esc(x.sub)}</small>`:""}</button>`).join("")||`<h4>No suggestions</h4>`;el.classList.add("show");$("q").setAttribute("aria-expanded","true");sugI=-1}
 function pickSug(x){hideSug();$("q").value="";F.q="";
- if(x.type==="fav"){F.fav=true;refresh();return}
+ if(x.type==="fav"){setCol("fav");return}
  if(x.type==="ti"){openLC(x.v,-1);refresh();return}
  const L=x.type==="ar"?F.ar:x.type==="mv"?F.mv:F.kw;if(!L.includes(x.v))L.push(x.v);refresh()}
 function moveSug(d){const b=[...$("sug").querySelectorAll("button")];if(!b.length)return;sugI=(sugI+d+b.length)%b.length;b.forEach((e,i)=>e.classList.toggle("on",i===sugI));b[sugI].scrollIntoView({block:"nearest"})}
@@ -1163,12 +1168,12 @@ function recGo(){const terms=recTerms($("rq").value);if(!terms.length){$("recMsg
  const n=Math.max(1,Math.min(200,Math.round(+$("rn").value)||20));$("rn").value=n;F.rec={terms,n,found:0};refresh()}
 $("fRec").onclick=()=>{const o=$("rec").hidden;$("rec").hidden=!o;$("fRec").setAttribute("aria-pressed",o);if(o)$("rq").focus()};
 $("rGo").onclick=recGo;$("rClr").onclick=()=>{F.rec=null;$("rq").value="";refresh()};$("rq").onkeydown=e=>{if(e.key==="Enter"){e.preventDefault();recGo()}};$("rn").onkeydown=e=>{if(e.key==="Enter"){e.preventDefault();recGo()}};
-function renderGrid(reset){
+function renderGrid(reset){updCol();
  gridList=LIB.filter(matches);if(F.rec)gridList=recRank(gridList);else RECINFO=new Map();
  $("recMsg").textContent=F.rec?(gridList.length?`Showing the best ${gridList.length} of ${F.rec.found} painting${F.rec.found===1?"":"s"} that mention ${F.rec.terms.map(t=>"“"+t+"”").join(", ")}. Matching more of your words ranks higher.`:"Nothing matches those words with the filters you have set. Try other words or press Reset all."):"";const g=$("grid");
  if(reset){gridN=CHUNK;g.scrollTop=0}else gridN=Math.max(gridN,CHUNK);
  gridN=Math.min(gridN,gridList.length);const st=g.scrollTop;
- const bits=[];if(F.my)bits.push("your own paintings");if(F.sc)bits.push("statues and sculptures");if(F.fav)bits.push("your favourites");if(F.rec)bits.unshift(`best matches for “${F.rec.terms.join(", ")}”`);if(F.q)bits.push(`matching “${F.q}”`);if(F.mv.length)bits.push(F.mv.join(" or "));if(F.ar.length)bits.push(F.ar.map(artLabel).join(" or "));if(F.kw.length)bits.push(F.kw.join(" or "));if(F.y0!==null||F.y1!==null)bits.push($("tlTxt").textContent);
+ const bits=[];if(F.notes)bits.push("paintings you have written notes for");if(F.mine)bits.push("paintings in your gallery");if(F.my)bits.push("your own paintings");if(F.sc)bits.push("statues and sculptures");if(F.fav)bits.push("your favourites");if(F.rec)bits.unshift(`best matches for “${F.rec.terms.join(", ")}”`);if(F.q)bits.push(`matching “${F.q}”`);if(F.mv.length)bits.push(F.mv.join(" or "));if(F.ar.length)bits.push(F.ar.map(artLabel).join(" or "));if(F.kw.length)bits.push(F.kw.join(" or "));if(F.y0!==null||F.y1!==null)bits.push($("tlTxt").textContent);
  $("count").textContent=`${gridList.length} painting${gridList.length===1?"":"s"}`+(bits.length?" · "+bits.join(" · "):"");
  {const h=$("fHang"),n=gridList.length;h.hidden=!n;h.textContent=n>CAP?`＋ Hang the first ${CAP} of these ${n} in a gallery…`:n===1?"＋ Hang this one in a gallery…":`＋ Hang all ${n} in a gallery…`}
  g.innerHTML=gridList.slice(0,gridN).map(tileHTML).join("")||`<div class="empty" style="grid-column:1/-1">No paintings match. Try loosening a filter, or press “All”.</div>`;g.scrollTop=st}
@@ -1193,7 +1198,7 @@ function toggle(id){
  changed()}
 function toggleFav(id){if(FAVS.has(id)){FAVS.delete(id);toast("Removed from your favourites")}else{FAVS.add(id);toast("Added to your favourites")}saveFavs();
  const t=document.querySelector(`.tile[data-id="${id}"] .fav`);if(t){const on=FAVS.has(id);t.classList.toggle("on",on);t.textContent=on?"♥":"♡";t.setAttribute("aria-pressed",on)}
- updFavBtn();$("favN").textContent=FAVS.size?`(${FAVS.size})`:"";if(F.fav)refresh()}
+ updFavBtn();updCol();if(F.fav)refresh()}
 function updFavBtn(){const b=$("lcFav");if(!b||!LC.id)return;const on=FAVS.has(LC.id);b.textContent=on?"♥ Favourite":"♡ Favourite";b.setAttribute("aria-pressed",on);b.classList.toggle("on",on)}
 function changed(){save();renderFilters();renderGrid();renderPlan()}
 // ---------- your galleries, and the "Hang in…" picker ----------
@@ -2422,7 +2427,7 @@ function myForget(id){const r=BY[id];if(r){const i=LIB.indexOf(r);if(i>=0)LIB.sp
  for(const g of GALS)for(const R of g.rooms||[]){R.items=(R.items||[]).filter(x=>x!==id);if(R.pos)delete R.pos[id]}
  saveStudio();saveFavs();save()}
 function myRefresh(){updMyChip();refresh(true);renderPlan()}
-function updMyChip(){const n=myCount();$("fMy").hidden=!n;$("myN").textContent=n?`(${n})`:"";$("fMy").setAttribute("aria-pressed",F.my)}
+function updMyChip(){updCol()}
 const UM={id:null,file:null,busy:false};
 function umHTML(msg){const r=UM.id?BY[UM.id]:null,rec=r||{},nm=(()=>{try{return localStorage.getItem("gm-studio-name")||""}catch(e){return""}})(),h=r&&r.h?r.h:"",w=r&&r.w?r.w:"";
  return `<h2 id="umT">${r?"Painting details":"Add my own painting"}</h2>
@@ -2460,7 +2465,6 @@ $("um").addEventListener("click",async e=>{const t=e.target;if(t===$("um")||t.cl
   if(navigator.storage&&navigator.storage.persist)navigator.storage.persist();
   umClose();myRefresh();openLC(id,-1);lcEdit();toast("Added. Use “Add a hotspot” to point things out.")}
  catch(x){UM.busy=false;sv.textContent="Add painting";sv.disabled=false;$("umBox").querySelector(".hmn")?($("umBox").querySelector(".hmn").textContent=x.message):$("umBox").querySelector(".umnote").insertAdjacentHTML("afterend",`<p class="hmn">${esc(x.message)}</p>`)}});
-$("fMy").onclick=()=>{F.my=!F.my;refresh()};
 $("fAddMy").onclick=()=>openUM();
 fetch("library.json",{cache:"no-cache"}).then(r=>r.json()).then(async data=>{
  try{NOTES=await (await fetch("notes.json",{cache:"no-cache"})).json()}catch(e){NOTES={}}
