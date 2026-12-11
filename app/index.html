@@ -513,7 +513,7 @@ body.showVisit #lib,body.showVisit #plan,body.showGames #lib,body.showGames #pla
 .gg h3{margin:0}.gpick{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}@media(max-width:600px){.gpick{grid-template-columns:repeat(3,1fr)}}
 .gt{position:relative;aspect-ratio:1;padding:0;border:3px solid transparent;border-radius:10px;overflow:hidden;background:#111;cursor:pointer}.gt img{width:100%;height:100%;object-fit:cover;display:block}.gt.sel{border-color:var(--gilt);box-shadow:0 0 0 2px var(--gilt)}.gt.ok{border-color:#58b368}.gt.bad{border-color:#e8607a}.gt.miss{border-color:#e0a030;border-style:dashed}
 .gcap{position:absolute;left:0;right:0;bottom:0;background:rgba(10,8,5,.85);color:#fff;font-size:11px;line-height:1.25;padding:3px 5px;text-align:left}.gcap small{color:#bbb}
-#gRes{display:flex;gap:14px;align-items:center;flex-wrap:wrap;background:var(--bg2);border:1px solid var(--gilt);border-radius:12px;padding:12px 16px}#gRes[hidden]{display:none}#gRes p{margin:0;flex:1;min-width:200px}.mfr{display:flex;gap:14px;flex-wrap:wrap;margin-top:12px;align-items:center}.mf{border-radius:4px;cursor:grab;background:#111}.mf.used{opacity:.25;cursor:default}.mf.shake{animation:shk .35s}@keyframes shk{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}.gend{text-align:center;display:grid;gap:10px;justify-items:center;padding:24px}
+#gRes{display:flex;gap:14px;align-items:center;flex-wrap:wrap;background:var(--bg2);border:1px solid var(--gilt);border-radius:12px;padding:12px 16px}#gRes[hidden]{display:none}#gRes p{margin:0;flex:1;min-width:200px}.mfr{display:flex;gap:14px;flex-wrap:wrap;margin-top:12px;align-items:center}.mf{border-radius:4px;cursor:grab;background:#111}.mf.used{opacity:.25;cursor:default}.mf.shake{animation:shk .35s}@keyframes shk{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}.dpair{display:flex;gap:16px;flex-wrap:wrap}.dw{position:relative;line-height:0}.dl{position:absolute;left:6px;top:6px;z-index:2;background:rgba(10,8,5,.75);color:#fff;font:600 11px system-ui;padding:2px 8px;border-radius:999px;line-height:1.4;pointer-events:none}.dring{position:absolute;transform:translate(-50%,-50%);border:3px solid #58b368;border-radius:50%;pointer-events:none;box-sizing:border-box}.dring.bad{border-color:#e8607a}.dring.hint{border-color:#d4ab55;animation:pls .7s infinite alternate}.dring.show{border-color:#e0a030}@keyframes pls{to{transform:translate(-50%,-50%) scale(1.25)}}.gend{text-align:center;display:grid;gap:10px;justify-items:center;padding:24px}
 #visit{display:none;overflow-y:auto;flex-direction:column;background:radial-gradient(1200px 500px at 70% -10%,#2a2114 0,transparent 70%),var(--bg)}
 body.showVisit #visit{display:flex}
 #vHero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;align-items:center;padding:34px max(3vw,18px) 26px;max-width:1500px;margin:0 auto;width:100%}
@@ -2638,6 +2638,36 @@ async function roundMissing(body,finish){
   if(mv<8||onPic)answer(el)};
  body.onpointerup=end;body.onpointercancel=end;
  return()=>{if(fl)fl.remove()}}
+// ----- game: spot the difference -----
+GAMES.push({id:"diff",icon:"🔍",title:"Spot the difference",blurb:"The right-hand copy of a painting has been altered in five places. Click what changed.",open:h=>gameRun(h,{id:"diff",title:"🔍 Spot the difference",rounds:3,intro:"Five things differ between the two pictures. Click the place on either picture where you see a change. Wrong clicks and hints cost points.",round:roundDiff})});
+async function roundDiff(body,finish){
+ const P=gPool(),r=P[Math.floor(Math.random()*P.length)],img=await gLoad(r.id),sc=Math.min(1,900/Math.max(img.naturalWidth,img.naturalHeight)),Wc=Math.round(img.naturalWidth*sc),Hc=Math.round(img.naturalHeight*sc),R=Math.round(Math.min(Wc,Hc)*.065);
+ const mk=()=>{const c=document.createElement("canvas");c.width=Wc;c.height=Hc;return c},A=mk(),B=mk();A.getContext("2d").drawImage(img,0,0,Wc,Hc);const bx=B.getContext("2d",{willReadFrequently:true});bx.drawImage(A,0,0);
+ const mask=(t,tx)=>{const g=tx.createRadialGradient(R,R,R*.55,R,R,R);g.addColorStop(0,"rgba(0,0,0,1)");g.addColorStop(1,"rgba(0,0,0,0)");tx.globalCompositeOperation="destination-in";tx.fillStyle=g;tx.fillRect(0,0,2*R,2*R);tx.globalCompositeOperation="source-over"};
+ const modes=shuf(["tint","bright","swap","clone","flip"]),diffs=[];
+ for(const mode of modes){let x,y,k=0;do{x=R*1.7+Math.random()*(Wc-3.4*R);y=R*1.7+Math.random()*(Hc-3.4*R);k++}while(k<80&&(diffs.some(d=>Math.hypot(d.x-x,d.y-y)<3.2*R)||gVar(A,x-R,y-R,2*R,2*R)<(mode==="clone"||mode==="flip"?260:60)));
+  x=Math.round(x);y=Math.round(y);
+  if(mode==="clone"||mode==="flip"){const t=document.createElement("canvas");t.width=t.height=2*R;const tx=t.getContext("2d");
+   if(mode==="clone"){const sx=Math.max(0,Math.min(Wc-2*R,x-R+(Math.random()<.5?-1:1)*Math.round(2.3*R))),sy=Math.max(0,Math.min(Hc-2*R,y-R+(Math.random()<.5?-1:1)*Math.round(R)));tx.drawImage(A,sx,sy,2*R,2*R,0,0,2*R,2*R)}
+   else{tx.translate(2*R,0);tx.scale(-1,1);tx.drawImage(A,x-R,y-R,2*R,2*R,0,0,2*R,2*R)}
+   mask(t,tx);bx.drawImage(t,x-R,y-R)}
+  else{const id=bx.getImageData(x-R,y-R,2*R,2*R),d=id.data,sg=Math.random()<.5?1:-1;
+   for(let j=0;j<2*R;j++)for(let i=0;i<2*R;i++){const dd=Math.hypot(i-R,j-R);if(dd>=R)continue;const w=Math.min(1,(1-dd/R)/.45),o=(j*2*R+i)*4;
+    if(mode==="tint"){d[o]+=sg*80*w;d[o+2]-=sg*80*w}else if(mode==="bright"){const f=1+sg*.5*w;d[o]*=f;d[o+1]*=f;d[o+2]*=f}else{const a=d[o],b=d[o+2];d[o]=a*(1-w)+b*w;d[o+2]=b*(1-w)+a*w}}
+   bx.putImageData(id,x-R,y-R)}
+  diffs.push({x,y,mode,found:false})}
+ const dw=Math.max(220,Math.min(innerWidth>=760?(body.clientWidth-16)/2:body.clientWidth,560,innerHeight*.6*Wc/Hc)),pc=R/Wc*100;
+ body.innerHTML=`<h3><span id="dFound">Found 0 of 5</span> · <span id="dMiss">0 misses</span></h3><div class="dpair"><div class="dw" data-w><span class="dl">Original</span></div><div class="dw" data-w><span class="dl">Altered</span></div></div>
+ <div class="row" style="justify-content:flex-start"><button type="button" class="btn" id="dHint">💡 Hint (−2)</button><button type="button" class="btn" id="dShow">Show me the differences</button></div>`;
+ const ws=body.querySelectorAll("[data-w]");[A,B].forEach((c,i)=>{c.style.cssText=`width:${dw}px;height:${dw*Hc/Wc}px;display:block;border-radius:6px;cursor:crosshair;max-width:100%`;ws[i].prepend(c)});
+ let found=0,miss=0,hints=0,over=false;const t0=Date.now();
+ const ring=(d,cls)=>{for(const w of ws){const e=document.createElement("i");e.className="dring "+(cls||"");e.style.cssText=`left:${d.x/Wc*100}%;top:${d.y/Hc*100}%;width:${pc*2.5}%;aspect-ratio:1`;w.appendChild(e);if(cls==="hint")setTimeout(()=>e.remove(),2200)}};
+ const end=(ok)=>{over=true;const secs=Math.round((Date.now()-t0)/1000),pts=ok?Math.max(1,10-miss-2*hints):0;finish(pts,10,ok?`All five found in ${secs} s, with ${miss} wrong click${miss===1?"":"s"} and ${hints} hint${hints===1?"":"s"}. The painting is ${esc(r.t)} by ${esc(r.a)}. Score: ${pts}.`:`Here are all five changes. The painting is ${esc(r.t)} by ${esc(r.a)}. Score: 0.`)};
+ body.addEventListener("click",e=>{const cvEl=e.target.closest("canvas");if(over)return;if(e.target.closest("#dHint")){const d=diffs.find(x=>!x.found);if(d){hints++;ring(d,"hint")}return}
+  if(e.target.closest("#dShow")){for(const d of diffs)if(!d.found){d.found=true;ring(d,"show")}end(false);return}
+  if(!cvEl)return;const b=cvEl.getBoundingClientRect(),x=(e.clientX-b.left)/b.width*Wc,y=(e.clientY-b.top)/b.height*Hc,d=diffs.find(q=>!q.found&&Math.hypot(q.x-x,q.y-y)<R*1.3);
+  if(d){d.found=true;found++;ring(d,"ok");$("dFound").textContent=`Found ${found} of 5`;if(found===5)end(true)}else{miss++;$("dMiss").textContent=`${miss} miss${miss===1?"":"es"}`;const m=document.createElement("i");m.className="dring bad";m.style.cssText=`left:${(e.clientX-b.left)/b.width*100}%;top:${(e.clientY-b.top)/b.height*100}%;width:6%;aspect-ratio:1`;cvEl.parentNode.appendChild(m);setTimeout(()=>m.remove(),600)}});
+}
 // ---------- my own paintings: kept only in this browser (IndexedDB), never uploaded ----------
 const MY_MAX=30,UIDRE=/^U[0-9a-z]{6,16}$/,MTH={};let MYDB=null;
 const myStr=(v,m)=>String(v??"").replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f<>]/g,"").trim().slice(0,m);
