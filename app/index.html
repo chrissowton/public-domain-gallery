@@ -273,6 +273,11 @@ main{display:grid;grid-template-columns:minmax(0,2fr) minmax(360px,1fr);min-heig
 @media (pointer:coarse){.tile .fav{opacity:1}}
 #fFav[aria-pressed=true]{background:#e8607a;border-color:#e8607a;color:#fff}#fFav b{font-weight:600}
 #lcAct #lcFav.on{border-color:#e8607a;color:#e8607a}
+.stud{margin:12px 0 0;padding:10px 12px;border:1px solid var(--gilt);border-radius:10px;background:rgba(212,171,85,.08)}.studt{font-weight:700;color:var(--gilt);font-size:14px}.stud p,.edit>p{margin:4px 0 8px;color:var(--mute);font-size:13px}
+.seg2{display:flex;gap:6px;flex-wrap:wrap}.seg2 button,.stbtn{min-height:38px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--bg2);color:var(--ink);font-size:13.5px}.seg2 button[aria-pressed=true]{background:var(--gilt);color:#1a140c;border-color:var(--gilt)}.stbtn.main{background:var(--gilt);color:#1a140c;border-color:var(--gilt);font-weight:600}.stbtn:disabled{opacity:.4}.stud .stbtn{margin-top:8px}
+.edit{margin-top:12px;display:grid;gap:10px}.ef{display:grid;gap:4px;font-size:13px;color:var(--mute)}.ef textarea,.ef input,.edspot textarea,.edspot input.edt{width:100%;border-radius:8px;border:1px solid var(--line);background:var(--bg2);color:var(--ink);padding:8px 10px;font-size:14px;font-family:inherit}
+.edspot{border:1px solid var(--line);border-radius:10px;padding:8px;display:grid;gap:6px;background:var(--bg2)}.edh{display:flex;gap:6px;align-items:center}.edh i{font-style:normal;flex:none;width:24px;height:24px;border-radius:50%;background:var(--gilt);color:#1a140a;font-weight:700;font-size:12px;display:grid;place-items:center}.edh .edt{flex:1;min-width:0;background:var(--bg)}.edh button{flex:none;min-height:34px;border-radius:8px;border:1px solid var(--line);background:none;color:var(--ink);font-size:13px;padding:0 8px}.edh button.on{background:var(--gilt);color:#1a140c;border-color:var(--gilt)}.edspot textarea{background:var(--bg)}.edr{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--mute)}.edr input{flex:1;accent-color:var(--gilt)}
+.edbar{display:flex;gap:8px;flex-wrap:wrap}.edhint{color:var(--mute);font-size:13px;margin:0}#lc.placing #lcStage{cursor:crosshair}
 #lcAct{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 2px;position:relative}#lcAct button{min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--bg2);font-size:14px;color:var(--ink)}#lcAct button:hover{border-color:var(--gilt)}
 #shMenu{position:absolute;left:0;top:46px;z-index:6;background:#1b1812;border:1px solid var(--line);border-radius:10px;box-shadow:0 14px 34px rgba(0,0,0,.55);padding:6px;display:none;min-width:210px}#shMenu.show{display:grid}#shMenu a,#shMenu button{display:block;text-align:left;border:0;background:none;color:var(--ink);padding:9px 12px;border-radius:7px;font-size:14px;text-decoration:none;min-height:38px;cursor:pointer}#shMenu a:hover,#shMenu button:hover{background:rgba(212,171,85,.18)}
 #printSheet{display:none}
@@ -821,15 +826,65 @@ function lcSel(i,anim=true){const n=NOTES[LC.id];LC.sel=i;for(const b of $("lcIn
  const k=Math.max(1.4,Math.min(6,.42*Math.min(LC.SW,LC.SH)/(2*rad)));LC.k=k;LC.X=LC.SW/2-k*sp.x*LC.bw;LC.Y=LC.SH/2-k*sp.y*LC.bh;lcApply(anim);
  const b=$("lcInfo").querySelector(`.dl button[data-i="${i}"]`);if(b)b.scrollIntoView({block:"nearest",behavior:"smooth"})}
 const nxBtn=(i,n)=>n>1?`<em class="nx" role="button" data-nx="${i}">Next<b>›</b></em>`:"";
-function openLC(id,spot){const r=BY[id];if(!r)return;$("lc").classList.add("show");if(LM.on)lcMagSet(false);LC.id=id;LC.hi=false;const n=NOTES[id];hideTip();
- $("lcImg").src=TH[id]||"";const big=new Image();big.onload=()=>{if(LC.id===id)$("lcImg").src=big.src};imgURL(id).then(u=>{if(u)big.src=u});
- const life=(r.ab||r.ad)?` (${esc(r.ab||"?")}–${esc(r.ad||"?")})`:"";
- $("lcInfo").innerHTML=`<h2>${esc(r.t)}</h2><div class="who">${esc(r.a||"Unknown artist")}${life}</div><div class="meta">${esc([r.d,(r.c||[])[0]].filter(Boolean).join(" · "))}</div><div id="lcAct"><button type="button" id="lcFav" aria-pressed="false">♡ Favourite</button><button type="button" id="lcPrint">🖨 Print</button><button type="button" id="lcShare" aria-haspopup="true">↗ Share</button><div id="shMenu" role="menu"></div></div>`+
-  (n?`<div class="about">${n.about.split("\n").map(p=>`<p>${esc(p)}</p>`).join("")}</div><h3>Details: click one, or a marker on the painting</h3><div class="dl">${n.spots.map((sp,i)=>`<button data-i="${i}"><i>${i+1}</i><div><b>${esc(sp.t)}</b><span>${esc(sp.d)}${nxBtn(i,n.spots.length)}</span></div></button>`).join("")}</div>`+(n.src?`<div class="det">${srcBlock(n)}</div>`:""):`<p class="lcnone">Zoom in with the mouse wheel, by pinching, or with the + button, and drag to move around. For the finest detail, “Full size ↗” opens the original photograph, often many thousands of pixels across.</p>`);
+// ---------- studio: the visitor's own notes, kept in this browser ----------
+let STD={},STUDIO={},SHARED=null,EDIT=null,PLACE=-1;const VIEWSTD=new Set();
+try{STUDIO=JSON.parse(localStorage.getItem("gm-studio")||"{}")||{}}catch(e){STUDIO={}}
+const clampN=(v,a,b,d)=>{v=+v;return Number.isFinite(v)?Math.min(b,Math.max(a,v)):d};
+function cleanStudio(o){if(!o||typeof o!=="object")return null;const str=(v,m)=>String(v??"").replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f]/g,"").slice(0,m);
+ const spots=(Array.isArray(o.spots)?o.spots:[]).slice(0,12).map(x=>({x:clampN(x&&x.x,0,1,.5),y:clampN(x&&x.y,0,1,.5),r:clampN(x&&x.r,.015,.3,.06),t:str(x&&x.t,70).trim(),d:str(x&&x.d,600).trim()})).filter(x=>x.t||x.d);
+ const about=str(o.about,2500).trim();if(!about&&!spots.length)return null;return{about,spots,author:str(o.author,40).trim(),t:clampN(o.t,0,9e15,Date.now())}}
+function saveStudio(){try{localStorage.setItem("gm-studio",JSON.stringify(STUDIO));if(navigator.storage&&navigator.storage.persist)navigator.storage.persist()}catch(e){toast("This browser would not let the studio save. Use Export to keep a copy.")}}
+const asNote=o=>({about:o.about||"",spots:o.spots,studio:true,src:[],author:o.author||""});
+function noteFor(id){if(EDIT&&EDIT.id===id)return EDIT.draft;if(SHARED&&SHARED.id===id&&!VIEWSTD.has(id))return SHARED.note;if(STUDIO[id]&&!VIEWSTD.has(id)&&!(SHARED&&SHARED.id===id))return asNote(STUDIO[id]);return STD[id]||null}
+function syncNote(id){const n=noteFor(id);if(n)NOTES[id]=n;else delete NOTES[id]}
+function lcInfoHTML(id){const r=BY[id],n=NOTES[id],life=(r.ab||r.ad)?` (${esc(r.ab||"?")}–${esc(r.ad||"?")})`:"";
+ const mine=!!STUDIO[id],shared=SHARED&&SHARED.id===id,showing=n&&n.studio&&!EDIT;
+ const head=`<h2>${esc(r.t)}</h2><div class="who">${esc(r.a||"Unknown artist")}${life}</div><div class="meta">${esc([r.d,(r.c||[])[0]].filter(Boolean).join(" · "))}</div><div id="lcAct"><button type="button" id="lcFav" aria-pressed="false">♡ Favourite</button><button type="button" id="lcStudio">✎ ${mine?"Edit in studio":"Studio"}</button><button type="button" id="lcPrint">🖨 Print</button><button type="button" id="lcShare" aria-haspopup="true">↗ Share</button><div id="shMenu" role="menu"></div></div>`;
+ if(EDIT)return head+lcEditorHTML();
+ const stud=(mine||shared)?`<div class="stud"><div class="studt">${shared&&!VIEWSTD.has(id)?`Shared studio version${SHARED.note.author?" by "+esc(SHARED.note.author):""}`:mine?"Your studio version":"Standard notes"}</div><p>${shared&&!VIEWSTD.has(id)?"Written by someone else, not the standard notes.":showing?"Written by you. Only you see it unless you share it.":"The standard notes are showing."}</p><div class="seg2"><button type="button" data-view="std" aria-pressed="${!showing}">Standard notes</button><button type="button" data-view="mine" aria-pressed="${!!showing}">${shared&&!mine?"Shared version":"Your version"}</button></div>${shared&&!mine&&showing?`<button type="button" class="stbtn" data-savesh="1">Save a copy to my studio</button>`:""}</div>`:"";
+ return head+stud+(n?(n.about?`<div class="about">${n.about.split("\n").map(p=>`<p>${esc(p)}</p>`).join("")}</div>`:"")+(n.spots.length?`<h3>Details: click one, or a marker on the painting</h3><div class="dl">${n.spots.map((sp,i)=>`<button data-i="${i}"><i>${i+1}</i><div><b>${esc(sp.t||"Hotspot "+(i+1))}</b><span>${esc(sp.d)}${nxBtn(i,n.spots.length)}</span></div></button>`).join("")}</div>`:"")+(n.src&&n.src.length?`<div class="det">${srcBlock(n)}</div>`:""):`<p class="lcnone">Zoom in with the mouse wheel, by pinching, or with the + button, and drag to move around. Press “✎ Studio” to add your own notes and hotspots.</p>`)}
+function lcMarkers(){const n=NOTES[LC.id];
  $("lcMk").innerHTML=n?n.spots.map((sp,i)=>`<button class="mk" data-i="${i}" style="left:${sp.x*100}%;top:${sp.y*100}%" aria-label="${esc(sp.t)}">${i+1}</button>`).join(""):"";
- $("lcLab").innerHTML=(n&&innerWidth>800)?n.spots.map((sp,i)=>`<button class="lclab" data-i="${i}"><i>${i+1}</i><b>${esc(sp.t)}</b><span>${esc(sp.d)}${nxBtn(i,n.spots.length)}</span></button>`).join(""):"";$("lcLines").innerHTML="";
+ $("lcLab").innerHTML=(n&&innerWidth>800)?n.spots.map((sp,i)=>`<button class="lclab" data-i="${i}"><i>${i+1}</i><b>${esc(sp.t||"Hotspot "+(i+1))}</b><span>${esc(sp.d)}${nxBtn(i,n.spots.length)}</span></button>`).join(""):"";$("lcLines").innerHTML=""}
+function lcRender(){$("lcInfo").innerHTML=lcInfoHTML(LC.id);lcMarkers();updFavBtn();if($("lc").classList.contains("show")){lcLayout()}}
+function openLC(id,spot){const r=BY[id];if(!r)return;$("lc").classList.add("show");if(LM.on)lcMagSet(false);if(EDIT&&EDIT.id!==id)EDIT=null;PLACE=-1;LC.id=id;LC.hi=false;syncNote(id);hideTip();
+ $("lcImg").src=TH[id]||"";const big=new Image();big.onload=()=>{if(LC.id===id)$("lcImg").src=big.src};imgURL(id).then(u=>{if(u)big.src=u});
+ $("lcInfo").innerHTML=lcInfoHTML(id);lcMarkers();
  $("lc").classList.add("show");setSpots(SPOTS);lcLayout();lcFit(false);$("lcRing").classList.remove("show");if(spot>=0)setTimeout(()=>lcSel(spot),60);else LC.sel=-1;$("lcX").focus()}
-function closeLC(){$("lcRing").classList.remove("show");if(LM.on)lcMagSet(false);$("lc").classList.remove("show");LC.id=null;$("lcLab").innerHTML="";$("lcLines").innerHTML=""}
+function lcEditorHTML(){const d=EDIT.draft;
+ return `<div class="edit"><div class="studt">Studio: your own version</div><p>Your changes are saved in this browser. The standard notes are never changed.</p>
+ <label class="ef">Introduction<textarea id="edAbout" rows="7" maxlength="2500" placeholder="Write your own introduction. A blank line starts a new paragraph.">${esc(d.about)}</textarea></label>
+ <h3>Your hotspots</h3><div id="edSpots">${d.spots.map(edSpotHTML).join("")||`<p class="edhint">No hotspots yet.</p>`}</div>
+ <button type="button" class="stbtn" id="edAdd"${d.spots.length>=12?" disabled":""}>＋ Add a hotspot</button>
+ <label class="ef">Your name, shown if you share this <input id="edAuthor" maxlength="40" value="${esc(d.author)}"></label>
+ <div class="edbar"><button type="button" class="stbtn main" id="edSave">Save to my studio</button><button type="button" class="stbtn" id="edCancel">Cancel</button>${STUDIO[EDIT.id]?'<button type="button" class="stbtn" id="edDel">Delete my version</button>':""}</div></div>`}
+function edSpotHTML(sp,i){return `<div class="edspot" data-i="${i}"><div class="edh"><i>${i+1}</i><input class="edt" maxlength="70" placeholder="Title" value="${esc(sp.t)}" aria-label="Hotspot ${i+1} title"><button type="button" data-place="${i}" class="${PLACE===i?"on":""}">${PLACE===i?"Click the painting…":"📍 Place"}</button><button type="button" data-del="${i}" aria-label="Delete hotspot ${i+1}">✕</button></div><textarea class="edd" rows="3" maxlength="600" placeholder="What should visitors know about this spot?">${esc(sp.d)}</textarea><label class="edr">Size <input type="range" class="edrg" min="0.02" max="0.25" step="0.005" value="${sp.r}"></label></div>`}
+function lcEdit(){const id=LC.id,base=STUDIO[id]||STD[id]||{about:"",spots:[]};
+ EDIT={id,draft:{about:base.about||"",spots:(base.spots||[]).map(x=>({x:x.x,y:x.y,r:x.r,t:x.t||"",d:x.d||""})),author:(STUDIO[id]&&STUDIO[id].author)||(()=>{try{return localStorage.getItem("gm-studio-name")||""}catch(e){return""}})(),studio:true,src:[]}};
+ PLACE=-1;syncNote(id);lcRender();lcSel(-1)}
+function lcEdRefresh(keepEditor){const sc=$("lcSide").scrollTop;if(keepEditor)lcRender();else lcMarkers();$("lcSide").scrollTop=sc;if(!keepEditor)lcApply(false);$("lc").classList.toggle("placing",PLACE>=0)}
+function lcEdEnd(){EDIT=null;PLACE=-1;$("lc").classList.remove("placing");syncNote(LC.id);lcRender();lcSel(-1)}
+$("lcInfo").addEventListener("input",e=>{if(!EDIT)return;const t=e.target,sp=t.closest(".edspot"),i=sp?+sp.dataset.i:-1,d=EDIT.draft;
+ if(t.id==="edAbout")d.about=t.value;else if(t.id==="edAuthor")d.author=t.value;
+ else if(i>=0&&d.spots[i]){if(t.classList.contains("edt"))d.spots[i].t=t.value;else if(t.classList.contains("edd"))d.spots[i].d=t.value;else if(t.classList.contains("edrg")){d.spots[i].r=+t.value;lcSel(i,false)}}
+ if(t.classList.contains("edt")||t.classList.contains("edd"))lcEdRefresh(false)});
+$("lcInfo").addEventListener("click",e=>{const t=e.target;
+ if(t.closest("#lcStudio")){if(!EDIT)lcEdit();return}
+ const v=t.closest("[data-view]");if(v){const id=LC.id;if(v.dataset.view==="std")VIEWSTD.add(id);else VIEWSTD.delete(id);syncNote(id);lcRender();lcSel(-1);return}
+ if(t.closest("[data-savesh]")){const id=LC.id,o=cleanStudio(Object.assign({},SHARED.note,{t:Date.now()}));if(o){STUDIO[id]=o;saveStudio();SHARED=null;VIEWSTD.delete(id);syncNote(id);lcRender();toast("Saved to your studio");renderGrid()}return}
+ if(!EDIT)return;const d=EDIT.draft;
+ if(t.closest("#edAdd")){if(d.spots.length>=12)return;d.spots.push({x:.5,y:.5,r:.06,t:"",d:""});PLACE=d.spots.length-1;lcEdRefresh(true);lcSel(-1);toast("Click the painting where this hotspot goes");return}
+ const pl=t.closest("[data-place]");if(pl){PLACE=PLACE===+pl.dataset.place?-1:+pl.dataset.place;lcEdRefresh(true);if(PLACE>=0)toast("Click the painting where this hotspot goes");return}
+ const dl=t.closest("[data-del]");if(dl){d.spots.splice(+dl.dataset.del,1);PLACE=-1;lcEdRefresh(true);return}
+ if(t.closest("#edCancel")){lcEdEnd();return}
+ if(t.closest("#edDel")){const b=t.closest("#edDel");if(!b.dataset.sure){b.dataset.sure=1;b.textContent="Sure? Press again";return}delete STUDIO[EDIT.id];saveStudio();VIEWSTD.delete(EDIT.id);lcEdEnd();toast("Your version was deleted");renderGrid();return}
+ if(t.closest("#edSave")){const id=EDIT.id,o=cleanStudio(d);try{localStorage.setItem("gm-studio-name",(d.author||"").slice(0,40))}catch(x){}
+  if(!o){toast("Add some text or a hotspot first.");return}STUDIO[id]=o;saveStudio();VIEWSTD.delete(id);lcEdEnd();toast("Saved to your studio");renderGrid()}});
+{let dn=null;const st=$("lcStage");st.addEventListener("pointerdown",e=>{dn={x:e.clientX,y:e.clientY}},true);
+ st.addEventListener("click",e=>{if(!EDIT||PLACE<0||!dn||Math.hypot(e.clientX-dn.x,e.clientY-dn.y)>6||e.target.closest("#lcTools,#lcHang,#lcMagG,.lclab"))return;
+  const r=$("lcImg").getBoundingClientRect(),sp=EDIT.draft.spots[PLACE];if(!sp)return;if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)return;
+  sp.x=+((e.clientX-r.left)/r.width).toFixed(4);sp.y=+((e.clientY-r.top)/r.height).toFixed(4);const i=PLACE;PLACE=-1;lcEdRefresh(true);lcSel(i,false)})}
+function closeLC(){EDIT=null;PLACE=-1;$("lc").classList.remove("placing");$("lcRing").classList.remove("show");if(LM.on)lcMagSet(false);$("lc").classList.remove("show");LC.id=null;$("lcLab").innerHTML="";$("lcLines").innerHTML=""}
 $("lcX").onclick=closeLC;
 // ---------- print and share ----------
 const paintURL=id=>BASE_URL+"#p-"+encodeURIComponent(id);
@@ -2096,6 +2151,7 @@ function engine(){
 // ---------- start ----------
 fetch("library.json",{cache:"no-cache"}).then(r=>r.json()).then(async data=>{
  try{NOTES=await (await fetch("notes.json",{cache:"no-cache"})).json()}catch(e){NOTES={}}
+ STD=Object.assign({},NOTES);for(const id of Object.keys(STUDIO)){const o=cleanStudio(STUDIO[id]);if(o){STUDIO[id]=o;syncNote(id)}else delete STUDIO[id]}
  try{INTROS=await (await fetch("intros.json",{cache:"no-cache"})).json()}catch(e){}
  try{TAGS=await (await fetch("tags.json",{cache:"no-cache"})).json()}catch(e){TAGS={}}
  LIB=data.paintings;STARTERS=await fetch("galleries.json").then(r=>r.ok?r.json():[]).catch(()=>[]);if(!STARTERS.length)STARTERS=data.starters||[];$("q").placeholder="Search…";
