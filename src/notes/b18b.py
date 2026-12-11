@@ -84,6 +84,6 @@ N['Q3220784']=dict(src=[["Wikipedia: The Canal Saint-Martin (painting)", "https:
 sp(0.15,0.55,0.15,"Canal Saint-Martin","Sisley painted it in 1872 as one of a series of four works on the canal, near where he lived. It is an industrial scene that he treated as a landscape."),
 sp(0.7,0.55,0.1,"A drawbridge","The lifted drawbridge is a mark of the working canal, which carried barges into the city. Its dark angular shape stands out against the sky."),
 sp(0.4,0.8,0.2,"Reflections","The still water holds reflections of the buildings in blue and violet horizontal strokes. \u00c9tienne Moreau-N\u00e9laton gave the picture to the French state in 1907."),
-sp(0.5,0.2,0.25,"White clouds","Big white and grey clouds fill the sky in soft strokes. They give the industrial view an open, airy feeling. It sits in the upper middle of the picture."),
+sp(0.5,0.2,0.25,"White clouds","Big white and grey clouds fill the sky in soft strokes. They give the industrial view an open, airy feeling, and Sisley gave skies like this an important place in all his work of the 1870s."),
 sp(0.05,0.35,0.06,"Industry","The factory chimney at the far left is a small reminder that this is a working canal. The picture is now in the Mus\u00e9e d'Orsay."),
 sp(0.9,0.85,0.1,"Sandy bank","A pale sandy bank and a patch of green plants lie at the lower right. They offer a brighter note against the blue water.")])
