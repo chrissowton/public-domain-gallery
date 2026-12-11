@@ -1,0 +1,9 @@
+N={}
+def sp(x,y,r,t,d): return dict(x=x,y=y,r=r,t=t,d=d)
+
+N['Q117767319']=dict(src=[["Wikipedia: Mika Morozov", "https://en.wikipedia.org/wiki/Mika_Morozov"]],about="A small boy in a white blouse has just pushed himself up in a carved wooden chair, one hand gripping the armrest. His curly hair is untidy, his dark eyes are wide, and his lips are slightly parted as he stares at something beyond the frame. The thick white brushwork and dim background make his face the brightest point.\nValentin Serov painted it in 1901. The sitter, four years old, was Mikhail Morozov, son of the Moscow industrialist and collector Mikhail Abramovich Morozov. He later became a Shakespeare scholar. The portrait has been in the Tretyakov Gallery since 1917.",spots=[
+sp(0.62,0.27,0.12,"Curiosity caught","The art historian Dmitry Sarabianov wrote that the boy's emotions can be read like an open book. His neck stretches and his body tenses as curiosity draws him up from the chair."),
+sp(0.4,0.6,0.16,"Impressionist technique","Quick, broad strokes of white paint make the blouse seem to move. Serov used French Impressionist techniques to convey the impetuosity of the child's sudden motion."),
+sp(0.8,0.5,0.1,"A future scholar","The boy grew into Mikhail Mikhailovich Morozov (1897 to 1952), a Shakespeare scholar, theatre historian and translator. His mother recalled him as a sickly but intensely curious child."),
+sp(0.17,0.4,0.12,"Painted at home","A fellow artist recalled that the portrait was painted in Serov's rented apartment on Bolshoi Znamensky Lane in Moscow, a house the Serov family lived in for at least ten years."),
+sp(0.9,0.85,0.1,"On international view","The painting was shown at the Smithsonian in Washington in 2004 and 2005, and again in Paris at the Fondation Louis Vuitton in 2021 and 2022 among works from the Morozov collections.")])
