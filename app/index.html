@@ -285,6 +285,7 @@ body>*:not(#printSheet){display:none!important}
 #lcLoupe{position:fixed;z-index:55;border-radius:50%;pointer-events:none;border:3px solid #d4ab55;box-shadow:0 10px 34px rgba(0,0,0,.6),inset 0 0 0 2px rgba(0,0,0,.35);background:#1a1612 no-repeat;display:none}
 #lcLoupe.show{display:block}
 #lcStage.mag,#lcStage.mag.drag{cursor:none}
+#lcStage.mag #lcTools,#lcStage.mag #lcMagG,#lcStage.mag #lcHang{cursor:default}#lcStage.mag #lcTools button,#lcStage.mag #lcMagG button,#lcStage.mag #lcHang button{cursor:pointer}
 body:has(#lc.show) #toast{bottom:84px}
 #lcMag[aria-pressed=true]{background:var(--gilt);color:#1a140c;border-color:var(--gilt)}
 .nx{display:block;width:max-content;margin:10px 0 0 auto;padding:2px 14px 4px;border-radius:999px;border:1px solid var(--gilt);color:var(--gilt);font-style:normal;font-weight:600;font-size:13px;line-height:1.2;white-space:nowrap;cursor:pointer}.nx b{font-size:1.5em;line-height:.8;font-weight:600;margin-left:3px;vertical-align:-1px}
@@ -406,7 +407,7 @@ body:has(#lc.show) #toast{bottom:84px}
 .lclab:hover{border-color:#fff}
 .lclab.on{background:#2a2418;border-color:var(--gilt)}.lclab.on span{display:block}
 .mk.hl{background:#fff;box-shadow:0 0 0 5px var(--gilt)}
-#lc.nomk #lcLab,#lc.nomk #lcLines{display:none}
+#lc.nomk #lcLab,#lc.nomk #lcLines,#lc.nomk #lcRing{display:none}
 @media(min-width:801px){#lcInfo h3,#lcInfo .dl{display:none}}
 @media(max-width:800px){#lcLab,#lcLines{display:none}}
 </style>
@@ -623,7 +624,7 @@ body.showVisit #visit{display:flex}
 
 <div id="lc" role="dialog" aria-modal="true" aria-label="Look closer">
  <div id="lcStage"><div id="lcWrap"><img id="lcImg" alt=""><div id="lcRing" class="ring"></div><div id="lcMk"></div></div>
-  <svg id="lcLines" aria-hidden="true"></svg><div id="lcLab"></div><div id="lcHang"><button id="lcOff" hidden>− Take down</button><button id="lcAdd" hidden></button></div><div id="lcMagG"><span>Size</span><button id="lcMagMinus" aria-label="Smaller magnifier">−</button><input id="lcMagSz" type="range" min="90" max="500" step="5" aria-label="Magnifier size"><button id="lcMagPlus" aria-label="Larger magnifier">+</button><span>Strength</span><button id="lcStrMinus" aria-label="Weaker">−</button><input id="lcMagZ" type="range" min="1.5" max="10" step="0.1" aria-label="Magnifier strength"><button id="lcStrPlus" aria-label="Stronger">+</button></div><div id="lcTools"><button id="lcIn" aria-label="Zoom in">+</button><button id="lcOut" aria-label="Zoom out">−</button><button id="lcSpots" aria-pressed="true" style="font-size:14px;padding:0 12px">✦ Markers on</button><button id="lcMag" aria-pressed="false" style="font-size:14px;padding:0 12px" title="Magnifying glass: move it over the painting. Scroll to change the strength.">🔍 Magnify</button></div></div>
+  <svg id="lcLines" aria-hidden="true"></svg><div id="lcLab"></div><div id="lcHang"><button id="lcOff" hidden>− Take down</button><button id="lcAdd" hidden></button></div><div id="lcMagG"><button id="lcMagOff" type="button" style="width:auto;border-radius:999px;padding:0 14px;font-size:14px;background:var(--gilt);color:#1a140c;border-color:var(--gilt)">✕ Turn magnifier off</button><span>Size</span><button id="lcMagMinus" aria-label="Smaller magnifier">−</button><input id="lcMagSz" type="range" min="90" max="500" step="5" aria-label="Magnifier size"><button id="lcMagPlus" aria-label="Larger magnifier">+</button><span>Strength</span><button id="lcStrMinus" aria-label="Weaker">−</button><input id="lcMagZ" type="range" min="1.5" max="10" step="0.1" aria-label="Magnifier strength"><button id="lcStrPlus" aria-label="Stronger">+</button></div><div id="lcTools"><button id="lcIn" aria-label="Zoom in">+</button><button id="lcOut" aria-label="Zoom out">−</button><button id="lcReset" aria-label="Back to the default view" title="Back to the default view: whole painting, markers on, magnifier off" style="font-size:14px;padding:0 12px">↺ Reset</button><button id="lcSpots" aria-pressed="true" style="font-size:14px;padding:0 12px">✦ Markers on</button><button id="lcMag" aria-pressed="false" style="font-size:14px;padding:0 12px" title="Magnifying glass: move it over the painting. Scroll to change the strength.">🔍 Magnify</button></div></div>
  <div id="lcLoupe" aria-hidden="true"></div>
  <aside id="lcSide"><button id="lcX" aria-label="Close">×</button><div id="lcInfo"></div></aside>
 </div>
@@ -870,7 +871,8 @@ function lcMagSet(v){LM.on=v;$("lcMagG").classList.toggle("show",v);if(v)lcMagUI
 function lcLoupeAt(x,y){const im=$("lcImg"),r=im.getBoundingClientRect(),L=$("lcLoupe");if(!LM.on||!LC.id||x<r.left||x>r.right||y<r.top||y>r.bottom){L.classList.remove("show");return}
  const S=LM.size,bw=r.width*LM.z,bh=r.height*LM.z,fx=(x-r.left)/r.width,fy=(y-r.top)/r.height;
  L.style.cssText=`width:${S}px;height:${S}px;left:${x-S/2}px;top:${y-S/2}px;background-image:url("${im.currentSrc||im.src}");background-size:${bw}px ${bh}px;background-position:${S/2-fx*bw}px ${S/2-fy*bh}px`;L.classList.add("show")}
-$("lcMag").onclick=()=>lcMagSet(!LM.on);
+$("lcMag").onclick=()=>lcMagSet(!LM.on);$("lcMagOff").onclick=()=>lcMagSet(false);
+$("lcReset").onclick=()=>{if(LM.on)lcMagSet(false);setSpots(true);lcSel(-1)};
 $("lcMagSz").oninput=()=>{LM.size=+$("lcMagSz").value};$("lcMagZ").oninput=()=>{LM.z=+$("lcMagZ").value};
 $("lcMagMinus").onclick=()=>{LM.size=Math.max(90,LM.size-30);lcMagUI()};$("lcMagPlus").onclick=()=>{LM.size=Math.min(500,LM.size+30);lcMagUI()};
 $("lcStrMinus").onclick=()=>{LM.z=Math.max(1.5,+(LM.z-.5).toFixed(1));lcMagUI()};$("lcStrPlus").onclick=()=>{LM.z=Math.min(10,+(LM.z+.5).toFixed(1));lcMagUI()};
