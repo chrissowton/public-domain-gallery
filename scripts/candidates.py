@@ -28,13 +28,20 @@ def get(url, data=None, tries=5):
 
 NAMES = [n.strip() for n in os.environ.get("CREATOR_NAMES", "").split(";") if n.strip()]
 VALUES = ("VALUES ?cname { %s } ?creator rdfs:label ?cname." % " ".join('"%s"@en' % n for n in NAMES)) if NAMES else ""
+CLASSES = [c.strip() for c in os.environ.get("ITEM_CLASSES", "").split(",") if c.strip()]
+if not CLASSES and os.environ.get("OUT", "").endswith("more_candidates.json") and os.path.exists("data/more.request"):
+    # optional extra line in data/more.request: "classes:Q3305213,Q11060274"
+    for ln in open("data/more.request", encoding="utf-8"):
+        if ln.startswith("classes:"):
+            CLASSES = [c.strip() for c in ln[8:].split(",") if c.strip()]
+CLS = "VALUES ?cls { %s } ?item wdt:P31 ?cls;" % " ".join("wd:" + c for c in CLASSES) if CLASSES else "?item wdt:P31 wd:Q3305213;"
 BODY = """
-  ?item wdt:P31 wd:Q3305213; wdt:P18 ?image; wdt:P170 ?creator; wikibase:sitelinks ?sl.
+  %s wdt:P18 ?image; wdt:P170 ?creator; wikibase:sitelinks ?sl.
   FILTER(?sl >= %d)
   ?creator wdt:P570 ?death. FILTER(YEAR(?death) >= %d && YEAR(?death) < %d)
   OPTIONAL { ?item wdt:P571 ?made. }
   FILTER(!BOUND(?made) || YEAR(?made) < %d)
-""" % (MIN_SITELINKS, DEATH_MIN, DEATH_MAX, MADE_BEFORE)
+""" % (CLS, MIN_SITELINKS, DEATH_MIN, DEATH_MAX, MADE_BEFORE)
 SPARQL = "SELECT ?item ?sl ?image ?creator WHERE {\n" + VALUES + BODY + "}"
 
 rows = get("https://query.wikidata.org/sparql?format=json&query=" + urllib.parse.quote(SPARQL))["results"]["bindings"]
