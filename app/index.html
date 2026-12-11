@@ -520,7 +520,7 @@ body.showVisit #visit{display:flex}
 .gcb p{margin:0;color:var(--mute);font-size:14.5px;line-height:1.4}
 .gcm{display:flex;justify-content:space-between;gap:10px;margin-top:8px;font-size:13px;color:var(--mute)}.gcm b{color:var(--gilt);font-weight:600}
 .vnote{text-align:center;font-size:13px;color:var(--mute);padding:6px 18px 36px;margin:0}
-#gv .gvbox{width:min(980px,94vw);max-height:92vh;overflow-y:auto;background:var(--bg);border:1px solid #3a3020;border-radius:6px;position:relative}
+#gv .gvbox{width:min(1060px,96vw);max-height:92vh;overflow-y:auto;background:var(--bg);border:1px solid #3a3020;border-radius:6px;position:relative}
 .gvh{padding:34px 34px 24px;background:linear-gradient(135deg,var(--ac),#15130f 85%);position:relative}
 .gvh .vk{color:#fff;opacity:.85}
 .gvh h2{font:400 clamp(30px,4.4vw,46px)/1.08 Georgia,"Iowan Old Style",serif;margin:10px 0 6px}
@@ -532,7 +532,7 @@ body.showVisit #visit{display:flex}
 .gvrooms h3{margin:0 0 4px;font:400 22px Georgia,serif}.gvrooms small{color:var(--mute)}
 .gvr{display:grid;gap:8px}
 .gvt{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px}
-.gvt span{flex:none;width:110px;height:84px;border-radius:4px;background:#241f17 center/cover}
+.gvt span{flex:1 0 82px;max-width:128px;height:84px;border-radius:4px;background:#241f17 center/cover}
 @media(max-width:1100px){#vGrid{grid-template-columns:repeat(2,minmax(0,1fr))}#vHero{grid-template-columns:1fr}.vmos{height:180px}}
 @media(max-width:640px){#vGrid{grid-template-columns:1fr}.gvh,.gvrooms{padding-left:18px;padding-right:18px}}
 </style>
@@ -678,6 +678,11 @@ body.showVisit #visit{display:flex}
 #wCard .sumb{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}#wCard .sumb .lcgo{margin:0}
 @media(max-width:700px){#walk:has(#wCard.show) #wHt{display:none}}
 #wHt{position:absolute;left:14px;bottom:20px;z-index:6;display:flex;flex-direction:row-reverse;align-items:center;padding:2px;gap:2px}@media(max-width:700px){#wHt{bottom:86px}}#wHt button{width:44px;height:44px;border:0;background:transparent;color:inherit;font-size:16px;border-radius:8px}#wHt button:hover{background:rgba(212,171,85,.15)}#wHt span{font-size:12px;opacity:.85;padding:0 2px;min-width:44px;text-align:center}#walk.arranging #wHt{display:none}
+#wPad{position:absolute;right:14px;bottom:20px;z-index:6;display:grid;grid-template-columns:repeat(3,44px);grid-template-rows:repeat(3,44px);gap:2px;padding:4px;touch-action:none;user-select:none;-webkit-user-select:none}
+#wPad button{border:0;background:rgba(212,171,85,.08);color:inherit;border-radius:8px;font:600 14px Georgia,serif;padding:0;touch-action:none}
+#wPad button:hover,#wPad button.on{background:rgba(212,171,85,.3)}
+#wPad .n{grid-area:1/2}#wPad .w{grid-area:2/1}#wPad .c{grid-area:2/2;font-size:22px;color:var(--gilt)}#wPad .e{grid-area:2/3}#wPad .s{grid-area:3/2}
+@media(max-width:700px){#wPad{bottom:86px}#walk:has(#wCard.show) #wPad{display:none}}
 #wZoomG{display:flex;gap:0;overflow:hidden;padding:0}
 #wZoomG button{min-height:44px;min-width:44px;border:0;background:transparent;font-size:20px;color:inherit}
 #wZoomG button:hover{background:rgba(212,171,85,.15)}
@@ -715,6 +720,7 @@ body.showVisit #visit{display:flex}
  <div id="wFx"></div>
  <div id="wHangM" class="panel" role="menu"></div>
  <div id="wHt" class="panel" role="group" aria-label="Eye height"><button id="wHtUp" aria-label="Raise your view" title="Raise your view (↑)">▲</button><span id="wHtV">1.6 m</span><button id="wHtDn" aria-label="Lower your view" title="Lower your view (↓)">▼</button></div>
+ <div id="wPad" class="panel" role="group" aria-label="Move around the room"><button data-pd="N" class="n" aria-label="Walk north, towards the far end" title="Walk towards the far end (hold)">N</button><button data-pd="W" class="w" aria-label="Walk west, to the left" title="Walk to the left (hold)">W</button><button id="wCentre" class="c" aria-label="Centre me in this room" title="Stand in the centre of this room">⌖</button><button data-pd="E" class="e" aria-label="Walk east, to the right" title="Walk to the right (hold)">E</button><button data-pd="S" class="s" aria-label="Walk south, back towards the entrance" title="Walk back towards the entrance (hold)">S</button></div>
  <div id="wZoom" class="panel"><span>Zoom <b id="wZoomV">×1</b></span><button id="wZoomR">Reset</button></div>
  <div id="wRoom" class="panel"><small id="wRoomNo"></small><b id="wRoomName"></b></div>
  <div id="wTop"><button id="wOpts" class="btn panel" aria-expanded="false">☰ Options</button><button id="wMag" class="btn panel" aria-pressed="false" title="Magnifying glass: move it over a painting to look closely. Scroll to change the strength.">🔍 Magnify</button><div id="wZoomG" class="panel" role="group" aria-label="Zoom"><button id="wZOut" aria-label="Zoom out" title="Zoom out (−)">−</button><button id="wZIn" aria-label="Zoom in" title="Zoom in (+)">+</button></div><button id="wMus" class="btn panel" aria-pressed="false" title="Background music (choose the piece in Gallery settings)">♪ Music</button><button id="wLang" class="btn panel" title="Translate the page">🌐 Language</button><button id="wTab" class="btn panel opt" title="Open this gallery in a new browser tab">↗ New tab</button><button id="wEye" class="btn panel opt" hidden>👁 Standing</button><button id="wArr" class="btn panel opt" hidden aria-pressed="false">✥ Arrange</button><button id="wHang" class="btn panel opt" hidden aria-haspopup="true"></button><button id="wLab" class="btn panel opt" hidden></button><button id="wSpots" class="btn panel opt" aria-pressed="true">✦ Details on</button><button id="wExit" class="btn panel">✕ Back to editing</button></div>
@@ -1525,6 +1531,11 @@ $("wHangM").onclick=e=>{const b=e.target.closest("[data-wh]");if(!b)return;$("wH
 document.addEventListener("pointerdown",e=>{if(!e.target.closest("#wHangM")&&!e.target.closest("#wHang"))$("wHangM").classList.remove("show")});
 let EYE_M=1.6;function setEye(){if(W3)W3.eye()}
 window.onEyeChange=v=>{const e=$("wHtV");if(e)e.textContent=v.toFixed(1)+" m"};
+{const pad=$("wPad");let cur=null;const rel=()=>{if(cur)cur.classList.remove("on");cur=null;if(W3)W3.pad(null)};
+ pad.addEventListener("pointerdown",e=>{const b=e.target.closest("[data-pd]");if(!b||!W3)return;e.preventDefault();try{b.setPointerCapture(e.pointerId)}catch(x){}cur=b;b.classList.add("on");W3.pad(b.dataset.pd)});
+ for(const t of ["pointerup","pointercancel","lostpointercapture"])pad.addEventListener(t,rel);addEventListener("blur",rel);
+ $("wCentre").onclick=()=>{if(W3)W3.centre()};
+ pad.addEventListener("keydown",e=>{const b=e.target.closest("[data-pd]");if(b&&(e.key==="Enter"||e.key===" ")&&!e.repeat&&W3){e.preventDefault();e.stopPropagation();b.classList.add("on");W3.pad(b.dataset.pd)}});pad.addEventListener("keyup",e=>{if(e.key==="Enter"||e.key===" ")rel()})}
 $("wHtUp").onclick=()=>{if(W3)W3.eyeBy(.3)};$("wHtDn").onclick=()=>{if(W3)W3.eyeBy(-.3)};
 function setArrMode(v){$("wArr").setAttribute("aria-pressed",v);$("wArr").textContent=v?"✓ Done arranging":"✥ Arrange";$("walk").classList.toggle("arranging",v);if(W3)W3.arrange(v);if(v)toast(matchMedia("(pointer:coarse)").matches?"Drag a painting to move it, even onto another wall. Drag the wall to look around.":"Drag a painting to move it along the wall, up or down, or onto another wall of this room.")}
 $("wOpts").onclick=()=>{const t=$("wTop"),o=!t.classList.contains("open");t.classList.toggle("open",o);$("wOpts").setAttribute("aria-expanded",o);$("wOpts").textContent=o?"✕ Close options":"☰ Options"};
@@ -1701,6 +1712,9 @@ function layoutRoom0(R,gal,last){
   if(endItem){let dm=dims(endItem,ST);if(last){dm=fitW(dm,W-1.2,lab);out.push({r:endItem,dm,wall:"E",u:W/2-LW/2,y:yfn(dm,ST)})}
    else{const {inner,room}=endRoom();dm=fitW(dm,room,lab);out.push({r:endItem,dm,wall:"E",u:W/2-(inner+room/2+.1)-LW/2,y:yfn(dm,ST)})}}
   if(endPair){const {inner,room}=last?{inner:.3,room:W/2-.3-.5}:endRoom();endPair.forEach((r,i)=>{const s=i?1:-1,dm=fitW(dims(r,ST),room,lab);out.push({r,dm,wall:"E",u:W/2+s*(inner+room/2)-LW/2,y:yfn(dm,ST)})})}}
+ // keep every frame clear of the picture rail and ceiling above, and of the dado rail below
+ {const top=ST.wall==="white"?ST.H-.4:ST.H-.72,bot=ST.dado?1.24:.25;
+  for(const o of out){const h=OH(o.dm);if(h>top-bot){o.dm=scaleDm(o.dm,(top-bot)/h)}const hh=OH(o.dm);o.y=Math.max(bot+hh/2,Math.min(top-hh/2,o.y))}}
  // walking order: along the room, alternating sides, then the far wall
  const WO={L:0,R:0,E:1,F:2};out.sort((a,b)=>(WO[a.wall]||0)-(WO[b.wall]||0)||a.u-b.u||b.y-a.y);
  return{D,W,items:out,intro,lab,hang,ST}}
@@ -2155,6 +2169,8 @@ function engine(){
   if(e.key==="Escape"){if(MAG.on)setMag(false);else if(zoomT>1.01)zoomT=1;else hideCard()}if(e.key==="+"||e.key==="=")zoomT=Math.min(6,zoomT*1.35);if(e.key==="-"||e.key==="_")zoomT=Math.max(1,zoomT/1.35);if(e.key==="n"||e.key==="]")go(cur+1);if(e.key==="p"||e.key==="[")go(cur<0?stops.length-1:cur-1);
   if(["arrowup","arrowdown","arrowleft","arrowright"," "].includes(e.key.toLowerCase()))e.preventDefault()});
  addEventListener("keyup",e=>{keys[e.key.toLowerCase()]=false});
+ const PADV={N:[0,-1,0],S:[0,1,Math.PI],E:[1,0,-Math.PI/2],W:[-1,0,Math.PI/2]};let padDir=null;
+ function centreMe(){const k=roomOf(cam.position.z),cz=(bounds[k]+bounds[k+1])/2;let z=cz;for(const d of [0,.8,-.8,1.6,-1.6,2.4,-2.4]){if(ok(0,cz+d)){z=cz+d;break}}zoomT=1;hideCard();travel(new THREE.Vector3(0,EYE,z),null)}
  function move(st,fw){const sx=Math.sin(yaw),cz=Math.cos(yaw),dx=-sx*fw+cz*st,dz=-cz*fw-sx*st,p=cam.position;if(ok(p.x+dx,p.z+dz)){p.x+=dx;p.z+=dz}else if(ok(p.x+dx,p.z))p.x+=dx;else if(ok(p.x,p.z+dz))p.z+=dz}
  let baseFov=65;function resize(){const w=innerWidth,h=innerHeight;R.setSize(w,h,false);cam.aspect=w/h;baseFov=w<h?78:65;cam.fov=baseFov/zoomK;cam.updateProjectionMatrix()}
  addEventListener("resize",resize);
@@ -2167,6 +2183,7 @@ function engine(){
   const ev=(keys.arrowup?1:0)-(keys.arrowdown?1:0);if(ev)setEyeT(eyeT+ev*1.1*dt);const f=(keys.w?1:0)-(keys.s?1:0),st=(keys.d?1:0)-(keys.a?1:0),tr=(keys.arrowright?1:0)-(keys.arrowleft?1:0);
   if(Math.abs(zoomT-zoomK)>.001){zoomK+=(zoomT-zoomK)*Math.min(1,dt*8);if(Math.abs(zoomT-zoomK)<.002)zoomK=zoomT;cam.fov=baseFov/zoomK;cam.updateProjectionMatrix();$("wZoom").classList.toggle("show",zoomK>1.05);$("wZoomV").textContent="×"+zoomK.toFixed(1)}
   if(f||st||tr){path=null;zoomT=1;yaw-=tr*1.8*dt;move(st*3*dt,f*3.2*dt)}
+  else if(padDir){const v=PADV[padDir],p=cam.position,dx=v[0]*3.2*dt,dz=v[1]*3.2*dt;path=null;zoomT=1;yaw+=angD(yaw,v[2])*Math.min(1,dt*7);if(ok(p.x+dx,p.z+dz)){p.x+=dx;p.z+=dz}else if(ok(p.x+dx,p.z))p.x+=dx;else if(ok(p.x,p.z+dz))p.z+=dz}
   bob=0;
   if(path&&path.tm){const m=path.tm,p=cam.position;m.t=Math.min(1,m.t+dt/m.dur);const e=m.t*m.t*m.t*(m.t*(m.t*6-15)+10),d=e*m.L;let i=1;while(i<m.P.length-1&&m.cum[i]<d)i++;const a=m.P[i-1],b=m.P[i],sl=(m.cum[i]-m.cum[i-1])||1e-6,u=Math.max(0,Math.min(1,(d-m.cum[i-1])/sl));p.x=a.x+(b.x-a.x)*u;p.z=a.z+(b.z-a.z)*u;
    const ey=Math.min(1,m.t*1.25),ee=ey*ey*(3-2*ey);yaw=m.y0+angD(m.y0,m.ye)*ee;pitch+=(0-pitch)*Math.min(1,dt*4);
@@ -2184,7 +2201,7 @@ function engine(){
   ringM.opacity=.75+.25*Math.sin(now/380);
   {const ty=Math.min(eyeT,roomH()-.35);cam.position.y+=(ty+bob-cam.position.y)*Math.min(1,dt*(bob?12:3))}
   cam.rotation.set(pitch,yaw,0);R.render(scene,cam)}
- return{build,stop,eye(v){setEyeT(v===undefined?EYE:v)},eyeBy(d){setEyeT(eyeT+d)},eyeH(){return eyeT},magOff(){if(MAG.on)setMag(false)},dbg(x,y){const e={clientX:x,clientY:y};const h=pick(e);return{x:cam.position.x,yaw,pts:path&&path.pts.map(p=>[+p.x.toFixed(2),+p.z.toFixed(2)]),intro:h&&h.object.userData.intro,z:cam.position.z,b:bounds.slice(),h:h&&{d:h.distance,o:h.object.type,w:walls.includes(h.object),f:floors.includes(h.object)},door:doorAt(e,h&&h.distance),path:!!path}},arrange(v){if(MAG.on)setMag(false);arranging=v;adrag=null;hideTip();hideCard();path=null},room(){return roomOf(cam.position.z)},zoom(v){if(MAG.on){MAG.z=v<0?3:Math.max(1.5,Math.min(10,MAG.z*v));return}zoomT=v<0?1:Math.max(1,Math.min(6,zoomT*v))},entered(){inside=true;shownRoom=-1},refreshSpots(){upgrade()}}
+ return{build,stop,centre:centreMe,pad(d){padDir=d||null},eye(v){setEyeT(v===undefined?EYE:v)},eyeBy(d){setEyeT(eyeT+d)},eyeH(){return eyeT},magOff(){if(MAG.on)setMag(false)},dbg(x,y){const e={clientX:x,clientY:y};const h=pick(e);return{x:cam.position.x,yaw,pts:path&&path.pts.map(p=>[+p.x.toFixed(2),+p.z.toFixed(2)]),intro:h&&h.object.userData.intro,z:cam.position.z,b:bounds.slice(),h:h&&{d:h.distance,o:h.object.type,w:walls.includes(h.object),f:floors.includes(h.object)},door:doorAt(e,h&&h.distance),path:!!path}},arrange(v){if(MAG.on)setMag(false);arranging=v;adrag=null;hideTip();hideCard();path=null},room(){return roomOf(cam.position.z)},zoom(v){if(MAG.on){MAG.z=v<0?3:Math.max(1.5,Math.min(10,MAG.z*v));return}zoomT=v<0?1:Math.max(1,Math.min(6,zoomT*v))},entered(){inside=true;shownRoom=-1},refreshSpots(){upgrade()}}
 }
 
 // ---------- start ----------
