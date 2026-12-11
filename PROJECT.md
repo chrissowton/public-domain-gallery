@@ -90,3 +90,8 @@ Visitors can add their own pictures (Browse, "Add my painting"). They are resize
 
 ## Photographic textures (2026-12-11)
 `app/textures/<Set>/` holds ambientCG CC0 sets (see CREDITS.txt). `PHOTO` in `index.html` maps style floor/wall kinds, carpets, benches and ceiling steel to sets; they load lazily per gallery and the procedural textures remain as the fallback if a file fails. Carpet012 was supplied but is not used.
+
+## Models and environment maps (2026-12-11)
+- `app/models/*.glb`: Poly Haven CC0 models converted from .blend with Blender (bpy): decimated above 16000 triangles, textures 512px JPEG. Loaded lazily by GLTFLoader (`swapModels`); the procedural bench, plants and lamps stay as fallback and are removed once the model loads. potted_plant_01 was left out (4 MB after conversion).
+- `app/env/*.hdr`: reflection environment per style (`HDRS` map in index.html): entrance_hall for Classical, Grand, Heritage, Eclectic; art_studio for the rest. Falls back to the built-in room environment.
+- Extra textures follow the same `PHOTO` table as above. Unused so far: Plaster004, Metal034, Metal048A, Carpet012.
