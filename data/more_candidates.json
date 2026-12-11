@@ -1,348 +1,156 @@
 [
 {
-"id": "Q3937621",
-"sitelinks": 13,
-"image": "Louise Elisabeth Vigée-Lebrun - Marie-Antoinette de Lorraine-Habsbourg, reine de France et ses enfants - Google Art Project.jpg",
-"title": "Marie Antoinette and Her Children",
-"description": "painting by Louise Élisabeth Vigée Le Brun",
-"artist": "Élisabeth Louise Vigée Le Brun",
-"artistId": "Q213163",
-"artistBorn": "1755",
-"artistDied": "1842",
-"date": "1787",
+"id": "Q6065609",
+"sitelinks": 17,
+"image": "Joaquín Sorolla y Bastida - Strolling along the Seashore - Google Art Project.jpg",
+"title": "Walk on the Beach",
+"description": "painting by Joaquín Sorolla",
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1909",
 "collection": [
-"Musée de l'Histoire de France"
+"Sorolla Museum"
 ],
 "location": [
-"Antichambre de la reine du Château de Versailles"
+"Sorolla Museum"
 ],
 "movement": [],
 "genre": [
-"portrait"
+"genre art"
 ],
 "medium": [
 "oil paint",
 "canvas"
 ],
 "depicts": [
-"Marie Antoinette",
-"Louis XVII of France",
-"Louis Joseph, Dauphin of France",
-"Marie Thérèse of France",
-"bassinet",
-"hat",
-"lace",
-"child",
-"family",
-"woman",
-"girl",
-"fur"
+"Mediterranean Sea"
 ],
-"heightCm": 271.0,
-"widthCm": 210.0,
-"enwiki": "Marie Antoinette and Her Children"
+"heightCm": 205.0,
+"widthCm": 200.0,
+"enwiki": "Walk on the Beach"
 },
 {
-"id": "Q3937618",
-"sitelinks": 10,
-"image": "Louise Elisabeth Vigée-Lebrun - Marie-Antoinette dit « à la Rose » - Google Art Project.jpg",
-"title": "Marie Antoinette with a Rose",
-"description": "painting by Louise Élisabeth Vigée Le Brun",
-"artist": "Élisabeth Louise Vigée Le Brun",
-"artistId": "Q213163",
-"artistBorn": "1755",
-"artistDied": "1842",
-"date": "1783",
-"collection": [
-"Musée de l'Histoire de France"
-],
-"location": [
-"Petit Trianon"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Marie Antoinette",
-"rose",
-"lace"
-],
-"heightCm": 113.0,
-"widthCm": 87.0,
-"enwiki": "Marie Antoinette with a Rose"
-},
-{
-"id": "Q18719540",
+"id": "Q5642417",
 "sitelinks": 9,
-"image": "Self-portrait in a Straw Hat by Elisabeth-Louise Vigée-Lebrun.jpg",
-"title": "Self Portrait in a Straw Hat",
-"description": "painting by Elisabeth Louise Vigée Le Brun",
-"artist": "Élisabeth Louise Vigée Le Brun",
-"artistId": "Q213163",
-"artistBorn": "1755",
-"artistDied": "1842",
-"date": "c.1782",
-"collection": [
-"National Gallery"
-],
-"location": [
-"National Gallery"
-],
+"image": "Triste herencia, por Joaquín Sorolla.jpg",
+"title": "Sad Inheritance",
+"description": "painting by Joaquín Sorolla",
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1898",
+"collection": [],
+"location": [],
 "movement": [],
-"genre": [
-"self-portrait"
-],
+"genre": [],
 "medium": [
 "oil paint",
 "canvas"
 ],
 "depicts": [
-"Élisabeth Louise Vigée Le Brun",
-"straw hat",
-"palette",
-"pedestal"
+"family"
 ],
-"heightCm": 97.8,
-"widthCm": 70.5,
-"enwiki": "Self-Portrait in a Straw Hat"
+"heightCm": 210.0,
+"widthCm": 285.0,
+"enwiki": "Sad Inheritance!"
 },
 {
-"id": "Q19273424",
+"id": "Q6043567",
 "sitelinks": 9,
-"image": "Self-portrait with Her Daughter by Elisabeth-Louise Vigée Le Brun.jpg",
-"title": "Self-Portrait with Her Daughter, Julie",
-"description": "painting by Élisabeth Vigée Le Brun",
-"artist": "Élisabeth Louise Vigée Le Brun",
-"artistId": "Q213163",
-"artistBorn": "1755",
-"artistDied": "1842",
-"date": "c.1789",
+"image": "Chicos en la playa, por Joaquín Sorolla.jpg",
+"title": "Chicos en la playa",
+"description": "painting by Joaquín Sorolla",
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1910",
 "collection": [
-"Department of Paintings of the Louvre"
+"Museo del Prado"
 ],
 "location": [
-"Room 702"
-],
-"movement": [],
-"genre": [
-"self-portrait",
-"double portrait",
-"family portrait"
-],
-"medium": [
-"oil paint",
-"panel"
-],
-"depicts": [
-"woman",
-"sitting",
-"painter",
-"maternal bond",
-"family",
-"hug",
-"girl",
-"Élisabeth Louise Vigée Le Brun"
-],
-"heightCm": 130.0,
-"widthCm": 94.0,
-"enwiki": "Self-Portrait with Julie (Self-Portrait à la Grecque)"
-},
-{
-"id": "Q18923677",
-"sitelinks": 8,
-"image": "Maria Cristina by Élisabeth Vigée.jpg",
-"title": "Portrait of Princess Maria Christina",
-"description": "painting by Louise Élisabeth Vigée Le Brun",
-"artist": "Élisabeth Louise Vigée Le Brun",
-"artistId": "Q213163",
-"artistBorn": "1755",
-"artistDied": "1842",
-"date": "c.1790",
-"collection": [
-"Museo di Capodimonte"
-],
-"location": [
-"Museo di Capodimonte"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Queen Maria Cristina of Sardinia"
-],
-"heightCm": 120.0,
-"widthCm": 94.0,
-"enwiki": "Portrait of Princess Maria Christina"
-},
-{
-"id": "Q19361572",
-"sitelinks": 7,
-"image": "Self-portrait (by Elisabeth Vigée-Lebrun) – Galleria degli Uffizi, Florence.jpg",
-"title": "Self-portrait of Élisabeth Louise Vigée Le Brun",
-"description": "painting by Elisabeth Vigée-Le Brun",
-"artist": "Élisabeth Louise Vigée Le Brun",
-"artistId": "Q213163",
-"artistBorn": "1755",
-"artistDied": "1842",
-"date": "1790",
-"collection": [
-"Uffizi Gallery",
-"Vasari Corridor"
-],
-"location": [
-"Uffizi Gallery"
+"Museo del Prado"
 ],
 "movement": [
-"Rococo painting"
+"Impressionism"
 ],
 "genre": [
-"self-portrait"
+"genre art",
+"nude"
 ],
 "medium": [
 "oil paint",
 "canvas"
 ],
 "depicts": [
-"Élisabeth Louise Vigée Le Brun"
+"beach",
+"boy",
+"nudity",
+"blond hair",
+"brown hair",
+"lying",
+"nude swimming",
+"sea bathing",
+"summer",
+"Mediterranean Sea",
+"eye contact",
+"sole"
 ],
-"heightCm": 100.0,
-"widthCm": 81.0,
-"enwiki": "Self-Portrait Painting Marie Antoinette"
+"heightCm": 118.0,
+"widthCm": 185.0,
+"enwiki": null
 },
 {
-"id": "Q19006513",
-"sitelinks": 6,
-"image": "Élisabeth Vigée Le Brun. La paix ramenant l'abondance.jpg",
-"title": "Peace bringing back Prosperity",
-"description": "painting by Élisabeth Vigée Le Brun",
-"artist": "Élisabeth Louise Vigée Le Brun",
-"artistId": "Q213163",
-"artistBorn": "1755",
-"artistDied": "1842",
-"date": "1780",
+"id": "Q16549709",
+"sitelinks": 9,
+"image": "Joaquín Sorolla y Bastida - Clotilde seated on the Sofa - Google Art Project.jpg",
+"title": "Clotilde seated on the Sofa",
+"description": "painting by Joaquín Sorolla",
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1910",
 "collection": [
-"Department of Paintings of the Louvre",
-"Académie royale de peinture et de sculpture"
+"Sorolla Museum"
 ],
 "location": [
-"Louvre Museum storage"
+"Sorolla Museum"
 ],
-"movement": [],
+"movement": [
+"Post-impressionism"
+],
 "genre": [
-"allegory"
+"portrait"
 ],
 "medium": [
 "oil paint",
 "canvas"
 ],
 "depicts": [],
-"heightCm": 102.5,
-"widthCm": 132.5,
-"enwiki": "Peace Bringing Back Abundance"
+"heightCm": 180.0,
+"widthCm": null,
+"enwiki": null
 },
 {
-"id": "Q19905205",
-"sitelinks": 6,
-"image": "Madame Grand (Noël Catherine Vorlée, 1761–1835) MET DP320094.jpg",
-"title": "Madame Grand (Noël Catherine Verlée, 1761–1835)",
-"description": "painting by Élisabeth Louise Vigée Le Brun",
-"artist": "Élisabeth Louise Vigée Le Brun",
-"artistId": "Q213163",
-"artistBorn": "1755",
-"artistDied": "1842",
-"date": "1783",
+"id": "Q58336269",
+"sitelinks": 9,
+"image": "Joaquin-Sorolla-Garcia-vestido-de-Blanco.jpg",
+"title": "Joaquín Sorolla García dressed in white",
+"description": "portrait painting by Joaquin Sorolla",
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1896",
 "collection": [
-"Metropolitan Museum of Art"
+"Sorolla Museum"
 ],
 "location": [
-"Metropolitan Museum of Art"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Catherine Grand",
-"woman",
-"lace",
-"bow",
-"ribbon",
-"shawl",
-"musical notation",
-"stripe"
-],
-"heightCm": 92.0,
-"widthCm": 72.0,
-"enwiki": "Madame Grand (Louise Élisabeth Vigée Le Brun)"
-},
-{
-"id": "Q19912372",
-"sitelinks": 6,
-"image": "Comtesse de la Châtre (Marie Charlotte Louise Perrette Aglaé Bontemps, 1762–1848) MET DP320086.jpg",
-"title": "Comtesse de la Châtre (Marie Charlotte Louise Perrette Aglaé Bontemps, 1762–1848)",
-"description": "painting by Elisabeth Louise Vigée Le Brun (MET, 54.182)",
-"artist": "Élisabeth Louise Vigée Le Brun",
-"artistId": "Q213163",
-"artistBorn": "1755",
-"artistDied": "1842",
-"date": "1789",
-"collection": [
-"Metropolitan Museum of Art"
-],
-"location": [
-"Metropolitan Museum of Art"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"woman",
-"book",
-"ribbon",
-"muslin",
-"hat",
-"couch",
-"Marie Charlotte Louise Perrette Bontemps"
-],
-"heightCm": 114.3,
-"widthCm": 87.6,
-"enwiki": "Comtesse de la Châtre"
-},
-{
-"id": "Q41433015",
-"sitelinks": 6,
-"image": "Élisabeth Vigée-Lebrun - Portrait of countess Yekaterina Skavronskaya.jpg",
-"title": "Portrait of countess Yekaterina Skavronskaya",
-"description": "painting by Élisabeth Vigée-Lebrun",
-"artist": "Élisabeth Louise Vigée Le Brun",
-"artistId": "Q213163",
-"artistBorn": "1755",
-"artistDied": "1842",
-"date": "1790",
-"collection": [
-"Musée Jacquemart-André"
-],
-"location": [
-"Musée Jacquemart-André"
+"Museo Sorolla building"
 ],
 "movement": [],
 "genre": [
@@ -353,243 +161,604 @@
 "oil paint"
 ],
 "depicts": [
-"Yekaterina von Engelhardt"
+"Joaquín Sorolla García",
+"boy",
+"clothing"
 ],
-"heightCm": 135.0,
-"widthCm": 95.0,
-"enwiki": "Portrait of Countess Yekaterina Skavronskaya"
+"heightCm": 85.0,
+"widthCm": 65.0,
+"enwiki": "Joaquín Sorolla García Dressed in White"
 },
 {
-"id": "Q19005175",
-"sitelinks": 5,
-"image": "Élisabeth-Louise Vigée-Le Brun - Madame Vigée-Le Brun et sa fille (1786).JPG",
-"title": "Self-portrait with Her Daughter, Julie",
-"description": "painting by Élisabeth Vigée Le Brun",
-"artist": "Élisabeth Louise Vigée Le Brun",
-"artistId": "Q213163",
-"artistBorn": "1755",
-"artistDied": "1842",
-"date": "1786",
+"id": "Q58371092",
+"sitelinks": 9,
+"image": "Museo Sorolla - 00800 - El baño de la reina, Valsaín.jpg",
+"title": "The Forest. La Granja",
+"description": "landscape painting by Joaquín Sorolla",
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1907",
 "collection": [
-"Department of Paintings of the Louvre"
+"Sorolla Museum"
 ],
 "location": [
-"Room 933"
+"Museo Sorolla building"
 ],
 "movement": [],
 "genre": [
-"double portrait",
+"landscape painting"
+],
+"medium": [
+"canvas",
+"oil paint"
+],
+"depicts": [
+"Valsaín"
+],
+"heightCm": 106.0,
+"widthCm": 82.5,
+"enwiki": null
+},
+{
+"id": "Q19905355",
+"sitelinks": 8,
+"image": "Joaquín Sorolla y Bastida-Señora de Sorolla.jpg",
+"title": "Señora de Sorolla (Clotilde García del Castillo, 1865–1929) in Black",
+"description": "painting by Joaquín Sorolla y Bastida",
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1906",
+"collection": [
+"Metropolitan Museum of Art"
+],
+"location": [
+"Metropolitan Museum of Art"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman",
+"portrait"
+],
+"heightCm": 186.7,
+"widthCm": 118.7,
+"enwiki": "Señora de Sorolla in Black"
+},
+{
+"id": "Q59195142",
+"sitelinks": 8,
+"image": "Museo Sorolla - 00273 - Clotilde García del Castillo.jpg",
+"title": "Clotilde García del Castillo",
+"description": "canvas painting by the Spanish painter Joaquín Sorolla.",
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1890",
+"collection": [
+"Sorolla Museum"
+],
+"location": [
+"Sorolla Museum"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"canvas",
+"oil paint"
+],
+"depicts": [
+"Clotilde García del Castillo"
+],
+"heightCm": 124.5,
+"widthCm": 97.5,
+"enwiki": "Clotilde García del Castillo (painting)"
+},
+{
+"id": "Q5683910",
+"sitelinks": 7,
+"image": "Trata sorolla.jpg",
+"title": "White slave trade",
+"description": "painting by Joaquín Sorolla",
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1894",
+"collection": [
+"Sorolla Museum"
+],
+"location": [
+"Sorolla Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q6169435",
+"sitelinks": 7,
+"image": "Joaquín Sorolla y Bastida - Aún dicen que el pescado es caro.jpg",
+"title": "And They Still Say Fish is Expensive!",
+"description": "painting by Joaquín Sorolla",
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1894",
+"collection": [
+"Museo del Prado"
+],
+"location": [
+"Museo del Prado"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 151.5,
+"widthCm": 204.0,
+"enwiki": null
+},
+{
+"id": "Q16560298",
+"sitelinks": 7,
+"image": "Joaquín Sorolla - Kissing the Relic - Google Art Project.jpg",
+"title": "Kissing the Relic",
+"description": "painting by Joaquín Sorolla",
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1893",
+"collection": [
+"Bilbao Fine Arts Museum"
+],
+"location": [
+"Bilbao Fine Arts Museum"
+],
+"movement": [],
+"genre": [
+"genre art"
+],
+"medium": [
+"canvas"
+],
+"depicts": [
+"relic",
+"priest",
+"woman",
+"child",
+"kiss"
+],
+"heightCm": 103.5,
+"widthCm": 122.5,
+"enwiki": null
+},
+{
+"id": "Q1219751",
+"sitelinks": 7,
+"image": "Sommarnöje (1886), akvarell av Anders Zorn.jpg",
+"title": "Summer Fun",
+"description": "watercolor painting by Anders Zorn",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1886",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"marine art"
+],
+"medium": [
+"paper",
+"watercolor paint"
+],
+"depicts": [
+"pontoon",
+"bark",
+"oar",
+"body of water",
+"couple",
+"man",
+"woman"
+],
+"heightCm": 76.0,
+"widthCm": 54.0,
+"enwiki": "Sommarnöje"
+},
+{
+"id": "Q18601560",
+"sitelinks": 7,
+"image": "Anders Zorn Omnibus.jpg",
+"title": "Omnibus",
+"description": "painting by Anders Zorn",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1891",
+"collection": [
+"Nationalmuseum"
+],
+"location": [
+"Nationalmuseum"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"bus",
+"group of humans",
+"Paris"
+],
+"heightCm": 99.5,
+"widthCm": 66.0,
+"enwiki": "Omnibus (painting)"
+},
+{
+"id": "Q21045432",
+"sitelinks": 7,
+"image": "Joaquín Sorolla y Bastida - Self Portrait - Google Art Project.jpg",
+"title": "Autorretrato Joaquín Sorolla (1904)",
+"description": "Joaquín Sorolla y Bastida - Self Portrait (1904)",
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1904",
+"collection": [
+"Sorolla Museum"
+],
+"location": [
+"Sorolla Museum"
+],
+"movement": [
+"Post-impressionism"
+],
+"genre": [
 "self-portrait"
 ],
 "medium": [
 "oil paint",
-"panel"
-],
-"depicts": [
-"family",
-"woman",
-"girl",
-"maternal bond",
-"hug",
-"sitting",
-"painter",
-"Élisabeth Louise Vigée Le Brun",
-"woman",
-"Julie Le Brun"
-],
-"heightCm": 105.0,
-"widthCm": 84.0,
-"enwiki": "Self-Portrait with Julie (Maternal Tenderness)"
-},
-{
-"id": "Q19005202",
-"sitelinks": 5,
-"image": "Élisabeth-Louise Vigée-Le Brun - La comtesse Skavronskaia (1796).JPG",
-"title": "Countess Ekaterina Vassilievna Skavronskaia",
-"description": "painting by Élisabeth Vigée Le Brun",
-"artist": "Élisabeth Louise Vigée Le Brun",
-"artistId": "Q213163",
-"artistBorn": "1755",
-"artistDied": "1842",
-"date": "1796",
-"collection": [
-"Department of Paintings of the Louvre"
-],
-"location": [
-"Room 933"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
 "canvas"
 ],
 "depicts": [
-"woman",
-"hairstyle",
-"Yekaterina von Engelhardt"
+"Joaquín Sorolla"
 ],
-"heightCm": 80.0,
-"widthCm": 66.0,
-"enwiki": "Portrait of Countess Yekaterina von Engelhardt"
-},
-{
-"id": "Q28016074",
-"sitelinks": 5,
-"image": "Elisabeth-Louise Vigée-Lebrun (1755-1842) - Charles-Alexandre de Calonne (1734-1802) - RCIN 406988 - Royal Collection.jpg",
-"title": "Charles-Alexandre de Calonne (1734-1802)",
-"description": "painting by Elisabeth-Louise Vigée-Lebrun",
-"artist": "Élisabeth Louise Vigée Le Brun",
-"artistId": "Q213163",
-"artistBorn": "1755",
-"artistDied": "1842",
-"date": "1784",
-"collection": [
-"Royal Collection"
-],
-"location": [
-"Windsor Castle"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Charles Alexandre de Calonne"
-],
-"heightCm": 155.5,
-"widthCm": 130.3,
-"enwiki": "Portrait of Charles Alexandre de Calonne"
-},
-{
-"id": "Q125339798",
-"sitelinks": 4,
-"image": "Karoline von Manderscheid-Blankenheim.jpg",
-"title": "Princess Karoline von Liechtenstein (1768–1831), née Countess von Manderscheidt-Blankenheim as Iris",
-"description": "painting by Elisabeth Vigée-Lebrun",
-"artist": "Élisabeth Louise Vigée Le Brun",
-"artistId": "Q213163",
-"artistBorn": "1755",
-"artistDied": "1842",
-"date": "1793",
-"collection": [
-"Liechtenstein Collection",
-"Liechtenstein Museum"
-],
-"location": [
-"Stadtpalais Liechtenstein"
-],
-"movement": [],
-"genre": [
-"historiated portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Karoline von Manderscheid-Blankenheim"
-],
-"heightCm": 222.0,
-"widthCm": 159.0,
+"heightCm": 66.0,
+"widthCm": 100.6,
 "enwiki": null
 },
 {
-"id": "Q81759330",
-"sitelinks": 4,
-"image": "Vigée-Lebrun, Elisabeth - Varvara Naryshkina.jpg",
-"title": "Varvara Ivanovna Ladomirsky",
-"description": "painting by Elisabeth Louise Vigée Le Brun",
-"artist": "Élisabeth Louise Vigée Le Brun",
-"artistId": "Q213163",
-"artistBorn": "1755",
-"artistDied": "1842",
-"date": "1800",
+"id": "Q51726313",
+"sitelinks": 7,
+"image": "(Venice) Sewing the Sail by Joaquin Sorolla y Bastida - Museo d'arte moderna.jpg",
+"title": "Sewing the sail",
+"description": "painting by Joaquín Sorolla",
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1896",
 "collection": [
-"Columbus Museum of Art",
+"Galleria Internazionale d'Arte Moderna"
+],
+"location": [
+"Galleria Internazionale d'Arte Moderna"
+],
+"movement": [],
+"genre": [
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman",
+"sail",
+"sewing"
+],
+"heightCm": 220.0,
+"widthCm": 302.0,
+"enwiki": null
+},
+{
+"id": "Q58700532",
+"sitelinks": 7,
+"image": "Museo Sorolla - 00949 - Clotilde con traje de noche.jpg",
+"title": "Clotilde in evening dress",
+"description": "painting by Joaquín Sorolla",
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1910",
+"collection": [
+"Sorolla Museum"
+],
+"location": [
+"Museo Sorolla building"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"canvas",
+"oil paint"
+],
+"depicts": [
+"Clotilde García del Castillo"
+],
+"heightCm": 150.0,
+"widthCm": 105.0,
+"enwiki": null
+},
+{
+"id": "Q59187681",
+"sitelinks": 7,
+"image": "Museo Sorolla - 00196 - Contadina de Asís.jpg",
+"title": "Contadina de Asís",
+"description": "canvas painting by the Spanish painter Joaquín Sorolla",
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1888",
+"collection": [
+"Sorolla Museum"
+],
+"location": [
+"Sorolla Museum"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman"
+],
+"heightCm": 39.5,
+"widthCm": 55.5,
+"enwiki": "Contadina de Asís"
+},
+{
+"id": "Q17495469",
+"sitelinks": 6,
+"image": "Joaquín Sorolla y Bastida - La vuelta de la pesca.jpg",
+"title": "The Return from Fishing",
+"description": "painting by Joaquín Sorolla y Bastida",
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1894",
+"collection": [
+"Musée d'Orsay"
+],
+"location": [
+"Musée d'Orsay"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"towpath",
+"littoral zone",
+"sailing ship"
+],
+"heightCm": 265.0,
+"widthCm": 403.5,
+"enwiki": "The Return from Fishing: Hauling the Boat"
+},
+{
+"id": "Q19912406",
+"sitelinks": 6,
+"image": "Joaquin Sorolla y Bastida - El baño, Jávea.jpg",
+"title": "The Bath, Jávea",
+"description": "painting by Joaquín Sorolla y Bastida",
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1905",
+"collection": [
 "Metropolitan Museum of Art"
 ],
 "location": [
-"Columbus Museum of Art"
+"Metropolitan Museum of Art"
 ],
 "movement": [],
-"genre": [
-"portrait"
-],
+"genre": [],
 "medium": [
 "oil paint",
 "canvas"
 ],
 "depicts": [
-"Varvara Ladomirskaya"
-],
-"heightCm": 63.5,
-"widthCm": 55.0,
-"enwiki": null
-},
-{
-"id": "Q18719530",
-"sitelinks": 4,
-"image": "MarieAntoinette1788.jpg",
-"title": "Marie-Antoinette seated, in blue coat and white dress, holding a book in her hand",
-"description": "painting by Elisabeth Louise Vigée Le Brun",
-"artist": "Élisabeth Louise Vigée Le Brun",
-"artistId": "Q213163",
-"artistBorn": "1755",
-"artistDied": "1842",
-"date": "1788",
-"collection": [
-"Palace of Versailles"
-],
-"location": [
-"Musée de l'Histoire de France"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Marie Antoinette",
-"bijou",
-"hairstyle",
-"crown",
-"lace",
 "woman",
-"flower",
-"fur",
-"dress",
-"sitting"
+"nude",
+"competitive swimming"
 ],
-"heightCm": 271.0,
-"widthCm": 195.0,
+"heightCm": 90.2,
+"widthCm": 128.3,
 "enwiki": null
 },
 {
-"id": "Q19273481",
-"sitelinks": 4,
-"image": "Élisabeth-Louise Vigée-Le Brun - Portrait d'Hubert Robert (1788).jpg",
-"title": "Hubert Robert",
-"description": "painting by Élisabeth Vigée Le Brun",
-"artist": "Élisabeth Louise Vigée Le Brun",
-"artistId": "Q213163",
-"artistBorn": "1755",
-"artistDied": "1842",
-"date": "1788",
+"id": "Q59278077",
+"sitelinks": 6,
+"image": "Marina Sorolla.jpg",
+"title": "Harbour",
+"description": "painting by Joaquín Sorolla",
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1881",
 "collection": [
-"Department of Paintings of the Louvre"
+"Sorolla Museum"
 ],
 "location": [
-"Room 933"
+"Sorolla Museum"
+],
+"movement": [],
+"genre": [
+"marine art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 44.0,
+"widthCm": 79.0,
+"enwiki": "Harbour (painting)"
+},
+{
+"id": "Q16596719",
+"sitelinks": 5,
+"image": "(Sorolla) 'Mère' par Joaquín Sorolla y Bastida.jpg",
+"title": "Mother",
+"description": "painting by Joaquín Sorolla",
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1900",
+"collection": [
+"Sorolla Museum"
+],
+"location": [
+"Sorolla Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": "Mother (painting)"
+},
+{
+"id": "Q16644191",
+"sitelinks": 5,
+"image": "Joaquín Sorolla y Bastida - Research - Google Art Project.jpg",
+"title": "Research",
+"description": "painting by Joaquín Sorolla",
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1897",
+"collection": [
+"Sorolla Museum"
+],
+"location": [
+"Sorolla Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint"
+],
+"depicts": [
+"Luis Simarro Lacabra"
+],
+"heightCm": 122.0,
+"widthCm": 151.0,
+"enwiki": null
+},
+{
+"id": "Q10585101",
+"sitelinks": 5,
+"image": "Midsummer Dance (Anders Zorn) - Nationalmuseum - 18607.tif",
+"title": "Midsummer Dance",
+"description": "1897 painting by Swedish artist Anders Zorn",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1897",
+"collection": [
+"Nationalmuseum"
+],
+"location": [
+"Nationalmuseum"
+],
+"movement": [],
+"genre": [
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"summer",
+"ball",
+"folk costume of Sweden",
+"dance",
+"grass",
+"sky",
+"house",
+"Morkarlby",
+"Midsummer",
+"maypole"
+],
+"heightCm": 140.0,
+"widthCm": 98.0,
+"enwiki": "Midsummer Dance"
+},
+{
+"id": "Q18418955",
+"sitelinks": 5,
+"image": "Perez galdos.jpg",
+"title": "Portrait of Benito Pérez Galdós",
+"description": "painting by Joaquín Sorolla",
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1894",
+"collection": [
+"Casa-Museo Pérez Galdós"
+],
+"location": [
+"Casa-Museo Pérez Galdós"
 ],
 "movement": [],
 "genre": [
@@ -597,291 +766,937 @@
 ],
 "medium": [
 "oil paint",
-"panel"
+"canvas"
 ],
 "depicts": [
-"man",
-"painter",
-"Hubert Robert"
+"Benito Pérez Galdós"
 ],
+"heightCm": null,
+"widthCm": null,
+"enwiki": "Portrait of Benito Pérez Galdós"
+},
+{
+"id": "Q59313447",
+"sitelinks": 5,
+"image": "Joaquín Sorolla y Bastida - The Skipping Rope - Google Art Project.jpg",
+"title": "The Skipping Rope",
+"description": "painting by Joaquín Sorolla",
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1911",
+"collection": [
+"Sorolla Museum"
+],
+"location": [
+"Sorolla Museum"
+],
+"movement": [
+"Post-impressionism"
+],
+"genre": [
+"genre art"
+],
+"medium": [],
+"depicts": [],
 "heightCm": 105.0,
-"widthCm": 84.0,
-"enwiki": "Portrait of Hubert Robert"
+"widthCm": 166.0,
+"enwiki": null
 },
 {
-"id": "Q23653935",
+"id": "Q22329812",
 "sitelinks": 4,
-"image": "Portrait de Louise Marie Adélaïde de Bourbon-Penthièvre, duchesse d'Orléans, par Élisabeth Vigée Le Brun.jpg",
-"title": "Portrait of the Duchess of Orleans",
-"description": "painting by Elisabeth Vigée-Lebrun",
-"artist": "Élisabeth Louise Vigée Le Brun",
-"artistId": "Q213163",
-"artistBorn": "1755",
-"artistDied": "1842",
-"date": "1789",
-"collection": [
-"Bank of France"
-],
-"location": [
-"Bank of France"
-],
+"image": "Anders Zorn - A Portrait of the Daughters of Ramon Subercasseaux.jpg",
+"title": "A Portrait of the Daughters of Ramón Subercaseaux",
+"description": "painting by Anders Zorn",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1892",
+"collection": [],
+"location": [],
 "movement": [],
 "genre": [
 "portrait"
 ],
 "medium": [
 "oil paint",
-"panel"
+"canvas"
+],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": "A Portrait of the Daughters of Ramón Subercaseaux"
+},
+{
+"id": "Q6043481",
+"sitelinks": 4,
+"image": "NIÑA ENTRANDO EN EL BAÑO (THE BATHING HOUR).PNG",
+"title": "The Bathing Hour",
+"description": "painting by Joaquín Sorolla",
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1915",
+"collection": [],
+"location": [],
+"movement": [
+"Post-impressionism"
+],
+"genre": [
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
 ],
 "depicts": [
-"Louise Marie Adélaïde de Bourbon"
+"beach",
+"girl",
+"bathing",
+"sea bathing",
+"barefoot",
+"shirt",
+"brown hair",
+"ponytail",
+"bark",
+"sailboat",
+"wind wave",
+"foam"
 ],
-"heightCm": 110.0,
-"widthCm": 84.0,
+"heightCm": 86.0,
+"widthCm": 106.0,
 "enwiki": null
 },
 {
-"id": "Q61041226",
+"id": "Q18587457",
 "sitelinks": 4,
-"image": "Elizabeth Vigee Lebrun - Portrait of Mohammed Dervish Khan 366N10007 B3Y2Q.jpg",
-"title": "Portrait of Muhammad Dervish Khan",
-"description": "painting by Elisabeth Vigee Lebrun",
-"artist": "Élisabeth Louise Vigée Le Brun",
-"artistId": "Q213163",
-"artistBorn": "1755",
-"artistDied": "1842",
-"date": "1788",
+"image": "Une première (Anders Zorn) - Nationalmuseum - 24314.tif",
+"title": "En premiär",
+"description": "painting by Anders Zorn‎",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1888",
 "collection": [
-"Islamic Arts Museum Malaysia"
+"Nationalmuseum"
 ],
 "location": [
-"Islamic Arts Museum Malaysia"
+"Nationalmuseum"
 ],
 "movement": [],
 "genre": [
-"portrait"
+"nude",
+"genre art"
+],
+"medium": [
+"gouache paint",
+"oil paint",
+"canvas"
+],
+"depicts": [
+"nude swimming",
+"nudity",
+"mother",
+"son",
+"boy",
+"woman",
+"back",
+"buttocks",
+"chignon",
+"standing",
+"intergluteal cleft",
+"gluteal sulcus"
+],
+"heightCm": 76.0,
+"widthCm": 56.0,
+"enwiki": "En premiär"
+},
+{
+"id": "Q18924047",
+"sitelinks": 4,
+"image": "Joaquín Sorolla y Bastida - The Horse’s Bath - Google Art Project.jpg",
+"title": "The horse's bath",
+"description": "painting by Joaquín Sorolla",
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1909",
+"collection": [
+"Sorolla Museum"
+],
+"location": [
+"Sorolla Museum"
+],
+"movement": [
+"Impressionism",
+"modern art"
+],
+"genre": [
+"nude"
 ],
 "medium": [
 "oil paint"
 ],
 "depicts": [
-"Muhammad Dervish Khan",
-"sword",
-"turban",
-"Mughal clothing"
+"horse",
+"child"
 ],
+"heightCm": 205.0,
+"widthCm": 250.0,
+"enwiki": null
+},
+{
+"id": "Q19735221",
+"sitelinks": 4,
+"image": "Joaquín Sorolla y Bastida - After Bathing - Google Art Project.jpg",
+"title": "After Bathing",
+"description": "painting by Joaquín Sorolla",
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1915",
+"collection": [
+"Sorolla Museum"
+],
+"location": [
+"Sorolla Museum"
+],
+"movement": [
+"Post-impressionism"
+],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": 130.0,
+"widthCm": 150.5,
+"enwiki": null
+},
+{
+"id": "Q20014451",
+"sitelinks": 4,
+"image": "Dos de mayo, por Joaquín Sorolla.jpg",
+"title": "The death of Pedro Velarde y Santillán during the defence of the Monteleon Artillery Barracks.",
+"description": "painting by Joaquín Sorolla",
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1886",
+"collection": [
+"Biblioteca Museu Víctor Balaguer"
+],
+"location": [
+"Museo del Prado"
+],
+"movement": [
+"Impressionism"
+],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 400.0,
+"widthCm": 580.0,
+"enwiki": null
+},
+{
+"id": "Q58461806",
+"sitelinks": 4,
+"image": "Museo Sorolla - 01274 - Jardín de la Casa Sorolla.jpg",
+"title": "The Gardens at the Sorolla Family House",
+"description": "painting by Joaquín Sorolla",
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1920",
+"collection": [
+"Sorolla Museum"
+],
+"location": [
+"Museo Sorolla building"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"canvas",
+"oil paint"
+],
+"depicts": [
+"Museo Sorolla building"
+],
+"heightCm": 104.0,
+"widthCm": 87.5,
+"enwiki": null
+},
+{
+"id": "Q59312928",
+"sitelinks": 4,
+"image": "'Louis Comfort Tiffany' by Joaquín Sorolla, 1911.jpg",
+"title": "Louis Comfort Tiffany",
+"description": "painting by Joaquín Sorolla",
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1911",
+"collection": [
+"Hispanic Society of America"
+],
+"location": [
+"Hispanic Society of America"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Louis Comfort Tiffany"
+],
+"heightCm": 150.5,
+"widthCm": 225.5,
+"enwiki": null
+},
+{
+"id": "Q59314264",
+"sitelinks": 4,
+"image": "Joaquin Sorolla Retrato Del Rey Don Alfonso XIII con el Uniforme De Husares.jpg",
+"title": "Portrait of King Alfonso XIII in a Hussar's Uniform",
+"description": "painting by Joaquín Sorolla",
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1917",
+"collection": [
+"Patrimonio Nacional"
+],
+"location": [
+"Royal Palace of Madrid"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Alfonso XIII"
+],
+"heightCm": 208.0,
+"widthCm": 108.5,
+"enwiki": null
+},
+{
+"id": "Q5748407",
+"sitelinks": 3,
+"image": "Capilla de la finca de Láchar, Granada - Sorolla.png",
+"title": "Chapel on the Láchar estate",
+"description": "painting by Joaquín Sorolla",
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1917",
+"collection": [
+"Sorolla Museum"
+],
+"location": [
+"Sorolla Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [],
 "heightCm": null,
 "widthCm": null,
-"enwiki": "Portrait of Muhammad Dervish Khan"
+"enwiki": null
 },
 {
-"id": "Q62571116",
+"id": "Q5822817",
 "sitelinks": 3,
-"image": "Elisabeth Vigée-Lebrun - Portrait of Madame de Staël as Corinne on Cape Misenum - WGA25074.jpg",
-"title": "Portrait of Madame de Staël as Corinne on Cape Misenum",
-"description": "painting of Germaine de Staël by Elisabeth-Louise Vigée-Lebrun",
-"artist": "Élisabeth Louise Vigée Le Brun",
-"artistId": "Q213163",
-"artistBorn": "1755",
-"artistDied": "1842",
-"date": "1808",
-"collection": [
-"Musée d’Art et d’Histoire Genève"
+"image": "Joaquín Sorolla y Bastida - El pescador.jpg",
+"title": "The Fisherman",
+"description": "painting by Joaquín Sorolla",
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1904",
+"collection": [],
+"location": [],
+"movement": [
+"Post-impressionism"
 ],
-"location": [
-"Musée d’Art et d’Histoire Genève"
-],
-"movement": [],
 "genre": [
-"portrait"
+"genre art"
 ],
 "medium": [
 "oil paint",
 "canvas"
 ],
 "depicts": [
-"Germaine de Staël"
+"fisher",
+"boy",
+"shore",
+"hat",
+"wind wave",
+"bathing",
+"sea bathing",
+"beach",
+"basket",
+"fish",
+"walking",
+"Valencia"
 ],
-"heightCm": 140.0,
-"widthCm": 118.0,
-"enwiki": "Madame de Staël as Corinne at Cape Miseno"
+"heightCm": 75.0,
+"widthCm": 104.0,
+"enwiki": null
 },
 {
-"id": "Q19273465",
+"id": "Q12155643",
 "sitelinks": 3,
-"image": "Élisabeth-Louise Vigée-Le Brun - Joseph Vernet (1778).jpg",
-"title": "Joseph Vernet",
-"description": "painting by Élisabeth Vigée Le Brun",
-"artist": "Élisabeth Louise Vigée Le Brun",
-"artistId": "Q213163",
-"artistBorn": "1755",
-"artistDied": "1842",
-"date": "1778",
+"image": "Joaquín Sorolla-Aldeanos leoneses-1907.JPG",
+"title": "Leon villagers",
+"description": "painting by Joaquín Sorolla",
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1907",
 "collection": [
-"Department of Paintings of the Louvre"
+"Hispanic Society of America"
 ],
 "location": [
-"Room 933"
+"Hispanic Society of America"
 ],
 "movement": [],
 "genre": [
-"portrait"
+"genre art"
 ],
 "medium": [
 "oil paint",
 "canvas"
-],
-"depicts": [
-"Joseph Vernet",
-"man",
-"painter",
-"palette",
-"paintbrush"
-],
-"heightCm": 92.0,
-"widthCm": 72.0,
-"enwiki": "Portrait of Joseph Vernet"
-},
-{
-"id": "Q21731529",
-"sitelinks": 3,
-"image": "Elisabeth Vigée-Lebrun - Portrait of Anna Pitt as Hebe - WGA25079.jpg",
-"title": "Portrait of Anna Pitt as Hebe",
-"description": "painting by Élisabeth Louise Vigée Le Brun",
-"artist": "Élisabeth Louise Vigée Le Brun",
-"artistId": "Q213163",
-"artistBorn": "1755",
-"artistDied": "1842",
-"date": "1792",
-"collection": [
-"Hermitage Museum"
-],
-"location": [
-"Hermitage Museum"
-],
-"movement": [],
-"genre": [
-"historiated portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Anne Pitt"
-],
-"heightCm": 140.0,
-"widthCm": 99.5,
-"enwiki": "Anne Pitt as Hebe"
-},
-{
-"id": "Q61473576",
-"sitelinks": 3,
-"image": "Elisabeth Vigée-Lebrun - Madame Perregaux - WGA25078.jpg",
-"title": "Portrait of Madame Perregaux",
-"description": "painting by Elisabeth Louise Vigée-LeBrun",
-"artist": "Élisabeth Louise Vigée Le Brun",
-"artistId": "Q213163",
-"artistBorn": "1755",
-"artistDied": "1842",
-"date": "1789",
-"collection": [
-"Wallace Collection"
-],
-"location": [
-"Wallace Collection"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"oak panel"
 ],
 "depicts": [
 "woman"
 ],
-"heightCm": 100.0,
-"widthCm": 79.0,
-"enwiki": "Portrait of Madame Perregaux"
+"heightCm": 198.6,
+"widthCm": 253.6,
+"enwiki": null
 },
 {
-"id": "Q130384609",
-"sitelinks": 2,
-"image": "Elisabeth Vigée Le Brun - Emma Hart, later Lady Hamilton, as the Cumaen Sibyl.jpg",
-"title": "Lady Hamilton as a Sibyl",
-"description": "painting by Élisabeth Vigée Le Brun",
-"artist": "Élisabeth Louise Vigée Le Brun",
-"artistId": "Q213163",
-"artistBorn": "1755",
-"artistDied": "1842",
-"date": "1791",
+"id": "Q13384999",
+"sitelinks": 3,
+"image": "I Wikströms atelje by Anders Zorn 01.jpg",
+"title": "In Wikströms studio",
+"description": "painting (1889) by Anders Zorn",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1889",
+"collection": [
+"Zorn Collections"
+],
+"location": [
+"Zorn Collections"
+],
+"movement": [],
+"genre": [
+"nude",
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"studio",
+"art model",
+"woman",
+"standing",
+"red hair",
+"waist-length hair",
+"dress",
+"breast",
+"toplessness",
+"sculpture",
+"table",
+"navel"
+],
+"heightCm": 208.3,
+"widthCm": 153.7,
+"enwiki": null
+},
+{
+"id": "Q17265834",
+"sitelinks": 3,
+"image": "Reflexer by Anders Zorn 01.jpg",
+"title": "Reflexer by Anders Zorn",
+"description": "painting by Anders Zorn",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1889",
 "collection": [],
 "location": [],
 "movement": [],
 "genre": [
-"historiated portrait"
+"nude",
+"genre art"
 ],
 "medium": [
 "oil paint",
 "canvas"
 ],
 "depicts": [
-"Emma, Lady Hamilton"
+"woman",
+"walking",
+"shore",
+"body of water",
+"blond hair",
+"chignon",
+"nudity",
+"nude swimming",
+"breast",
+"areola",
+"navel",
+"pubic hair"
 ],
-"heightCm": 138.4,
-"widthCm": 99.0,
+"heightCm": null,
+"widthCm": null,
 "enwiki": null
 },
 {
-"id": "Q135659123",
-"sitelinks": 2,
-"image": "Allegory of Poetry, 1774, by Elisabeth Vigee Le Brun.jpg",
-"title": "Allegory of Poetry",
-"description": "painting by Élisabeth Louise Vigée Le Brun",
-"artist": "Élisabeth Louise Vigée Le Brun",
-"artistId": "Q213163",
-"artistBorn": "1755",
-"artistDied": "1842",
-"date": "1774",
+"id": "Q18574711",
+"sitelinks": 3,
+"image": "The Port of Hamburg (Anders Zorn) - Nationalmuseum - 24409.tif",
+"title": "Port of Hamburg",
+"description": "watercolor by Anders Zorn",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1891",
 "collection": [
-"Musée Fabre"
+"Nationalmuseum"
 ],
 "location": [
-"Musée Fabre"
+"Nationalmuseum"
 ],
 "movement": [],
 "genre": [
-"allegory"
+"marine art"
+],
+"medium": [
+"paper",
+"watercolor paint"
+],
+"depicts": [
+"port",
+"Hamburg",
+"Port of Hamburg",
+"boat",
+"wind wave",
+"bark",
+"oar"
+],
+"heightCm": 46.5,
+"widthCm": 67.0,
+"enwiki": null
+},
+{
+"id": "Q100544857",
+"sitelinks": 3,
+"image": "Desnudo de mujer - Joaquín Sorolla - 1902.jpg",
+"title": "Nude Woman",
+"description": "painting by Joaquin Sorolla",
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1902",
+"collection": [
+"Sorolla Museum"
+],
+"location": [
+"Sorolla Museum"
+],
+"movement": [],
+"genre": [
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 106.0,
+"widthCm": 186.0,
+"enwiki": null
+},
+{
+"id": "Q18711420",
+"sitelinks": 3,
+"image": "Maria at La Granja.jpeg",
+"title": "Maria at La Granja",
+"description": "painting by Joaquín Sorolla",
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1907",
+"collection": [
+"San Diego Museum of Art"
+],
+"location": [
+"San Diego Museum of Art"
+],
+"movement": [
+"Impressionism"
+],
+"genre": [
+"portrait"
 ],
 "medium": [
 "oil paint",
 "canvas"
 ],
 "depicts": [
-"naked woman"
+"woman",
+"dress",
+"white people",
+"shoe",
+"hat",
+"glove",
+"belt",
+"umbrella"
 ],
-"heightCm": 80.0,
+"heightCm": 170.5,
+"widthCm": 85.1,
+"enwiki": "Maria at La Granja"
+},
+{
+"id": "Q19251987",
+"sitelinks": 3,
+"image": "Joaquín Sorolla y Bastida - Capturing the moment - Google Art Project.jpg",
+"title": "Instantánea",
+"description": "Capturing the moment (Instantánea-Joaquín Sorolla)",
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1906",
+"collection": [
+"Sorolla Museum"
+],
+"location": [
+"Sorolla Museum"
+],
+"movement": [
+"Post-impressionism"
+],
+"genre": [
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman",
+"beach",
+"camera"
+],
+"heightCm": 62.0,
+"widthCm": 93.5,
+"enwiki": null
+},
+{
+"id": "Q19266867",
+"sitelinks": 3,
+"image": "Joaquin Sorolla - Las tres velas.jpg",
+"title": "Las tres velas",
+"description": "The three sails (Joaquín Sorolla)",
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1903",
+"collection": [
+"Staatliche Kunstsammlungen Dresden",
+"Max and Fanny Steinthal collection"
+],
+"location": [],
+"movement": [],
+"genre": [
+"landscape painting"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"wind",
+"beach",
+"sailboat",
+"woman",
+"basket"
+],
+"heightCm": 96.5,
+"widthCm": 138.0,
+"enwiki": null
+},
+{
+"id": "Q19266875",
+"sitelinks": 3,
+"image": "Joaquín Sorolla y Bastida - The Pink Robe. After the Bath - Google Art Project.jpg",
+"title": "La bata rosa",
+"description": "The Pink Robe. After the Bath (Joaquín Sorolla. 1916)",
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1916",
+"collection": [
+"Sorolla Museum"
+],
+"location": [
+"Sorolla Museum"
+],
+"movement": [
+"Post-impressionism"
+],
+"genre": [],
+"medium": [],
+"depicts": [
+"love"
+],
+"heightCm": 208.0,
+"widthCm": 126.5,
+"enwiki": null
+},
+{
+"id": "Q59310898",
+"sitelinks": 3,
+"image": "Estudio de Cristo (1883). Joaquin Sorolla.jpg",
+"title": "Study of Christ",
+"description": "painting by Joaquín Sorolla",
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1883",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 97.0,
+"widthCm": 62.0,
+"enwiki": null
+},
+{
+"id": "Q24258899",
+"sitelinks": 2,
+"image": "Zorn, Dagmar.jpg",
+"title": "Dagmar",
+"description": "painting by Anders Zorn",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1911",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q60971026",
+"sitelinks": 2,
+"image": "Anders Zorn Tanz in der Gopsmorkate 1914.jpg",
+"title": "Dance in the Gopsmorkate",
+"description": "painting by Anders Zorn",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1914",
+"collection": [
+"Zorn Collections"
+],
+"location": [
+"Zorn Collections"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q46352560",
+"sitelinks": 2,
+"image": "Ferdinand Hodler 005.jpg",
+"title": "The Night",
+"description": "painting by Ferdinand Hodler",
+"artist": "Ferdinand Hodler",
+"artistId": "Q214564",
+"artistBorn": "1853",
+"artistDied": "1918",
+"date": "c.1889",
+"collection": [
+"Kunstmuseum Bern"
+],
+"location": [
+"Kunstmuseum und Kunsthistorisches Seminar (building)"
+],
+"movement": [
+"Symbolism",
+"Art Nouveau"
+],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 116.5,
+"widthCm": 299.0,
+"enwiki": null
+},
+{
+"id": "Q10357231",
+"sitelinks": 2,
+"image": "Anders Zorn - Drottning Sophia 1909.jpg",
+"title": "Queen Sophie",
+"description": "painting by Anders Zorn",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1909",
+"collection": [
+"Prince Eugens Waldemarsudde"
+],
+"location": [
+"Prince Eugens Waldemarsudde"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"canvas",
+"oil paint"
+],
+"depicts": [
+"Sophia of Nassau",
+"sitting",
+"fauteuil",
+"gaze towards the viewer",
+"portrait",
+"Femme"
+],
+"heightCm": 130.0,
+"widthCm": 94.5,
+"enwiki": null
+},
+{
+"id": "Q10524271",
+"sitelinks": 2,
+"image": "Anders Zorn - Hins Anders (1904).jpg",
+"title": "Hins Anders",
+"description": "painting by Anders Zorn",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1904",
+"collection": [
+"Thiel Gallery"
+],
+"location": [
+"Thiel Gallery"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"elderly people",
+"man",
+"violinist",
+"violin",
+"headgear",
+"goatee",
+"white hair",
+"Hins Anders Ersson",
+"sitting",
+"wrinkle",
+"beard",
+"bow"
+],
+"heightCm": 81.0,
 "widthCm": 65.0,
 "enwiki": null
 },
 {
-"id": "Q67185140",
+"id": "Q10578694",
 "sitelinks": 2,
-"image": "The Barber Institute of Fine Arts - Elisabeth Vigée-Lebrun - Portrait of Countess Golovina.jpg",
-"title": "Portrait of Countess Golovina",
-"description": "painting by Élisabeth Louise Vigée Le Brun",
-"artist": "Élisabeth Louise Vigée Le Brun",
-"artistId": "Q213163",
-"artistBorn": "1755",
-"artistDied": "1842",
-"date": "c.1797",
+"image": "Anders Zorns Portrait of Max Liebermann.jpeg",
+"title": "Max Liebermann",
+"description": "painting by Anders Zorn",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1891",
 "collection": [
-"Barber Institute of Fine Arts"
+"Zorn Collections",
+"Zornmuseet"
 ],
 "location": [
-"Barber Institute of Fine Arts"
+"Zorn Collections"
 ],
 "movement": [],
 "genre": [
@@ -892,120 +1707,181 @@
 "canvas"
 ],
 "depicts": [
-"Varvara Golovina"
+"Max Liebermann",
+"moustache",
+"bald head",
+"man",
+"top hat",
+"gaze towards the viewer",
+"Martha Liebermann"
 ],
-"heightCm": 83.5,
-"widthCm": 67.0,
-"enwiki": "Portrait of Countess Golovina"
+"heightCm": 72.7,
+"widthCm": 59.9,
+"enwiki": null
 },
 {
-"id": "Q71828444",
+"id": "Q10638575",
 "sitelinks": 2,
-"image": "Elisabeth Vigée-Lebrun (1755 - 1842) - Prince Henryk Lubomirski as a Genius of Fame - Kat.Nr.74.4 - Gemäldegalerie.jpg",
-"title": "Heinrich Lubomirski as the Genius of Fame",
-"description": "painting by Élisabeth Vigée-Lebrun, now in Gemäldegalerie, Berlin",
-"artist": "Élisabeth Louise Vigée Le Brun",
-"artistId": "Q213163",
-"artistBorn": "1755",
-"artistDied": "1842",
-"date": "1787",
+"image": "Anders Leonard Zorn - Grover Cleveland - Google Art Project.jpg",
+"title": "Grover Cleveland",
+"description": "painting by Anders Zorn",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1899",
 "collection": [
-"Gemäldegalerie Berlin"
+"National Portrait Gallery"
 ],
 "location": [
-"Gemäldegalerie Berlin"
+"National Portrait Gallery"
 ],
 "movement": [],
 "genre": [
-"allegory"
+"portrait"
 ],
-"medium": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Grover Cleveland",
+"sitting",
+"home office",
+"overweight"
+],
+"heightCm": 122.0,
+"widthCm": 91.5,
+"enwiki": null
+},
+{
+"id": "Q10651521",
+"sitelinks": 2,
+"image": "Anders Zorn - Reveil.jpg",
+"title": "Awakening, Boulevard de Clichy",
+"description": "watercolor by Anders Zorn",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1892",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"genre art"
+],
+"medium": [
+"paper",
+"watercolor paint"
+],
+"depicts": [
+"woman",
+"brown hair",
+"chignon",
+"nightshirt",
+"lying",
+"décolletage",
+"barefoot",
+"shadow",
+"contre-jour",
+"bed",
+"bedroom",
+"arm"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q11873948",
+"sitelinks": 2,
+"image": "Anders Zorn - Girls Bathing in the Open Air (Out of Doors) , Bathing Girls, Outside , Outdoors - A I 535 - Finnish National Gallery.jpg",
+"title": "Girls Bathing in the Open Air (Out of Doors) ; Bathing Girls, Outside ; Outdoors",
+"description": "painting by Anders Zorn",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1890",
+"collection": [
+"Finnish National Gallery"
+],
+"location": [
+"Ateneum"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
 "depicts": [],
-"heightCm": 106.0,
-"widthCm": 83.0,
+"heightCm": 69.0,
+"widthCm": 101.5,
 "enwiki": null
 },
 {
-"id": "Q73295245",
+"id": "Q18238863",
 "sitelinks": 2,
-"image": "Elisabeth Vigée-Lebrun - Portrait of Princess Belozersky (1798).jpg",
-"title": "Portrait of Princess Belozersky",
-"description": "painting by Élisabeth Louise Vigée-LeBrun",
-"artist": "Élisabeth Louise Vigée Le Brun",
-"artistId": "Q213163",
-"artistBorn": "1755",
-"artistDied": "1842",
-"date": "1798",
+"image": "Anders Zorn - At the Door of the Loft , Girl in the Loft - A II 817 - Finnish National Gallery.jpg",
+"title": "Girl in the Loft",
+"description": "painting by Anders Zorn",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1905",
 "collection": [
-"National Museum of Women in the Arts"
+"Finnish National Gallery",
+"Finnish National Gallery"
 ],
 "location": [
-"National Museum of Women in the Arts"
+"Ateneum"
 ],
 "movement": [],
 "genre": [
-"portrait"
+"nude",
+"genre art"
 ],
 "medium": [
 "oil paint",
 "canvas"
 ],
 "depicts": [
-"Anna Beloselskaya-Belozerskaya"
+"woman",
+"nudity",
+"standing",
+"chestnut hair",
+"waist-length hair",
+"eyebrow",
+"breast",
+"areola",
+"nipple",
+"navel",
+"pubic hair",
+"barefoot"
 ],
-"heightCm": 78.7,
-"widthCm": 66.6,
+"heightCm": 100.5,
+"widthCm": 80.0,
 "enwiki": null
 },
 {
-"id": "Q83507891",
+"id": "Q18245185",
 "sitelinks": 2,
-"image": "Bemberg Fondation Toulouse - Portrait de la comtesse Kagenek en Flore - Elisabeth Vigée-Lebrun 1783 75x62 HT Inv.1128.jpg",
-"title": "Portrait of Countess Kagenek as Flora",
-"description": "painting by Élisabeth Louise Vigée Le Brun",
-"artist": "Élisabeth Louise Vigée Le Brun",
-"artistId": "Q213163",
-"artistBorn": "1755",
-"artistDied": "1842",
-"date": "1792",
+"image": "Anders L. Zorn - William Howard Taft - Google Art Project.jpg",
+"title": "William Howard Taft",
+"description": "painting by Anders Zorn",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1911",
 "collection": [
-"Collection Bemberg"
+"White House"
 ],
 "location": [
-"Collection Bemberg"
-],
-"movement": [],
-"genre": [
-"historiated portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Anna Flora von Kageneck",
-"woman"
-],
-"heightCm": 75.3,
-"widthCm": 62.6,
-"enwiki": null
-},
-{
-"id": "Q88966144",
-"sitelinks": 2,
-"image": "Élisabeth Vigée-Lebrun - Portrait of Lady Hamilton (1761–1815).jpg",
-"title": "Lady Hamilton (1761–1815), as a Bacchante",
-"description": "painting by Élisabeth Louise Vigée Le Brun (1755–1842)",
-"artist": "Élisabeth Louise Vigée Le Brun",
-"artistId": "Q213163",
-"artistBorn": "1755",
-"artistDied": "1842",
-"date": "1790",
-"collection": [
-"Lady Lever Art Gallery"
-],
-"location": [
-"Lady Lever Art Gallery"
+"White House"
 ],
 "movement": [],
 "genre": [
@@ -1015,29 +1891,104 @@
 "oil paint"
 ],
 "depicts": [
-"Emma, Lady Hamilton"
+"William Howard Taft",
+"man",
+"overweight",
+"sitting",
+"fauteuil",
+"moustache"
 ],
-"heightCm": 132.5,
-"widthCm": 105.5,
-"enwiki": "Lady Hamilton as a Bacchante"
+"heightCm": 117.8,
+"widthCm": 89.2,
+"enwiki": null
 },
 {
-"id": "Q107053326",
+"id": "Q18546318",
 "sitelinks": 2,
-"image": "MA-Lebrun.jpg",
-"title": "Marie Antoinette in a Muslin dress",
-"description": "painting by Élisabeth Louise Vigée Le Brun",
-"artist": "Élisabeth Louise Vigée Le Brun",
-"artistId": "Q213163",
-"artistBorn": "1755",
-"artistDied": "1842",
-"date": "1783",
+"image": "Turkish Boatman in the Constantinople Harbour (Anders Zorn) - Nationalmuseum - 24167.tif",
+"title": "Turkish Boatman in the Constantinople Harbour",
+"description": "painting by Anders Zorn",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1886",
 "collection": [
-"Hessian House Foundation",
-"Schloß Wolfsgarten"
+"Nationalmuseum"
 ],
 "location": [
-"Schloß Wolfsgarten"
+"Nationalmuseum"
+],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [
+"boat",
+"Istanbul"
+],
+"heightCm": 17.0,
+"widthCm": 25.0,
+"enwiki": null
+},
+{
+"id": "Q18547075",
+"sitelinks": 2,
+"image": "Our Daily Bread (Anders Zorn) - Nationalmuseum - 24125.tif",
+"title": "Our Daily Bread",
+"description": "watercolor by Anders Zorn",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1886",
+"collection": [
+"Nationalmuseum"
+],
+"location": [
+"Nationalmuseum"
+],
+"movement": [],
+"genre": [
+"genre art"
+],
+"medium": [
+"paper",
+"watercolor paint"
+],
+"depicts": [
+"ditch",
+"cuisine",
+"marmite",
+"woman",
+"elderly people",
+"sitting",
+"grass",
+"rural area",
+"basket",
+"bread",
+"campfire",
+"potato"
+],
+"heightCm": 68.0,
+"widthCm": 102.0,
+"enwiki": null
+},
+{
+"id": "Q18599440",
+"sitelinks": 2,
+"image": "Mrs Veronica Heiss (Anders Zorn) - Nationalmuseum - 19728.tif",
+"title": "Mrs Veronica Heiss",
+"description": "painting by Anders Zorn",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1891",
+"collection": [
+"Nationalmuseum"
+],
+"location": [
+"Nationalmuseum"
 ],
 "movement": [],
 "genre": [
@@ -1048,23 +1999,551 @@
 "canvas"
 ],
 "depicts": [
-"Marie Antoinette"
+"Veronika Heiss",
+"woman"
 ],
-"heightCm": 89.8,
-"widthCm": 72.0,
+"heightCm": 120.0,
+"widthCm": 90.0,
 "enwiki": null
 },
 {
-"id": "Q9557962",
+"id": "Q97480691",
 "sitelinks": 2,
-"image": "Elisabeth-Louise Vigée Le Brun - The Marquise de Pezay, and the Marquise de Rougé with Her Sons Alexis and Adrien - Google Art Project.jpg",
-"title": "The Marquise de Pezay, and the Marquise de Rougé with Her Sons Alexis and Adrien",
-"description": "painting by Elisabeth Louise Vigee Le Brun",
-"artist": "Élisabeth Louise Vigée Le Brun",
-"artistId": "Q213163",
-"artistBorn": "1755",
-"artistDied": "1842",
-"date": "1787",
+"image": "Cataluña. El pescado, por Joaquín Sorolla.jpg",
+"title": "Catalonia. The fish",
+"description": "oil on canvas by the valencian painter Joaquim Sorolla",
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1915",
+"collection": [
+"Hispanic Society of America"
+],
+"location": [
+"Hispanic Society of America"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 351.0,
+"widthCm": 485.0,
+"enwiki": null
+},
+{
+"id": "Q104023609",
+"sitelinks": 2,
+"image": "Joaquin Sorolla y Bastida - Another Marguerite.JPG",
+"title": "¡Otra Margarita! (Another Marguerite!)",
+"description": "painting by Joaquín Sorolla y Bastida",
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1892",
+"collection": [
+"Mildred Lane Kemper Art Museum"
+],
+"location": [
+"Mildred Lane Kemper Art Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 130.175,
+"widthCm": 200.025,
+"enwiki": null
+},
+{
+"id": "Q19266848",
+"sitelinks": 2,
+"image": "Joaquín Sorolla - Santa en oración.jpg",
+"title": "Santa en oración",
+"description": "Woman saint on prayer (Joaquín Sorolla) (Prado. Madrid)",
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1888",
+"collection": [
+"Museo del Prado"
+],
+"location": [
+"Museo del Prado"
+],
+"movement": [
+"Post-impressionism"
+],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"book"
+],
+"heightCm": 78.0,
+"widthCm": 61.0,
+"enwiki": null
+},
+{
+"id": "Q19266895",
+"sitelinks": 2,
+"image": "Joaquín Sorolla - La actriz María Guerrero como 'La Dama Boba.jpg",
+"title": "La actriz María Guerrero como «La dama boba»",
+"description": "The Actress, María Guerrero as `La Dama Boba' (Joaquín Sorolla) (Prado. Madrid)",
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1906",
+"collection": [
+"Museo del Prado"
+],
+"location": [
+"Museo del Prado"
+],
+"movement": [
+"Post-impressionism"
+],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 131.0,
+"widthCm": 120.5,
+"enwiki": null
+},
+{
+"id": "Q27781443",
+"sitelinks": 2,
+"image": "Aureliano de Beruete padre (Sorolla).jpg",
+"title": "The Painter Aureliano de Beruete",
+"description": "painting by Joaquín Sorolla y Bastida",
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1902",
+"collection": [
+"Museo del Prado"
+],
+"location": [
+"Museo del Prado"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Aureliano de Beruete",
+"painting"
+],
+"heightCm": 115.5,
+"widthCm": 110.5,
+"enwiki": null
+},
+{
+"id": "Q135524272",
+"sitelinks": 2,
+"image": "Museo Sorolla - 00719 - Nadadores, Jávea.jpg",
+"title": "Nadadores, Jávea",
+"description": "painting by Joaquín Sorolla",
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1905",
+"collection": [],
+"location": [
+"Sorolla Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q19962487",
+"sitelinks": 1,
+"image": "Anders Zorn - Självporträtt i vargskinnspäls.jpg",
+"title": "Self-portrait in a wolfskin",
+"description": "painting by Anders Zorn",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1915",
+"collection": [
+"Zorn Collections"
+],
+"location": [
+"Zorn Collections"
+],
+"movement": [],
+"genre": [
+"self-portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Anders Zorn",
+"man",
+"moustache",
+"overcoat",
+"hat",
+"fur",
+"wolf",
+"overweight",
+"gaze towards the viewer"
+],
+"heightCm": 90.0,
+"widthCm": 58.5,
+"enwiki": null
+},
+{
+"id": "Q19962555",
+"sitelinks": 1,
+"image": "Anders Zorn - Emma Zorn, Läsande.jpg",
+"title": "Emma Zorn, reading",
+"description": "painting by Anders Zorn",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1887",
+"collection": [
+"Zorn Collections"
+],
+"location": [
+"Zorn Collections"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman",
+"reading",
+"newspaper",
+"Emma Zorn",
+"chestnut hair",
+"ring"
+],
+"heightCm": 40.2,
+"widthCm": 60.6,
+"enwiki": null
+},
+{
+"id": "Q109942096",
+"sitelinks": 1,
+"image": "\"Dance in Gopsmor\" by Anders Zorn.jpg",
+"title": "Dance in Gopsmor",
+"description": "painting by Anders Zorn",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1906",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q110064351",
+"sitelinks": 1,
+"image": "Anders Zorn - Söndagsmorgon.jpg",
+"title": "Sunday morning",
+"description": null,
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1891",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": 121.0,
+"widthCm": 93.0,
+"enwiki": null
+},
+{
+"id": "Q110788281",
+"sitelinks": 1,
+"image": "Anders Zorn - Mona.jpg",
+"title": "Mona",
+"description": "painting by Anders Zorn",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1898",
+"collection": [
+"Zorn Collections"
+],
+"location": [
+"Zorn Collections"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 108.0,
+"widthCm": 82.0,
+"enwiki": null
+},
+{
+"id": "Q110788714",
+"sitelinks": 1,
+"image": "Anders Zorn - Självporträtt i rött (1915).jpg",
+"title": "Self Portrait in Red",
+"description": "painting by Anders Zorn",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1915",
+"collection": [
+"Zorn Collections"
+],
+"location": [
+"Zorn Collections"
+],
+"movement": [],
+"genre": [
+"self-portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Anders Zorn"
+],
+"heightCm": 122.0,
+"widthCm": 91.0,
+"enwiki": null
+},
+{
+"id": "Q111182814",
+"sitelinks": 1,
+"image": "Zorn - Summer Evening (with frame).jpg",
+"title": "Summer Evening",
+"description": "painting by Anders Zorn",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1888",
+"collection": [
+"Zorn Collections"
+],
+"location": [
+"Zorn Collections"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q123128446",
+"sitelinks": 1,
+"image": "Anders Zorn - Gods-Kari 1916.jpg",
+"title": "Gods-Kari",
+"description": "Oil portrait painting of a Dalecarlian woman",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1916",
+"collection": [],
+"location": [
+"private collection"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman",
+"sitting",
+"folk costume of Sweden",
+"headscarf",
+"gaze towards the viewer",
+"rosacea"
+],
+"heightCm": 92.0,
+"widthCm": 60.0,
+"enwiki": null
+},
+{
+"id": "Q123152651",
+"sitelinks": 1,
+"image": "Anders Zorn - Vallkulla.jpg",
+"title": "Herdsmaid",
+"description": "Oil paintings by Anders Zorn",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1908",
+"collection": [
+"Zornmuseet"
+],
+"location": [
+"Zornmuseet"
+],
+"movement": [],
+"genre": [
+"genre art",
+"landscape painting"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"folk costume of Sweden",
+"woman",
+"forest",
+"walking",
+"herder"
+],
+"heightCm": 307.0,
+"widthCm": 232.0,
+"enwiki": null
+},
+{
+"id": "Q123152940",
+"sitelinks": 1,
+"image": "Self Portrait by Anders Zorn.jpeg",
+"title": "Self-portrait 1889 by Anders Zorn",
+"description": "painting by Anders Zorn in the Uffizi",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1889",
+"collection": [
+"Uffizi Gallery"
+],
+"location": [
+"Uffizi Gallery"
+],
+"movement": [],
+"genre": [
+"self-portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Anders Zorn"
+],
+"heightCm": 74.5,
+"widthCm": 62.5,
+"enwiki": null
+},
+{
+"id": "Q123177305",
+"sitelinks": 1,
+"image": "Night Effect (Anders Zorn) - Gothenburg Museum of Art - F 161.tif",
+"title": "Night Effect",
+"description": "Oil portrait painting by Anders Zorn, Göteborgs konstmuseum",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1895",
+"collection": [
+"Gothenburg Museum of Art",
+"Fürstenberg Gallery"
+],
+"location": [
+"Gothenburg Museum of Art"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman",
+"French",
+"Paris",
+"prostitution",
+"clothing"
+],
+"heightCm": 161.0,
+"widthCm": 106.0,
+"enwiki": null
+},
+{
+"id": "Q125553758",
+"sitelinks": 1,
+"image": "Anders Zorn Antonin Proust.jpg",
+"title": "Portrait Antonin Proust",
+"description": "painting by Anders Zorn",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1888",
 "collection": [],
 "location": [],
 "movement": [],
@@ -1073,447 +2552,135 @@
 "oil paint",
 "canvas"
 ],
-"depicts": [
-"Marquess",
-"Natalie Victurnienne, Marchioness of Rougé",
-"Alexis Bonabes, Marquess of Rougé",
-"Adrien, Count of Rougé"
-],
-"heightCm": 123.4,
-"widthCm": 155.9,
+"depicts": [],
+"heightCm": 106.0,
+"widthCm": 138.0,
 "enwiki": null
 },
 {
-"id": "Q15723876",
-"sitelinks": 2,
-"image": "Vigée Le Brun Baronne de Crussol (RO 307) 2.jpg",
-"title": "Baronne de Crussol",
-"description": "painting by Élisabeth Vigée Le Brun",
-"artist": "Élisabeth Louise Vigée Le Brun",
-"artistId": "Q213163",
-"artistBorn": "1755",
-"artistDied": "1842",
-"date": "1785",
-"collection": [
-"Musée des Augustins"
-],
-"location": [
-"Salon blanc du Musée des Augustins de Toulouse"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"panel"
-],
-"depicts": [
-"Bonne-Marie-Joséphine-Gabrielle de Crussol",
-"sheet music",
-"woman",
-"chair",
-"fur",
-"lace",
-"waist-length hair"
-],
-"heightCm": 113.8,
-"widthCm": 84.0,
-"enwiki": null
-},
-{
-"id": "Q19005132",
-"sitelinks": 2,
-"image": "Élisabeth-Louise Vigée-Le Brun - Madame Molé-Reymond (1786).jpg",
-"title": "Madame Molé-Reymond with Muff",
-"description": "painting by Élisabeth Vigée Le Brun",
-"artist": "Élisabeth Louise Vigée Le Brun",
-"artistId": "Q213163",
-"artistBorn": "1755",
-"artistDied": "1842",
-"date": "1786",
-"collection": [
-"Department of Paintings of the Louvre"
-],
-"location": [
-"Room 933"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"panel"
-],
-"depicts": [
-"woman",
-"dress",
-"fur",
-"hat",
-"smile",
-"muff",
-"Elisabeth-Félicité Molé-Reymond"
-],
-"heightCm": 104.0,
-"widthCm": 76.0,
-"enwiki": null
-},
-{
-"id": "Q19005301",
-"sitelinks": 2,
-"image": "Élisabeth-Louise Vigée-Le Brun - Madame Rousseau et sa fille (1789).JPG",
-"title": "Madame Rousseau and her Daughter",
-"description": "painting by Élisabeth Vigée Le Brun",
-"artist": "Élisabeth Louise Vigée Le Brun",
-"artistId": "Q213163",
-"artistBorn": "1755",
-"artistDied": "1842",
-"date": "1789",
-"collection": [
-"Department of Paintings of the Louvre"
-],
-"location": [
-"Room 933"
-],
-"movement": [],
-"genre": [
-"double portrait"
-],
-"medium": [
-"oil paint",
-"panel"
-],
-"depicts": [
-"family",
-"woman",
-"girl",
-"maternal bond"
-],
-"heightCm": 115.5,
-"widthCm": 86.5,
-"enwiki": null
-},
-{
-"id": "Q19868575",
-"sitelinks": 2,
-"image": "Elisabeth Vigée-Lebrun - Portrait of Hyacinthe Gabrielle Roland.jpg",
-"title": "Portrait of Hyacinthe Gabrielle Roland by Élisabeth Vigée-Lebrun",
-"description": "painting by Louise Élisabeth Vigée Le Brun",
-"artist": "Élisabeth Louise Vigée Le Brun",
-"artistId": "Q213163",
-"artistBorn": "1755",
-"artistDied": "1842",
-"date": "1791",
-"collection": [
-"Fine Arts Museums of San Francisco"
-],
-"location": [
-"Legion of Honor"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Hyacinthe-Gabrielle Roland"
-],
-"heightCm": 99.1,
-"widthCm": 74.9,
-"enwiki": "Portrait of Hyacinthe Gabrielle Roland"
-},
-{
-"id": "Q21001124",
-"sitelinks": 2,
-"image": "Duchess de Polignac.jpg",
-"title": "Yolande-Martine-Gabrielle de Polastron, Duchess de Polignac",
-"description": "painting by Élisabeth Vigée Le Brun",
-"artist": "Élisabeth Louise Vigée Le Brun",
-"artistId": "Q213163",
-"artistBorn": "1755",
-"artistDied": "1842",
-"date": "1782",
-"collection": [
-"Musée de l'Histoire de France",
-"Palace of Versailles"
-],
-"location": [
-"Palace of Versailles"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Yolande de Polastron",
-"woman",
-"straw hat",
-"feather",
-"flower",
-"dress",
-"muslin",
-"hat",
-"trophy"
-],
-"heightCm": 92.3,
-"widthCm": 73.6,
-"enwiki": null
-},
-{
-"id": "Q27981371",
-"sitelinks": 2,
-"image": "Marie Louise Elisabeth Vigée-Lebrun - Erzherzogin Marie Antoinette (1755-1793), Königin von Frankreich - GG 2772 - Kunsthistorisches Museum.jpg",
-"title": "Marie Antoinette in Court Dress",
-"description": "painting by Marie Louise Elisabeth Vigée-Lebrun",
-"artist": "Élisabeth Louise Vigée Le Brun",
-"artistId": "Q213163",
-"artistBorn": "1755",
-"artistDied": "1842",
-"date": "1778",
-"collection": [
-"Kunsthistorisches Museum"
-],
-"location": [
-"Kunsthistorisches Museum"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Marie Antoinette"
-],
-"heightCm": 273.0,
-"widthCm": 193.5,
-"enwiki": null
-},
-{
-"id": "Q52241959",
-"sitelinks": 2,
-"image": "Vigee Stanislaw Augustus.jpg",
-"title": "Portrait of Stanislaus Augustus Poniatowski, king of Poland",
-"description": "painting by Louise Élisabeth Vigée Le Brun",
-"artist": "Élisabeth Louise Vigée Le Brun",
-"artistId": "Q213163",
-"artistBorn": "1755",
-"artistDied": "1842",
-"date": "1797",
-"collection": [
-"Musée de l'Histoire de France",
-"Palace of Versailles"
-],
-"location": [
-"Palace of Versailles"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"decoration",
-"Stanisław August Poniatowski"
-],
-"heightCm": 98.0,
-"widthCm": 78.0,
-"enwiki": null
-},
-{
-"id": "Q55619837",
-"sitelinks": 2,
-"image": "Louise-Elisabeth Vigée-Lebrun - La duchesse de Berry en robe de velours bleu.jpg",
-"title": "The Duchesse de Berry in a Blue Velvet Dress",
-"description": "painting by Élisabeth Vigée Le Brun",
-"artist": "Élisabeth Louise Vigée Le Brun",
-"artistId": "Q213163",
-"artistBorn": "1755",
-"artistDied": "1842",
-"date": "1824",
+"id": "Q126911613",
+"sitelinks": 1,
+"image": "Zorn Anders Valsen.jpg",
+"title": "The Waltz",
+"description": "painting by Anders Zorn",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1891",
 "collection": [],
 "location": [],
 "movement": [],
-"genre": [
-"portrait"
-],
+"genre": [],
 "medium": [
 "oil paint",
 "canvas"
 ],
-"depicts": [
-"Princess Maria Carolina, Duchess of Berry",
-"dress",
-"necklace",
-"headband",
-"pearl",
-"bracelet",
-"scarf",
-"earring",
-"shawl"
-],
-"heightCm": 100.0,
-"widthCm": 75.0,
-"enwiki": "Portrait of the Duchess of Berry (Vigée Le Brun)"
-},
-{
-"id": "Q142248333",
-"sitelinks": 1,
-"image": "Portrait of Countess Urszula Potocka, née Zamoyska (c. 1750-1808-16), bust-length.jpg",
-"title": "Portrait of Countess Urszula Potocka, née Zamoyska",
-"description": "painting by Elisabeth-Louise Vigée Le Brun",
-"artist": "Élisabeth Louise Vigée Le Brun",
-"artistId": "Q213163",
-"artistBorn": "1755",
-"artistDied": "1842",
-"date": null,
-"collection": [
-"Museo Soumaya"
-],
-"location": [
-"Museo Soumaya Plaza Carso"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Urszula Mniszech (née Zamoyska)"
-],
-"heightCm": 68.0,
-"widthCm": 52.8,
+"depicts": [],
+"heightCm": 496.82,
+"widthCm": 338.58,
 "enwiki": null
 },
 {
-"id": "Q115247688",
+"id": "Q20267961",
 "sitelinks": 1,
-"image": "Elisabeth louise vigee le brun portrait de joseph hyacinthe francois-d111116).jpg",
-"title": "Portrait of the Comte de Vaudreuil",
-"description": "painting by Élisabeth Louise Vigée Le Brun",
-"artist": "Élisabeth Louise Vigée Le Brun",
-"artistId": "Q213163",
-"artistBorn": "1755",
-"artistDied": "1842",
-"date": "c.1784",
+"image": "Anders Zorn - Mrs. Potter Palmer - 1922.450 - Art Institute of Chicago.jpg",
+"title": "Mrs. Potter Palmer",
+"description": "painting by Anders Leonard Zorn",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1893",
 "collection": [
-"The Huntington Library, Art Museum, and Botanical Gardens"
+"Art Institute of Chicago"
 ],
 "location": [
-"The Huntington Library, Art Museum, and Botanical Gardens"
+"Art Institute of Chicago"
 ],
 "movement": [],
-"genre": [
-"portrait"
-],
+"genre": [],
 "medium": [
 "oil paint",
 "canvas"
 ],
-"depicts": [
-"Joseph Hyacinthe François de Paule de Rigaud, Comte de Vaudreuil"
-],
-"heightCm": 129.5,
-"widthCm": 96.5,
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
 "enwiki": null
 },
 {
-"id": "Q122974579",
+"id": "Q20783111",
 "sitelinks": 1,
-"image": "Élisabeth Louise Vigée Le Brun - Luise von Mecklenburg-Strelitz, Queen of Prussia 1802.jpg",
-"title": "Luise von Mecklenburg-Strelitz, Queen of Prussia",
-"description": "painting by Élisabeth Louise Vigée Le Brun",
-"artist": "Élisabeth Louise Vigée Le Brun",
-"artistId": "Q213163",
-"artistBorn": "1755",
-"artistDied": "1842",
-"date": "1802",
+"image": "Anders Zorn - The First Time - A II 1516 - Finnish National Gallery.jpg",
+"title": "The First Time",
+"description": "painting by Anders Zorn",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1888",
 "collection": [
-"Hohenzollern Castle"
+"Finnish National Gallery"
 ],
 "location": [
-"Hohenzollern Castle"
+"Ateneum"
 ],
 "movement": [],
-"genre": [
-"portrait"
-],
+"genre": [],
 "medium": [
 "oil paint",
 "canvas"
 ],
-"depicts": [
-"Louise of Mecklenburg-Strelitz"
-],
-"heightCm": 100.0,
-"widthCm": 83.5,
-"enwiki": "Portrait of Louise of Mecklenburg-Strelitz"
-},
-{
-"id": "Q135917141",
-"sitelinks": 1,
-"image": "Portrait of Louise Marie Adélaïde de Bourbon by Vigée Lebrun.jpg",
-"title": "Louise-Marie-Adélaïde de Bourbon-Penthièvre, Duchess of Orléans",
-"description": "painting by Élisabeth Vigée-Lebrun in the Musée des Beaux-Arts de Marseille",
-"artist": "Élisabeth Louise Vigée Le Brun",
-"artistId": "Q213163",
-"artistBorn": "1755",
-"artistDied": "1842",
-"date": "1780",
-"collection": [
-"Musée de l'Histoire de France",
-"Musée des beaux-arts de Marseille"
-],
-"location": [
-"Palace of Versailles"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Louise Marie Adélaïde de Bourbon"
-],
-"heightCm": 108.0,
-"widthCm": 84.0,
+"depicts": [],
+"heightCm": 91.0,
+"widthCm": 54.5,
 "enwiki": null
 },
 {
-"id": "Q135917349",
+"id": "Q21674245",
 "sitelinks": 1,
-"image": "Portrait de la duchesse d'Orléans (1789) par Louise Élisabeth Vigée Le Brun (Musée national du château de Versailles).jpg",
-"title": "Louise-Marie-Adélaïde de Bourbon-Penthièvre, Duchess of Orléans",
-"description": "painting by Élisabeth Vigée-Lebrun in Versailles",
-"artist": "Élisabeth Louise Vigée Le Brun",
-"artistId": "Q213163",
-"artistBorn": "1755",
-"artistDied": "1842",
-"date": "1789",
+"image": "Anders Leonard Zorn - With Mother - 1895-G - Museum of Fine Arts Ghent (MSK).jpg",
+"title": "With Mother",
+"description": "painting by Anders Leonard Zorn",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1895",
 "collection": [
-"Musée de l'Histoire de France"
+"Museum of Fine Arts Ghent (MSK)"
 ],
 "location": [
-"Palace of Versailles"
+"Museum of Fine Arts Ghent (MSK)"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 96.9,
+"widthCm": 64.3,
+"enwiki": null
+},
+{
+"id": "Q47510648",
+"sitelinks": 1,
+"image": "Anders Leonard Zorn - Frances Folsom Cleveland - S-NPG.77.124 - National Portrait Gallery.jpg",
+"title": "Frances Folsom Cleveland",
+"description": "painting by Anders Leonard Zorn",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1899",
+"collection": [
+"National Portrait Gallery"
+],
+"location": [
+"National Portrait Gallery"
 ],
 "movement": [],
 "genre": [
@@ -1524,108 +2691,198 @@
 "canvas"
 ],
 "depicts": [
-"Louise Marie Adélaïde de Bourbon"
+"Frances Cleveland"
 ],
-"heightCm": 101.0,
-"widthCm": 83.5,
+"heightCm": null,
+"widthCm": null,
 "enwiki": null
 },
 {
-"id": "Q65097412",
+"id": "Q72911627",
 "sitelinks": 1,
-"image": "Marie-Antoinette par Elisabeth Vigée-Lebrun - 1783.jpg",
-"title": "Marie Antoinette in Court Dress",
-"description": "painting by Élisabeth Vigée-Lebrun",
-"artist": "Élisabeth Louise Vigée Le Brun",
-"artistId": "Q213163",
-"artistBorn": "1755",
-"artistDied": "1842",
-"date": "1783",
+"image": "Anders Zorn - Gondola in Front of the Palazzo Barbaro.jpg",
+"title": "Gondola in Front of the Palazzo Barbaro",
+"description": "painting in the Gothenburg Museum of Art, Gothenburg Municipality, Sweden, by Anders Zorn",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1894",
 "collection": [
-"Musée de l'Histoire de France",
-"Palace of Versailles"
+"Gothenburg Museum of Art",
+"Nationalmuseum"
 ],
+"location": [
+"Gothenburg Museum of Art"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"watercolor paint",
+"paper",
+"paper"
+],
+"depicts": [
+"gondola"
+],
+"heightCm": 38.0,
+"widthCm": 23.5,
+"enwiki": null
+},
+{
+"id": "Q78673166",
+"sitelinks": 1,
+"image": "Anders Leonard Zorn - Halsey Cooley Ives - 1828-1981 - Saint Louis Art Museum.jpg",
+"title": "Halsey Cooley Ives",
+"description": "painting by Anders Leonard Zorn",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1894",
+"collection": [
+"Saint Louis Art Museum"
+],
+"location": [
+"Saint Louis Art Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 81.28,
+"widthCm": 66.04,
+"enwiki": null
+},
+{
+"id": "Q78682482",
+"sitelinks": 1,
+"image": "Anders Leonard Zorn - Lucy Turner Joy - 97-1917 - Saint Louis Art Museum.jpg",
+"title": "Lucy Turner Joy",
+"description": "painting by Anders Leonard Zorn",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1897",
+"collection": [
+"Saint Louis Art Museum"
+],
+"location": [
+"Saint Louis Art Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 61.595,
+"widthCm": 76.83500000000001,
+"enwiki": null
+},
+{
+"id": "Q82310054",
+"sitelinks": 1,
+"image": "Anders Zorn - Maja (Painting).jpg",
+"title": "Maja",
+"description": "painting by Anders Zorn",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1900",
+"collection": [
+"Alte Nationalgalerie"
+],
+"location": [
+"Alte Nationalgalerie"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 91.5,
+"widthCm": 53.5,
+"enwiki": null
+},
+{
+"id": "Q103837770",
+"sitelinks": 1,
+"image": "Anders Zorn - The Omnibus - P3e1 - Isabella Stewart Gardner Museum.jpg",
+"title": "The Omnibus",
+"description": "painting by Anders Zorn",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1892",
+"collection": [
+"Isabella Stewart Gardner Museum"
+],
+"location": [
+"Isabella Stewart Gardner Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint"
+],
+"depicts": [],
+"heightCm": 126.0,
+"widthCm": 88.0,
+"enwiki": null
+},
+{
+"id": "Q103838740",
+"sitelinks": 1,
+"image": "Anders Zorn - Isabella Stewart Gardner in Venice - P17e10 - Isabella Stewart Gardner Museum.jpg",
+"title": "Isabella Stewart Gardner in Venice",
+"description": "painting by Anders Zorn",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1894",
+"collection": [
+"Isabella Stewart Gardner Museum"
+],
+"location": [
+"Isabella Stewart Gardner Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Palazzi Barbaro"
+],
+"heightCm": 91.0,
+"widthCm": 66.0,
+"enwiki": null
+},
+{
+"id": "Q106356868",
+"sitelinks": 1,
+"image": "Anders Zorn - King Gustav V - private collection.jpg",
+"title": "King Gustav V",
+"description": "painting by Anders Zorn",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1909",
+"collection": [],
 "location": [],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Marie Antoinette",
-"hairstyle",
-"crown",
-"woman",
-"flower",
-"dress",
-"table",
-"carpet",
-"vase"
-],
-"heightCm": 276.0,
-"widthCm": 193.0,
-"enwiki": null
-},
-{
-"id": "Q65178165",
-"sitelinks": 1,
-"image": "CarolinaBonaparte.jpg",
-"title": "Caroline Murat with her daughter Letizia",
-"description": "painting by Élisabeth Louise Vigée Le Brun",
-"artist": "Élisabeth Louise Vigée Le Brun",
-"artistId": "Q213163",
-"artistBorn": "1755",
-"artistDied": "1842",
-"date": "1807",
-"collection": [
-"Musée de l'Histoire de France",
-"Palace of Versailles"
-],
-"location": [
-"Musée de l'Histoire de France"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Caroline Bonaparte",
-"Letizia Murat",
-"bijou",
-"embroidery",
-"woman",
-"girl",
-"Naples",
-"dress"
-],
-"heightCm": 217.0,
-"widthCm": 143.0,
-"enwiki": null
-},
-{
-"id": "Q68372796",
-"sitelinks": 1,
-"image": "Vigée-Lebrun, Marie - Portrait of Mme D'Aguesseau - c. 1770.png",
-"title": "Portrait of Madame d'Aguesseau",
-"description": "painting by Louise Elisabeth Vigée Le Brun",
-"artist": "Élisabeth Louise Vigée Le Brun",
-"artistId": "Q213163",
-"artistBorn": "1755",
-"artistDied": "1842",
-"date": "c.1775",
-"collection": [
-"National Museum of Art of Romania"
-],
-"location": [
-"National Museum of Art of Romania"
-],
 "movement": [],
 "genre": [
 "portrait"
@@ -1635,88 +2892,51 @@
 "canvas"
 ],
 "depicts": [],
-"heightCm": 91.5,
-"widthCm": 72.5,
+"heightCm": 203.0,
+"widthCm": 123.0,
 "enwiki": null
 },
 {
-"id": "Q71828579",
+"id": "Q106369352",
 "sitelinks": 1,
-"image": "Luisa Maria Amelia Teresa di Borbone-Due Sicilie V2.jpg",
-"title": "Maria Luisa of Naples and Sicily",
-"description": "painting by Vigée-Lebrun",
-"artist": "Élisabeth Louise Vigée Le Brun",
-"artistId": "Q213163",
-"artistBorn": "1755",
-"artistDied": "1842",
-"date": "1790",
+"image": "Mefisto (Konsul Dahlander) (Anders Zorn) - Nationalmuseum - 174928.tif",
+"title": "Mefisto Consul Dahlander",
+"description": "painting by Anders Zorn",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1884",
 "collection": [
-"Museo di Capodimonte"
+"Nationalmuseum"
 ],
 "location": [
-"Museo di Capodimonte"
+"Nationalmuseum"
 ],
 "movement": [],
 "genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Princess Luisa of Naples and Sicily"
-],
-"heightCm": 119.0,
-"widthCm": 82.0,
+"medium": [],
+"depicts": [],
+"heightCm": 34.2,
+"widthCm": 26.2,
 "enwiki": null
 },
 {
-"id": "Q95253033",
+"id": "Q106369367",
 "sitelinks": 1,
-"image": "Élisabeth Vigée-Lebrun - Princess Anna Alexandrovna Galitzin (c. 1797).jpg",
-"title": "Portrait of Princess Anna Alexandrovna Galitzin",
-"description": "painting by Elisabeth Louise Vigée Le Brun",
-"artist": "Élisabeth Louise Vigée Le Brun",
-"artistId": "Q213163",
-"artistBorn": "1755",
-"artistDied": "1842",
-"date": "c.1797",
+"image": "Anders Zorn - Gunnlöd - NMB 2730 - Nationalmuseum.jpg",
+"title": "Gunnlöd",
+"description": "painting by Anders Zorn",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1886",
 "collection": [
-"Baltimore Museum of Art"
+"Nationalmuseum"
 ],
 "location": [
-"Baltimore Museum of Art"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Ana Gruzinskaya Galitzine"
-],
-"heightCm": 135.9,
-"widthCm": 100.3,
-"enwiki": null
-},
-{
-"id": "Q97653557",
-"sitelinks": 1,
-"image": "Vigée-Lebrun, Marie-Louise-Elisabeth - Portrait de Marie-Louise-Adélaïde-Jacquette de Robien, vicomtesse de Mirabeau - J 105 - Musée Cognacq-Jay.jpg",
-"title": "Portrait of Marie-Louise-Adélaïde-Jacquette de Robien",
-"description": "painting by Marie-Louise-Elisabeth Vigée-Lebrun",
-"artist": "Élisabeth Louise Vigée Le Brun",
-"artistId": "Q213163",
-"artistBorn": "1755",
-"artistDied": "1842",
-"date": "1774",
-"collection": [
-"Musée Cognacq-Jay"
-],
-"location": [
-"Musée Cognacq-Jay"
+"Nationalmuseum"
 ],
 "movement": [],
 "genre": [
@@ -1724,58 +2944,90 @@
 ],
 "medium": [],
 "depicts": [],
-"heightCm": 91.5,
-"widthCm": 73.0,
+"heightCm": null,
+"widthCm": null,
 "enwiki": null
 },
 {
-"id": "Q104745256",
+"id": "Q108157771",
 "sitelinks": 1,
-"image": "Élisabeth Vigée-Lebrun - Portret Stanisława Augusta Poniatowskiego w stroju à la Henryk IV.jpg",
-"title": "Portrait of Stanislaus Augustus Poniatowski (1732–1798) Dressed as Henry IV",
-"description": "painting by Elisabeth Louise Vigée-Lebrun",
-"artist": "Élisabeth Louise Vigée Le Brun",
-"artistId": "Q213163",
-"artistBorn": "1755",
-"artistDied": "1842",
-"date": "c.1823",
+"image": "Anders Zorn - Impressions de Londres.jpg",
+"title": "Impressions de Londres",
+"description": "painting by Anders Zorn",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1890",
 "collection": [
-"National Museum in Kraków"
+"Gothenburg Museum of Art"
 ],
 "location": [
-"National Museum in Kraków"
+"Gothenburg Museum of Art"
 ],
 "movement": [],
 "genre": [
-"portrait"
+"cityscape"
 ],
+"medium": [],
+"depicts": [
+"woman",
+"street",
+"rain",
+"London"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q19904853",
+"sitelinks": 1,
+"image": "The Dream of the Shepherd (Der Traum des Hirten) MET DP318843.jpg",
+"title": "The Dream of the Shepherd (Der Traum des Hirten)",
+"description": "painting by Ferdinand Hodler",
+"artist": "Ferdinand Hodler",
+"artistId": "Q214564",
+"artistBorn": "1853",
+"artistDied": "1918",
+"date": "1896",
+"collection": [
+"Metropolitan Museum of Art"
+],
+"location": [
+"Metropolitan Museum of Art"
+],
+"movement": [],
+"genre": [],
 "medium": [
 "oil paint",
 "canvas"
 ],
 "depicts": [
-"Stanisław August Poniatowski"
+"nude",
+"shepherd",
+"nude"
 ],
-"heightCm": 152.8,
-"widthCm": 82.0,
-"enwiki": null
+"heightCm": 250.2,
+"widthCm": 130.5,
+"enwiki": "The Dream of the Shepherd"
 },
 {
-"id": "Q104773738",
+"id": "Q19956119",
 "sitelinks": 1,
-"image": "Elisabeth Louise Vigée-Lebrun, Bacchante, 1785, Oil on canvas. The Clark Art Institute, 1955.954.tif",
-"title": "Sophie de Tott as Bacchante",
-"description": "painting by Elisabeth Louise Vigée-Lebrun, Sterling and Francine Clark Art Institute",
-"artist": "Élisabeth Louise Vigée Le Brun",
-"artistId": "Q213163",
-"artistBorn": "1755",
-"artistDied": "1842",
-"date": "1785",
+"image": "Hallebardier, Ferdinand Hodler, 1895.jpg",
+"title": "Halberdier",
+"description": "painting by Ferdinand Hodler in the Montreal Museum of Fine Arts",
+"artist": "Ferdinand Hodler",
+"artistId": "Q214564",
+"artistBorn": "1853",
+"artistDied": "1918",
+"date": "1895",
 "collection": [
-"Clark Art Institute"
+"Montreal Museum of Fine Arts"
 ],
 "location": [
-"Clark Art Institute"
+"Montreal Museum of Fine Arts"
 ],
 "movement": [],
 "genre": [],
@@ -1784,21 +3036,1407 @@
 "canvas"
 ],
 "depicts": [],
-"heightCm": 73.3,
-"widthCm": 59.4,
+"heightCm": 327.0,
+"widthCm": 108.3,
 "enwiki": null
 },
 {
-"id": "Q105632611",
+"id": "Q54217696",
 "sitelinks": 1,
-"image": "Anna Zetzner (1764-1814) by Vigée Le Brun.jpg",
-"title": "Countess Anna Potocka",
-"description": "painting by Elisabeth Louise Vigée Le Brun",
-"artist": "Élisabeth Louise Vigée Le Brun",
-"artistId": "Q213163",
-"artistBorn": "1755",
-"artistDied": "1842",
-"date": "1791",
+"image": "Ferdinand Hodler Le Meunier Geneva 21102014.jpg",
+"title": "The Miller, his Son and the Donkey",
+"description": "painting by Ferdinand Hodler",
+"artist": "Ferdinand Hodler",
+"artistId": "Q214564",
+"artistBorn": "1853",
+"artistDied": "1918",
+"date": "1888",
+"collection": [
+"Musée d’Art et d’Histoire Genève"
+],
+"location": [
+"Musée d’Art et d’Histoire Genève"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"miller",
+"donkey",
+"woman"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q114052630",
+"sitelinks": 1,
+"image": "1905 Hodler Blick ins Unendliche III anagoria.JPG",
+"title": "View into Infinity",
+"description": "painting by Ferdinand Hodler in the Hamburger Kunsthalle",
+"artist": "Ferdinand Hodler",
+"artistId": "Q214564",
+"artistBorn": "1853",
+"artistDied": "1918",
+"date": "1903",
+"collection": [
+"Hamburger Kunsthalle"
+],
+"location": [
+"Hamburger Kunsthalle"
+],
+"movement": [],
+"genre": [
+"nude"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"nudity"
+],
+"heightCm": 113.5,
+"widthCm": 94.0,
+"enwiki": null
+},
+{
+"id": "Q136734655",
+"sitelinks": 1,
+"image": "Siegmund Aschrott by Anders Zorn (1911).jpg",
+"title": "Siegmund Aschrott",
+"description": "painting by Anders Zorn",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1911",
+"collection": [
+"County Museum of Gävleborg"
+],
+"location": [
+"County Museum of Gävleborg"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q18720401",
+"sitelinks": 1,
+"image": "I Ateljen by Anders Zorn 01.jpg",
+"title": "In the Studio",
+"description": "painting by Anders Zorn",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": null,
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"nude",
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"studio",
+"art model",
+"woman",
+"sitting",
+"nudity",
+"red hair",
+"waist-length hair",
+"overweight",
+"chestnut hair",
+"standing",
+"dress",
+"apron"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q131627681",
+"sitelinks": 1,
+"image": "Thunersee mit Stockhornkette, Ferdinand Hodler (WRM Dep. 0984).jpg",
+"title": "Lake Thun and Stockhorn mountains",
+"description": "painting by Ferdinand Hodler at the Wallraf–Richartz Museum, Cologne, Germany",
+"artist": "Ferdinand Hodler",
+"artistId": "Q214564",
+"artistBorn": "1853",
+"artistDied": "1918",
+"date": "c.1913",
+"collection": [
+"Wallraf–Richartz Museum"
+],
+"location": [
+"Wallraf–Richartz Museum"
+],
+"movement": [],
+"genre": [
+"landscape painting"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 85.0,
+"widthCm": 120.0,
+"enwiki": null
+},
+{
+"id": "Q131627716",
+"sitelinks": 1,
+"image": "1910 Hodler Bildnis der Tänzerin Giulia Leonardi anagoria.jpg",
+"title": "Portrait of the dancer Giulia Leonardi",
+"description": "painting by Ferdinand Hodler in the Wallraf–Richartz Museum, Cologne",
+"artist": "Ferdinand Hodler",
+"artistId": "Q214564",
+"artistBorn": "1853",
+"artistDied": "1918",
+"date": "1910",
+"collection": [
+"Wallraf–Richartz Museum"
+],
+"location": [
+"Wallraf–Richartz Museum"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"tempera",
+"canvas"
+],
+"depicts": [
+"Giulia Leonardi"
+],
+"heightCm": 34.5,
+"widthCm": 40.0,
+"enwiki": null
+},
+{
+"id": "Q131631692",
+"sitelinks": 1,
+"image": "Ferdinand Hodler - Frühling - 1901 - Ausschnitt.JPG",
+"title": "Spring",
+"description": "painting by Ferdinand Hodler in the Museum Folkwang, Essen",
+"artist": "Ferdinand Hodler",
+"artistId": "Q214564",
+"artistBorn": "1853",
+"artistDied": "1918",
+"date": "1901",
+"collection": [
+"Museum Folkwang"
+],
+"location": [
+"Museum Folkwang"
+],
+"movement": [],
+"genre": [
+"mythological painting",
+"nude"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 102.5,
+"widthCm": 129.5,
+"enwiki": null
+},
+{
+"id": "Q10585075",
+"sitelinks": 1,
+"image": "Midnatt av Anders Zorn 1891.jpg",
+"title": "Midnight",
+"description": "painting by Anders Zorn",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1891",
+"collection": [
+"Zorn Collections"
+],
+"location": [
+"Zorn Collections"
+],
+"movement": [],
+"genre": [
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"boating",
+"woman",
+"oar",
+"bark",
+"blond hair",
+"chignon",
+"blouse",
+"skirt",
+"sitting",
+"specular reflection",
+"shore",
+"tree"
+],
+"heightCm": 69.0,
+"widthCm": 103.0,
+"enwiki": null
+},
+{
+"id": "Q17334610",
+"sitelinks": 1,
+"image": "Girls from Dalarna Having a Bath (Anders Zorn) - Nationalmuseum - 18642.tif",
+"title": "Girls from Dalarna in the sauna",
+"description": "painting by Anders Zorn",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1906",
+"collection": [
+"Nationalmuseum"
+],
+"location": [
+"Nationalmuseum"
+],
+"movement": [],
+"genre": [
+"genre art",
+"nude"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"sauna",
+"woman",
+"nudity",
+"tub",
+"kneeling",
+"contrapposto",
+"blond hair",
+"chestnut hair",
+"headband",
+"chignon",
+"back",
+"washing"
+],
+"heightCm": 84.0,
+"widthCm": 50.5,
+"enwiki": null
+},
+{
+"id": "Q18243477",
+"sitelinks": 1,
+"image": "Anders Zorn - Kvinna som klär sig (1893).jpg",
+"title": "Woman Dressing",
+"description": "painting by Anders Zorn",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1893",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman",
+"sitting",
+"back",
+"chignon",
+"shirt",
+"petticoat",
+"straw hat",
+"grass",
+"rural area",
+"shadow",
+"daylight",
+"branch"
+],
+"heightCm": 56.0,
+"widthCm": 38.0,
+"enwiki": null
+},
+{
+"id": "Q18547137",
+"sitelinks": 1,
+"image": "The Bride (Anders Zorn) - Nationalmuseum - 25875.tif",
+"title": "The Bride",
+"description": "painting by Anders Zorn",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1886",
+"collection": [
+"Nationalmuseum"
+],
+"location": [
+"Nationalmuseum"
+],
+"movement": [],
+"genre": [
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman",
+"bride",
+"dress",
+"veil",
+"standing",
+"wreath"
+],
+"heightCm": 77.0,
+"widthCm": 55.5,
+"enwiki": null
+},
+{
+"id": "Q18551892",
+"sitelinks": 1,
+"image": "Jean Burnay (Anders Zorn) - Nationalmuseum - 26040.tif",
+"title": "Jean Burnay",
+"description": "painting by Anders Zorn",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1884",
+"collection": [
+"Nationalmuseum"
+],
+"location": [
+"Nationalmuseum"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [],
+"depicts": [],
+"heightCm": 70.0,
+"widthCm": 52.0,
+"enwiki": null
+},
+{
+"id": "Q18574202",
+"sitelinks": 1,
+"image": "Anders Zorn - Self-Portrait 1896.jpg",
+"title": "Self-portrait",
+"description": "painting by Anders Zorn",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1896",
+"collection": [
+"Nationalmuseum"
+],
+"location": [
+"Nationalmuseum"
+],
+"movement": [],
+"genre": [
+"self-portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Anders Zorn",
+"man",
+"sitting",
+"walrus moustache",
+"white coat",
+"palette",
+"paintbrush",
+"parquetry",
+"studio",
+"painter",
+"art model",
+"woman"
+],
+"heightCm": 118.0,
+"widthCm": 91.0,
+"enwiki": null
+},
+{
+"id": "Q18574344",
+"sitelinks": 1,
+"image": "The Painter Bruno Liljefors (Anders Zorn) - Nationalmuseum - 18644.tif",
+"title": "The Painter Bruno Liljefors",
+"description": "painting by Anders Zorn",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1906",
+"collection": [
+"Nationalmuseum"
+],
+"location": [
+"Nationalmuseum"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Bruno Liljefors",
+"man",
+"standing",
+"snow",
+"moustache",
+"hat",
+"tree",
+"gaze towards the viewer"
+],
+"heightCm": 125.0,
+"widthCm": 96.0,
+"enwiki": null
+},
+{
+"id": "Q18574664",
+"sitelinks": 1,
+"image": "The Artist's Wife (Anders Zorn) - Nationalmuseum - 24282.tif",
+"title": "The Artist's Wife",
+"description": "painting by Anders Zorn",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1889",
+"collection": [
+"Nationalmuseum"
+],
+"location": [
+"Nationalmuseum"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [],
+"depicts": [],
+"heightCm": 50.0,
+"widthCm": 33.0,
+"enwiki": null
+},
+{
+"id": "Q18574698",
+"sitelinks": 1,
+"image": "In Mourning (Anders Zorn) - Nationalmuseum - 24325.tif",
+"title": "In Mourning",
+"description": "painting by Anders Zorn",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1880",
+"collection": [
+"Nationalmuseum"
+],
+"location": [
+"Nationalmuseum"
+],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": 42.0,
+"widthCm": 31.0,
+"enwiki": null
+},
+{
+"id": "Q18580448",
+"sitelinks": 1,
+"image": "Carl Fredrik Liljevalch by Anders Zorn, 1906.jpg",
+"title": "Carl Fredrik Liljevalch, 1837-1909",
+"description": "painting by Anders Zorn",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1906",
+"collection": [
+"National Portrait Gallery of Sweden",
+"Nationalmuseum"
+],
+"location": [
+"National Portrait Gallery of Sweden"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"beard",
+"Carl Fredrik Liljevalch the younger",
+"white hair",
+"newspaper",
+"moustache",
+"bald head",
+"gaze towards the viewer"
+],
+"heightCm": 73.0,
+"widthCm": 54.0,
+"enwiki": null
+},
+{
+"id": "Q18587435",
+"sitelinks": 1,
+"image": "Selfportrait (Anders Zorn) - Nationalmuseum - 24242.tif",
+"title": "Self-Portrait",
+"description": "watercolor by Anders Zorn",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1882",
+"collection": [
+"Nationalmuseum"
+],
+"location": [
+"Nationalmuseum"
+],
+"movement": [],
+"genre": [
+"self-portrait"
+],
+"medium": [
+"paper",
+"watercolor paint"
+],
+"depicts": [
+"Anders Zorn",
+"moustache"
+],
+"heightCm": 24.0,
+"widthCm": 16.0,
+"enwiki": null
+},
+{
+"id": "Q18587481",
+"sitelinks": 1,
+"image": "Castles in the Air (Anders Zorn) - Nationalmuseum - 24345.tif",
+"title": "Castles in the Air",
+"description": "painting by Anders Zorn",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1885",
+"collection": [
+"Nationalmuseum"
+],
+"location": [
+"Nationalmuseum"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"paper",
+"watercolor paint"
+],
+"depicts": [
+"woman",
+"bangs",
+"parasol",
+"nostril",
+"plant"
+],
+"heightCm": 37.0,
+"widthCm": 26.0,
+"enwiki": null
+},
+{
+"id": "Q18599074",
+"sitelinks": 1,
+"image": "A Musical Family (Anders Zorn) - Nationalmuseum - 18954.tif",
+"title": "A Musical Family",
+"description": "painting by Anders Zorn",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1905",
+"collection": [
+"Nationalmuseum"
+],
+"location": [
+"Nationalmuseum"
+],
+"movement": [],
+"genre": [
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"vigil",
+"folk costume of Sweden",
+"musician",
+"guitar",
+"violin",
+"guitarist",
+"violinist",
+"family",
+"man",
+"woman",
+"sitting",
+"chimney fire"
+],
+"heightCm": 130.0,
+"widthCm": 100.0,
+"enwiki": null
+},
+{
+"id": "Q18599075",
+"sitelinks": 1,
+"image": "After the Bath (Anders Zorn) - Nationalmuseum - 18956.tif",
+"title": "After the Bath",
+"description": "painting by Anders Zorn",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1895",
+"collection": [
+"Nationalmuseum"
+],
+"location": [
+"Nationalmuseum"
+],
+"movement": [],
+"genre": [
+"nude"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman",
+"nudity",
+"blond hair",
+"standing",
+"breast",
+"areola",
+"navel",
+"pubic hair",
+"barefoot",
+"tree",
+"hairstyle",
+"hip"
+],
+"heightCm": 53.5,
+"widthCm": 36.5,
+"enwiki": null
+},
+{
+"id": "Q18599205",
+"sitelinks": 1,
+"image": "Home Tunes (Anders Zorn) - Nationalmuseum - 19274.tif",
+"title": "Home Tunes",
+"description": "painting by Anders Zorn",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1920",
+"collection": [
+"Nationalmuseum"
+],
+"location": [
+"Nationalmuseum"
+],
+"movement": [],
+"genre": [
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"folk costume of Sweden",
+"woman",
+"Swedish lute",
+"standing",
+"headscarf",
+"rosacea",
+"eyebrow",
+"musician",
+"music of Sweden",
+"gaze towards the viewer"
+],
+"heightCm": 128.0,
+"widthCm": 75.0,
+"enwiki": null
+},
+{
+"id": "Q18599269",
+"sitelinks": 1,
+"image": "Mr Henry Clay Pierce (Anders Zorn) - Nationalmuseum - 20344.tif",
+"title": "Henry Clay Pierce",
+"description": "painting by Anders Zorn",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1899",
+"collection": [
+"Nationalmuseum"
+],
+"location": [
+"Nationalmuseum"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"moustache",
+"trousers",
+"man",
+"fauteuil",
+"gaze towards the viewer",
+"Henry Clay Pierce"
+],
+"heightCm": 152.0,
+"widthCm": 107.0,
+"enwiki": null
+},
+{
+"id": "Q18599293",
+"sitelinks": 1,
+"image": "A Toast in the Idun Society (Anders Zorn) - Nationalmuseum - 20407.tif",
+"title": "A toast in Idun",
+"description": "painting by Anders Zorn",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1892",
+"collection": [
+"Nationalmuseum"
+],
+"location": [
+"Nationalmuseum"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"beard",
+"man",
+"cigar",
+"cup",
+"smoking",
+"drink",
+"white hair",
+"toast",
+"standing",
+"moustache",
+"bald head",
+"Harald Wieselgren"
+],
+"heightCm": 89.0,
+"widthCm": 81.0,
+"enwiki": null
+},
+{
+"id": "Q18599299",
+"sitelinks": 1,
+"image": "Dalecarlian Girl Knitting. Cabbage Margit (Anders Zorn) - Nationalmuseum - 20427.tif",
+"title": "Dalecarlian Girl Knitting. Cabbage Margit",
+"description": "painting by Anders Zorn",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1901",
+"collection": [
+"Nationalmuseum"
+],
+"location": [
+"Nationalmuseum"
+],
+"movement": [],
+"genre": [
+"genre art",
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman",
+"sitting",
+"knitting",
+"blond hair"
+],
+"heightCm": 72.0,
+"widthCm": 57.0,
+"enwiki": null
+},
+{
+"id": "Q18599439",
+"sitelinks": 1,
+"image": "Mr Frans R. Heiss (Anders Zorn) - Nationalmuseum - 19727.tif",
+"title": "Mr Frans R. Heiss",
+"description": "painting by Anders Zorn",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1891",
+"collection": [
+"Nationalmuseum"
+],
+"location": [
+"Nationalmuseum"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 120.0,
+"widthCm": 90.0,
+"enwiki": null
+},
+{
+"id": "Q18601454",
+"sitelinks": 1,
+"image": "Anders Zorn - Coquelin Cadet.jpg",
+"title": "Coquelin Cadet",
+"description": "painting by Anders Zorn",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1889",
+"collection": [
+"Nationalmuseum"
+],
+"location": [
+"Nationalmuseum"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"man",
+"standing",
+"smile"
+],
+"heightCm": 116.5,
+"widthCm": 81.5,
+"enwiki": null
+},
+{
+"id": "Q18601692",
+"sitelinks": 1,
+"image": "The Little Brewery (Anders Zorn) - Nationalmuseum - 23924.tif",
+"title": "The Little Brewery",
+"description": "painting by Anders Zorn",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1890",
+"collection": [
+"Nationalmuseum"
+],
+"location": [
+"Nationalmuseum"
+],
+"movement": [],
+"genre": [
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 47.5,
+"widthCm": 78.0,
+"enwiki": null
+},
+{
+"id": "Q18714351",
+"sitelinks": 1,
+"image": "Anders Zorn-Beduinflicka.jpg",
+"title": "Bedouin Girl",
+"description": "watercolor by Anders Zorn",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1886",
+"collection": [],
+"location": [],
+"movement": [
+"Orientalism"
+],
+"genre": [
+"portrait"
+],
+"medium": [
+"paper",
+"watercolor paint"
+],
+"depicts": [
+"woman",
+"veil",
+"eyebrow",
+"black",
+"smile",
+"Bedoui",
+"wall",
+"human tooth",
+"gaze towards the viewer"
+],
+"heightCm": 30.5,
+"widthCm": 22.0,
+"enwiki": null
+},
+{
+"id": "Q18719122",
+"sitelinks": 1,
+"image": "Anders Zorn - Ateljéidyll.jpg",
+"title": "Studio Idyll",
+"description": "painting by Anders Zorn",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1918",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"nude",
+"idyll"
+],
+"medium": [],
+"depicts": [
+"studio",
+"art model",
+"woman",
+"nudity",
+"Swedish lute",
+"musician",
+"headscarf",
+"brown hair",
+"eyebrow",
+"rosacea",
+"armpit",
+"lying"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q18719725",
+"sitelinks": 1,
+"image": "Anders Zorn-Potatiskitteln.jpg",
+"title": "Potatiskitteln by Anders Zorn",
+"description": "painting by Anders Zorn",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1915",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"nude",
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman",
+"nudity",
+"back",
+"chestnut hair",
+"fireplace mantel",
+"ribbon",
+"fireplace",
+"chimney fire",
+"waist",
+"hip",
+"breast",
+"steatomery"
+],
+"heightCm": 93.0,
+"widthCm": 62.0,
+"enwiki": null
+},
+{
+"id": "Q18720058",
+"sitelinks": 1,
+"image": "I Sängkammaren by Anders Zorn 01.jpg",
+"title": "In the pool",
+"description": "painting by Anders Zorn",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1918",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"nude",
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"bedroom",
+"footboard",
+"fauteuil",
+"carpet",
+"drapery",
+"woman",
+"standing",
+"nudity",
+"brown hair",
+"chignon",
+"eyebrow",
+"lipstick"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q18720074",
+"sitelinks": 1,
+"image": "The Tub by Anders Zorn 01.jpg",
+"title": "The Tub",
+"description": "watercolor by Anders Zorn‎",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1888",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"nude",
+"genre art"
+],
+"medium": [
+"paper",
+"watercolor paint"
+],
+"depicts": [
+"bathroom",
+"window",
+"net curtain",
+"wash basin",
+"sponge",
+"chestnut hair",
+"chignon",
+"mirror",
+"specular reflection",
+"sink",
+"washing",
+"woman"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q18720246",
+"sitelinks": 1,
+"image": "Anders Zorn - Loft Bed 1919.jpg",
+"title": "Loft Bed",
+"description": "painting by Anders Zorn",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1919",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"nude"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman",
+"nudity",
+"bunk bed",
+"bed",
+"sitting",
+"brown hair",
+"waist-length hair",
+"eyebrow",
+"rosacea",
+"dark brown",
+"human tooth",
+"breast"
+],
+"heightCm": 100.0,
+"widthCm": 75.0,
+"enwiki": null
+},
+{
+"id": "Q18720335",
+"sitelinks": 1,
+"image": "Solbadande flicka by Anders Zorn 01.jpg",
+"title": "Sunbathing Girl",
+"description": "painting by Anders Zorn",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1913",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"nude"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"tanning",
+"shore",
+"chestnut hair",
+"waist-length hair",
+"woman",
+"nudity",
+"rosacea",
+"sitting",
+"towel",
+"nude swimming",
+"body of water",
+"specular reflection"
+],
+"heightCm": 100.0,
+"widthCm": 80.0,
+"enwiki": null
+},
+{
+"id": "Q18720372",
+"sitelinks": 1,
+"image": "Zorn Love nymph.jpg",
+"title": "The Love Nymph",
+"description": "painting by Anders Zorn",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1885",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"mythological painting",
+"nude"
+],
+"medium": [
+"watercolor paint",
+"gouache paint",
+"paper"
+],
+"depicts": [
+"understory",
+"leaf",
+"flower",
+"plant",
+"trunk",
+"fairy",
+"insect wing",
+"nymph",
+"sitting",
+"nudity",
+"brown hair",
+"red hair"
+],
+"heightCm": 106.5,
+"widthCm": 64.5,
+"enwiki": null
+},
+{
+"id": "Q18720575",
+"sitelinks": 1,
+"image": "Anders Zorn - Skärgårdsblomster.jpg",
+"title": "Archipelago flower",
+"description": "painting by Anders Zorn",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1916",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"nude"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"shore",
+"rock",
+"flower",
+"plant",
+"sea",
+"sky",
+"specular reflection",
+"archipelago",
+"woman",
+"nudity",
+"nude swimming",
+"standing"
+],
+"heightCm": 100.0,
+"widthCm": 65.0,
+"enwiki": null
+},
+{
+"id": "Q19868925",
+"sitelinks": 1,
+"image": "Anders Zorn - Hugo Reisinger.jpg",
+"title": "Hugo Reisinger",
+"description": "painting by Anders Zorn",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1907",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"trousers",
+"beard",
+"man",
+"bald head",
+"fauteuil",
+"hat",
+"moustache",
+"gaze towards the viewer",
+"Hugo Reisinger"
+],
+"heightCm": 135.5,
+"widthCm": 100.5,
+"enwiki": null
+},
+{
+"id": "Q19868939",
+"sitelinks": 1,
+"image": "Virginia P. Bacon by Anders Zorn, 1897.jpg",
+"title": "Portrait of Mrs Bacon",
+"description": "painting by Anders Zorn",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1897",
 "collection": [
 "Metropolitan Museum of Art"
 ],
@@ -1814,27 +4452,140 @@
 "canvas"
 ],
 "depicts": [
-"Anne de Cettner"
+"woman",
+"dog",
+"sitting",
+"dress",
+"gaze towards the viewer",
+"portrait"
 ],
-"heightCm": 142.0,
-"widthCm": 126.0,
+"heightCm": 171.0,
+"widthCm": 108.0,
 "enwiki": null
 },
 {
-"id": "Q105731234",
+"id": "Q19887332",
 "sitelinks": 1,
-"image": "Elisabeth Louise Vigée-Le Brun - Juno Borrowing the Belt of Venus, 1781.jpg",
-"title": "Juno Borrowing the Belt of Venus",
-"description": "painting by Élisabeth Vigée-Lebrun",
-"artist": "Élisabeth Louise Vigée Le Brun",
-"artistId": "Q213163",
-"artistBorn": "1755",
-"artistDied": "1842",
-"date": "1781",
+"image": "Anders Zorn - Eldsken.jpg",
+"title": "By the fire",
+"description": "painting by Anders Zorn‎",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1905",
 "collection": [],
 "location": [],
 "movement": [],
 "genre": [
+"nude",
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman",
+"nudity",
+"barefoot",
+"sitting",
+"standing",
+"fireplace",
+"table",
+"brown hair",
+"blond hair",
+"waist-length hair",
+"overweight",
+"breast"
+],
+"heightCm": 107.0,
+"widthCm": 82.0,
+"enwiki": null
+},
+{
+"id": "Q19913099",
+"sitelinks": 1,
+"image": "FriedaSchiff.jpg",
+"title": "Frieda Schiff (1876–1958), Later Mrs. Felix M. Warburg",
+"description": "painting by Anders Zorn",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1894",
+"collection": [
+"Metropolitan Museum of Art"
+],
+"location": [
+"Metropolitan Museum of Art"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman",
+"Frieda Schiff"
+],
+"heightCm": 101.0,
+"widthCm": 76.2,
+"enwiki": null
+},
+{
+"id": "Q19913260",
+"sitelinks": 1,
+"image": "Edward R. Bacon (1846–1915) MET DT239221.jpg",
+"title": "Edward R. Bacon (1846–1915)",
+"description": "painting by Anders Zorn",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1897",
+"collection": [
+"Metropolitan Museum of Art"
+],
+"location": [
+"Metropolitan Museum of Art"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Edward R. Bacon",
+"man",
+"portrait"
+],
+"heightCm": 122.6,
+"widthCm": 89.5,
+"enwiki": null
+},
+{
+"id": "Q19961795",
+"sitelinks": 1,
+"image": "Freja (1901) by Anders Zorn.jpg",
+"title": "Freyja",
+"description": "oil painting by Anders Zorn‎",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1901",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"nude",
 "mythological painting"
 ],
 "medium": [
@@ -1842,32 +4593,421 @@
 "canvas"
 ],
 "depicts": [
-"Juno",
-"Venus",
-"Girdle of Venus",
-"Cupid"
+"Freyja",
+"woman",
+"nudity",
+"sitting",
+"fauteuil",
+"red hair",
+"part",
+"waist-length hair",
+"steatomery",
+"pubic hair",
+"breast",
+"waist"
 ],
-"heightCm": 147.3,
-"widthCm": 113.5,
-"enwiki": "Juno Borrowing the Belt of Venus"
+"heightCm": 61.0,
+"widthCm": 45.5,
+"enwiki": null
 },
 {
-"id": "Q107012476",
+"id": "Q19961801",
 "sitelinks": 1,
-"image": "The Countess von Schoenfeld with Her Daughter, by Elisabeth Louise Vigee-Lebrun, 1793, oil on canvas - University of Arizona Museum of Art - University of Arizona - Tucson, AZ - DSC08087.jpg",
-"title": "The Countess von Schoenfeld with Her Daughter",
-"description": "painting by Elisabeth Louise Vigée-Lebrun",
-"artist": "Élisabeth Louise Vigée Le Brun",
-"artistId": "Q213163",
-"artistBorn": "1755",
-"artistDied": "1842",
-"date": "1793",
+"image": "Outdoors (Anders Zorn) - Gothenburg Museum of Art - GKM 0256.tif",
+"title": "Outdoors",
+"description": "painting by Anders Zorn‎",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1888",
 "collection": [
-"University of Arizona Museum of Art",
-"Samuel H. Kress Collection"
+"Gothenburg Museum of Art"
 ],
 "location": [
-"University of Arizona Museum of Art"
+"Gothenburg Museum of Art"
+],
+"movement": [],
+"genre": [
+"nude",
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman",
+"nudity",
+"nude swimming",
+"rock",
+"bark",
+"sitting",
+"Dalarö",
+"shore",
+"blond hair"
+],
+"heightCm": 133.0,
+"widthCm": 197.5,
+"enwiki": null
+},
+{
+"id": "Q19961803",
+"sitelinks": 1,
+"image": "Anders Zorn - Röd strumpa.jpg",
+"title": "red stocking",
+"description": "painting by Anders Zorn‎",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1920",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"nude",
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman",
+"toplessness",
+"stocking",
+"sitting",
+"bathtub",
+"nude swimming",
+"shirt",
+"steatomery",
+"breast",
+"brown hair",
+"washing",
+"drapery"
+],
+"heightCm": 120.5,
+"widthCm": 90.0,
+"enwiki": null
+},
+{
+"id": "Q19961807",
+"sitelinks": 1,
+"image": "Anders Zorn - A Bather.png",
+"title": "Naked under a spruce",
+"description": "painting by Anders Zorn‎",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1892",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"nude",
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas",
+"tree"
+],
+"depicts": [
+"woman",
+"nudity",
+"walking",
+"pine tree",
+"tree",
+"steatomery",
+"breast",
+"waist",
+"barefoot",
+"toe",
+"navel",
+"malleolus"
+],
+"heightCm": 97.79,
+"widthCm": 66.04,
+"enwiki": null
+},
+{
+"id": "Q19961814",
+"sitelinks": 1,
+"image": "Anders Zorn - In the Skerries - Google Art Project.jpg",
+"title": "In the Skerries",
+"description": "painting by Anders Zorn‎",
+"artist": "Anders Zorn",
+"artistId": "Q206820",
+"artistBorn": "1860",
+"artistDied": "1920",
+"date": "1894",
+"collection": [
+"National Gallery of Norway",
+"National Museum of Art, Architecture and Design"
+],
+"location": [
+"National Gallery of Norway"
+],
+"movement": [],
+"genre": [
+"nude",
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman",
+"nudity",
+"nude swimming",
+"standing",
+"archipelago",
+"pine tree",
+"tree",
+"shore",
+"rock",
+"sky",
+"cloud",
+"breast"
+],
+"heightCm": 125.7,
+"widthCm": 91.0,
+"enwiki": null
+},
+{
+"id": "Q98594910",
+"sitelinks": 1,
+"image": "Jofre sorolla.jpg",
+"title": "Padre Jofré defending a crazy",
+"description": "painting by Joaquín Sorolla",
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1887",
+"collection": [
+"Provincial Council of Valencia"
+],
+"location": [
+"Palau de la Generalitat Valenciana"
+],
+"movement": [],
+"genre": [
+"history painting"
+],
+"medium": [
+"canvas",
+"oil paint"
+],
+"depicts": [
+"Joan Gilabert Jofré"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q99719143",
+"sitelinks": 1,
+"image": "Joaquín Sorolla y Bastida - Lavanderas de Galicia.jpg",
+"title": "Lavanderas de Galicia",
+"description": "painting by Joaquín Sorolla y Bastida",
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1915",
+"collection": [
+"Carmen Thyssen Museum"
+],
+"location": [
+"Carmen Thyssen Museum"
+],
+"movement": [],
+"genre": [
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 38.3,
+"widthCm": 45.5,
+"enwiki": null
+},
+{
+"id": "Q100371097",
+"sitelinks": 1,
+"image": "Joaquín Sorolla 004.jpg",
+"title": "Self-Portrait (1909)",
+"description": "painting by Joaquín Sorolla y Bastida",
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1909",
+"collection": [
+"Sorolla Museum"
+],
+"location": [
+"Sorolla Museum"
+],
+"movement": [],
+"genre": [
+"self-portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Joaquín Sorolla"
+],
+"heightCm": 41.0,
+"widthCm": 26.0,
+"enwiki": null
+},
+{
+"id": "Q100588123",
+"sitelinks": 1,
+"image": "El Crit del Palleter.jpg",
+"title": "The palleter's cry",
+"description": "painting by Joaquín Sorolla y Bastida",
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1884",
+"collection": [
+"Provincial Council of Valencia"
+],
+"location": [
+"Provincial Council of Valencia"
+],
+"movement": [],
+"genre": [
+"history painting"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q18686603",
+"sitelinks": 1,
+"image": "Joaquín Sorolla - Portrait of Unamuno - Google Art Project.jpg",
+"title": "Unamuno",
+"description": "painting by Joaquín Sorolla",
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1910",
+"collection": [
+"Bilbao Fine Arts Museum"
+],
+"location": [
+"Bilbao Fine Arts Museum"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"fauteuil",
+"beard",
+"glasses",
+"man"
+],
+"heightCm": 143.0,
+"widthCm": 105.0,
+"enwiki": null
+},
+{
+"id": "Q20178210",
+"sitelinks": 1,
+"image": "Joaquin Sorolla y Bastida - Hall of the Ambassadors, Alhambra, Granada - 79.PA.154 - J. Paul Getty Museum.jpg",
+"title": "Hall of the Ambassadors, Alhambra, Granada",
+"description": "painting by Joaquin Sorolla y Bastida",
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1909",
+"collection": [
+"J. Paul Getty Museum"
+],
+"location": [
+"J. Paul Getty Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 104.14,
+"widthCm": 81.28,
+"enwiki": null
+},
+{
+"id": "Q20179257",
+"sitelinks": 1,
+"image": "Joaquín Sorolla y Bastida - Jardines del Alcazar (1910).jpg",
+"title": "Corner of the Garden, Alcazar, Sevilla",
+"description": "painting by Joaquin Sorolla y Bastida",
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1910",
+"collection": [
+"J. Paul Getty Museum"
+],
+"location": [
+"J. Paul Getty Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 95.25,
+"widthCm": 63.5,
+"enwiki": null
+},
+{
+"id": "Q20180328",
+"sitelinks": 1,
+"image": "Joaquín Sorolla y Bastida - Pepilla la Gitana y su hija (1910).jpg",
+"title": "Pepilla the Gypsy and Her Daughter",
+"description": "painting by Joaquin Sorolla y Bastida",
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1910",
+"collection": [
+"J. Paul Getty Museum"
+],
+"location": [
+"J. Paul Getty Museum"
 ],
 "movement": [],
 "genre": [
@@ -1878,26 +5018,82 @@
 "canvas"
 ],
 "depicts": [],
-"heightCm": 134.0,
-"widthCm": 98.0,
+"heightCm": 181.61,
+"widthCm": 110.49,
 "enwiki": null
 },
 {
-"id": "Q107124863",
+"id": "Q20184820",
 "sitelinks": 1,
-"image": "Madame Lebrun - Luísa Todi.png",
-"title": "Portrait of Luísa Todi by Élisabeth Louise Vigée-Lebrun",
-"description": null,
-"artist": "Élisabeth Louise Vigée Le Brun",
-"artistId": "Q213163",
-"artistBorn": "1755",
-"artistDied": "1842",
-"date": "c.1789",
+"image": "Joaquín Sorolla y Bastida - Corte del las Danzas, Alcázar (1910).jpg",
+"title": "Court of the Dances, Alcázar, Sevilla",
+"description": "painting by Joaquin Sorolla y Bastida",
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1910",
 "collection": [
-"National Museum of Music"
+"J. Paul Getty Museum"
 ],
 "location": [
-"National Museum of Music"
+"J. Paul Getty Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 95.25,
+"widthCm": 63.5,
+"enwiki": null
+},
+{
+"id": "Q20185050",
+"sitelinks": 1,
+"image": "Joaquín Sorolla y Bastida - El pie herido (1909).jpg",
+"title": "The Wounded Foot",
+"description": "painting by Joaquin Sorolla y Bastida",
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1909",
+"collection": [
+"J. Paul Getty Museum"
+],
+"location": [
+"Getty Center"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q20872006",
+"sitelinks": 1,
+"image": "Portrait de Jacques Seligmann, Joaquin Sorolla y Bastida, Musée Goya.jpg",
+"title": "Portrait of Jacques Seligmann",
+"description": "painting by Joaquín Sorolla y Bastida",
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1911",
+"collection": [
+"Goya Museum"
+],
+"location": [
+"Goya Museum"
 ],
 "movement": [],
 "genre": [
@@ -1908,423 +5104,209 @@
 "canvas"
 ],
 "depicts": [
-"Luísa Todi"
+"Jacques Seligmann",
+"man",
+"necktie",
+"fauteuil",
+"costume",
+"sitting"
 ],
-"heightCm": 78.8,
-"widthCm": 61.7,
+"heightCm": 150.7,
+"widthCm": 108.0,
 "enwiki": null
 },
 {
-"id": "Q112108546",
+"id": "Q23933245",
 "sitelinks": 1,
-"image": "2018 CKS 14772 0054 elisabeth-louise vigee le brun portrait of la marechale-comtesse de ma).jpg",
-"title": "Portrait of La maréchale-comtesse de Mailly, née Blanche Charlotte Marie Félicité de Narbonne Pelet",
-"description": "painting by Louise Élisabeth Vigée Le Brun",
-"artist": "Élisabeth Louise Vigée Le Brun",
-"artistId": "Q213163",
-"artistBorn": "1755",
-"artistDied": "1842",
-"date": "1783",
-"collection": [],
-"location": [],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Blanche de Narbonne-Pelet"
-],
-"heightCm": 73.4,
-"widthCm": 58.7,
-"enwiki": null
-},
-{
-"id": "Q12142551",
-"sitelinks": 1,
-"image": "1797 Stanislaus II Augustus Poniatowski, King of Poland Le Brun.PNG",
-"title": "Stanisław Augustus with masonic emblem on his breast",
-"description": "painting by Louise Élisabeth Vigée Le Brun",
-"artist": "Élisabeth Louise Vigée Le Brun",
-"artistId": "Q213163",
-"artistBorn": "1755",
-"artistDied": "1842",
-"date": "1797",
+"image": "(Barcelona) Autoretrat - Joaquim Sorolla - Museu Nacional d'Art de Catalunya.jpg",
+"title": "Self-portrait",
+"description": "painting by Joaquim Sorolla",
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1897",
 "collection": [
-"Khanenko Museum"
+"Museu Nacional d'Art de Catalunya"
 ],
 "location": [
-"Khanenko Museum"
+"Museu Nacional d'Art de Catalunya"
 ],
 "movement": [],
 "genre": [
-"portrait"
+"self-portrait"
 ],
-"medium": [
-"oil paint",
-"canvas"
-],
+"medium": [],
 "depicts": [
-"Stanisław August Poniatowski"
+"Joaquín Sorolla"
 ],
-"heightCm": 86.5,
-"widthCm": 101.5,
+"heightCm": null,
+"widthCm": null,
 "enwiki": null
 },
 {
-"id": "Q18689474",
+"id": "Q58310769",
 "sitelinks": 1,
-"image": "Élisabeth Vigée Le Brun portrait Giuseppina Grassini dans rôle Zaïre IMG 7758.jpg",
-"title": "Giuseppina Grassini Playing Zaire",
-"description": "painting by Élisabeth Vigée Le Brun, musée des Beaux-Arts de Rouen",
-"artist": "Élisabeth Louise Vigée Le Brun",
-"artistId": "Q213163",
-"artistBorn": "1755",
-"artistDied": "1842",
-"date": "1805",
+"image": "Museo Sorolla - 00814 - Pescadora con su hijo, Valencia.jpg",
+"title": "Fisherwomen with her son",
+"description": "painting by Joaquín Sorolla",
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1908",
 "collection": [
-"Musée des Beaux-Arts de Rouen"
+"Sorolla Museum"
 ],
 "location": [
-"Musée des Beaux-Arts de Rouen"
+"Sorolla Museum"
 ],
 "movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
+"genre": [],
+"medium": [],
 "depicts": [
-"Giuseppina Grassini",
-"woman",
-"sitting",
-"dress",
-"headgear",
-"singer",
-"Zaira"
-],
-"heightCm": 133.0,
-"widthCm": 99.0,
-"enwiki": null
-},
-{
-"id": "Q20810265",
-"sitelinks": 1,
-"image": "Élisabeth Vigée-Lebrun - Portrait of Madame Du Barry.jpg",
-"title": "Portrait of Madame Du Barry",
-"description": "painting by Louise-Elisabeth Vigée-Lebrun (1781 portrait of Mme du Barry)",
-"artist": "Élisabeth Louise Vigée Le Brun",
-"artistId": "Q213163",
-"artistBorn": "1755",
-"artistDied": "1842",
-"date": "1781",
-"collection": [
-"Philadelphia Museum of Art"
-],
-"location": [
-"Philadelphia Museum of Art"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"panel"
-],
-"depicts": [
-"Madame du Barry"
-],
-"heightCm": 69.2,
-"widthCm": 51.4,
-"enwiki": null
-},
-{
-"id": "Q20891241",
-"sitelinks": 1,
-"image": "Marie Louise Elisabeth Vigée-Le Brun - Portrait de la comtesse Maria Theresia Bucquoi.jpg",
-"title": "Portrait of Countess Maria Theresia Bucquoi, ne Parr (1746-1818)",
-"description": "painting by Élisabeth Louise Vigée-LeBrun",
-"artist": "Élisabeth Louise Vigée Le Brun",
-"artistId": "Q213163",
-"artistBorn": "1755",
-"artistDied": "1842",
-"date": "1793",
-"collection": [
-"Minneapolis Institute of Art"
-],
-"location": [
-"Minneapolis Institute of Art"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Maria Theresia Bucquoi"
-],
-"heightCm": 135.9,
-"widthCm": 99.1,
-"enwiki": null
-},
-{
-"id": "Q21740520",
-"sitelinks": 1,
-"image": "Anna Stroganova by Vigee-Lebrun.jpg",
-"title": "Portrait of Countess Anna Stroganova with Her Son",
-"description": "painting by Marie Louise Elisabeth Vigée-Lebrun",
-"artist": "Élisabeth Louise Vigée Le Brun",
-"artistId": "Q213163",
-"artistBorn": "1755",
-"artistDied": "1842",
-"date": "1795",
-"collection": [
-"Hermitage Museum"
-],
-"location": [
-"Hermitage Museum"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Anna Trubetskaya",
+"fisher",
 "child"
 ],
 "heightCm": 90.5,
-"widthCm": 73.0,
+"widthCm": 128.5,
 "enwiki": null
 },
 {
-"id": "Q22981309",
+"id": "Q59492186",
 "sitelinks": 1,
-"image": "Poland Nieborów Palace portrait 001.jpg",
-"title": "Portrait of Aniela Czartoryska nee Radziwiłł.",
-"description": "painting by Louise Élisabeth Vigée Le Brun",
-"artist": "Élisabeth Louise Vigée Le Brun",
-"artistId": "Q213163",
-"artistBorn": "1755",
-"artistDied": "1842",
-"date": "1802",
+"image": "(Sorolla Museum) - The Boy and the Little Sailboat, Valencia.jpg",
+"title": "El niño de la barquita",
+"description": "painting by Joaquín Sorolla",
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1904",
 "collection": [
-"National Museum in Warsaw"
+"Sorolla Museum"
 ],
 "location": [
-"Nieborów Palace"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Aniela Radziwiłł"
-],
-"heightCm": 78.0,
-"widthCm": 63.0,
-"enwiki": null
-},
-{
-"id": "Q22981331",
-"sitelinks": 1,
-"image": "Marie Elisabeth-Louise Vigée-Lebrun - Portrait of Helena Potocka née Massalska (1763–1815) - M.Ob.1274 - National Museum in Warsaw.jpg",
-"title": "Portrait of Helena Apolonia Potocka née Massalska.",
-"description": "painting by Louise Élisabeth Vigée Le Brun",
-"artist": "Élisabeth Louise Vigée Le Brun",
-"artistId": "Q213163",
-"artistBorn": "1755",
-"artistDied": "1842",
-"date": "1808",
-"collection": [
-"National Museum in Warsaw"
-],
-"location": [
-"National Museum in Warsaw"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"cardboard"
-],
-"depicts": [
-"Hélène Massalska"
-],
-"heightCm": 81.2,
-"widthCm": 45.9,
-"enwiki": null
-},
-{
-"id": "Q23037735",
-"sitelinks": 1,
-"image": "Elisabeth Louise Vigée Le Brun - Self-Portrait - Google Art Project.jpg",
-"title": "Self-portrait",
-"description": "painting by Élisabeth Vigée Le Brun, Kimbell Art Museum",
-"artist": "Élisabeth Louise Vigée Le Brun",
-"artistId": "Q213163",
-"artistBorn": "1755",
-"artistDied": "1842",
-"date": "c.1781",
-"collection": [
-"Kimbell Art Museum",
-"Charles Sedelmeyer collection"
-],
-"location": [
-"Kimbell Art Museum"
-],
-"movement": [],
-"genre": [
-"self-portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Élisabeth Louise Vigée Le Brun",
-"bow",
-"hat"
-],
-"heightCm": 6.4799999999999995,
-"widthCm": 5.4,
-"enwiki": null
-},
-{
-"id": "Q23037752",
-"sitelinks": 1,
-"image": "Vigée-Lebrun 1800.jpg",
-"title": "Self-portrait",
-"description": "painting by Élisabeth Vigée Le Brun, Hermitage Museum",
-"artist": "Élisabeth Louise Vigée Le Brun",
-"artistId": "Q213163",
-"artistBorn": "1755",
-"artistDied": "1842",
-"date": "1800",
-"collection": [
-"Hermitage Museum"
-],
-"location": [
-"Hermitage Museum"
-],
-"movement": [],
-"genre": [
-"self-portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Élisabeth Louise Vigée Le Brun"
-],
-"heightCm": 78.5,
-"widthCm": 68.0,
-"enwiki": null
-},
-{
-"id": "Q25796290",
-"sitelinks": 1,
-"image": "Marie Elisabeth-Louise Vigée-Lebrun - Portrait of a woman in a turban. - M.Ob.1275 - National Museum in Warsaw.jpg",
-"title": "Portrait of Helena Radziwiłł née Przeździecka.",
-"description": "painting by Louise Élisabeth Vigée Le Brun",
-"artist": "Élisabeth Louise Vigée Le Brun",
-"artistId": "Q213163",
-"artistBorn": "1755",
-"artistDied": "1842",
-"date": "1802",
-"collection": [
-"National Museum in Warsaw"
-],
-"location": [
-"National Museum in Warsaw"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Helena Przeździecka",
-"turban"
-],
-"heightCm": 84.4,
-"widthCm": 73.7,
-"enwiki": null
-},
-{
-"id": "Q28797417",
-"sitelinks": 1,
-"image": "Elisabeth Vigee-Lebrun - Portrait of princess Alexandra Golitsyna and her son Piotr - Google Art Project.jpg",
-"title": "Portrait of princess Alexandra Golitsyna and her son Piotr",
-"description": "painting by Elisabeth Vigee-Lebrun",
-"artist": "Élisabeth Louise Vigée Le Brun",
-"artistId": "Q213163",
-"artistBorn": "1755",
-"artistDied": "1842",
-"date": "1794",
-"collection": [
-"Pushkin Museum of Fine Arts"
-],
-"location": [
-"Pushkin Museum of Fine Arts"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Alexandra Petrovna Golitsyn"
-],
-"heightCm": 137.0,
-"widthCm": 101.0,
-"enwiki": null
-},
-{
-"id": "Q29932544",
-"sitelinks": 1,
-"image": "Piełahieja Sapieha (Patockaja). Пелагея Сапега (Патоцкая) (É. Vigée-Lebrun, 1794).jpg",
-"title": "Portrait of Pélagie Sapieżyna née Potocka",
-"description": "painting by Louise Élisabeth Vigée Le Brun",
-"artist": "Élisabeth Louise Vigée Le Brun",
-"artistId": "Q213163",
-"artistBorn": "1755",
-"artistDied": "1842",
-"date": "1794",
-"collection": [
-"Royal Castle in Warsaw"
-],
-"location": [
-"Royal Castle in Warsaw"
+"Sorolla Museum"
 ],
 "movement": [
-"Neoclassicism"
+"Post-impressionism"
 ],
+"genre": [
+"nude"
+],
+"medium": [],
+"depicts": [],
+"heightCm": 106.5,
+"widthCm": 76.0,
+"enwiki": null
+},
+{
+"id": "Q59550260",
+"sitelinks": 1,
+"image": "Joaquín Sorolla y Bastida - The Little Sailing Boat - Google Art Project.jpg",
+"title": "The Little Sailing Boat",
+"description": "painting by Joaquín Sorolla",
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1909",
+"collection": [
+"Sorolla Museum"
+],
+"location": [
+"Sorolla Museum"
+],
+"movement": [
+"Post-impressionism"
+],
+"genre": [
+"nude"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 100.0,
+"widthCm": 110.0,
+"enwiki": null
+},
+{
+"id": "Q118495598",
+"sitelinks": 1,
+"image": "Joaquín Sorolla y Bastida - El Borracho, Zarauz (1910).jpg",
+"title": "The Drunkard, Zarauz",
+"description": "painting by Joaquín Sorolla y Bastida",
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1910",
+"collection": [
+"National Gallery"
+],
+"location": [
+"National Gallery"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 115.0,
+"widthCm": 140.0,
+"enwiki": null
+},
+{
+"id": "Q118496521",
+"sitelinks": 1,
+"image": "Sorolla, 1908 (51378044939).jpg",
+"title": "Running along the Beach, Valencia",
+"description": "painting by Joaquín Sorolla",
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1908",
+"collection": [
+"Fine Arts Museum of Asturias"
+],
+"location": [
+"Fine Arts Museum of Asturias"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 90.0,
+"widthCm": 166.5,
+"enwiki": null
+},
+{
+"id": "Q121348525",
+"sitelinks": 1,
+"image": "José Echegaray (Joaquín Sorolla) 1905.jpg",
+"title": "Portrait of José Echegaray",
+"description": null,
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1905",
+"collection": [
+"Bank of Spain headquarters"
+],
+"location": [
+"Bank of Spain headquarters"
+],
+"movement": [],
 "genre": [
 "portrait"
 ],
@@ -2333,72 +5315,344 @@
 "canvas"
 ],
 "depicts": [
-"Pelagia Sapieha",
-"arm ring",
-"shawl"
+"José Echegaray"
 ],
-"heightCm": 139.0,
-"widthCm": 100.0,
+"heightCm": 99.0,
+"widthCm": 134.0,
 "enwiki": null
 },
 {
-"id": "Q59339702",
+"id": "Q124173299",
 "sitelinks": 1,
-"image": "Marie Antoinette Children.jpg",
-"title": "Portrait of Madame Royale and Louis Joseph, Dauphin of France",
-"description": "painting by Louise Élisabeth Vigée Le Brun",
-"artist": "Élisabeth Louise Vigée Le Brun",
-"artistId": "Q213163",
-"artistBorn": "1755",
-"artistDied": "1842",
-"date": "1784",
+"image": "Joaquín Sorolla y Bastida - Rocas de Jávea y el bote blanco.jpg",
+"title": "Rocks at Jávea and the White Boat",
+"description": "painting by Joaquín Sorolla",
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1905",
 "collection": [
-"Musée de l'Histoire de France",
-"Palace of Versailles"
+"Carmen Thyssen Museum"
 ],
 "location": [
-"Musée de l'Histoire de France"
+"Carmen Thyssen Museum"
 ],
 "movement": [],
 "genre": [
-"double portrait"
+"landscape painting"
 ],
 "medium": [
 "oil paint",
 "canvas"
 ],
-"depicts": [
-"hat",
-"child",
-"girl",
-"flower",
-"Marie Thérèse of France",
-"bird",
-"crown prince",
-"dress",
-"sitting",
-"Louis Joseph, Dauphin of France"
-],
-"heightCm": 132.0,
-"widthCm": 94.0,
+"depicts": [],
+"heightCm": 62.8,
+"widthCm": 84.7,
 "enwiki": null
 },
 {
-"id": "Q62272805",
+"id": "Q135503437",
 "sitelinks": 1,
-"image": "Comte de Vaudreuil2.jpg",
-"title": "Portrait of Joseph Hyacinthe François de Paule de Rigaud, Comte de Vaudreuil",
-"description": "painting by Elisabeth Louise Vigée-LeBrun",
-"artist": "Élisabeth Louise Vigée Le Brun",
-"artistId": "Q213163",
-"artistBorn": "1755",
-"artistDied": "1842",
-"date": "1784",
+"image": "Guitarristas, costumbres valencianas.png",
+"title": "Los guitarristas, costumbres valencianas",
+"description": "painting by Joaquín Sorolla",
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1889",
 "collection": [
-"Virginia Museum of Fine Arts"
+"Sorolla Museum"
 ],
 "location": [
-"Virginia Museum of Fine Arts"
+"Sorolla Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"canvas",
+"oil paint"
+],
+"depicts": [],
+"heightCm": 34.0,
+"widthCm": 49.5,
+"enwiki": null
+},
+{
+"id": "Q135505394",
+"sitelinks": 1,
+"image": "A fonte, Buñol Sorolla.jpg",
+"title": "La fuente, Buñol",
+"description": "painting by Joaquín Sorolla",
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1895",
+"collection": [],
+"location": [
+"Sorolla Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"canvas",
+"oil paint"
+],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q135521219",
+"sitelinks": 1,
+"image": "El pillo de playa.png",
+"title": "El pillo de playa",
+"description": "painting by Joaquín Sorolla",
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1891",
+"collection": [],
+"location": [
+"Sorolla Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"canvas",
+"oil paint"
+],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q135522393",
+"sitelinks": 1,
+"image": "Joaquín Sorolla - Comida en la barca - Google Art Project.jpg",
+"title": "Comida en la barca",
+"description": "painting by Joaquín Sorolla",
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1897",
+"collection": [],
+"location": [
+"Royal Academy of Fine Arts of San Fernando"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q135522466",
+"sitelinks": 1,
+"image": "Museo Sorolla - 00476 - Noria, Jávea.jpg",
+"title": "Noria, Jávea",
+"description": "painting by Joaquín Sorolla",
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1900",
+"collection": [],
+"location": [
+"Sorolla Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q135523040",
+"sitelinks": 1,
+"image": "Museo Sorolla - 00651 - Mis hijos.jpg",
+"title": "Mis hijos",
+"description": "painting by Joaquín Sorolla",
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1904",
+"collection": [],
+"location": [
+"Museo Sorolla building"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q135524186",
+"sitelinks": 1,
+"image": "Joaquín Sorolla Tormenta sobre Peñalara Segovia 1906.jpg",
+"title": "Tormenta sobre Peñalara, Segovia",
+"description": "painting by Joaquín Sorolla",
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1906",
+"collection": [],
+"location": [
+"Sorolla Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q135524368",
+"sitelinks": 1,
+"image": "Museo Sorolla - 00810 - Reflejos de una fuente.jpg",
+"title": "Reflejos de una fuente",
+"description": "painting by Joaquín Sorolla",
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1908",
+"collection": [],
+"location": [
+"Sorolla Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q135524394",
+"sitelinks": 1,
+"image": "Museo Sorolla - 00887 - Bajo el toldo, Playa de Zarauz.jpg",
+"title": "Bajo el toldo, playa de Zarauz",
+"description": "painting by Joaquín Sorolla",
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1910",
+"collection": [],
+"location": [
+"Sorolla Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q135537608",
+"sitelinks": 1,
+"image": "Mar y rocas de San Esteban, Asturias.png",
+"title": "Mar y rocas de San Esteban, Asturias",
+"description": "painting by Joaquín Sorolla",
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1903",
+"collection": [],
+"location": [
+"Sorolla Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q135538092",
+"sitelinks": 1,
+"image": "María convaleciente.jpg",
+"title": "María convaleciente",
+"description": "painting by Joaquín Sorolla",
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1907",
+"collection": [],
+"location": [
+"Museu de Belles Arts de València"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q135540270",
+"sitelinks": 1,
+"image": "Joaquín Sorolla - Isabel Bru.jpg",
+"title": "Retrato de la tiple Isabel Brú",
+"description": "painting by Joaquín Sorolla",
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1904",
+"collection": [],
+"location": [
+"Museu de Belles Arts de València"
 ],
 "movement": [],
 "genre": [
@@ -2408,11 +5662,249 @@
 "oil paint",
 "canvas"
 ],
-"depicts": [
-"Joseph Hyacinthe François de Paule de Rigaud, Comte de Vaudreuil"
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q135564549",
+"sitelinks": 1,
+"image": "Mi mujer y mis hijas en el jardín.jpg",
+"title": "Mi mujer y mis hijas en el jardín",
+"description": "painting by Joaquín Sorolla",
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1910",
+"collection": [],
+"location": [
+"Fundación María Cristina Masaveu Peterson"
 ],
-"heightCm": 132.08,
-"widthCm": 100.0125,
-"enwiki": "Portrait of the Comte de Vaudreuil (Vigée Le Brun)"
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q135565182",
+"sitelinks": 1,
+"image": "Tipos del Roncal.png",
+"title": "Tipos del Roncal",
+"description": "painting by Joaquín Sorolla",
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1912",
+"collection": [],
+"location": [
+"Sorolla Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q135565932",
+"sitelinks": 1,
+"image": "Museo Sorolla - 01116 - Pescadoras valencianas.jpg",
+"title": "Pescadoras valencianas",
+"description": "painting by Joaquín Sorolla",
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1915",
+"collection": [],
+"location": [
+"Sorolla Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q135617723",
+"sitelinks": 1,
+"image": "Joaquín Sorolla y Bastida - Fifth Avenue, New York - Google Art Project.jpg",
+"title": "Fifth Avenue, Nueva York",
+"description": "painting by Joaquín Sorolla",
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1911",
+"collection": [],
+"location": [
+"Sorolla Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q135617879",
+"sitelinks": 1,
+"image": "Joaquín Sorolla y Bastida - La Siesta - Google Art Project.jpg",
+"title": "La siesta",
+"description": "painting by Joaquín Sorolla",
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1911",
+"collection": [],
+"location": [
+"Sorolla Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q135617916",
+"sitelinks": 1,
+"image": "Tipos Manchegos Sorolla.jpg",
+"title": "Tipos de La Mancha",
+"description": "painting by Joaquín Sorolla",
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1912",
+"collection": [],
+"location": [
+"Sorolla Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q135668584",
+"sitelinks": 1,
+"image": "Los abuelos de mis hijos Sorolla.jpg",
+"title": "Los abuelos de mis hijos",
+"description": "painting by Joaquín Sorolla",
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1905",
+"collection": [],
+"location": [
+"Museu de Belles Arts de València"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q135668649",
+"sitelinks": 1,
+"image": "(Sorolla Museum) Portrait of Raquel Meller Madrid 1918, Oil on Canvas, inv. MS1224 copie 2.jpg",
+"title": "Retrato de Raquel Meller",
+"description": "painting by Joaquín Sorolla",
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1918",
+"collection": [],
+"location": [
+"Sorolla Museum"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q139531269",
+"sitelinks": 1,
+"image": "The Happy Day (1892), by Joaquín Sorolla y Bastida.jpg",
+"title": "The Happy Day",
+"description": "painting by Joaquín Sorolla",
+"artist": "Joaquín Sorolla",
+"artistId": "Q351746",
+"artistBorn": "1863",
+"artistDied": "1923",
+"date": "1892",
+"collection": [
+"Museo di Arte Moderna e Contemporanea"
+],
+"location": [
+"Museo di Arte Moderna e Contemporanea"
+],
+"movement": [],
+"genre": [
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 83.0,
+"widthCm": 116.0,
+"enwiki": null
 }
 ]
