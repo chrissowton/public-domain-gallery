@@ -1,493 +1,179 @@
 [
 {
-"id": "Q3451328",
-"sitelinks": 11,
-"image": "William Hogarth 047.jpg",
-"title": "The Graham Children",
-"description": "painting by William Hogarth",
-"artist": "William Hogarth",
-"artistId": "Q171344",
-"artistBorn": "1697",
-"artistDied": "1764",
-"date": "1742",
+"id": "Q5916308",
+"sitelinks": 12,
+"image": "The Immaculate Conception, by Giovanni Battista Tiepolo, from Prado in Google Earth.jpg",
+"title": "The Immaculate Conception",
+"description": "painting by Giambattista Tiepolo in Madrid",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "1767",
 "collection": [
-"National Gallery"
+"Museo del Prado"
 ],
 "location": [
-"National Gallery"
+"Museo del Prado"
 ],
 "movement": [],
 "genre": [
-"family portrait"
+"religious art"
 ],
 "medium": [
 "oil paint",
 "canvas"
 ],
 "depicts": [
-"European Goldfinch",
-"cat"
+"fountain",
+"mirror",
+"Mary on the Crescent"
 ],
-"heightCm": 160.5,
-"widthCm": 181.0,
-"enwiki": "The Graham Children"
+"heightCm": 281.0,
+"widthCm": 155.0,
+"enwiki": "The Immaculate Conception (Tiepolo)"
 },
 {
-"id": "Q4164272",
-"sitelinks": 8,
-"image": "William Hogarth - The Shrimp Girl - WGA11467.jpg",
-"title": "The Shrimp Girl",
-"description": "painting by William Hogarth",
-"artist": "William Hogarth",
-"artistId": "Q171344",
-"artistBorn": "1697",
-"artistDied": "1764",
+"id": "Q18167078",
+"sitelinks": 9,
+"image": "Giambattista Tiepolo - The Banquet of Cleopatra - Google Art Project.jpg",
+"title": "The Banquet of Cleopatra",
+"description": "painting by Giovanni Battista Tiepolo in the National Gallery of Victoria",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
 "date": "1743",
 "collection": [
-"National Gallery",
-"National Portrait Gallery"
+"National Gallery of Victoria"
 ],
 "location": [
-"National Gallery"
+"National Gallery of Victoria"
+],
+"movement": [],
+"genre": [
+"history painting"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 250.3,
+"widthCm": 357.0,
+"enwiki": "The Banquet of Cleopatra (Tiepolo)"
+},
+{
+"id": "Q38197",
+"sitelinks": 6,
+"image": "Giovanni Battista Tiepolo - Scipio Africanus Freeing Massiva - Walters 37657.jpg",
+"title": "Scipio Africanus Freeing Massiva",
+"description": "painting by Giovanni Battista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "1719",
+"collection": [
+"Walters Art Museum"
+],
+"location": [
+"Walters Art Museum"
 ],
 "movement": [
 "Rococo"
 ],
 "genre": [
-"portrait"
+"history painting"
 ],
 "medium": [
 "oil paint",
 "canvas"
 ],
 "depicts": [
-"woman",
-"merchant",
-"dress",
-"headgear",
-"basket",
-"mussel",
-"shrimp",
-"measuring instrument",
-"carrying on the head",
-"part",
-"human tooth"
+"Scipio Africanus"
 ],
-"heightCm": 63.5,
-"widthCm": 52.5,
-"enwiki": "The Shrimp Girl"
+"heightCm": 27.939999999999998,
+"widthCm": 48.760000000000005,
+"enwiki": "Scipio Africanus Freeing Massiva"
 },
 {
-"id": "Q5712840",
+"id": "Q5968478",
 "sitelinks": 6,
-"image": "The Painter and His Pug by William Hogarth.jpg",
-"title": "The Painter and his Pug (Self-portrait)",
-"description": "painting by William Hogarth",
-"artist": "William Hogarth",
-"artistId": "Q171344",
-"artistBorn": "1697",
-"artistDied": "1764",
-"date": "1745",
+"image": "Tiepolo Reception of Henri III at Villa Contarini.jpg",
+"title": "The Visit of Henry III to the Villa Contarini",
+"description": "painting by Giambattista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "1750",
 "collection": [
-"Tate",
-"National Gallery"
+"Musée Jacquemart-André"
 ],
 "location": [
-"Tate"
-],
-"movement": [],
-"genre": [
-"self-portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"William Hogarth",
-"pug"
-],
-"heightCm": 90.0,
-"widthCm": 69.9,
-"enwiki": "Painter and his Pug"
-},
-{
-"id": "Q5722643",
-"sitelinks": 5,
-"image": "Hogarths-Servants.jpg",
-"title": "Hogarth's Servants",
-"description": "1750's oil-on-canvas painting by William Hogarth",
-"artist": "William Hogarth",
-"artistId": "Q171344",
-"artistBorn": "1697",
-"artistDied": "1764",
-"date": "1752",
-"collection": [
-"Tate",
-"National Gallery"
-],
-"location": [
-"Tate"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"domestic worker"
-],
-"heightCm": 62.0,
-"widthCm": 75.5,
-"enwiki": "Hogarth's Servants"
-},
-{
-"id": "Q7730381",
-"sitelinks": 5,
-"image": "Hogarth - The Distressed Poet, 1733 - 1735, 1934P500.jpg",
-"title": "The Distrest Poet",
-"description": "painting by William Hogarth",
-"artist": "William Hogarth",
-"artistId": "Q171344",
-"artistBorn": "1697",
-"artistDied": "1764",
-"date": "1736",
-"collection": [
-"Birmingham Museums Trust"
-],
-"location": [
-"Birmingham Museum and Art Gallery"
+"Musée Jacquemart-André"
 ],
 "movement": [],
 "genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
+"medium": [],
 "depicts": [],
-"heightCm": 63.5,
-"widthCm": 78.5,
-"enwiki": "The Distrest Poet"
+"heightCm": null,
+"widthCm": null,
+"enwiki": "Henry III Received at the Villa Contarini"
 },
 {
-"id": "Q30682837",
-"sitelinks": 4,
-"image": "William Hogarth - The Lady's Last Stake - 1945-2.1 - Albright–Knox Art Gallery.tiff",
-"title": "The Lady's Last Stake",
-"description": "painting by William Hogarth",
-"artist": "William Hogarth",
-"artistId": "Q171344",
-"artistBorn": "1697",
-"artistDied": "1764",
-"date": "c.1759",
+"id": "Q17390181",
+"sitelinks": 6,
+"image": "Deposicao Cristo Tumulo-Tie.jpg",
+"title": "Deposition",
+"description": "painting by Giambattista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "1767",
 "collection": [
-"Buffalo AKG Art Museum"
+"National Museum of Ancient Art"
 ],
 "location": [
-"Buffalo AKG Art Museum"
+"National Museum of Ancient Art"
 ],
 "movement": [],
 "genre": [
-"genre art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 91.44,
-"widthCm": 105.41,
-"enwiki": "The Lady's Last Stake"
-},
-{
-"id": "Q3944145",
-"sitelinks": 4,
-"image": "Marriage A-la-Mode 2, The Tête à Tête - William Hogarth.jpg",
-"title": "Marriage A-la-Mode: 2. The Tête à Tête",
-"description": "painting by William Hogarth",
-"artist": "William Hogarth",
-"artistId": "Q171344",
-"artistBorn": "1697",
-"artistDied": "1764",
-"date": "1743",
-"collection": [
-"National Gallery"
-],
-"location": [
-"National Gallery"
-],
-"movement": [],
-"genre": [
-"genre art"
+"religious art"
 ],
 "medium": [
 "oil paint",
 "canvas"
 ],
 "depicts": [
-"man",
-"woman",
-"dog",
-"painting",
-"room",
-"chair",
-"table",
-"mirror",
-"book",
-"candlestick",
-"violin",
-"chimney"
+"Jesus Christ",
+"Mary",
+"sepulcher",
+"angel",
+"entombment of Christ"
 ],
-"heightCm": 70.0,
-"widthCm": 91.0,
-"enwiki": "Marriage A-la-Mode: 2. The Tête à Tête"
+"heightCm": 57.0,
+"widthCm": null,
+"enwiki": "Deposition (Tiepolo)"
 },
 {
-"id": "Q5234041",
-"sitelinks": 4,
-"image": "William Hogarth - David Garrick as Richard III - Google Art Project.jpg",
-"title": "David Garrick as Richard III",
-"description": "painting by William Hogarth",
-"artist": "William Hogarth",
-"artistId": "Q171344",
-"artistBorn": "1697",
-"artistDied": "1764",
-"date": "1745",
+"id": "Q25442922",
+"sitelinks": 6,
+"image": "(Venice) Rape of Europa by Giambattista Tiepolo - Gallerie Accademia.jpg",
+"title": "The Rape of Europa",
+"description": "painting by Giovanni Battista Tiepolo in the Gallerie dell'Accademia",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "c.1725",
 "collection": [
-"Walker Art Gallery"
+"Gallerie dell'Accademia"
 ],
 "location": [
-"Walker Art Gallery"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"David Garrick",
-"Richard III",
-"man"
-],
-"heightCm": 190.5,
-"widthCm": 250.8,
-"enwiki": "David Garrick as Richard III"
-},
-{
-"id": "Q5967685",
-"sitelinks": 4,
-"image": "William Hogarth - A Rake's Progress - Tavern Scene.jpg",
-"title": "The Orgy",
-"description": "painting by William Hogarth from the series A Rake's Progress",
-"artist": "William Hogarth",
-"artistId": "Q171344",
-"artistBorn": "1697",
-"artistDied": "1764",
-"date": "1735",
-"collection": [
-"Sir John Soane's Museum"
-],
-"location": [
-"Sir John Soane's Museum"
-],
-"movement": [],
-"genre": [
-"genre art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"group of humans",
-"man",
-"woman",
-"pub"
-],
-"heightCm": 62.5,
-"widthCm": 75.0,
-"enwiki": "A Rake's Progress, 3: The Tavern Scene"
-},
-{
-"id": "Q6772906",
-"sitelinks": 4,
-"image": "Marriage A-la-Mode 6, The Lady's Death - William Hogarth.jpg",
-"title": "Marriage A-la-Mode: 6. The Lady's Death",
-"description": "painting by William Hogarth",
-"artist": "William Hogarth",
-"artistId": "Q171344",
-"artistBorn": "1697",
-"artistDied": "1764",
-"date": "1743",
-"collection": [
-"National Gallery"
-],
-"location": [
-"National Gallery"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"group of humans",
-"woman",
-"man",
-"child",
-"dog",
-"room",
-"corpse"
-],
-"heightCm": 43.18,
-"widthCm": 53.339999999999996,
-"enwiki": "Marriage A-la-Mode: 6. The Lady's Death"
-},
-{
-"id": "Q46934938",
-"sitelinks": 3,
-"image": "Hogarth - Southwark Fair, 1733, 1983.138.jpg",
-"title": "Southwark Fair",
-"description": "painting by William Hogarth",
-"artist": "William Hogarth",
-"artistId": "Q171344",
-"artistBorn": "1697",
-"artistDied": "1764",
-"date": "1733",
-"collection": [
-"Cincinnati Art Museum"
-],
-"location": [
-"Cincinnati Art Museum"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 120.7,
-"widthCm": 151.1,
-"enwiki": "Southwark Fair"
-},
-{
-"id": "Q28532775",
-"sitelinks": 3,
-"image": "William Hogarth (1697-1764) - The Strode Family - N01153 - National Gallery.jpg",
-"title": "The Strode Family",
-"description": "painting by William Hogarth",
-"artist": "William Hogarth",
-"artistId": "Q171344",
-"artistBorn": "1697",
-"artistDied": "1764",
-"date": "c.1738",
-"collection": [
-"Tate",
-"National Gallery"
-],
-"location": [
-"Tate"
-],
-"movement": [],
-"genre": [
-"family portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 117.5,
-"widthCm": 112.6,
-"enwiki": "The Strode Family"
-},
-{
-"id": "Q6772902",
-"sitelinks": 3,
-"image": "Marriage A-la-Mode 1, The Marriage Settlement - William Hogarth.jpg",
-"title": "Marriage A-la-Mode: 1. The Marriage Settlement",
-"description": "painting by William Hogarth",
-"artist": "William Hogarth",
-"artistId": "Q171344",
-"artistBorn": "1697",
-"artistDied": "1764",
-"date": "1743",
-"collection": [
-"National Gallery"
-],
-"location": [
-"National Gallery"
-],
-"movement": [],
-"genre": [
-"genre art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"family",
-"parlour",
-"contract"
-],
-"heightCm": 70.0,
-"widthCm": 91.0,
-"enwiki": "Marriage A-la-Mode: 1. The Marriage Settlement"
-},
-{
-"id": "Q6772903",
-"sitelinks": 3,
-"image": "Marriage A-la-Mode 3, The Inspection - William Hogarth.jpg",
-"title": "Marriage A-la-Mode: 3. The Inspection",
-"description": "painting by William Hogarth",
-"artist": "William Hogarth",
-"artistId": "Q171344",
-"artistBorn": "1697",
-"artistDied": "1764",
-"date": "1743",
-"collection": [
-"National Gallery"
-],
-"location": [
-"National Gallery"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 69.9,
-"widthCm": 90.8,
-"enwiki": "Marriage A-la-Mode: 3. The Inspection"
-},
-{
-"id": "Q7512183",
-"sitelinks": 3,
-"image": "Hogarth sigismunda.JPG",
-"title": "Sigismunda mourning over the Heart of Guiscardo",
-"description": "painting by William Hogarth",
-"artist": "William Hogarth",
-"artistId": "Q171344",
-"artistBorn": "1697",
-"artistDied": "1764",
-"date": "1759",
-"collection": [
-"Tate",
-"National Gallery"
-],
-"location": [
-"Tate"
+"Gallerie dell'Accademia"
 ],
 "movement": [],
 "genre": [
@@ -498,28 +184,29 @@
 "canvas"
 ],
 "depicts": [
-"Sigismunda"
+"Europa",
+"bull"
 ],
-"heightCm": 100.4,
-"widthCm": 126.5,
-"enwiki": "Sigismunda Mourning over the Heart of Guiscardo"
+"heightCm": 105.5,
+"widthCm": 141.5,
+"enwiki": null
 },
 {
-"id": "Q7750292",
-"sitelinks": 3,
-"image": "William Hogarth 007.jpg",
-"title": "The March of the Guards to Finchley",
-"description": "painting by William Hogarth",
-"artist": "William Hogarth",
-"artistId": "Q171344",
-"artistBorn": "1697",
-"artistDied": "1764",
-"date": "1750",
+"id": "Q20093134",
+"sitelinks": 5,
+"image": "Giovanni Battista Tiepolo 027.jpg",
+"title": "Death of Consul L. J. Brutus in a duel with Aruns",
+"description": "painting by Giambattista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "c.1727",
 "collection": [
-"Foundling Museum"
+"Kunsthistorisches Museum"
 ],
 "location": [
-"Foundling Museum"
+"Kunsthistorisches Museum"
 ],
 "movement": [],
 "genre": [],
@@ -528,614 +215,300 @@
 "canvas"
 ],
 "depicts": [],
-"heightCm": 101.5,
-"widthCm": 133.3,
-"enwiki": "The March of the Guards to Finchley"
+"heightCm": 383.0,
+"widthCm": 182.0,
+"enwiki": null
 },
 {
-"id": "Q12108456",
-"sitelinks": 3,
-"image": "Hogarth coram.jpg",
-"title": "Portrait of Captain Thomas Coram",
-"description": "painting by William Hogarth",
-"artist": "William Hogarth",
-"artistId": "Q171344",
-"artistBorn": "1697",
-"artistDied": "1764",
-"date": "1740",
+"id": "Q115669584",
+"sitelinks": 4,
+"image": "Junon au milieu des nuées, par Giambattista Tiepolo.jpg",
+"title": "Juno in the Clouds",
+"description": "painting by Giambattista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "c.1735",
 "collection": [
-"Foundling Museum"
+"Department of Paintings of the Louvre"
 ],
 "location": [
-"Foundling Museum"
+"Louvre Museum storage"
 ],
 "movement": [],
 "genre": [
-"portrait"
+"mythological painting"
 ],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Thomas Coram"
-],
-"heightCm": 239.0,
-"widthCm": 147.5,
-"enwiki": "Portrait of Captain Thomas Coram"
-},
-{
-"id": "Q20809155",
-"sitelinks": 3,
-"image": "William Hogarth - The Assembly at Wanstead House (c. 1728–1732, Philadelphia Museum of Art).jpg",
-"title": "Assembly at Wanstead House",
-"description": "painting by William Hogarth",
-"artist": "William Hogarth",
-"artistId": "Q171344",
-"artistBorn": "1697",
-"artistDied": "1764",
-"date": "c.1731",
-"collection": [
-"Philadelphia Museum of Art"
-],
-"location": [
-"Philadelphia Museum of Art"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 65.0,
-"widthCm": 76.0,
-"enwiki": "The Assembly at Wanstead House"
-},
-{
-"id": "Q6772904",
-"sitelinks": 2,
-"image": "Marriage A-la-Mode 4, The Toilette - William Hogarth.jpg",
-"title": "Marriage A-la-Mode: 4. The Toilette",
-"description": "painting by William Hogarth",
-"artist": "William Hogarth",
-"artistId": "Q171344",
-"artistBorn": "1697",
-"artistDied": "1764",
-"date": "1743",
-"collection": [
-"National Gallery"
-],
-"location": [
-"National Gallery"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 70.5,
-"widthCm": 90.8,
-"enwiki": "Marriage A-la-Mode: 4. The Toilette"
-},
-{
-"id": "Q6772905",
-"sitelinks": 2,
-"image": "Marriage A-la-Mode 5, The Bagnio - William Hogarth.jpg",
-"title": "Marriage A-la-Mode: 5. The Bagnio",
-"description": "painting by William Hogarth",
-"artist": "William Hogarth",
-"artistId": "Q171344",
-"artistBorn": "1697",
-"artistDied": "1764",
-"date": "c.1743",
-"collection": [
-"National Gallery"
-],
-"location": [
-"National Gallery"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 70.5,
-"widthCm": 90.8,
-"enwiki": "Marriage A-la-Mode: 5. The Bagnio"
-},
-{
-"id": "Q7430749",
-"sitelinks": 2,
-"image": "William Hogarth (1697-1764) - A Scene from Act I, Scene 2 of 'The Tempest' - 960074 - National Trust.jpg",
-"title": "Scene from Shakespeare's The Tempest",
-"description": "painting by William Hogarth",
-"artist": "William Hogarth",
-"artistId": "Q171344",
-"artistBorn": "1697",
-"artistDied": "1764",
-"date": "c.1736",
-"collection": [
-"National Trust"
-],
-"location": [
-"Nostell Priory"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"The Tempest"
-],
-"heightCm": 80.0,
-"widthCm": 106.7,
-"enwiki": "Scene from Shakespeare's The Tempest"
-},
-{
-"id": "Q7687681",
-"sitelinks": 2,
-"image": "Taste in High Life (or Taste à-la-Mode)).jpg",
-"title": "Taste in High Life",
-"description": "painting by William Hogarth",
-"artist": "William Hogarth",
-"artistId": "Q171344",
-"artistBorn": "1697",
-"artistDied": "1764",
-"date": "1742",
-"collection": [
-"Metropolitan Museum of Art"
-],
-"location": [
-"Metropolitan Museum of Art"
-],
-"movement": [],
-"genre": [],
 "medium": [],
 "depicts": [],
-"heightCm": null,
-"widthCm": null,
-"enwiki": "Taste in High Life"
+"heightCm": 350.0,
+"widthCm": 210.0,
+"enwiki": "Juno in the Clouds"
 },
 {
-"id": "Q7735910",
-"sitelinks": 2,
-"image": "William Hogarth 063.jpg",
-"title": "The Gate of Calais",
-"description": "1748 painting by William Hogarth",
-"artist": "William Hogarth",
-"artistId": "Q171344",
-"artistBorn": "1697",
-"artistDied": "1764",
-"date": "1748",
-"collection": [
-"Tate",
-"National Gallery"
-],
-"location": [
-"Tate Britain"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 94.5,
-"widthCm": 78.8,
-"enwiki": "The Gate of Calais"
-},
-{
-"id": "Q12148246",
-"sitelinks": 2,
-"image": "Rogers,Woodes.jpg",
-"title": "Woodes Rogers and his Family",
-"description": "painting by William Hogarth",
-"artist": "William Hogarth",
-"artistId": "Q171344",
-"artistBorn": "1697",
-"artistDied": "1764",
-"date": "1729",
-"collection": [
-"Royal Museums Greenwich"
-],
-"location": [
-"National Maritime Museum"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 35.5,
-"widthCm": 45.5,
-"enwiki": null
-},
-{
-"id": "Q12148255",
-"sitelinks": 2,
-"image": "William Hogarth - Portrait of Sir Andrew Fountaine with other people.jpg",
-"title": "Conversation Piece (Portrait of Sir Andrew Fountaine with Other Men and Women)",
-"description": "painting by William Hogarth",
-"artist": "William Hogarth",
-"artistId": "Q171344",
-"artistBorn": "1697",
-"artistDied": "1764",
-"date": "c.1730",
-"collection": [
-"Philadelphia Museum of Art"
-],
-"location": [
-"Philadelphia Museum of Art"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Andrew Fountaine",
-"garden party",
-"fountain",
-"painting",
-"tea table",
-"woman",
-"man",
-"dog"
-],
-"heightCm": 47.6,
-"widthCm": 58.4,
-"enwiki": null
-},
-{
-"id": "Q16955827",
-"sitelinks": 2,
-"image": "Captain Lord George Graham, 1715-47, in his Cabin.jpg",
-"title": "Captain Lord George Graham in his Cabin",
-"description": "painting by William Hogarth",
-"artist": "William Hogarth",
-"artistId": "Q171344",
-"artistBorn": "1697",
-"artistDied": "1764",
-"date": "1745",
-"collection": [
-"Royal Museums Greenwich"
-],
-"location": [
-"National Maritime Museum"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Lord George Graham"
-],
-"heightCm": 68.5,
-"widthCm": 88.9,
-"enwiki": "Captain Lord George Graham in his Cabin"
-},
-{
-"id": "Q61893378",
-"sitelinks": 1,
-"image": "William Hogarth 019.jpg",
-"title": "The Madhouse",
-"description": "painting by William Hogarth from the series A Rake's Progress",
-"artist": "William Hogarth",
-"artistId": "Q171344",
-"artistBorn": "1697",
-"artistDied": "1764",
-"date": "1734",
-"collection": [
-"Sir John Soane's Museum"
-],
-"location": [
-"Sir John Soane's Museum"
-],
-"movement": [],
-"genre": [
-"genre art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 62.0,
-"widthCm": 75.0,
-"enwiki": null
-},
-{
-"id": "Q21675341",
-"sitelinks": 1,
-"image": "William Hogarth - Portrait of a Young Woman - 1912-F - Museum of Fine Arts Ghent (MSK).jpg",
-"title": "Portrait of a young woman",
-"description": "painting by William Hogarth",
-"artist": "William Hogarth",
-"artistId": "Q171344",
-"artistBorn": "1697",
-"artistDied": "1764",
+"id": "Q60629002",
+"sitelinks": 4,
+"image": "Flight into Egypt (Giambattista Tiepolo) (cropped).jpg",
+"title": "Flight in Egypt",
+"description": "painting by Giovanni Battista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
 "date": "c.1750",
 "collection": [
-"Museum of Fine Arts Ghent (MSK)"
+"National Museum of Ancient Art"
 ],
 "location": [
-"Museum of Fine Arts Ghent (MSK)"
+"National Museum of Ancient Art"
 ],
 "movement": [],
 "genre": [
-"portrait"
+"religious art"
 ],
-"medium": [
-"oil paint",
-"canvas"
-],
+"medium": [],
 "depicts": [
-"woman",
-"unidentified woman"
+"Saint Joseph",
+"Mary",
+"Christ Child",
+"angel",
+"sea",
+"Cygnus",
+"boat"
 ],
-"heightCm": 76.5,
-"widthCm": 63.5,
-"enwiki": null
+"heightCm": 57.0,
+"widthCm": null,
+"enwiki": "The Flight into Egypt in a Boat"
 },
 {
-"id": "Q28047677",
-"sitelinks": 1,
-"image": "William Hogarth by William Hogarth.jpg",
-"title": "William Hogarth",
-"description": "painting by William Hogarth",
-"artist": "William Hogarth",
-"artistId": "Q171344",
-"artistBorn": "1697",
-"artistDied": "1764",
-"date": "1757",
+"id": "Q3794586",
+"sitelinks": 4,
+"image": "Giovanni Battista Tiepolo - The Martyrdom of St. Bartholomew - WGA22251.jpg",
+"title": "The Martyrdom of Saint Bartholomeo",
+"description": "painting by Giovanni Battista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "1722",
 "collection": [
-"National Portrait Gallery"
+"San Stae"
 ],
 "location": [
-"National Portrait Gallery"
+"San Stae"
 ],
-"movement": [],
+"movement": [
+"Rococo"
+],
 "genre": [
-"portrait",
-"self-portrait"
+"religious art"
 ],
 "medium": [
 "oil paint",
 "canvas"
 ],
 "depicts": [
-"William Hogarth"
+"Bartholomew the Apostle"
 ],
-"heightCm": 45.1,
-"widthCm": 42.5,
+"heightCm": 167.0,
+"widthCm": 139.0,
+"enwiki": "The Martyrdom of Saint Bartholomew (Tiepolo)"
+},
+{
+"id": "Q5659648",
+"sitelinks": 4,
+"image": "Giovanni Battista Tiepolo 068.jpg",
+"title": "Hagar and Ishmael in the Desert",
+"description": "painting in the Scuola Grande di San Rocco, Venice, Italy, by Giovanni Battista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "1732",
+"collection": [
+"Scuola Grande di San Rocco"
+],
+"location": [
+"Scuola Grande di San Rocco"
+],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Ishmael",
+"angel",
+"Banishment of Hagar and Ishmael"
+],
+"heightCm": 140.0,
+"widthCm": 120.0,
 "enwiki": null
 },
 {
-"id": "Q28537914",
-"sitelinks": 1,
-"image": "William Hogarth (1697-1764) - The Staymaker (^ The Happy Marriage V, The Fitting of the Ball Gown) - N05359 - National Gallery.jpg",
-"title": "The Staymaker (? The Happy Marriage V: The Fitting of the Ball Gown)",
-"description": "painting by William Hogarth",
-"artist": "William Hogarth",
-"artistId": "Q171344",
-"artistBorn": "1697",
-"artistDied": "1764",
+"id": "Q7848304",
+"sitelinks": 4,
+"image": "Time Unveiling Truth - Tiepolo - MFA Boston.jpg",
+"title": "Truth Unveiled by Time",
+"description": "painting by Giovanni Battista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
 "date": "1745",
 "collection": [
-"Tate",
-"National Gallery"
+"Museum of Fine Arts Boston"
 ],
 "location": [
-"Tate"
+"Museum of Fine Arts Boston"
 ],
-"movement": [],
+"movement": [
+"Rococo"
+],
 "genre": [],
 "medium": [
 "oil paint",
 "canvas"
 ],
-"depicts": [],
-"heightCm": 90.8,
-"widthCm": 69.9,
-"enwiki": null
-},
-{
-"id": "Q28545344",
-"sitelinks": 1,
-"image": "William Hogarth 016.jpg",
-"title": "A Scene from ‘The Beggar’s Opera’ VI",
-"description": "painting by William Hogarth",
-"artist": "William Hogarth",
-"artistId": "Q171344",
-"artistBorn": "1697",
-"artistDied": "1764",
-"date": "1731",
-"collection": [
-"Tate",
-"National Gallery"
-],
-"location": [
-"Tate"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 76.2,
-"widthCm": 57.2,
-"enwiki": null
-},
-{
-"id": "Q140001462",
-"sitelinks": 1,
-"image": "Theodore Jacobsen, by William Hogarth.jpg",
-"title": "Portrait of Theodore Jacobsen",
-"description": "painting by William Hogarth",
-"artist": "William Hogarth",
-"artistId": "Q171344",
-"artistBorn": "1697",
-"artistDied": "1764",
-"date": null,
-"collection": [],
-"location": [],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [],
 "depicts": [
-"Theodore Jacobsen"
+"parrot",
+"cherub"
 ],
-"heightCm": null,
-"widthCm": null,
-"enwiki": "Portrait of Theodore Jacobsen (Hogarth)"
+"heightCm": 231.1,
+"widthCm": 167.0,
+"enwiki": "Time Unveiling Truth (Tiepolo)"
 },
 {
-"id": "Q7716503",
-"sitelinks": 1,
-"image": "William Hogarth 004.jpg",
-"title": "The Bench",
-"description": "painting by William Hogarth",
-"artist": "William Hogarth",
-"artistId": "Q171344",
-"artistBorn": "1697",
-"artistDied": "1764",
-"date": "1758",
+"id": "Q9395626",
+"sitelinks": 4,
+"image": "Giambattista Tiepolo - La morte di Giacinto (1752-53) - Museo Nacional Thyssen-Bornemisza Madrid.jpg",
+"title": "The Death of Hyacinth",
+"description": "painting by Giovanni Battista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "1752",
 "collection": [
-"Fitzwilliam Museum"
+"Thyssen-Bornemisza Museum"
 ],
 "location": [
-"Fitzwilliam Museum"
+"Thyssen-Bornemisza Museum"
 ],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
+"movement": [
+"Rococo"
 ],
-"depicts": [],
-"heightCm": 14.5,
-"widthCm": 18.0,
-"enwiki": "The Bench (Hogarth)"
-},
-{
-"id": "Q18689508",
-"sitelinks": 1,
-"image": "William Hogarth - Satan, Sin and Death (A Scene from Milton's `Paradise Lost') - Google Art Project.jpg",
-"title": "Satan, Sin and Death (A Scene from Milton's `Paradise Lost')",
-"description": "painting by William Hogarth",
-"artist": "William Hogarth",
-"artistId": "Q171344",
-"artistBorn": "1697",
-"artistDied": "1764",
-"date": "1735",
-"collection": [
-"Tate"
-],
-"location": [
-"Tate Britain"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 74.5,
-"widthCm": 61.9,
-"enwiki": null
-},
-{
-"id": "Q19857304",
-"sitelinks": 1,
-"image": "Miss Mary Edwards - Hogarth 1742.jpg",
-"title": "Miss Mary Edwards",
-"description": "painting by William Hogarth",
-"artist": "William Hogarth",
-"artistId": "Q171344",
-"artistBorn": "1697",
-"artistDied": "1764",
-"date": "1742",
-"collection": [
-"The Frick Collection"
-],
-"location": [
-"The Frick Collection"
-],
-"movement": [],
 "genre": [
-"portrait"
+"mythological painting"
 ],
 "medium": [
 "oil paint",
 "canvas"
 ],
 "depicts": [
-"Mary Edwards"
+"Hyacinth",
+"man",
+"male toplessness",
+"Apollo",
+"agony"
 ],
-"heightCm": 126.4,
-"widthCm": 101.3,
+"heightCm": 287.0,
+"widthCm": 232.0,
 "enwiki": null
 },
 {
-"id": "Q19895690",
-"sitelinks": 1,
-"image": "Hogarth triptych.jpg",
-"title": "Sealing the Tomb",
-"description": "painting by William Hogarth",
-"artist": "William Hogarth",
-"artistId": "Q171344",
-"artistBorn": "1697",
-"artistDied": "1764",
-"date": "1755",
+"id": "Q11729455",
+"sitelinks": 4,
+"image": "Danae e Giove - Giambattista Tiepolo c.1736 - Universitet Konsthistoriska Institutionen, Stockholm.jpg",
+"title": "Danae and Jupiter",
+"description": "painting by Giambattista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "1736",
 "collection": [
-"St Nicholas, Bristol"
+"Stockholm University"
 ],
 "location": [
-"St Nicholas, Bristol"
+"Stockholm University"
 ],
 "movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": null,
-"widthCm": null,
-"enwiki": "Sealing the Tomb"
+"genre": [
+"mythological painting"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Danaë",
+"Jupiter"
+],
+"heightCm": 41.0,
+"widthCm": 53.0,
+"enwiki": null
 },
 {
-"id": "Q19911587",
-"sitelinks": 1,
-"image": "Wedding of Stephen Beckingham and Mary Cox, 1729 by William Hogarth.jpg",
-"title": "The Wedding of Stephen Beckingham and Mary Cox",
-"description": "painting by William Hogarth",
-"artist": "William Hogarth",
-"artistId": "Q171344",
-"artistBorn": "1697",
-"artistDied": "1764",
-"date": "1729",
+"id": "Q18573906",
+"sitelinks": 4,
+"image": "Giovanni Battista Tiepolo - Apollo and Daphne - WGA22293.jpg",
+"title": "Apollo and Daphne",
+"description": "painting by Giovanni Battista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "1743",
+"collection": [
+"Department of Paintings of the Louvre"
+],
+"location": [
+"Room 725"
+],
+"movement": [
+"Rococo"
+],
+"genre": [
+"mythological painting"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Apollo",
+"bow",
+"oar",
+"quiver",
+"Daphne",
+"main stem",
+"laurel wreath",
+"house",
+"mountain",
+"nudity",
+"pine tree",
+"Eros"
+],
+"heightCm": 96.0,
+"widthCm": 79.0,
+"enwiki": null
+},
+{
+"id": "Q19911765",
+"sitelinks": 4,
+"image": "Giovanni Battista Tiepolo - Allegory of the Planets and Continents.jpg",
+"title": "Allegory of the Planets and Continents",
+"description": "painting by Giovanni Battista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "1752",
 "collection": [
 "Metropolitan Museum of Art"
 ],
@@ -1143,7 +516,111 @@
 "Metropolitan Museum of Art"
 ],
 "movement": [
-"academic art"
+"Rococo"
+],
+"genre": [
+"allegory"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"nude",
+"elephant",
+"man",
+"woman",
+"horse"
+],
+"heightCm": 185.4,
+"widthCm": 139.4,
+"enwiki": "Allegory of the Planets and Continents"
+},
+{
+"id": "Q20092783",
+"sitelinks": 4,
+"image": "Accademia - Giambattista tiepolo - Esaltazione della croce, 1740-45 ca.jpg",
+"title": "Discovery of the True Cross",
+"description": "painting by Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "1743",
+"collection": [
+"Gallerie dell'Accademia"
+],
+"location": [
+"Gallerie dell'Accademia"
+],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"True Cross"
+],
+"heightCm": 486.0,
+"widthCm": 486.0,
+"enwiki": null
+},
+{
+"id": "Q20178078",
+"sitelinks": 4,
+"image": "Giovanni Battista Tiepolo - Apollo Pursuing Daphne, 1755-1760.jpg",
+"title": "Apollo Pursuing Daphne",
+"description": "painting by Giovanni Battista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "c.1757",
+"collection": [
+"Samuel H. Kress Collection"
+],
+"location": [],
+"movement": [
+"Rococo"
+],
+"genre": [
+"mythological painting"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Apollo",
+"Daphne"
+],
+"heightCm": 68.5,
+"widthCm": 87.0,
+"enwiki": null
+},
+{
+"id": "Q20184253",
+"sitelinks": 4,
+"image": "Giovanni Battista Tiepolo (Italian - Alexander the Great and Campaspe in the Studio of Apelles - Google Art Project.jpg",
+"title": "Alexander the Great and Campaspe in the Studio of Apelles",
+"description": "painting by Giovanni Battista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "c.1740",
+"collection": [
+"J. Paul Getty Museum",
+"Musées Nationaux Récupération"
+],
+"location": [
+"Getty Center"
+],
+"movement": [
+"Rococo"
 ],
 "genre": [],
 "medium": [
@@ -1151,28 +628,192 @@
 "canvas"
 ],
 "depicts": [
-"woman",
-"man",
-"interior",
-"wedding"
+"Alexander the Great",
+"Campaspe",
+"Apelles",
+"painting",
+"easel",
+"statue"
 ],
-"heightCm": 128.3,
-"widthCm": 103.0,
+"heightCm": 42.5,
+"widthCm": 54.0,
+"enwiki": "Alexander the Great and Campaspe in the Studio of Apelles"
+},
+{
+"id": "Q50328573",
+"sitelinks": 3,
+"image": "Martyrdom of saint Agatha (Berlin).jpg",
+"title": "The Martyrdom of Saint Agatha",
+"description": "painting by Giambattista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "c.1754",
+"collection": [
+"Gemäldegalerie Berlin"
+],
+"location": [
+"Gemäldegalerie Berlin"
+],
+"movement": [
+"Rococo"
+],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Agatha of Sicily"
+],
+"heightCm": 184.0,
+"widthCm": 131.0,
 "enwiki": null
 },
 {
-"id": "Q20177829",
-"sitelinks": 1,
-"image": "A Scene from the Beggar's Opera.jpg",
-"title": "A Scene from The Beggar's Opera",
-"description": "painting by William Hogarth",
-"artist": "William Hogarth",
-"artistId": "Q171344",
-"artistBorn": "1697",
-"artistDied": "1764",
-"date": "1728",
-"collection": [],
-"location": [],
+"id": "Q63438221",
+"sitelinks": 3,
+"image": "Giovanni Battista Tiepolo 001.jpg",
+"title": "Abraham Praying before the Three Angels",
+"description": "painting by Giovanni Battista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "c.1732",
+"collection": [
+"Scuola Grande di San Rocco"
+],
+"location": [
+"Scuola Grande di San Rocco"
+],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 140.0,
+"widthCm": 120.0,
+"enwiki": null
+},
+{
+"id": "Q3928576",
+"sitelinks": 3,
+"image": "Giovanni Battista Tiepolo 066.jpg",
+"title": "Rachel hides the idols",
+"description": "painting by Giovanni Battista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "1726",
+"collection": [
+"Patriarchal Palace"
+],
+"location": [
+"Patriarchal Palace"
+],
+"movement": [
+"Rococo"
+],
+"genre": [
+"religious art"
+],
+"medium": [
+"fresco"
+],
+"depicts": [],
+"heightCm": 400.0,
+"widthCm": 500.0,
+"enwiki": null
+},
+{
+"id": "Q3947774",
+"sitelinks": 3,
+"image": "Tiepolo-s.patrizio.jpg",
+"title": "Saint Patrick, Bishop of Ireland",
+"description": "painting by Giambattista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "1746",
+"collection": [
+"Civic Museums of Padua"
+],
+"location": [
+"Civic Museums of Padua"
+],
+"movement": [
+"Rococo"
+],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 328.0,
+"widthCm": 171.0,
+"enwiki": "Saint Patrick, Bishop of Ireland"
+},
+{
+"id": "Q9074540",
+"sitelinks": 3,
+"image": "Giovanni Battista Tiepolo 064.jpg",
+"title": "Sarah and the angel",
+"description": "fresco by Giovanni Battista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "1726",
+"collection": [
+"Patriarchal Palace"
+],
+"location": [
+"Patriarchal Palace"
+],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [
+"fresco"
+],
+"depicts": [
+"Sarah"
+],
+"heightCm": 400.0,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q12123145",
+"sitelinks": 3,
+"image": "Giovanni Battista Tiepolo - Maecenas Presenting the Liberal Arts - 1743.jpg",
+"title": "Maecenas Presenting the Liberal Arts to Emperor Augustus",
+"description": "painting by Giovanni Battista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "1743",
+"collection": [
+"Hermitage Museum"
+],
+"location": [
+"Hermitage Museum"
+],
 "movement": [],
 "genre": [],
 "medium": [
@@ -1180,8 +821,2701 @@
 "canvas"
 ],
 "depicts": [],
-"heightCm": 51.1,
-"widthCm": 61.2,
+"heightCm": 69.5,
+"widthCm": 89.0,
+"enwiki": null
+},
+{
+"id": "Q18522901",
+"sitelinks": 3,
+"image": "Giovanni Battista Tiepolo 002.jpg",
+"title": "Apelles Painting Campaspe",
+"description": "painting by Giambattista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "1725",
+"collection": [
+"Montreal Museum of Fine Arts"
+],
+"location": [
+"Montreal Museum of Fine Arts"
+],
+"movement": [
+"Rococo"
+],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Apelles",
+"Alexander the Great",
+"Campaspe",
+"portrait",
+"statue",
+"atelier",
+"Hephaestion",
+"dog",
+"domestic worker",
+"paintbrush",
+"balustrade"
+],
+"heightCm": 54.0,
+"widthCm": 74.0,
+"enwiki": null
+},
+{
+"id": "Q18573905",
+"sitelinks": 3,
+"image": "Giovanni Battista Tiepolo - The Last Supper - WGA22295.jpg",
+"title": "The Last Supper",
+"description": "painting by Giovanni Battista Tiepolo, Louvre",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "1747",
+"collection": [
+"Department of Paintings of the Louvre"
+],
+"location": [
+"Room 725"
+],
+"movement": [
+"Rococo"
+],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"bottle",
+"Last Supper",
+"dog",
+"column",
+"platter"
+],
+"heightCm": 81.0,
+"widthCm": 90.0,
+"enwiki": null
+},
+{
+"id": "Q18684494",
+"sitelinks": 3,
+"image": "Giovanni Battista Tiepolo - The Meeting of Anthony and Cleopatra - Google Art Project.jpg",
+"title": "The Meeting of Anthony and Cleopatra",
+"description": "painting by Giovanni Battista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "1747",
+"collection": [
+"National Galleries Scotland"
+],
+"location": [
+"National Galleries Scotland"
+],
+"movement": [
+"Rococo"
+],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Mark Antony",
+"Cleopatra"
+],
+"heightCm": 66.8,
+"widthCm": 38.4,
+"enwiki": null
+},
+{
+"id": "Q19857388",
+"sitelinks": 3,
+"image": "Tiepolo - Perseus and Andromeda, ca. 1730–31.jpg",
+"title": "Perseus and Andromeda",
+"description": "painting by Giovanni Battista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "1730",
+"collection": [
+"The Frick Collection"
+],
+"location": [
+"The Frick Collection"
+],
+"movement": [
+"Rococo"
+],
+"genre": [
+"mythological painting"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Perseus",
+"Andromeda",
+"Pegasus",
+"sea monster"
+],
+"heightCm": 51.8,
+"widthCm": 40.6,
+"enwiki": null
+},
+{
+"id": "Q20068250",
+"sitelinks": 3,
+"image": "Giovanni Battista Tiepolo - The Madonna of Carmel and the Souls of the Purgatory - WGA22270.jpg",
+"title": "The Madonna of Carmel and the Souls of the Purgatory",
+"description": "painting by Giovanni Battista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "1724",
+"collection": [
+"Pinacoteca di Brera"
+],
+"location": [
+"Pinacoteca di Brera"
+],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Mary",
+"Simon Stock",
+"woman"
+],
+"heightCm": 210.0,
+"widthCm": 650.0,
+"enwiki": null
+},
+{
+"id": "Q123457697",
+"sitelinks": 2,
+"image": "(Venice) The Judgement of Midas by Giambattista Tiepolo - Gallerie Accademia.jpg",
+"title": "The Judgement of Midas",
+"description": "painting by Giovanni Battista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": null,
+"collection": [
+"Gallerie dell'Accademia"
+],
+"location": [
+"Gallerie dell'Accademia"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 103.5,
+"widthCm": 137.3,
+"enwiki": null
+},
+{
+"id": "Q123457461",
+"sitelinks": 2,
+"image": "(Venice) Saint Cajetan's Vision of the Holy Family by Giambattista Tiepolo - Gallerie Accademia.jpg",
+"title": "Saint Cajetan's Vision of the Holy Family",
+"description": "painting by Giambattista Tiepolo - Gallerie Accademia",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "1735",
+"collection": [
+"Gallerie dell'Accademia"
+],
+"location": [
+"Gallerie dell'Accademia"
+],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"fantasy",
+"Saint Cajetan",
+"Holy Family"
+],
+"heightCm": 128.0,
+"widthCm": 73.0,
+"enwiki": null
+},
+{
+"id": "Q75952153",
+"sitelinks": 2,
+"image": "Giovanni Battista Tiepolo 083.jpg",
+"title": "Portrait of Antonio Riccobono",
+"description": "painting by Giovanni Battista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "1745",
+"collection": [],
+"location": [
+"Accademia dei Concordi di Rovigo"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint"
+],
+"depicts": [],
+"heightCm": 120.0,
+"widthCm": 90.0,
+"enwiki": null
+},
+{
+"id": "Q107126365",
+"sitelinks": 2,
+"image": "Accademia - Giambattista Tiepolo, San Domenico in gloria 1723.jpg",
+"title": "Giambattista Tiepolo, San Domenico in gloria",
+"description": null,
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "1723",
+"collection": [
+"Gallerie dell'Accademia"
+],
+"location": [
+"Gallerie dell'Accademia"
+],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": 78.0,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q59342381",
+"sitelinks": 2,
+"image": "The Patron Saints of the Crotta Family (SM 1441).png",
+"title": "The Patron Saints of the Crotta Family",
+"description": "painting in the Städel Museum, Frankfurt, Germany, by Giovanni Battista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "c.1750",
+"collection": [
+"Städel Museum"
+],
+"location": [
+"Städel Museum"
+],
+"movement": [],
+"genre": [
+"religious art",
+"history painting"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"House of Crotta",
+"Alexander of Bergamo",
+"Grata of Bergamo",
+"Firmus and Rusticus",
+"Firmus",
+"Rusticus",
+"woman",
+"man",
+"group of humans",
+"interior"
+],
+"heightCm": 194.0,
+"widthCm": 318.5,
+"enwiki": "The Patron Saints of the Crotta Family"
+},
+{
+"id": "Q59556295",
+"sitelinks": 2,
+"image": "La visión de san Pascual Bailón.jpg",
+"title": "The Vision of Saint Paschal Baylon",
+"description": "painting by Giovanni Battista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "1767",
+"collection": [
+"Museo del Prado"
+],
+"location": [
+"Museo del Prado"
+],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Paschal Baylon"
+],
+"heightCm": 340.0,
+"widthCm": 180.0,
+"enwiki": null
+},
+{
+"id": "Q64549168",
+"sitelinks": 2,
+"image": "Giovanni Battista Tiepolo - Saint Joseph and the Christ Child - 44.213 - Detroit Institute of Arts.jpg",
+"title": "Saint Joseph and the Christ Child",
+"description": "painting by Giovanni Battista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "1767",
+"collection": [
+"Detroit Institute of Arts"
+],
+"location": [
+"Detroit Institute of Arts"
+],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 154.0,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q65131702",
+"sitelinks": 2,
+"image": "The Rage of Achilles by Giovanni Battista Tiepolo.jpeg",
+"title": "The Rage of Achilles",
+"description": "painting by Giovanni Battista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "1757",
+"collection": [
+"Villa Valmarana ai Nani"
+],
+"location": [
+"Villa Valmarana ai Nani"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"fresco"
+],
+"depicts": [
+"Achilles",
+"Agamemnon",
+"Athena",
+"wrath of Achilles"
+],
+"heightCm": 300.0,
+"widthCm": 300.0,
+"enwiki": null
+},
+{
+"id": "Q3620766",
+"sitelinks": 2,
+"image": "Giovanni Battista Tiepolo - The Apotheosis of St Gaetano Thiene (Santa Maria Maddalena, Rampazzo).jpg",
+"title": "Apotheosis of Saint Gaetano Thieme",
+"description": "painting by Giovanni Battista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "1757",
+"collection": [
+"Santa Maria Maddalena"
+],
+"location": [
+"Santa Maria Maddalena"
+],
+"movement": [
+"Rococo"
+],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 210.0,
+"widthCm": 119.0,
+"enwiki": null
+},
+{
+"id": "Q9069244",
+"sitelinks": 2,
+"image": "Tiepolo - Rinaldo und Armida.jpg",
+"title": "Rinaldo under Armida’s Spell",
+"description": "painting by Giovanni Battista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "1753",
+"collection": [
+"Bavarian Administration of State-Owned Palaces, Gardens and Lakes"
+],
+"location": [
+"Staatsgalerie Würzburg"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Rinaldo",
+"Armida"
+],
+"heightCm": 105.0,
+"widthCm": 143.0,
+"enwiki": null
+},
+{
+"id": "Q9396820",
+"sitelinks": 2,
+"image": "Giovanni Battista Tiepolo - St Jacobus in Budapest.jpg",
+"title": "Saint James Matamoros",
+"description": "painting by Giovanni Battista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "1749",
+"collection": [
+"Museum of Fine Arts, Budapest"
+],
+"location": [
+"Museum of Fine Arts, Budapest"
+],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 317.0,
+"widthCm": 163.0,
+"enwiki": null
+},
+{
+"id": "Q18573911",
+"sitelinks": 2,
+"image": "Giovanni Battista Tiepolo - Apparition of the Virgin to St Simon Stock - WGA22299.jpg",
+"title": "Apparition of the Virgin to St. Simon Stock",
+"description": "painting by Giovanni Battista Tiepolo, Louvre",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "1739",
+"collection": [
+"Department of Paintings of the Louvre"
+],
+"location": [
+"Room 725"
+],
+"movement": [
+"Rococo"
+],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"hell",
+"prayer",
+"scapular",
+"beatific vision"
+],
+"heightCm": 66.0,
+"widthCm": 42.0,
+"enwiki": null
+},
+{
+"id": "Q19911521",
+"sitelinks": 2,
+"image": "Triumph of Marius.jpg",
+"title": "The Triumph of Marius",
+"description": "painting by Giovanni Battista Tiepolo, Metropolitan Museum of Art",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "1729",
+"collection": [
+"Metropolitan Museum of Art"
+],
+"location": [
+"Gallery 600, Tiepolo Paintings in Context"
+],
+"movement": [
+"Rococo"
+],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"horse",
+"woman",
+"man",
+"chariot",
+"Jugurtha",
+"Gaius Marius"
+],
+"heightCm": 558.8,
+"widthCm": 326.7,
+"enwiki": null
+},
+{
+"id": "Q20185296",
+"sitelinks": 2,
+"image": "Giovanni Battista Tiepolo - The Miracle of the Holy House of Loreto - 94.PA.20 - J. Paul Getty Museum.jpg",
+"title": "The Miracle of the Holy House of Loreto",
+"description": "painting by Giovanni Battista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "1743",
+"collection": [
+"J. Paul Getty Museum"
+],
+"location": [
+"Getty Center"
+],
+"movement": [
+"Rococo"
+],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 122.9,
+"widthCm": 77.2,
+"enwiki": null
+},
+{
+"id": "Q20202607",
+"sitelinks": 2,
+"image": "Giovanni Battista Tiepolo - The Empire of Flora (c. 1743).jpg",
+"title": "The Empire of Flora",
+"description": "painting by Giovanni Battista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "c.1743",
+"collection": [
+"Fine Arts Museums of San Francisco"
+],
+"location": [
+"Legion of Honor"
+],
+"movement": [
+"Rococo"
+],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Flora",
+"statue",
+"shield",
+"garden"
+],
+"heightCm": 71.8,
+"widthCm": 88.9,
+"enwiki": null
+},
+{
+"id": "Q21729742",
+"sitelinks": 2,
+"image": "Hermitagetiepolotriumpdentatus.jpg",
+"title": "Triumph of Manius Curius Dentatus",
+"description": "painting by Giovanni Battista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "c.1726",
+"collection": [
+"Hermitage Museum"
+],
+"location": [
+"Hermitage Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 550.0,
+"widthCm": 322.0,
+"enwiki": null
+},
+{
+"id": "Q26493318",
+"sitelinks": 2,
+"image": "TIEPOLO - An Allegory with Venus and Time.jpg",
+"title": "An Allegory with Venus and Time",
+"description": "painting in the National Gallery, London, by Giovanni Battista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "1754",
+"collection": [
+"National Gallery"
+],
+"location": [
+"National Gallery"
+],
+"movement": [],
+"genre": [
+"allegory"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Venus",
+"time"
+],
+"heightCm": 292.0,
+"widthCm": 190.0,
+"enwiki": null
+},
+{
+"id": "Q27664456",
+"sitelinks": 2,
+"image": "Giovanni Battista Tiepolo 025.jpg",
+"title": "The Virgin Appearing to St Philip Neri",
+"description": "painting by Giovanni Battista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "1740",
+"collection": [
+"San Filippo (Church)"
+],
+"location": [
+"Camerino"
+],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint"
+],
+"depicts": [
+"Marian apparition",
+"Philip Neri"
+],
+"heightCm": 360.0,
+"widthCm": 182.0,
+"enwiki": null
+},
+{
+"id": "Q27760202",
+"sitelinks": 2,
+"image": "San Antonio de Padua y el Niño Jesús.jpg",
+"title": "Saint Anthony of Padua with the Infant Christ",
+"description": "painting by Giambattista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "1767",
+"collection": [
+"Museo del Prado"
+],
+"location": [
+"Museo del Prado"
+],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Anthony of Padua"
+],
+"heightCm": 225.0,
+"widthCm": 176.0,
+"enwiki": null
+},
+{
+"id": "Q27760669",
+"sitelinks": 2,
+"image": "Estigmatización de san Francisco de Asís.jpg",
+"title": "Saint Francis of Assisi receiving the Stigmata",
+"description": "painting by Giambattista Tiepolo, Museo del Prado",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "1767",
+"collection": [
+"Museo del Prado"
+],
+"location": [
+"Museo del Prado"
+],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Francis of Assisi",
+"Francis of Assisi receiving the Stigmata",
+"skull",
+"book",
+"tree"
+],
+"heightCm": 278.0,
+"widthCm": 153.0,
+"enwiki": null
+},
+{
+"id": "Q27968053",
+"sitelinks": 2,
+"image": "Giovanni Battista Tiepolo - The Finding of Moses - NG 92 - National Galleries of Scotland.jpg",
+"title": "The Finding of Moses",
+"description": "painting by Giovanni Battista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "c.1740",
+"collection": [
+"National Galleries Scotland"
+],
+"location": [
+"Scottish National Gallery"
+],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Moses",
+"infant"
+],
+"heightCm": 202.0,
+"widthCm": 342.0,
+"enwiki": null
+},
+{
+"id": "Q27980642",
+"sitelinks": 2,
+"image": "Giovanni Battista Tiepolo 069.jpg",
+"title": "Hannibal recognises the head of his brother Hasdrubal",
+"description": "painting by Giambattista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "c.1729",
+"collection": [
+"Kunsthistorisches Museum"
+],
+"location": [
+"Kunsthistorisches Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Hannibal",
+"Hasdrubal Barca",
+"head"
+],
+"heightCm": 383.0,
+"widthCm": 182.0,
+"enwiki": null
+},
+{
+"id": "Q29477233",
+"sitelinks": 2,
+"image": "The Adoration of the Magi by Giovanni Battista Tiepolo (1753) - Alte Pinakothek - Munich - Germany 2017.jpg",
+"title": "Adoration of the Kings",
+"description": "painting by Giovanni Battista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "1753",
+"collection": [
+"Bavarian State Painting Collections"
+],
+"location": [
+"Alte Pinakothek"
+],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Christ Child"
+],
+"heightCm": 408.0,
+"widthCm": 210.5,
+"enwiki": null
+},
+{
+"id": "Q47004843",
+"sitelinks": 2,
+"image": "Tiepolo - Banquet de Cléopâtre - Musée Cognacq-Jay.jpg",
+"title": "The Banquet of Cleopatra",
+"description": "painting by Giambattista Tiepolo (Musee Coqnacq version)",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "1742",
+"collection": [
+"Musée Cognacq-Jay"
+],
+"location": [
+"Musée Cognacq-Jay"
+],
+"movement": [],
+"genre": [
+"history painting"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Cleopatra",
+"Mark Antony",
+"banquet",
+"pearl"
+],
+"heightCm": 50.5,
+"widthCm": 69.0,
+"enwiki": null
+},
+{
+"id": "Q47012750",
+"sitelinks": 2,
+"image": "Giambattista Tiepolo - Venezia riceve l'omaggio di Nettuno - 1745-50.jpg",
+"title": "Neptune Offering Gifts to Venice",
+"description": "painting by Giambattista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "1740",
+"collection": [
+"Doge's Palace"
+],
+"location": [
+"Sala delle Quattro Porte"
+],
+"movement": [],
+"genre": [
+"allegory",
+"mythological painting"
+],
+"medium": [
+"oil paint"
+],
+"depicts": [
+"Neptune",
+"Republic of Venice",
+"Lion of Saint Mark",
+"jewelry",
+"gold"
+],
+"heightCm": 135.0,
+"widthCm": 275.0,
+"enwiki": null
+},
+{
+"id": "Q124253770",
+"sitelinks": 1,
+"image": "Accademia - Trasporto della Santa Casa di Loreto by Giambattista Tiepolo.jpg",
+"title": "Transportation of the Holy House of Loreto",
+"description": "painting by Giovanni Battista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": null,
+"collection": [
+"Gallerie dell'Accademia"
+],
+"location": [
+"Gallerie dell'Accademia"
+],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": 124.0,
+"widthCm": 85.0,
+"enwiki": null
+},
+{
+"id": "Q131579682",
+"sitelinks": 1,
+"image": "Tiepolo, Giovanni Battista - The Triumph of Zephyr and Flora - 1734-35.jpg",
+"title": "Zephir and Flora",
+"description": "painting in Ca' Rezzonico, Venice, Italy, by Giovanni Battista Tiepolo (Cl. I n. 2248) (inv. Cl. I n. 2248)",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": null,
+"collection": [
+"Ca' Rezzonico"
+],
+"location": [
+"Ca' Rezzonico"
+],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [
+"Zephyrus",
+"Flora"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q120885262",
+"sitelinks": 1,
+"image": "(Venice) Anzia and Abrocome meet at the Feasts of Diana - Giambattista o Giandomenico Tiepolo - Gallerie Accademia.jpg",
+"title": "Anzia and Abrocome meet at the Feasts of Diana",
+"description": "painting by Giovanni Battista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "1743",
+"collection": [
+"Gallerie dell'Accademia"
+],
+"location": [
+"Gallerie dell'Accademia"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q123457778",
+"sitelinks": 1,
+"image": "(Venice) The Virgin in Glory with Saints George and Romuald by Giambattista Tiepolo - Gallerie Accademia.jpg",
+"title": "Madonna in Glory between Saints George and Romuald",
+"description": "painting by Giovanni Battista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "1735",
+"collection": [
+"Gallerie dell'Accademia"
+],
+"location": [
+"Gallerie dell'Accademia"
+],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Mary",
+"Saint George",
+"Romuald"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q124251807",
+"sitelinks": 1,
+"image": "Accademia - Diana e Callisto - Giambattista Tiepolo 1720-22.jpg",
+"title": "Diana and Callisto",
+"description": "painting by Giovanni Battista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "1720",
+"collection": [
+"Gallerie dell'Accademia"
+],
+"location": [
+"Gallerie dell'Accademia"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q124252012",
+"sitelinks": 1,
+"image": "Accademia - Giambattista Tiepolo, L'esaltazion della Croce e sant'Elena.jpg",
+"title": "The Feast of the Cross",
+"description": "design painting by Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "c.1740",
+"collection": [
+"Gallerie dell'Accademia"
+],
+"location": [
+"Gallerie dell'Accademia"
+],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"True Cross"
+],
+"heightCm": 51.0,
+"widthCm": 49.0,
+"enwiki": null
+},
+{
+"id": "Q124252030",
+"sitelinks": 1,
+"image": "Accademia - Castigo dei serpenti - Giambattista Tiepolo cat.343.jpg",
+"title": "The scourge of Snakes",
+"description": "painting by Giovanni Battista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "1732",
+"collection": [
+"Gallerie dell'Accademia"
+],
+"location": [
+"Gallerie dell'Accademia"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q124253391",
+"sitelinks": 1,
+"image": "Accademia - Istituzione del Rosario - Giambattista Tiepolo.jpg",
+"title": "Institution of the Rosary",
+"description": "painting by Giovanni Battista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "1737",
+"collection": [
+"Gallerie dell'Accademia"
+],
+"location": [
+"Gallerie dell'Accademia"
+],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q126371885",
+"sitelinks": 1,
+"image": "Tiepolo -Angelo custode - Udine.jpg",
+"title": "Guardian angel",
+"description": "painting by Giovanni Battista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "1737",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q131100772",
+"sitelinks": 1,
+"image": "Santa Maria del Rosario (Venice) Tiepolo - The Virgin Appearing to Dominican Saints.jpg",
+"title": "The Virgin Appearing to Dominican Saints",
+"description": "painting in the Gesuati, Venice, Italy, by Giovanni Battista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "1747",
+"collection": [
+"Gesuati"
+],
+"location": [
+"Gesuati"
+],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Mary",
+"Jesus Christ",
+"Catherine of Siena",
+"Rose of Lima",
+"Agnes of Montepulciano",
+"Madonna and Child"
+],
+"heightCm": 340.0,
+"widthCm": 168.0,
+"enwiki": null
+},
+{
+"id": "Q134721265",
+"sitelinks": 1,
+"image": "(Treviso) Flora - Giambattista Tiepolo - Museo civico di Santa Caterina.jpg",
+"title": "Flora",
+"description": "painting by Giovanni Battista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "c.1650",
+"collection": [
+"Complesso di santa Caterina"
+],
+"location": [
+"Complesso di santa Caterina"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"fresco"
+],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q136690741",
+"sitelinks": 1,
+"image": "Giambattista tiepolo, crocifissione di burano, 1725, 02.jpg",
+"title": "The Crucifixion of Christ",
+"description": null,
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "1725",
+"collection": [],
+"location": [
+"Burano"
+],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q27980645",
+"sitelinks": 1,
+"image": "Giambattista Tiepolo, Kunsthistorisches Museum Wien, Gemäldegalerie - Hl. Katharina von Siena - GG 348 - Kunsthistorisches Museum.jpg",
+"title": "St Catherine of Siena",
+"description": "painting by Giambattista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": null,
+"collection": [
+"Kunsthistorisches Museum"
+],
+"location": [
+"Kunsthistorisches Museum"
+],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [],
+"depicts": [
+"Catherine of Siena"
+],
+"heightCm": 70.0,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q96003056",
+"sitelinks": 1,
+"image": "Giambattista tiepolo, trionfo delle arti, 1730 ca 02.jpg",
+"title": "Triumph of the Arts",
+"description": "painting by Giovanni Battista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "1729",
+"collection": [
+"National Museum of Ancient Art"
+],
+"location": [
+"National Museum of Ancient Art"
+],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": 55.5,
+"widthCm": 72.0,
+"enwiki": null
+},
+{
+"id": "Q107406042",
+"sitelinks": 1,
+"image": "Saint Joseph with Jesus Child-fragment.jpg",
+"title": "Two Heads of Angels",
+"description": "fragmentary painting by Giovanni Battista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "1768",
+"collection": [
+"Courtauld Gallery"
+],
+"location": [
+"London"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 51.4,
+"widthCm": 42.4,
+"enwiki": null
+},
+{
+"id": "Q107438277",
+"sitelinks": 1,
+"image": "1738 Tiepolo Die Kreuztragung Christi Gemäldegalerie Kat.Nr. 459C anagoria.jpg",
+"title": "Christ carrying the cross",
+"description": "painting by Giovanni Battista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "c.1738",
+"collection": [
+"Gemäldegalerie Berlin"
+],
+"location": [
+"Gemäldegalerie Berlin"
+],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 53.8,
+"widthCm": 64.6,
+"enwiki": null
+},
+{
+"id": "Q52146301",
+"sitelinks": 1,
+"image": "Giovanni Battista Tiepolo - Woman with a Parrot - WGA22361.jpg",
+"title": "Young Woman with a Macaw",
+"description": "painting by Giovanni Battista Tiepolo in the Ashmolean Museum",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "c.1750",
+"collection": [
+"Ashmolean Museum"
+],
+"location": [
+"Ashmolean Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman",
+"macaw"
+],
+"heightCm": 72.0,
+"widthCm": 53.5,
+"enwiki": null
+},
+{
+"id": "Q60515261",
+"sitelinks": 1,
+"image": "Clevelandart 1946.277.jpg",
+"title": "Study for \"The Martyrdom of Saint Sebastian\" (for the Augustinian monastery at Diessen, Germany)",
+"description": "painting by Giovanni Battista Tiepolo (Italian, 1696-1770) (1946.277)",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "1739",
+"collection": [
+"Cleveland Museum of Art"
+],
+"location": [
+"Cleveland Museum of Art"
+],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Saint Sebastian"
+],
+"heightCm": 51.7,
+"widthCm": 31.7,
+"enwiki": null
+},
+{
+"id": "Q64347130",
+"sitelinks": 1,
+"image": "Giovanni Battista Tiepolo - The Sacrifice of Iphigenia - WGA22333.jpg",
+"title": "The Sacrifice of Iphigenia",
+"description": "painting by Giovanni Battista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "1757",
+"collection": [],
+"location": [
+"Villa Valmarana ai Nani"
+],
+"movement": [],
+"genre": [
+"mythological painting"
+],
+"medium": [
+"fresco"
+],
+"depicts": [
+"Iphigenia",
+"Agamemnon",
+"Calchas",
+"cloud",
+"column"
+],
+"heightCm": 350.0,
+"widthCm": 700.0,
+"enwiki": null
+},
+{
+"id": "Q65129336",
+"sitelinks": 1,
+"image": "Giovanni Battista Tiepolo - Angélique grave le nom de Médor.jpg",
+"title": "Angelica Carving Medoro's Name on a Tree",
+"description": "painting by Giovanni Battista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "1757",
+"collection": [
+"Villa Valmarana ai Nani"
+],
+"location": [
+"Villa Valmarana ai Nani"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"fresco"
+],
+"depicts": [],
+"heightCm": 250.0,
+"widthCm": 160.0,
+"enwiki": null
+},
+{
+"id": "Q65131708",
+"sitelinks": 1,
+"image": "Giovanni Battista Tiepolo - Eurybates and Talthybios Lead Briseis to Agamemmon - WGA22334.jpg",
+"title": "Eurybates and Talthybios Lead Briseis to Agamemmon",
+"description": "painting by Giovanni Battista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "1757",
+"collection": [
+"Villa Valmarana ai Nani"
+],
+"location": [
+"Villa Valmarana ai Nani"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"fresco"
+],
+"depicts": [
+"Briseis",
+"Talthybius",
+"Eurybates",
+"Agamemnon"
+],
+"heightCm": 300.0,
+"widthCm": 280.0,
+"enwiki": null
+},
+{
+"id": "Q3620765",
+"sitelinks": 1,
+"image": "Apoteosi Angelo Della Vecchia.jpg",
+"title": "Apotheosis of Angelo della Vecchia",
+"description": "painting by Giovanni Battista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "1760",
+"collection": [
+"Palazzo Isimbardi"
+],
+"location": [
+"Palazzo Isimbardi"
+],
+"movement": [
+"Rococo"
+],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"apotheosis"
+],
+"heightCm": 800.0,
+"widthCm": 600.0,
+"enwiki": null
+},
+{
+"id": "Q3687409",
+"sitelinks": 1,
+"image": "Tiepolo - Consilium in arena - Udine.jpg",
+"title": "Consular Meeting",
+"description": "painting by Giovanni Battista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "1750",
+"collection": [
+"Civic Museums and Gallery of History and Art"
+],
+"location": [
+"Civic Museums and Gallery of History and Art"
+],
+"movement": [
+"Rococo"
+],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": 125.0,
+"widthCm": 193.0,
+"enwiki": null
+},
+{
+"id": "Q3850318",
+"sitelinks": 1,
+"image": "Tiepolo - Martirio di sant'Agata - Sant'Antonio - Padova (esposizione -25).JPG",
+"title": "Martyrdom of Saint Agatha",
+"description": "painting by Giovanni Battista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "1736",
+"collection": [
+"Basilica of Saint Anthony of Padua"
+],
+"location": [
+"Basilica of Saint Anthony of Padua"
+],
+"movement": [
+"Rococo"
+],
+"genre": [
+"religious art"
+],
+"medium": [],
+"depicts": [
+"Agatha of Sicily"
+],
+"heightCm": 350.0,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q3949343",
+"sitelinks": 1,
+"image": "Udine-Duomo-GB Tiepolo-ErmacoraFortunato.jpg",
+"title": "Saints Hermagoras and Fortunatus",
+"description": "painting by Giovanni Battista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "1736",
+"collection": [
+"Udine Cathedral"
+],
+"location": [
+"Udine Cathedral"
+],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [],
+"depicts": [
+"bishop"
+],
+"heightCm": 310.0,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q3998901",
+"sitelinks": 1,
+"image": "Udine-Duomo-GB Tiepolo-Trinità.jpg",
+"title": "Trinity",
+"description": "painting by Giovanni Battista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "1736",
+"collection": [
+"Udine Cathedral"
+],
+"location": [
+"Udine Cathedral"
+],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q12166548",
+"sitelinks": 1,
+"image": "Giovanni Battista Tiepolo - Alexander the Great and Diogenes.jpg",
+"title": "Alexander the Great and Diogenes",
+"description": "painting by (workshop of) Giovanni Battista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "1770",
+"collection": [
+"Hermitage Museum"
+],
+"location": [
+"Hermitage Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 47.0,
+"widthCm": 60.0,
+"enwiki": null
+},
+{
+"id": "Q16551690",
+"sitelinks": 1,
+"image": "Tiepolo - Eliodoro ed Onias - Museo Castelvecchio - Verona.jpg",
+"title": "Heliodorus plunders the temple",
+"description": "painting by Giambattista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "1724",
+"collection": [
+"Castelvecchio Museum"
+],
+"location": [
+"Castelvecchio Museum"
+],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [],
+"depicts": [],
+"heightCm": 195.0,
+"widthCm": 231.0,
+"enwiki": null
+},
+{
+"id": "Q18573914",
+"sitelinks": 1,
+"image": "Tiepolo - Projet de décor pour un dessus-de-porte, vers 1762, RF 2006 13.jpg",
+"title": "Project for an Overdoor",
+"description": "painting by Giovanni Battista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "c.1762",
+"collection": [
+"Department of Paintings of the Louvre"
+],
+"location": [
+"Room 725"
+],
+"movement": [
+"Rococo"
+],
+"genre": [
+"interior view"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 67.0,
+"widthCm": 31.0,
+"enwiki": null
+},
+{
+"id": "Q18685782",
+"sitelinks": 1,
+"image": "Giovanni Battista Tiepolo, Italian (active Venice, Udine, Würzburg, and Madrid) - Sketch for \"Venus and Vulcan\" - Google Art Project.jpg",
+"title": "Sketch for \"Venus and Vulcan\"",
+"description": "painting by Giovanni Battista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "1765",
+"collection": [
+"Philadelphia Museum of Art"
+],
+"location": [
+"Philadelphia Museum of Art"
+],
+"movement": [
+"Rococo"
+],
+"genre": [
+"mythological painting"
+],
+"medium": [
+"oil paint",
+"paper"
+],
+"depicts": [
+"Venus",
+"Vulcan"
+],
+"heightCm": 69.0,
+"widthCm": 87.0,
+"enwiki": null
+},
+{
+"id": "Q19905345",
+"sitelinks": 1,
+"image": "A Female Allegorical Figure MET Wrightsman 1984 49.jpg",
+"title": "A Female Allegorical Figure",
+"description": "painting by Giovanni Battista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "c.1740",
+"collection": [
+"Metropolitan Museum of Art"
+],
+"location": [
+"Metropolitan Museum of Art"
+],
+"movement": [
+"Rococo"
+],
+"genre": [
+"allegory"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"nude",
+"allegory",
+"woman"
+],
+"heightCm": 81.3,
+"widthCm": 63.2,
+"enwiki": null
+},
+{
+"id": "Q19911487",
+"sitelinks": 1,
+"image": "Capture of Carthage bY GB Tiepolo.jpg",
+"title": "The Capture of Carthage",
+"description": "painting by Giovanni Battista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "1725",
+"collection": [
+"Metropolitan Museum of Art"
+],
+"location": [
+"Metropolitan Museum of Art"
+],
+"movement": [
+"Rococo"
+],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"soldier",
+"man",
+"battle",
+"woman",
+"equestrianism"
+],
+"heightCm": 411.5,
+"widthCm": 376.9,
+"enwiki": null
+},
+{
+"id": "Q19911502",
+"sitelinks": 1,
+"image": "Battle of Vercellae by Giovanni Battista Tiepolo.jpg",
+"title": "The Battle of Vercellae",
+"description": "painting by Giovanni Battista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "1725",
+"collection": [
+"Metropolitan Museum of Art"
+],
+"location": [
+"Metropolitan Museum of Art"
+],
+"movement": [
+"Rococo"
+],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"soldier",
+"battle",
+"equestrianism",
+"death"
+],
+"heightCm": 411.5,
+"widthCm": 376.9,
+"enwiki": null
+},
+{
+"id": "Q19911582",
+"sitelinks": 1,
+"image": "Tiepolo, Giambattista - The Glorification of the Barbaro Family.png",
+"title": "The Glorification of the Barbaro Family",
+"description": "painting in the Metropolitan Museum of Art, Manhattan, United States of America, by Giovanni Battista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "c.1750",
+"collection": [
+"Metropolitan Museum of Art"
+],
+"location": [
+"Metropolitan Museum of Art"
+],
+"movement": [
+"Rococo"
+],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"putto",
+"man",
+"woman",
+"sky",
+"Barbaro family"
+],
+"heightCm": 243.8,
+"widthCm": 466.7,
+"enwiki": null
+},
+{
+"id": "Q19912014",
+"sitelinks": 1,
+"image": "The Chariot of Aurora MET DT4170.jpg",
+"title": "The Chariot of Aurora",
+"description": "painting in the Metropolitan Museum of Art, Manhattan, United States of America, by Giovanni Battista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "1764",
+"collection": [
+"Metropolitan Museum of Art"
+],
+"location": [
+"Metropolitan Museum of Art"
+],
+"movement": [
+"Rococo"
+],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"horse",
+"Apollo",
+"Bacchus",
+"swan",
+"goddess",
+"chariot",
+"Chariot of Aurora"
+],
+"heightCm": 90.2,
+"widthCm": 72.7,
+"enwiki": null
+},
+{
+"id": "Q19912016",
+"sitelinks": 1,
+"image": "The Apotheosis of the Spanish Monarchy MET DT5155.jpg",
+"title": "The Apotheosis of the Spanish Monarchy",
+"description": "painting by Giovanni Battista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "1764",
+"collection": [
+"Metropolitan Museum of Art"
+],
+"location": [
+"Metropolitan Museum of Art"
+],
+"movement": [
+"Rococo"
+],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman"
+],
+"heightCm": 81.6,
+"widthCm": 66.4,
+"enwiki": null
+},
+{
+"id": "Q20178371",
+"sitelinks": 1,
+"image": "Giovanni Battista Tiepolo - Madonna of the Goldfinch - WGA22360.jpg",
+"title": "Madonna of the Goldfinch",
+"description": "painting in the National Gallery of Art, Washington, D.C., by Giovanni Battista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "c.1760",
+"collection": [
+"Samuel H. Kress Collection"
+],
+"location": [],
+"movement": [
+"Rococo"
+],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Madonna and Child",
+"bird",
+"European Goldfinch"
+],
+"heightCm": 63.1,
+"widthCm": 50.3,
+"enwiki": null
+},
+{
+"id": "Q20268263",
+"sitelinks": 1,
+"image": "Giovanni Battista Tiepolo - Latinus Offering his Daughter Lavinia to Aeneas in Matrimony - KMS4201 - Statens Museum for Kunst.jpg",
+"title": "Latinus Offering his Daughter Lavinia to Aeneas in Matrimony",
+"description": "painting by Giovanni Battista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "1753",
+"collection": [
+"Statens Museum for Kunst"
+],
+"location": [
+"Statens Museum for Kunst"
+],
+"movement": [
+"Rococo"
+],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Latinus",
+"Lavinia",
+"Aeneas",
+"column",
+"balcony",
+"sword"
+],
+"heightCm": 140.5,
+"widthCm": 109.5,
+"enwiki": null
+},
+{
+"id": "Q20272092",
+"sitelinks": 1,
+"image": "Giambattista Tiepolo - Armida Encounters the Sleeping Rinaldo - 1925.700 - Art Institute of Chicago.jpg",
+"title": "Armida Encounters the Sleeping Rinaldo",
+"description": "painting by Giovanni Battista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "1742",
+"collection": [
+"Art Institute of Chicago"
+],
+"location": [
+"Art Institute of Chicago"
+],
+"movement": [
+"Rococo"
+],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Rinaldo",
+"Armida"
+],
+"heightCm": 187.5,
+"widthCm": 216.8,
+"enwiki": null
+},
+{
+"id": "Q20272117",
+"sitelinks": 1,
+"image": "Giambattista Tiepolo - Armida Abandoned by Rinaldo - 1925.701 - Art Institute of Chicago.jpg",
+"title": "Armida Abandoned by Rinaldo",
+"description": "painting by Giovanni Battista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "c.1743",
+"collection": [
+"Art Institute of Chicago"
+],
+"location": [
+"Art Institute of Chicago"
+],
+"movement": [
+"Rococo"
+],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Armida",
+"Rinaldo"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q20272730",
+"sitelinks": 1,
+"image": "Giambattista Tiepolo - Rinaldo and Armida in Her Garden - 1925.699 - Art Institute of Chicago.jpg",
+"title": "Rinaldo and Armida in Her Garden",
+"description": "painting by Giovanni Battista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "1755",
+"collection": [
+"Art Institute of Chicago"
+],
+"location": [
+"Art Institute of Chicago"
+],
+"movement": [
+"Rococo"
+],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Rinaldo",
+"Armida"
+],
+"heightCm": 187.0,
+"widthCm": 260.0,
+"enwiki": null
+},
+{
+"id": "Q20273873",
+"sitelinks": 1,
+"image": "Giambattista Tiepolo - Rinaldo and the Magus of Ascalon - 1925.702 - Art Institute of Chicago.jpg",
+"title": "Rinaldo and the Magus of Ascalon",
+"description": "painting by Giovanni Battista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "1743",
+"collection": [
+"Art Institute of Chicago"
+],
+"location": [
+"Art Institute of Chicago"
+],
+"movement": [
+"Rococo"
+],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Rinaldo"
+],
+"heightCm": 182.9,
+"widthCm": 188.0,
+"enwiki": null
+},
+{
+"id": "Q21121896",
+"sitelinks": 1,
+"image": "Giambattista Tiepolo - I santi Fedele da Sigmaringen e Giuseppe da Leonessa (Parma ca.1752).jpg",
+"title": "Saint Fidelis of Sigmarigen and Saint Joseph of Leonessa",
+"description": "painting by Giovanni Battista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "1752",
+"collection": [
+"Galleria nazionale di Parma"
+],
+"location": [
+"Galleria nazionale di Parma"
+],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Fidelis of Sigmaringen",
+"Joseph of Leonessa"
+],
+"heightCm": 247.0,
+"widthCm": 171.0,
+"enwiki": null
+},
+{
+"id": "Q21725130",
+"sitelinks": 1,
+"image": "Quintus Fabius Maximus Before the Senate of Carthage.jpg",
+"title": "Quintus Fabius Maximus Before the Senate of Carthage",
+"description": "painting by Giovanni Battista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "1728",
+"collection": [
+"Hermitage Museum"
+],
+"location": [
+"Hermitage Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 387.0,
+"widthCm": 224.0,
+"enwiki": null
+},
+{
+"id": "Q21739401",
+"sitelinks": 1,
+"image": "Mucius Scaevola before Porsenna.jpg",
+"title": "Mucius Scaevola before Porsenna",
+"description": "painting by Giovanni Battista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "1728",
+"collection": [
+"Hermitage Museum"
+],
+"location": [
+"Hermitage Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 387.0,
+"widthCm": 227.0,
+"enwiki": null
+},
+{
+"id": "Q21740508",
+"sitelinks": 1,
+"image": "Veturia Pleading with Coriolanus.jpg",
+"title": "Coriolanus at the Walls of Rome",
+"description": "painting by Giovanni Battista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "c.1730",
+"collection": [
+"Hermitage Museum"
+],
+"location": [
+"Hermitage Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 387.0,
+"widthCm": 224.0,
+"enwiki": null
+},
+{
+"id": "Q21741180",
+"sitelinks": 1,
+"image": "Dictatorship Offered to Cincinnatus.jpg",
+"title": "Dictatorship Offered to Cincinnatus",
+"description": "painting by Giovanni Battista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "c.1730",
+"collection": [
+"Hermitage Museum"
+],
+"location": [
+"Hermitage Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 387.0,
+"widthCm": 227.0,
+"enwiki": null
+},
+{
+"id": "Q23929270",
+"sitelinks": 1,
+"image": "Joseph receiving Pharaoh's Ring (2018 photo).jpg",
+"title": "Joseph receiving Pharaoh's Ring",
+"description": "painting in the Dulwich Picture Gallery, Borough of Southwark, United Kingdom, by Giovanni Battista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "c.1733",
+"collection": [
+"Dulwich Picture Gallery"
+],
+"location": [
+"Dulwich Picture Gallery"
+],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 106.1,
+"widthCm": 179.7,
+"enwiki": null
+},
+{
+"id": "Q23949083",
+"sitelinks": 1,
+"image": "Giovanni Battista Tiepolo - The Apotheosis of Admiral Vettor Pisani - Google Art Project.jpg",
+"title": "The Apotheosis of Admiral Vettor Pisani",
+"description": "painting by Giovanni Battista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "c.1743",
+"collection": [
+"National Museum of Western Art"
+],
+"location": [
+"National Museum of Western Art"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 41.0,
+"widthCm": 72.0,
+"enwiki": null
+},
+{
+"id": "Q27759569",
+"sitelinks": 1,
+"image": "Abraham y los tres ángeles.jpg",
+"title": "Abraham and the three Angels",
+"description": "painting by Giambattista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "c.1750",
+"collection": [
+"Museo del Prado"
+],
+"location": [
+"Museo del Prado"
+],
+"movement": [
+"Rococo"
+],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"the Lord appears to Abraham by the oaks of Mamre"
+],
+"heightCm": 196.0,
+"widthCm": 151.0,
+"enwiki": null
+},
+{
+"id": "Q27759944",
+"sitelinks": 1,
+"image": "Ángel con corona de azucenas.jpg",
+"title": "Angel with a Crown of Lilies",
+"description": "painting by Giambattista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "1767",
+"collection": [
+"Museo del Prado"
+],
+"location": [
+"Museo del Prado"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 40.0,
+"widthCm": 53.0,
+"enwiki": null
+},
+{
+"id": "Q28669744",
+"sitelinks": 1,
+"image": "Tiepolo Pala Madonna in gloria con i santi.jpg",
+"title": "Madonna in Glory with the Saints",
+"description": "fresco by Giambattista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "1734",
+"collection": [],
+"location": [
+"Rovetta"
+],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [],
+"depicts": [],
+"heightCm": 236.0,
+"widthCm": 383.0,
+"enwiki": null
+},
+{
+"id": "Q28669747",
+"sitelinks": 1,
+"image": "San Giuseppe con il Bambino - Chiesa di San Salvatore (Bergamo).jpg",
+"title": "St. Joseph with Child",
+"description": "painting by Giovan Battista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "1732",
+"collection": [
+"San Salvatore"
+],
+"location": [
+"San Salvatore"
+],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": 63.0,
+"widthCm": 33.0,
+"enwiki": null
+},
+{
+"id": "Q29477853",
+"sitelinks": 1,
+"image": "Giovanni Battista Tiepolo 016.jpg",
+"title": "Pope St Clement Adoring the Trinity",
+"description": "painting by Giovanni Battista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "1737",
+"collection": [
+"Bavarian State Painting Collections"
+],
+"location": [
+"Alte Pinakothek"
+],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Clement"
+],
+"heightCm": 488.0,
+"widthCm": 256.0,
+"enwiki": null
+},
+{
+"id": "Q47004846",
+"sitelinks": 1,
+"image": "Ca' Rezzonico - Allegory of Nobility and Virtue that slay the Ignorance - Giambattista Tiepolo.jpg",
+"title": "Virtue and Nobility Triumphing over Ignorance",
+"description": "painting by Giambattista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "1744",
+"collection": [
+"Ca' Rezzonico"
+],
+"location": [
+"Ca' Rezzonico"
+],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": 280.0,
+"widthCm": 420.0,
+"enwiki": null
+},
+{
+"id": "Q48809220",
+"sitelinks": 1,
+"image": "Giovan battista tiepolo, martirio di san giovanni vescovo, 1743, 01.JPG",
+"title": "martyrdom of St. John the bishop",
+"description": "painting by Giovanni Battista Tiepolo",
+"artist": "Giovanni Battista Tiepolo",
+"artistId": "Q186202",
+"artistBorn": "1696",
+"artistDied": "1770",
+"date": "1745",
+"collection": [],
+"location": [
+"Bergamo Cathedral"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"wood"
+],
+"depicts": [],
+"heightCm": 502.0,
+"widthCm": 240.0,
 "enwiki": null
 }
 ]
