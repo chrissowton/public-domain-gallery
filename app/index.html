@@ -308,6 +308,19 @@ main{display:grid;grid-template-columns:minmax(0,2fr) minmax(360px,1fr);min-heig
 #bar select{min-height:42px;border-radius:10px;border:1px solid var(--line);background:var(--bg2);padding:0 8px;font-size:14px;color:var(--ink)}
 #countRow{display:flex;align-items:center;gap:8px;flex-wrap:wrap}#countRow #count{margin-right:auto}#countRow .chip{min-height:32px;font-size:13px;padding:0 12px}
 #fMv{width:208px}#fAr{width:176px}#fKw{width:160px}
+.msb{min-height:42px;border-radius:10px;border:1px solid var(--line);background:var(--bg2);padding:0 34px 0 12px;font-size:14px;color:var(--ink);text-align:left;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;position:relative}
+.msb::after{content:"▾";position:absolute;right:11px;top:50%;transform:translateY(-50%);font-size:12px;color:var(--mute)}
+.msb.on{border-color:var(--gilt);color:var(--gilt)}
+.msp{position:absolute;left:0;top:calc(100% + 4px);z-index:25;width:max(100%,280px);background:#1b1812;border:1px solid var(--line);border-radius:10px;box-shadow:0 14px 34px rgba(0,0,0,.55);padding:8px}
+.msp[hidden]{display:none}
+.msq{width:100%;min-height:38px;border-radius:8px;border:1px solid var(--line);background:var(--bg2);color:var(--ink);padding:0 10px;font-size:14px;margin-bottom:6px}
+.msh{font-size:12px;color:var(--mute);padding:0 4px 6px}
+.msl{max-height:min(340px,50vh);overflow-y:auto}
+.mso{display:grid;grid-template-columns:22px 1fr auto;align-items:center;gap:6px;padding:7px 6px;border-radius:7px;font-size:14px;cursor:pointer;min-height:36px}
+.mso:hover{background:rgba(212,171,85,.15)}
+.mso input{width:16px;height:16px;accent-color:var(--gilt);margin:0}
+.mso em{font-style:normal;font-size:12px;color:var(--mute)}
+.mso.zero{opacity:.5}
 #bar select.on{border-color:var(--gilt);color:var(--gilt)}
 #bar select option{color:#111;background:#fff}
 #bar .chip{min-height:42px}
@@ -432,7 +445,7 @@ body.planFull #app{grid-template-rows:1fr}
 #qw.set>.fx{right:8px}
 #qw.set #q{padding-right:34px}
 #q::-webkit-search-cancel-button{display:none}
-.fw select{padding-right:48px!important}.fw.set select{border-color:var(--gilt)}
+.fw select{padding-right:48px!important}.fw.set .msb{padding-right:54px}.fw.set select{border-color:var(--gilt)}
 body.showVisit #lib,body.showVisit #plan{display:none}
 #visit{display:none;overflow-y:auto;flex-direction:column;background:radial-gradient(1200px 500px at 70% -10%,#2a2114 0,transparent 70%),var(--bg)}
 body.showVisit #visit{display:flex}
@@ -494,9 +507,9 @@ body.showVisit #visit{display:flex}
     <div id="bar">
      <div id="qw"><input id="q" type="search" placeholder="Search…" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="sug" aria-label="Search paintings, artists and subjects"><div id="sug" role="listbox"></div><button class="fx" type="button" data-clr="q" aria-label="Clear search">✕</button></div>
      <button class="chip" id="fAll" aria-pressed="false" disabled title="Clear every filter, the timeline and the search">↺ Reset all</button>
-     <span class="fw" id="fwMv"><select id="fMv" aria-label="Movement"></select><button class="fx" type="button" data-clr="mv" aria-label="Clear movement filter">✕</button></span>
-     <span class="fw" id="fwAr"><select id="fAr" aria-label="Artist"></select><button class="fx" type="button" data-clr="ar" aria-label="Clear artist filter">✕</button></span>
-     <span class="fw" id="fwKw"><select id="fKw" aria-label="Keyword"></select><button class="fx" type="button" data-clr="kw" aria-label="Clear keyword filter">✕</button></span>
+     <span class="fw ms" id="fwMv"><button type="button" class="msb" id="fMv" aria-haspopup="true" aria-expanded="false" aria-label="Movement (you can pick several)">All movements</button><div class="msp" id="pMv" hidden><input class="msq" type="search" placeholder="Find…" aria-label="Find in list"><div class="msl"></div></div><button class="fx" type="button" data-clr="mv" aria-label="Clear movement filter">✕</button></span>
+     <span class="fw ms" id="fwAr"><button type="button" class="msb" id="fAr" aria-haspopup="true" aria-expanded="false" aria-label="Artist (you can pick several)">All artists</button><div class="msp" id="pAr" hidden><input class="msq" type="search" placeholder="Find…" aria-label="Find in list"><div class="msl"></div></div><button class="fx" type="button" data-clr="ar" aria-label="Clear artist filter">✕</button></span>
+     <span class="fw ms" id="fwKw"><button type="button" class="msb" id="fKw" aria-haspopup="true" aria-expanded="false" aria-label="Keyword (you can pick several)">All keywords</button><div class="msp" id="pKw" hidden><input class="msq" type="search" placeholder="Find…" aria-label="Find in list"><div class="msl"></div></div><button class="fx" type="button" data-clr="kw" aria-label="Clear keyword filter">✕</button></span>
     </div>
     <div id="tl" aria-label="Timeline">
      <div id="tlHead"><b>Timeline</b><span id="tlTxt"></span><button id="tlReset" hidden>Reset</button></div>
@@ -787,7 +800,7 @@ addEventListener("keydown",e=>{if(!LC.id)return;const n=NOTES[LC.id];if(e.key===
 
 // ---------- library ----------
 let TAGS={};
-const F={mv:"",ar:"",kw:"",y0:null,y1:null,det:false,mine:false,q:""};
+const F={mv:[],ar:[],kw:[],y0:null,y1:null,det:false,mine:false,q:""};
 const YMIN=1250,YMAX=1935,BIN=25;
 const MVORDER=["Medieval and Gothic","Renaissance","Mannerism","Baroque","Ukiyo-e","Rococo","Neoclassicism","Romanticism","Pre-Raphaelite Brotherhood","Realism","Academic art","Orientalism","Barbizon School","Aesthetic Movement","Arts and Crafts Movement","Impressionism","Symbolism","Neo-Impressionism","Pointillism","Post-Impressionism","Nabis","Art Nouveau","Naïve art","Fauvism","Expressionism","Cubism","Futurism","Vorticism","Suprematism","Constructivism","Dadaism","De Stijl","Neoplasticism","Bauhaus","Art Deco","Modernism","Abstract art","Harlem Renaissance","New Objectivity","Regionalism","Surrealism","Social Realism","Abstract Expressionism","Botanical illustration","Classical antiquity","Non-Western art"];
 const PART=new Set(["van","von","de","da","del","della","di","le","la","du","der","den","ten","ter","el","al"]);
@@ -796,19 +809,18 @@ function nameParts(a){if(NAMEFIX[a])return NAMEFIX[a];let t=a.split(" "),suf="";
 const cap1=x=>x.charAt(0).toUpperCase()+x.slice(1);
 const artLabel=a=>{const [sn,gv]=nameParts(a);return cap1(sn)+(gv?", "+gv:"")};
 const yrText=y=>y<0?`${-y} BC`:String(y);
-const pass={mv:r=>!F.mv||r.m.includes(F.mv),ar:r=>!F.ar||r.a===F.ar,kw:r=>!F.kw||r.k.includes(F.kw),yr:r=>(F.y0===null||r.yr>=F.y0)&&(F.y1===null||r.yr<=F.y1),det:r=>!F.det||!!NOTES[r.id],mine:r=>!F.mine||roomOfItem(r.id)>=0,q:r=>!F.q||r.s.includes(F.q)};
+const pass={mv:r=>!F.mv.length||F.mv.some(m=>r.m.includes(m)),ar:r=>!F.ar.length||F.ar.includes(r.a),kw:r=>!F.kw.length||F.kw.some(k=>r.k.includes(k)),yr:r=>(F.y0===null||r.yr>=F.y0)&&(F.y1===null||r.yr<=F.y1),det:r=>!F.det||!!NOTES[r.id],mine:r=>!F.mine||roomOfItem(r.id)>=0,q:r=>!F.q||r.s.includes(F.q)};
 const PK=Object.keys(pass);
 const matches=r=>PK.every(k=>pass[k](r));
 const listWithout=ex=>LIB.filter(r=>PK.every(k=>k===ex||pass[k](r)));
 function tally(list,f){const c=new Map();for(const r of list)for(const v of f(r))c.set(v,(c.get(v)||0)+1);return c}
-function fillSelect(id,all,items,cur){const sel=$(id);const h=`<option value="">${all}</option>`+items.map(([v,l,n])=>`<option value="${esc(v)}"${v===cur?" selected":""}>${esc(l)} (${n})</option>`).join("");sel.innerHTML=h;sel.value=cur;sel.classList.toggle("on",!!cur)}
-const anyFilter=()=>!!(F.mv||F.ar||F.kw||F.q||F.det||F.mine||F.y0!==null||F.y1!==null);
+const anyFilter=()=>!!(F.mv.length||F.ar.length||F.kw.length||F.q||F.det||F.mine||F.y0!==null||F.y1!==null);
 function renderFilters(){
  const cm=tally(listWithout("mv"),r=>r.m),ca=tally(listWithout("ar"),r=>[r.a]),ck=tally(listWithout("kw"),r=>r.k);
- fillSelect("fMv","All movements",MVORDER.filter(m=>cm.get(m)||m===F.mv).map(m=>[m,m,cm.get(m)||0]),F.mv);
- fillSelect("fAr","All artists",[...ca.keys()].filter(Boolean).map(a=>[a,artLabel(a),ca.get(a)]).sort((x,y)=>x[1].localeCompare(y[1],"en",{sensitivity:"base"})).concat(F.ar&&!ca.has(F.ar)?[[F.ar,artLabel(F.ar),0]]:[]),F.ar);
- fillSelect("fKw","All keywords",[...ck.keys()].map(k=>[k,k,ck.get(k)]).sort((x,y)=>x[0].localeCompare(y[0],"en",{sensitivity:"base"})).concat(F.kw&&!ck.has(F.kw)?[[F.kw,F.kw,0]]:[]),F.kw);
- for(const [k,id] of [["mv","fwMv"],["ar","fwAr"],["kw","fwKw"]])$(id).classList.toggle("set",!!F[k]);$("qw").classList.toggle("set",!!F.q);
+ setMS("mv","All movements",MVORDER.filter(m=>cm.get(m)||F.mv.includes(m)).map(m=>[m,m,cm.get(m)||0]));
+ setMS("ar","All artists",[...new Set([...ca.keys(),...F.ar])].filter(Boolean).map(a=>[a,artLabel(a),ca.get(a)||0]).sort((x,y)=>x[1].localeCompare(y[1],"en",{sensitivity:"base"})));
+ setMS("kw","All keywords",[...new Set([...ck.keys(),...F.kw])].map(k=>[k,k,ck.get(k)||0]).sort((x,y)=>x[0].localeCompare(y[0],"en",{sensitivity:"base"})));
+ for(const [k,id] of [["mv","fwMv"],["ar","fwAr"],["kw","fwKw"]])$(id).classList.toggle("set",F[k].length>0);$("qw").classList.toggle("set",!!F.q);
  $("fDet").setAttribute("aria-pressed",F.det);$("fMine").setAttribute("aria-pressed",F.mine);
  $("fAll").disabled=!anyFilter();
  renderTimeline()}
@@ -827,10 +839,22 @@ function tlInput(e){let lo=+$("tlA").value,hi=+$("tlB").value;if(lo>hi){if(e.tar
 $("tlA").oninput=tlInput;$("tlB").oninput=tlInput;
 $("tlReset").onclick=()=>{F.y0=F.y1=null;refresh()};
 // selects, toggles
-$("fMv").onchange=e=>{F.mv=e.target.value;refresh()};$("fAr").onchange=e=>{F.ar=e.target.value;refresh()};$("fKw").onchange=e=>{F.kw=e.target.value;refresh()};
+// multi-select dropdowns: ticking several values in one list matches any of them; different lists are combined
+const MSK={mv:["fMv","pMv","fwMv"],ar:["fAr","pAr","fwAr"],kw:["fKw","pKw","fwKw"]},MSI={},MSALL={};
+function msLabel(k){const v=F[k];return !v.length?MSALL[k]:(k==="ar"?artLabel(v[0]):v[0])+(v.length>1?` +${v.length-1}`:"")}
+function setMS(k,all,items){MSALL[k]=all;MSI[k]=items;const b=$(MSK[k][0]);b.textContent=msLabel(k);b.classList.toggle("on",F[k].length>0);b.title=F[k].length>1?F[k].map(v=>k==="ar"?artLabel(v):v).join(", "):"";if(!$(MSK[k][1]).hidden)msList(k)}
+function msList(k){const P=$(MSK[k][1]),q=P.querySelector(".msq").value.trim().toLowerCase(),L=P.querySelector(".msl"),st=L.scrollTop;
+ const rows=(MSI[k]||[]).filter(([v,l])=>!q||l.toLowerCase().includes(q));
+ L.innerHTML=(F[k].length?`<div class="msh">${F[k].length} selected. Tick more to add to them.</div>`:`<div class="msh">Tick one or more.</div>`)+rows.map(([v,l,n])=>`<label class="mso${n?"":" zero"}"><input type="checkbox" value="${esc(v)}"${F[k].includes(v)?" checked":""}><span>${esc(l)}</span><em>${n}</em></label>`).join("")||`<div class="msh">Nothing matches.</div>`;L.scrollTop=st}
+function msOpen(k,on){for(const j in MSK){const P=$(MSK[j][1]);const o=j===k&&on;P.hidden=!o;$(MSK[j][0]).setAttribute("aria-expanded",o)}if(on){msList(k);const q=$(MSK[k][1]).querySelector(".msq");if(innerWidth>700)q.focus()}}
+for(const k in MSK){$(MSK[k][0]).onclick=()=>msOpen(k,$(MSK[k][1]).hidden);
+ $(MSK[k][1]).querySelector(".msq").oninput=()=>msList(k);
+ $(MSK[k][1]).addEventListener("change",e=>{const c=e.target;if(!c.matches("input[type=checkbox]"))return;const i=F[k].indexOf(c.value);if(c.checked&&i<0)F[k].push(c.value);else if(!c.checked&&i>=0)F[k].splice(i,1);refresh()})}
+document.addEventListener("pointerdown",e=>{if(!e.target.closest(".ms"))msOpen(null,false)});
+addEventListener("keydown",e=>{if(e.key==="Escape"&&document.querySelector(".msp:not([hidden])")){msOpen(null,false);e.stopPropagation()}},true);
 $("fDet").onclick=()=>{F.det=!F.det;refresh()};$("fMine").onclick=()=>{F.mine=!F.mine;refresh()};
-document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-clr]");if(!b)return;const k=b.dataset.clr;F[k]="";if(k==="q"){$("q").value="";hideSug()}refresh();if(k==="q")$("q").focus()});
-$("fAll").onclick=()=>{Object.assign(F,{mv:"",ar:"",kw:"",y0:null,y1:null,det:false,mine:false,q:""});$("q").value="";hideSug();refresh()};
+document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-clr]");if(!b)return;const k=b.dataset.clr;F[k]=Array.isArray(F[k])?[]:"";if(k==="q"){$("q").value="";hideSug()}refresh();if(k==="q")$("q").focus()});
+$("fAll").onclick=()=>{Object.assign(F,{mv:[],ar:[],kw:[],y0:null,y1:null,det:false,mine:false,q:""});$("q").value="";hideSug();refresh()};
 // search with suggestions
 let SUG=[],sugI=-1;
 function hideSug(){$("sug").classList.remove("show");$("q").setAttribute("aria-expanded","false");sugI=-1}
@@ -848,7 +872,7 @@ function showSug(){const q=$("q").value.trim().toLowerCase();if(!q){hideSug();re
  el.innerHTML=SUG.map((x,i)=>x.head?`<h4>${x.head}</h4>`:`<button role="option" data-i="${i}">${hl(x.t,q)}${x.sub?`<small>${esc(x.sub)}</small>`:""}</button>`).join("")||`<h4>No suggestions</h4>`;el.classList.add("show");$("q").setAttribute("aria-expanded","true");sugI=-1}
 function pickSug(x){hideSug();$("q").value="";F.q="";
  if(x.type==="ti"){openLC(x.v,-1);refresh();return}
- if(x.type==="ar")F.ar=x.v;else if(x.type==="mv")F.mv=x.v;else F.kw=x.v;refresh()}
+ const L=x.type==="ar"?F.ar:x.type==="mv"?F.mv:F.kw;if(!L.includes(x.v))L.push(x.v);refresh()}
 function moveSug(d){const b=[...$("sug").querySelectorAll("button")];if(!b.length)return;sugI=(sugI+d+b.length)%b.length;b.forEach((e,i)=>e.classList.toggle("on",i===sugI));b[sugI].scrollIntoView({block:"nearest"})}
 $("q").oninput=e=>{F.q=e.target.value.trim().toLowerCase();showSug();refresh()};
 $("q").onfocus=()=>{if($("q").value)showSug()};
@@ -863,7 +887,7 @@ function renderGrid(reset){
  gridList=LIB.filter(matches);const g=$("grid");
  if(reset){gridN=CHUNK;g.scrollTop=0}else gridN=Math.max(gridN,CHUNK);
  gridN=Math.min(gridN,gridList.length);const st=g.scrollTop;
- const bits=[];if(F.q)bits.push(`matching “${F.q}”`);if(F.mv)bits.push(F.mv);if(F.ar)bits.push(artLabel(F.ar));if(F.kw)bits.push(F.kw);if(F.y0!==null||F.y1!==null)bits.push($("tlTxt").textContent);
+ const bits=[];if(F.q)bits.push(`matching “${F.q}”`);if(F.mv.length)bits.push(F.mv.join(" or "));if(F.ar.length)bits.push(F.ar.map(artLabel).join(" or "));if(F.kw.length)bits.push(F.kw.join(" or "));if(F.y0!==null||F.y1!==null)bits.push($("tlTxt").textContent);
  $("count").textContent=`${gridList.length} painting${gridList.length===1?"":"s"}`+(bits.length?" · "+bits.join(" · "):"");
  g.innerHTML=gridList.slice(0,gridN).map(tileHTML).join("")||`<div class="empty" style="grid-column:1/-1">No paintings match. Try loosening a filter, or press “All”.</div>`;g.scrollTop=st}
 $("grid").addEventListener("scroll",()=>{const g=$("grid");if(gridN<gridList.length&&g.scrollTop+g.clientHeight>g.scrollHeight-700){const a=gridN;gridN=Math.min(gridList.length,gridN+CHUNK);g.insertAdjacentHTML("beforeend",gridList.slice(a,gridN).map(tileHTML).join(""))}},{passive:true});
