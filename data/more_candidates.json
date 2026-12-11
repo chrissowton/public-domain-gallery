@@ -1,146 +1,20 @@
 [
 {
-"id": "Q531329",
-"sitelinks": 22,
-"image": "L'Embarquement pour Cythère, by Antoine Watteau, from C2RMF retouched.jpg",
-"title": "The Embarkation for Cythera",
-"description": "painting by Jean-Antoine Watteau, Louvre",
-"artist": "Jean-Antoine Watteau",
-"artistId": "Q183221",
-"artistBorn": "1684",
-"artistDied": "1721",
-"date": "1717",
+"id": "Q2629559",
+"sitelinks": 34,
+"image": "Fragonard, The Swing.jpg",
+"title": "The Swing",
+"description": "oil painting by Jean-Honoré Fragonard (1767)",
+"artist": "Jean-Honoré Fragonard",
+"artistId": "Q127171",
+"artistBorn": "1732",
+"artistDied": "1806",
+"date": "c.1767",
 "collection": [
-"Department of Paintings of the Louvre",
-"Académie royale de peinture et de sculpture"
+"Wallace Collection"
 ],
 "location": [
-"Room 917"
-],
-"movement": [
-"Rococo"
-],
-"genre": [
-"Fête galante"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"man",
-"woman",
-"putto",
-"gallantry",
-"mountain",
-"sea",
-"broad-leaved tree",
-"statue",
-"Kythira",
-"group of humans",
-"standing",
-"sitting"
-],
-"heightCm": 129.0,
-"widthCm": 194.0,
-"enwiki": "The Embarkation for Cythera"
-},
-{
-"id": "Q3387944",
-"sitelinks": 12,
-"image": "Pierrot - Antoine Watteau - Musée du Louvre Peintures MI 1121 - après restauration 2024.jpg",
-"title": "Pierrot",
-"description": "painting by Antoine Watteau",
-"artist": "Jean-Antoine Watteau",
-"artistId": "Q183221",
-"artistBorn": "1684",
-"artistDied": "1721",
-"date": "1718",
-"collection": [
-"Department of Paintings of the Louvre"
-],
-"location": [
-"Louvre Museum storage"
-],
-"movement": [
-"Rococo"
-],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"man",
-"sadness",
-"costume",
-"woman",
-"donkey",
-"landscape",
-"sculpture",
-"Pierrot",
-"standing",
-"rural area",
-"group of humans",
-"sky"
-],
-"heightCm": 184.5,
-"widthCm": 149.5,
-"enwiki": "Pierrot (Watteau)"
-},
-{
-"id": "Q766011",
-"sitelinks": 9,
-"image": "Gersaint.jpg",
-"title": "The Shop Sign of Gersaint",
-"description": "painting by Antoine Watteau, Schloss Charlottenburg",
-"artist": "Jean-Antoine Watteau",
-"artistId": "Q183221",
-"artistBorn": "1684",
-"artistDied": "1721",
-"date": "1720",
-"collection": [
-"Charlottenburg Palace"
-],
-"location": [
-"Charlottenburg Palace"
-],
-"movement": [
-"Rococo"
-],
-"genre": [
-"genre art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"painting",
-"art collection"
-],
-"heightCm": 163.0,
-"widthCm": 306.0,
-"enwiki": "L'Enseigne de Gersaint"
-},
-{
-"id": "Q3204146",
-"sitelinks": 8,
-"image": "L'Indifférent - Antoine Watteau - Musée du Louvre Peintures MI 1122.jpg",
-"title": "L'Indifférent",
-"description": "painting by Antoine Watteau",
-"artist": "Jean-Antoine Watteau",
-"artistId": "Q183221",
-"artistBorn": "1684",
-"artistDied": "1721",
-"date": "1717",
-"collection": [
-"Department of Paintings of the Louvre"
-],
-"location": [
-"Room 918"
+"Wallace Collection"
 ],
 "movement": [
 "Rococo"
@@ -148,220 +22,37 @@
 "genre": [],
 "medium": [
 "oil paint",
-"panel"
-],
-"depicts": [
-"folk dance",
-"broad-leaved tree",
-"theatre",
-"landscape"
-],
-"heightCm": 25.5,
-"widthCm": 19.0,
-"enwiki": "L'Indifférent"
-},
-{
-"id": "Q5861788",
-"sitelinks": 8,
-"image": "Jean-Antoine Watteau - Fêtes Vénitiennes - NG 439 - National Galleries of Scotland.jpg",
-"title": "Fêtes Vénitiennes",
-"description": "painting by Jean-Antoine Watteau",
-"artist": "Jean-Antoine Watteau",
-"artistId": "Q183221",
-"artistBorn": "1684",
-"artistDied": "1721",
-"date": "1719",
-"collection": [
-"National Galleries Scotland"
-],
-"location": [
-"Scottish National Gallery"
-],
-"movement": [],
-"genre": [
-"Fête galante"
-],
-"medium": [
-"oil paint",
 "canvas"
 ],
 "depicts": [
-"Nobile",
-"fountain",
-"sculpture",
-"garden",
-"musette de cour",
-"dancer",
-"Jean-Antoine Watteau",
-"grass"
-],
-"heightCm": 56.0,
-"widthCm": 46.0,
-"enwiki": "Fêtes Vénitiennes"
-},
-{
-"id": "Q1713754",
-"sitelinks": 7,
-"image": "Nymphe et satyre - Jean-Antoine Watteau - Musée du Louvre Peintures MI 1129.jpg",
-"title": "Nymph and Satyr",
-"description": "painting by Antoine Watteau",
-"artist": "Jean-Antoine Watteau",
-"artistId": "Q183221",
-"artistBorn": "1684",
-"artistDied": "1721",
-"date": "1716",
-"collection": [
-"Department of Paintings of the Louvre"
-],
-"location": [
-"Louvre Museum storage"
-],
-"movement": [
-"Rococo"
-],
-"genre": [
-"mythological painting",
-"nude",
-"overdoor"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Jupiter",
-"Antiope",
-"nudity",
-"landscape",
-"satyr",
-"blond hair",
-"navel",
-"chignon",
-"sleep",
-"rural area",
-"sky",
-"nymph"
-],
-"heightCm": 73.5,
-"widthCm": 107.5,
-"enwiki": "Jupiter and Antiope (Watteau)"
-},
-{
-"id": "Q2885144",
-"sitelinks": 6,
-"image": "Le Faux-Pas - Jean-Antoine Watteau - Musée du Louvre Peintures MI 1127.jpg",
-"title": "The Faux Pas",
-"description": "painting by Antoine Watteau",
-"artist": "Jean-Antoine Watteau",
-"artistId": "Q183221",
-"artistBorn": "1684",
-"artistDied": "1721",
-"date": "1717",
-"collection": [
-"Department of Paintings of the Louvre"
-],
-"location": [
-"Room 918"
-],
-"movement": [],
-"genre": [
-"genre art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"gallantry",
-"hug",
-"couple",
+"bergère hat",
+"Cupid",
 "woman",
-"sitting",
-"landscape"
-],
-"heightCm": 40.0,
-"widthCm": 31.5,
-"enwiki": "The Faux Pas"
-},
-{
-"id": "Q15973132",
-"sitelinks": 6,
-"image": "Antoine Watteau 062.jpg",
-"title": "Actors of the Comedie-Francaise",
-"description": "painting by Antoine Watteau",
-"artist": "Jean-Antoine Watteau",
-"artistId": "Q183221",
-"artistBorn": "1684",
-"artistDied": "1721",
-"date": "1710",
-"collection": [
-"Hermitage Museum"
-],
-"location": [
-"Hermitage Museum"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"panel"
-],
-"depicts": [],
-"heightCm": 20.0,
-"widthCm": 25.0,
-"enwiki": "Actors of the Comédie-Française"
-},
-{
-"id": "Q17635065",
-"sitelinks": 6,
-"image": "Jean-Antoine Watteau - Mezzetin.JPG",
-"title": "Mezzetin",
-"description": "painting by Antoine Watteau",
-"artist": "Jean-Antoine Watteau",
-"artistId": "Q183221",
-"artistBorn": "1684",
-"artistDied": "1721",
-"date": "1717",
-"collection": [
-"Metropolitan Museum of Art"
-],
-"location": [
-"Metropolitan Museum of Art"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
+"shrub",
+"swing",
 "man",
-"guitar",
-"actor"
+"rope",
+"dress",
+"cherub",
+"shoe"
 ],
-"heightCm": 55.2,
-"widthCm": 45.2,
-"enwiki": "Mezzetino (Watteau)"
+"heightCm": 81.0,
+"widthCm": 64.2,
+"enwiki": "The Swing (Fragonard)"
 },
 {
-"id": "Q3222406",
-"sitelinks": 5,
-"image": "Jean-Antoine Watteau - Le donneur de sérénades (Mezetin) - Google Art Project.jpg",
-"title": "The Chord",
-"description": "painting by Antoine Watteau",
-"artist": "Jean-Antoine Watteau",
-"artistId": "Q183221",
-"artistBorn": "1684",
-"artistDied": "1721",
-"date": "1715",
-"collection": [
-"Condé Museum"
-],
-"location": [
-"Condé Museum"
-],
+"id": "Q2629423",
+"sitelinks": 29,
+"image": "Fragonard, The Reader.jpg",
+"title": "A Young Girl Reading",
+"description": "painting by Fragonard",
+"artist": "Jean-Honoré Fragonard",
+"artistId": "Q127171",
+"artistBorn": "1732",
+"artistDied": "1806",
+"date": "c.1770",
+"collection": [],
+"location": [],
 "movement": [
 "Rococo"
 ],
@@ -371,912 +62,46 @@
 ],
 "medium": [
 "oil paint",
-"panel"
-],
-"depicts": [
-"actor",
-"commedia dell'arte",
-"guitar",
-"Mezzetino",
-"sitting",
-"clothing"
-],
-"heightCm": 24.0,
-"widthCm": 17.5,
-"enwiki": "The Chord (painting)"
-},
-{
-"id": "Q17633041",
-"sitelinks": 5,
-"image": "Les deux Cousines - Jean-Antoine Watteau - Musée du Louvre Peintures RF 1990 8.jpg",
-"title": "The two cousins",
-"description": "painting by Antoine Watteau",
-"artist": "Jean-Antoine Watteau",
-"artistId": "Q183221",
-"artistBorn": "1684",
-"artistDied": "1721",
-"date": "c.1716",
-"collection": [
-"Department of Paintings of the Louvre"
-],
-"location": [
-"Room 918"
-],
-"movement": [],
-"genre": [
-"Fête galante"
-],
-"medium": [
-"oil paint",
 "canvas"
 ],
 "depicts": [
-"love",
-"bank",
-"couple",
-"artificial pond",
-"broad-leaved tree",
-"prayer",
-"rose",
-"solitude",
-"Elena Balletti",
-"Silvia Balletti"
-],
-"heightCm": 30.5,
-"widthCm": 36.0,
-"enwiki": "The Two Cousins"
-},
-{
-"id": "Q3201763",
-"sitelinks": 4,
-"image": "Jean-Antoine Watteau - L’Amante inquiète - Google Art Project.jpg",
-"title": "The Worried Lover",
-"description": "painting by Antoine Watteau",
-"artist": "Jean-Antoine Watteau",
-"artistId": "Q183221",
-"artistBorn": "1684",
-"artistDied": "1721",
-"date": "1715",
-"collection": [
-"Condé Museum"
-],
-"location": [
-"Condé Museum"
-],
-"movement": [
-"Rococo"
-],
-"genre": [
-"genre art"
-],
-"medium": [
-"oil paint",
-"panel"
-],
-"depicts": [
-"woman",
-"sitting",
-"flower"
-],
-"heightCm": 24.0,
-"widthCm": 17.5,
-"enwiki": "The Worried Lover"
-},
-{
-"id": "Q3201862",
-"sitelinks": 4,
-"image": "Watteau L'Amour désarmé Musée Condé.jpg",
-"title": "Cupid Disarmed",
-"description": "painting by Antoine Watteau",
-"artist": "Jean-Antoine Watteau",
-"artistId": "Q183221",
-"artistBorn": "1684",
-"artistDied": "1721",
-"date": "1715",
-"collection": [
-"Condé Museum"
-],
-"location": [
-"Condé Museum"
-],
-"movement": [
-"Rococo"
-],
-"genre": [
-"mythological painting",
-"nude"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Eros",
-"Cupid",
-"putto",
-"bird's wing",
-"buttocks",
-"intergluteal cleft",
-"blond hair",
-"Aphrodite",
-"Venus",
-"woman",
-"sitting",
-"nudity"
-],
-"heightCm": 47.0,
-"widthCm": 38.0,
-"enwiki": "Cupid Disarmed (Watteau)"
-},
-{
-"id": "Q3212992",
-"sitelinks": 4,
-"image": "Jean-Antoine Watteau - La Surprise (Getty Center).jpg",
-"title": "The Surprise",
-"description": "painting by Jean-Antoine Watteau",
-"artist": "Jean-Antoine Watteau",
-"artistId": "Q183221",
-"artistBorn": "1684",
-"artistDied": "1721",
-"date": "c.1718",
-"collection": [
-"J. Paul Getty Museum"
-],
-"location": [
-"Getty Center"
-],
-"movement": [
-"Rococo"
-],
-"genre": [
-"Fête galante"
-],
-"medium": [
-"oil paint",
-"wood",
-"panel"
-],
-"depicts": [
-"dog",
-"musician",
-"dancer",
-"man",
-"woman"
-],
-"heightCm": 36.4,
-"widthCm": 28.2,
-"enwiki": "The Surprise (Watteau)"
-},
-{
-"id": "Q3225661",
-"sitelinks": 4,
-"image": "Le Plaisir pastoral - Watteau - Musée Condé.jpg",
-"title": "Pastoral Pleasure",
-"description": "painting by Antoine Watteau",
-"artist": "Jean-Antoine Watteau",
-"artistId": "Q183221",
-"artistBorn": "1684",
-"artistDied": "1721",
-"date": "1714",
-"collection": [
-"Condé Museum"
-],
-"location": [
-"Condé Museum"
-],
-"movement": [],
-"genre": [
-"Fête galante"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"gallantry",
-"dance",
-"herder",
-"woman",
-"swing",
-"wind instrument",
-"broad-leaved tree",
-"village",
-"shepherd",
-"folk dance"
-],
-"heightCm": 31.0,
-"widthCm": 44.0,
-"enwiki": "Pastoral Pleasure"
-},
-{
-"id": "Q7727786",
-"sitelinks": 4,
-"image": "Jean-Antoine Watteau - The Country Dance - Google Art Project.jpg",
-"title": "The Country Dance",
-"description": "painting by Antoine Watteau",
-"artist": "Jean-Antoine Watteau",
-"artistId": "Q183221",
-"artistBorn": "1684",
-"artistDied": "1721",
-"date": "1706",
-"collection": [],
-"location": [],
-"movement": [
-"Rococo"
-],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"dance",
-"folk dance"
-],
-"heightCm": 49.53,
-"widthCm": 60.0075,
-"enwiki": "The Country Dance"
-},
-{
-"id": "Q20275765",
-"sitelinks": 4,
-"image": "Jean Antoine Watteau - The Dreamer (La Rêveuse) - 1960.305 - Art Institute of Chicago.jpg",
-"title": "The Dreamer",
-"description": "painting by Jean Antoine Watteau",
-"artist": "Jean-Antoine Watteau",
-"artistId": "Q183221",
-"artistBorn": "1684",
-"artistDied": "1721",
-"date": "1713",
-"collection": [
-"Art Institute of Chicago"
-],
-"location": [
-"Art Institute of Chicago"
-],
-"movement": [],
-"genre": [
-"figure painting",
-"turquerie"
-],
-"medium": [
-"oil paint",
-"panel"
-],
-"depicts": [],
-"heightCm": 23.2,
-"widthCm": 17.0,
-"enwiki": "The Dreamer (painting)"
-},
-{
-"id": "Q21400366",
-"sitelinks": 4,
-"image": "Antoine Watteau 027.jpg",
-"title": "The Shepherds",
-"description": "Rococo painting by Antoine Watteau",
-"artist": "Jean-Antoine Watteau",
-"artistId": "Q183221",
-"artistBorn": "1684",
-"artistDied": "1721",
-"date": "1717",
-"collection": [
-"Charlottenburg Palace"
-],
-"location": [
-"Charlottenburg Palace"
-],
-"movement": [],
-"genre": [
-"Fête galante"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"gallantry",
-"dance",
-"sheep",
-"glade",
-"musical instrument",
-"Canidae"
-],
-"heightCm": 56.0,
-"widthCm": 81.0,
-"enwiki": "The Shepherds (Watteau)"
-},
-{
-"id": "Q21723205",
-"sitelinks": 4,
-"image": "Antoine Watteau 030.jpg",
-"title": "La Boudeuse",
-"description": "painting by Antoine Watteau",
-"artist": "Jean-Antoine Watteau",
-"artistId": "Q183221",
-"artistBorn": "1684",
-"artistDied": "1721",
-"date": "1718",
-"collection": [
-"Hermitage Museum",
-"Walpole collection"
-],
-"location": [
-"Hermitage Museum"
-],
-"movement": [],
-"genre": [
-"pastoral"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"hat",
-"puff sleeve",
-"tree",
-"sky",
-"meadow"
-],
-"heightCm": 42.0,
-"widthCm": 34.0,
-"enwiki": "La Boudeuse (painting)"
-},
-{
-"id": "Q23000009",
-"sitelinks": 4,
-"image": "Watteau Polish woman.jpg",
-"title": "Polish Woman",
-"description": "painting by Antoine Watteau",
-"artist": "Jean-Antoine Watteau",
-"artistId": "Q183221",
-"artistBorn": "1684",
-"artistDied": "1721",
-"date": "1717",
-"collection": [
-"National Museum in Warsaw",
-"National Museum in Warsaw"
-],
-"location": [
-"National Museum in Warsaw"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"panel"
-],
-"depicts": [
-"woman",
-"Poles"
-],
-"heightCm": 36.5,
-"widthCm": 28.5,
-"enwiki": "Polish Woman"
-},
-{
-"id": "Q3201410",
-"sitelinks": 3,
-"image": "The Perfect Accord LACMA AC1999.18.1.jpg",
-"title": "L'Accord parfait",
-"description": "painting by Antoine Watteau",
-"artist": "Jean-Antoine Watteau",
-"artistId": "Q183221",
-"artistBorn": "1684",
-"artistDied": "1721",
-"date": "1719",
-"collection": [
-"Los Angeles County Museum of Art"
-],
-"location": [
-"Los Angeles County Museum of Art"
-],
-"movement": [
-"Rococo"
-],
-"genre": [
-"Fête galante"
-],
-"medium": [
-"oil paint",
-"wood"
-],
-"depicts": [
-"forest",
 "reading",
-"music"
-],
-"heightCm": 33.02,
-"widthCm": 27.94,
-"enwiki": "Perfect Harmony (painting)"
-},
-{
-"id": "Q5748551",
-"sitelinks": 3,
-"image": "Capitulaciones de boda y baile campestre (Watteau).jpg",
-"title": "Marriage Contract and Country Dancing",
-"description": "painting by Antoine Watteau",
-"artist": "Jean-Antoine Watteau",
-"artistId": "Q183221",
-"artistBorn": "1684",
-"artistDied": "1721",
-"date": "c.1711",
-"collection": [
-"Museo del Prado"
-],
-"location": [
-"Museo del Prado"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"violin"
-],
-"heightCm": 47.0,
-"widthCm": 55.0,
-"enwiki": "Marriage Contract and Country Dancing"
-},
-{
-"id": "Q16038711",
-"sitelinks": 3,
-"image": "Antoine Watteau 014.jpg",
-"title": "An Embarrasing Proposal",
-"description": "painting by Antoine Watteau",
-"artist": "Jean-Antoine Watteau",
-"artistId": "Q183221",
-"artistBorn": "1684",
-"artistDied": "1721",
-"date": "1715",
-"collection": [
-"Hermitage Museum"
-],
-"location": [
-"Hermitage Museum"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 65.0,
-"widthCm": 84.5,
-"enwiki": "The Embarrassing Proposal"
-},
-{
-"id": "Q21729764",
-"sitelinks": 3,
-"image": "Antoine Watteau, Le Savoyard et la marmotte (1716).jpg",
-"title": "Savoyard with a Marmot",
-"description": "painting by Antoine Watteau",
-"artist": "Jean-Antoine Watteau",
-"artistId": "Q183221",
-"artistBorn": "1684",
-"artistDied": "1721",
-"date": "1716",
-"collection": [
-"Hermitage Museum"
-],
-"location": [
-"Hermitage Museum"
-],
-"movement": [],
-"genre": [
-"genre art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 40.5,
-"widthCm": 32.5,
-"enwiki": "Savoyard with a Marmot"
-},
-{
-"id": "Q88587931",
-"sitelinks": 2,
-"image": "Jean-Antoine Watteau, The Halt during the Chase (c. 1718–1720).jpg",
-"title": "A Halt During the Chase",
-"description": "painting by Antoine Watteau",
-"artist": "Jean-Antoine Watteau",
-"artistId": "Q183221",
-"artistBorn": "1684",
-"artistDied": "1721",
-"date": "c.1717",
-"collection": [
-"Wallace Collection"
-],
-"location": [
-"Wallace Collection"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 124.5,
-"widthCm": 189.0,
-"enwiki": null
-},
-{
-"id": "Q18600835",
-"sitelinks": 2,
-"image": "The Love Lesson (Antoine Watteau) - Nationalmuseum - 22065.tif",
-"title": "The Love Lesson",
-"description": "painting by Antoine Watteau",
-"artist": "Jean-Antoine Watteau",
-"artistId": "Q183221",
-"artistBorn": "1684",
-"artistDied": "1721",
-"date": "1716",
-"collection": [
-"Nationalmuseum"
-],
-"location": [
-"Nationalmuseum"
-],
-"movement": [],
-"genre": [
-"Fête galante"
-],
-"medium": [
-"oil paint",
-"panel"
-],
-"depicts": [
-"tree"
-],
-"heightCm": 44.0,
-"widthCm": 61.0,
-"enwiki": null
-},
-{
-"id": "Q19117698",
-"sitelinks": 2,
-"image": "Antoine Watteau - Diana at her Bath - WGA25446.jpg",
-"title": "Diana at her Bath",
-"description": "painting by Antoine Watteau",
-"artist": "Jean-Antoine Watteau",
-"artistId": "Q183221",
-"artistBorn": "1684",
-"artistDied": "1721",
-"date": "1715",
-"collection": [
-"Department of Paintings of the Louvre"
-],
-"location": [
-"Room 917"
-],
-"movement": [],
-"genre": [
-"mythological painting",
-"nude"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Diana",
-"bathing",
-"bow",
-"quiver",
-"landscape",
-"sky",
-"woman",
-"nudity",
-"cloud"
-],
-"heightCm": 80.0,
-"widthCm": 101.0,
-"enwiki": null
-},
-{
-"id": "Q19308202",
-"sitelinks": 2,
-"image": "Antoine Watteau - La Finette - WGA25469.jpg",
-"title": "The Delicate Musician",
-"description": "painting by Antoine Watteau",
-"artist": "Jean-Antoine Watteau",
-"artistId": "Q183221",
-"artistBorn": "1684",
-"artistDied": "1721",
-"date": "c.1717",
-"collection": [
-"Department of Paintings of the Louvre"
-],
-"location": [
-"Room 918"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"panel"
-],
-"depicts": [
+"book",
+"cushion",
+"armrest",
 "woman",
 "dress",
-"mandolin",
 "sitting",
-"vegetation"
+"ruff",
+"rosacea",
+"chestnut hair",
+"ribbon",
+"waist-length hair"
 ],
-"heightCm": 25.5,
-"widthCm": 19.0,
-"enwiki": null
+"heightCm": 81.1,
+"widthCm": 64.8,
+"enwiki": "A Young Girl Reading"
 },
 {
-"id": "Q19820267",
-"sitelinks": 2,
-"image": "The Embarkation for Cythera (SM 2150).png",
-"title": "The Embarkation for Cythera",
-"description": "painting by Antoine Watteau (Städel)",
-"artist": "Jean-Antoine Watteau",
-"artistId": "Q183221",
-"artistBorn": "1684",
-"artistDied": "1721",
-"date": "1710",
+"id": "Q3220204",
+"sitelinks": 16,
+"image": "Jean-Honoré Fragonard - The Stolen Kiss.jpg",
+"title": "The Stolen Kiss",
+"description": "painting by Jean-Honoré Fragonard and/or Marguerite Gérard",
+"artist": "Marguerite Gérard",
+"artistId": "Q271484",
+"artistBorn": "1761",
+"artistDied": "1837",
+"date": "c.1787",
 "collection": [
-"Städel Museum"
+"Hermitage Museum"
 ],
 "location": [
-"Städel Museum"
+"Hermitage Museum"
 ],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"gallantry",
-"Fête galante"
-],
-"heightCm": 44.3,
-"widthCm": 54.4,
-"enwiki": null
-},
-{
-"id": "Q19911603",
-"sitelinks": 2,
-"image": "Antoine Watteau - Actors from the Comédie Française - WGA25475.jpg",
-"title": "The French Comedians",
-"description": "painting by Antoine Watteau",
-"artist": "Jean-Antoine Watteau",
-"artistId": "Q183221",
-"artistBorn": "1684",
-"artistDied": "1721",
-"date": "c.1720",
-"collection": [
-"Metropolitan Museum of Art"
-],
-"location": [
-"Metropolitan Museum of Art"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"woman",
-"man",
-"theatre",
-"actor"
-],
-"heightCm": 57.0,
-"widthCm": 73.0,
-"enwiki": null
-},
-{
-"id": "Q20178634",
-"sitelinks": 2,
-"image": "Jean-Antoine Watteau, The Italian Comedians - Getty Museum.jpg",
-"title": "The Italian Comedians",
-"description": "painting by Jean-Antoine Watteau",
-"artist": "Jean-Antoine Watteau",
-"artistId": "Q183221",
-"artistBorn": "1684",
-"artistDied": "1721",
-"date": "c.1720",
-"collection": [
-"J. Paul Getty Museum"
-],
-"location": [
-"Getty Center"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"comedian"
-],
-"heightCm": 128.9,
-"widthCm": 93.3,
-"enwiki": null
-},
-{
-"id": "Q20537591",
-"sitelinks": 2,
-"image": "Antoine Watteau 018.jpg",
-"title": "View through the Trees in the Park of Pierre Crozat",
-"description": "painting by Antoine Watteau",
-"artist": "Jean-Antoine Watteau",
-"artistId": "Q183221",
-"artistBorn": "1684",
-"artistDied": "1721",
-"date": "c.1715",
-"collection": [
-"Museum of Fine Arts Boston"
-],
-"location": [
-"Museum of Fine Arts Boston"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 46.7,
-"widthCm": 55.3,
-"enwiki": null
-},
-{
-"id": "Q23929535",
-"sitelinks": 2,
-"image": "Watteau, Jean-Antoine - Les Plaisirs du Bal - Google Art Project.jpg",
-"title": "Les Plaisirs du Bal",
-"description": "painting by Antoine Watteau",
-"artist": "Jean-Antoine Watteau",
-"artistId": "Q183221",
-"artistBorn": "1684",
-"artistDied": "1721",
-"date": "c.1717",
-"collection": [
-"Dulwich Picture Gallery"
-],
-"location": [
-"Dulwich Picture Gallery"
-],
-"movement": [],
-"genre": [
-"Fête galante"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 52.5,
-"widthCm": 65.2,
-"enwiki": null
-},
-{
-"id": "Q26705874",
-"sitelinks": 2,
-"image": "Jean-Antoine Watteau - The Love Song.JPG",
-"title": "The Scale of Love",
-"description": "painting by Jean-Antoine Watteau",
-"artist": "Jean-Antoine Watteau",
-"artistId": "Q183221",
-"artistBorn": "1684",
-"artistDied": "1721",
-"date": "c.1717",
-"collection": [
-"National Gallery"
-],
-"location": [
-"National Gallery"
-],
-"movement": [],
-"genre": [
-"pastoral"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 51.3,
-"widthCm": 59.4,
-"enwiki": null
-},
-{
-"id": "Q27968185",
-"sitelinks": 2,
-"image": "Antoine Watteau 012.jpg",
-"title": "The Robber of the Sparrow's Nest",
-"description": "painting by Jean-Antoine Watteau",
-"artist": "Jean-Antoine Watteau",
-"artistId": "Q183221",
-"artistBorn": "1684",
-"artistDied": "1721",
-"date": "c.1712",
-"collection": [
-"National Galleries Scotland"
-],
-"location": [
-"Scottish National Gallery"
-],
-"movement": [],
-"genre": [
-"pastoral"
-],
-"medium": [
-"oil paint",
-"paper"
-],
-"depicts": [],
-"heightCm": 22.6,
-"widthCm": 18.5,
-"enwiki": "The Robber of the Sparrow's Nest"
-},
-{
-"id": "Q28797558",
-"sitelinks": 2,
-"image": "Праздник любви (ок.1717) (61 x 75) (Дрезденская галерея) (50069280741).jpg",
-"title": "The Feast of Love",
-"description": "painting by Antoine Watteau at Gemäldegalerie Alte Meister, Dresden, Germany",
-"artist": "Jean-Antoine Watteau",
-"artistId": "Q183221",
-"artistBorn": "1684",
-"artistDied": "1721",
-"date": "c.1718",
-"collection": [
-"Staatliche Kunstsammlungen Dresden"
-],
-"location": [
-"Gemäldegalerie Alte Meister"
-],
-"movement": [],
-"genre": [
+"movement": [
 "Rococo"
 ],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 61.0,
-"widthCm": 75.0,
-"enwiki": null
-},
-{
-"id": "Q47035610",
-"sitelinks": 2,
-"image": "Jean Antoine Watteau (1684-1721) - The French Comedy - 468 - Gemäldegalerie.jpg",
-"title": "Love in the French Theatre",
-"description": "painting by Antoine Watteau",
-"artist": "Jean-Antoine Watteau",
-"artistId": "Q183221",
-"artistBorn": "1684",
-"artistDied": "1721",
-"date": "1716",
-"collection": [
-"Gemäldegalerie Berlin"
-],
-"location": [
-"Gemäldegalerie Berlin"
-],
-"movement": [],
 "genre": [
 "genre art"
 ],
@@ -1285,66 +110,72 @@
 "canvas"
 ],
 "depicts": [
-"woman"
+"kiss"
 ],
-"heightCm": 37.0,
-"widthCm": 48.0,
-"enwiki": null
+"heightCm": 45.0,
+"widthCm": 55.0,
+"enwiki": "The Stolen Kiss (painting)"
 },
 {
-"id": "Q47035621",
-"sitelinks": 2,
-"image": "Jean Antoine Watteau (1684-1721) - The Italian Comedy - 470 - Gemäldegalerie.jpg",
-"title": "Love in the Italian Theatre",
-"description": "painting by Antoine Watteau",
-"artist": "Jean-Antoine Watteau",
-"artistId": "Q183221",
-"artistBorn": "1684",
-"artistDied": "1721",
-"date": "1716",
+"id": "Q3228069",
+"sitelinks": 13,
+"image": "Le Verrou - Jean-Honoré Fragonard - Musée du Louvre Peintures RF 1974 2.jpg",
+"title": "The Lock",
+"description": "painting by Fragonard",
+"artist": "Jean-Honoré Fragonard",
+"artistId": "Q127171",
+"artistBorn": "1732",
+"artistDied": "1806",
+"date": "c.1777",
 "collection": [
-"Gemäldegalerie Berlin"
+"Department of Paintings of the Louvre"
 ],
 "location": [
-"Gemäldegalerie Berlin"
+"Louvre Museum"
 ],
-"movement": [],
+"movement": [
+"Rococo"
+],
 "genre": [
-"genre art"
+"interior view"
 ],
 "medium": [
 "oil paint",
 "canvas"
 ],
 "depicts": [
-"woman",
-"man",
-"guitar",
-"torch"
+"couple",
+"bedroom",
+"apple",
+"bed",
+"chair",
+"latch"
 ],
-"heightCm": 37.0,
-"widthCm": 48.0,
-"enwiki": null
+"heightCm": 73.5,
+"widthCm": 93.5,
+"enwiki": "The Bolt (Fragonard)"
 },
 {
-"id": "Q54086631",
-"sitelinks": 2,
-"image": "Jean Antoine Watteau (1684-1721) - Der Tanz (Iris) - Mü.3644 - Gemäldegalerie.jpg",
-"title": "The Dance",
-"description": "painting by Antoine Watteau",
-"artist": "Jean-Antoine Watteau",
-"artistId": "Q183221",
-"artistBorn": "1684",
-"artistDied": "1721",
-"date": "1719",
+"id": "Q974414",
+"sitelinks": 11,
+"image": "Jean Honoré Fragonard (1732-1806) - Das Blindekuhspiel - 3220 - Führermuseum.jpg",
+"title": "Blind Man's Bluff",
+"description": "painting by Jean-Honoré Fragonard in the Toledo Museum of Art",
+"artist": "Jean-Honoré Fragonard",
+"artistId": "Q127171",
+"artistBorn": "1732",
+"artistDied": "1806",
+"date": "1760",
 "collection": [
-"Gemäldegalerie Berlin",
+"Toledo Museum of Art",
 "Führermuseum"
 ],
 "location": [
-"Gemäldegalerie Berlin"
+"Toledo Museum of Art"
 ],
-"movement": [],
+"movement": [
+"Rococo"
+],
 "genre": [
 "genre art"
 ],
@@ -1353,31 +184,102 @@
 "canvas"
 ],
 "depicts": [
-"dog",
-"girl",
-"boy",
-"flute"
+"couple",
+"putto",
+"blind man's bluff",
+"aerial perspective",
+"Rococo"
 ],
-"heightCm": 97.0,
-"widthCm": 116.0,
-"enwiki": null
+"heightCm": 116.8,
+"widthCm": 91.4,
+"enwiki": "Blind Man's Bluff (Fragonard, 1750)"
 },
 {
-"id": "Q88587921",
-"sitelinks": 1,
-"image": "Antoine Watteau - The Toilette - WGA25473.jpg",
-"title": "A Lady at her Toilet",
-"description": "painting by Antoine Watteau",
-"artist": "Jean-Antoine Watteau",
-"artistId": "Q183221",
-"artistBorn": "1684",
-"artistDied": "1721",
-"date": "1718",
+"id": "Q3211034",
+"sitelinks": 8,
+"image": "Fragonnard Naissance de Vénus.JPG",
+"title": "The Birth of Venus",
+"description": "painting by Jean-Honoré Fragonard",
+"artist": "Jean-Honoré Fragonard",
+"artistId": "Q127171",
+"artistBorn": "1732",
+"artistDied": "1806",
+"date": "1753",
 "collection": [
-"Wallace Collection"
+"Musée Grobet-Labadié"
 ],
 "location": [
-"Wallace Collection"
+"Musée Grobet-Labadié"
+],
+"movement": [
+"Rococo"
+],
+"genre": [
+"nude",
+"mythological painting"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"nudity",
+"woman",
+"birth",
+"putto",
+"Venus"
+],
+"heightCm": 49.3,
+"widthCm": 80.0,
+"enwiki": "The Birth of Venus (Fragonard)"
+},
+{
+"id": "Q12859945",
+"sitelinks": 8,
+"image": "Jean Honoré Fragonard (1732-1806) - Die Schaukel - 3223 - Führermuseum.jpg",
+"title": "The See-Saw",
+"description": "painting by Jean-Honoré Fragonard in the Thyssen-Bornemisza Museum",
+"artist": "Jean-Honoré Fragonard",
+"artistId": "Q127171",
+"artistBorn": "1732",
+"artistDied": "1806",
+"date": "1750",
+"collection": [
+"Thyssen-Bornemisza Museum",
+"Führermuseum"
+],
+"location": [
+"Thyssen-Bornemisza Museum"
+],
+"movement": [],
+"genre": [
+"pastoral"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 120.0,
+"widthCm": 95.0,
+"enwiki": "The See-Saw (Fragonard, Madrid)"
+},
+{
+"id": "Q28801539",
+"sitelinks": 6,
+"image": "Jean-Honoré Fragonard - Girl with Dog.jpg",
+"title": "La Gimblette",
+"description": "painting by Jean Honoré Fragonard",
+"artist": "Jean-Honoré Fragonard",
+"artistId": "Q127171",
+"artistBorn": "1732",
+"artistDied": "1806",
+"date": "c.1770",
+"collection": [
+"Bavarian State Painting Collections"
+],
+"location": [
+"Alte Pinakothek"
 ],
 "movement": [],
 "genre": [],
@@ -1386,227 +288,76 @@
 "canvas"
 ],
 "depicts": [],
-"heightCm": 45.2,
-"widthCm": 37.8,
-"enwiki": null
+"heightCm": 89.0,
+"widthCm": 70.0,
+"enwiki": "La Gimblette"
 },
 {
-"id": "Q88587936",
-"sitelinks": 1,
-"image": "Watteau - Sous un habit de Mezetin, c. 1717 - 1719.jpg",
-"title": "Elegant company with a man playing music",
-"description": "painting by Antoine Watteau",
-"artist": "Jean-Antoine Watteau",
-"artistId": "Q183221",
-"artistBorn": "1684",
-"artistDied": "1721",
-"date": "c.1718",
-"collection": [
-"Wallace Collection"
-],
-"location": [
-"Wallace Collection"
-],
-"movement": [],
-"genre": [
-"genre art"
-],
-"medium": [
-"oil paint",
-"panel"
-],
-"depicts": [],
-"heightCm": 27.1,
-"widthCm": 19.0,
-"enwiki": null
-},
-{
-"id": "Q126837507",
-"sitelinks": 1,
-"image": "Antoine Joseph Pater (1670-1747).jpg",
-"title": "Portrait of Antoine Joseph Pater (1670-1747)",
-"description": "painting by Jean-Antoine Watteau",
-"artist": "Jean-Antoine Watteau",
-"artistId": "Q183221",
-"artistBorn": "1684",
-"artistDied": "1721",
-"date": "c.1720",
-"collection": [
-"Musée des Beaux-Arts de Valenciennes"
-],
-"location": [
-"Musée des Beaux-Arts de Valenciennes"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Antoine Joseph Pater"
-],
-"heightCm": 80.5,
-"widthCm": 63.8,
-"enwiki": null
-},
-{
-"id": "Q19307536",
-"sitelinks": 1,
-"image": "Jean-Antoine Watteau - Le jugement de Pâris.jpg",
-"title": "The Judgment of Paris",
-"description": "painting by Antoine Watteau",
-"artist": "Jean-Antoine Watteau",
-"artistId": "Q183221",
-"artistBorn": "1684",
-"artistDied": "1721",
-"date": "1718",
+"id": "Q2886017",
+"sitelinks": 6,
+"image": "Jean-Honoré Fragonard - The Shirt Withdrawn - WGA8069.jpg",
+"title": "The Chemise Withdrawn",
+"description": "painting by Jean-Honoré Fragonard",
+"artist": "Jean-Honoré Fragonard",
+"artistId": "Q127171",
+"artistBorn": "1732",
+"artistDied": "1806",
+"date": "1770",
 "collection": [
 "Department of Paintings of the Louvre"
 ],
 "location": [
-"Room 918"
+"Room 930"
 ],
-"movement": [],
+"movement": [
+"Rococo"
+],
 "genre": [
-"mythological painting",
+"genre art",
 "nude"
 ],
 "medium": [
 "oil paint",
-"wood"
-],
-"depicts": [
-"court decision",
-"woman",
-"Cupid",
-"shield",
-"jealousy",
-"dog",
-"vegetation",
-"peafowl"
-],
-"heightCm": 47.0,
-"widthCm": 31.0,
-"enwiki": null
-},
-{
-"id": "Q19307599",
-"sitelinks": 1,
-"image": "Antoine Watteau 033.jpg",
-"title": "Assemblée dans un parc",
-"description": "painting by Antoine Watteau",
-"artist": "Jean-Antoine Watteau",
-"artistId": "Q183221",
-"artistBorn": "1684",
-"artistDied": "1721",
-"date": "1716",
-"collection": [
-"Department of Paintings of the Louvre"
-],
-"location": [
-"Room 918"
-],
-"movement": [],
-"genre": [
-"genre art"
-],
-"medium": [
-"oil paint",
-"wood"
-],
-"depicts": [
-"man",
-"woman",
-"landscape",
-"river",
-"broad-leaved tree"
-],
-"heightCm": 32.5,
-"widthCm": 46.5,
-"enwiki": null
-},
-{
-"id": "Q20177791",
-"sitelinks": 1,
-"image": "Antoine Watteau - The Italian Comedians - Google Art Project.jpg",
-"title": "The Italian Comedians",
-"description": "painting by Antoine Watteau",
-"artist": "Jean-Antoine Watteau",
-"artistId": "Q183221",
-"artistBorn": "1684",
-"artistDied": "1721",
-"date": "c.1720",
-"collection": [
-"Samuel H. Kress Collection",
-"Thyssen-Bornemisza family Collection"
-],
-"location": [],
-"movement": [],
-"genre": [
-"genre art"
-],
-"medium": [
-"oil paint",
 "canvas"
 ],
 "depicts": [
-"woman"
+"woman",
+"lying",
+"nudity",
+"brown hair",
+"waist-length hair",
+"bed",
+"mattress",
+"pillow",
+"shirt",
+"drapery",
+"curtain",
+"putto"
 ],
-"heightCm": 63.8,
-"widthCm": 76.2,
-"enwiki": null
+"heightCm": 35.0,
+"widthCm": 42.5,
+"enwiki": "The Raised Chemise"
 },
 {
-"id": "Q21727832",
-"sitelinks": 1,
-"image": "Antoine Watteau, La Sainte Famille (1719).jpg",
-"title": "Holy Family",
-"description": "painting by Antoine Watteau",
-"artist": "Jean-Antoine Watteau",
-"artistId": "Q183221",
-"artistBorn": "1684",
-"artistDied": "1721",
-"date": "1719",
+"id": "Q3190681",
+"sitelinks": 6,
+"image": "Jeroboam.jpg",
+"title": "Jeroboam Sacrificing to Idols",
+"description": "painting by Jean-Honoré Fragonard",
+"artist": "Jean-Honoré Fragonard",
+"artistId": "Q127171",
+"artistBorn": "1732",
+"artistDied": "1806",
+"date": "1752",
 "collection": [
-"Hermitage Museum"
+"Beaux-Arts de Paris"
 ],
 "location": [
-"Hermitage Museum"
+"Beaux-Arts de Paris"
 ],
-"movement": [],
-"genre": [
-"religious art"
+"movement": [
+"Rococo"
 ],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 117.0,
-"widthCm": 98.0,
-"enwiki": "Holy Family (Watteau)"
-},
-{
-"id": "Q22999564",
-"sitelinks": 1,
-"image": "Jean-Antoine Watteau - Louis XIV awards the Cordon Bleu Order to the Duke of Burgundy, father of Louis XV. - M.Ob.1310 - National Museum in Warsaw.jpg",
-"title": "French Dauphin presented with an order",
-"description": "painting by Antoine Watteau (National Museum in Warsaw)",
-"artist": "Jean-Antoine Watteau",
-"artistId": "Q183221",
-"artistBorn": "1684",
-"artistDied": "1721",
-"date": "c.1710",
-"collection": [
-"National Museum in Warsaw"
-],
-"location": [
-"museum storage"
-],
-"movement": [],
 "genre": [
 "history painting"
 ],
@@ -1615,37 +366,586 @@
 "canvas"
 ],
 "depicts": [
-"Louis XIV of France",
-"Louis, Dauphin of France, Duke of Burgundy",
-"Dauphin of France",
-"order"
+"cult image",
+"Jeroboam I",
+"gold",
+"calf"
 ],
-"heightCm": 64.0,
-"widthCm": 91.0,
-"enwiki": null
+"heightCm": 115.0,
+"widthCm": 145.0,
+"enwiki": "Jeroboam Sacrificing to Idols"
 },
 {
-"id": "Q41637000",
-"sitelinks": 1,
-"image": "Antoine Watteau - Embarkation for Cythera.jpg",
-"title": "The Embarkation for Cythera",
-"description": "painting by Antoine Watteau in Charlottenburg Palace",
-"artist": "Jean-Antoine Watteau",
-"artistId": "Q183221",
-"artistBorn": "1684",
-"artistDied": "1721",
-"date": "c.1719",
+"id": "Q3232204",
+"sitelinks": 6,
+"image": "Fragonard modele.jpg",
+"title": "The Model's First Sitting",
+"description": "painting by Jean-Honoré Fragonard",
+"artist": "Jean-Honoré Fragonard",
+"artistId": "Q127171",
+"artistBorn": "1732",
+"artistDied": "1806",
+"date": "1769",
 "collection": [
-"Charlottenburg Palace"
+"Musée Jacquemart-André"
 ],
 "location": [
-"Charlottenburg Palace"
+"Musée Jacquemart-André"
+],
+"movement": [
+"Rococo"
+],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"painter",
+"art model",
+"mother"
+],
+"heightCm": 50.0,
+"widthCm": 63.0,
+"enwiki": "The New Model"
+},
+{
+"id": "Q3828528",
+"sitelinks": 6,
+"image": "Las bañistas, por Jean-Honoré Fragonard.JPG",
+"title": "The Bathers",
+"description": "painting by Jean-Honoré Fragonard",
+"artist": "Jean-Honoré Fragonard",
+"artistId": "Q127171",
+"artistBorn": "1732",
+"artistDied": "1806",
+"date": "1765",
+"collection": [
+"Department of Paintings of the Louvre"
+],
+"location": [
+"Room 929"
 ],
 "movement": [
 "Rococo"
 ],
 "genre": [
-"Fête galante",
+"nude",
+"erotic art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman",
+"nudity",
+"nude swimming",
+"watercourse",
+"broad-leaved tree",
+"water",
+"back",
+"dimples of Venus",
+"buttocks",
+"intergluteal cleft",
+"gluteal sulcus",
+"breast"
+],
+"heightCm": 64.0,
+"widthCm": 80.0,
+"enwiki": null
+},
+{
+"id": "Q5967115",
+"sitelinks": 6,
+"image": "Jean-Honoré Fragonard - Die Musikstunde - ca1770.jpeg",
+"title": "The Music Lesson",
+"description": "painting by Jean-Honoré Fragonard",
+"artist": "Jean-Honoré Fragonard",
+"artistId": "Q127171",
+"artistBorn": "1732",
+"artistDied": "1806",
+"date": "1770",
+"collection": [
+"Department of Paintings of the Louvre"
+],
+"location": [
+"Room 929"
+],
+"movement": [
+"Rococo"
+],
+"genre": [
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"lesson",
+"seduction",
+"man",
+"standing",
+"hat",
+"doublet",
+"school teacher",
+"woman",
+"schoolchild",
+"harpsichord",
+"harpsichordist",
+"blond hair"
+],
+"heightCm": 109.0,
+"widthCm": 121.0,
+"enwiki": "The Music Lesson (Fragonard)"
+},
+{
+"id": "Q8703547",
+"sitelinks": 5,
+"image": "Jean Honoré Fragonard, The Visit to the Nursery, c. 1775, NGA 32685.jpg",
+"title": "A Visit to the Nursery",
+"description": "oil painting by Jean-Honoré Fragonard",
+"artist": "Jean-Honoré Fragonard",
+"artistId": "Q127171",
+"artistBorn": "1732",
+"artistDied": "1806",
+"date": "c.1775",
+"collection": [
+"Samuel H. Kress Collection"
+],
+"location": [],
+"movement": [
+"Rococo"
+],
+"genre": [
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 73.0,
+"widthCm": 92.1,
+"enwiki": "The Visit to the Nursery"
+},
+{
+"id": "Q19911811",
+"sitelinks": 5,
+"image": "Jean-Honoré Fragonard - La lettre d'amour.jpg",
+"title": "The Love Letter",
+"description": "painting by Jean Honoré Fragonard",
+"artist": "Jean-Honoré Fragonard",
+"artistId": "Q127171",
+"artistBorn": "1732",
+"artistDied": "1806",
+"date": "1770",
+"collection": [
+"Metropolitan Museum of Art"
+],
+"location": [
+"Metropolitan Museum of Art"
+],
+"movement": [
+"Rococo"
+],
+"genre": [
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman",
+"love letter",
+"bouquet",
+"dog",
+"lace",
+"cap",
+"ribbon",
+"window",
+"neck ribbon"
+],
+"heightCm": 83.2,
+"widthCm": 67.0,
+"enwiki": null
+},
+{
+"id": "Q19966728",
+"sitelinks": 5,
+"image": "Fragonard coresus sacrificing himselt to save callirhoe.jpg",
+"title": "Coresus Sacrificing Himself to Save Callirhoe",
+"description": "painting by Jean-Honoré Fragonard",
+"artist": "Jean-Honoré Fragonard",
+"artistId": "Q127171",
+"artistBorn": "1732",
+"artistDied": "1806",
+"date": "1765",
+"collection": [
+"Department of Paintings of the Louvre"
+],
+"location": [
+"Room 929"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"altar",
+"poignard",
+"syncope",
+"temple"
+],
+"heightCm": 309.0,
+"widthCm": 400.0,
+"enwiki": "Coresus Sacrificing Himself to Save Callirhoe"
+},
+{
+"id": "Q26693141",
+"sitelinks": 5,
+"image": "Fragonard psyche.jpg",
+"title": "Psyche showing her Sisters her Gifts from Cupid",
+"description": "painting by Jean-Honoré Fragonard",
+"artist": "Jean-Honoré Fragonard",
+"artistId": "Q127171",
+"artistBorn": "1732",
+"artistDied": "1806",
+"date": "1753",
+"collection": [
+"National Gallery"
+],
+"location": [
+"National Gallery"
+],
+"movement": [],
+"genre": [
+"mythological painting"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 168.0,
+"widthCm": 192.0,
+"enwiki": "Psyche Showing Her Sisters Her Gifts from Cupid"
+},
+{
+"id": "Q18686539",
+"sitelinks": 4,
+"image": "Jean-Honoré Fragonard - Les Progrès de l'amour - Le rendez-vous - Google Art Project.jpg",
+"title": "The Progress of Love: The Meeting",
+"description": "painting by Jean-Honoré Fragonard",
+"artist": "Jean-Honoré Fragonard",
+"artistId": "Q127171",
+"artistBorn": "1732",
+"artistDied": "1806",
+"date": "1771",
+"collection": [
+"The Frick Collection"
+],
+"location": [
+"The Frick Collection"
+],
+"movement": [],
+"genre": [
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 317.5,
+"widthCm": 243.8,
+"enwiki": null
+},
+{
+"id": "Q19911872",
+"sitelinks": 4,
+"image": "A Woman with a Dog MET DP-1019-01.jpg",
+"title": "A Woman with a Dog",
+"description": "painting by Jean Honoré Fragonard",
+"artist": "Jean-Honoré Fragonard",
+"artistId": "Q127171",
+"artistBorn": "1732",
+"artistDied": "1806",
+"date": "c.1769",
+"collection": [
+"Metropolitan Museum of Art"
+],
+"location": [
+"Metropolitan Museum of Art"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman",
+"portrait",
+"dog"
+],
+"heightCm": 81.3,
+"widthCm": 65.4,
+"enwiki": "The Woman with a Dog"
+},
+{
+"id": "Q20179436",
+"sitelinks": 4,
+"image": "The Fountain of Love, Jean-Honoré Fragonard, c1785.jpg",
+"title": "The Fountain of Love",
+"description": "painting by Jean-Honoré Fragonard",
+"artist": "Jean-Honoré Fragonard",
+"artistId": "Q127171",
+"artistBorn": "1732",
+"artistDied": "1806",
+"date": "c.1785",
+"collection": [
+"J. Paul Getty Museum"
+],
+"location": [
+"Getty Center"
+],
+"movement": [],
+"genre": [
+"allegory"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 64.1,
+"widthCm": 52.7,
+"enwiki": null
+},
+{
+"id": "Q29855883",
+"sitelinks": 3,
+"image": "Jean-Honoré Fragonard - The Storm - WGA8053.jpg",
+"title": "The Storm",
+"description": "painting by Jean-Honoré Fragonard",
+"artist": "Jean-Honoré Fragonard",
+"artistId": "Q127171",
+"artistBorn": "1732",
+"artistDied": "1806",
+"date": "c.1762",
+"collection": [
+"Department of Paintings of the Louvre"
+],
+"location": [
+"Room 929"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"cart",
+"grain harvest",
+"sheep",
+"thunderstorm",
+"peasant"
+],
+"heightCm": 73.0,
+"widthCm": 97.0,
+"enwiki": "The Storm (Fragonard)"
+},
+{
+"id": "Q61893530",
+"sitelinks": 3,
+"image": "Jean Honore Fragonard Le Petit Parc.jpg",
+"title": "The Little Park",
+"description": "painting by Jean-Honoré Fragonard",
+"artist": "Jean-Honoré Fragonard",
+"artistId": "Q127171",
+"artistBorn": "1732",
+"artistDied": "1806",
+"date": "1763",
+"collection": [
+"Wallace Collection"
+],
+"location": [
+"Wallace Collection"
+],
+"movement": [],
+"genre": [
+"landscape painting"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Villa d'Este"
+],
+"heightCm": 36.0,
+"widthCm": 45.0,
+"enwiki": "The Little Park"
+},
+{
+"id": "Q113940161",
+"sitelinks": 3,
+"image": "Gérard, Marguerite and Fragonard, Jean-Honoré - Le chat angora -.jpg",
+"title": "The Angora Cat",
+"description": "painting by Jean-Honoré Fragonard",
+"artist": "Jean-Honoré Fragonard",
+"artistId": "Q127171",
+"artistBorn": "1732",
+"artistDied": "1806",
+"date": "c.1785",
+"collection": [
+"Wallraf–Richartz Museum"
+],
+"location": [
+"Wallraf–Richartz Museum"
+],
+"movement": [],
+"genre": [
+"genre art",
+"self-portrait",
+"family portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman",
+"domestic long-haired cat"
+],
+"heightCm": 65.0,
+"widthCm": 53.5,
+"enwiki": null
+},
+{
+"id": "Q88588236",
+"sitelinks": 3,
+"image": "Fragonard musical.jpg",
+"title": "The Musical Contest",
+"description": "painting by Jean-Honoré Fragonard",
+"artist": "Jean-Honoré Fragonard",
+"artistId": "Q127171",
+"artistBorn": "1732",
+"artistDied": "1806",
+"date": "c.1754",
+"collection": [
+"Wallace Collection"
+],
+"location": [
+"Wallace Collection"
+],
+"movement": [],
+"genre": [
+"Fête galante"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 62.0,
+"widthCm": 74.0,
+"enwiki": "The Musical Contest"
+},
+{
+"id": "Q104445070",
+"sitelinks": 3,
+"image": "Jean-Honoré Fragonard - Jérôme de La Lande (1732-1807) - PDUT1194 - Musée des Beaux-Arts de la ville de Paris.jpg",
+"title": "Jérôme de La Lande",
+"description": "painting by Jean-Honoré Fragonard",
+"artist": "Jean-Honoré Fragonard",
+"artistId": "Q127171",
+"artistBorn": "1732",
+"artistDied": "1806",
+"date": "c.1767",
+"collection": [
+"Musée des Beaux-Arts de la ville de Paris"
+],
+"location": [
+"Petit Palais"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Jérôme Lalande"
+],
+"heightCm": 72.0,
+"widthCm": 59.5,
+"enwiki": null
+},
+{
+"id": "Q3201472",
+"sitelinks": 3,
+"image": "Fragonard 1775 adoration des bergers Louvre.jpg",
+"title": "Adoration of the Shepherds",
+"description": "painting by Fragonnard",
+"artist": "Jean-Honoré Fragonard",
+"artistId": "Q127171",
+"artistBorn": "1732",
+"artistDied": "1806",
+"date": "c.1775",
+"collection": [
+"Department of Paintings of the Louvre"
+],
+"location": [
+"Louvre Museum storage"
+],
+"movement": [
+"Rococo"
+],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"adoration of the shepherds",
+"Christ Child"
+],
+"heightCm": 73.0,
+"widthCm": 93.0,
+"enwiki": "Adoration of the Shepherds (Fragonard)"
+},
+{
+"id": "Q140036862",
+"sitelinks": 2,
+"image": "Je m'occupais de vous, par Jean-Honoré Fragonard et Marguerite Gérard.jpg",
+"title": "I Was Thinking of You",
+"description": "painting by Marguerite Gérard et Jean-Honoré Fragonard",
+"artist": "Jean-Honoré Fragonard",
+"artistId": "Q127171",
+"artistBorn": "1732",
+"artistDied": "1806",
+"date": "c.1785",
+"collection": [
+"J. Paul Getty Museum"
+],
+"location": [
+"Getty Center"
+],
+"movement": [],
+"genre": [
 "genre art"
 ],
 "medium": [
@@ -1655,19 +955,1114 @@
 "depicts": [
 "man",
 "woman",
-"putto",
-"gallantry",
-"mountain",
-"sea",
-"broad-leaved tree",
-"statue",
-"Kythira",
-"group of humans",
-"standing",
-"sitting"
+"kiss"
 ],
-"heightCm": 129.0,
-"widthCm": 194.0,
+"heightCm": 55.0,
+"widthCm": 45.0,
+"enwiki": null
+},
+{
+"id": "Q78155713",
+"sitelinks": 2,
+"image": "Fragonard et Gérard - L'élève intéressante.jpg",
+"title": "The Interesting Student",
+"description": "painting by Marguerite Gérard and Jean-Honoré Fragonard",
+"artist": "Marguerite Gérard",
+"artistId": "Q271484",
+"artistBorn": "1761",
+"artistDied": "1837",
+"date": "1786",
+"collection": [
+"Department of Paintings of the Louvre"
+],
+"location": [
+"Room 929"
+],
+"movement": [],
+"genre": [
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman",
+"dog",
+"cat"
+],
+"heightCm": 64.6,
+"widthCm": 55.0,
+"enwiki": null
+},
+{
+"id": "Q83742682",
+"sitelinks": 2,
+"image": "Jean-Honoré Fragonard - Cabra-cega.jpg",
+"title": "Blind Man's Buff",
+"description": "painting by Jean-Honoré Fragonard in the Timken Museum of Art",
+"artist": "Jean-Honoré Fragonard",
+"artistId": "Q127171",
+"artistBorn": "1732",
+"artistDied": "1806",
+"date": "1777",
+"collection": [
+"Timken Museum of Art"
+],
+"location": [
+"Timken Museum of Art"
+],
+"movement": [],
+"genre": [
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 62.5,
+"widthCm": 45.0,
+"enwiki": "Blind Man's Buff (Fragonard, 1775–1780)"
+},
+{
+"id": "Q107612614",
+"sitelinks": 2,
+"image": "Fragonard - Le Jeu de la palette.jpg",
+"title": "Le Jeu de la palette",
+"description": "painting by Jean-Honoré Fragonard",
+"artist": "Jean-Honoré Fragonard",
+"artistId": "Q127171",
+"artistBorn": "1732",
+"artistDied": "1806",
+"date": "1760",
+"collection": [
+"Department of Paintings of the Louvre",
+"Musée Fabre"
+],
+"location": [
+"Musée Fabre"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 75.0,
+"widthCm": 99.0,
+"enwiki": "The Palette Game"
+},
+{
+"id": "Q107612670",
+"sitelinks": 2,
+"image": "Fragonard - La Bascule.jpg",
+"title": "La Bascule",
+"description": "painting by Jean-Honoré Fragonard",
+"artist": "Jean-Honoré Fragonard",
+"artistId": "Q127171",
+"artistBorn": "1732",
+"artistDied": "1806",
+"date": "1760",
+"collection": [
+"Department of Paintings of the Louvre",
+"Musée Fabre"
+],
+"location": [
+"Musée Fabre"
+],
+"movement": [],
+"genre": [
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman"
+],
+"heightCm": 75.0,
+"widthCm": 99.5,
+"enwiki": "The See-Saw (Fragonard, Louvre)"
+},
+{
+"id": "Q111937095",
+"sitelinks": 2,
+"image": "Amiens, musée de Picardie, Le Berceau de Jean-Honoré Fragonard, 02.jpg",
+"title": "The Cradle",
+"description": "painting by Fragonard",
+"artist": "Jean-Honoré Fragonard",
+"artistId": "Q127171",
+"artistBorn": "1732",
+"artistDied": "1806",
+"date": "1760",
+"collection": [
+"Musée de Picardie",
+"collection Lavalard Frères de Roye"
+],
+"location": [
+"Musée de Picardie"
+],
+"movement": [
+"Rococo"
+],
+"genre": [
+"interior view"
+],
+"medium": [
+"canvas",
+"oil paint"
+],
+"depicts": [
+"family",
+"bassinet",
+"child"
+],
+"heightCm": 46.0,
+"widthCm": 55.0,
+"enwiki": null
+},
+{
+"id": "Q6106790",
+"sitelinks": 2,
+"image": "Jean-Honoré Fragonard 021.jpg",
+"title": "Fanciful Figure",
+"description": "painting by Jean-Honoré Fragonard",
+"artist": "Jean-Honoré Fragonard",
+"artistId": "Q127171",
+"artistBorn": "1732",
+"artistDied": "1806",
+"date": "1769",
+"collection": [
+"Department of Paintings of the Louvre"
+],
+"location": [
+"Room 929"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"man"
+],
+"heightCm": 80.0,
+"widthCm": 65.0,
+"enwiki": null
+},
+{
+"id": "Q12859925",
+"sitelinks": 2,
+"image": "The Progress of Love - The Lover Crowned - Fragonard 1771-72.jpg",
+"title": "The Lover Crowned",
+"description": "painting by Jean-Honoré Fragonard",
+"artist": "Jean-Honoré Fragonard",
+"artistId": "Q127171",
+"artistBorn": "1732",
+"artistDied": "1806",
+"date": "1771",
+"collection": [
+"The Frick Collection"
+],
+"location": [
+"The Frick Collection"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 318.0,
+"widthCm": 243.0,
+"enwiki": null
+},
+{
+"id": "Q19905118",
+"sitelinks": 2,
+"image": "Jean Honoré Fragonard The Stolen Kiss (56.100.1).jpg",
+"title": "The Stolen Kiss",
+"description": "painting by Jean Honoré Fragonard",
+"artist": "Jean-Honoré Fragonard",
+"artistId": "Q127171",
+"artistBorn": "1732",
+"artistDied": "1806",
+"date": "1760",
+"collection": [
+"Metropolitan Museum of Art"
+],
+"location": [
+"Metropolitan Museum of Art"
+],
+"movement": [],
+"genre": [
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"couple",
+"woman",
+"man",
+"kiss",
+"lovers' embrace",
+"game",
+"girl"
+],
+"heightCm": 48.3,
+"widthCm": 63.5,
+"enwiki": null
+},
+{
+"id": "Q19966514",
+"sitelinks": 2,
+"image": "Jean-Honoré Fragonard 011.jpg",
+"title": "L’Étude",
+"description": "painting by Jean-Honoré Fragonard",
+"artist": "Jean-Honoré Fragonard",
+"artistId": "Q127171",
+"artistBorn": "1732",
+"artistDied": "1806",
+"date": "1769",
+"collection": [
+"Department of Paintings of the Louvre"
+],
+"location": [
+"Room 929"
+],
+"movement": [],
+"genre": [
+"allegory"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"entertainment",
+"reading",
+"book",
+"dress",
+"smile",
+"sitting",
+"woman"
+],
+"heightCm": 81.5,
+"widthCm": 65.5,
+"enwiki": null
+},
+{
+"id": "Q19966714",
+"sitelinks": 2,
+"image": "Jacques-André Naigeon.jpg",
+"title": "Portrait of a Young Artist",
+"description": "painting by Jean-Honoré Fragonard",
+"artist": "Jean-Honoré Fragonard",
+"artistId": "Q127171",
+"artistBorn": "1732",
+"artistDied": "1806",
+"date": "1768",
+"collection": [
+"Department of Paintings of the Louvre"
+],
+"location": [
+"Room 714"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Jacques-André Naigeon"
+],
+"heightCm": 81.5,
+"widthCm": 65.0,
+"enwiki": null
+},
+{
+"id": "Q34619589",
+"sitelinks": 1,
+"image": "Jean Honore Fragonard Shepherdess about 1752.jpg",
+"title": "The Shepherdess",
+"description": "painting by Jean-Honoré Fragonard",
+"artist": "Jean-Honoré Fragonard",
+"artistId": "Q127171",
+"artistBorn": "1732",
+"artistDied": "1806",
+"date": "c.1750",
+"collection": [
+"Milwaukee Art Museum"
+],
+"location": [
+"Milwaukee Art Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 118.0,
+"widthCm": 161.0,
+"enwiki": null
+},
+{
+"id": "Q49874063",
+"sitelinks": 1,
+"image": "Jean honoré fragonard - a educação faz tudo.jpg",
+"title": "Education is Everything",
+"description": "painting by Jean-Honoré Fragonard",
+"artist": "Jean-Honoré Fragonard",
+"artistId": "Q127171",
+"artistBorn": "1732",
+"artistDied": "1806",
+"date": "c.1750",
+"collection": [
+"São Paulo Museum of Art"
+],
+"location": [
+"São Paulo Museum of Art"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 56.5,
+"widthCm": 66.0,
+"enwiki": null
+},
+{
+"id": "Q66866724",
+"sitelinks": 1,
+"image": "Jean-Honoré Fragonard - Pastoral.jpg",
+"title": "Pastoral",
+"description": "painting by Jean-Honoré Fragonard",
+"artist": "Jean-Honoré Fragonard",
+"artistId": "Q127171",
+"artistBorn": "1732",
+"artistDied": "1806",
+"date": "c.1850",
+"collection": [
+"National Art Museum of Azerbaijan"
+],
+"location": [
+"National Art Museum of Azerbaijan"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q70781067",
+"sitelinks": 1,
+"image": "Jean-Honoré Fragonard - The First Steps - 1961.166 - Fogg Museum.jpg",
+"title": "The First Steps",
+"description": "painting by Jean-Honoré Fragonard",
+"artist": "Jean-Honoré Fragonard",
+"artistId": "Q127171",
+"artistBorn": "1732",
+"artistDied": "1806",
+"date": "1785",
+"collection": [
+"Fogg Museum",
+"Harvard Art Museums"
+],
+"location": [
+"Fogg Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 44.5,
+"widthCm": 55.0,
+"enwiki": null
+},
+{
+"id": "Q124365400",
+"sitelinks": 1,
+"image": "Happy Lovers.jpg",
+"title": "The Happy Lovers",
+"description": "painting by Jean Honoré Fragonard",
+"artist": "Jean-Honoré Fragonard",
+"artistId": "Q127171",
+"artistBorn": "1732",
+"artistDied": "1806",
+"date": "c.1753",
+"collection": [
+"Norton Simon Museum"
+],
+"location": [
+"Norton Simon Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 90.2,
+"widthCm": 121.3,
+"enwiki": null
+},
+{
+"id": "Q124419541",
+"sitelinks": 1,
+"image": "Fragonard 194 ohne Farbstreifen bb5c1380c2.jpg",
+"title": "Young Girl with a Cat",
+"description": "painting by Jean-Honoré Fragonard",
+"artist": "Jean-Honoré Fragonard",
+"artistId": "Q127171",
+"artistBorn": "1732",
+"artistDied": "1806",
+"date": "c.1770",
+"collection": [
+"Museum Langmatt Sidney and Jenny Brown Foundation"
+],
+"location": [
+"Museum Langmatt Sidney and Jenny Brown Foundation"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman",
+"cat"
+],
+"heightCm": 42.0,
+"widthCm": 33.0,
+"enwiki": null
+},
+{
+"id": "Q94178522",
+"sitelinks": 1,
+"image": "1764 Fragonard Der Philosoph anagoria.jpg",
+"title": "The Philosopher (Saint Jerome?)",
+"description": "painting by Jean Honoré Fragonard at Hamburger Kunsthalle, Germany",
+"artist": "Jean-Honoré Fragonard",
+"artistId": "Q127171",
+"artistBorn": "1732",
+"artistDied": "1806",
+"date": "1769",
+"collection": [
+"Hamburger Kunsthalle"
+],
+"location": [
+"Hamburger Kunsthalle"
+],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": 59.0,
+"widthCm": 72.0,
+"enwiki": null
+},
+{
+"id": "Q12859951",
+"sitelinks": 1,
+"image": "Jean-Honoré Fragonard - The Swing - Google Art Project.jpg",
+"title": "The Swing",
+"description": "painting by Jean-Honore Fragonard (1780)",
+"artist": "Jean-Honoré Fragonard",
+"artistId": "Q127171",
+"artistBorn": "1732",
+"artistDied": "1806",
+"date": "c.1775",
+"collection": [
+"Samuel H. Kress Collection"
+],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 215.9,
+"widthCm": 185.5,
+"enwiki": null
+},
+{
+"id": "Q18571777",
+"sitelinks": 1,
+"image": "Jean-Honoré Fragonard - Inspiration.jpg",
+"title": "Presumed portrait of Louis-François Prault, formerly known as 'The Inspiration'",
+"description": "painting by Jean Honoré Fragonard",
+"artist": "Jean-Honoré Fragonard",
+"artistId": "Q127171",
+"artistBorn": "1732",
+"artistDied": "1806",
+"date": "c.1769",
+"collection": [
+"Department of Paintings of the Louvre"
+],
+"location": [
+"Room 929"
+],
+"movement": [],
+"genre": [
+"allegory"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"writing",
+"man"
+],
+"heightCm": 80.5,
+"widthCm": 64.5,
+"enwiki": null
+},
+{
+"id": "Q18916952",
+"sitelinks": 1,
+"image": "FRAGONARD-Triomphe-de-Vénus-w.png",
+"title": "The Triumph of Venus",
+"description": "painting by Jean-Honoré Fragonard",
+"artist": "Jean-Honoré Fragonard",
+"artistId": "Q127171",
+"artistBorn": "1732",
+"artistDied": "1806",
+"date": "1765",
+"collection": [
+"Musée des Beaux-Arts et d'Archéologie de Besançon",
+"Bibliothèque municipale de Besançon"
+],
+"location": [
+"Musée des Beaux-Arts et d'Archéologie de Besançon"
+],
+"movement": [],
+"genre": [
+"mythological painting",
+"nude"
+],
+"medium": [
+"panel",
+"oil paint"
+],
+"depicts": [
+"crown",
+"pigeon",
+"putto",
+"chariot",
+"landscape",
+"sky",
+"cloud",
+"Venus",
+"nudity",
+"Pheme"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q19061308",
+"sitelinks": 1,
+"image": "Fragonard, il voto d'amore, 1780-85 ca..JPG",
+"title": "Le Voeu à l'Amour",
+"description": "painting by Jean-Honoré Fragonard",
+"artist": "Jean-Honoré Fragonard",
+"artistId": "Q127171",
+"artistBorn": "1732",
+"artistDied": "1806",
+"date": "1780",
+"collection": [
+"Department of Paintings of the Louvre"
+],
+"location": [
+"Room 930"
+],
+"movement": [],
+"genre": [
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"love",
+"woman"
+],
+"heightCm": 24.0,
+"widthCm": 32.5,
+"enwiki": null
+},
+{
+"id": "Q19061319",
+"sitelinks": 1,
+"image": "Les Curieuses - Jean-Honoré Fragonard - Musée du Louvre Peintures MI 860.jpg",
+"title": "Curiosity",
+"description": "painting by Jean-Honoré Fragonard",
+"artist": "Jean-Honoré Fragonard",
+"artistId": "Q127171",
+"artistBorn": "1732",
+"artistDied": "1806",
+"date": "1777",
+"collection": [
+"Department of Paintings of the Louvre"
+],
+"location": [
+"Room 930"
+],
+"movement": [],
+"genre": [
+"genre art"
+],
+"medium": [
+"oil paint",
+"wood"
+],
+"depicts": [
+"woman",
+"smile"
+],
+"heightCm": 16.0,
+"widthCm": 13.0,
+"enwiki": null
+},
+{
+"id": "Q19905191",
+"sitelinks": 1,
+"image": "FRAGONARDsisters.jpg",
+"title": "The Two Sisters",
+"description": "painting by Jean Honoré Fragonard",
+"artist": "Jean-Honoré Fragonard",
+"artistId": "Q127171",
+"artistBorn": "1732",
+"artistDied": "1806",
+"date": "c.1769",
+"collection": [
+"Metropolitan Museum of Art"
+],
+"location": [
+"Metropolitan Museum of Art"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"girl",
+"group of siblings",
+"sibling duo",
+"collar",
+"sister",
+"portrait"
+],
+"heightCm": 71.8,
+"widthCm": 55.9,
+"enwiki": null
+},
+{
+"id": "Q19911874",
+"sitelinks": 1,
+"image": "A Shaded Avenue (Fragonard).jpg",
+"title": "A Shaded Avenue",
+"description": "painting by Jean Honoré Fragonard",
+"artist": "Jean-Honoré Fragonard",
+"artistId": "Q127171",
+"artistBorn": "1732",
+"artistDied": "1806",
+"date": "c.1775",
+"collection": [
+"Metropolitan Museum of Art"
+],
+"location": [
+"Metropolitan Museum of Art"
+],
+"movement": [],
+"genre": [
+"landscape painting"
+],
+"medium": [
+"oil paint",
+"panel"
+],
+"depicts": [
+"tree",
+"garden",
+"landscape painting"
+],
+"heightCm": 29.2,
+"widthCm": 24.1,
+"enwiki": null
+},
+{
+"id": "Q19966446",
+"sitelinks": 1,
+"image": "Portrait d'homme, anciennement portrait de Denis Diderot par Fragonard.jpg",
+"title": "So-called Diderot",
+"description": "painting by Jean-Honoré Fragonard",
+"artist": "Jean-Honoré Fragonard",
+"artistId": "Q127171",
+"artistBorn": "1732",
+"artistDied": "1806",
+"date": "1769",
+"collection": [
+"Department of Paintings of the Louvre"
+],
+"location": [
+"Room 929"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"philosopher",
+"smile"
+],
+"heightCm": 81.5,
+"widthCm": 65.0,
+"enwiki": null
+},
+{
+"id": "Q19966498",
+"sitelinks": 1,
+"image": "Jean Honore Fragonard Marie-Madeleine Guimard, Dancer.jpg",
+"title": "Marie-Anne-Éléonore de Grave",
+"description": "painting by Jean-Honoré Fragonard",
+"artist": "Jean-Honoré Fragonard",
+"artistId": "Q127171",
+"artistBorn": "1732",
+"artistDied": "1806",
+"date": "1769",
+"collection": [
+"Department of Paintings of the Louvre"
+],
+"location": [
+"Room 929"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman",
+"smile",
+"Marie-Madeleine Guimard"
+],
+"heightCm": 81.5,
+"widthCm": 65.0,
+"enwiki": null
+},
+{
+"id": "Q19966649",
+"sitelinks": 1,
+"image": "Jean-Honoré Fragonard - Monsieur de la Bretèche (Fanciful Figure) - WGA8065.jpg",
+"title": "La Musique - Monsieur de la breteche",
+"description": "painting by Jean-Honoré Fragonard",
+"artist": "Jean-Honoré Fragonard",
+"artistId": "Q127171",
+"artistBorn": "1732",
+"artistDied": "1806",
+"date": "1769",
+"collection": [
+"Department of Paintings of the Louvre"
+],
+"location": [
+"Room 929"
+],
+"movement": [],
+"genre": [
+"allegory",
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"allegory"
+],
+"heightCm": 80.0,
+"widthCm": 65.0,
+"enwiki": null
+},
+{
+"id": "Q19966665",
+"sitelinks": 1,
+"image": "Jean-Honoré Fragonard 022.jpg",
+"title": "Renaud dans les jardins d'Armide",
+"description": "painting by Jean-Honoré Fragonard",
+"artist": "Jean-Honoré Fragonard",
+"artistId": "Q127171",
+"artistBorn": "1732",
+"artistDied": "1806",
+"date": "1763",
+"collection": [
+"Department of Paintings of the Louvre"
+],
+"location": [
+"Room 929"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Rinaldo",
+"Armida"
+],
+"heightCm": 72.0,
+"widthCm": 91.0,
+"enwiki": null
+},
+{
+"id": "Q19966700",
+"sitelinks": 1,
+"image": "Le feu aux poudres - Jean-Honoré Fragonard - Musée du Louvre Peintures RF 1942 21.jpg",
+"title": "Le feu aux poudres",
+"description": "painting by Jean-Honoré Fragonard",
+"artist": "Jean-Honoré Fragonard",
+"artistId": "Q127171",
+"artistBorn": "1732",
+"artistDied": "1806",
+"date": "1778",
+"collection": [
+"Department of Paintings of the Louvre"
+],
+"location": [
+"Room 714"
+],
+"movement": [],
+"genre": [
+"nude"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Cupid",
+"woman",
+"nudity"
+],
+"heightCm": 37.0,
+"widthCm": 45.0,
+"enwiki": null
+},
+{
+"id": "Q19966721",
+"sitelinks": 1,
+"image": "Fragonard, lo sciame d'amorini, 1767 ca. 01.JPG",
+"title": "Essaim d Amours - Jean-Honore Fragonard - RF 1949-2",
+"description": "painting by Jean-Honoré Fragonard",
+"artist": "Jean-Honoré Fragonard",
+"artistId": "Q127171",
+"artistBorn": "1732",
+"artistDied": "1806",
+"date": "1767",
+"collection": [
+"Department of Paintings of the Louvre"
+],
+"location": [
+"Room 929"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"infant",
+"cloud"
+],
+"heightCm": 65.0,
+"widthCm": 56.0,
+"enwiki": null
+},
+{
+"id": "Q20178055",
+"sitelinks": 1,
+"image": "Diana and Endymion by Jean-Honoré Fragonard.JPG",
+"title": "Diana and Endymion",
+"description": "painting by Jean-Honore Fragonard",
+"artist": "Jean-Honoré Fragonard",
+"artistId": "Q127171",
+"artistBorn": "1732",
+"artistDied": "1806",
+"date": "c.1753",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"mythological painting"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Diana",
+"Endymion"
+],
+"heightCm": 94.9,
+"widthCm": 136.8,
+"enwiki": null
+},
+{
+"id": "Q20178713",
+"sitelinks": 1,
+"image": "The Happy Family A26691.jpg",
+"title": "The Happy Family",
+"description": "painting by Jean-Honore Fragonard",
+"artist": "Jean-Honoré Fragonard",
+"artistId": "Q127171",
+"artistBorn": "1732",
+"artistDied": "1806",
+"date": "c.1775",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 53.9,
+"widthCm": 65.1,
+"enwiki": null
+},
+{
+"id": "Q20540706",
+"sitelinks": 1,
+"image": "Jean-Honoré Fragonard - Aurora Triumphing over Night - 2013.62 - Museum of Fine Arts.jpg",
+"title": "Aurora Triumphing over Night",
+"description": "painting by Jean-Honoré Fragonard",
+"artist": "Jean-Honoré Fragonard",
+"artistId": "Q127171",
+"artistBorn": "1732",
+"artistDied": "1806",
+"date": "c.1755",
+"collection": [
+"Museum of Fine Arts Boston"
+],
+"location": [
+"Museum of Fine Arts Boston"
+],
+"movement": [],
+"genre": [
+"mythological painting"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Aurora"
+],
+"heightCm": 95.3,
+"widthCm": 131.4,
+"enwiki": null
+},
+{
+"id": "Q23948089",
+"sitelinks": 1,
+"image": "Jean-Honoré Fragonard - Landscape with Shepherds and Flock of Sheep - Google Art Project.jpg",
+"title": "Landscape with Shepherds and Flock of Sheep",
+"description": "painting by Jean-Honoré Fragonard",
+"artist": "Jean-Honoré Fragonard",
+"artistId": "Q127171",
+"artistBorn": "1732",
+"artistDied": "1806",
+"date": "c.1763",
+"collection": [
+"National Museum of Western Art"
+],
+"location": [
+"National Museum of Western Art"
+],
+"movement": [],
+"genre": [
+"landscape painting"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 52.0,
+"widthCm": 73.0,
+"enwiki": null
+},
+{
+"id": "Q27898198",
+"sitelinks": 1,
+"image": "Fragonard, Jean-Honoré - The Joys of Motherhood - Google Art Project.jpg",
+"title": "The Joys of Motherhood",
+"description": "painting by Jean-Honoré Fragonard",
+"artist": "Jean-Honoré Fragonard",
+"artistId": "Q127171",
+"artistBorn": "1732",
+"artistDied": "1806",
+"date": "c.1752",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
 "enwiki": null
 }
 ]
