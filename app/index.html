@@ -264,9 +264,24 @@ main{display:grid;grid-template-columns:minmax(0,2fr) minmax(360px,1fr);min-heig
 .ring{position:absolute;border:2px dashed rgba(255,255,255,.85);border-radius:50%;pointer-events:none;box-shadow:0 0 0 2000px rgba(0,0,0,.35);transition:opacity .3s;opacity:0}
 .ring.show{opacity:1}
 #lcTools{position:absolute;left:14px;bottom:14px;display:flex;gap:6px}
-#lcFull{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;border-radius:10px;border:1px solid var(--line);background:rgba(20,17,13,.85);font-size:14px;color:inherit;text-decoration:none}#lcFull[hidden]{display:none}
 #lcTools button,#lcX{min-width:44px;min-height:44px;border-radius:10px;border:1px solid var(--line);background:rgba(20,17,13,.85);font-size:18px}
 #lcX{position:absolute;right:12px;top:12px;z-index:2;font-size:22px}
+#lcHang{position:absolute;right:14px;bottom:14px;display:flex;gap:8px;z-index:3}
+#lcMagG{position:absolute;left:14px;bottom:70px;display:none;align-items:center;gap:6px;padding:6px 10px;border-radius:12px;border:1px solid rgba(212,171,85,.4);background:rgba(20,17,13,.9);font-size:13px;z-index:3;flex-wrap:wrap;max-width:calc(100% - 28px)}#lcMagG.show{display:flex}#lcMagG input{width:110px;accent-color:var(--gilt)}#lcMagG button{width:34px;height:34px;border-radius:50%;border:1px solid var(--line);background:#0006;color:inherit;font-size:18px;padding:0}#lcMagG span{color:var(--mute)}
+#lcAct{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 2px;position:relative}#lcAct button{min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--bg2);font-size:14px;color:var(--ink)}#lcAct button:hover{border-color:var(--gilt)}
+#shMenu{position:absolute;left:0;top:46px;z-index:6;background:#1b1812;border:1px solid var(--line);border-radius:10px;box-shadow:0 14px 34px rgba(0,0,0,.55);padding:6px;display:none;min-width:210px}#shMenu.show{display:grid}#shMenu a,#shMenu button{display:block;text-align:left;border:0;background:none;color:var(--ink);padding:9px 12px;border-radius:7px;font-size:14px;text-decoration:none;min-height:38px;cursor:pointer}#shMenu a:hover,#shMenu button:hover{background:rgba(212,171,85,.18)}
+#printSheet{display:none}
+@media print{@page{size:A4;margin:11mm}html,body{background:#fff!important;height:auto!important;overflow:visible!important}
+body>*:not(#printSheet){display:none!important}
+#printSheet{display:block!important;color:#111;background:#fff;font:var(--fs,10pt)/1.38 Georgia,"Iowan Old Style",serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+#printSheet .ph{border-bottom:1.5pt solid #b08d3c;padding-bottom:2.5mm;margin-bottom:3mm}#printSheet h1{font:400 20pt/1.1 Georgia,serif;margin:0 0 1mm;color:#111}
+#printSheet .pw{font-size:11.5pt;color:#6b5320;font-weight:700}#printSheet .pme{font-size:9pt;color:#555}
+#printSheet .pimg{position:relative;width:max-content;max-width:100%;margin:0 auto 3.5mm}#printSheet .pimg img{display:block;max-width:100%;max-height:100mm}
+#printSheet .pk{position:absolute;width:5mm;height:5mm;margin:-2.5mm 0 0 -2.5mm;border-radius:50%;background:#b08d3c;color:#fff;border:.4mm solid #fff;font:700 7pt/4.2mm Arial,sans-serif;text-align:center}
+#printSheet .pab{column-count:2;column-gap:7mm;margin-bottom:3mm}#printSheet .pab p{margin:0 0 1.6mm;text-align:justify;hyphens:auto}
+#printSheet .pn{list-style:none;margin:0;padding:2.5mm 0 0;border-top:.5pt solid #bbb;column-count:2;column-gap:7mm;font-size:.9em}
+#printSheet .pn li{display:grid;grid-template-columns:5mm 1fr;gap:1.5mm;break-inside:avoid;margin-bottom:1.8mm}#printSheet .pn i{font:700 7pt/4.4mm Arial,sans-serif;width:4.4mm;height:4.4mm;border-radius:50%;background:#b08d3c;color:#fff;text-align:center;font-style:normal;margin-top:.3mm}
+#printSheet .pf{margin-top:3mm;font-size:7.5pt;color:#666;border-top:.5pt solid #ccc;padding-top:1.5mm}}
 #lcLoupe{position:fixed;z-index:55;border-radius:50%;pointer-events:none;border:3px solid #d4ab55;box-shadow:0 10px 34px rgba(0,0,0,.6),inset 0 0 0 2px rgba(0,0,0,.35);background:#1a1612 no-repeat;display:none}
 #lcLoupe.show{display:block}
 #lcStage.mag,#lcStage.mag.drag{cursor:none}
@@ -608,7 +623,7 @@ body.showVisit #visit{display:flex}
 
 <div id="lc" role="dialog" aria-modal="true" aria-label="Look closer">
  <div id="lcStage"><div id="lcWrap"><img id="lcImg" alt=""><div id="lcRing" class="ring"></div><div id="lcMk"></div></div>
-  <svg id="lcLines" aria-hidden="true"></svg><div id="lcLab"></div><div id="lcTools"><button id="lcIn" aria-label="Zoom in">+</button><button id="lcOut" aria-label="Zoom out">−</button><button id="lcFit" aria-label="Show whole painting" style="font-size:14px;padding:0 12px">Whole painting</button><button id="lcSpots" aria-pressed="true" style="font-size:14px;padding:0 12px">✦ Markers on</button><button id="lcMag" aria-pressed="false" style="font-size:14px;padding:0 12px" title="Magnifying glass: move it over the painting. Scroll to change the strength.">🔍 Magnify</button><button id="lcAdd" hidden></button><button id="lcOff" hidden>− Take down</button><a id="lcFull" target="_blank" rel="noopener" title="Opens the original, full-resolution file on Wikimedia Commons">Full size ↗</a></div></div>
+  <svg id="lcLines" aria-hidden="true"></svg><div id="lcLab"></div><div id="lcHang"><button id="lcOff" hidden>− Take down</button><button id="lcAdd" hidden></button></div><div id="lcMagG"><span>Size</span><button id="lcMagMinus" aria-label="Smaller magnifier">−</button><input id="lcMagSz" type="range" min="90" max="500" step="5" aria-label="Magnifier size"><button id="lcMagPlus" aria-label="Larger magnifier">+</button><span>Strength</span><button id="lcStrMinus" aria-label="Weaker">−</button><input id="lcMagZ" type="range" min="1.5" max="10" step="0.1" aria-label="Magnifier strength"><button id="lcStrPlus" aria-label="Stronger">+</button></div><div id="lcTools"><button id="lcIn" aria-label="Zoom in">+</button><button id="lcOut" aria-label="Zoom out">−</button><button id="lcSpots" aria-pressed="true" style="font-size:14px;padding:0 12px">✦ Markers on</button><button id="lcMag" aria-pressed="false" style="font-size:14px;padding:0 12px" title="Magnifying glass: move it over the painting. Scroll to change the strength.">🔍 Magnify</button></div></div>
  <div id="lcLoupe" aria-hidden="true"></div>
  <aside id="lcSide"><button id="lcX" aria-label="Close">×</button><div id="lcInfo"></div></aside>
 </div>
@@ -795,21 +810,50 @@ function lcSel(i,anim=true){const n=NOTES[LC.id];LC.sel=i;for(const b of $("lcIn
  const k=Math.max(1.4,Math.min(6,.42*Math.min(LC.SW,LC.SH)/(2*rad)));LC.k=k;LC.X=LC.SW/2-k*sp.x*LC.bw;LC.Y=LC.SH/2-k*sp.y*LC.bh;lcApply(anim);
  const b=$("lcInfo").querySelector(`.dl button[data-i="${i}"]`);if(b)b.scrollIntoView({block:"nearest",behavior:"smooth"})}
 const nxBtn=(i,n)=>n>1?`<em class="nx" role="button" data-nx="${i}">Next<b>›</b></em>`:"";
-function openLC(id,spot){const r=BY[id];if(!r)return;$("lc").classList.add("show");if(LM.on)lcMagSet(false);LC.id=id;LC.hi=false;const fl=$("lcFull");if(r.f){fl.href="#";fl.removeAttribute("target");fl.textContent="Full resolution";fl.title="Load the sharpest version and zoom in";fl.onclick=e=>{e.preventDefault();let n=0;while(LC.k<2.4&&n++<6)$("lcIn").click();LC.hi=false;lcHi()};fl.hidden=false}else fl.hidden=true;const n=NOTES[id];hideTip();
+function openLC(id,spot){const r=BY[id];if(!r)return;$("lc").classList.add("show");if(LM.on)lcMagSet(false);LC.id=id;LC.hi=false;const n=NOTES[id];hideTip();
  $("lcImg").src=TH[id]||"";const big=new Image();big.onload=()=>{if(LC.id===id)$("lcImg").src=big.src};imgURL(id).then(u=>{if(u)big.src=u});
  const life=(r.ab||r.ad)?` (${esc(r.ab||"?")}–${esc(r.ad||"?")})`:"";
- $("lcInfo").innerHTML=`<h2>${esc(r.t)}</h2><div class="who">${esc(r.a||"Unknown artist")}${life}</div><div class="meta">${esc([r.d,(r.c||[])[0]].filter(Boolean).join(" · "))}</div>`+
+ $("lcInfo").innerHTML=`<h2>${esc(r.t)}</h2><div class="who">${esc(r.a||"Unknown artist")}${life}</div><div class="meta">${esc([r.d,(r.c||[])[0]].filter(Boolean).join(" · "))}</div><div id="lcAct"><button type="button" id="lcPrint">🖨 Print</button><button type="button" id="lcShare" aria-haspopup="true">↗ Share</button><div id="shMenu" role="menu"></div></div>`+
   (n?`<div class="about">${n.about.split("\n").map(p=>`<p>${esc(p)}</p>`).join("")}</div><h3>Details: click one, or a marker on the painting</h3><div class="dl">${n.spots.map((sp,i)=>`<button data-i="${i}"><i>${i+1}</i><div><b>${esc(sp.t)}</b><span>${esc(sp.d)}${nxBtn(i,n.spots.length)}</span></div></button>`).join("")}</div>`+(n.src?`<div class="det">${srcBlock(n)}</div>`:""):`<p class="lcnone">Zoom in with the mouse wheel, by pinching, or with the + button, and drag to move around. For the finest detail, “Full size ↗” opens the original photograph, often many thousands of pixels across.</p>`);
  $("lcMk").innerHTML=n?n.spots.map((sp,i)=>`<button class="mk" data-i="${i}" style="left:${sp.x*100}%;top:${sp.y*100}%" aria-label="${esc(sp.t)}">${i+1}</button>`).join(""):"";
  $("lcLab").innerHTML=(n&&innerWidth>800)?n.spots.map((sp,i)=>`<button class="lclab" data-i="${i}"><i>${i+1}</i><b>${esc(sp.t)}</b><span>${esc(sp.d)}${nxBtn(i,n.spots.length)}</span></button>`).join(""):"";$("lcLines").innerHTML="";
- $("lc").classList.add("show");setSpots(SPOTS);lcLayout();lcFit(false);if(spot>=0)setTimeout(()=>lcSel(spot),60);else LC.sel=-1;$("lcX").focus()}
-function closeLC(){if(LM.on)lcMagSet(false);$("lc").classList.remove("show");LC.id=null;$("lcLab").innerHTML="";$("lcLines").innerHTML=""}
+ $("lc").classList.add("show");setSpots(SPOTS);lcLayout();lcFit(false);$("lcRing").classList.remove("show");if(spot>=0)setTimeout(()=>lcSel(spot),60);else LC.sel=-1;$("lcX").focus()}
+function closeLC(){$("lcRing").classList.remove("show");if(LM.on)lcMagSet(false);$("lc").classList.remove("show");LC.id=null;$("lcLab").innerHTML="";$("lcLines").innerHTML=""}
 $("lcX").onclick=closeLC;
+// ---------- print and share ----------
+const paintURL=id=>BASE_URL+"#p-"+encodeURIComponent(id);
+function printSheet(id){const r=BY[id],n=NOTES[id];if(!r)return;let el=$("printSheet");if(!el){el=document.createElement("div");el.id="printSheet";document.body.appendChild(el)}
+ const life=(r.ab||r.ad)?` (${esc(r.ab||"?")}–${esc(r.ad||"?")})`:"",meta=[r.d,(r.c||[])[0],(r.md||[]).join(", "),size(r)].filter(Boolean).join(" · ");
+ const about=n?n.about.split("\n").map(p=>`<p>${esc(p)}</p>`).join(""):"",spots=n?n.spots:[];
+ const chars=(n?n.about.length:0)+spots.reduce((a,x)=>a+x.t.length+x.d.length,0),fs=chars>3600?8.2:chars>2800?9:10;
+ const srcs=n&&n.src?n.src.filter(x=>x[1].startsWith("https://")).map(x=>esc(x[0])).join("; "):"";
+ imgURL(id).then(u=>{const src=u||"img/"+id+".jpg";
+  el.style.setProperty("--fs",fs+"pt");
+  el.innerHTML=`<div class="ph"><h1>${esc(r.t)}</h1><div class="pw">${esc(r.a||"Unknown artist")}${life}</div><div class="pme">${esc(meta)}</div></div>
+   <div class="pimg"><img src="${esc(src)}" alt="">${spots.map((x,i)=>`<span class="pk" style="left:${x.x*100}%;top:${x.y*100}%">${i+1}</span>`).join("")}</div>
+   ${about?`<div class="pab">${about}</div>`:""}
+   ${spots.length?`<ol class="pn">${spots.map((x,i)=>`<li><i>${i+1}</i><div><b>${esc(x.t)}</b> ${esc(x.d)}</div></li>`).join("")}</ol>`:""}
+   <div class="pf">${srcs?`Sources: ${srcs}. `:""}Images: Wikimedia Commons (public domain). Gallery Maker, ${esc(BASE_URL)}</div>`;
+  const im=el.querySelector("img"),go=()=>{setTimeout(()=>window.print(),150)};if(im.complete)go();else{im.onload=go;im.onerror=go}})}
+function shMenu(id){const r=BY[id],t=`${r.t}, ${r.a||"unknown artist"}`,u=paintURL(id),eu=encodeURIComponent(u),et=encodeURIComponent(t),m=BASE_URL+"img/"+id+".jpg";
+ return (navigator.share?`<button type="button" data-sh="native">Share…</button>`:"")+`<button type="button" data-sh="copy">Copy link</button>
+ <a target="_blank" rel="noopener" href="https://bsky.app/intent/compose?text=${encodeURIComponent(t+" "+u)}">Bluesky</a>
+ <a target="_blank" rel="noopener" href="https://twitter.com/intent/tweet?text=${et}&url=${eu}">X (Twitter)</a>
+ <a target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u=${eu}">Facebook</a>
+ <a target="_blank" rel="noopener" href="https://pinterest.com/pin/create/button/?url=${eu}&media=${encodeURIComponent(m)}&description=${et}">Pinterest</a>
+ <a target="_blank" rel="noopener" href="https://wa.me/?text=${encodeURIComponent(t+" "+u)}">WhatsApp</a>
+ <a href="mailto:?subject=${et}&body=${encodeURIComponent(t+"\n"+u)}">Email</a>`}
+$("lcInfo").addEventListener("click",e=>{if(!LC.id)return;const id=LC.id;
+ if(e.target.closest("#lcPrint")){printSheet(id);return}
+ if(e.target.closest("#lcShare")){e.stopPropagation();const m=$("shMenu");if(m.classList.contains("show")){m.classList.remove("show");return}m.innerHTML=shMenu(id);m.classList.add("show");return}
+ const b=e.target.closest("[data-sh]");if(b){const r=BY[id],u=paintURL(id);$("shMenu").classList.remove("show");
+  if(b.dataset.sh==="native"){navigator.share({title:r.t,text:`${r.t}, ${r.a||""}`,url:u}).catch(()=>{})}
+  else{(navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(()=>toast("Link copied")).catch(()=>{$("shMenu").classList.remove("show");prompt("Copy this link",u)})}}},true);
+document.addEventListener("pointerdown",e=>{if(!e.target.closest("#lcAct")){const m=$("shMenu");if(m)m.classList.remove("show")}});
 function setSpots(v){SPOTS=v;try{localStorage.setItem("gm-spots",v?"on":"off")}catch(e){}
  for(const [id,on,off] of [["wSpots","✦ Details on","✦ Details off"],["lcSpots","✦ Markers on","✦ Markers off"]]){const b=$(id);b.setAttribute("aria-pressed",v);b.textContent=v?on:off}
  $("lcMk").classList.toggle("off",!v);$("lc").classList.toggle("nomk",!v);if(!v)hideTip();if(W3)W3.refreshSpots()}
 $("wSpots").onclick=()=>setSpots(!SPOTS);$("lcSpots").onclick=()=>setSpots(!SPOTS);
-$("lcFit").onclick=()=>lcSel(-1);
 const lcZoom=(f,cx,cy)=>{const k2=Math.max(1,Math.min(16,LC.k*f));cx??=LC.SW/2;cy??=LC.SH/2;LC.X=cx-(cx-LC.X)*(k2/LC.k);LC.Y=cy-(cy-LC.Y)*(k2/LC.k);LC.k=k2;lcApply(false)};
 $("lcIn").onclick=()=>lcZoom(1.5);$("lcOut").onclick=()=>lcZoom(1/1.5);
 $("lcInfo").addEventListener("click",e=>{const x=e.target.closest(".nx");if(x){e.stopPropagation();lcSel((+x.dataset.nx+1)%NOTES[LC.id].spots.length);return}const b=e.target.closest(".dl button");if(b){const i=+b.dataset.i;lcSel(LC.sel===i?-1:i)}});
@@ -820,15 +864,19 @@ $("lcLab").addEventListener("pointerout",e=>{const b=e.target.closest(".lclab");
 $("lcMk").addEventListener("click",e=>{const b=e.target.closest(".mk");if(b){e.stopPropagation();lcSel(+b.dataset.i)}});
 $("lcMk").addEventListener("pointerover",e=>{const b=e.target.closest(".mk");if(b&&e.pointerType==="mouse"){const sp=NOTES[LC.id].spots[+b.dataset.i];const bb=b.getBoundingClientRect();showSpotTip(BY[LC.id],sp,bb.right,bb.top)}});
 $("lcMk").addEventListener("pointerout",hideTip);
-function lcMagSet(v){LM.on=v;$("lcMag").setAttribute("aria-pressed",v);$("lcStage").classList.toggle("mag",v);if(!v)$("lcLoupe").classList.remove("show");else{LC.hi=false;lcHi();toast("Move the magnifying glass over the painting. Scroll to change its strength.")}}
+function lcMagUI(){$("lcMagSz").value=LM.size;$("lcMagZ").value=LM.z}
+function lcMagSet(v){LM.on=v;$("lcMagG").classList.toggle("show",v);if(v)lcMagUI();$("lcMag").setAttribute("aria-pressed",v);$("lcStage").classList.toggle("mag",v);if(!v)$("lcLoupe").classList.remove("show");else{LC.hi=false;lcHi()}}
 function lcLoupeAt(x,y){const im=$("lcImg"),r=im.getBoundingClientRect(),L=$("lcLoupe");if(!LM.on||!LC.id||x<r.left||x>r.right||y<r.top||y>r.bottom){L.classList.remove("show");return}
  const S=LM.size,bw=r.width*LM.z,bh=r.height*LM.z,fx=(x-r.left)/r.width,fy=(y-r.top)/r.height;
  L.style.cssText=`width:${S}px;height:${S}px;left:${x-S/2}px;top:${y-S/2}px;background-image:url("${im.currentSrc||im.src}");background-size:${bw}px ${bh}px;background-position:${S/2-fx*bw}px ${S/2-fy*bh}px`;L.classList.add("show")}
 $("lcMag").onclick=()=>lcMagSet(!LM.on);
+$("lcMagSz").oninput=()=>{LM.size=+$("lcMagSz").value};$("lcMagZ").oninput=()=>{LM.z=+$("lcMagZ").value};
+$("lcMagMinus").onclick=()=>{LM.size=Math.max(90,LM.size-30);lcMagUI()};$("lcMagPlus").onclick=()=>{LM.size=Math.min(500,LM.size+30);lcMagUI()};
+$("lcStrMinus").onclick=()=>{LM.z=Math.max(1.5,+(LM.z-.5).toFixed(1));lcMagUI()};$("lcStrPlus").onclick=()=>{LM.z=Math.min(10,+(LM.z+.5).toFixed(1));lcMagUI()};
 {const st=$("lcStage"),pts=new Map();let last=null,pinch=null;
- st.addEventListener("pointermove",e=>{if(LM.on)lcLoupeAt(e.clientX,e.clientY)});st.addEventListener("pointerdown",e=>{if(LM.on&&!e.target.closest("#lcTools")&&!e.target.closest(".mk"))lcLoupeAt(e.clientX,e.clientY)});
+ st.addEventListener("pointermove",e=>{if(LM.on){if(e.target.closest("#lcMagG,#lcTools,#lcHang"))$("lcLoupe").classList.remove("show");else lcLoupeAt(e.clientX,e.clientY)}});st.addEventListener("pointerdown",e=>{if(LM.on&&!e.target.closest("#lcTools,#lcMagG,#lcHang")&&!e.target.closest(".mk"))lcLoupeAt(e.clientX,e.clientY)});
  st.addEventListener("pointerleave",()=>$("lcLoupe").classList.remove("show"));st.addEventListener("pointerup",e=>{if(LM.on&&e.pointerType!=="mouse")$("lcLoupe").classList.remove("show")});
- st.addEventListener("wheel",e=>{e.preventDefault();if(LM.on){if(e.shiftKey)LM.size=Math.max(110,Math.min(480,LM.size-e.deltaY*.4));else LM.z=Math.max(1.5,Math.min(10,LM.z*Math.exp(-e.deltaY*.0015)));lcLoupeAt(e.clientX,e.clientY);return}const b=st.getBoundingClientRect();lcZoom(Math.exp(-e.deltaY*.0015),e.clientX-b.left,e.clientY-b.top)},{passive:false});
+ st.addEventListener("wheel",e=>{e.preventDefault();if(LM.on){if(e.shiftKey)LM.size=Math.max(110,Math.min(480,LM.size-e.deltaY*.4));else LM.z=Math.max(1.5,Math.min(10,LM.z*Math.exp(-e.deltaY*.0015)));lcLoupeAt(e.clientX,e.clientY);lcMagUI();return}const b=st.getBoundingClientRect();lcZoom(Math.exp(-e.deltaY*.0015),e.clientX-b.left,e.clientY-b.top)},{passive:false});
  st.addEventListener("pointerdown",e=>{if(LM.on||e.target.closest(".mk")||e.target.closest("#lcTools")||e.target.closest(".lclab"))return;st.setPointerCapture(e.pointerId);pts.set(e.pointerId,{x:e.clientX,y:e.clientY});st.classList.add("drag");$("lcWrap").classList.remove("anim");
   if(pts.size===2){const [a,b]=[...pts.values()];pinch={d:Math.hypot(a.x-b.x,a.y-b.y)}}});
  st.addEventListener("pointermove",e=>{if(!pts.has(e.pointerId))return;const p=pts.get(e.pointerId),dx=e.clientX-p.x,dy=e.clientY-p.y;pts.set(e.pointerId,{x:e.clientX,y:e.clientY});
@@ -2041,6 +2089,7 @@ fetch("library.json",{cache:"no-cache"}).then(r=>r.json()).then(async data=>{
   for(const im of document.querySelectorAll("#grid .tile")){const id=im.dataset.id,img=im.querySelector("img");if(TH[id]&&!img.src.startsWith("blob:"))img.src=TH[id]}
   renderPlan();renderChips();renderStarters();renderVisit()}).catch(()=>{}));
  const h=location.hash.slice(1);
+ if(h.startsWith("p-")){const pid=decodeURIComponent(h.slice(2));if(BY[pid])openLC(pid,-1)}
  if(h.startsWith("g-"))await Promise.race([Promise.all(packs),new Promise(r=>setTimeout(r,6000))]);
  if(h.startsWith("g-")){try{await document.fonts.ready;const gal=await unpack(h);if(gal.rooms.length)openWalk(gal,true)}catch(e){toast("That gallery link could not be opened")}}
  else{try{if(sessionStorage.getItem("gm-walk")==="1"&&G.rooms.some(r=>r.items.length)){openWalk(G,false);$("wIntro").classList.add("gone");W3&&W3.entered()}}catch(e){}}
