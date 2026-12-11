@@ -510,6 +510,10 @@ body.showVisit #lib,body.showVisit #plan,body.showGames #lib,body.showGames #pla
 #jStage{position:relative;flex:1;min-height:0}#jCv{position:absolute;inset:0;width:100%;height:100%;cursor:grab}#jRef{position:absolute;right:10px;top:10px;width:200px;background:#000;border:2px solid var(--gilt);border-radius:8px;overflow:hidden;cursor:zoom-in;box-shadow:0 8px 24px rgba(0,0,0,.5)}#jRef.big{width:min(70%,640px);cursor:zoom-out}#jRef img{width:100%;display:block}
 #jMsg{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:16px 22px;text-align:center;color:var(--ink)}#jMsg:empty{display:none}#jMsg.done{border-color:var(--gilt)}
 @media(max-width:600px){#jRef{width:120px}}
+.gg h3{margin:0}.gpick{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}@media(max-width:600px){.gpick{grid-template-columns:repeat(3,1fr)}}
+.gt{position:relative;aspect-ratio:1;padding:0;border:3px solid transparent;border-radius:10px;overflow:hidden;background:#111;cursor:pointer}.gt img{width:100%;height:100%;object-fit:cover;display:block}.gt.sel{border-color:var(--gilt);box-shadow:0 0 0 2px var(--gilt)}.gt.ok{border-color:#58b368}.gt.bad{border-color:#e8607a}.gt.miss{border-color:#e0a030;border-style:dashed}
+.gcap{position:absolute;left:0;right:0;bottom:0;background:rgba(10,8,5,.85);color:#fff;font-size:11px;line-height:1.25;padding:3px 5px;text-align:left}.gcap small{color:#bbb}
+#gRes{display:flex;gap:14px;align-items:center;flex-wrap:wrap;background:var(--bg2);border:1px solid var(--gilt);border-radius:12px;padding:12px 16px}#gRes[hidden]{display:none}#gRes p{margin:0;flex:1;min-width:200px}.gend{text-align:center;display:grid;gap:10px;justify-items:center;padding:24px}
 #visit{display:none;overflow-y:auto;flex-direction:column;background:radial-gradient(1200px 500px at 70% -10%,#2a2114 0,transparent 70%),var(--bg)}
 body.showVisit #visit{display:flex}
 #vHero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;align-items:center;padding:34px max(3vw,18px) 26px;max-width:1500px;margin:0 auto;width:100%}
@@ -2574,6 +2578,37 @@ async function jigStart(id,n,helper,sv){
  if(!sv)toast("Drag the pieces onto the board. Turn on the reference to compare.");
  if(helper&&gm.get(0).length===N)finish();
 }
+// ----- shared helpers for the quiz-style games -----
+const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const gPool=()=>{const l=LIB.filter(r=>!r.sc&&!r.u&&r.a&&r.a!=="Unknown artist"&&TH[r.id]),n=l.filter(r=>NOTES[r.id]&&!(r.g||[]).includes("botanical illustration"));return n.length>300?n:l};
+const gLoad=async id=>{const u=await imgURL(id);if(!u)throw new Error("no image");return new Promise((ok,no)=>{const i=new Image();i.onload=()=>ok(i);i.onerror=()=>no(new Error("image"));i.src=u})};
+const gBestGet=()=>{try{return JSON.parse(localStorage.getItem("gm-games-best")||"{}")||{}}catch(e){return{}}};
+const lifeOf=a=>{const b=BY_ARTIST[a];return b&&(b.ab||b.ad)?` (${b.ab||"?"}–${b.ad||"?"})`:""};
+// runs a game of several rounds; each round fills `body` and calls finish(points,maxPoints,message) once, and may return a clean-up function
+function gameRun(host,o){let n=0,score=0,max=0,clean=null,alive=true;
+ host.innerHTML=`<div class="jg gg"><div class="jrow"><button type="button" class="btn" data-gback>← All games</button><h2>${o.title}</h2><span class="jgap"></span><b id="gScore"></b></div><p class="edhint" id="gIntro">${o.intro||""}</p><div id="gBody"></div><div id="gRes" hidden></div></div>`;
+ const body=$("gBody"),res=$("gRes"),stopClean=()=>{if(clean){try{clean()}catch(e){}clean=null}};
+ const upd=()=>{$("gScore").textContent=`Round ${Math.min(n,o.rounds)} of ${o.rounds} · ${score} points`};
+ async function next(){stopClean();res.hidden=true;if(n>=o.rounds){end();return}n++;upd();body.innerHTML=`<p class="edhint">Loading…</p>`;
+  try{let done=false;const c=await o.round(body,(pts,mx,msg)=>{if(done||!alive)return;done=true;score+=pts;max+=mx;upd();res.hidden=false;res.innerHTML=`<p>${msg}</p><button type="button" class="btn main" data-gnext>${n>=o.rounds?"See my score":"Next round →"}</button>`});clean=c||null}
+  catch(e){body.innerHTML=`<p>Something went wrong loading a picture.</p><button type="button" class="btn" data-gnext>Try another</button>`;n--}}
+ function end(){const b=gBestGet(),prev=b[o.id]||0,nb=score>prev;if(nb){b[o.id]=score;try{localStorage.setItem("gm-games-best",JSON.stringify(b))}catch(e){}}
+  body.innerHTML=`<div class="gend"><h3>🎉 ${score} points</h3><p>out of a possible ${max}.${nb?" That is your best so far.":prev?` Your best is ${prev}.`:""}</p><button type="button" class="btn main" data-gagain>Play again</button></div>`}
+ host.onclick=e=>{const t=e.target;if(t.closest("[data-gback]")){alive=false;stopClean();renderGames();return}if(t.closest("[data-gnext]")){next();return}if(t.closest("[data-gagain]")){n=0;score=0;max=0;next()}};
+ next();return{stop(){alive=false;stopClean()},pause(){}}}
+// ----- game: pick the artist's works -----
+GAMES.push({id:"artist",icon:"🎨",title:"Pick the artist's works",blurb:"Tap every painting in the grid that was made by the named artist.",open:h=>gameRun(h,{id:"artist",title:"🎨 Pick the artist's works",rounds:5,intro:"Tap every painting you think is by the artist, then press Check. Each right pick scores a point and each wrong pick loses one.",round:roundArtist})});
+async function roundArtist(body,finish){
+ const P=gPool(),by={};for(const r of P)(by[r.a]=by[r.a]||[]).push(r);
+ const arts=Object.keys(by).filter(a=>by[a].length>=6),a=arts[Math.floor(Math.random()*arts.length)],k=Math.min(by[a].length,5+Math.floor(Math.random()*6));
+ const mine=shuf(by[a]).slice(0,k),others=shuf(P.filter(r=>r.a!==a)).slice(0,25-k),tiles=shuf([...mine,...others]),sel=new Set();let checked=false;
+ body.innerHTML=`<h3>Find the ${k} paintings by ${esc(artLabel(a).split(", ").reverse().join(" "))}${esc(lifeOf(a))}</h3><p class="edhint">They are hidden among these ${tiles.length}. <span id="gPicked">0 picked</span></p>
+ <div class="gpick">${tiles.map((r,i)=>`<button type="button" class="gt" data-i="${i}" aria-pressed="false" aria-label="Painting ${i+1}"><img src="${th(r.id)}" alt=""><span class="gcap" hidden>${esc(r.t)}<br><small>${esc(r.a)}</small></span></button>`).join("")}</div>
+ <div class="row" style="justify-content:flex-start"><button type="button" class="btn main" id="gCheck" disabled>Check my answers</button></div>`;
+ body.onclick=e=>{const t=e.target.closest(".gt");if(t&&!checked){const i=+t.dataset.i;sel.has(i)?sel.delete(i):sel.add(i);t.setAttribute("aria-pressed",sel.has(i));t.classList.toggle("sel",sel.has(i));$("gPicked").textContent=sel.size+" picked";$("gCheck").disabled=!sel.size;return}
+  if(e.target.closest("#gCheck")&&!checked){checked=true;$("gCheck").hidden=true;let ok=0,bad=0,miss=0;body.querySelectorAll(".gt").forEach((b,i)=>{const isM=tiles[i].a===a,p=sel.has(i);b.classList.remove("sel");b.querySelector(".gcap").hidden=false;
+    if(isM&&p){ok++;b.classList.add("ok")}else if(!isM&&p){bad++;b.classList.add("bad")}else if(isM){miss++;b.classList.add("miss")}});
+   finish(Math.max(0,ok-bad),k,`You found ${ok} of ${k}${bad?`, with ${bad} wrong pick${bad>1?"s":""}`:""}${miss?` and missed ${miss} (outlined in amber)`:""}. Score: ${Math.max(0,ok-bad)}.`)}}}
 // ---------- my own paintings: kept only in this browser (IndexedDB), never uploaded ----------
 const MY_MAX=30,UIDRE=/^U[0-9a-z]{6,16}$/,MTH={};let MYDB=null;
 const myStr=(v,m)=>String(v??"").replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f<>]/g,"").trim().slice(0,m);
