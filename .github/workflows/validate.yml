@@ -1,0 +1,25 @@
+name: Validate painting library
+
+# Fails the run if any painting lacks an image, notes, hotspots, a unique id,
+# a source or a public-domain basis, or if a hotspot lies outside its image.
+on:
+  push:
+    paths:
+      - "app/library.json"
+      - "app/notes.json"
+      - "library/img/**"
+      - "scripts/validate_library.py"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/validate_library.py
