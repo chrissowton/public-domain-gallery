@@ -1,195 +1,1361 @@
 [
 {
-"id": "Q12588609",
+"id": "Q18173384",
+"sitelinks": 10,
+"image": "Lightnings below the summit.jpg",
+"title": "Lightnings below the summit",
+"description": "woodblock printing by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "1831",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"landscape painting",
+"ukiyo-e",
+"meisho-e"
+],
+"medium": [],
+"depicts": [
+"Mount Fuji",
+"cloud",
+"shower",
+"lightning"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": "Thunderstorm Beneath the Summit"
+},
+{
+"id": "Q17227585",
+"sitelinks": 7,
+"image": "Kajikazawa in Kai province.jpg",
+"title": "Kajikazawa in Kai Province",
+"description": "woodblock printing by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "1831",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"landscape painting",
+"ukiyo-e",
+"meisho-e"
+],
+"medium": [
+"wood engraving technique"
+],
+"depicts": [
+"Mount Fuji",
+"fisher",
+"cast net",
+"wind wave",
+"child",
+"Fuji River"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": "Kajikazawa in Kai Province"
+},
+{
+"id": "Q18173387",
+"sitelinks": 6,
+"image": "The Fuji seen from the Mishima pass.jpg",
+"title": "Sundai, Edo",
+"description": "woodblock printing by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "1831",
+"collection": [
+"Cleveland Museum of Art",
+"Metropolitan Museum of Art"
+],
+"location": [],
+"movement": [],
+"genre": [
+"landscape painting",
+"ukiyo-e",
+"meisho-e"
+],
+"medium": [],
+"depicts": [
+"Mount Fuji",
+"bushi",
+"Furiuri",
+"Kanda River"
+],
+"heightCm": 24.8,
+"widthCm": 36.5,
+"enwiki": "Sundai, Edo"
+},
+{
+"id": "Q18173402",
+"sitelinks": 6,
+"image": "Lake Suwa in the Shinano province.jpg",
+"title": "Lake Suwa in Shinano province",
+"description": "woodblock printing by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "1831",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"landscape painting",
+"ukiyo-e",
+"meisho-e"
+],
+"medium": [],
+"depicts": [
+"Mount Fuji",
+"Lake Suwa",
+"Pinus",
+"wasen",
+"Takashima Castle",
+"hokora"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": "A View of Mount Fuji Across Lake Suwa"
+},
+{
+"id": "Q18173386",
 "sitelinks": 5,
-"image": "Sehando.jpg",
-"title": "Sehando",
-"description": "painting by Kim Jeong-hui",
-"artist": "Kim Jeong-hui",
-"artistId": "Q626484",
-"artistBorn": "1786",
-"artistDied": "1856",
-"date": "1844",
+"image": "Fuji seen through the Mannen bridge at Fukagawa.jpg",
+"title": "Under the Mannen Bridge at Fukagawa",
+"description": "woodblock printing by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "1831",
 "collection": [
-"National Museum of Korea"
+"Cooper Hewitt, Smithsonian Design Museum",
+"Metropolitan Museum of Art"
 ],
-"location": [
-"National Museum of Korea"
-],
+"location": [],
 "movement": [],
-"genre": [],
+"genre": [
+"landscape painting",
+"ukiyo-e",
+"meisho-e"
+],
 "medium": [],
-"depicts": [],
+"depicts": [
+"Mount Fuji",
+"Mannen Bridge",
+"angling",
+"Onagi River",
+"Sumida River",
+"buke yashiki",
+"stone wall",
+"Chokibune"
+],
 "heightCm": null,
 "widthCm": null,
 "enwiki": null
 },
 {
-"id": "Q47544982",
-"sitelinks": 1,
-"image": "清 石濤 (朱若極) 十六羅漢圖 卷-The Sixteen Luohans MET DP153677.jpg",
-"title": "The Sixteen Luohans",
-"description": "handscroll by Shitao",
-"artist": "Shitao",
-"artistId": "Q469439",
-"artistBorn": "1642",
-"artistDied": "1707",
-"date": "1667",
+"id": "Q59399443",
+"sitelinks": 4,
+"image": "Hokusai Daruma 1817.jpg",
+"title": "Great Daruma",
+"description": "drawing by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "1817",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [
+"Bodhidharma"
+],
+"heightCm": 1800.0,
+"widthCm": 1100.0,
+"enwiki": "Great Daruma"
+},
+{
+"id": "Q17210582",
+"sitelinks": 4,
+"image": "Fujimi Fuji view field in the Owari province.jpg",
+"title": "Fujimigahara in Owari Province",
+"description": "woodblock printing by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "1831",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"landscape painting",
+"ukiyo-e",
+"meisho-e"
+],
+"medium": [],
+"depicts": [
+"Mount Fuji",
+"artisan",
+"tub",
+"plane",
+"hammer"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q18173389",
+"sitelinks": 4,
+"image": "Senju in the Musachi provimce.jpg",
+"title": "Senju in Musashi Province",
+"description": "woodblock printing by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "1831",
 "collection": [
 "Metropolitan Museum of Art"
 ],
-"location": [
+"location": [],
+"movement": [],
+"genre": [
+"landscape painting",
+"ukiyo-e",
+"meisho-e"
+],
+"medium": [],
+"depicts": [
+"Mount Fuji",
+"horse",
+"dachin-umakasegi",
+"angling",
+"kasa",
+"weir",
+"farmer"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q18173391",
+"sitelinks": 4,
+"image": "Inume pass in the Kai province.jpg",
+"title": "Inume Pass in Kai Province",
+"description": "woodblock printing by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "1831",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"landscape painting",
+"ukiyo-e",
+"meisho-e"
+],
+"medium": [],
+"depicts": [
+"Mount Fuji",
+"horse",
+"dachin-umakasegi",
+"traveler"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q18173408",
+"sitelinks": 4,
+"image": "Sazai hall - 500 Rakan temples.jpg",
+"title": "Sazai Hall at the Temple of the Five Hundred Arhats",
+"description": "woodblock printing by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "1831",
+"collection": [
+"Brooklyn Museum",
 "Metropolitan Museum of Art"
+],
+"location": [],
+"movement": [],
+"genre": [
+"landscape painting",
+"ukiyo-e",
+"meisho-e"
+],
+"medium": [],
+"depicts": [
+"Mount Fuji",
+"Gohyakurakan-ji Temple",
+"child",
+"artificial pond",
+"sazae-dō"
+],
+"heightCm": 25.5,
+"widthCm": 38.3,
+"enwiki": null
+},
+{
+"id": "Q17209457",
+"sitelinks": 3,
+"image": "Dawn at Isawa in the Kai province.jpg",
+"title": "Dawn at Isawa in Kai Province",
+"description": "woodblock printing by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "1831",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"landscape painting",
+"ukiyo-e",
+"meisho-e"
+],
+"medium": [],
+"depicts": [
+"Mount Fuji",
+"horse",
+"kago",
+"Fuefuki River"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q18173388",
+"sitelinks": 3,
+"image": "The coast of seven leages in Kamakura.jpg",
+"title": "Cushion Pine at Aoyama",
+"description": "woodblock printing by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "1831",
+"collection": [
+"Metropolitan Museum of Art"
+],
+"location": [],
+"movement": [],
+"genre": [
+"landscape painting",
+"ukiyo-e",
+"meisho-e"
+],
+"medium": [],
+"depicts": [
+"Mount Fuji",
+"ishi-dōrō",
+"picnic",
+"parent and child",
+"tenugui",
+"kasa",
+"felt",
+"sakazuki",
+"Cushion Pine"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q18173390",
+"sitelinks": 3,
+"image": "Tama river in the Musashi province.jpg",
+"title": "Tama River in Musashi Province",
+"description": "woodblock printing by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "1831",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"landscape painting",
+"ukiyo-e",
+"meisho-e"
+],
+"medium": [],
+"depicts": [
+"Mount Fuji",
+"bark",
+"horse",
+"Tama River",
+"dachin-umakasegi"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q18173393",
+"sitelinks": 3,
+"image": "Asakusa Honganji temple in th Eastern capital.jpg",
+"title": "Asakusa Hongan-ji temple in the Eastern capital",
+"description": "woodblock printing by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "1831",
+"collection": [
+"Chester Beatty Library"
+],
+"location": [
+"Chester Beatty Library"
 ],
 "movement": [],
 "genre": [
-"landscape painting"
+"landscape painting",
+"ukiyo-e",
+"meisho-e"
 ],
 "medium": [],
 "depicts": [
-"tree",
-"man",
-"landscape painting"
+"Mount Fuji",
+"Higashi Hongan-ji Temple",
+"wind",
+"roof tile",
+"kite",
+"artisan",
+"yagura",
+"Rake board"
 ],
 "heightCm": null,
 "widthCm": null,
 "enwiki": null
 },
 {
-"id": "Q60469622",
-"sitelinks": 1,
-"image": "Shitao - Reminiscences of Qinhuai River - 1966.31 - Cleveland Museum of Art.tif",
-"title": "Reminiscences of Qinhuai River",
-"description": "painting by Shitao (Chinese, 1642-1707) (1966.31)",
-"artist": "Shitao",
-"artistId": "Q469439",
-"artistBorn": "1642",
-"artistDied": "1707",
-"date": "c.1674",
+"id": "Q18173394",
+"sitelinks": 3,
+"image": "Tsukada Island in the Musashi province.jpg",
+"title": "Tsukudajima in Musashi Province",
+"description": "woodblock printing by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "1831",
 "collection": [
-"Cleveland Museum of Art"
+"Metropolitan Museum of Art"
 ],
-"location": [
-"Cleveland Museum of Art"
-],
+"location": [],
 "movement": [],
-"genre": [],
+"genre": [
+"landscape painting",
+"ukiyo-e",
+"meisho-e"
+],
 "medium": [],
-"depicts": [],
+"depicts": [
+"Mount Fuji",
+"Chokibune",
+"Ishikawa Island",
+"Tsukuda Island",
+"sailing ship",
+"fishing boat"
+],
 "heightCm": null,
 "widthCm": null,
 "enwiki": null
 },
 {
-"id": "Q19937982",
-"sitelinks": 1,
-"image": "Spring Morning in the Han Palace.jpg",
-"title": "Spring Morning in the Han Palace",
-"description": "painting by Qiu Ying",
-"artist": "Qiu Ying",
-"artistId": "Q769372",
-"artistBorn": "1494",
-"artistDied": "1552",
-"date": "c.1552",
+"id": "Q18173395",
+"sitelinks": 3,
+"image": "Seven-mile beach in Sagami province (Sōshū Shichiri-ga-hama) (CBL J 2745).jpg",
+"title": "Shichirigahama in Sagami Province",
+"description": "woodblock printing by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "1831",
 "collection": [
-"National Palace Museum"
+"Chester Beatty Library",
+"Rijksmuseum"
 ],
-"location": [
-"National Palace Museum"
-],
+"location": [],
 "movement": [],
-"genre": [],
+"genre": [
+"landscape painting",
+"ukiyo-e",
+"meisho-e"
+],
 "medium": [],
-"depicts": [],
-"heightCm": 30.6,
-"widthCm": 574.1,
+"depicts": [
+"Mount Fuji",
+"Shichirigahama",
+"Cape Koyurugi",
+"Enoshima"
+],
+"heightCm": null,
+"widthCm": null,
 "enwiki": null
 },
 {
-"id": "Q78827118",
-"sitelinks": 1,
-"image": "清 王翬 倣巨然燕文貴山水圖 卷-Landscape in the Style of Juran and Yan Wengui MET DP204417 CRD.jpg",
-"title": "Landscape in the Style of Juran and Yan Wengui",
-"description": "painting by Wang Hui",
-"artist": "Wang Hui",
-"artistId": "Q15923778",
-"artistBorn": "1428",
-"artistDied": "1510",
-"date": "1713",
+"id": "Q18173396",
+"sitelinks": 3,
+"image": "Umegawa in Sagami province.jpg",
+"title": "Umezawa Manor in Sagami Province",
+"description": "woodblock printing by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "1831",
 "collection": [
 "Metropolitan Museum of Art"
 ],
+"location": [],
+"movement": [],
+"genre": [
+"landscape painting",
+"ukiyo-e",
+"meisho-e"
+],
+"medium": [],
+"depicts": [
+"Mount Fuji",
+"crane",
+"cloud"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q18173401",
+"sitelinks": 3,
+"image": "Mishima pass in Kai province.jpg",
+"title": "Mishima Pass in Kai Province",
+"description": "woodblock printing by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "1831",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"landscape painting",
+"ukiyo-e",
+"meisho-e"
+],
+"medium": [],
+"depicts": [
+"Mount Fuji",
+"cloud",
+"giant tree",
+"kasa",
+"traveler"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q18173403",
+"sitelinks": 3,
+"image": "Ejiri in the Suruga province.jpg",
+"title": "Ejiri in Suruga Province",
+"description": "woodblock printing by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "1831",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"landscape painting",
+"ukiyo-e",
+"meisho-e"
+],
+"medium": [],
+"depicts": [
+"Mount Fuji",
+"wind",
+"kaishi",
+"kasa",
+"traveler"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q18173404",
+"sitelinks": 3,
+"image": "The Fuji from the mountains of Totomi.jpg",
+"title": "In the Mountains of Tōtōmi Province",
+"description": "woodblock printing by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "1831",
+"collection": [
+"Chester Beatty Library"
+],
+"location": [],
+"movement": [],
+"genre": [
+"landscape painting",
+"ukiyo-e",
+"meisho-e"
+],
+"medium": [],
+"depicts": [
+"Mount Fuji",
+"wood turning",
+"straw mat",
+"cloud",
+"smoke",
+"Japanese saw",
+"structural wood",
+"boy",
+"parent and child",
+"bonfire"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q18173405",
+"sitelinks": 3,
+"image": "Katsushika Hokusai - Fuji from Ushibori, Province of Hitachi - 1940.999 - Cleveland Museum of Art.tif",
+"title": "Fuji from Ushibori, Province of Hitachi",
+"description": "woodblock printing by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "1831",
+"collection": [
+"Cleveland Museum of Art",
+"Chester Beatty Library"
+],
 "location": [
-"Metropolitan Museum of Art"
+"Cleveland Museum of Art"
 ],
 "movement": [],
 "genre": [
-"landscape painting"
+"landscape painting",
+"ukiyo-e",
+"meisho-e"
 ],
 "medium": [],
 "depicts": [
-"boat",
-"mountain",
-"landscape painting"
+"Mount Fuji",
+"wasen",
+"heron",
+"Lake Kasumigaura",
+"Phragmites australis",
+"cauldron"
+],
+"heightCm": 26.4,
+"widthCm": 38.7,
+"enwiki": null
+},
+{
+"id": "Q18173406",
+"sitelinks": 3,
+"image": "A sketch of the Mitsui shop in Suruga street in Edo.jpg",
+"title": "A Sketch of the Mitsui Shop in Suruga in Edo",
+"description": "woodblock printing by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "1831",
+"collection": [
+"Metropolitan Museum of Art"
+],
+"location": [],
+"movement": [],
+"genre": [
+"landscape painting",
+"ukiyo-e",
+"meisho-e"
+],
+"medium": [],
+"depicts": [
+"Mount Fuji",
+"Mitsui Echigoya",
+"kite",
+"ladder",
+"artisan",
+"Rake board"
 ],
 "heightCm": null,
 "widthCm": null,
 "enwiki": null
 },
 {
-"id": "Q113883626",
-"sitelinks": 1,
-"image": "南都繁會圖 01.jpg",
-"title": "The Bustling and Hustling of Nanjing",
-"description": "item from the collection of National Museum of China",
-"artist": "Qiu Ying",
-"artistId": "Q769372",
-"artistBorn": "1494",
-"artistDied": "1552",
-"date": null,
+"id": "Q18173407",
+"sitelinks": 3,
+"image": "Sunset across the Ryogoku bridge from the bank of the Sumida river at Onmagayashi.jpg",
+"title": "Sunset Across Ryōgoku Bridge from Ommayagashi",
+"description": "woodblock printing by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "1831",
 "collection": [
-"National Museum of China"
+"Metropolitan Museum of Art"
 ],
-"location": [
-"National Museum of China"
-],
+"location": [],
 "movement": [],
-"genre": [],
+"genre": [
+"landscape painting",
+"ukiyo-e",
+"meisho-e"
+],
 "medium": [],
-"depicts": [],
-"heightCm": 44.0,
-"widthCm": 350.0,
+"depicts": [
+"Mount Fuji",
+"Sumida River",
+"Ryōgoku Bridge",
+"wasen",
+"sculling",
+"kasa",
+"bird trapping",
+"anma",
+"wagasa",
+"sendō"
+],
+"heightCm": null,
+"widthCm": null,
 "enwiki": null
 },
 {
-"id": "Q29383319",
-"sitelinks": 1,
-"image": "元 錢選 王羲之觀鵝圖 卷-Wang Xizhi watching geese MET DP273822.jpg",
-"title": "Wang Xizhi watching geese",
-"description": "painting by Qian Xuan",
-"artist": "Qian Xuan",
-"artistId": "Q951585",
-"artistBorn": "1235",
-"artistDied": "1305",
-"date": "1295",
+"id": "Q18173409",
+"sitelinks": 3,
+"image": "Tea house at Koishikawa. The morning after a snowfall.jpg",
+"title": "Morning after a Snowfall at Koishikawa",
+"description": "woodblock printing by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "1831",
+"collection": [
+"Ashmolean Museum"
+],
+"location": [],
+"movement": [],
+"genre": [
+"landscape painting",
+"ukiyo-e",
+"meisho-e"
+],
+"medium": [],
+"depicts": [
+"Mount Fuji",
+"snow",
+"engawa",
+"roof",
+"chaya",
+"jochū",
+"river"
+],
+"heightCm": 26.1,
+"widthCm": 38.7,
+"enwiki": null
+},
+{
+"id": "Q18173410",
+"sitelinks": 3,
+"image": "Shimomeguro.jpg",
+"title": "Shimomeguro",
+"description": "woodblock printing by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "1831",
 "collection": [
 "Metropolitan Museum of Art"
 ],
-"location": [
-"Metropolitan Museum of Art"
-],
+"location": [],
 "movement": [],
-"genre": [],
+"genre": [
+"landscape painting",
+"ukiyo-e",
+"meisho-e"
+],
 "medium": [],
 "depicts": [
-"Wang Xizhi",
-"Geese",
-"lake",
-"bamboo",
-"goose",
-"building",
-"tree",
-"pavilion",
+"Mount Fuji",
+"Pinus",
+"kasa",
+"thatched roof",
+"falconer",
+"hoe",
+"farmer",
+"parent and child"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q18173411",
+"sitelinks": 3,
+"image": "Watermill at Onden.jpg",
+"title": "Watermill at Onden",
+"description": "woodblock printing by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "1831",
+"collection": [
+"Los Angeles County Museum of Art",
+"Metropolitan Museum of Art"
+],
+"location": [],
+"movement": [],
+"genre": [
+"landscape painting",
+"ukiyo-e",
+"meisho-e"
+],
+"medium": [],
+"depicts": [
+"Mount Fuji",
+"watermill",
+"bag",
+"watercourse",
+"Testudines",
+"child",
+"ninsoku",
+"Onden River"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q18173413",
+"sitelinks": 3,
+"image": "Enoshima in the Sagami province.jpg",
+"title": "Enoshima in Sagami Province",
+"description": "woodblock printing by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "1831",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"landscape painting",
+"ukiyo-e",
+"meisho-e"
+],
+"medium": [],
+"depicts": [
+"Mount Fuji",
+"Enoshima",
+"Pinus",
+"shoal",
+"kago",
+"horse",
+"ishi-dōrō",
+"Enoshima Three-storied Pagoda",
+"sailing ship"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q18173416",
+"sitelinks": 3,
+"image": "Shore of Tago Bay, Ejiri at Tokaido.jpg",
+"title": "Sketch of Tago Bay, Ejiri Along the Tōkaidō",
+"description": "woodblock printing by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "1831",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"landscape painting",
+"ukiyo-e",
+"meisho-e"
+],
+"medium": [],
+"depicts": [
+"Mount Fuji",
+"Tagonoura",
+"wasen",
+"sculling",
+"salt evaporation pond",
+"fisher"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q18173417",
+"sitelinks": 3,
+"image": "Yoshida at Tokaido.jpg",
+"title": "Yoshida at Tokaido",
+"description": "woodblock printing by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "1831",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"landscape painting",
+"meisho-e",
+"ukiyo-e"
+],
+"medium": [],
+"depicts": [
+"Mount Fuji",
+"chaya",
+"kago",
+"hammer",
+"engawa",
+"window",
+"traveler",
+"kiseru",
+"kasa",
+"kumosuke",
+"waraji",
+"chazuke"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q18173419",
+"sitelinks": 3,
+"image": "Nihonbashi bridge in Edo.jpg",
+"title": "Nihonbashi bridge in Edo",
+"description": "woodblock printing by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "1831",
+"collection": [
+"Metropolitan Museum of Art"
+],
+"location": [],
+"movement": [],
+"genre": [
+"landscape painting",
+"ukiyo-e",
+"meisho-e"
+],
+"medium": [],
+"depicts": [
+"Mount Fuji",
+"Nihonbashi",
+"Chokibune",
+"kura",
+"Nihonbashi River",
+"kasa",
+"Edo Castle",
+"cart",
+"Furiuri",
+"kozō",
+"giboshi",
+"Ikkoku-bashi bridge"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q18173420",
+"sitelinks": 3,
+"image": "Village of Sekiya at Sumida river.jpg",
+"title": "Village of Sekiya at Sumida river",
+"description": "woodblock printing by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "1831",
+"collection": [
+"Metropolitan Museum of Art"
+],
+"location": [],
+"movement": [],
+"genre": [
+"landscape painting",
+"ukiyo-e",
+"meisho-e"
+],
+"medium": [],
+"depicts": [
+"Mount Fuji",
+"horse",
+"Pinus",
+"Sumida River",
+"kasa",
+"raised bog",
+"bushi",
+"kyahan",
+"Kōsatsu"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q18173421",
+"sitelinks": 3,
+"image": "Bay of Noboto.jpg",
+"title": "Bay of Noboto",
+"description": "woodblock printing by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "1831",
+"collection": [
+"Metropolitan Museum of Art"
+],
+"location": [],
+"movement": [],
+"genre": [
+"landscape painting",
+"ukiyo-e",
+"meisho-e"
+],
+"medium": [],
+"depicts": [
+"Mount Fuji",
+"Towatari Shrine",
+"Chokibune",
+"beach",
+"kasa",
+"fisher",
+"child",
+"zaru",
+"clam digging",
+"torii"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q18173424",
+"sitelinks": 3,
+"image": "The lake of Hakone in the Segami province.jpg",
+"title": "The Lake at Hakone in Sagami Province",
+"description": "woodblock printing by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "1831",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"landscape painting",
+"ukiyo-e",
+"meisho-e"
+],
+"medium": [],
+"depicts": [
+"Mount Fuji",
+"Lake Ashi",
+"Hakone Shrine",
+"Mount Koma",
+"suyari-gasumi"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q18173425",
+"sitelinks": 3,
+"image": "The Fuji reflects in Lake Kawaguchi, seen from the Misaka pass in the Kai province.jpg",
+"title": "Reflection in Lake at Misaka in Kai Province",
+"description": "woodblock printing by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "1831",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"landscape painting",
+"ukiyo-e",
+"meisho-e"
+],
+"medium": [],
+"depicts": [
+"Mount Fuji",
+"Lake Kawaguchi",
+"upside-down Fuji",
+"Chokibune",
+"Unoshima",
+"Myōhō-ji Temple",
+"Katsuyama",
+"Nagahama",
+"Mount Ashiwada"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q18173426",
+"sitelinks": 3,
+"image": "Hodogaya on the Tokaido.jpg",
+"title": "Hodogaya on the Tōkaidō",
+"description": "woodblock printing by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "1831",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"landscape painting",
+"ukiyo-e",
+"meisho-e"
+],
+"medium": [],
+"depicts": [
+"Mount Fuji",
+"Pinus",
+"Hodogaya-ku",
+"kasa",
+"horse",
+"kago",
+"komusō",
+"dachin-umakasegi",
+"kumosuke",
+"waraji"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q18173427",
+"sitelinks": 3,
+"image": "Honjo Tatekawa, the timberyard at Honjo.jpg",
+"title": "Honjo Tatekawa",
+"description": "woodblock printing by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "1831",
+"collection": [
+"Cleveland Museum of Art",
+"Metropolitan Museum of Art"
+],
+"location": [],
+"movement": [],
+"genre": [
+"landscape painting",
+"ukiyo-e",
+"meisho-e"
+],
+"medium": [],
+"depicts": [
+"Mount Fuji",
+"wood",
+"sawmill",
+"Tatekawa River",
+"bark",
+"artisan",
+"saw",
+"firewood"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q18173428",
+"sitelinks": 3,
+"image": "Nakahara in the Sagami province.jpg",
+"title": "Pleasure District at Senju",
+"description": "woodblock printing by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "1831",
+"collection": [
+"British Museum",
+"Metropolitan Museum of Art"
+],
+"location": [],
+"movement": [],
+"genre": [
+"landscape painting",
+"ukiyo-e",
+"meisho-e"
+],
+"medium": [],
+"depicts": [
+"Mount Fuji",
+"Yoshiwara",
+"thatched roof",
+"kura",
+"Senju",
+"daimyō gyōretsu",
+"arquebus",
+"chaya"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q18173429",
+"sitelinks": 3,
+"image": "Katsushika Hokusai, Goten-yama hill, Shinagawa on the Tōkaidō, ca. 1832.jpg",
+"title": "Fuji from Gotenyama on the Tōkaidō at Shinagawa",
+"description": "woodblock printing by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "1831",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"landscape painting",
+"ukiyo-e",
+"meisho-e"
+],
+"medium": [],
+"depicts": [
+"Mount Fuji",
+"cherry blossom",
+"hanami",
+"hand fan",
+"Goten-yama",
+"woven grass mat"
+],
+"heightCm": 26.2,
+"widthCm": 38.7,
+"enwiki": null
+},
+{
+"id": "Q18173430",
+"sitelinks": 3,
+"image": "Hokusai26 nakahara.jpg",
+"title": "Nakahara in Sagami Province",
+"description": "woodblock printing by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "1831",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"landscape painting",
+"ukiyo-e",
+"meisho-e"
+],
+"medium": [],
+"depicts": [
+"Mount Fuji",
+"river",
+"kasa",
+"thatched roof",
+"carrying pole",
+"signpost"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q18173433",
+"sitelinks": 3,
+"image": "The back of the Fuji from the Minobu river.jpg",
+"title": "The back of the Fuji from the Minobu river",
+"description": "woodblock printing by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "1831",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"landscape painting",
+"ukiyo-e",
+"meisho-e"
+],
+"medium": [],
+"depicts": [
+"Mount Fuji",
+"horse",
+"kasa",
+"traveler",
+"kumosuke",
+"dachin-umakasegi",
 "man"
 ],
 "heightCm": null,
@@ -197,136 +1363,307 @@
 "enwiki": null
 },
 {
-"id": "Q107046904",
-"sitelinks": 1,
-"image": "伝銭舜挙《宮女図（伝桓野王図）》13世紀～14世紀、 中国 元時代、個人蔵.jpg",
-"title": "Court Lady",
-"description": null,
-"artist": "Qian Xuan",
-"artistId": "Q951585",
-"artistBorn": "1235",
-"artistDied": "1305",
-"date": null,
-"collection": [],
-"location": [
-"Kyoto National Museum"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [
-"court lady",
-"Huan Yi"
-],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q121408309",
-"sitelinks": 1,
-"image": "3 Qian Xuan Wang Xizhi Watching Geese. (23,2x92,7cm) Version from National Palace Museum, Taipei.jpg",
-"title": "Watching Geese at Lan-t'ing Pavilion",
-"description": null,
-"artist": "Qian Xuan",
-"artistId": "Q951585",
-"artistBorn": "1235",
-"artistDied": "1305",
-"date": null,
-"collection": [
-"National Palace Museum"
-],
-"location": [
-"National Palace Museum"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": 24.7,
-"widthCm": 82.1,
-"enwiki": null
-},
-{
-"id": "Q107044988",
-"sitelinks": 1,
-"image": "A portrait of Takami Senseki by Watanabe Kazan.jpg",
-"title": "Portrait of Takami Senseki",
-"description": null,
-"artist": "Watanabe Kazan",
-"artistId": "Q3130609",
-"artistBorn": "1793",
-"artistDied": "1841",
-"date": "1837",
-"collection": [
-"Tokyo National Museum"
-],
-"location": [
-"Tokyo National Museum"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [],
-"depicts": [
-"Takami Senseki"
-],
-"heightCm": 115.0,
-"widthCm": 57.2,
-"enwiki": null
-},
-{
-"id": "Q107046817",
-"sitelinks": 1,
-"image": "Snowclad houses in the night.jpg",
-"title": "Snowclad Houses in the Night",
-"description": null,
-"artist": "Yosa Buson",
-"artistId": "Q31523",
-"artistBorn": "1716",
-"artistDied": "1784",
-"date": "c.1780",
+"id": "Q18173434",
+"sitelinks": 3,
+"image": "Ono Shindon in the Suraga province.jpg",
+"title": "Ōno Shinden in Suruga Province",
+"description": "woodblock printing by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "1831",
 "collection": [],
 "location": [],
 "movement": [],
-"genre": [],
+"genre": [
+"landscape painting",
+"ukiyo-e",
+"meisho-e"
+],
 "medium": [],
 "depicts": [
-"Kyōto"
+"Mount Fuji",
+"cattle",
+"farmer",
+"kiseru",
+"heron"
 ],
 "heightCm": null,
 "widthCm": null,
 "enwiki": null
 },
 {
-"id": "Q110263240",
-"sitelinks": 1,
-"image": "Hishida shunso - Cat and Plum Blossoms - Google Art Project.jpg",
-"title": "Cat and Plum Blossoms",
-"description": "painting by Hishida Shunsō",
-"artist": "Hishida Shunsō",
-"artistId": "Q2113595",
-"artistBorn": "1874",
-"artistDied": "1911",
-"date": "1906",
-"collection": [
-"Adachi Museum of Art"
-],
-"location": [
-"Adachi Museum of Art"
-],
+"id": "Q18173435",
+"sitelinks": 3,
+"image": "The Tea plantation of Katakura in the Suruga province.jpg",
+"title": "Fuji from the Tea Plantation at Katakura in Suruga Province",
+"description": "woodblock printing by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "1831",
+"collection": [],
+"location": [],
 "movement": [],
 "genre": [
-"Nihonga"
+"landscape painting",
+"ukiyo-e",
+"meisho-e"
 ],
 "medium": [],
 "depicts": [
-"cat",
-"blossom"
+"Mount Fuji",
+"thatched roof",
+"horse",
+"kasa",
+"tea plantation",
+"man"
 ],
-"heightCm": 118.0,
-"widthCm": 49.8,
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q18173436",
+"sitelinks": 3,
+"image": "冨嶽三十六景 東海道金谷の不二-Fuji Seen from Kanaya on the Tōkaidō (Tōkaidō Kanaya no Fuji), from the series Thirty-six Views of Mount Fuji (Fugaku sanjūrokkei MET DP141070.jpg",
+"title": "The Fuji from Kanaya on the Tokaido",
+"description": "woodblock printing by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "1831",
+"collection": [
+"Metropolitan Museum of Art"
+],
+"location": [],
+"movement": [],
+"genre": [
+"landscape painting",
+"ukiyo-e",
+"meisho-e"
+],
+"medium": [],
+"depicts": [
+"Mount Fuji",
+"kasa",
+"river crossing",
+"Ōi River",
+"ninsoku",
+"kago"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q18173437",
+"sitelinks": 3,
+"image": "Climbing on Mt. Fuji.jpg",
+"title": "Groups of Mountain Climbers",
+"description": "woodblock printing by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "1831",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"landscape painting",
+"ukiyo-e",
+"meisho-e"
+],
+"medium": [],
+"depicts": [
+"Mount Fuji",
+"mountaineering",
+"kasa",
+"Fujikō",
+"Ohachimeguri",
+"ladder"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q109621099",
+"sitelinks": 3,
+"image": "Hokusai, Tiger in the Snow.jpg",
+"title": "Tiger in the Snow",
+"description": "painting by Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "1849",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"ukiyo-e"
+],
+"medium": [
+"silk product"
+],
+"depicts": [
+"tiger",
+"Bambuseae",
+"snow",
+"snow storm"
+],
+"heightCm": 39.0,
+"widthCm": 50.0,
+"enwiki": "Tiger in the Snow"
+},
+{
+"id": "Q61390796",
+"sitelinks": 2,
+"image": "Hokusai-fuji-koryuu.png",
+"title": "Dragon flying over Mount Fuji",
+"description": "painting by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "1849",
+"collection": [
+"Hokusai Museum"
+],
+"location": [
+"Hokusai Museum"
+],
+"movement": [],
+"genre": [
+"ukiyo-e"
+],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q24862612",
+"sitelinks": 1,
+"image": "Suika-zu by Katsushika Hokusai.jpg",
+"title": "Watermelon",
+"description": null,
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "1839",
+"collection": [
+"Museum of the Imperial Collections"
+],
+"location": [
+"Museum of the Imperial Collections"
+],
+"movement": [],
+"genre": [
+"nikuhitsu-ga"
+],
+"medium": [],
+"depicts": [
+"watermelon",
+"washi",
+"nakiri bōchō"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q61389508",
+"sitelinks": 1,
+"image": "Katsushika Hokusai - TWO BEAUTIES - Google Art Project.jpg",
+"title": "Two Beauties",
+"description": "painting by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": null,
+"collection": [
+"MOA Museum of Art"
+],
+"location": [
+"MOA Museum of Art"
+],
+"movement": [],
+"genre": [
+"ukiyo-e",
+"bijin-ga"
+],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q61394072",
+"sitelinks": 1,
+"image": "Hokusai Phoenix.jpg",
+"title": "Matsuri Yatai Phoenix",
+"description": "painting on the ceiling by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "1844",
+"collection": [
+"Hokusai Museum"
+],
+"location": [
+"Hokusai Museum"
+],
+"movement": [],
+"genre": [
+"ukiyo-e"
+],
+"medium": [],
+"depicts": [
+"fenghuang"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q61394670",
+"sitelinks": 1,
+"image": "Hokusai Dragon.jpg",
+"title": "Matsuri Yatai Dragon",
+"description": "painting on the ceiling by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "1844",
+"collection": [
+"Hokusai Museum"
+],
+"location": [
+"Hokusai Museum"
+],
+"movement": [],
+"genre": [
+"ukiyo-e"
+],
+"medium": [],
+"depicts": [
+"Loong",
+"dragon"
+],
+"heightCm": null,
+"widthCm": null,
 "enwiki": null
 }
 ]
