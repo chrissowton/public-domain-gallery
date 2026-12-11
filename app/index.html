@@ -107,7 +107,7 @@ main{display:grid;grid-template-columns:minmax(0,2fr) minmax(360px,1fr);min-heig
 .det .spotbox b{display:block;margin-bottom:4px}
 .det .srcs{margin-top:14px;font-size:13px;display:grid;gap:4px}
 .det .srcs b{font-size:13px;color:var(--mute);font-weight:600}
-.srcs .srcn{display:block;color:var(--mute);font-size:12px;margin:-2px 0 4px}
+.srcs .srcn{color:var(--mute);font-size:12.5px;white-space:nowrap}
 .stys{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .stys button{text-align:left;border:1px solid var(--line);background:var(--bg2);border-radius:10px;padding:10px;min-height:44px;display:grid;gap:3px}
 .stys button b{font-size:14px;font-weight:600}
@@ -762,8 +762,9 @@ function detailsHTML(r,full){
  if(full){const l=[];if(r.wk)l.push(`<a href="https://en.wikipedia.org/wiki/${encodeURIComponent(r.wk.replace(/ /g,"_"))}" target="_blank" rel="noopener">Read about it on Wikipedia</a>`);if(/^Q\d+$/.test(r.id))l.push(`<a href="https://www.wikidata.org/wiki/${esc(r.id)}" target="_blank" rel="noopener">Wikidata</a>`);if(r.f&&r.k==="s")l.unshift(`<a href="${fullURL(r)}" target="_blank" rel="noopener">Original 3D scan ↗</a>`);h+=`<div class="links">${l.join("")}</div>`}
  return h}
 // sources list; each source says which notes drew on it, e.g. "Notes 1, 2" (recorded in notes.json as sr / ar)
-function srcBlock(n){const used=i=>{const o=[];if((n.ar||[]).includes(i))o.push("Introduction");const k=(n.spots||[]).map((sp,j)=>(sp.sr||[]).includes(i)?j+1:0).filter(Boolean);if(k.length)o.push((k.length>1?"Notes ":"Note ")+k.join(", "));return o.join(" · ")};
- return `<div class="srcs"><b>Sources and further reading</b>${n.src.map(([l,u],i)=>u.startsWith("https://")?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(l)}</a>${used(i)?`<span class="srcn">${esc(used(i))}</span>`:""}`:"").join("")}</div>`}
+function srcBlock(n){const runs=a=>{const o=[];for(let i=0;i<a.length;){let j=i;while(j+1<a.length&&a[j+1]===a[j]+1)j++;o.push(j-i>=2?a[i]+"–"+a[j]:a.slice(i,j+1).join(", "));i=j+1}return o.join(", ")};
+ const used=i=>{const o=[];if((n.ar||[]).includes(i))o.push("Introduction");const k=(n.spots||[]).map((sp,j)=>(sp.sr||[]).includes(i)?j+1:0).filter(Boolean);if(k.length)o.push((k.length>1?"Notes ":"Note ")+runs(k));return o.join("; ")};
+ return `<div class="srcs"><b>Sources and further reading</b>${n.src.map(([l,u],i)=>u.startsWith("https://")?`<span class="srcr"><a href="${esc(u)}" target="_blank" rel="noopener">${esc(l)}</a>${used(i)?` <span class="srcn">(${esc(used(i))})</span>`:""}</span>`:"").join("")}</div>`}
 const tip=$("tip");
 function placeTip(x,y,av,an){const w=tip.offsetWidth,h=tip.offsetHeight,W=innerWidth,H=innerHeight,m=10,c=[];
  if(an){const ax=an.left>(av?(av.left+av.right)/2:0);c.push(ax?[an.right+14,an.top-12]:[an.left-w-14,an.top-12],[an.left-(ax?0:w-(an.right-an.left)),an.bottom+12],[an.left-(ax?0:w-(an.right-an.left)),an.top-h-12],ax?[an.left-w-14,an.top]:[an.right+14,an.top])}

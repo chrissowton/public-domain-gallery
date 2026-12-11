@@ -5,6 +5,7 @@ For every about text and hotspot description in app/notes.json the script finds 
 indexes of that painting's `src` list: spot["sr"] = [0, 2] and entry["ar"] for the intro. The page uses these to show
 "Notes 1, 2" beside each source. Safe to re-run: text without attributions is left unchanged.
 Usage: python3 src/tools/strip_sources.py [--dry]  (run from the repo root)
+       python3 src/tools/strip_sources.py --attribute   records a source for each hotspot that has none (only source, or Wikipedia text match)
        python3 src/tools/strip_sources.py --flag   lists first-person / process wording ("I could not find ...") that must never reach users"""
 import json, re, sys, collections
 GENERIC = {"museum","museo","musee","gallery","galleries","art","arts","collection","national","culture","and","of","the","de","del","di","magazine","library","university","history","new","royal","trust","online","press"}
@@ -125,6 +126,36 @@ def flag_firstperson(notes):
         for t in [v.get("about", "")] + [x["d"] for x in v["spots"]]:
             if FP.search(t): bad.append((k, t))
     return bad
+# ---- attribute every hotspot to a source ----
+import os
+STOPW = set("painting paintings picture because through between another around behind towards across should without painted artist figures figure which their there these those where while whose before after during within against beyond almost already always later earlier became becomes remains remain shows shown showing makes making holds holding looks looking small large".split())
+def _tok(t):
+    t = re.sub(r"[’']s\b", "", t)
+    return {w.lower() for w in re.findall(r"\b(?:\d{3,4}|[A-Za-zÀ-ÿ]{6,})\b", t)} - STOPW
+def attribute(notes, wiki_dir="data/wiki", thresh=0.45):
+    """Give every hotspot an `sr` list. Keeps what the text recorded. Otherwise: the only listed source; else Wikipedia if the
+    note's distinctive words are found in the painting's Wikipedia text (data/wiki/<id>.txt). Returns (attributed, left_over)."""
+    by_src = by_only = left = 0
+    for k, v in notes.items():
+        srcs = [x for x in (v.get("src") or []) if x[1].startswith("https://")]
+        idx = [i for i, x in enumerate(v.get("src") or []) if x[1].startswith("https://")]
+        wk = [i for i in idx if re.match(r"Wikipedia", v["src"][i][0])]
+        path = os.path.join(wiki_dir, k + ".txt"); w = _tok(open(path, encoding="utf-8", errors="ignore").read()) if os.path.exists(path) else set()
+        for sp in v["spots"]:
+            if sp.get("sr"): continue
+            if len(idx) == 1: sp["sr"] = [idx[0]]; by_only += 1; continue
+            tk = _tok(sp["d"])
+            if wk and w and len(tk) >= 4 and len(tk & w) >= 3 and len(tk & w) / len(tk) >= thresh: sp["sr"] = [wk[0]]; by_src += 1
+            else:
+                named = [i for i in idx if toks(srcname(v["src"][i][0])) and toks(srcname(v["src"][i][0])) <= toks(sp["d"]) and not re.match(r"Wikipedia", v["src"][i][0])]
+                if len(named) == 1: sp["sr"] = named; by_src += 1
+                else: left += 1
+    return by_only, by_src, left
+if __name__ == "__main__" and "--attribute" in sys.argv:
+    n = json.load(open("app/notes.json", encoding="utf-8")); a, b, c = attribute(n)
+    total = sum(len(v["spots"]) for v in n.values()); have = sum(1 for v in n.values() for x in v["spots"] if x.get("sr"))
+    print(f"only-source {a}, wikipedia-text match {b}, unattributed {c}; hotspots with a source {have} of {total}")
+    json.dump(n, open("app/notes.json", "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":")); sys.exit(0)
 if __name__ == "__main__" and "--flag" in sys.argv:
     n = json.load(open("app/notes.json", encoding="utf-8")); bad = flag_firstperson(n)
     for k, t in bad: print(k, "|", FP.search(t).group(0), "|", t[:160].replace("\n", " "))
