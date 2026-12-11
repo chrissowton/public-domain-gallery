@@ -4,7 +4,7 @@ For every about text and hotspot description in app/notes.json the script finds 
 "Wikipedia says that", "The Uffizi notes" or "the museum records", deletes the attribution, and stores the matching
 indexes of that painting's `src` list: spot["sr"] = [0, 2] and entry["ar"] for the intro. The page uses these to show
 "Notes 1, 2" beside each source. Safe to re-run: text without attributions is left unchanged.
-Usage: python3 src/tools/strip_sources.py [--dry]  (run from the repo root)
+Usage: python3 src/tools/strip_sources.py [--write]  (default only previews; do NOT use --write on notes that are already clean)  (run from the repo root)
        python3 src/tools/strip_sources.py --attribute   records a source for each hotspot that has none (only source, or Wikipedia text match)
        python3 src/tools/strip_sources.py --flag   lists first-person / process wording ("I could not find ...") that must never reach users"""
 import json, re, sys, collections
@@ -161,7 +161,7 @@ if __name__ == "__main__" and "--flag" in sys.argv:
     for k, t in bad: print(k, "|", FP.search(t).group(0), "|", t[:160].replace("\n", " "))
     print(len(bad), "texts with first-person/process wording"); sys.exit(1 if bad else 0)
 if __name__ == "__main__":
-    dry = "--dry" in sys.argv
+    dry = "--write" not in sys.argv  # dry run unless --write: the stripping is a one-off migration and is not idempotent on clean text
     n = json.load(open("app/notes.json", encoding="utf-8")); load_global(n)
     changed = 0; refd = 0; samples = []
     for k, v in n.items():
