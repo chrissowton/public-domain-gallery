@@ -83,3 +83,7 @@ Notes, intros, hotspots and any other text a visitor sees must never use the fir
 ## Gallery styles and 3D rendering (2026-12-11)
 The 3D walk-through lives in `app/index.html` (`STY`, `roomST`, `layoutRoom`, `engine()`). Nine building styles: ng (Classical / Victorian), louvre (Grand), frick (Heritage), modern (White cube), industrial, brutalist, contemporary, scandinavian, eclectic. Each style has `variants`, a list of per-room overrides (floor, wall, panelling, carpet, rug, frame) applied by room index, so rooms in one gallery differ. Variants must not change H, door, doorH or width. Textures are procedural canvases (with bump maps and clearcoat floors); `scripts/galleries.py` assigns styles to the 30 preset galleries.
 Headless check: serve the repo with a local server, map the three.js r128 CDN URLs to `npm i three@0.128.0`, and drive Chrome with `puppeteer-core` (WebGL works with `--use-angle=swiftshader`).
+
+## Visitors' own paintings
+
+Visitors can add their own pictures (Browse, "Add my painting"). They are resized in the browser and kept only in that browser's IndexedDB: the site never uploads, publishes or commits them, so the public-domain-only rule for the library is unaffected. They carry a visible "Mine" badge, are excluded from shared gallery links (links cannot carry images) and travel only in the studio export file. Keep the on-screen rights note in the add form.
