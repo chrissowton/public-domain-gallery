@@ -393,6 +393,7 @@ body:has(#lc.show) #toast{bottom:84px}
 #tlBox input[type=range]::-moz-range-thumb{pointer-events:auto;width:10px;height:14px;border-radius:4px;background:var(--gilt);border:2px solid #1a140a;cursor:ew-resize}
 .scn{margin:.6em 0;padding:.5em .7em;border-left:3px solid var(--gilt);background:rgba(212,171,85,.08);font-size:.88em;color:var(--mute)}
 #tlTicks{position:relative;height:14px;font-size:11px;color:var(--mute)}
+@media(max-width:600px){#tlTicks span:first-child{display:none}}
 #tlTicks span{position:absolute;transform:translateX(-50%);white-space:nowrap}
 #grid{grid-template-columns:repeat(5,minmax(0,1fr));gap:18px 16px;padding-top:10px}
 .tile{transition:transform .18s ease;z-index:0}
@@ -484,6 +485,7 @@ body.planFull header{display:none}
 body.planFull #app{grid-template-rows:1fr}
 @media(max-width:1100px){#planIn{grid-template-columns:1fr;grid-template-areas:"start" "rooms" "build" "hang" "mus" "credit"}#roomsWrap{grid-template-columns:1fr}#bpBox{position:static}}
 @media(max-width:900px){header{flex-wrap:wrap!important;row-gap:8px}header .btn{padding:0 12px;min-height:40px}#tabs{order:5;flex:1 1 100%;width:100%}#tabs button{flex:1;padding:0 8px;font-size:14px}#planBar{flex-wrap:wrap;padding-top:12px}#planSub{display:none}.presets{grid-template-columns:1fr 1fr}}
+#fAddMy{background:var(--gilt);color:#1a140a;border-color:var(--gilt);font-weight:700}#fAddMy:hover{filter:brightness(1.1)}
 #fAll{border-color:var(--gilt);color:var(--gilt);font-weight:600}#fAll:hover:not(:disabled){background:var(--gilt);color:#1a140a}#fAll:disabled{opacity:.4;border-color:var(--line);color:var(--mute);font-weight:400;cursor:default}
 </style>
 <style id="ui6">
@@ -560,7 +562,7 @@ body.showVisit #visit{display:flex}
      <span class="fw ms" id="fwMv"><button type="button" class="msb" id="fMv" aria-haspopup="true" aria-expanded="false" aria-label="Movement (you can pick several)">All movements</button><div class="msp" id="pMv" hidden><input class="msq" type="search" placeholder="Find…" aria-label="Find in list"><div class="msl"></div></div><button class="fx" type="button" data-clr="mv" aria-label="Clear movement filter">✕</button></span>
      <span class="fw ms" id="fwAr"><button type="button" class="msb" id="fAr" aria-haspopup="true" aria-expanded="false" aria-label="Artist (you can pick several)">All artists</button><div class="msp" id="pAr" hidden><input class="msq" type="search" placeholder="Find…" aria-label="Find in list"><div class="msl"></div></div><button class="fx" type="button" data-clr="ar" aria-label="Clear artist filter">✕</button></span>
      <span class="fw ms" id="fwKw"><button type="button" class="msb" id="fKw" aria-haspopup="true" aria-expanded="false" aria-label="Keyword (you can pick several)">All keywords</button><div class="msp" id="pKw" hidden><input class="msq" type="search" placeholder="Find…" aria-label="Find in list"><div class="msl"></div></div><button class="fx" type="button" data-clr="kw" aria-label="Clear keyword filter">✕</button></span>
-     <button class="chip" id="fRec" aria-pressed="false" aria-controls="rec" title="Type some words and get the paintings that match them best">✨ Find by words</button>
+     <button class="chip" id="fAddMy" title="Upload a painting of your own, add notes and hotspots. It stays on your device.">⬆ Upload my own painting</button><button class="chip" id="fRec" aria-pressed="false" aria-controls="rec" title="Type some words and get the paintings that match them best">✨ Find by words</button>
     </div>
     <div id="rec" hidden>
      <label for="rq">Type some words or names, separated by commas. We search titles, artists, descriptions and every close-up note, and show the best matches.</label>
@@ -572,7 +574,7 @@ body.showVisit #visit{display:flex}
      <div id="tlBox"><svg id="tlSvg" viewBox="0 0 280 40" preserveAspectRatio="none" aria-hidden="true"></svg><input type="range" id="tlA" aria-label="From year"><input type="range" id="tlB" aria-label="To year"></div>
      <div id="tlTicks" aria-hidden="true"></div>
     </div>
-    <div id="countRow"><div id="count">Loading the library…</div><button class="chip" id="fStudio" title="Your own notes and hotspots: see, back up and share them">✎ My studio <b id="stN"></b></button><button class="chip" id="fFav" aria-pressed="false" title="Only the paintings you have marked as favourites">♥ Favourites <b id="favN"></b></button><button class="chip" id="fHang" title="Hang every painting that matches the filters in one of your galleries">＋ Hang all in a gallery…</button><button class="chip" id="fAddMy" title="Add a painting of your own. It stays on your device.">＋ Add my painting</button><button class="chip" id="fMy" aria-pressed="false" hidden title="Only the paintings you added yourself">🖼 My paintings <b id="myN"></b></button><button class="chip" id="fSc" aria-pressed="false" title="Only statues and other sculptures, which you can walk round in 3D">🗿 Statues only</button><button class="chip" id="fDet" aria-pressed="false" title="Only paintings with close-up details">✦ Close-ups only</button><button class="chip" id="fMine" aria-pressed="false" title="Only paintings hung in your gallery">In my gallery</button></div>
+    <div id="countRow"><div id="count">Loading the library…</div><button class="chip" id="fStudio" title="Your own notes and hotspots: see, back up and share them">✎ My studio <b id="stN"></b></button><button class="chip" id="fFav" aria-pressed="false" title="Only the paintings you have marked as favourites">♥ Favourites <b id="favN"></b></button><button class="chip" id="fHang" title="Hang every painting that matches the filters in one of your galleries">＋ Hang all in a gallery…</button><button class="chip" id="fMy" aria-pressed="false" hidden title="Only the paintings you added yourself">🖼 My paintings <b id="myN"></b></button><button class="chip" id="fSc" aria-pressed="false" title="Only statues and other sculptures, which you can walk round in 3D">🗿 Statues only</button><button class="chip" id="fDet" aria-pressed="false" title="Only paintings with close-up details">✦ Close-ups only</button><button class="chip" id="fMine" aria-pressed="false" title="Only paintings hung in your gallery">In my gallery</button></div>
    </div>
    <div id="grid"></div>
   </section>
