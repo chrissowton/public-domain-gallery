@@ -1,80 +1,835 @@
 [
 {
-"id": "Q11531476",
-"sitelinks": 12,
-"image": "Hasegawa Tohaku - Pine Trees (Shōrin-zu byōbu) - left hand screen.jpg",
-"title": "Pine Trees",
-"description": "couple of folding screens by Hasegawa Tōhaku",
-"artist": "Hasegawa Tōhaku",
-"artistId": "Q719668",
-"artistBorn": "1539",
-"artistDied": "1610",
-"date": "c.1600",
+"id": "Q18177323",
+"sitelinks": 8,
+"image": "Raden Saleh - Diponegoro arrest.jpg",
+"title": "The Arrest of Pangeran Diponegoro",
+"description": "painting by Raden Saleh",
+"artist": "Raden Saleh",
+"artistId": "Q1375979",
+"artistBorn": "1811",
+"artistDied": "1880",
+"date": "1857",
 "collection": [
-"Tokyo National Museum"
+"Gedung Agung"
 ],
 "location": [
-"Tokyo National Museum"
+"Gedung Agung"
 ],
-"movement": [
-"Hasegawa school"
-],
-"genre": [
-"ink wash painting",
-"byōbu-e"
-],
+"movement": [],
+"genre": [],
 "medium": [
-"wood",
-"ink",
-"paper"
+"oil paint"
 ],
 "depicts": [
-"Pinus",
-"fog"
+"Diponegoro",
+"Hendrik Merkus de Kock",
+"Raden Saleh"
 ],
-"heightCm": 156.8,
-"widthCm": 356.0,
-"enwiki": "Shōrin-zu byōbu"
+"heightCm": 112.0,
+"widthCm": 179.0,
+"enwiki": "The Arrest of Pangeran Diponegoro"
 },
 {
-"id": "Q31892412",
-"sitelinks": 10,
-"image": "KORIN-Irises-L.jpg",
-"title": "Irises screen",
-"description": "pair of folding screens Ogata Kōrin",
-"artist": "Ogata Kōrin",
-"artistId": "Q952938",
-"artistBorn": "1658",
-"artistDied": "1716",
-"date": null,
+"id": "Q20982926",
+"sitelinks": 6,
+"image": "狩野永徳《檜図屏風》1590年、16世紀、桃山時代、東京国立博物館.jpg",
+"title": "Cypress Trees",
+"description": "Kanō-school byōbu attributed to Kanō Eitoku",
+"artist": "Kanō Eitoku",
+"artistId": "Q536696",
+"artistBorn": "1543",
+"artistDied": "1590",
+"date": "1590",
+"collection": [
+"Tokyo National Museum"
+],
+"location": [
+"Tokyo National Museum"
+],
+"movement": [],
+"genre": [
+"byōbu-e"
+],
+"medium": [],
+"depicts": [
+"Chamaecyparis obtusa"
+],
+"heightCm": 17.03,
+"widthCm": 46.05,
+"enwiki": "Cypress Trees"
+},
+{
+"id": "Q48389039",
+"sitelinks": 4,
+"image": "Summer and Autumn Flower Plants (left).jpg",
+"title": "Flowering Plants of Summer and Autumn",
+"description": "painting by Sakai Hōitsu",
+"artist": "Sakai Hōitsu",
+"artistId": "Q3469342",
+"artistBorn": "1761",
+"artistDied": "1828",
+"date": "1821",
+"collection": [
+"Tokyo National Museum"
+],
+"location": [
+"Tokyo National Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": 164.5,
+"widthCm": 181.8,
+"enwiki": "Flowering Plants of Summer and Autumn"
+},
+{
+"id": "Q109621099",
+"sitelinks": 3,
+"image": "Hokusai, Tiger in the Snow.jpg",
+"title": "Tiger in the Snow",
+"description": "painting by Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "1849",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"ukiyo-e"
+],
+"medium": [
+"silk product"
+],
+"depicts": [
+"tiger",
+"Bambuseae",
+"snow",
+"snow storm"
+],
+"heightCm": 39.0,
+"widthCm": 50.0,
+"enwiki": "Tiger in the Snow"
+},
+{
+"id": "Q42195954",
+"sitelinks": 3,
+"image": "Salmon by Takahashi Yuichi (Geidai Museum).jpg",
+"title": "Salmon",
+"description": "oil painting by Takahashi Yuichi",
+"artist": "Takahashi Yuichi",
+"artistId": "Q3514137",
+"artistBorn": "1828",
+"artistDied": "1894",
+"date": "1870",
+"collection": [
+"The University Art Museum, Tokyo University of the Arts"
+],
+"location": [
+"The University Art Museum, Tokyo University of the Arts"
+],
+"movement": [],
+"genre": [
+"still life"
+],
+"medium": [
+"paper",
+"oil paint"
+],
+"depicts": [
+"aramaki"
+],
+"heightCm": 140.0,
+"widthCm": 46.5,
+"enwiki": null
+},
+{
+"id": "Q30681588",
+"sitelinks": 3,
+"image": "Suzuki Kiitsu - Mountain Stream in Summer and Autumn.jpg",
+"title": "Mountain Streams in Summer and Autumn",
+"description": "painting by Kiitsu Suzuki",
+"artist": "Suzuki Kiitsu",
+"artistId": "Q3196514",
+"artistBorn": "1796",
+"artistDied": "1858",
+"date": "c.1859",
 "collection": [
 "Nezu Museum"
 ],
 "location": [
 "Nezu Museum"
 ],
-"movement": [
-"Rimpa school"
-],
+"movement": [],
 "genre": [],
 "medium": [],
 "depicts": [
-"Iris laevigata"
+"Lilium auratum",
+"cherry blossom",
+"summer",
+"autumn",
+"watercourse",
+"bark"
+],
+"heightCm": 166.4,
+"widthCm": 726.6,
+"enwiki": null
+},
+{
+"id": "Q43603464",
+"sitelinks": 3,
+"image": "朝顔図屏風-Morning Glories MET DT1587.jpg",
+"title": "Morning Glories",
+"description": "pair of six-panel screens by Suzuki Kiitsu",
+"artist": "Suzuki Kiitsu",
+"artistId": "Q3196514",
+"artistBorn": "1796",
+"artistDied": "1858",
+"date": "c.1850",
+"collection": [
+"Metropolitan Museum of Art"
+],
+"location": [
+"Metropolitan Museum of Art"
+],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [
+"Ipomoea nil",
+"leaf",
+"flower"
+],
+"heightCm": 178.3,
+"widthCm": 379.7,
+"enwiki": null
+},
+{
+"id": "Q61390796",
+"sitelinks": 2,
+"image": "Hokusai-fuji-koryuu.png",
+"title": "Dragon flying over Mount Fuji",
+"description": "painting by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "1849",
+"collection": [
+"Hokusai Museum"
+],
+"location": [
+"Hokusai Museum"
+],
+"movement": [],
+"genre": [
+"ukiyo-e"
+],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q115669936",
+"sitelinks": 2,
+"image": "Raden Saleh - Chasse au cerf dans l'île de Java (1847) - Louvre.jpg",
+"title": "Deer hunting in Java Island",
+"description": "painting by Raden Saleh Ben Jaggia",
+"artist": "Raden Saleh",
+"artistId": "Q1375979",
+"artistBorn": "1811",
+"artistDied": "1880",
+"date": "1847",
+"collection": [
+"Department of Paintings of the Louvre",
+"Saint-Amand-Montrond town hall"
+],
+"location": [
+"Saint-Amand-Montrond"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"canvas",
+"oil paint"
+],
+"depicts": [],
+"heightCm": 239.0,
+"widthCm": 346.0,
+"enwiki": null
+},
+{
+"id": "Q108739881",
+"sitelinks": 2,
+"image": "La Pintura Félix Resurrección Hidalgo.jpg",
+"title": "La Pintura",
+"description": "painting by Félix Resurrección Hidalgo",
+"artist": "Félix Resurrección Hidalgo",
+"artistId": "Q2391230",
+"artistBorn": "1855",
+"artistDied": "1913",
+"date": null,
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": "La Pintura"
+},
+{
+"id": "Q6464290",
+"sitelinks": 2,
+"image": "La Parisienne - Hidalgo.jpg",
+"title": "La Parisienne",
+"description": "painting by Félix Resurrección Hidalgo",
+"artist": "Félix Resurrección Hidalgo",
+"artistId": "Q2391230",
+"artistBorn": "1855",
+"artistDied": "1913",
+"date": "1889",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": "La Parisienne (Hidalgo)"
+},
+{
+"id": "Q6465971",
+"sitelinks": 2,
+"image": "La Barca de Aqueronte by Felix Resurreccion Hidalgo 1887.jpg",
+"title": "La barca de Aqueronte",
+"description": "painting by Félix Resurrección Hidalgo",
+"artist": "Félix Resurrección Hidalgo",
+"artistId": "Q2391230",
+"artistBorn": "1855",
+"artistDied": "1913",
+"date": "1887",
+"collection": [
+"Lopez Museum"
+],
+"location": [
+"Lopez Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": "La barca de Aqueronte"
+},
+{
+"id": "Q6492696",
+"sitelinks": 2,
+"image": "Las Virgenes Cristianas Expuestas Al Populacho (The Christian Virgins Being Exposed to the Populace) by Felix Ressureccion Hidalgo 1884.jpg",
+"title": "Las Virgenes Cristianas Expuestas al Populacho",
+"description": "painting by Félix Resurrección Hidalgo",
+"artist": "Félix Resurrección Hidalgo",
+"artistId": "Q2391230",
+"artistBorn": "1855",
+"artistDied": "1913",
+"date": "1884",
+"collection": [
+"Metropolitan Museum of Manila"
+],
+"location": [
+"Metropolitan Museum of Manila"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 157.0,
+"widthCm": 115.0,
+"enwiki": "Las Virgenes Cristianas Expuestas al Populacho"
+},
+{
+"id": "Q107044831",
+"sitelinks": 2,
+"image": "Kanō Eitoku - Rakuchū rakugai zu (Uesugi) - left screen.jpg",
+"title": "Rakuchū rakugai zu (Uesugi)",
+"description": null,
+"artist": "Kanō Eitoku",
+"artistId": "Q536696",
+"artistBorn": "1543",
+"artistDied": "1590",
+"date": "c.1600",
+"collection": [
+"Yonezawa City Uesugi Museum"
+],
+"location": [
+"Yonezawa City Uesugi Museum"
+],
+"movement": [],
+"genre": [
+"Rakuchū Rakugai zu",
+"byōbu-e"
+],
+"medium": [],
+"depicts": [],
+"heightCm": 160.4,
+"widthCm": 364.2,
+"enwiki": null
+},
+{
+"id": "Q61389508",
+"sitelinks": 1,
+"image": "Katsushika Hokusai - TWO BEAUTIES - Google Art Project.jpg",
+"title": "Two Beauties",
+"description": "painting by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": null,
+"collection": [
+"MOA Museum of Art"
+],
+"location": [
+"MOA Museum of Art"
+],
+"movement": [],
+"genre": [
+"ukiyo-e",
+"bijin-ga"
+],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q61394072",
+"sitelinks": 1,
+"image": "Hokusai Phoenix.jpg",
+"title": "Matsuri Yatai Phoenix",
+"description": "painting on the ceiling by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "1844",
+"collection": [
+"Hokusai Museum"
+],
+"location": [
+"Hokusai Museum"
+],
+"movement": [],
+"genre": [
+"ukiyo-e"
+],
+"medium": [],
+"depicts": [
+"fenghuang"
 ],
 "heightCm": null,
 "widthCm": null,
-"enwiki": "Irises screen"
+"enwiki": null
 },
 {
-"id": "Q29385121",
-"sitelinks": 7,
-"image": "Reza Abbasi - Two Lovers (1630).jpg",
-"title": "The Lovers",
-"description": "painting by Reza Abbasi, Metropolitan Museum of Art",
-"artist": "Reza Abbasi",
-"artistId": "Q380726",
-"artistBorn": "1565",
-"artistDied": "1635",
+"id": "Q61394670",
+"sitelinks": 1,
+"image": "Hokusai Dragon.jpg",
+"title": "Matsuri Yatai Dragon",
+"description": "painting on the ceiling by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "1844",
+"collection": [
+"Hokusai Museum"
+],
+"location": [
+"Hokusai Museum"
+],
+"movement": [],
+"genre": [
+"ukiyo-e"
+],
+"medium": [],
+"depicts": [
+"Loong",
+"dragon"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q24862612",
+"sitelinks": 1,
+"image": "Suika-zu by Katsushika Hokusai.jpg",
+"title": "Watermelon",
+"description": null,
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "1839",
+"collection": [
+"Museum of the Imperial Collections"
+],
+"location": [
+"Museum of the Imperial Collections"
+],
+"movement": [],
+"genre": [
+"nikuhitsu-ga"
+],
+"medium": [],
+"depicts": [
+"watermelon",
+"washi",
+"nakiri bōchō"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q10296754",
+"sitelinks": 1,
+"image": "文徵明惠山茶会图卷.png",
+"title": "Huishan tea party",
+"description": "painting by Wen Zhengming",
+"artist": "Wen Zhengming",
+"artistId": "Q306673",
+"artistBorn": "1470",
+"artistDied": "1559",
+"date": "1518",
+"collection": [
+"The Palace Museum"
+],
+"location": [
+"The Palace Museum"
+],
+"movement": [],
+"genre": [
+"ink and color painting"
+],
+"medium": [
+"paper"
+],
+"depicts": [],
+"heightCm": 21.9,
+"widthCm": 67.0,
+"enwiki": null
+},
+{
+"id": "Q78852251",
+"sitelinks": 1,
+"image": "Wen Zhengming - The Cassia Grove Studio - 1989.303 - Metropolitan Museum of Art.jpg",
+"title": "The Cassia Grove Studio",
+"description": "painting by Wen Zhengming",
+"artist": "Wen Zhengming",
+"artistId": "Q306673",
+"artistBorn": "1470",
+"artistDied": "1559",
+"date": "c.1532",
+"collection": [
+"Metropolitan Museum of Art"
+],
+"location": [
+"Metropolitan Museum of Art"
+],
+"movement": [],
+"genre": [
+"landscape painting"
+],
+"medium": [],
+"depicts": [
+"building",
+"landscape painting"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q47544982",
+"sitelinks": 1,
+"image": "清 石濤 (朱若極) 十六羅漢圖 卷-The Sixteen Luohans MET DP153677.jpg",
+"title": "The Sixteen Luohans",
+"description": "handscroll by Shitao",
+"artist": "Shitao",
+"artistId": "Q469439",
+"artistBorn": "1642",
+"artistDied": "1707",
+"date": "1667",
+"collection": [
+"Metropolitan Museum of Art"
+],
+"location": [
+"Metropolitan Museum of Art"
+],
+"movement": [],
+"genre": [
+"landscape painting"
+],
+"medium": [],
+"depicts": [
+"tree",
+"man",
+"landscape painting"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q60469622",
+"sitelinks": 1,
+"image": "Shitao - Reminiscences of Qinhuai River - 1966.31 - Cleveland Museum of Art.tif",
+"title": "Reminiscences of Qinhuai River",
+"description": "painting by Shitao (Chinese, 1642-1707) (1966.31)",
+"artist": "Shitao",
+"artistId": "Q469439",
+"artistBorn": "1642",
+"artistDied": "1707",
+"date": "c.1674",
+"collection": [
+"Cleveland Museum of Art"
+],
+"location": [
+"Cleveland Museum of Art"
+],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q115924268",
+"sitelinks": 1,
+"image": "Forest fire, by Raden Saleh.jpg",
+"title": "Forest fire",
+"description": "painting by Raden Saleh",
+"artist": "Raden Saleh",
+"artistId": "Q1375979",
+"artistBorn": "1811",
+"artistDied": "1880",
+"date": "1849",
+"collection": [
+"National Gallery Singapore"
+],
+"location": [
+"National Gallery Singapore"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 300.0,
+"widthCm": 396.0,
+"enwiki": null
+},
+{
+"id": "Q115924398",
+"sitelinks": 1,
+"image": "National Gallery Singapore-Raden Saleh-Wounded Lion-16 (cropped).jpg",
+"title": "Wounded Lion",
+"description": "painting by Raden Saleh",
+"artist": "Raden Saleh",
+"artistId": "Q1375979",
+"artistBorn": "1811",
+"artistDied": "1880",
+"date": "c.1838",
+"collection": [
+"National Gallery Singapore"
+],
+"location": [
+"National Gallery Singapore"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 88.0,
+"widthCm": 108.5,
+"enwiki": null
+},
+{
+"id": "Q111939240",
+"sitelinks": 1,
+"image": "Tiger, by Nagasawa Rosetsu.jpg",
+"title": "Tiger Fusuma",
+"description": "painting by Nagasawa Rosetsu",
+"artist": "Nagasawa Rosetsu",
+"artistId": "Q1632536",
+"artistBorn": "1754",
+"artistDied": "1799",
+"date": "1786",
+"collection": [
+"Kushimoto Ōkyo Rosetsu Art Museum"
+],
+"location": [
+"Kushimoto Ōkyo Rosetsu Art Museum"
+],
+"movement": [],
+"genre": [
+"fusuma-e"
+],
+"medium": [],
+"depicts": [
+"tiger"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": "Tiger Fusuma"
+},
+{
+"id": "Q123413928",
+"sitelinks": 1,
+"image": "Muryoji dragon 2000px.jpg",
+"title": "Dragon Fusuma",
+"description": "painting by Nagasawa Rosetsu",
+"artist": "Nagasawa Rosetsu",
+"artistId": "Q1632536",
+"artistBorn": "1754",
+"artistDied": "1799",
+"date": "1786",
+"collection": [
+"Kushimoto Ōkyo Rosetsu Art Museum"
+],
+"location": [
+"Kushimoto Ōkyo Rosetsu Art Museum"
+],
+"movement": [],
+"genre": [
+"fusuma-e"
+],
+"medium": [],
+"depicts": [
+"Japanese dragon"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": "Dragon Fusuma"
+},
+{
+"id": "Q124340520",
+"sitelinks": 1,
+"image": "Bijin Oiran.jpg",
+"title": "Beauty(Courtesan)",
+"description": null,
+"artist": "Takahashi Yuichi",
+"artistId": "Q3514137",
+"artistBorn": "1828",
+"artistDied": "1894",
+"date": "1872",
+"collection": [
+"The University Art Museum, Tokyo University of the Arts"
+],
+"location": [
+"The University Art Museum, Tokyo University of the Arts"
+],
+"movement": [],
+"genre": [
+"figure painting"
+],
+"medium": [
+"canvas",
+"oil paint"
+],
+"depicts": [],
+"heightCm": 77.0,
+"widthCm": 54.8,
+"enwiki": null
+},
+{
+"id": "Q59859319",
+"sitelinks": 1,
+"image": "El pescador de Sacag (Félix Resurrección Hidalgo).jpg",
+"title": "The Fisher from Sacag",
+"description": "painting by Félix Resurrección Hidalgo y Padilla",
+"artist": "Félix Resurrección Hidalgo",
+"artistId": "Q2391230",
+"artistBorn": "1855",
+"artistDied": "1913",
+"date": "1875",
+"collection": [
+"Museo del Prado",
+"National Museum of Anthropology"
+],
+"location": [
+"Museo del Prado"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 108.0,
+"widthCm": 68.5,
+"enwiki": null
+},
+{
+"id": "Q60469294",
+"sitelinks": 1,
+"image": "Shen Zhou - Twelve Views of Tiger Hill - 1964.371 - Cleveland Museum of Art.tiff",
+"title": "Twelve Views of Tiger Hill",
+"description": "painting by Shen Zhou (Chinese, 1427-1509) (1964.371)",
+"artist": "Shen Zhou",
+"artistId": "Q558863",
+"artistBorn": "1427",
+"artistDied": "1509",
+"date": "c.1500",
+"collection": [
+"Cleveland Museum of Art"
+],
+"location": [
+"Cleveland Museum of Art"
+],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q47515117",
+"sitelinks": 1,
+"image": "Spring Mountains over Warm Greenery-MET, 1989.363.jpg",
+"title": "Spring Mountains over Warm Greenery",
+"description": "painting by Dong Qichang in the Metropolitan Museum",
+"artist": "Dong Qichang",
+"artistId": "Q537211",
+"artistBorn": "1555",
+"artistDied": "1636",
 "date": "1630",
 "collection": [
 "Metropolitan Museum of Art"
@@ -86,114 +841,24 @@
 "genre": [],
 "medium": [],
 "depicts": [
-"woman",
-"couple",
-"man"
+"tree",
+"mountain"
 ],
 "heightCm": null,
 "widthCm": null,
-"enwiki": "The Lovers (Abbasi)"
+"enwiki": null
 },
 {
-"id": "Q28154824",
-"sitelinks": 7,
-"image": "Ogata Kōrin - Red and White Plum Blossoms.jpg",
-"title": "Red and White Plum Blossoms",
-"description": "painting by Ogata Kōrin",
-"artist": "Ogata Kōrin",
-"artistId": "Q952938",
-"artistBorn": "1658",
-"artistDied": "1716",
-"date": "1715",
-"collection": [
-"MOA Museum of Art"
-],
-"location": [
-"MOA Museum of Art"
-],
-"movement": [],
-"genre": [
-"byōbu-e"
-],
-"medium": [],
-"depicts": [
-"Prunus mume"
-],
-"heightCm": 156.0,
-"widthCm": 172.2,
-"enwiki": "Red and White Plum Blossoms"
-},
-{
-"id": "Q48389324",
-"sitelinks": 7,
-"image": "Wind God and Thunder God Screens by Ogata Korin.png",
-"title": "Wind God and Thunder God",
-"description": "painting by Ogata Kōrin",
-"artist": "Ogata Kōrin",
-"artistId": "Q952938",
-"artistBorn": "1658",
-"artistDied": "1716",
-"date": "c.1800",
-"collection": [
-"Tokyo National Museum"
-],
-"location": [
-"Tokyo National Museum"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [
-"Fūjin",
-"Raijin"
-],
-"heightCm": 421.6,
-"widthCm": 464.8,
-"enwiki": "Wind God and Thunder God (Kōrin)"
-},
-{
-"id": "Q7487097",
-"sitelinks": 6,
-"image": "Raja Ravi Varma - Mahabharata - Shakuntala.jpg",
-"title": "Shakuntala",
-"description": "painting of Indian epic by Raja Ravi Varma",
-"artist": "Raja Ravi Varma",
-"artistId": "Q333453",
-"artistBorn": "1848",
-"artistDied": "1906",
-"date": "1898",
-"collection": [
-"Sree Chitra Art Gallery"
-],
-"location": [
-"Sree Chitra Art Gallery"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Śakuntalā",
-"woman",
-"tree"
-],
-"heightCm": 110.0,
-"widthCm": 181.0,
-"enwiki": "Shakuntala (Raja Ravi Varma)"
-},
-{
-"id": "Q29383342",
-"sitelinks": 5,
-"image": "波濤図屏風-Rough Waves MET DT1615.jpg",
-"title": "Rough Waves",
-"description": "screens highlighted in The MET collection",
-"artist": "Ogata Kōrin",
-"artistId": "Q952938",
-"artistBorn": "1658",
-"artistDied": "1716",
-"date": "c.1706",
+"id": "Q78833581",
+"sitelinks": 1,
+"image": "Dong Qichang - Landscapes after old masters - 1986.266.5a–k - Metropolitan Museum of Art.jpg",
+"title": "Landscapes after old masters",
+"description": "painting by Dong Qichang",
+"artist": "Dong Qichang",
+"artistId": "Q537211",
+"artistBorn": "1555",
+"artistDied": "1636",
+"date": "1630",
 "collection": [
 "Metropolitan Museum of Art"
 ],
@@ -202,1040 +867,162 @@
 ],
 "movement": [],
 "genre": [
+"landscape painting"
+],
+"medium": [],
+"depicts": [
+"mountain"
+],
+"heightCm": 24.4,
+"widthCm": 16.0,
+"enwiki": null
+},
+{
+"id": "Q81818937",
+"sitelinks": 1,
+"image": "Kano Eitoku 002.jpg",
+"title": "Chinese Lions",
+"description": "painting by Kanō Eitoku",
+"artist": "Kanō Eitoku",
+"artistId": "Q536696",
+"artistBorn": "1543",
+"artistDied": "1590",
+"date": "c.1550",
+"collection": [
+"Museum of the Imperial Collections"
+],
+"location": [
+"Museum of the Imperial Collections"
+],
+"movement": [],
+"genre": [
 "byōbu-e"
 ],
-"medium": [
-"inkstick",
-"distemper",
-"gold leaf",
-"washi"
-],
-"depicts": [
-"wind wave"
-],
-"heightCm": 146.5,
-"widthCm": 165.4,
-"enwiki": "Rough Waves"
-},
-{
-"id": "Q107045370",
-"sitelinks": 4,
-"image": "SesshuToyo.jpg",
-"title": "Autumn and Winter Landscapes",
-"description": "national Treasure Landscape by Sesshu",
-"artist": "Sesshū Tōyō",
-"artistId": "Q48514",
-"artistBorn": "1420",
-"artistDied": "1506",
-"date": null,
-"collection": [
-"Tokyo National Museum"
-],
-"location": [
-"Tokyo National Museum"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": null,
-"widthCm": null,
-"enwiki": "Autumn and Winter Landscapes"
-},
-{
-"id": "Q55373382",
-"sitelinks": 4,
-"image": "Raja Ravi Varma, There Comes Papa (1893).jpg",
-"title": "There Comes Papa",
-"description": "1893 painting by Raja Ravi Varma",
-"artist": "Raja Ravi Varma",
-"artistId": "Q333453",
-"artistBorn": "1848",
-"artistDied": "1906",
-"date": "1893",
-"collection": [
-"Kowdiar Palace"
-],
-"location": [
-"Kowdiar Palace"
-],
-"movement": [],
-"genre": [
-"double portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"woman",
-"infant",
-"dog"
-],
-"heightCm": 125.0,
-"widthCm": 81.0,
-"enwiki": "There Comes Papa"
-},
-{
-"id": "Q5554841",
-"sitelinks": 4,
-"image": "Jeong Seon-Geumgangjeondo.jpg",
-"title": "Geumgang jeondo",
-"description": "painting by Jeong Seon",
-"artist": "Jeong Seon",
-"artistId": "Q489785",
-"artistBorn": "1676",
-"artistDied": "1759",
-"date": "1734",
-"collection": [
-"Ho-Am Art Museum",
-"Leeum, Samsung Museum of Art"
-],
-"location": [
-"Ho-Am Art Museum"
-],
-"movement": [],
-"genre": [],
 "medium": [],
 "depicts": [
-"Mount Kumgang"
-],
-"heightCm": 130.7,
-"widthCm": 94.1,
-"enwiki": "Geumgang jeondo"
-},
-{
-"id": "Q15631050",
-"sitelinks": 4,
-"image": "DushanTappe.jpg",
-"title": "The Doshan Tappeh Street",
-"description": "painting by Kamal-ol-molk",
-"artist": "Kamal-ol-molk",
-"artistId": "Q1659496",
-"artistBorn": "1847",
-"artistDied": "1940",
-"date": "1885",
-"collection": [
-"Golestan Palace"
-],
-"location": [
-"Golestan Palace"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Piruzi Street"
+"Karajishi"
 ],
 "heightCm": null,
 "widthCm": null,
-"enwiki": "The Doshan Tappeh Street"
+"enwiki": null
 },
 {
-"id": "Q33104438",
-"sitelinks": 4,
-"image": "Mirror Hall.jpg",
-"title": "Mirror Hall",
-"description": "painting by Kamal-ol-Molk",
-"artist": "Kamal-ol-molk",
-"artistId": "Q1659496",
-"artistBorn": "1847",
-"artistDied": "1940",
-"date": "1896",
-"collection": [],
-"location": [
-"Golestan Palace"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Golestan Palace"
-],
-"heightCm": 91.0,
-"widthCm": 119.0,
-"enwiki": "Mirror Hall"
-},
-{
-"id": "Q7736328",
-"sitelinks": 3,
-"image": "Oyuki.jpg",
-"title": "The Ghost of Oyuki",
-"description": "painting by Maruyama Ōkyo",
-"artist": "Maruyama Ōkyo",
-"artistId": "Q405444",
-"artistBorn": "1733",
-"artistDied": "1795",
-"date": "1750",
-"collection": [],
-"location": [
-"Berkeley Art Museum and Pacific Film Archive"
-],
-"movement": [],
-"genre": [
-"yūrei-zu"
-],
-"medium": [],
-"depicts": [
-"yūrei"
-],
-"heightCm": null,
-"widthCm": null,
-"enwiki": "The Ghost of Oyuki"
-},
-{
-"id": "Q52252533",
-"sitelinks": 3,
-"image": "Nair Lady Adorning Her Hair.jpg",
-"title": "Nair lady Adorning Her Hair",
-"description": "1873 painting by Raja Ravi Varma",
-"artist": "Raja Ravi Varma",
-"artistId": "Q333453",
-"artistBorn": "1848",
-"artistDied": "1906",
-"date": "1873",
-"collection": [],
-"location": [],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": null,
-"widthCm": null,
-"enwiki": "Nair Lady Adorning Her Hair (Varma)"
-},
-{
-"id": "Q55373282",
-"sitelinks": 3,
-"image": "Raja Ravi Varma, Galaxy of Musicians.jpg",
-"title": "Galaxy of Musicians",
-"description": "painting by Raja Ravi Varma",
-"artist": "Raja Ravi Varma",
-"artistId": "Q333453",
-"artistBorn": "1848",
-"artistDied": "1906",
-"date": "1889",
+"id": "Q116489272",
+"sitelinks": 1,
+"image": "董其昌赠敬韬仿古山水册.jpg",
+"title": "Landscape Album after Ancient Masters",
+"description": null,
+"artist": "Dong Qichang",
+"artistId": "Q537211",
+"artistBorn": "1555",
+"artistDied": "1636",
+"date": "1611",
 "collection": [
-"Jaganmohan Palace"
+"The Palace Museum"
 ],
 "location": [
-"Jaganmohan Palace"
-],
-"movement": [],
-"genre": [
-"genre art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"woman",
-"violin",
-"veena"
-],
-"heightCm": null,
-"widthCm": null,
-"enwiki": "Galaxy of Musicians"
-},
-{
-"id": "Q55465440",
-"sitelinks": 3,
-"image": "Raja Ravi Varma, Reclining Woman.jpg",
-"title": "Reclining Woman",
-"description": "painting by Raja Ravi Varma",
-"artist": "Raja Ravi Varma",
-"artistId": "Q333453",
-"artistBorn": "1848",
-"artistDied": "1906",
-"date": "1902",
-"collection": [],
-"location": [
-"private collection"
-],
-"movement": [],
-"genre": [
-"genre art"
-],
-"medium": [
-"oil paint"
-],
-"depicts": [
-"woman"
-],
-"heightCm": 73.66,
-"widthCm": 104.44,
-"enwiki": "Reclining Nayar lady"
-},
-{
-"id": "Q12615728",
-"sitelinks": 3,
-"image": "Inwangjesaekdo.jpg",
-"title": "Inwang jesaekdo",
-"description": "painting by Jeong Seon",
-"artist": "Jeong Seon",
-"artistId": "Q489785",
-"artistBorn": "1676",
-"artistDied": "1759",
-"date": "1751",
-"collection": [
-"Ho-Am Art Museum",
-"National Museum of Korea"
-],
-"location": [
-"Ho-Am Art Museum"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [
-"Inwangsan",
-"cloud",
-"hanok"
-],
-"heightCm": 79.2,
-"widthCm": 138.2,
-"enwiki": "Inwang jesaekdo"
-},
-{
-"id": "Q85843025",
-"sitelinks": 2,
-"image": "Bodhidharma.and.Huike-Sesshu.Toyo.jpg",
-"title": "Huike Offering His Arm to Bodhidharma",
-"description": "painting by Sesshū Tōyō",
-"artist": "Sesshū Tōyō",
-"artistId": "Q48514",
-"artistBorn": "1420",
-"artistDied": "1506",
-"date": "1496",
-"collection": [],
-"location": [
-"Kyoto National Museum"
+"The Palace Museum"
 ],
 "movement": [],
 "genre": [
 "ink wash painting"
 ],
+"medium": [
+"silk"
+],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q134595911",
+"sitelinks": 1,
+"image": "Birds and flowers of the four seasons.jpg",
+"title": "Birds and Flowers of the Four Seasons",
+"description": "painting by Kanō Eitoku (Jukō-in)",
+"artist": "Kanō Eitoku",
+"artistId": "Q536696",
+"artistBorn": "1543",
+"artistDied": "1590",
+"date": "1566",
+"collection": [
+"Jukō-in"
+],
+"location": [
+"Jukō-in"
+],
+"movement": [],
+"genre": [],
 "medium": [
 "ink",
 "paper"
 ],
-"depicts": [
-"Dazu Huike",
-"Bodhidharma",
-"zazen"
-],
-"heightCm": 199.9,
-"widthCm": 113.6,
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
 "enwiki": null
 },
 {
-"id": "Q55465267",
-"sitelinks": 2,
-"image": "Raja Ravi Varma, Sakunthala Pathralekhan.jpg",
-"title": "Shakuntala Patra-lekhan",
-"description": "painting by Raja Ravi Varma",
-"artist": "Raja Ravi Varma",
-"artistId": "Q333453",
-"artistBorn": "1848",
-"artistDied": "1906",
-"date": "1876",
-"collection": [],
-"location": [
-"private collection"
-],
-"movement": [],
-"genre": [
-"mythological painting"
-],
-"medium": [
-"oil paint"
-],
-"depicts": [
-"woman",
-"Abhigyanashakuntalam",
-"Śakuntalā"
-],
-"heightCm": null,
-"widthCm": null,
-"enwiki": "Shakuntala Patra-lekhan"
-},
-{
-"id": "Q140456776",
-"sitelinks": 2,
-"image": "Young Woman with a Fan, Iran, Isfahan; 1590-1600.jpg",
-"title": "Young Woman with a Fan",
-"description": "painting by Reza Abbasi",
-"artist": "Reza Abbasi",
-"artistId": "Q380726",
-"artistBorn": "1565",
-"artistDied": "1635",
-"date": "1600",
+"id": "Q19937982",
+"sitelinks": 1,
+"image": "Spring Morning in the Han Palace.jpg",
+"title": "Spring Morning in the Han Palace",
+"description": "painting by Qiu Ying",
+"artist": "Qiu Ying",
+"artistId": "Q769372",
+"artistBorn": "1494",
+"artistDied": "1552",
+"date": "c.1552",
 "collection": [
-"David Collection"
+"National Palace Museum"
 ],
-"location": [],
+"location": [
+"National Palace Museum"
+],
 "movement": [],
 "genre": [],
 "medium": [],
 "depicts": [],
-"heightCm": 15.2,
-"widthCm": 23.5,
-"enwiki": "Young Woman with a Fan"
+"heightCm": 30.6,
+"widthCm": 574.1,
+"enwiki": null
 },
 {
-"id": "Q140467993",
-"sitelinks": 2,
-"image": "Radha in the Moonlight.jpg",
-"title": "Radha in the Moonlight",
-"description": "An 1890 painting by Raja Ravi Varma",
-"artist": "Raja Ravi Varma",
-"artistId": "Q333453",
-"artistBorn": "1848",
-"artistDied": "1906",
-"date": "1890",
-"collection": [],
-"location": [],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": null,
-"widthCm": null,
-"enwiki": "Radha in the Moonlight"
-},
-{
-"id": "Q61091057",
-"sitelinks": 2,
-"image": "Jeong Seon-PungakNaesanChongramDo.jpg",
-"title": "Geumgang in autumn",
-"description": "18th century Korean landscape painting",
-"artist": "Jeong Seon",
-"artistId": "Q489785",
-"artistBorn": "1676",
-"artistDied": "1759",
+"id": "Q113883626",
+"sitelinks": 1,
+"image": "南都繁會圖 01.jpg",
+"title": "The Bustling and Hustling of Nanjing",
+"description": "item from the collection of National Museum of China",
+"artist": "Qiu Ying",
+"artistId": "Q769372",
+"artistBorn": "1494",
+"artistDied": "1552",
 "date": null,
 "collection": [
-"Kansong Art Museum"
+"National Museum of China"
 ],
 "location": [
-"Kansong Art Museum"
+"National Museum of China"
 ],
 "movement": [],
 "genre": [],
 "medium": [],
 "depicts": [],
-"heightCm": null,
-"widthCm": null,
-"enwiki": "Geumgang in autumn"
-},
-{
-"id": "Q121544312",
-"sitelinks": 2,
-"image": "A-12124 E0078531-whole.jpg",
-"title": "Morning Glories and Puppies",
-"description": null,
-"artist": "Maruyama Ōkyo",
-"artistId": "Q405444",
-"artistBorn": "1733",
-"artistDied": "1795",
-"date": "1784",
-"collection": [
-"Tokyo National Museum"
-],
-"location": [
-"Tokyo National Museum"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"sugi",
-"Iwaenogu"
-],
-"depicts": [
-"Ipomoea nil",
-"puppy"
-],
-"heightCm": 168.0,
-"widthCm": 162.8,
+"heightCm": 44.0,
+"widthCm": 350.0,
 "enwiki": null
 },
 {
-"id": "Q123052842",
-"sitelinks": 2,
-"image": "Cherry trees at night by Katsushika Ōi.jpg",
-"title": "Cherry Blossoms at Night",
-"description": null,
-"artist": "Katsushika Ōi",
-"artistId": "Q11621076",
-"artistBorn": "c.1800",
-"artistDied": "c.1866",
-"date": "1831",
-"collection": [
-"Menard Art Museum"
-],
-"location": [
-"Menard Art Museum"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [
-"Ōme Shūshiki"
-],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q15633457",
-"sitelinks": 2,
-"image": "Zoka-ol-Molk - Kamal-ol-molk - Islamic Consultative Assembly Museum of Iran.jpg",
-"title": "The Zoka-ol-Molk I",
-"description": "painting by Kamal-ol-molk",
-"artist": "Kamal-ol-molk",
-"artistId": "Q1659496",
-"artistBorn": "1847",
-"artistDied": "1940",
-"date": "1913",
-"collection": [
-"Islamic Consultative Assembly Museum of Iran"
-],
-"location": [
-"Islamic Consultative Assembly Museum of Iran"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Mohammad Hossein Foroughi"
-],
-"heightCm": 64.0,
-"widthCm": 53.0,
-"enwiki": "The Zoka-ol-Molk I"
-},
-{
-"id": "Q140078414",
-"sitelinks": 2,
-"image": "Elephant and Whale Screens by Ito Jakuchu (Miho Museum)R.jpg",
-"title": "Elephant and Whale",
-"description": null,
-"artist": "Itō Jakuchū",
-"artistId": "Q1240575",
-"artistBorn": "1716",
-"artistDied": "1800",
-"date": "1795",
-"collection": [
-"Miho Museum"
-],
-"location": [
-"Miho Museum"
-],
-"movement": [],
-"genre": [
-"byōbu-e",
-"ink wash painting"
-],
-"medium": [
-"washi",
-"inkstick"
-],
-"depicts": [
-"elephant",
-"whale"
-],
-"heightCm": 159.4,
-"widthCm": 354.0,
-"enwiki": null
-},
-{
-"id": "Q122766582",
-"sitelinks": 2,
-"image": "Yoshiwara Kōshisakinozu.jpg",
-"title": "Night Scene in the Yoshiwara",
-"description": null,
-"artist": "Katsushika Ōi",
-"artistId": "Q11621076",
-"artistBorn": "c.1800",
-"artistDied": "c.1866",
-"date": "c.1900",
-"collection": [
-"Ōta Memorial Museum of Art"
-],
-"location": [
-"Ōta Memorial Museum of Art"
-],
-"movement": [],
-"genre": [
-"nikuhitsu-ga",
-"ukiyo-e"
-],
-"medium": [],
-"depicts": [],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q44368963",
-"sitelinks": 2,
-"image": "MET DP-12232-076.jpg",
-"title": "Hotei",
-"description": "painting",
-"artist": "Ogata Kōrin",
-"artistId": "Q952938",
-"artistBorn": "1658",
-"artistDied": "1716",
-"date": "1704",
-"collection": [
-"Metropolitan Museum of Art"
-],
-"location": [
-"Metropolitan Museum of Art"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [
-"Budai"
-],
-"heightCm": 28.5,
-"widthCm": 36.8,
-"enwiki": null
-},
-{
-"id": "Q44462164",
-"sitelinks": 2,
-"image": "Flowers of Spring and Autumn.jpg",
-"title": "Flowers of Spring and Autumn",
-"description": "painting by Ogata Kōrin",
-"artist": "Ogata Kōrin",
-"artistId": "Q952938",
-"artistBorn": "1658",
-"artistDied": "1716",
-"date": "c.1750",
-"collection": [
-"Metropolitan Museum of Art"
-],
-"location": [
-"New York City"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [
-"flower"
-],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q107046817",
+"id": "Q85393416",
 "sitelinks": 1,
-"image": "Snowclad houses in the night.jpg",
-"title": "Snowclad Houses in the Night",
-"description": null,
-"artist": "Yosa Buson",
-"artistId": "Q31523",
-"artistBorn": "1716",
-"artistDied": "1784",
-"date": "c.1780",
-"collection": [],
-"location": [],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [
-"Kyōto"
-],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q107046887",
-"sitelinks": 1,
-"image": "Sesshu - View of Ama-no-Hashidate.jpg",
-"title": "View of Amanohashidate",
-"description": null,
-"artist": "Sesshū Tōyō",
-"artistId": "Q48514",
-"artistBorn": "1420",
-"artistDied": "1506",
-"date": "1503",
-"collection": [
-"Kyoto National Museum"
-],
-"location": [
-"Kyoto National Museum"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [
-"Amanohashidate"
-],
-"heightCm": 90.0,
-"widthCm": 178.2,
-"enwiki": null
-},
-{
-"id": "Q20880949",
-"sitelinks": 1,
-"image": "Cranes LACMA M.2011.106a-b (1 of 20).jpg",
-"title": "Cranes",
-"description": "painting by Maruyama Ōkyo",
-"artist": "Maruyama Ōkyo",
-"artistId": "Q405444",
-"artistBorn": "1733",
-"artistDied": "1795",
-"date": null,
-"collection": [
-"Los Angeles County Museum of Art"
-],
-"location": [
-"Los Angeles County Museum of Art"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q15835409",
-"sitelinks": 1,
-"image": "Mizu-nomi no Tora Zu\".png",
-"title": "Mizu-nomi no Tora Zu",
-"description": "painting by Maruyama Ōkyo (1733–1795)",
-"artist": "Maruyama Ōkyo",
-"artistId": "Q405444",
-"artistBorn": "1733",
-"artistDied": "1795",
-"date": "1782",
-"collection": [
-"Cui-daore"
-],
-"location": [],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [
-"tiger"
-],
-"heightCm": 96.5,
-"widthCm": 141.0,
-"enwiki": null
-},
-{
-"id": "Q124393512",
-"sitelinks": 1,
-"image": "Half-clothed Tilottama flying in the sky playing with a red Wellcome V0045104.jpg",
-"title": "Tilottama",
-"description": "1896 paintings by Raja Ravi Varma",
-"artist": "Raja Ravi Varma",
-"artistId": "Q333453",
-"artistBorn": "1848",
-"artistDied": "1906",
-"date": "1896",
-"collection": [
-"Wellcome Collection"
-],
-"location": [
-"Mumbai"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"chromolithograph"
-],
-"depicts": [
-"Tilottama"
-],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q124393623",
-"sitelinks": 1,
-"image": "A seated Indian woman plays a sitar next to a garden pond. Wellcome V0046370.jpg",
-"title": "Kadambari",
-"description": "painting by Raja Ravi Varma",
-"artist": "Raja Ravi Varma",
-"artistId": "Q333453",
-"artistBorn": "1848",
-"artistDied": "1906",
-"date": "1910",
-"collection": [
-"Wellcome Collection"
-],
-"location": [
-"Wellcome Collection"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q112304102",
-"sitelinks": 1,
-"image": "Itō Jakuchū - Rooster and Hen with Hydrangeas (Colorful Realm of Living Beings).jpg",
-"title": "Rooster and Hen with Hydrangeas",
-"description": "painting by Itō Jakuchū",
-"artist": "Itō Jakuchū",
-"artistId": "Q1240575",
-"artistBorn": "1716",
-"artistDied": "1800",
-"date": "1759",
-"collection": [
-"Museum of the Imperial Collections"
-],
-"location": [
-"Museum of the Imperial Collections"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": 142.9,
-"widthCm": 79.7,
-"enwiki": null
-},
-{
-"id": "Q112340275",
-"sitelinks": 1,
-"image": "Itō Jakuchū - Rooster and Sunflowers (Colorful Realm of Living Beings).jpg",
-"title": "Rooster and Sunflowers",
-"description": "painting by Itō Jakuchū",
-"artist": "Itō Jakuchū",
-"artistId": "Q1240575",
-"artistBorn": "1716",
-"artistDied": "1800",
-"date": "1759",
-"collection": [
-"Museum of the Imperial Collections"
-],
-"location": [
-"Museum of the Imperial Collections"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": 142.3,
-"widthCm": 79.7,
-"enwiki": null
-},
-{
-"id": "Q112340509",
-"sitelinks": 1,
-"image": "Itō Jakuchū - White fowl and pine (Colorful Realm of Living Beings).jpg",
-"title": "White fowl and pine",
-"description": "painting by Itō Jakuchū",
-"artist": "Itō Jakuchū",
-"artistId": "Q1240575",
-"artistBorn": "1716",
-"artistDied": "1800",
-"date": "c.1800",
-"collection": [
-"Museum of the Imperial Collections"
-],
-"location": [
-"Museum of the Imperial Collections"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": 142.6,
-"widthCm": 79.7,
-"enwiki": null
-},
-{
-"id": "Q112340845",
-"sitelinks": 1,
-"image": "Itō Jakuchū - Blossoming plum under the moon (Colorful Realm of Living Beings).jpg",
-"title": "Blossoming plum under the moon",
-"description": "painting by Itō Jakuchū",
-"artist": "Itō Jakuchū",
-"artistId": "Q1240575",
-"artistBorn": "1716",
-"artistDied": "1800",
-"date": "c.1800",
-"collection": [
-"Museum of the Imperial Collections"
-],
-"location": [
-"Museum of the Imperial Collections"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q112420577",
-"sitelinks": 1,
-"image": "Itō Jakuchū - Birds on blossoming plum (Colorful Realm of Living Beings).jpg",
-"title": "Birds on blossoming plum",
-"description": "painting by Itō Jakuchū",
-"artist": "Itō Jakuchū",
-"artistId": "Q1240575",
-"artistBorn": "1716",
-"artistDied": "1800",
-"date": "c.1800",
-"collection": [
-"Museum of the Imperial Collections"
-],
-"location": [
-"Museum of the Imperial Collections"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q112421197",
-"sitelinks": 1,
-"image": "Itō Jakuchū - Rooster and hen (Colorful Realm of Living Beings).jpg",
-"title": "Rooster and hen",
-"description": "painting by Itō Jakuchū",
-"artist": "Itō Jakuchū",
-"artistId": "Q1240575",
-"artistBorn": "1716",
-"artistDied": "1800",
-"date": "c.1800",
-"collection": [
-"Museum of the Imperial Collections"
-],
-"location": [
-"Museum of the Imperial Collections"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q112421542",
-"sitelinks": 1,
-"image": "Itō Jakuchū -Rose mallows and fowl (Colorful Realm of Living Beings).jpg",
-"title": "Rose mallows and fowl",
-"description": "painting by Itō Jakuchū",
-"artist": "Itō Jakuchū",
-"artistId": "Q1240575",
-"artistBorn": "1716",
-"artistDied": "1800",
-"date": "c.1800",
-"collection": [
-"Museum of the Imperial Collections"
-],
-"location": [
-"Museum of the Imperial Collections"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [
-"Hibiscus mutabilis",
-"chicken"
-],
-"heightCm": 143.4,
-"widthCm": 79.9,
-"enwiki": null
-},
-{
-"id": "Q112422022",
-"sitelinks": 1,
-"image": "Itō Jakuchū - Cockatoos in an old pine (Colorful Realm of Living Beings).jpg",
-"title": "Cockatoos in an old pine",
-"description": "painting by Itō Jakuchū",
-"artist": "Itō Jakuchū",
-"artistId": "Q1240575",
-"artistBorn": "1716",
-"artistDied": "1800",
-"date": "c.1800",
-"collection": [
-"Museum of the Imperial Collections"
-],
-"location": [
-"Museum of the Imperial Collections"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": 142.6,
-"widthCm": 79.7,
-"enwiki": null
-},
-{
-"id": "Q131244692",
-"sitelinks": 1,
-"image": "'Old Pine Tree and Peacock' from the 'Colorful Realm of Living Beings' by Ito Jakuchu.jpg",
-"title": "White peacock and peonies under a pine",
-"description": "painting by Itō Jakuchū",
-"artist": "Itō Jakuchū",
-"artistId": "Q1240575",
-"artistBorn": "1716",
-"artistDied": "1800",
-"date": null,
-"collection": [
-"Museum of the Imperial Collections"
-],
-"location": [
-"Museum of the Imperial Collections"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [
-"peafowl",
-"Pinus"
-],
-"heightCm": 142.9,
-"widthCm": 79.6,
-"enwiki": null
-},
-{
-"id": "Q138034582",
-"sitelinks": 1,
-"image": "Ito Fusuma-e.jpg",
-"title": "Cactus and Domestic Fowls",
-"description": "painting by Ito Jakuchu",
-"artist": "Itō Jakuchū",
-"artistId": "Q1240575",
-"artistBorn": "1716",
-"artistDied": "1800",
+"image": "Poet on a Mountaintop.jpg",
+"title": "Poet on a Mountaintop",
+"description": "painting by Shen Zhou",
+"artist": "Shen Zhou",
+"artistId": "Q558863",
+"artistBorn": "1427",
+"artistDied": "1509",
 "date": null,
 "collection": [],
 "location": [],
@@ -1245,528 +1032,123 @@
 "depicts": [],
 "heightCm": null,
 "widthCm": null,
+"enwiki": "Poet on a Mountaintop"
+},
+{
+"id": "Q120661591",
+"sitelinks": 1,
+"image": "Emaciated Horse and Groom.png",
+"title": "Majnun and the emaciated horse",
+"description": "Artist: Basawan. Gouache on paper, Mughal painting, 1612 CE",
+"artist": "Basawan",
+"artistId": "Q728311",
+"artistBorn": "1560",
+"artistDied": "1600",
+"date": "1612",
+"collection": [
+"Indian Museum"
+],
+"location": [
+"Indian Museum"
+],
+"movement": [],
+"genre": [
+"Mughal painting"
+],
+"medium": [
+"paper"
+],
+"depicts": [
+"Qays Ibn al-Mulawwah"
+],
+"heightCm": 26.8,
+"widthCm": 35.8,
 "enwiki": null
 },
 {
-"id": "Q107046850",
+"id": "Q20503317",
 "sitelinks": 1,
-"image": "長谷川等伯《松に秋草図》1592年頃、16世紀、桃山時代、智積院、京都.jpg",
-"title": "Pine Tree and Autumn Plants",
-"description": null,
-"artist": "Hasegawa Tōhaku",
-"artistId": "Q719668",
-"artistBorn": "1539",
-"artistDied": "1610",
-"date": null,
+"image": "Raden Saleh - Javanese Temple in Ruins - 1985.66.328,263 - Smithsonian American Art Museum.jpg",
+"title": "Javanese Temple in Ruins",
+"description": "painting by Raden Saleh",
+"artist": "Raden Saleh",
+"artistId": "Q1375979",
+"artistBorn": "1811",
+"artistDied": "1880",
+"date": "1860",
+"collection": [
+"Smithsonian American Art Museum"
+],
+"location": [
+"Smithsonian American Art Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"tree"
+],
+"heightCm": 187.0075,
+"widthCm": 105.41,
+"enwiki": null
+},
+{
+"id": "Q20503324",
+"sitelinks": 1,
+"image": "Raden Saleh - Six Horsemen Chasing Deer, 1860.jpg",
+"title": "Six Horsemen Chasing Deer",
+"description": "painting by Raden Saleh",
+"artist": "Raden Saleh",
+"artistId": "Q1375979",
+"artistBorn": "1811",
+"artistDied": "1880",
+"date": "1860",
+"collection": [
+"Smithsonian American Art Museum"
+],
+"location": [
+"Smithsonian American Art Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"horse",
+"man",
+"deer",
+"landscape",
+"mountain"
+],
+"heightCm": 187.96,
+"widthCm": 106.045,
+"enwiki": null
+},
+{
+"id": "Q48454248",
+"sitelinks": 1,
+"image": "Raden Saleh La Chasse au taureau sauvage.jpg",
+"title": "The Wild Bull Hunting",
+"description": "painting by Raden Saleh",
+"artist": "Raden Saleh",
+"artistId": "Q1375979",
+"artistBorn": "1811",
+"artistDied": "1880",
+"date": "1855",
 "collection": [],
 "location": [],
 "movement": [],
 "genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q110263240",
-"sitelinks": 1,
-"image": "Hishida shunso - Cat and Plum Blossoms - Google Art Project.jpg",
-"title": "Cat and Plum Blossoms",
-"description": "painting by Hishida Shunsō",
-"artist": "Hishida Shunsō",
-"artistId": "Q2113595",
-"artistBorn": "1874",
-"artistDied": "1911",
-"date": "1906",
-"collection": [
-"Adachi Museum of Art"
-],
-"location": [
-"Adachi Museum of Art"
-],
-"movement": [],
-"genre": [
-"Nihonga"
-],
-"medium": [],
-"depicts": [
-"cat",
-"blossom"
-],
-"heightCm": 118.0,
-"widthCm": 49.8,
-"enwiki": null
-},
-{
-"id": "Q107045354",
-"sitelinks": 1,
-"image": "Okyo Pines left.jpg",
-"title": "Pine Trees in the Snow",
-"description": null,
-"artist": "Maruyama Ōkyo",
-"artistId": "Q405444",
-"artistBorn": "1733",
-"artistDied": "1795",
-"date": null,
-"collection": [
-"Mitsui Memorial Museum"
-],
-"location": [
-"Mitsui Memorial Museum"
-],
-"movement": [],
-"genre": [
-"byōbu-e"
-],
-"medium": [],
-"depicts": [],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q5937103",
-"sitelinks": 1,
-"image": "Golestan palace springhouse.JPG",
-"title": "Golestan palace springhouse",
-"description": "painting by Kamal-ol-molk",
-"artist": "Kamal-ol-molk",
-"artistId": "Q1659496",
-"artistBorn": "1847",
-"artistDied": "1940",
-"date": "1889",
-"collection": [
-"Golestan Palace"
-],
-"location": [
-"Golestan Palace"
-],
-"movement": [],
-"genre": [
-"genre art"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Golestan Palace",
-"spring"
-],
-"heightCm": 65.0,
-"widthCm": 52.5,
-"enwiki": null
-},
-{
-"id": "Q15631045",
-"sitelinks": 1,
-"image": "Damavand village by Kamal-ol-molk.jpg",
-"title": "Damavand Village",
-"description": "painting by Kamal-ol-molk",
-"artist": "Kamal-ol-molk",
-"artistId": "Q1659496",
-"artistBorn": "1847",
-"artistDied": "1940",
-"date": "1915",
-"collection": [
-"Library, Museum and Document Center of Iran Parliament"
-],
-"location": [
-"Library, Museum and Document Center of Iran Parliament"
-],
-"movement": [],
-"genre": [],
 "medium": [
 "oil paint",
 "canvas"
 ],
 "depicts": [],
-"heightCm": 43.0,
-"widthCm": 58.0,
-"enwiki": null
-},
-{
-"id": "Q15631226",
-"sitelinks": 1,
-"image": "Azod al-Molk by Kamal-ol-molk.jpg",
-"title": "The Azod al-Molk",
-"description": "painting by Kamal-ol-molk",
-"artist": "Kamal-ol-molk",
-"artistId": "Q1659496",
-"artistBorn": "1847",
-"artistDied": "1940",
-"date": "c.1905",
-"collection": [
-"Library, Museum and Document Center of Iran Parliament"
-],
-"location": [
-"Library, Museum and Document Center of Iran Parliament"
-],
-"movement": [],
-"genre": [
-"portrait"
-],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"Ali Reza Khan Azod al-Molk"
-],
-"heightCm": 116.0,
-"widthCm": 89.0,
-"enwiki": null
-},
-{
-"id": "Q15631273",
-"sitelinks": 1,
-"image": "Kamal-ol-molk.JPG",
-"title": "The Kamal-ol-molk (Profile portrait)",
-"description": "painting by Kamal-ol-molk",
-"artist": "Kamal-ol-molk",
-"artistId": "Q1659496",
-"artistBorn": "1847",
-"artistDied": "1940",
-"date": "1927",
-"collection": [],
-"location": [
-"Sa'dabad Palace"
-],
-"movement": [],
-"genre": [
-"self-portrait",
-"portrait"
-],
-"medium": [],
-"depicts": [
-"Kamal-ol-molk"
-],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q15633390",
-"sitelinks": 1,
-"image": "Egyptian man by Kamal-ol-molk.jpg",
-"title": "The Egyptian man",
-"description": "painting by Kamal-ol-molk",
-"artist": "Kamal-ol-molk",
-"artistId": "Q1659496",
-"artistBorn": "1847",
-"artistDied": "1940",
-"date": "1898",
-"collection": [
-"Library, Museum and Document Center of Iran Parliament"
-],
-"location": [
-"Library, Museum and Document Center of Iran Parliament"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [],
-"heightCm": 54.5,
-"widthCm": 27.5,
-"enwiki": null
-},
-{
-"id": "Q15633522",
-"sitelinks": 1,
-"image": "Goldsmith from Baghdad.jpg",
-"title": "The Baqdadi goldsmith",
-"description": "painting by Kamal-ol-molk",
-"artist": "Kamal-ol-molk",
-"artistId": "Q1659496",
-"artistBorn": "1847",
-"artistDied": "1940",
-"date": "1901",
-"collection": [
-"Library, Museum and Document Center of Iran Parliament"
-],
-"location": [
-"Library, Museum and Document Center of Iran Parliament"
-],
-"movement": [],
-"genre": [],
-"medium": [
-"oil paint",
-"canvas"
-],
-"depicts": [
-"goldsmith"
-],
-"heightCm": 43.5,
-"widthCm": 53.5,
-"enwiki": null
-},
-{
-"id": "Q16074716",
-"sitelinks": 1,
-"image": "BaghShah.jpg",
-"title": "Bagh Shah Square",
-"description": "painting by Kamal-ol-molk",
-"artist": "Kamal-ol-molk",
-"artistId": "Q1659496",
-"artistBorn": "1847",
-"artistDied": "1940",
-"date": "1888",
-"collection": [],
-"location": [],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q113632072",
-"sitelinks": 1,
-"image": "Itō Jakuchū - Herbaceous peonies and butterflies (Colorful Realm of Living Beings).jpg",
-"title": "Herbaceous peonies and butterflies",
-"description": "painting by Itō Jakuchū",
-"artist": "Itō Jakuchū",
-"artistId": "Q1240575",
-"artistBorn": "1716",
-"artistDied": "1800",
-"date": "c.1758",
-"collection": [
-"Museum of the Imperial Collections"
-],
-"location": [
-"Museum of the Imperial Collections"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": 142.1,
-"widthCm": 79.7,
-"enwiki": null
-},
-{
-"id": "Q113632250",
-"sitelinks": 1,
-"image": "Itō Jakuchū - Mandarin ducks in the snow (Colorful Realm of Living Beings).jpg",
-"title": "Mandarin ducks in the snow",
-"description": "painting by Itō Jakuchū",
-"artist": "Itō Jakuchū",
-"artistId": "Q1240575",
-"artistBorn": "1716",
-"artistDied": "1800",
-"date": "1759",
-"collection": [
-"Museum of the Imperial Collections"
-],
-"location": [
-"Museum of the Imperial Collections"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": 141.8,
-"widthCm": 79.0,
-"enwiki": null
-},
-{
-"id": "Q131010308",
-"sitelinks": 1,
-"image": "Autumn Millet and Sparrows by Ito Jakuchu (Sannomaru Shozokan).jpg",
-"title": "Autumn Millet and Sparrows",
-"description": "painting by Itō Jakuchū",
-"artist": "Itō Jakuchū",
-"artistId": "Q1240575",
-"artistBorn": "1716",
-"artistDied": "1800",
-"date": "1759",
-"collection": [
-"Museum of the Imperial Collections"
-],
-"location": [
-"Museum of the Imperial Collections"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": 142.2,
-"widthCm": 80.1,
-"enwiki": null
-},
-{
-"id": "Q112071165",
-"sitelinks": 1,
-"image": "Three Women Playing Musical Instruments.jpg",
-"title": "Three Women Playing Musical Instruments",
-"description": "painting by Katsushika Ōi",
-"artist": "Katsushika Ōi",
-"artistId": "Q11621076",
-"artistBorn": "c.1800",
-"artistDied": "c.1866",
-"date": "1800",
-"collection": [
-"Museum of Fine Arts Boston"
-],
-"location": [
-"Museum of Fine Arts Boston"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q60477606",
-"sitelinks": 1,
-"image": "Katsushika Ōi - Operating on Guan Yu's Arm.jpg",
-"title": "Operating on Guan Yu's Arm",
-"description": "painting by Katsushika Ōi (Japanese, about 1800-after 1857) (1998.178)",
-"artist": "Katsushika Ōi",
-"artistId": "Q11621076",
-"artistBorn": "c.1800",
-"artistDied": "c.1866",
-"date": "1844",
-"collection": [
-"Cleveland Museum of Art"
-],
-"location": [
-"Cleveland Museum of Art"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [
-"Guan Yu",
-"Hua Tuo"
-],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q11530118",
-"sitelinks": 1,
-"image": "Soutatsu Matsushima.jpg",
-"title": "Waves at Matsushima",
-"description": "paintings by Tawaraya Sōtatsu and Ogata Kōrin",
-"artist": "Tawara Sōtatsu",
-"artistId": "Q1281252",
-"artistBorn": "c.1570",
-"artistDied": "c.1643",
-"date": "c.1650",
-"collection": [
-"Freer Gallery of Art",
-"Museum of Fine Arts Boston"
-],
-"location": [
-"Freer Gallery of Art"
-],
-"movement": [],
-"genre": [
-"byōbu-e"
-],
-"medium": [
-"folding screen"
-],
-"depicts": [],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q33162756",
-"sitelinks": 1,
-"image": "Waves at Matsushima.jpg",
-"title": "Waves at Matsushima",
-"description": "painting by Ogata Kōrin",
-"artist": "Ogata Kōrin",
-"artistId": "Q952938",
-"artistBorn": "1658",
-"artistDied": "1716",
-"date": "c.1800",
-"collection": [
-"Museum of Fine Arts Boston"
-],
-"location": [
-"Museum of Fine Arts Boston"
-],
-"movement": [],
-"genre": [
-"byōbu-e"
-],
-"medium": [
-"folding screen"
-],
-"depicts": [
-"wind wave"
-],
-"heightCm": 150.2,
-"widthCm": 367.8,
-"enwiki": null
-},
-{
-"id": "Q83562223",
-"sitelinks": 1,
-"image": "Yatsuhashi-zu Byōbu stuck up.jpg",
-"title": "Irises at Yatsuhashi (Eight Bridges)",
-"description": "folding screen by Ogata Kōrin (MET, 53.7.1, .2)",
-"artist": "Ogata Kōrin",
-"artistId": "Q952938",
-"artistBorn": "1658",
-"artistDied": "1716",
-"date": "c.1750",
-"collection": [
-"Metropolitan Museum of Art"
-],
-"location": [
-"Metropolitan Museum of Art"
-],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [
-"Eight Bridges",
-"Iris laevigata"
-],
-"heightCm": null,
-"widthCm": null,
-"enwiki": null
-},
-{
-"id": "Q123468762",
-"sitelinks": 1,
-"image": "Érable entouré d'herbes d'automne (détail) par Hasegawa Tōhaku.jpg",
-"title": "Maple Tree",
-"description": null,
-"artist": "Hasegawa Tōhaku",
-"artistId": "Q719668",
-"artistBorn": "1539",
-"artistDied": "1610",
-"date": "1593",
-"collection": [
-"Chishaku-in Temple"
-],
-"location": [
-"Chishaku-in Temple"
-],
-"movement": [],
-"genre": [
-"fusuma-e"
-],
-"medium": [],
-"depicts": [
-"Acer"
-],
 "heightCm": null,
 "widthCm": null,
 "enwiki": null
