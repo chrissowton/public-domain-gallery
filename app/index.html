@@ -390,6 +390,7 @@ body:has(#lc.show) #toast{bottom:84px}
 #tlBox input[type=range]::-moz-range-track{height:2px;background:var(--line)}
 #tlBox input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;pointer-events:auto;width:14px;height:18px;border-radius:4px;background:var(--gilt);border:2px solid #1a140a;margin-top:-8px;cursor:ew-resize}
 #tlBox input[type=range]::-moz-range-thumb{pointer-events:auto;width:10px;height:14px;border-radius:4px;background:var(--gilt);border:2px solid #1a140a;cursor:ew-resize}
+.scn{margin:.6em 0;padding:.5em .7em;border-left:3px solid var(--gilt);background:rgba(212,171,85,.08);font-size:.88em;color:var(--mute)}
 #tlTicks{position:relative;height:14px;font-size:11px;color:var(--mute)}
 #tlTicks span{position:absolute;transform:translateX(-50%);white-space:nowrap}
 #grid{grid-template-columns:repeat(5,minmax(0,1fr));gap:18px 16px;padding-top:10px}
@@ -569,7 +570,7 @@ body.showVisit #visit{display:flex}
      <div id="tlBox"><svg id="tlSvg" viewBox="0 0 280 40" preserveAspectRatio="none" aria-hidden="true"></svg><input type="range" id="tlA" aria-label="From year"><input type="range" id="tlB" aria-label="To year"></div>
      <div id="tlTicks" aria-hidden="true"></div>
     </div>
-    <div id="countRow"><div id="count">Loading the library…</div><button class="chip" id="fStudio" title="Your own notes and hotspots: see, back up and share them">✎ My studio <b id="stN"></b></button><button class="chip" id="fFav" aria-pressed="false" title="Only the paintings you have marked as favourites">♥ Favourites <b id="favN"></b></button><button class="chip" id="fHang" title="Hang every painting that matches the filters in one of your galleries">＋ Hang all in a gallery…</button><button class="chip" id="fDet" aria-pressed="false" title="Only paintings with close-up details">✦ Close-ups only</button><button class="chip" id="fMine" aria-pressed="false" title="Only paintings hung in your gallery">In my gallery</button></div>
+    <div id="countRow"><div id="count">Loading the library…</div><button class="chip" id="fStudio" title="Your own notes and hotspots: see, back up and share them">✎ My studio <b id="stN"></b></button><button class="chip" id="fFav" aria-pressed="false" title="Only the paintings you have marked as favourites">♥ Favourites <b id="favN"></b></button><button class="chip" id="fHang" title="Hang every painting that matches the filters in one of your galleries">＋ Hang all in a gallery…</button><button class="chip" id="fSc" aria-pressed="false" title="Only statues and other sculptures, which you can walk round in 3D">🗿 Statues only</button><button class="chip" id="fDet" aria-pressed="false" title="Only paintings with close-up details">✦ Close-ups only</button><button class="chip" id="fMine" aria-pressed="false" title="Only paintings hung in your gallery">In my gallery</button></div>
    </div>
    <div id="grid"></div>
   </section>
@@ -768,7 +769,7 @@ const hiURL=r=>"https://commons.wikimedia.org/wiki/Special:FilePath/"+encodeURIC
 function size(r){if(!r.h||!r.w)return null;return `${Math.round(r.h)} × ${Math.round(r.w)} cm`}
 function detailsHTML(r,full){
  const life=(r.ab||r.ad)?` <small>(${esc(r.ab||"?")}–${esc(r.ad||"?")})</small>`:"";
- const rows=[["Date",r.d],["Medium",(r.md||[]).join(", ")],["Size",r.k==="s"?(r.h?`${r.h} cm high`:null):size(r)],["3D scan",r.lic],["Collection",(r.c||[])[0]],["Location",(r.l||[])[0]&&(r.l[0]!==(r.c||[])[0])?r.l[0]:null],["Movement",(r.mv||[]).join(", ")],["Genre",(r.g||[]).join(", ")],["Shows",(r.dp||[]).slice(0,full?12:6).join(", ")]].filter(x=>x[1]);
+ const rows=[["Date",r.d],["Medium",(r.md||[]).join(", ")],["Size",r.sc?(r.h?`${r.h} cm high`:null):size(r)],["3D scan",r.lic],["Collection",(r.c||[])[0]],["Location",(r.l||[])[0]&&(r.l[0]!==(r.c||[])[0])?r.l[0]:null],["Movement",(r.mv||[]).join(", ")],["Genre",(r.g||[]).join(", ")],["Shows",(r.dp||[]).slice(0,full?12:6).join(", ")]].filter(x=>x[1]);
  const n=NOTES[r.id];
  let h=`<h3>${esc(r.t)}</h3><div class="who">${esc(r.a||"Unknown artist")}${life}</div>`;
  if(n&&full)h+=`<div class="about">${n.about.split("\n").map(p=>`<p>${esc(p)}</p>`).join("")}</div><button class="lcgo" data-lcgo="${esc(r.id)}">✦ Look closer: ${n.spots.length} details</button>`;
@@ -776,7 +777,7 @@ function detailsHTML(r,full){
  h+=`<dl>${rows.map(([k,v])=>`<dt>${k}</dt><dd>${esc(v)}</dd>`).join("")}</dl>`;
  if(n&&!full)h+=`<div class="hasd">✦ ${n.spots.length} close-up details to explore</div>`;
  if(full&&n&&n.src)h+=`${srcBlock(n)}`;
- if(full){const l=[];if(r.wk)l.push(`<a href="https://en.wikipedia.org/wiki/${encodeURIComponent(r.wk.replace(/ /g,"_"))}" target="_blank" rel="noopener">Read about it on Wikipedia</a>`);if(/^Q\d+$/.test(r.id))l.push(`<a href="https://www.wikidata.org/wiki/${esc(r.id)}" target="_blank" rel="noopener">Wikidata</a>`);if(r.f&&r.k==="s")l.unshift(`<a href="${fullURL(r)}" target="_blank" rel="noopener">Original 3D scan ↗</a>`);h+=`<div class="links">${l.join("")}</div>`}
+ if(full){const l=[];if(r.wk)l.push(`<a href="https://en.wikipedia.org/wiki/${encodeURIComponent(r.wk.replace(/ /g,"_"))}" target="_blank" rel="noopener">Read about it on Wikipedia</a>`);if(/^Q\d+$/.test(r.id))l.push(`<a href="https://www.wikidata.org/wiki/${esc(r.id)}" target="_blank" rel="noopener">Wikidata</a>`);if(r.f&&r.sc)l.unshift(`<a href="${fullURL(r)}" target="_blank" rel="noopener">Original 3D scan ↗</a>`);h+=`<div class="links">${l.join("")}</div>`}
  return h}
 // sources list; each source says which notes drew on it, e.g. "Notes 1, 2" (recorded in notes.json as sr / ar)
 function srcBlock(n){const runs=a=>{const o=[];for(let i=0;i<a.length;){let j=i;while(j+1<a.length&&a[j+1]===a[j]+1)j++;o.push(j-i>=2?a[i]+"–"+a[j]:a.slice(i,j+1).join(", "));i=j+1}return o.join(", ")};
@@ -872,7 +873,8 @@ function lcInfoHTML(id){const r=BY[id],n=NOTES[id],life=(r.ab||r.ad)?` (${esc(r.
  const head=`<h2>${esc(r.t)}</h2><div class="who">${esc(r.a||"Unknown artist")}${life}</div><div class="meta">${esc([r.d,(r.c||[])[0]].filter(Boolean).join(" · "))}</div><div id="lcAct"><button type="button" id="lcFav" aria-pressed="false">♡ Favourite</button><button type="button" id="lcStudio">✎ ${mine?"Edit in studio":"Studio"}</button><button type="button" id="lcPrint">🖨 Print</button><button type="button" id="lcShare" aria-haspopup="true">↗ Share</button><div id="shMenu" role="menu"></div></div>`;
  if(EDIT)return head+lcEditorHTML();
  const stud=(mine||shared)?`<div class="stud"><div class="studt">${shared&&!VIEWSTD.has(id)?`Shared studio version${SHARED.note.author?" by "+esc(SHARED.note.author):""}`:mine?"Your studio version":"Standard notes"}</div><p>${shared&&!VIEWSTD.has(id)?"Written by someone else, not the standard notes.":showing?"Written by you. Only you see it unless you share it.":"The standard notes are showing."}</p><div class="seg2"><button type="button" data-view="std" aria-pressed="${!showing}">Standard notes</button><button type="button" data-view="mine" aria-pressed="${!!showing}">${shared&&!mine?"Shared version":"Your version"}</button></div>${shared&&!mine&&showing?`<button type="button" class="stbtn" data-savesh="1">Save a copy to my studio</button>`:""}</div>`:"";
- return head+stud+(n?(n.about?`<div class="about">${n.about.split("\n").map(p=>`<p>${esc(p)}</p>`).join("")}</div>`:"")+(n.spots.length?`<h3>Details: click one, or a marker on the painting</h3><div class="dl">${n.spots.map((sp,i)=>`<button data-i="${i}"><i>${i+1}</i><div><b>${esc(sp.t||"Hotspot "+(i+1))}</b><span>${esc(sp.d)}${nxBtn(i,n.spots.length)}</span></div></button>`).join("")}</div>`:"")+(n.src&&n.src.length?`<div class="det">${srcBlock(n)}</div>`:""):`<p class="lcnone">Zoom in with the mouse wheel, by pinching, or with the + button, and drag to move around. Press “✎ Studio” to add your own notes and hotspots.</p>`)}
+ const scn=r.sc?`<p class="scn">🗿 A sculpture, shown from the front. The markers point to features of the figure as seen from this side; in a gallery room you can walk all the way round it in 3D.</p>`:"";
+ return head+scn+stud+(n?(n.about?`<div class="about">${n.about.split("\n").map(p=>`<p>${esc(p)}</p>`).join("")}</div>`:"")+(n.spots.length?`<h3>Details: click one, or a marker on the painting</h3><div class="dl">${n.spots.map((sp,i)=>`<button data-i="${i}"><i>${i+1}</i><div><b>${esc(sp.t||"Hotspot "+(i+1))}</b><span>${esc(sp.d)}${nxBtn(i,n.spots.length)}</span></div></button>`).join("")}</div>`:"")+(n.src&&n.src.length?`<div class="det">${srcBlock(n)}</div>`:""):`<p class="lcnone">Zoom in with the mouse wheel, by pinching, or with the + button, and drag to move around. Press “✎ Studio” to add your own notes and hotspots.</p>`)}
 function lcMarkers(){const n=NOTES[LC.id];
  $("lcMk").innerHTML=n?n.spots.map((sp,i)=>`<button class="mk" data-i="${i}" style="left:${sp.x*100}%;top:${sp.y*100}%" aria-label="${esc(sp.t)}">${i+1}</button>`).join(""):"";
  $("lcLab").innerHTML=(n&&innerWidth>800)?n.spots.map((sp,i)=>`<button class="lclab" data-i="${i}"><i>${i+1}</i><b>${esc(sp.t||"Hotspot "+(i+1))}</b><span>${esc(sp.d)}${nxBtn(i,n.spots.length)}</span></button>`).join(""):"";$("lcLines").innerHTML=""}
@@ -992,8 +994,11 @@ addEventListener("keydown",e=>{if(!LC.id)return;const n=NOTES[LC.id],hmOpen=$("h
 
 // ---------- library ----------
 let TAGS={};
-const F={fav:false,rec:null,mv:[],ar:[],kw:[],y0:null,y1:null,det:false,mine:false,q:""};
-const YMIN=1250,YMAX=1935,BIN=25;
+const F={sc:false,fav:false,rec:null,mv:[],ar:[],kw:[],y0:null,y1:null,det:false,mine:false,q:""};
+const YMIN=-500,YMAX=1935,BIN=25,YKNEE=1400,PKNEE=.16,YLOG=60;
+// Timeline scale: 1400 onwards is linear; before 1400 the years are squeezed on a log-style scale so antiquity fits at the left.
+const yPos=y=>{y=Math.max(YMIN,Math.min(YMAX,y));return y>=YKNEE?PKNEE+(1-PKNEE)*(y-YKNEE)/(YMAX-YKNEE):PKNEE*(1-Math.log1p((YKNEE-y)/YLOG)/Math.log1p((YKNEE-YMIN)/YLOG))};
+const yFromPos=p=>{if(p>=PKNEE)return Math.round(YKNEE+(p-PKNEE)/(1-PKNEE)*(YMAX-YKNEE));const y=YKNEE-YLOG*Math.expm1((1-p/PKNEE)*Math.log1p((YKNEE-YMIN)/YLOG));return Math.round(y/5)*5};
 const MVORDER=["Medieval and Gothic","Renaissance","Mannerism","Baroque","Ukiyo-e","Rococo","Neoclassicism","Romanticism","Pre-Raphaelite Brotherhood","Realism","Academic art","Orientalism","Barbizon School","Aesthetic Movement","Arts and Crafts Movement","Impressionism","Symbolism","Neo-Impressionism","Pointillism","Post-Impressionism","Nabis","Art Nouveau","Naïve art","Fauvism","Expressionism","Cubism","Futurism","Vorticism","Suprematism","Constructivism","Dadaism","De Stijl","Neoplasticism","Bauhaus","Art Deco","Modernism","Abstract art","Harlem Renaissance","New Objectivity","Regionalism","Surrealism","Social Realism","Abstract Expressionism","Botanical illustration","Classical antiquity","Non-Western art"];
 const PART=new Set(["van","von","de","da","del","della","di","le","la","du","der","den","ten","ter","el","al"]);
 const NAMEFIX={"Curtis's Botanical Magazine":["Curtis's Botanical Magazine",""],"after Myron":["Myron","after"],"Unknown Greek sculptor":["Unknown Greek sculptor",""],"Joseph Wright of Derby":["Wright of Derby","Joseph"],"Giuseppe Pellizza da Volpedo":["Pellizza da Volpedo","Giuseppe"],"Élisabeth Louise Vigée Le Brun":["Vigée Le Brun","Élisabeth Louise"],"Antonio da Correggio":["Correggio","Antonio da"],"Leonardo da Vinci":["Leonardo da Vinci",""],"Andrea del Verrocchio":["Verrocchio","Andrea del"],"Andrea del Sarto":["Andrea del Sarto",""],"Piero della Francesca":["Piero della Francesca",""],"Amadeo de Souza Cardoso":["de Souza Cardoso","Amadeo"],"Julio Romero de Torres":["Romero de Torres","Julio"],"Tivadar Csontváry Kosztka":["Csontváry Kosztka","Tivadar"],"Osman Hamdi Bey":["Osman Hamdi Bey",""],"Huang Gongwang":["Huang Gongwang",""],"El Greco":["El Greco",""],"Fra Angelico":["Fra Angelico",""]};
@@ -1001,19 +1006,19 @@ function nameParts(a){if(NAMEFIX[a])return NAMEFIX[a];let t=a.split(" "),suf="";
 const cap1=x=>x.charAt(0).toUpperCase()+x.slice(1);
 const artLabel=a=>{const [sn,gv]=nameParts(a);return cap1(sn)+(gv?", "+gv:"")};
 const yrText=y=>y<0?`${-y} BC`:String(y);
-const pass={fav:r=>!F.fav||FAVS.has(r.id),mv:r=>!F.mv.length||F.mv.some(m=>r.m.includes(m)),ar:r=>!F.ar.length||F.ar.includes(r.a),kw:r=>!F.kw.length||F.kw.some(k=>r.k.includes(k)),yr:r=>(F.y0===null||r.yr>=F.y0)&&(F.y1===null||r.yr<=F.y1),det:r=>!F.det||!!NOTES[r.id],mine:r=>!F.mine||roomOfItem(r.id)>=0,q:r=>!F.q||r.s.includes(F.q)};
+const pass={sc:r=>!F.sc||r.sc,fav:r=>!F.fav||FAVS.has(r.id),mv:r=>!F.mv.length||F.mv.some(m=>r.m.includes(m)),ar:r=>!F.ar.length||F.ar.includes(r.a),kw:r=>!F.kw.length||F.kw.some(k=>r.k.includes(k)),yr:r=>(F.y0===null||r.yr>=F.y0)&&(F.y1===null||r.yr<=F.y1),det:r=>!F.det||!!NOTES[r.id],mine:r=>!F.mine||roomOfItem(r.id)>=0,q:r=>!F.q||r.s.includes(F.q)};
 const PK=Object.keys(pass);
 const matches=r=>PK.every(k=>pass[k](r));
 const listWithout=ex=>LIB.filter(r=>PK.every(k=>k===ex||pass[k](r)));
 function tally(list,f){const c=new Map();for(const r of list)for(const v of f(r))c.set(v,(c.get(v)||0)+1);return c}
-const anyFilter=()=>!!(F.fav||F.rec||F.mv.length||F.ar.length||F.kw.length||F.q||F.det||F.mine||F.y0!==null||F.y1!==null);
+const anyFilter=()=>!!(F.sc||F.fav||F.rec||F.mv.length||F.ar.length||F.kw.length||F.q||F.det||F.mine||F.y0!==null||F.y1!==null);
 function renderFilters(){
  const cm=tally(listWithout("mv"),r=>r.m),ca=tally(listWithout("ar"),r=>[r.a]),ck=tally(listWithout("kw"),r=>r.k);
  setMS("mv","All movements",MVORDER.filter(m=>cm.get(m)||F.mv.includes(m)).map(m=>[m,m,cm.get(m)||0]));
  setMS("ar","All artists",[...new Set([...ca.keys(),...F.ar])].filter(Boolean).map(a=>[a,artLabel(a),ca.get(a)||0]).sort((x,y)=>x[1].localeCompare(y[1],"en",{sensitivity:"base"})));
  setMS("kw","All keywords",[...new Set([...ck.keys(),...F.kw])].map(k=>[k,k,ck.get(k)||0]).sort((x,y)=>x[0].localeCompare(y[0],"en",{sensitivity:"base"})));
  for(const [k,id] of [["mv","fwMv"],["ar","fwAr"],["kw","fwKw"]])$(id).classList.toggle("set",F[k].length>0);$("qw").classList.toggle("set",!!F.q);
- $("fDet").setAttribute("aria-pressed",F.det);$("fFav").setAttribute("aria-pressed",F.fav);$("favN").textContent=FAVS.size?`(${FAVS.size})`:"";$("fMine").setAttribute("aria-pressed",F.mine);
+ $("fDet").setAttribute("aria-pressed",F.det);$("fSc").setAttribute("aria-pressed",F.sc);$("fFav").setAttribute("aria-pressed",F.fav);$("favN").textContent=FAVS.size?`(${FAVS.size})`:"";$("fMine").setAttribute("aria-pressed",F.mine);
  $("fAll").disabled=!anyFilter();
  renderTimeline()}
 // timeline
@@ -1022,18 +1027,18 @@ function renderTimeline(){
  // Dots that would overlap are nudged up or down so busy years stay readable.
  const W=Math.max(120,$("tlBox").clientWidth),H=66,cy=H/2,lo=F.y0===null?YMIN:F.y0,hi=F.y1===null?YMAX:F.y1;
  const per=new Map();for(const r of listWithout("yr")){const y=Math.max(YMIN,Math.min(YMAX,Math.round(r.yr)));per.set(y,(per.get(y)||0)+1)}
- const mx=Math.max(2,...per.values()),RMIN=2.4,RMAX=9,xOf=y=>8+(y-YMIN)/(YMAX-YMIN)*(W-16);
+ const mx=Math.max(2,...per.values()),RMIN=2.4,RMAX=9,xOf=y=>8+yPos(y)*(W-16);
  const dots=[...per].map(([y,n])=>({y,n,x:xOf(y),r:RMIN+(RMAX-RMIN)*Math.sqrt((n-1)/(mx-1))})).sort((p,q)=>q.r-p.r||p.x-q.x),placed=[];
  for(const d of dots){let best=0,bs=1e9;const lim=cy-d.r-.5;
   search:for(let k=0;k<=30;k++)for(const sg of k?[-1,1]:[1]){const off=sg*k*1.4;if(Math.abs(off)>lim)break;let pen=0;for(const o of placed){if(Math.abs(o.x-d.x)>=d.r+o.r)continue;const ov=d.r+o.r-Math.hypot(o.x-d.x,o.cy-(cy+off));if(ov>0)pen+=ov}if(pen<bs-1e-6){bs=pen;best=off}if(bs===0)break search}
   d.cy=cy+best;placed.push(d)}
  $("tlSvg").setAttribute("viewBox",`0 0 ${W} ${H}`);$("tlSvg").setAttribute("preserveAspectRatio","xMinYMid meet");
- $("tlSvg").innerHTML=dots.map(d=>{const on=d.y>=lo&&d.y<=hi;return `<circle class="tld" data-y="${d.y}" cx="${d.x.toFixed(1)}" cy="${d.cy.toFixed(1)}" r="${d.r.toFixed(1)}" fill="${on?"#d4ab55":"#5a5240"}" fill-opacity="${on?.9:.7}" stroke="#15130f" stroke-width=".8"><title>${d.y<=YMIN?"1250 or earlier":d.y}: ${d.n} painting${d.n===1?"":"s"}</title></circle>`}).join("");
- const a=$("tlA"),b=$("tlB");a.min=b.min=YMIN;a.max=b.max=YMAX;a.step=b.step=5;if(document.activeElement!==a)a.value=lo;if(document.activeElement!==b)b.value=hi;
+ $("tlSvg").innerHTML=dots.map(d=>{const on=d.y>=lo&&d.y<=hi;return `<circle class="tld" data-y="${d.y}" cx="${d.x.toFixed(1)}" cy="${d.cy.toFixed(1)}" r="${d.r.toFixed(1)}" fill="${on?"#d4ab55":"#5a5240"}" fill-opacity="${on?.9:.7}" stroke="#15130f" stroke-width=".8"><title>${d.y<=YMIN?yrText(YMIN)+" or earlier":yrText(d.y)}: ${d.n} painting${d.n===1?"":"s"}</title></circle>`}).join("");
+ const a=$("tlA"),b=$("tlB");a.min=b.min=0;a.max=b.max=1000;a.step=b.step=1;if(document.activeElement!==a)a.value=Math.round(yPos(lo)*1000);if(document.activeElement!==b)b.value=Math.round(yPos(hi)*1000);
  $("tlTxt").textContent=(F.y0===null&&F.y1===null)?"All dates":`${F.y0===null?"Earliest":yrText(F.y0)} to ${F.y1===null?"1930s":yrText(F.y1)}`;
  $("tlReset").hidden=F.y0===null&&F.y1===null}
-{let tk="";for(let y=1300;y<=1900;y+=100)tk+=`<span style="left:${(y-YMIN)/(YMAX-YMIN)*100}%">${y}</span>`;$("tlTicks").innerHTML=tk}
-function tlInput(e){let lo=+$("tlA").value,hi=+$("tlB").value;if(lo>hi){if(e.target.id==="tlA"){lo=hi;$("tlA").value=lo}else{hi=lo;$("tlB").value=hi}}F.y0=lo<=YMIN?null:lo;F.y1=hi>=YMAX?null:hi;refresh(true)}
+{let tk="";for(const y of [-400,1000,1400,1600,1800])tk+=`<span style="left:${yPos(y)*100}%${y<0?";transform:none":""}">${y<0?-y+" BC":y===0?"1 AD":y}</span>`;$("tlTicks").innerHTML=tk}
+function tlInput(e){let lo=+$("tlA").value,hi=+$("tlB").value;if(lo>hi){if(e.target.id==="tlA"){lo=hi;$("tlA").value=lo}else{hi=lo;$("tlB").value=hi}}const y0=yFromPos(lo/1000),y1=yFromPos(hi/1000);F.y0=lo<=0?null:y0;F.y1=hi>=1000?null:y1;refresh(true)}
 $("tlA").oninput=tlInput;$("tlB").oninput=tlInput;
 $("tlSvg").addEventListener("click",e=>{const c=e.target.closest(".tld");if(!c)return;const y=+c.dataset.y;F.y0=y<=YMIN?null:y;F.y1=y>=YMAX?null:y;refresh(true)});
 addEventListener("resize",()=>{if($("tlBox").clientWidth)renderTimeline()});
@@ -1053,10 +1058,11 @@ for(const k in MSK){$(MSK[k][0]).onclick=()=>msOpen(k,$(MSK[k][1]).hidden);
 document.addEventListener("pointerdown",e=>{if(!e.target.closest(".ms"))msOpen(null,false)});
 addEventListener("keydown",e=>{if(e.key==="Escape"&&document.querySelector(".msp:not([hidden])")){msOpen(null,false);e.stopPropagation()}},true);
 $("fHang").onclick=()=>openHang(gridList.map(r=>r.id));
+$("fSc").onclick=()=>{F.sc=!F.sc;refresh()};
 $("fFav").onclick=()=>{F.fav=!F.fav;refresh()};
 $("fDet").onclick=()=>{F.det=!F.det;refresh()};$("fMine").onclick=()=>{F.mine=!F.mine;refresh()};
 document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-clr]");if(!b)return;const k=b.dataset.clr;F[k]=Array.isArray(F[k])?[]:"";if(k==="q"){$("q").value="";hideSug()}refresh();if(k==="q")$("q").focus()});
-$("fAll").onclick=()=>{F.rec=null;$("rq").value="";Object.assign(F,{fav:false,mv:[],ar:[],kw:[],y0:null,y1:null,det:false,mine:false,q:""});$("q").value="";hideSug();refresh()};
+$("fAll").onclick=()=>{F.rec=null;$("rq").value="";Object.assign(F,{sc:false,fav:false,mv:[],ar:[],kw:[],y0:null,y1:null,det:false,mine:false,q:""});$("q").value="";hideSug();refresh()};
 // search with suggestions
 let SUG=[],sugI=-1;
 function hideSug(){$("sug").classList.remove("show");$("q").setAttribute("aria-expanded","false");sugI=-1}
@@ -1109,7 +1115,7 @@ function renderGrid(reset){
  $("recMsg").textContent=F.rec?(gridList.length?`Showing the best ${gridList.length} of ${F.rec.found} painting${F.rec.found===1?"":"s"} that mention ${F.rec.terms.map(t=>"“"+t+"”").join(", ")}. Matching more of your words ranks higher.`:"Nothing matches those words with the filters you have set. Try other words or press Reset all."):"";const g=$("grid");
  if(reset){gridN=CHUNK;g.scrollTop=0}else gridN=Math.max(gridN,CHUNK);
  gridN=Math.min(gridN,gridList.length);const st=g.scrollTop;
- const bits=[];if(F.fav)bits.push("your favourites");if(F.rec)bits.unshift(`best matches for “${F.rec.terms.join(", ")}”`);if(F.q)bits.push(`matching “${F.q}”`);if(F.mv.length)bits.push(F.mv.join(" or "));if(F.ar.length)bits.push(F.ar.map(artLabel).join(" or "));if(F.kw.length)bits.push(F.kw.join(" or "));if(F.y0!==null||F.y1!==null)bits.push($("tlTxt").textContent);
+ const bits=[];if(F.sc)bits.push("statues and sculptures");if(F.fav)bits.push("your favourites");if(F.rec)bits.unshift(`best matches for “${F.rec.terms.join(", ")}”`);if(F.q)bits.push(`matching “${F.q}”`);if(F.mv.length)bits.push(F.mv.join(" or "));if(F.ar.length)bits.push(F.ar.map(artLabel).join(" or "));if(F.kw.length)bits.push(F.kw.join(" or "));if(F.y0!==null||F.y1!==null)bits.push($("tlTxt").textContent);
  $("count").textContent=`${gridList.length} painting${gridList.length===1?"":"s"}`+(bits.length?" · "+bits.join(" · "):"");
  {const h=$("fHang"),n=gridList.length;h.hidden=!n;h.textContent=n>CAP?`＋ Hang the first ${CAP} of these ${n} in a gallery…`:n===1?"＋ Hang this one in a gallery…":`＋ Hang all ${n} in a gallery…`}
  g.innerHTML=gridList.slice(0,gridN).map(tileHTML).join("")||`<div class="empty" style="grid-column:1/-1">No paintings match. Try loosening a filter, or press “All”.</div>`;g.scrollTop=st}
@@ -1613,7 +1619,7 @@ const hangY=(dm,ST)=>ST.dado?Math.min(ST.H-.55-OH(dm)/2,Math.max(1.85,OH(dm)/2+1
 const centreY=(dm,ST)=>ST.dado?Math.max(1.9,OH(dm)/2+1.2):Math.max(1.45,OH(dm)/2+.3);
 // Lay out one room. Positions: wall "L"|"R"|"E"; u = metres along the wall from the entrance end (for E: from the left corner); y = centre height.
 function layoutRoom(R,gal,last){
- const sc=R.items.filter(id=>BY[id]&&BY[id].k==="s");
+ const sc=R.items.filter(id=>BY[id]&&BY[id].sc);
  if(!sc.length)return Object.assign(layoutRoom0(R,gal,last),{floor:[]});
  const need=sc.length*2.8+2.4,R2=Object.assign({},R,{items:R.items.filter(id=>!sc.includes(id)),len:Math.max(R.len||(R.items.length>sc.length?D0:8),need)});
  const L=layoutRoom0(R2,gal,last),n=sc.length;
@@ -1979,7 +1985,7 @@ function engine(){
    introAt[k]={g,intro}}
   const c=Rm.items.filter(id=>BY[id]).length;
   const lightW=white||lum(col)>.5,ink=lightW?"#1d1710":"#f2eee6",sub=lightW?"#3b3125":"#e2d9c8",acc=lightW?"#7a5a1c":"#d4ab55";
-  const ns=Rm.items.filter(id=>BY[id]&&BY[id].k==="s").length,np=c-ns,cnt=[np?`${np} painting${np>1?"s":""}`:"",ns?`${ns} sculpture${ns>1?"s":""}`:""].filter(Boolean).join(" · ");
+  const ns=Rm.items.filter(id=>BY[id]&&BY[id].sc).length,np=c-ns,cnt=[np?`${np} painting${np>1?"s":""}`:"",ns?`${ns} sculpture${ns>1?"s":""}`:""].filter(Boolean).join(" · ");
   const wt2=textPlane([[`Room ${k+1}`,62,"600",acc],[Rm.name||`Room ${k+1}`,118,"600",ink]],2.5,.75,400);wt2.material.userData.own=1;wt2.material.userData.ownMap=1;
   {const eT=lay.items.filter(x=>x.wall==="E").reduce((a,x)=>Math.max(a,x.y+OH(x.dm)/2),0);
    if(!last){wt2.scale.setScalar(.5);wt2.position.set(0,Math.min(H-.22,(ST.doorH+.35+H)/2),z1+.212)}
@@ -2073,7 +2079,7 @@ function engine(){
  // a short summary (about 50–75 words) for the pop-up on the wall label
  function summaryOf(r){const n=NOTES[r.id];if(n&&n.about){const ps=n.about.split("\n").map(x=>x.trim()).filter(Boolean),sent=ps.join(" ").split(/(?<=[.!?])\s+(?=[A-Z"'(‘“])/);let out="",w=0;
    for(const x of sent){const k=x.trim().split(/\s+/).length;if(w>=40&&w+k>80)break;out+=(out?" ":"")+x.trim();w+=k;if(w>=75)break}return out}
-  const bits=[];const who=r.a&&r.a!=="Unknown artist"?r.a:"an unknown artist";bits.push(`${r.k==="s"?"A sculpture":"A work"} by ${who}${r.d?`, made in ${r.d}`:""}.`);
+  const bits=[];const who=r.a&&r.a!=="Unknown artist"?r.a:"an unknown artist";bits.push(`${r.sc?"A sculpture":"A work"} by ${who}${r.d?`, made in ${r.d}`:""}.`);
   if(r.ab||r.ad)bits.push(`${r.a} lived from ${r.ab||"?"} to ${r.ad||"?"}.`);if((r.mv||[]).length)bits.push(`It belongs to ${r.mv.slice(0,2).join(" and ")}.`);else if(r.p)bits.push(`It comes from the ${r.p.replace(/^the /i,"")}.`);
 
   return bits.join(" ")}
@@ -2187,7 +2193,7 @@ fetch("library.json",{cache:"no-cache"}).then(r=>r.json()).then(async data=>{
  try{INTROS=await (await fetch("intros.json",{cache:"no-cache"})).json()}catch(e){}
  try{TAGS=await (await fetch("tags.json",{cache:"no-cache"})).json()}catch(e){TAGS={}}
  LIB=data.paintings;STARTERS=await fetch("galleries.json").then(r=>r.ok?r.json():[]).catch(()=>[]);if(!STARTERS.length)STARTERS=data.starters||[];$("q").placeholder="Search…";
- for(const r of LIB){BY[r.id]=r;if(r.a&&!BY_ARTIST[r.a])BY_ARTIST[r.a]={ab:r.ab,ad:r.ad};r.y=(String(r.d||"").match(/\d{3,4}/)||[""])[0];{const t=TAGS[r.id]||{};r.yr=t.y??1800;r.m=t.m||[];r.k=t.k||[]}r.s=[r.t,r.a,r.p,...r.m,...r.k,...(r.mv||[]),...(r.dp||[]),...(r.g||[]),...(r.c||[]),r.d].join(" ").toLowerCase()}
+ for(const r of LIB){BY[r.id]=r;if(r.a&&!BY_ARTIST[r.a])BY_ARTIST[r.a]={ab:r.ab,ad:r.ad};r.y=(String(r.d||"").match(/\d{3,4}/)||[""])[0];{const t=TAGS[r.id]||{};r.yr=t.y??1800;r.m=t.m||[];r.sc=r.k==="s";r.k=r.sc?["sculpture","statue","3D",...(t.k||[])]:(t.k||[])}r.s=[r.t,r.a,r.p,...r.m,...r.k,...(r.mv||[]),...(r.dp||[]),...(r.g||[]),...(r.c||[]),r.d].join(" ").toLowerCase()}
  LIB.sort((x,y)=>x.yr-y.yr);
  for(const R of G.rooms)R.items=R.items.filter(id=>BY[id]);
  renderStarters();renderVisit();
