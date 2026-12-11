@@ -1,0 +1,48 @@
+name: Deploy to Hostinger
+
+# Uploads over FTPS with lftp, so it works on any Hostinger plan (no SSH needed).
+# Images: only files whose size differs are uploaded. Other files are re-sent (small).
+# Nothing is ever deleted on the server.
+# Repo secrets: HOSTINGER_FTP_HOST, HOSTINGER_FTP_USER, HOSTINGER_FTP_PASSWORD, HOSTINGER_FTP_DIR
+on:
+  push:
+    branches: [main]
+    paths:
+      - "app/**"
+      - "library/img/**"
+      - "library/sculpt/**"
+      - "scripts/build_pages.py"
+      - ".github/workflows/hostinger.yml"
+  workflow_dispatch:
+
+concurrency:
+  group: hostinger
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/build_pages.py
+      - run: sudo apt-get install -y lftp
+      - name: Upload
+        env:
+          H: ${{ secrets.HOSTINGER_FTP_HOST }}
+          U: ${{ secrets.HOSTINGER_FTP_USER }}
+          P: ${{ secrets.HOSTINGER_FTP_PASSWORD }}
+          D: ${{ secrets.HOSTINGER_FTP_DIR }}
+        run: |
+          lftp -u "$U","$P" "$H" <<EOF
+          set ftp:ssl-force true
+          set net:max-retries 5
+          set net:timeout 30
+          set cmd:fail-exit true
+          mirror -R --ignore-time --parallel=4 --verbose=1 _site/img "$D/img"
+          mirror -R --parallel=4 --exclude-glob .nojekyll --exclude-glob img/ --verbose=1 _site "$D"
+          bye
+          EOF

@@ -798,7 +798,7 @@ body.showVisit #visit{display:flex}
 const $=id=>document.getElementById(id);
 const COLORS=[["Oxblood","#6e2024"],["Bottle green","#22463a"],["Prussian blue","#1d3452"],["Plum","#47263f"],["Ochre","#6a5424"],["Slate","#3b434b"],["Stone","#a39a8c"],["Gallery white","#e6e1d8"]];
 const MAXR=8,MAXP=24;
-const BASE_URL="https://chrissowton.github.io/public-domain-gallery/";
+const BASE_URL=location.protocol.startsWith("http")?location.origin+location.pathname.replace(/[^/]*$/,""):"https://makeyourown.gallery/";
 let LIB=[],BY={},STARTERS=[],TH={},NOTES={};
 let SPOTS=true;try{SPOTS=localStorage.getItem("gm-spots")!=="off"}catch(e){}
 const STYLES=[["ng","Classical / Victorian","Damask walls, gilded frames, a skylit cove ceiling and rooms that change from marble to parquet to carpet."],["louvre","Grand gallery","Marble columns, arched doorways and a long vaulted skylight, like a palace gallery."],["frick","Heritage townhouse","Period panelling, rugs, wallpaper and a chandelier: a collector's house with a domestic atmosphere."],["modern","White cube","Minimalist and clinical: white walls, polished concrete and track lighting."],["industrial","Industrial","Exposed brick, steel beams, pipework and pendant lamps in a converted warehouse."],["brutalist","Brutalist","Board-marked concrete, a coffered ceiling and monumental geometry."],["contemporary","Contemporary architectural","A dramatic faceted ceiling with a slot of light, pale stone and sculptural furniture."],["scandinavian","Scandinavian","Light timber, chalk-white walls, slatted ceilings and natural materials."],["eclectic","Eclectic / alternative","Bold wallpaper, patterned tiles, coloured lamps and rugs, informal and playful."]];
