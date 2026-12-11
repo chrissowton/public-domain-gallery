@@ -34,7 +34,12 @@ if not CLASSES and os.environ.get("OUT", "").endswith("more_candidates.json") an
     for ln in open("data/more.request", encoding="utf-8"):
         if ln.startswith("classes:"):
             CLASSES = [c.strip() for c in ln[8:].split(",") if c.strip()]
-CLS = "VALUES ?cls { %s } ?item wdt:P31 ?cls;" % " ".join("wd:" + c for c in CLASSES) if CLASSES else "?item wdt:P31 wd:Q3305213;"
+if CLASSES == ["any"]:
+    CLS = "?item wdt:P31 ?anycls;"
+elif CLASSES:
+    CLS = "VALUES ?cls { %s } ?item wdt:P31 ?cls;" % " ".join("wd:" + c for c in CLASSES)
+else:
+    CLS = "?item wdt:P31 wd:Q3305213;"
 BODY = """
   %s wdt:P18 ?image; wdt:P170 ?creator; wikibase:sitelinks ?sl.
   FILTER(?sl >= %d)
