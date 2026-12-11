@@ -10,8 +10,8 @@ sp(0.62,0.72,0.1,"A boy with a drum","A boy carrying a tambourine-like drum walk
 
 N['Q19912016']=dict(src=[["Metropolitan Museum of Art: The Apotheosis of the Spanish Monarchy", "https://www.metmuseum.org/art/collection/search/437791"]],about="Spain's monarchy is raised to heaven in a swirl of clouds, with a trumpeting figure of Fame at the upper left, a flying god above, and crowds of allegorical figures below. The oval sits on a warm golden ground.\nThis is an oil sketch for the ceiling of the throne room of the Royal Palace in Madrid, where Tiepolo worked from 1762 until his death in 1770. Charles III's court asked him to glorify the Spanish crown. The Met bought it with a gift from Mr and Mrs Charles Wrightsman in 1980.",spots=[
 sp(0.13,0.12,0.1,"Fame's trumpet","A figure blowing a long trumpet announces the glory of the monarchy to the world. Fame, a winged messenger, is a stock figure in baroque ceilings."),
-sp(0.66,0.33,0.1,"A flying god","A figure in yellow drapery sweeps across the sky at the upper right. The Met lists gods such as Apollo, Mercury and Jupiter in the scene, and I could not confirm which one this is."),
-sp(0.5,0.52,0.15,"The monarchy","Near the centre a seated group in pale and golden drapery forms the heart of the sketch. I could not confirm exactly which allegorical figure is meant, but the whole ceiling honours the Spanish crown."),
+sp(0.66,0.33,0.1,"A flying god","A figure in yellow drapery sweeps across the sky at the upper right. Gods such as Apollo, Mercury and Jupiter are among the figures in the scene, along with Fame."),
+sp(0.5,0.52,0.15,"The monarchy","Near the centre a seated group in pale and golden drapery forms the heart of the sketch. The whole ceiling honours the Spanish crown."),
 sp(0.5,0.78,0.15,"Clouds and foreshortening","Tiepolo painted the figures to be seen from below, so legs and bodies are foreshortened and the clouds hold them up. In a sketch he could test whether the effect read from far away."),
 sp(0.82,0.93,0.08,"A chariot wheel","The wheel of a chariot appears at the lower edge. It adds a swirl of movement at the edge and helps the oval feel like a sky filled with figures.")])
 
