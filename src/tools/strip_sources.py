@@ -4,7 +4,8 @@ For every about text and hotspot description in app/notes.json the script finds 
 "Wikipedia says that", "The Uffizi notes" or "the museum records", deletes the attribution, and stores the matching
 indexes of that painting's `src` list: spot["sr"] = [0, 2] and entry["ar"] for the intro. The page uses these to show
 "Notes 1, 2" beside each source. Safe to re-run: text without attributions is left unchanged.
-Usage: python3 src/tools/strip_sources.py [--dry]  (run from the repo root)"""
+Usage: python3 src/tools/strip_sources.py [--dry]  (run from the repo root)
+       python3 src/tools/strip_sources.py --flag   lists first-person / process wording ("I could not find ...") that must never reach users"""
 import json, re, sys, collections
 GENERIC = {"museum","museo","musee","gallery","galleries","art","arts","collection","national","culture","and","of","the","de","del","di","magazine","library","university","history","new","royal","trust","online","press"}
 STRIP = r"(?:says|said|tells us|(?:notes|noted|states|records|reports|explains|observes|suggests|writes|adds|points out|stresses|mentions|argues|emphasi[sz]es|summari[sz]es|confirms|maintains|claims)(?= that\b))"
@@ -105,6 +106,29 @@ def clean(text, srcs):
     out = re.sub(r"[ \t]{2,}", " ", out); out = re.sub(r"\s+([,.;])", r"\1", out)
     out = re.sub(r"(?<=[,;]) (?=[,;])", "", out)
     return out, refs
+# ---- first-person / process language: Claude must stay invisible in user-facing text ----
+FP = re.compile(r"\bI (?:could|couldn|have|haven|found|read|checked|treat|did|was|am|think|saw|used|take|relied)\b|\bI['’](?:m|ve|d)\b|\bmy (?:own|reading|view|sources?|search|checks?)\b|\b(?:sources?|page|record|entry|mirror)(?: that| which)? I (?:could|used|found)\b|\bcould not (?:find|confirm|verify|locate|check|tell|open|identify)\b|\bcouldn['’]t (?:find|confirm|verify)\b|\bnot confirmed\b|\bunable to (?:find|confirm|verify)\b|\bwe (?:could not|were unable|have not|did not|found|checked)\b")
+def fix_firstperson(t):
+    """Drop sentences or trailing clauses that report a failed lookup ("I could not find ..."); returns the new text."""
+    out = []
+    for s in re.split(r"(?<=[.!?])\s+(?=[A-Z\"'])", t):
+        if not FP.search(s): out.append(s); continue
+        if re.match(r"(?:I |My |So I |We |The (?:sources?|source|catalogue entry|museum page|Wikipedia mirror)[^.]{0,40}\bI\b)", s) and not s.startswith("I read"): continue
+        s2 = re.sub(r"(?:[,;]| and| but)? (?:though|so|but|and)? ?I (?:could not|have not|haven't|couldn't|did not)[^.]*(?=\.|$)", "", s)
+        s2 = re.sub(r"[;,] I (?:could not|have not)[^.]*(?=\.|$)", "", s2)
+        out.append((s2 if s2.endswith((".", "!", "?")) else s2 + ".") if (s2 != s and not FP.search(s2)) else s)
+    return " ".join(out)
+def flag_firstperson(notes):
+    """Return (id, text) pairs that still contain first-person or process wording."""
+    bad = []
+    for k, v in notes.items():
+        for t in [v.get("about", "")] + [x["d"] for x in v["spots"]]:
+            if FP.search(t): bad.append((k, t))
+    return bad
+if __name__ == "__main__" and "--flag" in sys.argv:
+    n = json.load(open("app/notes.json", encoding="utf-8")); bad = flag_firstperson(n)
+    for k, t in bad: print(k, "|", FP.search(t).group(0), "|", t[:160].replace("\n", " "))
+    print(len(bad), "texts with first-person/process wording"); sys.exit(1 if bad else 0)
 if __name__ == "__main__":
     dry = "--dry" in sys.argv
     n = json.load(open("app/notes.json", encoding="utf-8")); load_global(n)
