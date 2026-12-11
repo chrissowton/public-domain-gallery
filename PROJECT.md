@@ -1,0 +1,75 @@
+# Gallery Maker: project guide
+
+Read this first, then HANDOFF.md for the detailed per-artist recipe. If the two disagree, this file (updated 2026-12-11) is the more recent.
+
+## What this is
+Gallery Maker is a 3D gallery builder for public-domain art. Users pick paintings from a library, arrange them in rooms, walk through in 3D and share a link.
+- Repo: `chrissowton/public-domain-gallery` (needs push access). Clone to `/home/claude/public-domain-gallery`; the helper scripts hard-code that path.
+- Live site: https://chrissowton.github.io/public-domain-gallery/, deployed from `app/` by the "Publish site to GitHub Pages" workflow on every push to `main` (takes about 2-8 minutes; the sandbox cannot open the site, so check `gh run list`).
+- There is also a Claude artifact (slug 87fad4f3-db09-46c6-a279-0c66998482b4). It is a frozen old snapshot. Do NOT update it. Work only on GitHub.
+
+## Standing rules from the owner
+- Work only on GitHub. One short status line per batch via SendUserMessage. No explanatory notes in chat. Keep going until told to stop.
+- Quality over speed; keep cost low. Look at the images first, write once.
+- Never `git add` `__pycache__` or `_site/`. Add specific files only (`src/notes/<batch>.py`, `app/notes.json`, plus whatever the step changed, e.g. `app/library.json`, `app/tp/more.json`, `app/tags.json`, `app/galleries.json`).
+- Commit messages end with `Co-Authored-By: Claude <noreply@anthropic.com>`. Push with `git -c push.negotiate=true push -q origin HEAD:main`.
+- Paraphrase sources; at most one quote per source and under 15 words.
+- Only public-domain art. HANDOFF.md says artist died before 1956 (Brâncuși, d. 1957, was skipped on that basis). README.md still says 1926, which is outdated.
+- Sensitive subjects (nudes, minors, violence): write about composition, colour, setting and provenance only. Skip self-harm details and speculation about sitters.
+- Do not invent facts. Hedge anything unverified.
+
+## Current state (verified 2026-12-11)
+- Library: 1250 paintings in `app/library.json`; every one has an entry in `app/notes.json` (1250 entries).
+- By period label: Impressionist era and after 693, Modern art to 1930 202, Renaissance 75, Baroque and Golden Age 75, Botanical prints 57, Medieval and early Renaissance 55, Romantic era 55, Rococo and Enlightenment 30, Sculpture 8.
+- Artists added most recently, with notes: Renoir, Cézanne, Pissarro, Sisley, Degas, Manet, Gauguin, Morisot, Caillebotte, Van Gogh, Franz Marc, Max Beckmann, Frederic Leighton (batches b15a-b26c).
+- The site has three tabs: Visit galleries (30 galleries from `app/galleries.json`), Browse paintings (filters by movement, artist, keyword; timeline), Design a gallery.
+- Not yet started unless asked: custom short links, "My galleries" list, more sculpture, Ko-fi link, library label fixes listed in HANDOFF.md.
+
+## Notes: the data and the hard limits
+Each painting has `about` (intro text) and `spots` (hotspots) in `app/notes.json`. Sources live in `src/notes/<batch>.py` (a dict `N`: painting id -> `dict(src=[[title,url]], about=..., spots=[sp(x,y,r,title,description), ...])`). `python3 src/tools/merge.py <batch> ...` validates and merges into `app/notes.json`.
+
+`merge.py` flags (prints `flag <id> <words> <paragraphs> [spot word counts]`) anything outside:
+- `about`: 85-128 words and exactly 2 paragraphs (separated by a newline).
+- 4-12 spots per painting.
+- each spot description 24-48 words.
+A clean merge prints only the total (currently 1250). Fix every flag before committing.
+
+House style (from HANDOFF.md; targets, not enforced by the script):
+- `about`: about 90-120 words in 2 paragraphs. Paragraph 1 says what the painting is (subject, genre, symbolism). Paragraph 2 gives its history (commission, scandal, theft, influence, rediscovery). Avoid "X painted this in YEAR" openings and museum/size/medium boilerplate.
+- Hotspots: 4-7 per painting, 30-45 words each, aiming 28-38 from the start.
+Actual library today: 4 spots on 136 paintings, 5 on 458, 6 on 551, 7 on 102, 8 on 3; spot descriptions run 24-46 words (mean about 31).
+
+## Hotspots: what they must say (this matters)
+A hotspot is a circle on the image (x, y = fractions of width and height; r = fraction of the larger side) with a title and a description.
+- The description must tell the viewer something they cannot see by looking: history, technique, materials, symbolism, the sitter or story, a change the artist made, provenance, critical reception.
+- Never describe where the spot is ("in the upper left", "at the right edge") and never pad to reach 24 words. Add a real fact instead. (In an earlier pass, batches b18b onward were padded with stock sentences such as "It sits in the upper left of the picture." The owner objected: location information is not interesting. All of it has been rewritten.)
+- The title and the text must agree. If the text is about something other than the title (for example provenance), retitle it (`retitle.py`).
+- Prefer a spot anchored on the thing it talks about. Some rewritten spots now carry provenance or date facts under titles like "Provenance" or "Restoration" while the circle still sits where the earlier, purely visual spot was. Their markers are therefore not meaningful positions. Moving those circles or merging them into one is an open improvement.
+- Facts come from `data/wiki/<id>.txt` (Wikipedia text, first line = title), museum catalogues and what you can verify. The rewrite pass used the wiki text, the existing `about` and general knowledge and did not independently fact-check every sentence. A fact-check pass with `src/tools/g.py` (`g(id, *regex)`, run from `src/tools`) is still worthwhile.
+
+## Tools (all in `src/tools/`, all use absolute paths under /home/claude/public-domain-gallery)
+- `merge.py`: validate + merge batches (above).
+- `note_hdr.py`: copy to /tmp; defines `add(id, about, spots, src)` and `build('b27a')`, which writes `src/notes/b27a.py`. Each spot is `(x, y, r, title, desc)`.
+- `sheet.py`: `sheet(ids, out)` makes a contact sheet with a tenths grid; `sheet(ids, out, {id: spots})` draws numbered red circles for overlay checks.
+- `art.py`, `g.py`, `ext.py`: read Wikipedia text and fact-check against it.
+- `dump.py <batch> [wiki_chars] [id,id]`: prints about, spots and wiki text for review.
+- `patch.py <batch> <patchfile>`: rewrite descriptions/titles or delete spots in an existing batch (see its docstring).
+- `retitle.py <batch> <titlefile>`: change titles only.
+- `titlecheck.py <batch> ...`: heuristic list of spots whose text may no longer match the title.
+
+## Adding a new artist (summary; full recipe in HANDOFF.md under "Adding new paintings")
+1. `data/more.request` = `names:<Artist>`; push. The "Build painting library" workflow writes `data/more_candidates.json` (overwritten every time).
+2. Choose about 44 candidates (with a collection, not fragments, not already in `app/library.json`, artist died before 1956); write `data/more_selected.json` as `[{"id","image"}]`; push. The bot downloads `library/img` and `library/thumb`.
+3. `data/wiki.request` = `{id: enwiki title}`; push; the bot writes `data/wiki/<id>.txt`. Ids with no wiki text need web search.
+4. After each bot commit: `git stash -q; git pull -q --rebase; git stash pop -q`.
+5. Per batch of about 11: view contact sheets, research, write the batch file with `note_hdr.py`.
+6. `python3 scripts/add_more.py "<period label>" <ids of the batch>` BEFORE merging; then `python3 src/tools/merge.py <batch>` until clean.
+7. View overlays, fix positions, then run `python3 scripts/tag.py` and `python3 scripts/galleries.py` (and `scripts/presets.py` if it still exists in the repo; the HANDOFF mentions it but it is not present in `scripts/` now).
+8. `git add` the specific files, commit, push, check the Pages run.
+Period labels: Medieval and early Renaissance, Renaissance, Baroque and Golden Age, Rococo and Enlightenment, Romantic era, Impressionist era and after, Modern art to 1930, Botanical prints, Sculpture.
+
+## Known gaps and cautions
+- HANDOFF.md's older sections ("Next jobs", "Remaining no-article ids", the 587-entry state line) are historical and no longer true; every painting now has notes.
+- Batches b9a, b9b, b11n, b12g, b13b, b13c were checked for the stock filler and have none, but were not otherwise reviewed in the rewrite.
+- After the rewrite no overlays were re-viewed; positions are unchanged from before.
+- The title/text agreement was fixed with a heuristic plus manual retitling; a few mismatches may remain.

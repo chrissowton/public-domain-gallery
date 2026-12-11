@@ -1,17 +1,18 @@
 # Gallery Maker: handoff
 
+> Newer summary: see PROJECT.md (2026-12-11). The sections "Next jobs" and "Remaining no-article ids" below are historical: all 1250 paintings now have notes.
+
 Live site: https://chrissowton.github.io/public-domain-gallery/ (deployed from `app/` by GitHub Pages on push to main).
 Artifact (slug 87fad4f3-db09-46c6-a279-0c66998482b4) mirrors `app/notes.json`.
 
 ## State
 - Latest (Dec 2026): library 1250 paintings. Added Franz Marc (33), Max Beckmann (10), Frederic Leighton (34 candidates found, 33 new) with notes in src/notes/b25a-d and b26a-c. Brâncuși skipped (died 1957, not public domain). Tags/galleries regenerated.
-- `app/notes.json`: 587 entries. All 182 Wikipedia-article paintings are done, plus 33 botanical plates (Redouté, Merian, Thornton, Besler).
-- 80 paintings still have no notes (list below). After those: Part 1 (rewrite ~340 old-style notes).
+- `app/notes.json`: 1250 entries, one for every painting in the library (this line previously said 587).
 - Not to start unless asked: custom short links/domain, "My galleries" list, more sculpture, Ko-fi link, library label fixes (Colossus attributed to Goya; Bonaparte Before the Sphinx dated 1886; Murillo's Los Venerables c.1678; Van Dyck's St Antoine 1633).
 
 ## House style
 - `about`: 90-120 words, 2 paragraphs. P1 = what the painting is (subject, genre, symbolism). P2 = history (commission, scandal, theft, influence, rediscovery). No "X painted this in YEAR" openings; no museum/size/medium boilerplate.
-- 4-7 hotspots, each 30-45 words, going beyond what is visible, never trivial.
+- 4-7 hotspots, each 30-45 words, going beyond what is visible, never trivial and never a description of where the spot is. (merge.py itself allows 4-12 spots of 24-48 words.)
 - Paraphrase sources; at most one short quote (<15 words) per source.
 - Sensitive subjects (nudes, minors): spots on composition, colour, setting, provenance, not bodies.
 - Only public-domain art (artist died before 1956). Not Picasso etc.
