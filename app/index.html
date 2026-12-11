@@ -107,6 +107,7 @@ main{display:grid;grid-template-columns:minmax(0,2fr) minmax(360px,1fr);min-heig
 .det .spotbox b{display:block;margin-bottom:4px}
 .det .srcs{margin-top:14px;font-size:13px;display:grid;gap:4px}
 .det .srcs b{font-size:13px;color:var(--mute);font-weight:600}
+.srcs .srcn{display:block;color:var(--mute);font-size:12px;margin:-2px 0 4px}
 .stys{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .stys button{text-align:left;border:1px solid var(--line);background:var(--bg2);border-radius:10px;padding:10px;min-height:44px;display:grid;gap:3px}
 .stys button b{font-size:14px;font-weight:600}
@@ -271,7 +272,7 @@ main{display:grid;grid-template-columns:minmax(0,2fr) minmax(360px,1fr);min-heig
 #lcStage.mag,#lcStage.mag.drag{cursor:none}
 body:has(#lc.show) #toast{bottom:84px}
 #lcMag[aria-pressed=true]{background:var(--gilt);color:#1a140c;border-color:var(--gilt)}
-.nx{display:inline-block;margin-top:10px;padding:7px 14px;border-radius:999px;border:1px solid var(--gilt);color:var(--gilt);font-style:normal;font-weight:600;font-size:13.5px;cursor:pointer}
+.nx{display:block;width:max-content;margin:10px 0 0 auto;padding:2px 14px 4px;border-radius:999px;border:1px solid var(--gilt);color:var(--gilt);font-style:normal;font-weight:600;font-size:13px;line-height:1.2;white-space:nowrap;cursor:pointer}.nx b{font-size:1.5em;line-height:.8;font-weight:600;margin-left:3px;vertical-align:-1px}
 .nx:hover{background:var(--gilt);color:#1a140a}
 #lcSide{overflow:auto;padding:22px 20px 30px;border-left:1px solid var(--line);background:var(--bg)}
 #lcSide h2{font-size:26px;padding-right:44px}
@@ -742,9 +743,12 @@ function detailsHTML(r,full){
  else if(full)h+=`<button class="lcgo" data-lcgo="${esc(r.id)}">🔍 Zoom in close</button>`;
  h+=`<dl>${rows.map(([k,v])=>`<dt>${k}</dt><dd>${esc(v)}</dd>`).join("")}</dl>`;
  if(n&&!full)h+=`<div class="hasd">✦ ${n.spots.length} close-up details to explore</div>`;
- if(full&&n&&n.src)h+=`<div class="srcs"><b>Sources and further reading</b>${n.src.map(([l,u])=>u.startsWith("https://")?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(l)}</a>`:"").join("")}</div>`;
+ if(full&&n&&n.src)h+=`${srcBlock(n)}`;
  if(full){const l=[];if(r.wk)l.push(`<a href="https://en.wikipedia.org/wiki/${encodeURIComponent(r.wk.replace(/ /g,"_"))}" target="_blank" rel="noopener">Read about it on Wikipedia</a>`);if(/^Q\d+$/.test(r.id))l.push(`<a href="https://www.wikidata.org/wiki/${esc(r.id)}" target="_blank" rel="noopener">Wikidata</a>`);if(r.f&&r.k==="s")l.unshift(`<a href="${fullURL(r)}" target="_blank" rel="noopener">Original 3D scan ↗</a>`);h+=`<div class="links">${l.join("")}</div>`}
  return h}
+// sources list; each source says which notes drew on it, e.g. "Notes 1, 2" (recorded in notes.json as sr / ar)
+function srcBlock(n){const used=i=>{const o=[];if((n.ar||[]).includes(i))o.push("Introduction");const k=(n.spots||[]).map((sp,j)=>(sp.sr||[]).includes(i)?j+1:0).filter(Boolean);if(k.length)o.push((k.length>1?"Notes ":"Note ")+k.join(", "));return o.join(" · ")};
+ return `<div class="srcs"><b>Sources and further reading</b>${n.src.map(([l,u],i)=>u.startsWith("https://")?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(l)}</a>${used(i)?`<span class="srcn">${esc(used(i))}</span>`:""}`:"").join("")}</div>`}
 const tip=$("tip");
 function placeTip(x,y,av,an){const w=tip.offsetWidth,h=tip.offsetHeight,W=innerWidth,H=innerHeight,m=10,c=[];
  if(an){const ax=an.left>(av?(av.left+av.right)/2:0);c.push(ax?[an.right+14,an.top-12]:[an.left-w-14,an.top-12],[an.left-(ax?0:w-(an.right-an.left)),an.bottom+12],[an.left-(ax?0:w-(an.right-an.left)),an.top-h-12],ax?[an.left-w-14,an.top]:[an.right+14,an.top])}
@@ -790,12 +794,12 @@ function lcSel(i,anim=true){const n=NOTES[LC.id];LC.sel=i;for(const b of $("lcIn
  const sp=n.spots[i],m=Math.min(LC.bw,LC.bh),rad=sp.r*m;ring.style.left=(sp.x*LC.bw-rad)+"px";ring.style.top=(sp.y*LC.bh-rad)+"px";ring.style.width=ring.style.height=2*rad+"px";ring.classList.add("show");
  const k=Math.max(1.4,Math.min(6,.42*Math.min(LC.SW,LC.SH)/(2*rad)));LC.k=k;LC.X=LC.SW/2-k*sp.x*LC.bw;LC.Y=LC.SH/2-k*sp.y*LC.bh;lcApply(anim);
  const b=$("lcInfo").querySelector(`.dl button[data-i="${i}"]`);if(b)b.scrollIntoView({block:"nearest",behavior:"smooth"})}
-const nxBtn=(i,n)=>n>1?`<em class="nx" role="button" data-nx="${i}">${i<n-1?"Next hotspot ›":"Back to the first ›"}</em>`:"";
+const nxBtn=(i,n)=>n>1?`<em class="nx" role="button" data-nx="${i}">Next<b>›</b></em>`:"";
 function openLC(id,spot){const r=BY[id];if(!r)return;$("lc").classList.add("show");if(LM.on)lcMagSet(false);LC.id=id;LC.hi=false;const fl=$("lcFull");if(r.f){fl.href="#";fl.removeAttribute("target");fl.textContent="Full resolution";fl.title="Load the sharpest version and zoom in";fl.onclick=e=>{e.preventDefault();let n=0;while(LC.k<2.4&&n++<6)$("lcIn").click();LC.hi=false;lcHi()};fl.hidden=false}else fl.hidden=true;const n=NOTES[id];hideTip();
  $("lcImg").src=TH[id]||"";const big=new Image();big.onload=()=>{if(LC.id===id)$("lcImg").src=big.src};imgURL(id).then(u=>{if(u)big.src=u});
  const life=(r.ab||r.ad)?` (${esc(r.ab||"?")}–${esc(r.ad||"?")})`:"";
  $("lcInfo").innerHTML=`<h2>${esc(r.t)}</h2><div class="who">${esc(r.a||"Unknown artist")}${life}</div><div class="meta">${esc([r.d,(r.c||[])[0]].filter(Boolean).join(" · "))}</div>`+
-  (n?`<div class="about">${n.about.split("\n").map(p=>`<p>${esc(p)}</p>`).join("")}</div><h3>Details: click one, or a marker on the painting</h3><div class="dl">${n.spots.map((sp,i)=>`<button data-i="${i}"><i>${i+1}</i><div><b>${esc(sp.t)}</b><span>${esc(sp.d)}${nxBtn(i,n.spots.length)}</span></div></button>`).join("")}</div>`+(n.src?`<div class="det"><div class="srcs"><b>Sources and further reading</b>${n.src.map(([l,u])=>u.startsWith("https://")?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(l)}</a>`:"").join("")}</div></div>`:""):`<p class="lcnone">Zoom in with the mouse wheel, by pinching, or with the + button, and drag to move around. For the finest detail, “Full size ↗” opens the original photograph, often many thousands of pixels across.</p>`);
+  (n?`<div class="about">${n.about.split("\n").map(p=>`<p>${esc(p)}</p>`).join("")}</div><h3>Details: click one, or a marker on the painting</h3><div class="dl">${n.spots.map((sp,i)=>`<button data-i="${i}"><i>${i+1}</i><div><b>${esc(sp.t)}</b><span>${esc(sp.d)}${nxBtn(i,n.spots.length)}</span></div></button>`).join("")}</div>`+(n.src?`<div class="det">${srcBlock(n)}</div>`:""):`<p class="lcnone">Zoom in with the mouse wheel, by pinching, or with the + button, and drag to move around. For the finest detail, “Full size ↗” opens the original photograph, often many thousands of pixels across.</p>`);
  $("lcMk").innerHTML=n?n.spots.map((sp,i)=>`<button class="mk" data-i="${i}" style="left:${sp.x*100}%;top:${sp.y*100}%" aria-label="${esc(sp.t)}">${i+1}</button>`).join(""):"";
  $("lcLab").innerHTML=(n&&innerWidth>800)?n.spots.map((sp,i)=>`<button class="lclab" data-i="${i}"><i>${i+1}</i><b>${esc(sp.t)}</b><span>${esc(sp.d)}${nxBtn(i,n.spots.length)}</span></button>`).join(""):"";$("lcLines").innerHTML="";
  $("lc").classList.add("show");setSpots(SPOTS);lcLayout();lcFit(false);if(spot>=0)setTimeout(()=>lcSel(spot),60);else LC.sel=-1;$("lcX").focus()}

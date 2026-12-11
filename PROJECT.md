@@ -73,3 +73,6 @@ Period labels: Medieval and early Renaissance, Renaissance, Baroque and Golden A
 - Batches b9a, b9b, b11n, b12g, b13b, b13c were checked for the stock filler and have none, but were not otherwise reviewed in the rewrite.
 - After the rewrite no overlays were re-viewed; positions are unchanged from before.
 - The title/text agreement was fixed with a heuristic plus manual retitling; a few mismatches may remain.
+
+## Notes must not name their sources in the text (owner rule, 2026-12-11)
+Never write "Wikipedia says ...", "The Uffizi notes ..." or similar in `about` or hotspot descriptions: state the fact directly. Sources belong in `src`. After merging a new batch, run `python3 src/tools/strip_sources.py` from the repo root: it removes any such attributions that slipped in and records which sources each note used (`sr` on spots, `ar` on the intro), which the page shows as "Notes 1, 2" beside each source.
