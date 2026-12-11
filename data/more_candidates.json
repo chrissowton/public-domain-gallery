@@ -1,5 +1,158 @@
 [
 {
+"id": "Q252485",
+"sitelinks": 63,
+"image": "Katsushika Hokusai - The Great Wave off the Coast of Kanagawa LCCN2008660568.jpg",
+"title": "The Great Wave off Kanagawa",
+"description": "woodblock print by Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "c.1900",
+"collection": [
+"Tokyo National Museum",
+"Rijksmuseum"
+],
+"location": [],
+"movement": [],
+"genre": [
+"ukiyo-e",
+"meisho-e",
+"nishiki-e"
+],
+"medium": [
+"paper",
+"Prussian blue"
+],
+"depicts": [
+"Mount Fuji",
+"Tokyo Bay",
+"Oshiokuribune",
+"rogue wave"
+],
+"heightCm": 26.0,
+"widthCm": 38.0,
+"enwiki": "The Great Wave off Kanagawa"
+},
+{
+"id": "Q227494",
+"sitelinks": 44,
+"image": "Red Fuji southern wind clear morning.jpg",
+"title": "Thirty-six Views of Mount Fuji",
+"description": "woodblock printing series by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "1830",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [
+"Mount Fuji"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": "Thirty-six Views of Mount Fuji"
+},
+{
+"id": "Q2717022",
+"sitelinks": 34,
+"image": "Tako to ama retouched.jpg",
+"title": "The Dream of the Fisherman's Wife",
+"description": "woodcut design by Japanese artist Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "1820",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"nude",
+"tentacle erotica",
+"shunga"
+],
+"medium": [
+"wood",
+"paper"
+],
+"depicts": [
+"nudity",
+"woman",
+"Octopoda",
+"ama",
+"nude swimming",
+"female pubic hair",
+"cunnilingus",
+"sea bathing",
+"zoophilia"
+],
+"heightCm": 16.51,
+"widthCm": 22.23,
+"enwiki": "The Dream of the Fisherman's Wife"
+},
+{
+"id": "Q3565037",
+"sitelinks": 24,
+"image": "Katsushika Hokusai - Fine Wind, Clear Morning (Gaifū kaisei) - Google Art Project.jpg",
+"title": "Fine Wind, Clear Morning",
+"description": "wood block print by Japanese artist Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "1830",
+"collection": [
+"Tokyo Fuji Art Museum",
+"MOA Museum of Art"
+],
+"location": [],
+"movement": [],
+"genre": [
+"landscape painting",
+"meisho-e",
+"ukiyo-e"
+],
+"medium": [],
+"depicts": [
+"Red Fuji",
+"cirrocumulus",
+"mountain ridge",
+"sunny"
+],
+"heightCm": 25.72,
+"widthCm": 38.0,
+"enwiki": "Fine Wind, Clear Morning"
+},
+{
+"id": "Q2489747",
+"sitelinks": 15,
+"image": "Hokusai-MangaBathingPeople.jpg",
+"title": "Hokusai Manga",
+"description": "series of prints by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "1814",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"e-dehon"
+],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": "Hokusai Manga"
+},
+{
 "id": "Q18173384",
 "sitelinks": 10,
 "image": "Lightnings below the summit.jpg",
@@ -28,6 +181,32 @@
 "heightCm": null,
 "widthCm": null,
 "enwiki": "Thunderstorm Beneath the Summit"
+},
+{
+"id": "Q2944321",
+"sitelinks": 7,
+"image": "MET LC-JIB 158 a c a 001.jpg",
+"title": "One Hundred Views of Mt. Fuji",
+"description": "Series of ukiypo-e prints created by Hokusai from 1834 to 1840",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": null,
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"ukiyo-e",
+"meisho-e"
+],
+"medium": [],
+"depicts": [
+"Mount Fuji"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": "One Hundred Views of Mount Fuji"
 },
 {
 "id": "Q17227585",
@@ -62,6 +241,31 @@
 "heightCm": null,
 "widthCm": null,
 "enwiki": "Kajikazawa in Kai Province"
+},
+{
+"id": "Q60520610",
+"sitelinks": 6,
+"image": "Hokusai Kohada Koheiji.jpg",
+"title": "One Hundred Ghost Stories",
+"description": "series of woodblock prints by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": null,
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"ukiyo-e",
+"nishiki-e",
+"yōkaiga"
+],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": "One Hundred Ghost Stories"
 },
 {
 "id": "Q18173387",
@@ -127,6 +331,55 @@
 "heightCm": null,
 "widthCm": null,
 "enwiki": "A View of Mount Fuji Across Lake Suwa"
+},
+{
+"id": "Q60228610",
+"sitelinks": 5,
+"image": "A Tour of the Waterfalls of the Provinces-Shimotsuke Kurokamiyama Kirihurino Taki.jpg",
+"title": "A Tour of the Waterfalls of the Provinces",
+"description": "series of woodblock prints by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": null,
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"woodcut print"
+],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": "A Tour of the Waterfalls of the Provinces"
+},
+{
+"id": "Q2963437",
+"sitelinks": 5,
+"image": "Whaling off the Coast of the Goto Islands.jpg",
+"title": "Oceans of Wisdom",
+"description": "series of woodblock prints by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "1834",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"landscape painting",
+"ukiyo-e"
+],
+"medium": [],
+"depicts": [
+"sea"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": "Oceans of Wisdom"
 },
 {
 "id": "Q18173386",
@@ -317,6 +570,36 @@
 "heightCm": 25.5,
 "widthCm": 38.3,
 "enwiki": null
+},
+{
+"id": "Q109621099",
+"sitelinks": 3,
+"image": "Hokusai, Tiger in the Snow.jpg",
+"title": "Tiger in the Snow",
+"description": "painting by Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "1849",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"ukiyo-e"
+],
+"medium": [
+"silk product"
+],
+"depicts": [
+"tiger",
+"Bambuseae",
+"snow",
+"snow storm"
+],
+"heightCm": 39.0,
+"widthCm": 50.0,
+"enwiki": "Tiger in the Snow"
 },
 {
 "id": "Q17209457",
@@ -975,6 +1258,37 @@
 "enwiki": null
 },
 {
+"id": "Q18173418",
+"sitelinks": 3,
+"image": "The Kazusa sea route.jpg",
+"title": "The Kazusa sea route",
+"description": "woodblock printing by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "c.1831",
+"collection": [
+"Vanderbilt Museum of Art"
+],
+"location": [],
+"movement": [],
+"genre": [
+"landscape painting",
+"ukiyo-e",
+"meisho-e"
+],
+"medium": [],
+"depicts": [
+"Mount Fuji",
+"bezaisen",
+"Edo Bay"
+],
+"heightCm": 24.765,
+"widthCm": 36.195,
+"enwiki": null
+},
+{
 "id": "Q18173419",
 "sitelinks": 3,
 "image": "Nihonbashi bridge in Edo.jpg",
@@ -1492,36 +1806,6 @@
 "enwiki": null
 },
 {
-"id": "Q109621099",
-"sitelinks": 3,
-"image": "Hokusai, Tiger in the Snow.jpg",
-"title": "Tiger in the Snow",
-"description": "painting by Hokusai",
-"artist": "Katsushika Hokusai",
-"artistId": "Q5586",
-"artistBorn": "1760",
-"artistDied": "1849",
-"date": "1849",
-"collection": [],
-"location": [],
-"movement": [],
-"genre": [
-"ukiyo-e"
-],
-"medium": [
-"silk product"
-],
-"depicts": [
-"tiger",
-"Bambuseae",
-"snow",
-"snow storm"
-],
-"heightCm": 39.0,
-"widthCm": 50.0,
-"enwiki": "Tiger in the Snow"
-},
-{
 "id": "Q61390796",
 "sitelinks": 2,
 "image": "Hokusai-fuji-koryuu.png",
@@ -1549,32 +1833,51 @@
 "enwiki": null
 },
 {
-"id": "Q24862612",
-"sitelinks": 1,
-"image": "Suika-zu by Katsushika Hokusai.jpg",
-"title": "Watermelon",
-"description": null,
+"id": "Q60555241",
+"sitelinks": 2,
+"image": "諸國名橋奇覧 ゑちぜんふくゐの橋-Fukui Bridge in Echizen Province (Echizen Fukui no hashi), from the series Remarkable Views of Bridges in Various Provinces (Shokoku meikyō kiran) MET DP141231.jpg",
+"title": "Unusual Views of Celebrated Bridges in the Provinces",
+"description": "series of woodblock prints by Katsushika Hokusai",
 "artist": "Katsushika Hokusai",
 "artistId": "Q5586",
 "artistBorn": "1760",
 "artistDied": "1849",
-"date": "1839",
-"collection": [
-"Museum of the Imperial Collections"
-],
-"location": [
-"Museum of the Imperial Collections"
-],
+"date": null,
+"collection": [],
+"location": [],
 "movement": [],
 "genre": [
-"nikuhitsu-ga"
+"ukiyo-e",
+"nishiki-e",
+"meisho-e"
 ],
 "medium": [],
 "depicts": [
-"watermelon",
-"washi",
-"nakiri bōchō"
+"wooden bridge"
 ],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q60533839",
+"sitelinks": 1,
+"image": "Katsushika Hokusai Travellers passing through village.jpg",
+"title": "One Hundred Poems Explained by the Nurse (Hyakunin isshu uba ga etoki)",
+"description": "series of woodblock prints by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": null,
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"ukiyo-e"
+],
+"medium": [],
+"depicts": [],
 "heightCm": null,
 "widthCm": null,
 "enwiki": null
@@ -1600,6 +1903,31 @@
 "genre": [
 "ukiyo-e",
 "bijin-ga"
+],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q61410212",
+"sitelinks": 1,
+"image": "Swallow and shrike over strawberries and begonia-IMG 9332.JPG",
+"title": "swallow and shrike over strawberries and begonia",
+"description": "woodblock print by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": null,
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"ukiyo-e",
+"nishiki-e",
+"Bird-and-flower painting of Japan"
 ],
 "medium": [],
 "depicts": [],
@@ -1662,6 +1990,1566 @@
 "Loong",
 "dragon"
 ],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q61409206",
+"sitelinks": 1,
+"image": "MET JIB69 001.jpg",
+"title": "The Story of Aoto Fujitsuna",
+"description": "picture book by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "1811",
+"collection": [
+"Metropolitan Museum of Art"
+],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [
+"bridge",
+"man",
+"woman"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q60327636",
+"sitelinks": 1,
+"image": "Ehon tsuhi no hinagata 絵本つひの雛形 or Ehon tsui no hinagata (Picture-book Models of Couples) (BM OA+,0.141.1-11 12).jpg",
+"title": "Ehon tsui no hinagata",
+"description": null,
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": null,
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"shunga"
+],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q60413988",
+"sitelinks": 1,
+"image": "Badhuis bediende en naakte vrouw De Adonis plant (serietitel) Fukujuso (serietitel), RP-P-2008-9.jpg",
+"title": "Fukujuso",
+"description": "series of ukiyo-e prints designed by the Japanese artist Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": null,
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q60558237",
+"sitelinks": 1,
+"image": "MET JIB15 1 001.jpg",
+"title": "Mountains upon Mountains (Ehon kyōka yama mata yama)",
+"description": "series of woodblock prints by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "1804",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"ukiyo-e"
+],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q60644654",
+"sitelinks": 1,
+"image": "MET 2013 719 01.jpg",
+"title": "A Realistic Sketchbook by Hokusai (Hokusai shashin gafu)",
+"description": "picture book by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "1814",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"e-dehon",
+"ukiyo-e"
+],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q60661765",
+"sitelinks": 1,
+"image": "MET 2013 730 01.jpg",
+"title": "Picture Book of the Suikoden (The Water Margin) Loyalty (Chūgi Suikoden ehon)",
+"description": "picture book by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "1829",
+"collection": [
+"Metropolitan Museum of Art"
+],
+"location": [],
+"movement": [],
+"genre": [
+"ukiyo-e"
+],
+"medium": [],
+"depicts": [
+"man"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q60682065",
+"sitelinks": 1,
+"image": "MET 2013 736 a f a 01.jpg",
+"title": "The Life of Shakyamuni Illustrated (Shaka goichidaiki zue)",
+"description": "picture book by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "1845",
+"collection": [
+"Metropolitan Museum of Art"
+],
+"location": [],
+"movement": [],
+"genre": [
+"ukiyo-e"
+],
+"medium": [],
+"depicts": [
+"boat",
+"man",
+"woman"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q60701873",
+"sitelinks": 1,
+"image": "繪本彩色通 初編-Picture Book on the Use of Coloring, first volume (Ehon saishikitsū shohen) MET 2013 881 01.jpg",
+"title": "Picture Book on the Use of Coloring (Ehon saishikitsū)",
+"description": "series of woodblock prints by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "1848",
+"collection": [
+"Metropolitan Museum of Art"
+],
+"location": [],
+"movement": [],
+"genre": [
+"ukiyo-e"
+],
+"medium": [],
+"depicts": [
+"bird",
+"flower"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q60704425",
+"sitelinks": 1,
+"image": "MET 2013 738 a b a 01.jpg",
+"title": "Picture Book of The Kōkyō (Ehon kōkyō)",
+"description": "series of woodblock prints by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "1850",
+"collection": [
+"Metropolitan Museum of Art"
+],
+"location": [],
+"movement": [],
+"genre": [
+"ukiyo-e"
+],
+"medium": [],
+"depicts": [
+"horse",
+"man",
+"reading",
+"work"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q60704659",
+"sitelinks": 1,
+"image": "MET 2013 878 01.jpg",
+"title": "Mixed Verses on Jōruri (Ehon jōruri zekku)",
+"description": "series of woodblock prints by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "1815",
+"collection": [
+"Metropolitan Museum of Art"
+],
+"location": [],
+"movement": [],
+"genre": [
+"ukiyo-e"
+],
+"medium": [],
+"depicts": [
+"man",
+"rooster",
+"woman"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q60704878",
+"sitelinks": 1,
+"image": "MET 2013 875 01.jpg",
+"title": "Old Manji’s Cursive Picture Album (Manji-ō sōhitsu gafu)",
+"description": "series of woodblock prints by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "1843",
+"collection": [
+"Metropolitan Museum of Art"
+],
+"location": [],
+"movement": [],
+"genre": [
+"ukiyo-e"
+],
+"medium": [],
+"depicts": [
+"animal",
+"Moon"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q60705589",
+"sitelinks": 1,
+"image": "MET 2013 726 01.jpg",
+"title": "Sketches by Hokusai (Hokusai soga)",
+"description": "series of woodblock prints by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "1820",
+"collection": [
+"Metropolitan Museum of Art"
+],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [
+"bird",
+"flower",
+"horse",
+"man",
+"woman",
+"work"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q60706622",
+"sitelinks": 1,
+"image": "Nishikizuri onna sanjūrokkasen-Courtiers and Urchins, frontispiece for the album Brocade Prints of the Thirty-six Poetesses MET JIB5 001.jpg",
+"title": "Brocade Prints of the Thirty-six Poetesses",
+"description": "series of woodblock prints by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "1801",
+"collection": [
+"Metropolitan Museum of Art"
+],
+"location": [],
+"movement": [],
+"genre": [
+"ukiyo-e"
+],
+"medium": [],
+"depicts": [
+"man",
+"woman"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q28913656",
+"sitelinks": 1,
+"image": "Great Wave Hokusai BM 1906.1220.0.533 n01.jpg",
+"title": "The Great Wave off Kanagawa",
+"description": "3 original impression of a woodblock print by Katsushika Hokusai in the British Museum",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "1831",
+"collection": [
+"British Museum"
+],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": 24.6,
+"widthCm": 36.8,
+"enwiki": null
+},
+{
+"id": "Q41135980",
+"sitelinks": 1,
+"image": "Katsushika Hokusai Waterfall in Yoshino.jpg",
+"title": "The Yoshitsune Horse-Washing Falls at Yoshino, Izumi Province",
+"description": "woodcut by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "c.1832",
+"collection": [
+"National Museum in Warsaw",
+"Tokyo National Museum"
+],
+"location": [
+"museum storage"
+],
+"movement": [
+"nishiki-e"
+],
+"genre": [],
+"medium": [
+"ink",
+"paper"
+],
+"depicts": [
+"waterfall",
+"horse",
+"man"
+],
+"heightCm": 36.8,
+"widthCm": 25.3,
+"enwiki": null
+},
+{
+"id": "Q60229722",
+"sitelinks": 1,
+"image": "Katsushika Hokusai (1760-1849), De Roben waterval (1835).jpg",
+"title": "Rōben Waterfall at Ōyama in Sagami Province",
+"description": null,
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "c.1833",
+"collection": [
+"Los Angeles County Museum of Art",
+"Metropolitan Museum of Art"
+],
+"location": [],
+"movement": [],
+"genre": [
+"ukiyo-e",
+"meisho-e"
+],
+"medium": [
+"paper"
+],
+"depicts": [
+"Mount Ōyama",
+"Rōben fall",
+"chōchin",
+"shukubō",
+"waterfall meditation",
+"tenugui",
+"fundoshi",
+"kori",
+"kasa"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q60230385",
+"sitelinks": 1,
+"image": "Katsushika Hokusai (1760-1849), Veld in de Owari provincie (1829-33).jpg",
+"title": "The Amida Falls in the Far Reaches of the Kisokaidō Road",
+"description": null,
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "c.1833",
+"collection": [
+"Los Angeles County Museum of Art",
+"British Museum"
+],
+"location": [],
+"movement": [],
+"genre": [
+"ukiyo-e",
+"meisho-e"
+],
+"medium": [],
+"depicts": [
+"Amidaga Falls",
+"Kisoji",
+"tourism",
+"cliff"
+],
+"heightCm": 36.2,
+"widthCm": 26.0,
+"enwiki": null
+},
+{
+"id": "Q60230492",
+"sitelinks": 1,
+"image": "Katsushika Hokusai (1760-1849), De waterval van Aoi heuvel (1835).jpg",
+"title": "Aoigaoka Falls in the Eastern Capital",
+"description": null,
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "c.1833",
+"collection": [
+"Tokyo National Museum"
+],
+"location": [],
+"movement": [],
+"genre": [
+"ukiyo-e",
+"meisho-e"
+],
+"medium": [],
+"depicts": [
+"stone wall",
+"Tameike",
+"Aoigaoka Falls",
+"Furiuri"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q60230879",
+"sitelinks": 1,
+"image": "Katsushika Hokusai (1760-1849), Ono waterval aan de Kisokaido (1835).jpg",
+"title": "Ono Waterfall on the Kisokaidō",
+"description": null,
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "1835",
+"collection": [
+"Tokyo National Museum"
+],
+"location": [],
+"movement": [],
+"genre": [
+"ukiyo-e",
+"meisho-e"
+],
+"medium": [],
+"depicts": [
+"cliff",
+"Ono Falls",
+"tourism"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q60230967",
+"sitelinks": 1,
+"image": "Katsushika Hokusai (1760-1849), Reizigers beklimmen een steile heuvel om het Kannon heiligdom te eren (1835).jpg",
+"title": "Kiyotaki Kannon Waterfall at Sakanoshita on the Tōkaidō",
+"description": null,
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "1835",
+"collection": [
+"Los Angeles County Museum of Art",
+"Metropolitan Museum of Art"
+],
+"location": [],
+"movement": [],
+"genre": [
+"ukiyo-e",
+"meisho-e"
+],
+"medium": [],
+"depicts": [
+"cliff",
+"stairs",
+"Tōkaidō",
+"Kiyotaki Kannon Falls",
+"Sakashita-juku"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q60231127",
+"sitelinks": 1,
+"image": "諸國瀧廻リ 美濃ノ国養老の滝-Yōrō Waterfall in Mino Province (Mino no Yōrō no taki), from the series A Tour of Waterfalls in Various Provinces (Shokoku taki meguri) MET DP141263.jpg",
+"title": "Yōrō Waterfall in Mino Province (Mino no Yōrō no taki), from the series A Tour of Waterfalls in Various Provinces (Shokoku taki meguri)",
+"description": "woodblock print by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "c.1832",
+"collection": [
+"Metropolitan Museum of Art",
+"Tokyo National Museum"
+],
+"location": [],
+"movement": [],
+"genre": [
+"ukiyo-e",
+"meisho-e"
+],
+"medium": [
+"paper",
+"ink"
+],
+"depicts": [
+"Yōrō Falls",
+"tree",
+"Mino Province",
+"waterfall"
+],
+"heightCm": 37.1,
+"widthCm": 26.0,
+"enwiki": null
+},
+{
+"id": "Q60535829",
+"sitelinks": 1,
+"image": "A bowl of lip rouge, a mirror in a case and a packet of face powder.jpg",
+"title": "Genroku Poetry Shell Games",
+"description": "series of woodblock prints by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": null,
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"surimono"
+],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q60558370",
+"sitelinks": 1,
+"image": "『画本葛飾振』-Picture Book in the Katsushika Style (Ehon Katsushika-buri) MET DP273159.jpg",
+"title": "Picture Book in the Katsushika Style (Ehon Katsushika-buri)",
+"description": "series of woodblock prints by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": null,
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"ukiyo-e"
+],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q60558496",
+"sitelinks": 1,
+"image": "MET 2013 713 01.jpg",
+"title": "Itako Zekku",
+"description": "series of woodblock prints by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": null,
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"ukiyo-e"
+],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q60567364",
+"sitelinks": 1,
+"image": "MET 2013 716 a c a 01.jpg",
+"title": "Sumidagawa Ryōgishi Ichiran",
+"description": "series of woodblock prints by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": null,
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"ukiyo-e"
+],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q60643237",
+"sitelinks": 1,
+"image": "MET 2013 710 a b a 01.jpg",
+"title": "Picture Book of the Pleasures of the East (Ehon azuma asobi)",
+"description": "picture book by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": null,
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"ukiyo-e"
+],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q60644044",
+"sitelinks": 1,
+"image": "MET 2013 715 a d a 01.jpg",
+"title": "An Illustrated New Edition of Suikoden (The Water Margin) (Shinpen suiko gaden)",
+"description": "picture book by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": null,
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"ukiyo-e"
+],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q60644478",
+"sitelinks": 1,
+"image": "MET 2013 718 a f a 01.jpg",
+"title": "The Mountains of Husband and Wife (Onnyo imoseyama)",
+"description": "picture book by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": null,
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"ukiyo-e"
+],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q60661034",
+"sitelinks": 1,
+"image": "MET 2013 729 a c a 01.jpg",
+"title": "A Picture Book on the Communication of Home Precepts (Ehon teikin ōrai)",
+"description": "picture book by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": null,
+"collection": [
+"Metropolitan Museum of Art"
+],
+"location": [],
+"movement": [],
+"genre": [
+"ukiyo-e",
+"landscape painting"
+],
+"medium": [],
+"depicts": [
+"man",
+"ship"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q60681793",
+"sitelinks": 1,
+"image": "MET 2013 733 01.jpg",
+"title": "Picture Book of Chinese and Japanese Warriors (Wakan ehon sakigake)",
+"description": "picture book by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": null,
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"ukiyo-e"
+],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q60684426",
+"sitelinks": 1,
+"image": "雪月花 隅田-Snow on the Sumida River (Sumida), from the series, Snow, Moon, and Flowers (Setsugekka) MET DP141240.jpg",
+"title": "Setsugekka",
+"description": "series of woodblock prints by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": null,
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"ukiyo-e",
+"nishiki-e"
+],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q60698781",
+"sitelinks": 1,
+"image": "Katsushika Hokusai, telescopio, dalla serie sette abitudini, 1801-04.jpg",
+"title": "Seven Fashionable Useless Habits (Furyu nakute nana kuse)",
+"description": "series of woodblock prints by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": null,
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"ukiyo-e",
+"nishiki-e",
+"ōkubi-e"
+],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q60701537",
+"sitelinks": 1,
+"image": "詩歌写真鏡 李白-Ri Haku from the series Mirrors of Japanese and Chinese Poems (Shiika shashin kyō) MET DP146848.jpg",
+"title": "Mirrors of Japanese and Chinese Poems (Shiika shashin kyō)",
+"description": "series of woodblock prints by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": null,
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"ukiyo-e"
+],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q60702188",
+"sitelinks": 1,
+"image": "Brooklyn Museum - Wooden Horse - Katsushika Hokusai.jpg",
+"title": "Horses",
+"description": "series of woodblock prints by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": null,
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"ukiyo-e"
+],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q60702736",
+"sitelinks": 1,
+"image": "Shin Yoshiwara; Kyowa 2 LACMA M.2006.136.206a-c (2 of 2).jpg",
+"title": "Famous Views of the Eastern Capital with Kyōka Poems",
+"description": "series of woodblock prints by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": null,
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"ukiyo-e"
+],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q60920972",
+"sitelinks": 1,
+"image": "Katsushika Hokusai, telescopio, dalla serie sette abitudini, 1801-04.jpg",
+"title": "Telescope",
+"description": "woodblock print by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": null,
+"collection": [
+"Sumida Hokusai Museum"
+],
+"location": [],
+"movement": [],
+"genre": [
+"ukiyo-e",
+"nishiki-e",
+"bijin-ga"
+],
+"medium": [],
+"depicts": [
+"telescope"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q99753779",
+"sitelinks": 1,
+"image": "Avondgloed te Seta Seta no sekisho (titel op object) Gegraveerde Acht gezichten op de provincie Omi (serietitel) Doban Omi hakkei (serietitel), RP-P-1961-41.jpg",
+"title": "Dōban ōmi hakkei",
+"description": "series of woodblock prints by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": null,
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"ukiyo-e",
+"meisho-e"
+],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q99771379",
+"sitelinks": 1,
+"image": "Shodan LCCN2009615383.jpg",
+"title": "Kanadehon Chūshingura",
+"description": "series of woodblock prints by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": null,
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"ukiyo-e",
+"history painting"
+],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q100156164",
+"sitelinks": 1,
+"image": "Karasaki no yau LCCN2002700020.jpg",
+"title": "Newly Published Eight Views of Ōmi",
+"description": "series of woodblock prints by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": null,
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"ukiyo-e",
+"meisho-e"
+],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q100156209",
+"sitelinks": 1,
+"image": "Brooklyn Museum - Inside the Courtyard of the Toeizan Temple at Ueno - Katsushika Hokusai.jpg",
+"title": "Perspective Picture",
+"description": "series of woodblock prints by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": null,
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"ukiyo-e",
+"meisho-e"
+],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q100156227",
+"sitelinks": 1,
+"image": "Act XI from the series The Storehouse of Loyal Retainers, A Primer, by Katsushika Hokusai, Japan, Edo period, c. 1806 AD, woodblock print on paper - Sackler Museum - Harvard University - DSC01704.jpg",
+"title": "Kanadehon Chūshingura 2",
+"description": "series of woodblock prints by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": null,
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"ukiyo-e",
+"history painting"
+],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q100157057",
+"sitelinks": 1,
+"image": "Miyakodori (masski inari) LCCN2009615078.jpg",
+"title": "Miyakotori",
+"description": "picture book of woodblock prints by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": null,
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"ukiyo-e",
+"history painting"
+],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q100157086",
+"sitelinks": 1,
+"image": "Hokusai Sangoku Yoko-den.jpg",
+"title": "The Tale of a Witchcraft Fox in the Three Kingdom",
+"description": "series of woodblock prints by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": null,
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"ukiyo-e",
+"history painting"
+],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q100157103",
+"sitelinks": 1,
+"image": "The Strong Oi Pouring Sake.jpg",
+"title": "Chinese and Japanese Heroes for the Soramitsuya Circle",
+"description": "series of woodblock prints by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": null,
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"ukiyo-e",
+"history painting"
+],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q100158002",
+"sitelinks": 1,
+"image": "Akasaka (numbered 37); Fujikawa (numbered 38) LACMA M.2006.136.121a-b (1 of 4).jpg",
+"title": "The Fifty-three Stations of the Tōkaidō, Coming and Going to Edo",
+"description": "Series of ukiypo-e prints created by Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": null,
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"ukiyo-e",
+"meisho-e"
+],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q100158029",
+"sitelinks": 1,
+"image": "MET JIB14 1 001.jpg",
+"title": "The Fifty-three Stations of the Tōkaidō Road",
+"description": "Series of ukiypo-e prints created by Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": null,
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"ukiyo-e",
+"meisho-e"
+],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q100158371",
+"sitelinks": 1,
+"image": "Kawasaki LCCN2009615369.jpg",
+"title": "Tōkaidō Gojūsantsugi Ezukushi",
+"description": "Series of ukiypo-e prints created by Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": null,
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"ukiyo-e",
+"meisho-e"
+],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q100159830",
+"sitelinks": 1,
+"image": "Kuwana Hokusai4.jpg",
+"title": "Tōkaidō Saishiki-zuri gojūsan tsugi",
+"description": "Series of ukiypo-e prints created by Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": null,
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"ukiyo-e",
+"meisho-e"
+],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q61413284",
+"sitelinks": 1,
+"image": "MET JIB80 001.jpg",
+"title": "New Year's Day at the Ogiya Seiro",
+"description": "Series of ukiypo-e prints created by Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "c.1804",
+"collection": [
+"Metropolitan Museum of Art"
+],
+"location": [],
+"movement": [],
+"genre": [
+"ukiyo-e",
+"nishiki-e",
+"bijin-ga"
+],
+"medium": [],
+"depicts": [
+"interior",
+"man",
+"woman"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q18686020",
+"sitelinks": 1,
+"image": "Katsushika Hokusai, Japanese - Pilgrims at Kirifuri Waterfall on Mount Kurokami in Shimotsuke Province - Google Art Project.jpg",
+"title": "Pilgrims at Kirifuri Waterfall on Mount Kurokami in Shimotsuke Province",
+"description": "woodcut by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "1831",
+"collection": [
+"Philadelphia Museum of Art",
+"Shimane Art Museum"
+],
+"location": [
+"Philadelphia Museum of Art"
+],
+"movement": [],
+"genre": [
+"ukiyo-e",
+"meisho-e",
+"landscape painting"
+],
+"medium": [
+"ink",
+"paper"
+],
+"depicts": [
+"rock",
+"tourist",
+"tree",
+"Kirifuri Falls",
+"character"
+],
+"heightCm": 37.643,
+"widthCm": 25.73,
+"enwiki": null
+},
+{
+"id": "Q24862612",
+"sitelinks": 1,
+"image": "Suika-zu by Katsushika Hokusai.jpg",
+"title": "Watermelon",
+"description": null,
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": "1839",
+"collection": [
+"Museum of the Imperial Collections"
+],
+"location": [
+"Museum of the Imperial Collections"
+],
+"movement": [],
+"genre": [
+"nikuhitsu-ga"
+],
+"medium": [],
+"depicts": [
+"watermelon",
+"washi",
+"nakiri bōchō"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q61412931",
+"sitelinks": 1,
+"image": "MET JIB13 001.jpg",
+"title": "Tōkaidō gojūsan tsugi",
+"description": "Series of ukiypo-e prints created by Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": null,
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"ukiyo-e",
+"meisho-e"
+],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q61440014",
+"sitelinks": 1,
+"image": "Onna Imagawa-Precepts for Women MET JIB16 004.jpg",
+"title": "Hokusai Onna Imagawa",
+"description": "Series of ukiyo-e prints created by Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": null,
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q65706140",
+"sitelinks": 1,
+"image": "MET 2013 720 a s a 01.jpg",
+"title": "Hokusai Manga Vol01",
+"description": "series of prints by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": null,
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"e-dehon"
+],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q65706159",
+"sitelinks": 1,
+"image": "MET JIB 81 2 Front Cover sf.jpeg",
+"title": "Hokusai Manga Vol02",
+"description": "series of prints by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": null,
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"e-dehon"
+],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q65706160",
+"sitelinks": 1,
+"image": "MET JIB 81 3 Preface 2 sf.jpeg",
+"title": "Hokusai Manga Vol03",
+"description": "series of prints by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": null,
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"e-dehon"
+],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q65706161",
+"sitelinks": 1,
+"image": "MET JIB 81 4 Front Cover sf.jpeg",
+"title": "Hokusai Manga Vol04",
+"description": "series of prints by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": null,
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"e-dehon"
+],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q65706162",
+"sitelinks": 1,
+"image": "MET JIB82 001.jpg",
+"title": "Hokusai Manga Vol05",
+"description": "series of prints by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": null,
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"e-dehon"
+],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q65706163",
+"sitelinks": 1,
+"image": "MET JIB 81 6 Preface-2 sf.jpeg",
+"title": "Hokusai Manga Vol06",
+"description": "series of prints by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": null,
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"e-dehon"
+],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q65706172",
+"sitelinks": 1,
+"image": "MET JIB83 001.jpg",
+"title": "Hokusai Manga Vol15",
+"description": "series of prints by Katsushika Hokusai",
+"artist": "Katsushika Hokusai",
+"artistId": "Q5586",
+"artistBorn": "1760",
+"artistDied": "1849",
+"date": null,
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"e-dehon"
+],
+"medium": [],
+"depicts": [],
 "heightCm": null,
 "widthCm": null,
 "enwiki": null
