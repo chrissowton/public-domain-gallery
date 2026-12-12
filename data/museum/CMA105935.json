@@ -1,0 +1,61 @@
+{
+ "id": "CMA105935",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1924.1017",
+ "url": "https://clevelandart.org/art/1924.1017",
+ "title": "Torso of Apollo",
+ "date": "c. 100–200 CE",
+ "y0": 100,
+ "y1": 200,
+ "culture": [
+  "Italy, Roman"
+ ],
+ "tech": "marble",
+ "dept": "Greek and Roman Art",
+ "tomb": "Torso of Apollo, c. 100–200 CE. Italy, Roman. Marble; overall: 90 cm (35 7/16 in.). The Cleveland Museum of Art, Gift of J. H. Wade, 1924.1017",
+ "dim": "Overall: 90 cm (35 7/16 in.)",
+ "dims": {
+  "overall": {
+   "height": 0.9,
+   "height_inch": 35,
+   "height_inch_fraction": 0.4375
+  },
+  "platform": {
+   "height": 0.152,
+   "height_inch": 6,
+   "height_inch_fraction": 0.0,
+   "width": 0.762,
+   "width_inch": 30,
+   "width_inch_fraction": 0.0,
+   "depth": 0.559,
+   "depth_inch": 22,
+   "depth_inch_fraction": 0.0
+  },
+  "pedestal": {
+   "height": 0.559,
+   "height_inch": 22,
+   "height_inch_fraction": 0.0,
+   "width": 0.508,
+   "width_inch": 20,
+   "width_inch_fraction": 0.0,
+   "depth": 0.406,
+   "depth_inch": 16,
+   "depth_inch_fraction": 0.0
+  }
+ },
+ "desc": "This ancient statue depicts the Greek god Apollo, identified by his youthful body and the fragmentary remains of his kithara, a type of lyre (or stringed instrument) used by poets and musicians in ancient Greece. Both the kithara, decorated with griffins, and the swan upon which it rests (atop a triangular column), signify Apollo’s roles as the god of music and leader of the Muses. Beloved by the Muses for their song, swans were considered sacred to Apollo because he gave them the gift of prophecy. Swans sing a glorious song before they die, knowing they will soon return to Apollo to be reborn.",
+ "prov": [],
+ "ins": [],
+ "exh": [
+  "<i>Art and Humanism in the Renaissance</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (January 23-February 25, 1962).",
+  "<i>Object Lessons: Cleveland Creates an Art Museum</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 7-September 8, 1991).",
+  "<i>Gods and Heroes: Ancient Legends in Renaissance Art</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (August 26-December 31, 2017).",
+  "<i>Julie Mehretu: Portals</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (July 16-November 13, 2022)."
+ ],
+ "dyk": "Apollo received his lyre from Hermes, who invented it.",
+ "credit": "Gift of J. H. Wade",
+ "creators": [],
+ "img": "https://openaccess-cdn.clevelandart.org/1924.1017/1924.1017_print.jpg",
+ "find": ""
+}

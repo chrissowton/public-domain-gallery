@@ -1,0 +1,49 @@
+{
+ "id": "CMA141646",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1965.24",
+ "url": "https://clevelandart.org/art/1965.24",
+ "title": "Dancer",
+ "date": "c. 50 BCE",
+ "y0": -55,
+ "y1": -45,
+ "culture": [
+  "Greece, Alexandria(?)"
+ ],
+ "tech": "marble",
+ "dept": "Greek and Roman Art",
+ "tomb": "Dancer, c. 50 BCE. Greece, Alexandria(?). Marble; overall: 85.4 cm (33 5/8 in.); base: 6.8 x 32.2 cm (2 11/16 x 12 11/16 in.); without base: 78.6 cm (30 15/16 in.). The Cleveland Museum of Art, John L. Severance Fund, 1965.24",
+ "dim": "Overall: 85.4 cm (33 5/8 in.); Base: 6.8 x 32.2 cm (2 11/16 x 12 11/16 in.); without base: 78.6 cm (30 15/16 in.)",
+ "dims": {
+  "overall": {
+   "height": 0.854,
+   "height_inch": 33,
+   "height_inch_fraction": 0.625
+  },
+  "base": {
+   "height": 0.068,
+   "height_inch": 2,
+   "height_inch_fraction": 0.6875,
+   "width": 0.322,
+   "width_inch": 12,
+   "width_inch_fraction": 0.6875
+  },
+  "without base": {
+   "height": 0.786,
+   "height_inch": 30,
+   "height_inch_fraction": 0.9375
+  }
+ },
+ "desc": "The pose and dress of this statuette of a woman, together with her elaborate sandals and hairstyle, suggest that she represents a dancer. Standing with one knee slightly bent, she holds a sash in her lowered left hand. The sash passes behind her back, probably to be held aloft in her right hand, now separated. She wears a chiton<strong><em>,</em></strong><em> </em>a rectangular sheet folded at the top to create a large overhang, then wrapped around the left side of the body and pinned at the shoulders. Belted high above her waist, the fabric cascades in deep folds.",
+ "prov": [],
+ "ins": [],
+ "exh": [
+  "<i>Golden Anniversary of Acquisitions</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (September 10-October 16, 1966)."
+ ],
+ "dyk": "Three nonjoining fragments, including a right hand and arm, may belong to this statuette.",
+ "credit": "John L. Severance Fund",
+ "creators": [],
+ "img": "https://openaccess-cdn.clevelandart.org/1965.24/1965.24_print.jpg",
+ "find": ""
+}
