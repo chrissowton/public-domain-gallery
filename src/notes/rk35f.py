@@ -1,0 +1,30 @@
+N={}
+def sp(x,y,r,t,d): return dict(x=x,y=y,r=r,t=t,d=d)
+
+N['RM200705411']=dict(src=[["Rijksmuseum: After the Hunt", "https://www.rijksmuseum.nl/en/collection/object/SK-C-1786--a7d8a14b00ca710351e55fe68072afc4"]],about="A company of men has come to a halt near the ruins of an ancient Roman building set in a southern landscape. Judging from the hunting costume of the boy and the three hounds in the foreground, they must be hunters.\nBefore the boy lies the catch and in his hands is the net used to trap the birds. The young beggar sitting against one of the columns is hoping for alms. Jan Baptist Weenix painted the scene in warm evening light with a pale horse in the distance.",spots=[
+sp(0.68,0.65,0.09,"The boy in red","A boy in a red hunting costume stands at the right, holding the net used to trap birds, with the catch lying before him."),
+sp(0.6,0.78,0.1,"The hounds","Three hounds with white and dark patches rest and sniff in the foreground, one of the signs that these men have been hunting. Their ears are long."),
+sp(0.68,0.9,0.1,"The catch","The catch and a blue cloth lie piled on the ground before the boy at the lower right, in a small still life of the hunt."),
+sp(0.45,0.28,0.18,"The Roman ruins","Tall broken columns and carved ancient Roman masonry rise at the top centre, partly overgrown with plants, in a classical ruin lit by warm light."),
+sp(0.36,0.63,0.07,"The horse and men","A pale horse stands beyond with two or three small men near it, the rest of the company that has come to a halt."),
+sp(0.1,0.25,0.12,"The arch and sky","At the upper left an arch opens onto a hazy southern landscape, with a golden-pink sky and distant blue hills and a small tree."),
+sp(0.15,0.9,0.15,"The dark foreground","The foreground is dark and rough, with earth and stones in deep brown, from which the figures and dogs emerge into the light. It is almost black.")])
+
+N['RM20071593']=dict(src=[["Rijksmuseum: Portrait of Pangeran Adipati Soejono", "https://www.rijksmuseum.nl/en/collection/object/V-66054--410e6d1e761e46a1b07865757cb5840c"]],about="In 1942 the Javanese aristocrat Soejono was appointed minister without portfolio in the Dutch government, which was exiled in London during the German occupation. To date, he is the only Islamic minister to have held a seat in a Dutch cabinet.\nSoejono's call to recognize Indonesia's right to self-determination was completely ignored by his colleagues in the cabinet. Anton van Anrooy painted him seated in a carved chair, wearing a patterned batik skirt and a headcloth, in a room with a chequered floor. A red rug lies at the bottom.",spots=[
+sp(0.5,0.17,0.08,"Pangeran Adipati Soejono","Soejono looks calmly out, wearing a patterned batik headcloth. In 1942 he was appointed minister without portfolio in the exiled Dutch government. His expression is serious."),
+sp(0.5,0.36,0.13,"The dark jacket","He wears a dark high-collared jacket buttoned at the front with a thin chain hanging across the chest, dignified and formal. The jacket is dark green."),
+sp(0.46,0.51,0.06,"The folded hands","His hands are folded calmly in his lap, resting before him in a patient, dignified pose as he sits upright in the chair. His fingers are interlaced."),
+sp(0.5,0.68,0.12,"The batik skirt","His long skirt is a batik cloth decorated with detailed brown and gold patterns, falling in straight folds to his feet. The cloth is richly patterned."),
+sp(0.78,0.45,0.1,"The carved chair","A carved wooden chair with a red-brown frame holds him, its curved arms and ornate back framing the seated figure of the minister. Its wood is red-brown."),
+sp(0.75,0.88,0.15,"The chequered floor","A floor of black and white diamond tiles spreads across the lower half, with a red patterned rug at the very bottom edge. The tiles repeat evenly."),
+sp(0.1,0.1,0.1,"The pleated lampshade","A pleated lampshade glows at the upper left corner of the room, with a wall light at the right, in the formal setting. A standing lamp is beside it."),
+sp(0.93,0.35,0.07,"The furniture at the right","At the right edge a dark piece of furniture holds small ornaments, part of the richly furnished room in which he sits. It stands against the wall.")])
+
+N['RM200722927']=dict(src=[["Rijksmuseum: Anna Leafing Through a Portfolio of Prints", "https://www.rijksmuseum.nl/en/collection/object/SK-A-5050--72129e20e370082107656af17ffd1c4d"]],about="Anna, the painter's seven-year-old stepdaughter, holds up a print with both hands. She has to peer around the sheet; that is how large it is, or conversely just how small Anna is.\nThe Alma Tadema family filled their house with portraits of themselves. Possibly this small painting was among them. It affords the viewer an intimate glimpse into the child's world while simultaneously demonstrating a fondness for graphic art. Laura Alma Tadema signed and dated it 1874. Another sheet lies at the left. A print also shows at the left.",spots=[
+sp(0.82,0.2,0.08,"Anna peering round the sheet","Anna peers out from behind the edge of the big sheet at the right, her face half-hidden and her dark hair falling around it."),
+sp(0.78,0.06,0.06,"Her hand","Her hand and arm reach up to hold the sheet's upper corner, showing how she holds up the print with both hands, at the top."),
+sp(0.58,0.42,0.12,"The print","A small dark engraving sits inside a wide cream mount at the centre of the sheet, a graphic print that dwarfs the child holding it."),
+sp(0.08,0.55,0.07,"The sheet at the left","Another large sheet curls at the left edge with a small print on it, part of the portfolio of prints Anna is leafing through."),
+sp(0.27,0.2,0.07,"The framed picture","A framed picture with a gold edge hangs on the wall at the top left, reflecting the family's habit of filling the house with images."),
+sp(0.9,0.85,0.08,"The signature","Laura Alma Tadema signed and dated the little painting at the lower right, with the opus number VI after her name on the sheet."),
+sp(0.5,0.8,0.15,"The quiet wall","The soft grey-green wall behind forms a quiet background that sets off the large cream-white paper held by the girl. The paper looks large and heavy beside it.")])
