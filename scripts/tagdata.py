@@ -35,6 +35,7 @@ G={
 "Botanical illustration":["Pierre-Joseph Redouté","Maria Sibylla Merian","Georg Dionysius Ehret","Robert John Thornton","Basilius Besler","Curtis's Botanical Magazine","Walter Hood Fitch","James Sowerby","Walther Otto Müller","Ernst Haeckel","Mary Delany"],
 "Classical antiquity":["after Myron","Alexandros of Antioch","Unknown Greek sculptor"],
 "Non-Western art":["Huang Gongwang","Abanindranath Tagore","Amrita Sher-Gil"],
+"Ukiyo-e":["Utagawa Hiroshige","Katsushika Hokusai","Kitagawa Utamaro","Utagawa Kuniyoshi","Suzuki Harunobu","Torii Kiyonaga","Tōshūsai Sharaku","Tsukioka Yoshitoshi","Kawanabe Kyōsai","Toyohara Kunichika","Kobayashi Kiyochika","Okumura Masanobu","Torii Kiyomasu I","Chōbunsai Eishi","Isoda Koryūsai","Yashima Gakutei","Totoya Hokkei","Utagawa Toyokuni III","Ippitsusai Bunchō","Utagawa Kunisada","Katsukawa Shunshō","Keisai Eisen"],
 "Abstract art":["Arthur Dove","Wassily Kandinsky"],
 "Aesthetic Movement":["James McNeill Whistler"],
 "Modernism":["Paul Nash"],
