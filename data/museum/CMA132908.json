@@ -1,0 +1,76 @@
+{
+ "id": "CMA132908",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1955.36",
+ "url": "https://clevelandart.org/art/1955.36",
+ "title": "Landscape after Guo Zhongshu",
+ "date": "c. 1680–1705",
+ "y0": 1675,
+ "y1": 1705,
+ "culture": [
+  "China, Qing dynasty (1644–1911)"
+ ],
+ "tech": "Hanging scroll; ink on paper",
+ "dept": "Chinese Art",
+ "tomb": "Landscape after Guo Zhongshu (仿郭忠恕山水), c. 1680–1705. Bada Shanren (Chinese, 1626–1705). Hanging scroll; ink on paper; painting: 109.9 x 56.4 cm (43 1/4 x 22 3/16 in.); overall with knobs: 247.7 x 84.5 cm (97 1/2 x 33 1/4 in.). The Cleveland Museum of Art, John L. Severance Fund, 1955.36",
+ "dim": "Painting: 109.9 x 56.4 cm (43 1/4 x 22 3/16 in.); Overall with knobs: 247.7 x 84.5 cm (97 1/2 x 33 1/4 in.)",
+ "dims": {
+  "painting": {
+   "height": 1.099,
+   "height_inch": 43,
+   "height_inch_fraction": 0.25,
+   "width": 0.564,
+   "width_inch": 22,
+   "width_inch_fraction": 0.1875
+  },
+  "overall with knobs": {
+   "height": 2.477,
+   "height_inch": 97,
+   "height_inch_fraction": 0.5,
+   "width": 0.845,
+   "width_inch": 33,
+   "width_inch_fraction": 0.25
+  },
+  "overall": {
+   "height": 2.477,
+   "height_inch": 97,
+   "height_inch_fraction": 0.5,
+   "width": 0.74,
+   "width_inch": 29,
+   "width_inch_fraction": 0.125
+  }
+ },
+ "desc": "Similar to some calligraphers of his time, Zhu Da rejected conventions in favor of an individual, personal expression. He is known for ambiguous compositions of fish, flowers, birds, and rocks in contrasting ink tonality. As a member of the Ming imperial family, Zhu lost his princely status and hid in a monastery when the Manchus, foreigners from the north, established the Qing dynasty in 1644. In this late work, mountain ranges are rendered in diverse and dense strokes rising toward the top of the scroll. It references the artist Dong Qichang (1555–1636) in concept. Yet the cursory brushwork and composition present Zhu’s personal style.",
+ "prov": [
+  "Chang Dai-chien [Zhang Daqian 張大千] [1899–1983]",
+  "(Walter Hochstadter [1914–2007], New York, NY, sold to the Cleveland Museum of Art)",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [
+  "Artist's inscription, signature, and 3 seals: Painting after Guo Shuxian [Guo Zhongshu]. Bada shanren. [2 seals] Shanren; Kede shenxian 可得神仙. [seal, lower left corner] Yaozhu 遥属",
+  "8 additional seals: 1 of Li Shifen (1821–1885); 4 of Chang Yüan 張爰 [Zhang Daqian 張大千] (1899–1983); 3 unidentified."
+ ],
+ "exh": [
+  "Chinese Landscape Painting . The Cleveland Museum of Art, Cleveland, OH (organizer) (November 5-December 26, 1954).",
+  "Art: The International Language . The Cleveland Museum of Art (October 2-November 4, 1956).",
+  "Fifteen Chinese Paintings from the Cleveland Museum of Art . Smith College Museum of Art, Northampton, MA (organizer) (October 9-28, 1964).",
+  "Chu Ta: Selected Paintings and Calligraphy . The Frances Lehman Loeb Art Center (organizer) (December 2, 1972-January 28, 1973); The New York Cultural Center, New York, NY (February 28-April 15, 1973).",
+  "Mountains, Rocks, and Water: Landscape Painting in Asia . The Cleveland Museum of Art, Cleveland, OH (organizer) (October 2-December 13, 1987).",
+  "The Dancing Brush: Ming Dynasty Calligraphers and Eccentrics . The Cleveland Museum of Art, Cleveland, OH (organizer) (September 8, 2024-March 2, 2025).",
+  "Eight Dynasties of Chinese Painting . The Nelson-Atkins Museum of Art (November 7, 1980-January 4, 1981); The Cleveland Museum of Art (February 10-March 29, 1981); Tokyo National Museum (October 4-November 17, 1982).",
+  "Main Asian Rotation (Gallery 242) . The Cleveland Museum of Art, Cleveland, OH (November 21, 2013-July 28, 2014)."
+ ],
+ "dyk": "Zhu Da's inscription acknowledges that this painting was done after the early Song master Guo Zhongshu 郭忠恕, but there is almost no tangible stylistic relation to be found between Zhu Da and his 10th-century model.",
+ "credit": "John L. Severance Fund",
+ "creators": [
+  {
+   "description": "Bada Shanren (Chinese, 1626–1705)",
+   "role": "artist",
+   "birth_year": "1626",
+   "death_year": "1705"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1955.36/1955.36_print.jpg",
+ "series": null
+}
