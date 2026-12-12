@@ -1,0 +1,60 @@
+{
+ "id": "CMA155006",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1989.56",
+ "url": "https://clevelandart.org/art/1989.56",
+ "title": "Notre Dame de Paris",
+ "date": "early 1860s",
+ "y0": 1860,
+ "y1": 1865,
+ "culture": [
+  "France"
+ ],
+ "tech": "albumen print from glass negative",
+ "dept": "Photography",
+ "tomb": "Notre Dame de Paris, early 1860s. Charles Soulier (French, 1840–1875). Albumen print from glass negative; image: 38 x 30.6 cm (14 15/16 x 12 1/16 in.); matted: 71.1 x 61 cm (28 x 24 in.). The Cleveland Museum of Art, John L. Severance Fund, 1989.56",
+ "dim": "Image: 38 x 30.6 cm (14 15/16 x 12 1/16 in.); Matted: 71.1 x 61 cm (28 x 24 in.)",
+ "dims": {
+  "image": {
+   "height": 0.38,
+   "height_inch": 14,
+   "height_inch_fraction": 0.9375,
+   "width": 0.306,
+   "width_inch": 12,
+   "width_inch_fraction": 0.0625
+  },
+  "matted": {
+   "height": 0.711,
+   "height_inch": 28,
+   "height_inch_fraction": 0.0,
+   "width": 0.61,
+   "width_inch": 24,
+   "width_inch_fraction": 0.0
+  }
+ },
+ "desc": "When the popularity of Victor Hugo’s novel The Hunchback of Notre Dame drew attention to the church, the state hired architect and preservationist Eugène Viollet-le-Duc to restore it. His renovation, which lasted from 1844 to 1864, modified the cathedral: he added the spire, gargoyles, and griffins. Charles Soulier shows us the church’s front and some of the surrounding neighborhood, bustling with carriages and new construction.",
+ "prov": [],
+ "ins": [],
+ "exh": [
+  "The Year in Review for 1989 . The Cleveland Museum of Art, Cleveland, OH (organizer) (February 6-April 15, 1990).",
+  "Industry and Photography: Selections from the Permanent Collection . The Cleveland Museum of Art, Cleveland, OH (organizer) (November 16, 1997-March 1, 1998).",
+  "Drawn with Light: Pioneering French Photography from the Cleveland Museum of Art . The Cleveland Museum of Art, Cleveland, OH (organizer) (February 26-June 16, 2005).",
+  "France in the Time of Manet and Morisot . The Cleveland Museum of Art, Cleveland, OH (organizer) (May 10-August 23, 2026).",
+  "CMA, Feb. 6 - April 15, 1990: \"Year in Review 1989,\" CMA Bulletin, 77 (Feb. 1990), p. 69, no. 57, repr. p. 61.",
+  "Cleveland, Ohio: The Cleveland Museum of Art; 11/16/97 - 3/1/98. \"Industry and Photography: Selections from the Permanent Collection.\"",
+  "Cleveland, Ohio: The Cleveland Museum of Art; February 26 - June 16, 2005 . \"Drawn with Light: Pioneering French Photography from the Cleveland Museum of Art\"."
+ ],
+ "dyk": "One of the major monuments of Paris, the Cathedral of Notre Dame de Paris was built in the 1100s, renovated in the 1700s, and in need of restoration by the 1800s.",
+ "credit": "John L. Severance Fund",
+ "creators": [
+  {
+   "description": "Charles Soulier (French, 1840–1875)",
+   "role": "artist",
+   "birth_year": "1840",
+   "death_year": "1875"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1989.56/1989.56_print.jpg",
+ "series": null
+}

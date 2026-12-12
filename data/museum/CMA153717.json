@@ -1,0 +1,59 @@
+{
+ "id": "CMA153717",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1987.26",
+ "url": "https://clevelandart.org/art/1987.26",
+ "title": "Chateau Montesquieu",
+ "date": "c. 1900",
+ "y0": 1895,
+ "y1": 1905,
+ "culture": [
+  "England, early 20th Century"
+ ],
+ "tech": "platinum print",
+ "dept": "Photography",
+ "tomb": "Chateau Montesquieu, c. 1900. Frederick H. Evans (British, 1853–1943). Platinum print; image: 15.4 x 8.7 cm (6 1/16 x 3 7/16 in.); matted: 35.6 x 30.6 cm (14 x 12 1/16 in.). The Cleveland Museum of Art, Andrew R. and Martha Holden Jennings Fund, 1987.26",
+ "dim": "Image: 15.4 x 8.7 cm (6 1/16 x 3 7/16 in.); Matted: 35.6 x 30.6 cm (14 x 12 1/16 in.)",
+ "dims": {
+  "image": {
+   "height": 0.154,
+   "height_inch": 6,
+   "height_inch_fraction": 0.0625,
+   "width": 0.087,
+   "width_inch": 3,
+   "width_inch_fraction": 0.4375
+  },
+  "matted": {
+   "height": 0.356,
+   "height_inch": 14,
+   "height_inch_fraction": 0.0,
+   "width": 0.306,
+   "width_inch": 12,
+   "width_inch_fraction": 0.0625
+  }
+ },
+ "desc": "Frederick H. Evans is recognized as the foremost architectural photographer of his day. A vocal defender of \"straight\" or unmanipulated photography, Evans was obsessed with technical and aesthetic perfection and never touched up his negatives or prints. His use of the platinum print process enabled him to render fine, accurate detail and an exquisite range of tones. Chateau Montesquieu depicts one of many great buildings the artist documented in France.",
+ "prov": [],
+ "ins": [
+  "Written in pencil on recto of mount: \"Chateau Montesquieu FHE\""
+ ],
+ "exh": [
+  "The Year in Review for 1987 . The Cleveland Museum of Art, Cleveland, OH (organizer) (February 24-April 17, 1988).",
+  "Legacy of Light: Master Photographs from the Cleveland Museum of Art . The Cleveland Museum of Art, Cleveland, OH (organizer) (November 24, 1996-February 2, 1997).",
+  "CMA, February 24 - April 17, 1988: \"Year in Review 1987,\" CMA Bulletin, 75 (February 1988), p. 66, no. 54.",
+  "CMA, November 20,1996 - February 2, 1997: \"Legacy of Light: Master Photographs from the Cleveland Museum of Art.\""
+ ],
+ "dyk": "",
+ "credit": "Andrew R. and Martha Holden Jennings Fund",
+ "creators": [
+  {
+   "description": "Frederick H. Evans (British, 1853–1943)",
+   "role": "artist",
+   "birth_year": "1853",
+   "death_year": "1943"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1987.26/1987.26_print.jpg",
+ "series": null
+}

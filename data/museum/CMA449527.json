@@ -1,0 +1,61 @@
+{
+ "id": "CMA449527",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "2021.205",
+ "url": "https://clevelandart.org/art/2021.205",
+ "title": "Lord Burghersh, Earl of Westmorland",
+ "date": "1855",
+ "y0": 1855,
+ "y1": 1855,
+ "culture": [
+  "England"
+ ],
+ "tech": "salted paper print",
+ "dept": "Photography",
+ "tomb": "Lord Burghersh, Earl of Westmorland, 1855. Roger Fenton (British, 1819–1869). Salted paper print; image: 18.3 x 15.2 cm (7 3/16 x 6 in.); paper: 59.6 x 44 cm (23 7/16 x 17 5/16 in.). The Cleveland Museum of Art, Gift of William and Margaret Lipscomb, 2021.205",
+ "dim": "Image: 18.3 x 15.2 cm (7 3/16 x 6 in.); Paper: 59.6 x 44 cm (23 7/16 x 17 5/16 in.)",
+ "dims": {
+  "image": {
+   "height": 0.183,
+   "height_inch": 7,
+   "height_inch_fraction": 0.1875,
+   "width": 0.152,
+   "width_inch": 6,
+   "width_inch_fraction": 0.0
+  },
+  "paper": {
+   "height": 0.596,
+   "height_inch": 23,
+   "height_inch_fraction": 0.4375,
+   "width": 0.44,
+   "width_inch": 17,
+   "width_inch_fraction": 0.3125
+  }
+ },
+ "desc": "In 1855 Fenton traveled to the Crimea, a peninsula on the Black Sea in Eastern Europe, as part of a commercial venture to produce and publish photographs of the Crimean War. In this conflict, French, British, and Turkish troops were fighting against the Russian military. Lord Burghersh (1784–1859), a British soldier and diplomat, traveled to the Crimea in his role as ambassador to Austria; he was involved in negotiations with the Turkish government over the war.",
+ "prov": [
+  "William S. and Margaret Lipscomb, Shaker Heights, OH, given to The Cleveland Museum of Art, Cleveland, OH",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [
+  "Imprinted on recto: \"Lieut Col. Lord Burghersh, C.B.\"",
+  "Imprinted on recto: \"Deposé/No. 228\"",
+  "Imprinted on recto: \"Photographed by R. Fenton/London [?] & D. [illegible]\"",
+  "Imprinted on recto: \"Manchester. Published by T. Agnew & Sons, March 25th, 1856/Paris, Moulin 23, Rue Richer New York Williams [illegible]\"",
+  "In pencil, recto, lower left: \"127\""
+ ],
+ "exh": [],
+ "dyk": "Roger Fenton was one of the pioneers of war photography.",
+ "credit": "Gift of William and Margaret Lipscomb",
+ "creators": [
+  {
+   "description": "Roger Fenton (British, 1819–1869)",
+   "role": "artist",
+   "birth_year": "1819",
+   "death_year": "1869"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/2021.205/2021.205_print.jpg",
+ "series": null
+}

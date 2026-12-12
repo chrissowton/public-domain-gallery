@@ -1,0 +1,69 @@
+{
+ "id": "CMA325414",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "2019.69",
+ "url": "https://clevelandart.org/art/2019.69",
+ "title": "Mosaique: The Imperial Court of Napoleon III",
+ "date": "c. 1866",
+ "y0": 1861,
+ "y1": 1871,
+ "culture": [
+  "France"
+ ],
+ "tech": "albumen print, montage carte-de-visite",
+ "dept": "Photography",
+ "tomb": "Mosaique: The Imperial Court of Napoleon III, c. 1866. André Adolphe-Eugène Disdéri (French, 1819–1889). Albumen print, montage carte-de-visite; image: 9.1 x 5.6 cm (3 9/16 x 2 3/16 in.); paper: 9.1 x 5.6 cm (3 9/16 x 2 3/16 in.); mounted: 10.5 x 6.1 cm (4 1/8 x 2 3/8 in.). The Cleveland Museum of Art, Gift of Barbara Tannenbaum and Mark Soppeland, 2019.69",
+ "dim": "Image: 9.1 x 5.6 cm (3 9/16 x 2 3/16 in.); Paper: 9.1 x 5.6 cm (3 9/16 x 2 3/16 in.); Mounted: 10.5 x 6.1 cm (4 1/8 x 2 3/8 in.)",
+ "dims": {
+  "image": {
+   "height": 0.091,
+   "height_inch": 3,
+   "height_inch_fraction": 0.5625,
+   "width": 0.056,
+   "width_inch": 2,
+   "width_inch_fraction": 0.1875
+  },
+  "paper": {
+   "height": 0.091,
+   "height_inch": 3,
+   "height_inch_fraction": 0.5625,
+   "width": 0.056,
+   "width_inch": 2,
+   "width_inch_fraction": 0.1875
+  },
+  "mounted": {
+   "height": 0.105,
+   "height_inch": 4,
+   "height_inch_fraction": 0.125,
+   "width": 0.061,
+   "width_inch": 2,
+   "width_inch_fraction": 0.375
+  }
+ },
+ "desc": "The mosaic cards offered visual catalogues of the luminaries of a profession or social group in a single photograph. Here the emperor, his wife, and son top a pyramid of statesmen, soldiers, artists, writers, and others affiliated with the imperial court. This image was produced by cutting hundreds of figures photographed by Disdéri away from their backgrounds, mounting the likenesses on a single sheet, photographing that collage, and printing it on 6 x 9 cm cards.",
+ "prov": [
+  "(Philippe Lengendre, Paris, France)",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [
+  "Imprinted in black type on recto of mount: “Disdéri Phot/MOSAIQUE./Breveté s g.d.g”",
+  "Written in pencil on verso of mount: “100”",
+  "Imprinted in black type on verso of mount: “Disdéri/Photographe de S.M. L’Empereur/8, Boulevart des Italiens/Paris”"
+ ],
+ "exh": [
+  "France in the Time of Manet and Morisot . The Cleveland Museum of Art, Cleveland, OH (organizer) (May 10-August 23, 2026)."
+ ],
+ "dyk": "Disdéri bragged that the mosaique could offer a picture of “from two or three persons up to a thousand for the same price” as a photograph of one individual.",
+ "credit": "Gift of Barbara Tannenbaum and Mark Soppeland",
+ "creators": [
+  {
+   "description": "André Adolphe-Eugène Disdéri (French, 1819–1889)",
+   "role": "artist",
+   "birth_year": "1819",
+   "death_year": "1889"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/2019.69/2019.69_print.jpg",
+ "series": null
+}

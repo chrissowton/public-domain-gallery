@@ -1,0 +1,63 @@
+{
+ "id": "CMA152859",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1985.94",
+ "url": "https://clevelandart.org/art/1985.94",
+ "title": "Mount Maudit, Savoy",
+ "date": "1860",
+ "y0": 1860,
+ "y1": 1860,
+ "culture": [
+  "France"
+ ],
+ "tech": "albumen print from wet collodion negative",
+ "dept": "Photography",
+ "tomb": "Mount Maudit, Savoy, 1860. And Auguste-Rosalie Bisson (French, 1826–1900), Louis-Auguste Bisson (French, 1814–1876). Albumen print from wet collodion negative; image: 23.2 x 39.2 cm (9 1/8 x 15 7/16 in.); matted: 50.8 x 61 cm (20 x 24 in.). The Cleveland Museum of Art, James Parmelee Fund, 1985.94",
+ "dim": "Image: 23.2 x 39.2 cm (9 1/8 x 15 7/16 in.); Matted: 50.8 x 61 cm (20 x 24 in.)",
+ "dims": {
+  "image": {
+   "height": 0.232,
+   "height_inch": 9,
+   "height_inch_fraction": 0.125,
+   "width": 0.392,
+   "width_inch": 15,
+   "width_inch_fraction": 0.4375
+  },
+  "matted": {
+   "height": 0.508,
+   "height_inch": 20,
+   "height_inch_fraction": 0.0,
+   "width": 0.61,
+   "width_inch": 24,
+   "width_inch_fraction": 0.0
+  }
+ },
+ "desc": "Many major peaks in the Alps were first summited in the 1850s and 1860s, which aroused public interest in the mountains and created a demand for images of them. The Bisson brothers’ photograph of Mount Maudit—which translates as “cursed mountain”—makes the 14,649-foot peak seem inaccessible. In fact, it was not summited until 1878. Photographing at high altitudes necessitated climbing while carrying heavy equipment, including large glass plates and a portable darkroom, and required extraordinary technical prowess and speed in working with the chemicals at low temperatures.",
+ "prov": [],
+ "ins": [],
+ "exh": [
+  "Pioneers of Landscape Photography from the Museum's Collection . The Cleveland Museum of Art, Cleveland, OH (organizer) (August 12, 2000-January 3, 2001).",
+  "France in the Time of Manet and Morisot . The Cleveland Museum of Art, Cleveland, OH (organizer) (May 10-August 23, 2026).",
+  "CMA, February 12 - April 20, 1986: \"Year in Review 1985,\" CMA Bulletin, 73 (Feb. 1986), p. 64, no. 63.",
+  "Cleveland, Ohio: The Cleveland Museum of Art; August 12, 2000 - January 3, 2001. \"Pioneers of Landscape Photography from the Museum's Collection.\""
+ ],
+ "dyk": "Many major peaks in the Alps were first summited in the 1850s and 1860s, which aroused public interest in the mountains and created a demand for images of them.",
+ "credit": "James Parmelee Fund",
+ "creators": [
+  {
+   "description": "Auguste-Rosalie Bisson (French, 1826–1900)",
+   "role": "artist",
+   "birth_year": "1826",
+   "death_year": "1900"
+  },
+  {
+   "description": "Louis-Auguste Bisson (French, 1814–1876)",
+   "role": "artist",
+   "birth_year": "1814",
+   "death_year": "1876"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1985.94/1985.94_print.jpg",
+ "series": null
+}

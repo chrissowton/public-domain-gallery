@@ -1,0 +1,67 @@
+{
+ "id": "CMA159058",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1995.26",
+ "url": "https://clevelandart.org/art/1995.26",
+ "title": "Scolopendrium Vulgare",
+ "date": "1852–54",
+ "y0": 1852,
+ "y1": 1854,
+ "culture": [
+  "England, 19th century"
+ ],
+ "tech": "cyanotype",
+ "dept": "Photography",
+ "tomb": "Scolopendrium Vulgare, 1852–54. Anna Atkins (British, 1799–1871). Cyanotype; image: 33.3 x 22.9 cm (13 1/8 x 9 in.); paper: 48.3 x 37.5 cm (19 x 14 3/4 in.); matted: 61 x 50.8 cm (24 x 20 in.). The Cleveland Museum of Art, Norman O. Stone and Ella A. Stone Memorial Fund, 1995.26",
+ "dim": "Image: 33.3 x 22.9 cm (13 1/8 x 9 in.); Paper: 48.3 x 37.5 cm (19 x 14 3/4 in.); Matted: 61 x 50.8 cm (24 x 20 in.)",
+ "dims": {
+  "image": {
+   "height": 0.333,
+   "height_inch": 13,
+   "height_inch_fraction": 0.125,
+   "width": 0.229,
+   "width_inch": 9,
+   "width_inch_fraction": 0.0
+  },
+  "paper": {
+   "height": 0.483,
+   "height_inch": 19,
+   "height_inch_fraction": 0.0,
+   "width": 0.375,
+   "width_inch": 14,
+   "width_inch_fraction": 0.75
+  },
+  "matted": {
+   "height": 0.61,
+   "height_inch": 24,
+   "height_inch_fraction": 0.0,
+   "width": 0.508,
+   "width_inch": 20,
+   "width_inch_fraction": 0.0
+  }
+ },
+ "desc": "In 1843, Anna Atkins produced the first book illustrated with photographs. The book was the earliest use of photography in a scientific publication. An amateur botanist, Atkins overcame the difficulties of making accurate drawings by placing plants directly on light-sensitive paper and exposing them to light. With these cameraless photographs, later called photograms, she was able to carefully record the basic elements of a plant's line, shape, and texture. This example illustrates a specimen of Scolopendrium Vulgare , also known as Hart's-Tongue fern.",
+ "prov": [
+  "Anne Dixon"
+ ],
+ "ins": [
+  "Written in negative: \"Scolopendrium Vulgare\"; in pencil on verso: \"87\"; \"1.8\"; \"1258.4\"; MC\""
+ ],
+ "exh": [
+  "Legacy of Light: Master Photographs from the Cleveland Museum of Art . The Cleveland Museum of Art, Cleveland, OH (organizer) (November 24, 1996-February 2, 1997).",
+  "CMA, November 20,1996 - February 2, 1997: \"Legacy of Light: Master Photographs from the Cleveland Museum of Art.\""
+ ],
+ "dyk": "",
+ "credit": "Norman O. Stone and Ella A. Stone Memorial Fund",
+ "creators": [
+  {
+   "description": "Anna Atkins (British, 1799–1871)",
+   "role": "artist",
+   "birth_year": "1799",
+   "death_year": "1871"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1995.26/1995.26_print.jpg",
+ "series": null
+}

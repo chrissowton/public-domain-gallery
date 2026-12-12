@@ -1,0 +1,58 @@
+{
+ "id": "CMA159599",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1996.336",
+ "url": "https://clevelandart.org/art/1996.336",
+ "title": "Man on a Horse",
+ "date": "c. 1860s",
+ "y0": 1860,
+ "y1": 1869,
+ "culture": [
+  "France"
+ ],
+ "tech": "albumen print from wet collodion negative",
+ "dept": "Photography",
+ "tomb": "Man on a Horse, c. 1860s. Nadar (French, 1820–1910). Albumen print from wet collodion negative; image: 17 x 22.3 cm (6 11/16 x 8 3/4 in.); matted: 35.6 x 45.7 cm (14 x 18 in.). The Cleveland Museum of Art, Gift of Robert Hershkowitz and Charles Isaacs, 1996.336",
+ "dim": "Image: 17 x 22.3 cm (6 11/16 x 8 3/4 in.); Matted: 35.6 x 45.7 cm (14 x 18 in.)",
+ "dims": {
+  "image": {
+   "height": 0.17,
+   "height_inch": 6,
+   "height_inch_fraction": 0.6875,
+   "width": 0.223,
+   "width_inch": 8,
+   "width_inch_fraction": 0.75
+  },
+  "matted": {
+   "height": 0.356,
+   "height_inch": 14,
+   "height_inch_fraction": 0.0,
+   "width": 0.457,
+   "width_inch": 18,
+   "width_inch_fraction": 0.0
+  }
+ },
+ "desc": "The genre of equestrian portraiture dates back to classical Greek and Roman antiquity, when it was used to depict rulers and suggest power and status. In the 19th century, members of the upper classes sometimes had their picture taken astride their horse. The rider here has been identified as Leonardus Antonius Lightenvelt, a Dutch statesman whose final position was as envoy to France, where this photograph was taken.",
+ "prov": [],
+ "ins": [
+  "Written in pencil on recto of mount: \"Fj 1064\""
+ ],
+ "exh": [
+  "19th-Century French Portrait Photography from the Cleveland Museum of Art . The Cleveland Museum of Art, Cleveland, OH (organizer) (May 27-August 9, 2000).",
+  "Cheating Death: Portrait Photography’s First Half Century . The Cleveland Museum of Art, Cleveland, OH (organizer) (October 22, 2016-February 5, 2017).",
+  "France in the Time of Manet and Morisot . The Cleveland Museum of Art, Cleveland, OH (organizer) (May 10-August 23, 2026)."
+ ],
+ "dyk": "The photographic equipment of the 1860s required a long exposure; it was hard to get a horse to remain perfectly still for a long time.",
+ "credit": "Gift of Robert Hershkowitz and Charles Isaacs",
+ "creators": [
+  {
+   "description": "Nadar (French, 1820–1910)",
+   "role": "artist",
+   "birth_year": "1820",
+   "death_year": "1910"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1996.336/1996.336_print.jpg",
+ "series": null
+}

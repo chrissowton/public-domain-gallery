@@ -1,0 +1,65 @@
+{
+ "id": "CMA162308",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "2002.41",
+ "url": "https://clevelandart.org/art/2002.41",
+ "title": "First Bank of the United States, Philadelphia",
+ "date": "1859",
+ "y0": 1859,
+ "y1": 1859,
+ "culture": [
+  "America"
+ ],
+ "tech": "salted paper print from wet collodion negative",
+ "dept": "Photography",
+ "tomb": "First Bank of the United States, Philadelphia, 1859. Frederick DeBourg Richards (American, 1822–1903). Salted paper print from wet collodion negative; image: 20.4 x 15.5 cm (8 1/16 x 6 1/8 in.); paper: 22.3 x 16.4 cm (8 3/4 x 6 7/16 in.); matted: 50.8 x 40.6 cm (20 x 16 in.). The Cleveland Museum of Art, John L. Severance Fund, 2002.41",
+ "dim": "Image: 20.4 x 15.5 cm (8 1/16 x 6 1/8 in.); Paper: 22.3 x 16.4 cm (8 3/4 x 6 7/16 in.); Matted: 50.8 x 40.6 cm (20 x 16 in.)",
+ "dims": {
+  "image": {
+   "height": 0.204,
+   "height_inch": 8,
+   "height_inch_fraction": 0.0625,
+   "width": 0.155,
+   "width_inch": 6,
+   "width_inch_fraction": 0.125
+  },
+  "paper": {
+   "height": 0.223,
+   "height_inch": 8,
+   "height_inch_fraction": 0.75,
+   "width": 0.164,
+   "width_inch": 6,
+   "width_inch_fraction": 0.4375
+  },
+  "matted": {
+   "height": 0.508,
+   "height_inch": 20,
+   "height_inch_fraction": 0.0,
+   "width": 0.406,
+   "width_inch": 16,
+   "width_inch_fraction": 0.0
+  }
+ },
+ "desc": "Frederick DeBourg Richards, who was trained as a painter, was an accomplished Philadelphia photographer. His notoriety for complex architectural compositions was beautifully realized in this oblique, elevated view of the First Bank of the United States in Philadelphia. This warm-toned photograph, rich with detail, is a rare example of early cityscape photography. Designed by Samuel Blodgett with Joseph P. LeGrand, the bank resembles a marble mansion. Completed in 1797, it was probably the first building with a classic façade of marble to be erected in the United States. Indeed, the animated street life that Richards included was unusual for this period of photography.",
+ "prov": [],
+ "ins": [
+  "written in purple pencil on verso: \"Girard Bank, 3rd + Dock sts\""
+ ],
+ "exh": [
+  "Charles Isaacs and Carol Nigro Collection of American Photography . The Cleveland Museum of Art, Cleveland, OH (organizer) (April 26-September 10, 2003).",
+  "Icons of American Photography: A Century of Photographs from the Cleveland Museum of Art . The Cleveland Museum of Art, Cleveland, OH (organizer) (June 24-September 16, 2007)."
+ ],
+ "dyk": "",
+ "credit": "John L. Severance Fund",
+ "creators": [
+  {
+   "description": "Frederick DeBourg Richards (American, 1822–1903)",
+   "role": "artist",
+   "birth_year": "1822",
+   "death_year": "1903"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/2002.41/2002.41_print.jpg",
+ "series": null
+}

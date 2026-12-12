@@ -1,0 +1,59 @@
+{
+ "id": "CMA159326",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1996.11",
+ "url": "https://clevelandart.org/art/1996.11",
+ "title": "Julia and Ethel Arnold",
+ "date": "1872",
+ "y0": 1872,
+ "y1": 1872,
+ "culture": [
+  "England, 19th century"
+ ],
+ "tech": "albumen print from wet collodion negative",
+ "dept": "Photography",
+ "tomb": "Julia and Ethel Arnold, 1872. Lewis Carroll (British, 1832–1898). Albumen print from wet collodion negative; image: 14.9 x 12.5 cm (5 7/8 x 4 15/16 in.); matted: 50.8 x 40.6 cm (20 x 16 in.). The Cleveland Museum of Art, John L. Severance Fund, 1996.11",
+ "dim": "Image: 14.9 x 12.5 cm (5 7/8 x 4 15/16 in.); Matted: 50.8 x 40.6 cm (20 x 16 in.)",
+ "dims": {
+  "image": {
+   "height": 0.149,
+   "height_inch": 5,
+   "height_inch_fraction": 0.875,
+   "width": 0.125,
+   "width_inch": 4,
+   "width_inch_fraction": 0.9375
+  },
+  "matted": {
+   "height": 0.508,
+   "height_inch": 20,
+   "height_inch_fraction": 0.0,
+   "width": 0.406,
+   "width_inch": 16,
+   "width_inch_fraction": 0.0
+  }
+ },
+ "desc": "Best known as the author of Alice’s Adventures in Wonderland, mathematician, lecturer, and church deacon Charles Dodgson was an avid amateur photographer. His subjects were wide ranging but he has become best known for his portraits of children, which avoid the formal, formulaic quality of studio portraiture of the time. Julia was 10 and Ethel was 6 when this photo was taken in Dodgson’s rooftop studio at Christ Church College, Oxford, on June 15, 1872. Ethel reminisced 57 years later that the times spent with Dodgson were “oases of brightness in a somewhat gray and melancholy childhood.” She also remembered that “for a nervous child . . . to keep still for forty-five seconds at a time was no mean ordeal.”",
+ "prov": [
+  "The Arnold Family"
+ ],
+ "ins": [
+  "Scratched into negative: \"48 [circled]\"; \"2045\" [and another word or symbol - unclear]; written in pencil on verso: \"Arnold\"; in ink on verso: \"2045\""
+ ],
+ "exh": [
+  "Legacy of Light: Master Photographs from the Cleveland Museum of Art . The Cleveland Museum of Art, Cleveland, OH (organizer) (November 24, 1996-February 2, 1997).",
+  "Cheating Death: Portrait Photography’s First Half Century . The Cleveland Museum of Art, Cleveland, OH (organizer) (October 22, 2016-February 5, 2017)."
+ ],
+ "dyk": "",
+ "credit": "John L. Severance Fund",
+ "creators": [
+  {
+   "description": "Lewis Carroll (British, 1832–1898)",
+   "role": "artist",
+   "birth_year": "1832",
+   "death_year": "1898"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1996.11/1996.11_print.jpg",
+ "series": null
+}

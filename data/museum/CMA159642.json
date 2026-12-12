@@ -1,0 +1,58 @@
+{
+ "id": "CMA159642",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1996.356",
+ "url": "https://clevelandart.org/art/1996.356",
+ "title": "Unknown Male Sitter",
+ "date": "c. 1860",
+ "y0": 1855,
+ "y1": 1865,
+ "culture": [
+  "France"
+ ],
+ "tech": "albumen print from wet collodion negative",
+ "dept": "Photography",
+ "tomb": "Unknown Male Sitter, c. 1860. Antoine-Samuel Adam-Salomon (French, 1818–1881). Albumen print from wet collodion negative; image: 24.4 x 18.8 cm (9 5/8 x 7 3/8 in.); matted: 61 x 50.8 cm (24 x 20 in.). The Cleveland Museum of Art, John L. Severance Fund, 1996.356",
+ "dim": "Image: 24.4 x 18.8 cm (9 5/8 x 7 3/8 in.); Matted: 61 x 50.8 cm (24 x 20 in.)",
+ "dims": {
+  "image": {
+   "height": 0.244,
+   "height_inch": 9,
+   "height_inch_fraction": 0.625,
+   "width": 0.188,
+   "width_inch": 7,
+   "width_inch_fraction": 0.375
+  },
+  "matted": {
+   "height": 0.61,
+   "height_inch": 24,
+   "height_inch_fraction": 0.0,
+   "width": 0.508,
+   "width_inch": 20,
+   "width_inch_fraction": 0.0
+  }
+ },
+ "desc": "Almost all early photographers relied on daylight as their sole lighting source. Adam-Salomon’s special lighting techniques yielded a rich tonal range and cast his sitters’ features into relief. A ground-glass ceiling in his studio offered an even, overall light that he accented with side light from glass wall areas that could be covered or filtered by curtains. Initially a sculptor, Adam-Salomon borrowed heavily from the conventions of portrait painting, aggrandizing his subjects by setting them amid luxurious objects and grand architectural features that may or may not have related to their lives. He produced such elegant, large prints in his Parisian portrait studio that he was able to charge four times more than his most able competitors.",
+ "prov": [],
+ "ins": [
+  "Printed in black ink on recto of mount: \"Photographié par le sculpteur Adam-Salomon, r. de Larochefoucauld, 58, Paris\"; written in pencil on verso of mount: \"5 [circled]\"; \"1771/g\""
+ ],
+ "exh": [
+  "19th-Century French Portrait Photography from the Cleveland Museum of Art . The Cleveland Museum of Art, Cleveland, OH (organizer) (May 27-August 9, 2000).",
+  "Drawn with Light: Pioneering French Photography from the Cleveland Museum of Art . The Cleveland Museum of Art, Cleveland, OH (organizer) (February 26-June 16, 2005).",
+  "Cheating Death: Portrait Photography’s First Half Century . The Cleveland Museum of Art, Cleveland, OH (organizer) (October 22, 2016-February 5, 2017)."
+ ],
+ "dyk": "",
+ "credit": "John L. Severance Fund",
+ "creators": [
+  {
+   "description": "Antoine-Samuel Adam-Salomon (French, 1818–1881)",
+   "role": "artist",
+   "birth_year": "1818",
+   "death_year": "1881"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1996.356/1996.356_print.jpg",
+ "series": null
+}

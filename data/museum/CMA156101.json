@@ -1,0 +1,63 @@
+{
+ "id": "CMA156101",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1991.35",
+ "url": "https://clevelandart.org/art/1991.35",
+ "title": "Notre-Dame, Paris",
+ "date": "1852–53",
+ "y0": 1852,
+ "y1": 1853,
+ "culture": [
+  "France"
+ ],
+ "tech": "salted paper print from wet collodion negative",
+ "dept": "Photography",
+ "tomb": "Notre-Dame, Paris, 1852–53. Édouard Baldus (French, 1813–1889). Salted paper print from wet collodion negative; image: 29.5 x 44.7 cm (11 5/8 x 17 5/8 in.); matted: 50.8 x 61 cm (20 x 24 in.). The Cleveland Museum of Art, Edwin R. and Harriet Pelton Perkins Memorial Fund, 1991.35",
+ "dim": "Image: 29.5 x 44.7 cm (11 5/8 x 17 5/8 in.); Matted: 50.8 x 61 cm (20 x 24 in.)",
+ "dims": {
+  "image": {
+   "height": 0.295,
+   "height_inch": 11,
+   "height_inch_fraction": 0.625,
+   "width": 0.447,
+   "width_inch": 17,
+   "width_inch_fraction": 0.625
+  },
+  "matted": {
+   "height": 0.508,
+   "height_inch": 20,
+   "height_inch_fraction": 0.0,
+   "width": 0.61,
+   "width_inch": 24,
+   "width_inch_fraction": 0.0
+  }
+ },
+ "desc": "Édouard Baldus photographed the side of the famed cathedral to capture the volume of the structure. Visible from this angle are two workshops for the church’s restoration, some of the construction materials, and scaffolding on three of its flying buttresses (architectural structures that form an arch with the wall they support).",
+ "prov": [
+  "Alain Paviot, Paris"
+ ],
+ "ins": [],
+ "exh": [
+  "Notable Acquisitions . The Cleveland Museum of Art, Cleveland, OH (organizer) (June 7-September 15, 1991).",
+  "Drawn with Light: Pioneering French Photography from the Cleveland Museum of Art . The Cleveland Museum of Art, Cleveland, OH (organizer) (February 26-June 16, 2005).",
+  "Impressionist France: Visions of Nation from Le Gray to Monet . The Nelson-Atkins Museum of Art, Kansas City, MO (organizer) (October 19, 2013-February 9, 2014).",
+  "France in the Time of Manet and Morisot . The Cleveland Museum of Art, Cleveland, OH (organizer) (May 10-August 23, 2026).",
+  "Ecole Nationale Superieure des Beaux-Arts, October 27 - December 6, 1982: \"La Photographie Comme Modele,\" p. 63, no. 61.",
+  "CMA, June 7 - September 15, 1991: \"Notable Acquisitions,\" CMA Bulletin, 78 (June 1991), p. 92, repr.",
+  "Cleveland, Ohio: The Cleveland Museum of Art; February 26 - June 16, 2005 . \"Drawn with Light: Pioneering French Photography from the Cleveland Museum of Art\".",
+  "The Nelson-Atkins Museum of Art, Kansas City, MO (10/19/2013 - 2/9/2014): \"Impressionist France: Visions of Nation from Le Gray to Monet\""
+ ],
+ "dyk": "One of the major monuments of Paris, the Cathedral of Notre Dame de Paris was built in the 1100s, renovated in the 1700s, and in need of restoration by the 1800s.",
+ "credit": "Edwin R. and Harriet Pelton Perkins Memorial Fund",
+ "creators": [
+  {
+   "description": "Édouard Baldus (French, 1813–1889)",
+   "role": "artist",
+   "birth_year": "1813",
+   "death_year": "1889"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1991.35/1991.35_print.jpg",
+ "series": null
+}

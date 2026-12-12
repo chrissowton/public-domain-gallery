@@ -1,0 +1,65 @@
+{
+ "id": "CMA159359",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1996.19",
+ "url": "https://clevelandart.org/art/1996.19",
+ "title": "The Pyramids of Saqqara, from the Northeast",
+ "date": "1858",
+ "y0": 1858,
+ "y1": 1858,
+ "culture": [
+  "England, 19th century"
+ ],
+ "tech": "albumen print from wet collodion negative",
+ "dept": "Photography",
+ "tomb": "Egypt, Sinai and Jerusalem: A Series of Twenty Photographic Views, with Descriptions by Mrs. Poole and Reginald Stuart Poole: The Pyramids of Saqqara, from the Northeast, 1858. Francis Frith (British, 1822–1898). Albumen print from wet collodion negative; image: 38.2 x 47.7 cm (15 1/16 x 18 3/4 in.); matted: 61 x 76.2 cm (24 x 30 in.). The Cleveland Museum of Art, Gift of Charles Isaacs in honor of Louis and Martha Isaacs, 1996.19",
+ "dim": "Image: 38.2 x 47.7 cm (15 1/16 x 18 3/4 in.); Matted: 61 x 76.2 cm (24 x 30 in.)",
+ "dims": {
+  "image": {
+   "height": 0.382,
+   "height_inch": 15,
+   "height_inch_fraction": 0.0625,
+   "width": 0.477,
+   "width_inch": 18,
+   "width_inch_fraction": 0.75
+  },
+  "matted": {
+   "height": 0.61,
+   "height_inch": 24,
+   "height_inch_fraction": 0.0,
+   "width": 0.762,
+   "width_inch": 30,
+   "width_inch_fraction": 0.0
+  }
+ },
+ "desc": "Frith was the first photographer in Egypt to successfully use the wet collodion process, introduced in 1851. Its glass plate negatives yielded sharper, more detailed images than paper ones. He even created mammoth plate prints, as this size is called, which required equally large glass plate negatives. Pursuing the process’s exacting chemistry in Egypt’s scorching sunlight was trying. Frith sometimes sought refuge in tombs for the cool air and darkness to process his plates. “Pushing myself backwards upon my hands and knees, into a damp slimy rock-tomb . . . I prepared my pictures by candlelight in one of the interior chambers. . . . The floor was covered . . . with an impalpable ill flavored dust, which rose in clouds as we moved; from the roof were suspended groups of fetid bats.”",
+ "prov": [
+  "Charles Isaacs, New York, NY",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [
+  "Written in negative: \"Frith 1858\"; in pencil on verso: \"137 / 206\"; \"7126.7\"; \"CED7051 [? this has been erased]\""
+ ],
+ "exh": [
+  "Pyramids & Sphinxes: Views of Egypt . The Cleveland Museum of Art, Cleveland, OH (organizer) (February 6-May 24, 2016)."
+ ],
+ "dyk": "",
+ "credit": "Gift of Charles Isaacs in honor of Louis and Martha Isaacs",
+ "creators": [
+  {
+   "description": "Francis Frith (British, 1822–1898)",
+   "role": "artist",
+   "birth_year": "1822",
+   "death_year": "1898"
+  },
+  {
+   "description": "William Mackenzie",
+   "role": "publisher",
+   "birth_year": null,
+   "death_year": null
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1996.19/1996.19_print.jpg",
+ "series": "Egypt, Sinai and Jerusalem: A Series of Twenty Photographic Views, with Descriptions by Mrs. Poole and Reginald Stuart Poole"
+}

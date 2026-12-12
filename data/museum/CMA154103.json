@@ -1,0 +1,61 @@
+{
+ "id": "CMA154103",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1988.215",
+ "url": "https://clevelandart.org/art/1988.215",
+ "title": "She Runs Home and Tells Her Mother All about It",
+ "date": "1858",
+ "y0": 1858,
+ "y1": 1858,
+ "culture": [
+  "England, 19th century"
+ ],
+ "tech": "albumen print from wet collodion negative",
+ "dept": "Photography",
+ "tomb": "The Story of Little Red Riding Hood: She Runs Home and Tells Her Mother All about It, 1858. Henry Peach Robinson (British, 1830–1901). Albumen print from wet collodion negative; image: 29.9 x 19.5 cm (11 3/4 x 7 11/16 in.); matted: 50.8 x 40.6 cm (20 x 16 in.). The Cleveland Museum of Art, John L. Severance Fund, 1988.215",
+ "dim": "Image: 29.9 x 19.5 cm (11 3/4 x 7 11/16 in.); Matted: 50.8 x 40.6 cm (20 x 16 in.)",
+ "dims": {
+  "image": {
+   "height": 0.299,
+   "height_inch": 11,
+   "height_inch_fraction": 0.75,
+   "width": 0.195,
+   "width_inch": 7,
+   "width_inch_fraction": 0.6875
+  },
+  "matted": {
+   "height": 0.508,
+   "height_inch": 20,
+   "height_inch_fraction": 0.0,
+   "width": 0.406,
+   "width_inch": 16,
+   "width_inch_fraction": 0.0
+  }
+ },
+ "desc": "Henry Peach Robinson was a leading writer and exponent of an approach to photography that was based on literary inspiration and the emulation of painting. Robinson portrayed pastoral landscapes or staged picturesque, narrative scenes of such stories as the Brothers Grimm's Little Red Riding Hood , which were immensely popular with Victorian audiences. In this tableau, Robinson carefully arranged his models to illustrate the safe return home of Little Red Riding Hood and to emphasize the story's moral of innocence and obedience.",
+ "prov": [
+  "(Robert Hershkowitz, Ltd.), Sussex, United Kingdom",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [
+  "Written in pencil on recto: \"From Mr. H P Robinson photo Seamorpton [?]\"; \"4/L\"; in black ink on verso \"231\"; in pencil on verso: \"4\""
+ ],
+ "exh": [
+  "Legacy of Light: Master Photographs from the Cleveland Museum of Art . The Cleveland Museum of Art, Cleveland, OH (organizer) (November 24, 1996-February 2, 1997).",
+  "CMA, March 17 - May 14, 1989: \"Photographs: Recent Acquisitions,\" Gallery D.",
+  "CMA, November 20,1996 - February 2, 1997: \"Legacy of Light: Master Photographs from the Cleveland Museum of Art.\""
+ ],
+ "dyk": "",
+ "credit": "John L. Severance Fund",
+ "creators": [
+  {
+   "description": "Henry Peach Robinson (British, 1830–1901)",
+   "role": "artist",
+   "birth_year": "1830",
+   "death_year": "1901"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1988.215/1988.215_print.jpg",
+ "series": "The Story of Little Red Riding Hood"
+}

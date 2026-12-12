@@ -1,0 +1,58 @@
+{
+ "id": "CMA160777",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1999.108",
+ "url": "https://clevelandart.org/art/1999.108",
+ "title": "Fish Porters",
+ "date": "late 1890s",
+ "y0": 1890,
+ "y1": 1900,
+ "culture": [
+  "France"
+ ],
+ "tech": "albumen print",
+ "dept": "Photography",
+ "tomb": "Fish Porters, late 1890s. Paul Géniaux (French, 1873–1929). Albumen print; paper: 17.6 x 12.8 cm (6 15/16 x 5 1/16 in.); matted: 45.7 x 35.6 cm (18 x 14 in.). The Cleveland Museum of Art, John L. Severance Fund, 1999.108",
+ "dim": "Paper: 17.6 x 12.8 cm (6 15/16 x 5 1/16 in.); Matted: 45.7 x 35.6 cm (18 x 14 in.)",
+ "dims": {
+  "paper": {
+   "height": 0.176,
+   "height_inch": 6,
+   "height_inch_fraction": 0.9375,
+   "width": 0.128,
+   "width_inch": 5,
+   "width_inch_fraction": 0.0625
+  },
+  "matted": {
+   "height": 0.457,
+   "height_inch": 18,
+   "height_inch_fraction": 0.0,
+   "width": 0.356,
+   "width_inch": 14,
+   "width_inch_fraction": 0.0
+  }
+ },
+ "desc": "Little is known about Géniaux, who was active from the 1890s through the 1920s as a commercial photographer. Clearly a practitioner with a trained eye, he created this engaging portrait of two fish porters dressed in traditional work clothes complete with leather arm guards and metal identification badges. He positioned the men with their fish containers in front of a mounted sign listing the parking fees for vehicles bringing in and removing goods for the Paris Central Market. Géniaux's examinations of the city’s laborers were soon expanded by Eugène Atget (1856–1927), who methodically photographed the city and its inhabitants.",
+ "prov": [],
+ "ins": [
+  "written in pencil on verso: \"Forts au poisson/ Q1798\""
+ ],
+ "exh": [
+  "19th-Century French Portrait Photography from the Cleveland Museum of Art . The Cleveland Museum of Art, Cleveland, OH (organizer) (May 27-August 9, 2000).",
+  "Cleveland, Ohio: The Cleveland Museum of Art; 5/27/00 - 8/9/00. \"19th-Century French Portrait Photography from the Cleveland Museum of Art.\"",
+  "The Cleveland Museum of Art, “Cheating Death: Portrait Photography’s First Half Century” (10/22/2016-2/5/2017)"
+ ],
+ "dyk": "",
+ "credit": "John L. Severance Fund",
+ "creators": [
+  {
+   "description": "Paul Géniaux (French, 1873–1929)",
+   "role": "artist",
+   "birth_year": "1873",
+   "death_year": "1929"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1999.108/1999.108_print.jpg",
+ "series": null
+}

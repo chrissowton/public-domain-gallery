@@ -1,0 +1,65 @@
+{
+ "id": "CMA162318",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "2002.50",
+ "url": "https://clevelandart.org/art/2002.50",
+ "title": "Hemlock Forest, Lehigh Valley Railroad",
+ "date": "c. 1895",
+ "y0": 1890,
+ "y1": 1900,
+ "culture": [
+  "America"
+ ],
+ "tech": "albumen print from wet collodion negative",
+ "dept": "Photography",
+ "tomb": "Hemlock Forest, Lehigh Valley Railroad, c. 1895. William H. Rau (American, 1855–1920). Albumen print from wet collodion negative; image: 43.2 x 51.8 cm (17 x 20 3/8 in.); mounted: 43.5 x 52.5 cm (17 1/8 x 20 11/16 in.); matted: 76.2 x 81.3 cm (30 x 32 in.). The Cleveland Museum of Art, John L. Severance Fund, 2002.50",
+ "dim": "Image: 43.2 x 51.8 cm (17 x 20 3/8 in.); Mounted: 43.5 x 52.5 cm (17 1/8 x 20 11/16 in.); Matted: 76.2 x 81.3 cm (30 x 32 in.)",
+ "dims": {
+  "image": {
+   "height": 0.432,
+   "height_inch": 17,
+   "height_inch_fraction": 0.0,
+   "width": 0.518,
+   "width_inch": 20,
+   "width_inch_fraction": 0.375
+  },
+  "mounted": {
+   "height": 0.435,
+   "height_inch": 17,
+   "height_inch_fraction": 0.125,
+   "width": 0.525,
+   "width_inch": 20,
+   "width_inch_fraction": 0.6875
+  },
+  "matted": {
+   "height": 0.762,
+   "height_inch": 30,
+   "height_inch_fraction": 0.0,
+   "width": 0.813,
+   "width_inch": 32,
+   "width_inch_fraction": 0.0
+  }
+ },
+ "desc": "Realizing photography's advertising potential, the Leigh Valley Railroad, in the mid-1890s, commissioned the distinguished, widely traveled commercial and documentary photographer William H. Rau. He recorded a series of scenic views that would be seen while traveling along the new line running between New York and Niagara Falls. Rau utilized mammoth plate and panoramic negatives, developing them in a rail car specially outfitted with a darkroom. In this photograph, one of his most dramatic compositions, the parallel steel rails, positioned slightly off center, slice through a dense, mysterious forest. Ironically, the train line alters the pristine landscape so that a greater number of people can enjoy it.",
+ "prov": [],
+ "ins": [
+  "printed in white at bottom of image; \"630 HEMLOCK FOREST LV.R.R.\" \"WILLIAM H. RAU, PHILA\""
+ ],
+ "exh": [
+  "Charles Isaacs and Carol Nigro Collection of American Photography . The Cleveland Museum of Art, Cleveland, OH (organizer) (April 26-September 10, 2003).",
+  "Icons of American Photography: A Century of Photographs from the Cleveland Museum of Art . The Cleveland Museum of Art, Cleveland, OH (organizer) (June 24-September 16, 2007); Frick Art and Historical Center, Pittsburgh, PA (October 3, 2009-January 3, 2010)."
+ ],
+ "dyk": "",
+ "credit": "John L. Severance Fund",
+ "creators": [
+  {
+   "description": "William H. Rau (American, 1855–1920)",
+   "role": "artist",
+   "birth_year": "1855",
+   "death_year": "1920"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/2002.50/2002.50_print.jpg",
+ "series": null
+}

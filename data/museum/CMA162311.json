@@ -1,0 +1,65 @@
+{
+ "id": "CMA162311",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "2002.44",
+ "url": "https://clevelandart.org/art/2002.44",
+ "title": "The Domes, from the Sentinel Domes, Yosemite",
+ "date": "c. 1865–1866",
+ "y0": 1860,
+ "y1": 1871,
+ "culture": [
+  "America"
+ ],
+ "tech": "mammoth albumen print from wet collodion negative",
+ "dept": "Photography",
+ "tomb": "The Domes, from the Sentinel Domes, Yosemite, c. 1865–1866. Carleton E. Watkins (American, 1829–1916). Mammoth albumen print from wet collodion negative; image: 39.6 x 52.4 cm (15 9/16 x 20 5/8 in.); mounted: 53.2 x 68.1 cm (20 15/16 x 26 13/16 in.); matted: 71.1 x 81.3 cm (28 x 32 in.). The Cleveland Museum of Art, John L. Severance Fund, 2002.44",
+ "dim": "Image: 39.6 x 52.4 cm (15 9/16 x 20 5/8 in.); Mounted: 53.2 x 68.1 cm (20 15/16 x 26 13/16 in.); Matted: 71.1 x 81.3 cm (28 x 32 in.)",
+ "dims": {
+  "image": {
+   "height": 0.396,
+   "height_inch": 15,
+   "height_inch_fraction": 0.5625,
+   "width": 0.524,
+   "width_inch": 20,
+   "width_inch_fraction": 0.625
+  },
+  "mounted": {
+   "height": 0.532,
+   "height_inch": 20,
+   "height_inch_fraction": 0.9375,
+   "width": 0.681,
+   "width_inch": 26,
+   "width_inch_fraction": 0.8125
+  },
+  "matted": {
+   "height": 0.711,
+   "height_inch": 28,
+   "height_inch_fraction": 0.0,
+   "width": 0.813,
+   "width_inch": 32,
+   "width_inch_fraction": 0.0
+  }
+ },
+ "desc": "Although prolific in all types of commercial photography, Carleton Watkins was best known for his majestic images of Yosemite Valley. He first transported his mammoth-plate camera there in 1861 and returned many times to record America's natural treasure. Besides establishing aesthetic and technical standards of excellence for landscape photography, Watkins's work was instrumental in passing the 1864 Congressional bill enacted to protect Yosemite from development. In this panoramic view, he displayed elegantly curved rock formations in the foreground. The photograph was structured in overlapping planes, which effectively depicted the seemingly limitless gradations and undulations in the landscape. His skillful suggestion of atmospheric perspective made the mountains and trees appear less clearly visible in the background, enhancing the sense of a vast, pristine landscape.",
+ "prov": [],
+ "ins": [
+  "written in brown ink on recto: \"No. 94\"; \"C.E. Watkins\"; Sentinel Dome-Yosemite-No 94 3 (in red crayon)\" in pencil at top of mount: \"64-\" Bottom of mount: \"CEW. 182 .X The Domes. From the Sentinel Dome- Yosemite- No 94 3 (3 written in red conte crayon)"
+ ],
+ "exh": [
+  "Charles Isaacs and Carol Nigro Collection of American Photography . The Cleveland Museum of Art, Cleveland, OH (organizer) (April 26-September 10, 2003).",
+  "Icons of American Photography: A Century of Photographs from the Cleveland Museum of Art . The Cleveland Museum of Art, Cleveland, OH (organizer) (June 24-September 16, 2007)."
+ ],
+ "dyk": "",
+ "credit": "John L. Severance Fund",
+ "creators": [
+  {
+   "description": "Carleton E. Watkins (American, 1829–1916)",
+   "role": "artist",
+   "birth_year": "1829",
+   "death_year": "1916"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/2002.44/2002.44_print.jpg",
+ "series": null
+}

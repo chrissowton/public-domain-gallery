@@ -1,0 +1,54 @@
+{
+ "id": "CMA161297",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1999.7",
+ "url": "https://clevelandart.org/art/1999.7",
+ "title": "Plaster Cast from the Depaulis Collection",
+ "date": "c. 1854–55",
+ "y0": 1854,
+ "y1": 1855,
+ "culture": [
+  "France"
+ ],
+ "tech": "salted paper print from waxed paper negative",
+ "dept": "Photography",
+ "tomb": "Plaster Cast from the Depaulis Collection, c. 1854–55. Henri Le Secq (French, 1818–1882). Salted paper print from waxed paper negative; image: 34.8 x 25.4 cm (13 11/16 x 10 in.); matted: 55.9 x 45.7 cm (22 x 18 in.). The Cleveland Museum of Art, Andrew R. and Martha Holden Jennings Fund, 1999.7",
+ "dim": "Image: 34.8 x 25.4 cm (13 11/16 x 10 in.); Matted: 55.9 x 45.7 cm (22 x 18 in.)",
+ "dims": {
+  "image": {
+   "height": 0.348,
+   "height_inch": 13,
+   "height_inch_fraction": 0.6875,
+   "width": 0.254,
+   "width_inch": 10,
+   "width_inch_fraction": 0.0
+  },
+  "matted": {
+   "height": 0.559,
+   "height_inch": 22,
+   "height_inch_fraction": 0.0,
+   "width": 0.457,
+   "width_inch": 18,
+   "width_inch_fraction": 0.0
+  }
+ },
+ "desc": "Henri Le Secq was one of the most gifted early photographers to record architecture and sculpture. This stunning image is from a small, rare group of photographs of the collection of Alexis-Joseph Depaulis (1792–1867), a French engraver and collector of historic paintings, drawings, prints, and sculptures, as well as casts of ancient and modern objects. The depicted work is a plaster cast made from an early 19th-century neoclassical funerary sculpture created by an uniden-tified artist, probably French. Le Secq's exceptional talent for capturing the broad effects of light and shadow animates the figures in this complex sculpture, giving them physical presence. Indeed, the shadows are deep and diffused because of the texture of the paper negative and the lengthy exposure time.",
+ "prov": [],
+ "ins": [
+  "written in negative on recto: \"Collection/ de Mr/ Depaulis.\" \"h. Le Secq.\" (underlined)"
+ ],
+ "exh": [],
+ "dyk": "",
+ "credit": "Andrew R. and Martha Holden Jennings Fund",
+ "creators": [
+  {
+   "description": "Henri Le Secq (French, 1818–1882)",
+   "role": "artist",
+   "birth_year": "1818",
+   "death_year": "1882"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1999.7/1999.7_print.jpg",
+ "series": null
+}

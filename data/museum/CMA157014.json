@@ -1,0 +1,63 @@
+{
+ "id": "CMA157014",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1993.163",
+ "url": "https://clevelandart.org/art/1993.163",
+ "title": "Study after Nature",
+ "date": "c. 1853–55",
+ "y0": 1848,
+ "y1": 1860,
+ "culture": [
+  "France"
+ ],
+ "tech": "waxed salt print from waxed paper negative",
+ "dept": "Photography",
+ "tomb": "Study after Nature, c. 1853–55. Julien Vallou de Villeneuve (French, 1795–1866). Waxed salt print from waxed paper negative; image: 16.1 x 12.2 cm (6 5/16 x 4 13/16 in.); matted: 45.7 x 35.6 cm (18 x 14 in.). The Cleveland Museum of Art, Dudley P. Allen Fund, 1993.163",
+ "dim": "Image: 16.1 x 12.2 cm (6 5/16 x 4 13/16 in.); Matted: 45.7 x 35.6 cm (18 x 14 in.)",
+ "dims": {
+  "image": {
+   "height": 0.161,
+   "height_inch": 6,
+   "height_inch_fraction": 0.3125,
+   "width": 0.122,
+   "width_inch": 4,
+   "width_inch_fraction": 0.8125
+  },
+  "matted": {
+   "height": 0.457,
+   "height_inch": 18,
+   "height_inch_fraction": 0.0,
+   "width": 0.356,
+   "width_inch": 14,
+   "width_inch_fraction": 0.0
+  }
+ },
+ "desc": "In the early 1850s, despite protests from moralists, photographs of nudes (known as académies) were discreetly produced under the guise of \"artist's studies.\" Among those most skilled at making such studies was Julien Vallou de Villeneuve. A successful painter and lithographer during the 1820s and 1830s before turning to photography in the early 1840s, he created a new repertoire of poses for artists to use as compositional aids. Among his clients was the French realist painter Gustave Courbet (1819–1877).",
+ "prov": [
+  "Leon Herschtritt, Paris, France",
+  "Joachim Bonnemaison [1943-], Paris, France",
+  "(Charles Isaacs Photographs, Inc., New York, NY)",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [
+  "Written in pencil on recto: \"1909[G?]\"; \"nog / ser7\"",
+  "in pencil on verso: \"2 [circled]\""
+ ],
+ "exh": [
+  "Legacy of Light: Master Photographs from the Cleveland Museum of Art . The Cleveland Museum of Art, Cleveland, OH (organizer) (November 24, 1996-February 2, 1997).",
+  "19th-Century French Portrait Photography from the Cleveland Museum of Art . The Cleveland Museum of Art, Cleveland, OH (organizer) (May 27-August 9, 2000)."
+ ],
+ "dyk": "",
+ "credit": "Dudley P. Allen Fund",
+ "creators": [
+  {
+   "description": "Julien Vallou de Villeneuve (French, 1795–1866)",
+   "role": "artist",
+   "birth_year": "1795",
+   "death_year": "1866"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1993.163/1993.163_print.jpg",
+ "series": null
+}

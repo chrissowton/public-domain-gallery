@@ -1,0 +1,76 @@
+{
+ "id": "CMA325449",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "2019.22",
+ "url": "https://clevelandart.org/art/2019.22",
+ "title": "The Steerage",
+ "date": "1907",
+ "y0": 1907,
+ "y1": 1907,
+ "culture": [
+  "America"
+ ],
+ "tech": "photogravure",
+ "dept": "Photography",
+ "tomb": "The Steerage, 1907. Alfred Stieglitz (American, 1864–1946). Photogravure; image: 32 x 25.7 cm (12 5/8 x 10 1/8 in.); image with black margin: 33.2 x 26.5 cm (13 1/16 x 10 7/16 in.); paper: 40 x 27.9 cm (15 3/4 x 11 in.); mounted: 50.8 x 38 cm (20 x 14 15/16 in.). The Cleveland Museum of Art, Gift of Diann G. Mann and Thomas A. Mann, 2019.22",
+ "dim": "Image: 32 x 25.7 cm (12 5/8 x 10 1/8 in.); Image with black margin: 33.2 x 26.5 cm (13 1/16 x 10 7/16 in.); Paper: 40 x 27.9 cm (15 3/4 x 11 in.); Mounted: 50.8 x 38 cm (20 x 14 15/16 in.)",
+ "dims": {
+  "image": {
+   "height": 0.32,
+   "height_inch": 12,
+   "height_inch_fraction": 0.625,
+   "width": 0.257,
+   "width_inch": 10,
+   "width_inch_fraction": 0.125
+  },
+  "paper": {
+   "height": 0.4,
+   "height_inch": 15,
+   "height_inch_fraction": 0.75,
+   "width": 0.279,
+   "width_inch": 11,
+   "width_inch_fraction": 0.0
+  },
+  "mounted": {
+   "height": 0.508,
+   "height_inch": 20,
+   "height_inch_fraction": 0.0,
+   "width": 0.38,
+   "width_inch": 14,
+   "width_inch_fraction": 0.9375
+  },
+  "image with black margin": {
+   "height": 0.332,
+   "height_inch": 13,
+   "height_inch_fraction": 0.0625,
+   "width": 0.265,
+   "width_inch": 10,
+   "width_inch_fraction": 0.4375
+  }
+ },
+ "desc": "With his camera, Stieglitz transformed a scene of impoverished immigrants returning to Europe into a study in shape and form; the image sparked his evolution from a pictorialist into a modernist. Reflecting on his career in 1942, Stieglitz proclaimed this image , taken in 1907, as an achievement of modern art that anticipated Cubism.",
+ "prov": [
+  "Georgia O'Keeffe [1887-1986]",
+  "Delacroix Davis, Jr.",
+  "Ledel Gallery, New York, NY",
+  "Thomas A. and Diann G. Mann, Palm Beach Gardens, FL",
+  "the Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [
+  "Written in pencil on recto of mount in lower left: “The Steerage-1907/original Photogravure/Alfred Stieglitz (signed)”"
+ ],
+ "exh": [],
+ "dyk": "This print is Alfred Stieglitz’s own, lifelong copy of The Steerage , one of his most important works.",
+ "credit": "Gift of Diann G. Mann and Thomas A. Mann",
+ "creators": [
+  {
+   "description": "Alfred Stieglitz (American, 1864–1946)",
+   "role": "artist",
+   "birth_year": "1864",
+   "death_year": "1946"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/2019.22/2019.22_print.jpg",
+ "series": null
+}

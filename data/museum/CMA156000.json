@@ -1,0 +1,60 @@
+{
+ "id": "CMA156000",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1991.283",
+ "url": "https://clevelandart.org/art/1991.283",
+ "title": "Military Bridge, Across the Chickahominy, Virginia",
+ "date": "1862",
+ "y0": 1862,
+ "y1": 1862,
+ "culture": [
+  "America"
+ ],
+ "tech": "albumen print, gold toned, from wet collodion negative",
+ "dept": "Photography",
+ "tomb": "Alexander Gardner's Photographic Sketchbook of the War: Military Bridge, Across the Chickahominy, Virginia, 1862. David B. Woodbury (American, 1866). Albumen print, gold toned, from wet collodion negative; image: 17.7 x 23 cm (6 15/16 x 9 1/16 in.); matted: 40.6 x 50.8 cm (16 x 20 in.). The Cleveland Museum of Art, John L. Severance Fund, 1991.283",
+ "dim": "Image: 17.7 x 23 cm (6 15/16 x 9 1/16 in.); Matted: 40.6 x 50.8 cm (16 x 20 in.)",
+ "dims": {
+  "image": {
+   "height": 0.177,
+   "height_inch": 6,
+   "height_inch_fraction": 0.9375,
+   "width": 0.23,
+   "width_inch": 9,
+   "width_inch_fraction": 0.0625
+  },
+  "matted": {
+   "height": 0.406,
+   "height_inch": 16,
+   "height_inch_fraction": 0.0,
+   "width": 0.508,
+   "width_inch": 20,
+   "width_inch_fraction": 0.0
+  }
+ },
+ "desc": "In this complex composition, David B. Woodbury merged the documentation of an event with his desire to record an impressive landscape. The image depicts a precarious, yet essential military log bridge that traverses a swamp created by the accumulated waters of the Chickahominy River, located southeast of Richmond, Virginia. Constructed under difficult physical conditions, the structure was later destroyed by floodwaters caused by heavy rains. The workers involved with the structure's construction are positioned in a single line so that each person is identifiable; however, reduced to diminutive size by the camera's distant viewpoint, the workers appear to be dominated by their natural environment. This image appeared in the first volume of a two-volume set of 100 Civil War photographs published between 1865–66 by Alexander Gardner (1821–1882), who printed the negatives and compiled the album, which included work by a number of other photographers.",
+ "prov": [
+  "(Charles Isaacs Photographs, Inc., New York, NY)",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [
+  "Written in pencil on recto: \"23\""
+ ],
+ "exh": [
+  "Legacy of Light: Master Photographs from the Cleveland Museum of Art . The Cleveland Museum of Art, Cleveland, OH (organizer) (November 24, 1996-February 2, 1997).",
+  "CMA, November 20,1996 - February 2, 1997: \"Legacy of Light: Master Photographs from the Cleveland Museum of Art.\""
+ ],
+ "dyk": "",
+ "credit": "John L. Severance Fund",
+ "creators": [
+  {
+   "description": "David B. Woodbury (American, 1866)",
+   "role": "artist",
+   "birth_year": null,
+   "death_year": "1866"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1991.283/1991.283_print.jpg",
+ "series": "Alexander Gardner's Photographic Sketchbook of the War"
+}

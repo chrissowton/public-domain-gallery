@@ -1,0 +1,68 @@
+{
+ "id": "CMA149897",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1980.135",
+ "url": "https://clevelandart.org/art/1980.135",
+ "title": "Julia Hall McCune",
+ "date": "c. 1897",
+ "y0": 1892,
+ "y1": 1902,
+ "culture": [
+  "America"
+ ],
+ "tech": "platinum print with pencil",
+ "dept": "Photography",
+ "tomb": "Julia Hall McCune, c. 1897. Clarence H. White (American, 1871–1925). Platinum print with pencil; image: 20.6 x 14.6 cm (8 1/8 x 5 3/4 in.); matted: 45.7 x 35.6 cm (18 x 14 in.); framed: 30.5 x 35.6 cm (12 x 14 in.). The Cleveland Museum of Art, Gift of John Flory, Elizabeth Flory Kelly, and Phoebe Flory, 1980.135",
+ "dim": "Image: 20.6 x 14.6 cm (8 1/8 x 5 3/4 in.); Matted: 45.7 x 35.6 cm (18 x 14 in.); Framed: 30.5 x 35.6 cm (12 x 14 in.)",
+ "dims": {
+  "image": {
+   "height": 0.206,
+   "height_inch": 8,
+   "height_inch_fraction": 0.125,
+   "width": 0.146,
+   "width_inch": 5,
+   "width_inch_fraction": 0.75
+  },
+  "matted": {
+   "height": 0.457,
+   "height_inch": 18,
+   "height_inch_fraction": 0.0,
+   "width": 0.356,
+   "width_inch": 14,
+   "width_inch_fraction": 0.0
+  },
+  "framed": {
+   "height": 0.305,
+   "height_inch": 12,
+   "height_inch_fraction": 0.0,
+   "width": 0.356,
+   "width_inch": 14,
+   "width_inch_fraction": 0.0
+  }
+ },
+ "desc": "Clarence H. White experimented with an array of artistic media that blurred the lines between photography, drawing, and printmaking. Here are two examples of that experimentation: a platinum print on the left and a photogravure on the right. White was likely drawn to both processes for their broad tonal range and interaction of image and paper. To create platinum prints, a light-sensitive liquid emulsion is applied to and absorbed by the paper. The image forms within the paper’s fibers, resulting in a matte appearance. Because photogravures are printed like an etching, the image is formed with ink impressed onto the paper’s surface.",
+ "prov": [
+  "Julia McCune Flory"
+ ],
+ "ins": [
+  "Written in pencil on verso: \"44 [circled]\"; \"Portrait of Julia McCune / by / Clarence White / about 1897(?)\""
+ ],
+ "exh": [
+  "Year in Review: 1980 . The Cleveland Museum of Art (organizer) (June 24-July 19, 1981).",
+  "Icons of American Photography: A Century of Photographs from the Cleveland Museum of Art . The Cleveland Museum of Art, Cleveland, OH (organizer) (June 24-September 16, 2007); Frick Art and Historical Center, Pittsburgh, PA (October 3, 2009-January 3, 2010).",
+  "Photographs in Ink . The Cleveland Museum of Art, Cleveland, OH (organizer) (November 20, 2022-April 2, 2023)."
+ ],
+ "dyk": "",
+ "credit": "Gift of John Flory, Elizabeth Flory Kelly, and Phoebe Flory",
+ "creators": [
+  {
+   "description": "Clarence H. White (American, 1871–1925)",
+   "role": "artist",
+   "birth_year": "1871",
+   "death_year": "1925"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1980.135/1980.135_print.jpg",
+ "series": null
+}

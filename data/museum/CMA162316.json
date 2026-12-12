@@ -1,0 +1,65 @@
+{
+ "id": "CMA162316",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "2002.49",
+ "url": "https://clevelandart.org/art/2002.49",
+ "title": "Crowell Children at Avondale",
+ "date": "1885–1890",
+ "y0": 1885,
+ "y1": 1890,
+ "culture": [
+  "America"
+ ],
+ "tech": "platinum print",
+ "dept": "Photography",
+ "tomb": "Crowell Children at Avondale, 1885–1890. Thomas Eakins (American, 1844–1916). Platinum print; image: 9 x 11.2 cm (3 9/16 x 4 7/16 in.); paper: 9.1 x 11.3 cm (3 9/16 x 4 7/16 in.); matted: 35.6 x 45.7 cm (14 x 18 in.). The Cleveland Museum of Art, John L. Severance Fund, 2002.49",
+ "dim": "Image: 9 x 11.2 cm (3 9/16 x 4 7/16 in.); Paper: 9.1 x 11.3 cm (3 9/16 x 4 7/16 in.); Matted: 35.6 x 45.7 cm (14 x 18 in.)",
+ "dims": {
+  "image": {
+   "height": 0.09,
+   "height_inch": 3,
+   "height_inch_fraction": 0.5625,
+   "width": 0.112,
+   "width_inch": 4,
+   "width_inch_fraction": 0.4375
+  },
+  "paper": {
+   "height": 0.091,
+   "height_inch": 3,
+   "height_inch_fraction": 0.5625,
+   "width": 0.113,
+   "width_inch": 4,
+   "width_inch_fraction": 0.4375
+  },
+  "matted": {
+   "height": 0.356,
+   "height_inch": 14,
+   "height_inch_fraction": 0.0,
+   "width": 0.457,
+   "width_inch": 18,
+   "width_inch_fraction": 0.0
+  }
+ },
+ "desc": "Thomas Eakins's awareness of photography as a visual aid for painters preceded his own interest in making photographs, which began in the early 1880s. He fully expressed his pioneering, personal, and aesthetic style of photography in this rare image of two young boys in an outdoor setting. Here, Eakins positioned his nephews against a muscular tree trunk, which asymmetrically divides the composition. He made the short exposure in diffuse outdoor lighting, a condition he favored. Soft shadows allowed for a subtle rendering of the ordinary scene, marked by casual posture, dress, and setting. An early practitioner of the platinum process, Eakins was instinctively drawn to its slight gradations and gentle continuities of tone. Broad areas of light and shade allowed him to ignore specific details in order to render the universal qualities he discovered through close observation of his chosen subject matter.",
+ "prov": [],
+ "ins": [
+  "written in pencil on verso: \"94\" \"Two of Eakins nephews in Avondale, Pa (1885-90) platinum print\""
+ ],
+ "exh": [
+  "Charles Isaacs and Carol Nigro Collection of American Photography . The Cleveland Museum of Art, Cleveland, OH (organizer) (April 26-September 10, 2003).",
+  "Icons of American Photography: A Century of Photographs from the Cleveland Museum of Art . The Cleveland Museum of Art, Cleveland, OH (organizer) (June 24-September 16, 2007); Frick Art and Historical Center, Pittsburgh, PA (October 3, 2009-January 3, 2010)."
+ ],
+ "dyk": "",
+ "credit": "John L. Severance Fund",
+ "creators": [
+  {
+   "description": "Thomas Eakins (American, 1844–1916)",
+   "role": "artist",
+   "birth_year": "1844",
+   "death_year": "1916"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/2002.49/2002.49_print.jpg",
+ "series": null
+}

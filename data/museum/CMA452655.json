@@ -1,0 +1,70 @@
+{
+ "id": "CMA452655",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "2022.19",
+ "url": "https://clevelandart.org/art/2022.19",
+ "title": "Vue générale prise à l'angle sud-ouest, Philoe",
+ "date": "1849–50",
+ "y0": 1849,
+ "y1": 1850,
+ "culture": [
+  "France"
+ ],
+ "tech": "Salted paper print, Blanquart-Évrard process",
+ "dept": "Photography",
+ "tomb": "Vue générale prise à l'angle sud-ouest, Philoe, 1849–50. Maxime Du Camp (French, 1822–1894). Salted paper print, Blanquart-Évrard process; image: 16.7 x 22.4 cm (6 9/16 x 8 13/16 in.); paper: 16.7 x 22.4 cm (6 9/16 x 8 13/16 in.); mounted: 30.6 x 44.3 cm (12 1/16 x 17 7/16 in.). The Cleveland Museum of Art, Severance and Greta Millikin Purchase Fund, 2022.19",
+ "dim": "Image: 16.7 x 22.4 cm (6 9/16 x 8 13/16 in.); Paper: 16.7 x 22.4 cm (6 9/16 x 8 13/16 in.); Mounted: 30.6 x 44.3 cm (12 1/16 x 17 7/16 in.)",
+ "dims": {
+  "image": {
+   "height": 0.167,
+   "height_inch": 6,
+   "height_inch_fraction": 0.5625,
+   "width": 0.224,
+   "width_inch": 8,
+   "width_inch_fraction": 0.8125
+  },
+  "paper": {
+   "height": 0.167,
+   "height_inch": 6,
+   "height_inch_fraction": 0.5625,
+   "width": 0.224,
+   "width_inch": 8,
+   "width_inch_fraction": 0.8125
+  },
+  "mounted": {
+   "height": 0.306,
+   "height_inch": 12,
+   "height_inch_fraction": 0.0625,
+   "width": 0.443,
+   "width_inch": 17,
+   "width_inch_fraction": 0.4375
+  }
+ },
+ "desc": "The Temple of Isis at Philae (spelled Philoe by Du Camp) was built on an island 380–362 BC in the Nile. Following construction of the Lower Aswan Dam in 1902, it was reconstructed on a nearby island. This photograph by Du Camp is not only a picturesque image of historically significant ruins but also shows the temple as it looked when still in its original site.",
+ "prov": [
+  "Serge Plantureux, Paris, France, sold to Michael Mattis and Judith Hochberg, Scarsdale, NY",
+  "Michael Mattis & Judith Hochberg, Scarsdale, NY, sold to The Cleveland Museum of Art, Cleveland, OH",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [
+  "Imprinted in black on recto of mount: “NUBIE”",
+  "Imprinted in black on recto of mount: “Maxime Du Camp Gide et Baudry, Editeurs”",
+  "Imprinted in black on recto of mount: “PHILOE/VUE GÉNÉRALE PRISE A L’ANGLE S-O”",
+  "Imprinted in black on recto of mount: “Imprimerie Photographique de Blaquard-Evard, a Lille.”",
+  "Imprinted in black on recto of mount: “Pl. 69”"
+ ],
+ "exh": [],
+ "dyk": "Maxime Du Camp was the first photographer to depict the marvels of ancient Egypt.",
+ "credit": "Severance and Greta Millikin Purchase Fund",
+ "creators": [
+  {
+   "description": "Maxime Du Camp (French, 1822–1894)",
+   "role": "artist",
+   "birth_year": "1822",
+   "death_year": "1894"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/2022.19/2022.19_print.jpg",
+ "series": null
+}

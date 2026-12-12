@@ -1,0 +1,71 @@
+{
+ "id": "CMA152349",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1985.203",
+ "url": "https://clevelandart.org/art/1985.203",
+ "title": "Untitled",
+ "date": "c. 1900–1906",
+ "y0": 1900,
+ "y1": 1906,
+ "culture": [
+  "France, 20th century"
+ ],
+ "tech": "gum bichromate print",
+ "dept": "Photography",
+ "tomb": "Untitled, c. 1900–1906. Robert Demachy (French, 1859–1936). Gum bichromate print; image: 21.6 x 17.8 cm (8 1/2 x 7 in.); paper: 23.6 x 18.2 cm (9 5/16 x 7 3/16 in.); matted: 45.7 x 35.6 cm (18 x 14 in.). The Cleveland Museum of Art, Gift of Mr. and Mrs. Thomas A. Mann, 1985.203",
+ "dim": "Image: 21.6 x 17.8 cm (8 1/2 x 7 in.); Paper: 23.6 x 18.2 cm (9 5/16 x 7 3/16 in.); Matted: 45.7 x 35.6 cm (18 x 14 in.)",
+ "dims": {
+  "image": {
+   "height": 0.216,
+   "height_inch": 8,
+   "height_inch_fraction": 0.5,
+   "width": 0.178,
+   "width_inch": 7,
+   "width_inch_fraction": 0.0
+  },
+  "paper": {
+   "height": 0.236,
+   "height_inch": 9,
+   "height_inch_fraction": 0.3125,
+   "width": 0.182,
+   "width_inch": 7,
+   "width_inch_fraction": 0.1875
+  },
+  "matted": {
+   "height": 0.457,
+   "height_inch": 18,
+   "height_inch_fraction": 0.0,
+   "width": 0.356,
+   "width_inch": 14,
+   "width_inch_fraction": 0.0
+  }
+ },
+ "desc": "It is not surprising that the photograph recalls paintings. Robert Demachy, who had started experimenting with photography in the 1870s, was part of the Pictorialist movement, artists from Europe and the United States who argued that photography was a fine art medium. They often found stylistic and narrative inspiration for their photographs in paintings, drawings, and prints.",
+ "prov": [
+  "Jacques Demachy"
+ ],
+ "ins": [
+  "Written in blue pencil on verso: \"Coating too thick / not enough bichromate / to [sic] much development in / the high lights [sic] D\"; in pencil on verso: \"couche trop épouse\"; \"78\""
+ ],
+ "exh": [
+  "Legacy of Light: Master Photographs from the Cleveland Museum of Art . The Cleveland Museum of Art, Cleveland, OH (organizer) (November 24, 1996-February 2, 1997).",
+  "France in the Time of Manet and Morisot . The Cleveland Museum of Art, Cleveland, OH (organizer) (May 10-August 23, 2026).",
+  "Ville de Chalon-Sur-Saone, Musee Nicephore Niepce, Feb. 11 - March 14, 1977: \"Robert Demachy,\" exhibition catalogue no. 423.",
+  "CMA, February 12 - April 20, 1986: \"Year in Review 1985,\" CMA Bulletin, 73 (February 1986), p. 66, no. 96, repr. p. 54.",
+  "CMA, July 21 - October 18, 1987: \"Fraternite: Artistic Relations between France and America,\" Gallery A, no exhibition catalogue.",
+  "CMA, November 20,1996 - February 2, 1997: \"Legacy of Light: Master Photographs from the Cleveland Museum of Art.\""
+ ],
+ "dyk": "This photograph captures the sense of interior reflection sometimes found in portraits of their friends and family painted by the Impressionists.",
+ "credit": "Gift of Mr. and Mrs. Thomas A. Mann",
+ "creators": [
+  {
+   "description": "Robert Demachy (French, 1859–1936)",
+   "role": "artist",
+   "birth_year": "1859",
+   "death_year": "1936"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1985.203/1985.203_print.jpg",
+ "series": null
+}

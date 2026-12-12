@@ -1,0 +1,68 @@
+{
+ "id": "CMA159462",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1996.238",
+ "url": "https://clevelandart.org/art/1996.238",
+ "title": "Untitled",
+ "date": "1862",
+ "y0": 1862,
+ "y1": 1862,
+ "culture": [
+  "America"
+ ],
+ "tech": "albumen print from wet collodion negative",
+ "dept": "Photography",
+ "tomb": "Atlantic and Great Western Railway: Untitled, 1862. James Fitzallen Ryder (American, 1826–1904). Albumen print from wet collodion negative; image: 18.8 x 23.7 cm (7 3/8 x 9 5/16 in.); matted: 40.6 x 50.8 cm (16 x 20 in.). The Cleveland Museum of Art, John L. Severance Fund, 1996.238",
+ "dim": "Image: 18.8 x 23.7 cm (7 3/8 x 9 5/16 in.); Matted: 40.6 x 50.8 cm (16 x 20 in.)",
+ "dims": {
+  "image": {
+   "height": 0.188,
+   "height_inch": 7,
+   "height_inch_fraction": 0.375,
+   "width": 0.237,
+   "width_inch": 9,
+   "width_inch_fraction": 0.3125
+  },
+  "matted": {
+   "height": 0.406,
+   "height_inch": 16,
+   "height_inch_fraction": 0.0,
+   "width": 0.508,
+   "width_inch": 20,
+   "width_inch_fraction": 0.0
+  }
+ },
+ "desc": "Like other prominent photographers of the 1800s, Ryder, a Clevelander, undertook commissioned works from the expanding railroad industry to document the safety and convenience of railway travel, as well as to endorse resettlement on company-owned land and reassure investors. The serpentine track in this charming image winds its way through a dense forest, leading the viewer’s imagination to unexpected adventures.",
+ "prov": [
+  "(William L. Schaeffer Photographic Works of Art, Chester, CT)",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [
+  "Written in pencil on recto: \"31\"; in pencil on verso: \"31\"; \"2500-\""
+ ],
+ "exh": [
+  "Industry and Photography: Selections from the Permanent Collection . The Cleveland Museum of Art, Cleveland, OH (organizer) (November 16, 1997-March 1, 1998).",
+  "Icons of American Photography: A Century of Photographs from the Cleveland Museum of Art . The Cleveland Museum of Art, Cleveland, OH (organizer) (June 24-September 16, 2007); Frick Art and Historical Center, Pittsburgh, PA (October 3, 2009-January 3, 2010).",
+  "Cleveland, Ohio: The Cleveland Museum of Art; 11/16/97 - 3/1/98. \"Industry and Photography: Selections from the Permanent Collection.\"",
+  "The Cleveland Museum of Art (6/24/07 - 9/16/07) and Frick Art and Historical Center, Pittburgh, PA (10/3/2009 - 1/3/2010); \"Icons of American Photography: A Century of Photographs from the Cleveland Museum of Art\", no exhibition catalogue."
+ ],
+ "dyk": "",
+ "credit": "John L. Severance Fund",
+ "creators": [
+  {
+   "description": "James Fitzallen Ryder (American, 1826–1904)",
+   "role": "artist",
+   "birth_year": "1826",
+   "death_year": "1904"
+  },
+  {
+   "description": "Atlantic and Great Western Railway",
+   "role": "publisher",
+   "birth_year": null,
+   "death_year": null
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1996.238/1996.238_print.jpg",
+ "series": "Atlantic and Great Western Railway"
+}

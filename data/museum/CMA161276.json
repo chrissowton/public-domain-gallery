@@ -1,0 +1,62 @@
+{
+ "id": "CMA161276",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1999.50",
+ "url": "https://clevelandart.org/art/1999.50",
+ "title": "Still Life with Statuary and Drapery",
+ "date": "c. 1850",
+ "y0": 1845,
+ "y1": 1855,
+ "culture": [
+  "France"
+ ],
+ "tech": "albumenized salt print from wet collodion negative",
+ "dept": "Photography",
+ "tomb": "Still Life with Statuary and Drapery, c. 1850. Hippolyte Bayard (French, 1801–1887). Albumenized salt print from wet collodion negative; image: 26.6 x 20.6 cm (10 1/2 x 8 1/8 in.); mounted: 34.9 x 27.2 cm (13 3/4 x 10 11/16 in.); matted: 50.8 x 40.6 cm (20 x 16 in.). The Cleveland Museum of Art, John L. Severance Fund, 1999.50",
+ "dim": "Image: 26.6 x 20.6 cm (10 1/2 x 8 1/8 in.); Mounted: 34.9 x 27.2 cm (13 3/4 x 10 11/16 in.); Matted: 50.8 x 40.6 cm (20 x 16 in.)",
+ "dims": {
+  "image": {
+   "height": 0.266,
+   "height_inch": 10,
+   "height_inch_fraction": 0.5,
+   "width": 0.206,
+   "width_inch": 8,
+   "width_inch_fraction": 0.125
+  },
+  "mounted": {
+   "height": 0.349,
+   "height_inch": 13,
+   "height_inch_fraction": 0.75,
+   "width": 0.272,
+   "width_inch": 10,
+   "width_inch_fraction": 0.6875
+  },
+  "matted": {
+   "height": 0.508,
+   "height_inch": 20,
+   "height_inch_fraction": 0.0,
+   "width": 0.406,
+   "width_inch": 16,
+   "width_inch_fraction": 0.0
+  }
+ },
+ "desc": "Unlike his contemporaries, Bayard was fascinated with ancient Greco-Roman statuary. From his inventory of over forty examples, he created a captivating still life of plaster casts that affirms his technical proficiency and sensitivity to subject matter. Bright, natural light illuminates the figures and bas reliefs. Their three-dimensionality is emphasized by the stark contrast of their white surfaces with the dark background. The composition is also embellished with gracefully flowing draperies, which frame the scene. Bayard appears not to have had any formal artistic or scientific training, but was a key figure and talented inventor in the early history of photography. Although his contributions were initially ignored, he went on to become a distinguished member of the photographic community in Paris. This rare print from a wet collodion negative is the outcome of Bayard's experimentation with the direct paper positive process, which he began around 1839.",
+ "prov": [],
+ "ins": [
+  "inscribed in negative on recto: \"HB\""
+ ],
+ "exh": [],
+ "dyk": "",
+ "credit": "John L. Severance Fund",
+ "creators": [
+  {
+   "description": "Hippolyte Bayard (French, 1801–1887)",
+   "role": "artist",
+   "birth_year": "1801",
+   "death_year": "1887"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1999.50/1999.50_print.jpg",
+ "series": null
+}

@@ -1,0 +1,60 @@
+{
+ "id": "CMA159283",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1995.76",
+ "url": "https://clevelandart.org/art/1995.76",
+ "title": "The Royal Porcelain Factory at Sèvres",
+ "date": "c. 1851–1852",
+ "y0": 1851,
+ "y1": 1852,
+ "culture": [
+  "France"
+ ],
+ "tech": "salted paper print from calotype negative",
+ "dept": "Photography",
+ "tomb": "The Royal Porcelain Factory at Sèvres, c. 1851–1852. Henri-Victor Regnault (French, 1810–1878). Salted paper print from calotype negative; image: 35.1 x 43.9 cm (13 13/16 x 17 5/16 in.); matted: 55.9 x 66 cm (22 x 26 in.). The Cleveland Museum of Art, John L. Severance Fund, 1995.76",
+ "dim": "Image: 35.1 x 43.9 cm (13 13/16 x 17 5/16 in.); Matted: 55.9 x 66 cm (22 x 26 in.)",
+ "dims": {
+  "image": {
+   "height": 0.351,
+   "height_inch": 13,
+   "height_inch_fraction": 0.8125,
+   "width": 0.439,
+   "width_inch": 17,
+   "width_inch_fraction": 0.3125
+  },
+  "matted": {
+   "height": 0.559,
+   "height_inch": 22,
+   "height_inch_fraction": 0.0,
+   "width": 0.66,
+   "width_inch": 26,
+   "width_inch_fraction": 0.0
+  }
+ },
+ "desc": "A chemist and physicist known for his studies in thermodynamics and the properties of gases, Henri-Victor Regnault was director of France's renowned Sèvres porcelain factory from 1852 to 1871. He was also a master of early scientific, portrait, and landscape photography. Aside from a technical interest in its practical application, Regnault accepted photography as a means of personal expression. In this poetic image, the aerial viewpoint and soft light and shadow unite the strong, geometric forms of the town and factory buildings with the dense foliage of the surrounding countryside.",
+ "prov": [
+  "Given by Regnault to Louis-Rémy Robert",
+  "Given by Regnault to Louis-Rémy Robert"
+ ],
+ "ins": [],
+ "exh": [
+  "Legacy of Light: Master Photographs from the Cleveland Museum of Art . The Cleveland Museum of Art, Cleveland, OH (organizer) (November 24, 1996-February 2, 1997).",
+  "Drawn with Light: Pioneering French Photography from the Cleveland Museum of Art . The Cleveland Museum of Art, Cleveland, OH (organizer) (February 26-June 16, 2005).",
+  "CMA, November 20,1996 - February 2, 1997: \"Legacy of Light: Master Photographs from the Cleveland Museum of Art.\"",
+  "Cleveland, Ohio: The Cleveland Museum of Art; February 26 - June 16, 2005 . \"Drawn with Light: Pioneering French Photography from the Cleveland Museum of Art\"."
+ ],
+ "dyk": "",
+ "credit": "John L. Severance Fund",
+ "creators": [
+  {
+   "description": "Henri-Victor Regnault (French, 1810–1878)",
+   "role": "artist",
+   "birth_year": "1810",
+   "death_year": "1878"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1995.76/1995.76_print.jpg",
+ "series": null
+}

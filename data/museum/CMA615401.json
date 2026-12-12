@@ -1,0 +1,51 @@
+{
+ "id": "CMA615401",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "2023.130",
+ "url": "https://clevelandart.org/art/2023.130",
+ "title": "Portrait of John D. Rockefeller",
+ "date": "1857–58",
+ "y0": 1857,
+ "y1": 1858,
+ "culture": [
+  "America"
+ ],
+ "tech": "ambrotype, sixth plate",
+ "dept": "Photography",
+ "tomb": "Portrait of John D. Rockefeller, 1857–58. William C. North (American, 1814–1890). Ambrotype, sixth plate; overall: 9.5 x 8.3 cm (3 3/4 x 3 1/4 in.). The Cleveland Museum of Art, Gift of Stephan Loewentheil, 2023.130",
+ "dim": "Overall: 9.5 x 8.3 cm (3 3/4 x 3 1/4 in.)",
+ "dims": {
+  "overall": {
+   "height": 0.095,
+   "height_inch": 3,
+   "height_inch_fraction": 0.75,
+   "width": 0.083,
+   "width_inch": 3,
+   "width_inch_fraction": 0.25
+  }
+ },
+ "desc": "This elegant, spare portrait unites two significant figures in the history of Cleveland. Its subject is oil magnate and entrepreneur John D. Rockefeller (1839–1937), the founder of Standard Oil and perhaps the world’s first billionaire. His photograph was taken by William C. North, arguably the most eminent early Cleveland photographer.",
+ "prov": [
+  "John D. Rockefeller, Cleveland and New York",
+  "By inheritance to Alta Rockefeller Prentice and Ezra Parmelee Prentice, New York, NY, c. 1937",
+  "By inheritance to Mary Adeline Prentice Gilbert and Benjamin Davis Gilbert, c. 1962",
+  "Bloomsbury Book Auctions, New York, lot 225, October 31, 2007, sold to Stephan Loewentheil",
+  "Stephan Loewentheil, New York, NY, 2007, given to The Cleveland Museum of Art, Cleveland, OH, September 11, 2023",
+  "The Cleveland Museum of Art, Cleveland, OH, September 11, 2023–"
+ ],
+ "ins": [],
+ "exh": [],
+ "dyk": "John D. Rockefeller was around 18 and working as an assistant bookkeeper when he went to have his portrait taken.",
+ "credit": "Gift of Stephan Loewentheil",
+ "creators": [
+  {
+   "description": "William C. North (American, 1814–1890)",
+   "role": "artist",
+   "birth_year": "1814",
+   "death_year": "1890"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/2023.130/2023.130_print.jpg",
+ "series": null
+}

@@ -1,0 +1,70 @@
+{
+ "id": "CMA162296",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "2002.30",
+ "url": "https://clevelandart.org/art/2002.30",
+ "title": "Medallion Portrait of a Woman",
+ "date": "c. 1850",
+ "y0": 1845,
+ "y1": 1855,
+ "culture": [
+  "America"
+ ],
+ "tech": "daguerreotype, whole-plate",
+ "dept": "Photography",
+ "tomb": "Medallion Portrait of a Woman, c. 1850. Albert Sands Southworth (American, 1811–1894), and Josiah Johnson Hawes (American, 1808–1901). Daguerreotype, whole-plate; image: 20 x 15 cm (7 7/8 x 5 7/8 in.); framed: 32.5 x 27.3 cm (12 13/16 x 10 3/4 in.); matted: 61 x 50.8 cm (24 x 20 in.). The Cleveland Museum of Art, John L. Severance Fund, 2002.30",
+ "dim": "Image: 20 x 15 cm (7 7/8 x 5 7/8 in.); Framed: 32.5 x 27.3 cm (12 13/16 x 10 3/4 in.); Matted: 61 x 50.8 cm (24 x 20 in.)",
+ "dims": {
+  "image": {
+   "height": 0.2,
+   "height_inch": 7,
+   "height_inch_fraction": 0.875,
+   "width": 0.15,
+   "width_inch": 5,
+   "width_inch_fraction": 0.875
+  },
+  "framed": {
+   "height": 0.325,
+   "height_inch": 12,
+   "height_inch_fraction": 0.8125,
+   "width": 0.273,
+   "width_inch": 10,
+   "width_inch_fraction": 0.75
+  },
+  "matted": {
+   "height": 0.61,
+   "height_inch": 24,
+   "height_inch_fraction": 0.0,
+   "width": 0.508,
+   "width_inch": 20,
+   "width_inch_fraction": 0.0
+  }
+ },
+ "desc": "Southworth, a druggist, and Hawes, a carpenter and self-taught painter, operated a daguerreotype studio together in Boston that served the city’s elite. Masters of the aesthetic and technical aspects of the medium, they built the first skylight in Boston to supply a clear, strong light in their studio. Another of their innovations was the addition of an extra layer of silver to their plates to enhance the luminosity and level of polish of their daguerreotypes. This medallion portrait is an example of the most difficult and expensive portrait mode of the 1850s. A daguerreotype plate was first masked and then a perforated template was moved around to take separate exposures on the same plate using a mechanism Southworth patented.",
+ "prov": [],
+ "ins": [],
+ "exh": [
+  "Charles Isaacs and Carol Nigro Collection of American Photography . The Cleveland Museum of Art, Cleveland, OH (organizer) (April 26-September 10, 2003).",
+  "Icons of American Photography: A Century of Photographs from the Cleveland Museum of Art . The Cleveland Museum of Art, Cleveland, OH (organizer) (June 24-September 16, 2007); Frick Art and Historical Center, Pittsburgh, PA (October 3, 2009-January 3, 2010).",
+  "Cheating Death: Portrait Photography’s First Half Century . The Cleveland Museum of Art, Cleveland, OH (organizer) (October 22, 2016-February 5, 2017)."
+ ],
+ "dyk": "",
+ "credit": "John L. Severance Fund",
+ "creators": [
+  {
+   "description": "Albert Sands Southworth (American, 1811–1894)",
+   "role": "artist",
+   "birth_year": "1811",
+   "death_year": "1894"
+  },
+  {
+   "description": "Josiah Johnson Hawes (American, 1808–1901)",
+   "role": "artist",
+   "birth_year": "1808",
+   "death_year": "1901"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/2002.30/2002.30_print.jpg",
+ "series": null
+}

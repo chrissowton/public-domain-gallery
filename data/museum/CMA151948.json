@@ -1,0 +1,63 @@
+{
+ "id": "CMA151948",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1984.24",
+ "url": "https://clevelandart.org/art/1984.24",
+ "title": "Rue de la Ferronnerie",
+ "date": "c. 1865",
+ "y0": 1860,
+ "y1": 1870,
+ "culture": [
+  "France"
+ ],
+ "tech": "albumen print from wet collodion negative",
+ "dept": "Photography",
+ "tomb": "Rue de la Ferronnerie, c. 1865. Charles Marville (French, 1813–1879). Albumen print from wet collodion negative; image: 28 x 27 cm (11 x 10 5/8 in.); matted: 61 x 50.8 cm (24 x 20 in.). The Cleveland Museum of Art, Leonard C. Hanna Jr. Fund, 1984.24",
+ "dim": "Image: 28 x 27 cm (11 x 10 5/8 in.); Matted: 61 x 50.8 cm (24 x 20 in.)",
+ "dims": {
+  "image": {
+   "height": 0.28,
+   "height_inch": 11,
+   "height_inch_fraction": 0.0,
+   "width": 0.27,
+   "width_inch": 10,
+   "width_inch_fraction": 0.625
+  },
+  "matted": {
+   "height": 0.61,
+   "height_inch": 24,
+   "height_inch_fraction": 0.0,
+   "width": 0.508,
+   "width_inch": 20,
+   "width_inch_fraction": 0.0
+  }
+ },
+ "desc": "In 1865, the ground floor spaces on the Rue de la Ferronnerie or “street of ironwork” (named in 1229) were occupied by businesses including a café, a hotel, and a men’s clothing store. Apartments on the upper floors housed some of the many people who moved from the country into the city during the Second Empire.",
+ "prov": [],
+ "ins": [
+  "Written in pencil: \"Rue de la Ferronnerie de la rue de la Reyonie\""
+ ],
+ "exh": [
+  "Year in Review for 1984 . The Cleveland Museum of Art, Cleveland, OH (organizer) (April 3-May 5, 1985).",
+  "Industry and Photography: Selections from the Permanent Collection . The Cleveland Museum of Art, Cleveland, OH (organizer) (November 16, 1997-March 1, 1998).",
+  "Drawn with Light: Pioneering French Photography from the Cleveland Museum of Art . The Cleveland Museum of Art, Cleveland, OH (organizer) (February 26-June 16, 2005).",
+  "France at the Dawn of Photography . The Cleveland Museum of Art, Cleveland, OH (organizer) (October 4, 2009-January 24, 2010).",
+  "France in the Time of Manet and Morisot . The Cleveland Museum of Art, Cleveland, OH (organizer) (May 10-August 23, 2026).",
+  "CMA, April 3 - May 5, 1985: \"Year in Review 1984,\" CMA Bulletin, 72 (April 1985) p. 202, no. 58.",
+  "CMA, July 21 - October 18, 1987: \"Fraternite: Artistic Relations between France and America,\" Gallery A, no exhibtion catalogue.",
+  "Cleveland, Ohio: The Cleveland Museum of Art; 11/16/97 - 3/1/98. \"Industry and Photography: Selections from the Permanent Collection.\""
+ ],
+ "dyk": "Charles Marville preferred photographing on overcast, rainy days when diffused light and glistening cobblestones yielded an image with the maximum tonal range and detail.",
+ "credit": "Leonard C. Hanna Jr. Fund",
+ "creators": [
+  {
+   "description": "Charles Marville (French, 1813–1879)",
+   "role": "artist",
+   "birth_year": "1813",
+   "death_year": "1879"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1984.24/1984.24_print.jpg",
+ "series": null
+}

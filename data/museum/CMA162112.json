@@ -1,0 +1,61 @@
+{
+ "id": "CMA162112",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "2001.5",
+ "url": "https://clevelandart.org/art/2001.5",
+ "title": "Mother with Two Children",
+ "date": "c. 1855",
+ "y0": 1850,
+ "y1": 1860,
+ "culture": [
+  "France"
+ ],
+ "tech": "salted paper print from a collodion negative",
+ "dept": "Photography",
+ "tomb": "Mother with Two Children, c. 1855. Jean-Baptist Frénet (French, 1814–1889). Salted paper print from a collodion negative; paper: 23.1 x 16.5 cm (9 1/8 x 6 1/2 in.); matted: 50.8 x 40.6 cm (20 x 16 in.). The Cleveland Museum of Art, Jo Hershey Selden Fund, 2001.5",
+ "dim": "Paper: 23.1 x 16.5 cm (9 1/8 x 6 1/2 in.); Matted: 50.8 x 40.6 cm (20 x 16 in.)",
+ "dims": {
+  "paper": {
+   "height": 0.231,
+   "height_inch": 9,
+   "height_inch_fraction": 0.125,
+   "width": 0.165,
+   "width_inch": 6,
+   "width_inch_fraction": 0.5
+  },
+  "matted": {
+   "height": 0.508,
+   "height_inch": 20,
+   "height_inch_fraction": 0.0,
+   "width": 0.406,
+   "width_inch": 16,
+   "width_inch_fraction": 0.0
+  }
+ },
+ "desc": "After anti-government political activity closed off his professional opportunities as a painter, Jean-Baptiste Frénet took up photography in 1850 and a decade later opened a commercial portrait studio. He preferred simple, plain settings and relied on sitters’ interactions to reveal their personalities and relationships. This family grouping, probably taken for personal pleasure, offers a sense of casual immediacy unusual for the time in both painted and photographic portraiture.",
+ "prov": [
+  "(Charles Isaacs Photographs, Inc., New York, NY)",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [
+  "written in black on recto: \"19\"",
+  "written in pencil on verso: \"50/2 [upside down]\"",
+  "written in black on verso: \"4\""
+ ],
+ "exh": [
+  "Cheating Death: Portrait Photography’s First Half Century . The Cleveland Museum of Art, Cleveland, OH (organizer) (October 22, 2016-February 5, 2017)."
+ ],
+ "dyk": "Frénet was one of the earliest photographers to take spontaneous, rather rigidly formal, portraits.",
+ "credit": "Jo Hershey Selden Fund",
+ "creators": [
+  {
+   "description": "Jean-Baptist Frénet (French, 1814–1889)",
+   "role": "artist",
+   "birth_year": "1814",
+   "death_year": "1889"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/2001.5/2001.5_print.jpg",
+ "series": null
+}

@@ -1,0 +1,63 @@
+{
+ "id": "CMA159385",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1996.21",
+ "url": "https://clevelandart.org/art/1996.21",
+ "title": "View of Angoulême",
+ "date": "c. 1844",
+ "y0": 1839,
+ "y1": 1849,
+ "culture": [
+  "France"
+ ],
+ "tech": "daguerreotype, applied color",
+ "dept": "Photography",
+ "tomb": "View of Angoulême, c. 1844. Paul Michel Hossard (French, 1787–1862). Daguerreotype, applied color; image: 7.5 x 10.3 cm (2 15/16 x 4 1/16 in.); matted: 25.4 x 30.5 cm (10 x 12 in.). The Cleveland Museum of Art, John L. Severance Fund, 1996.21",
+ "dim": "Image: 7.5 x 10.3 cm (2 15/16 x 4 1/16 in.); Matted: 25.4 x 30.5 cm (10 x 12 in.)",
+ "dims": {
+  "image": {
+   "height": 0.075,
+   "height_inch": 2,
+   "height_inch_fraction": 0.9375,
+   "width": 0.103,
+   "width_inch": 4,
+   "width_inch_fraction": 0.0625
+  },
+  "matted": {
+   "height": 0.254,
+   "height_inch": 10,
+   "height_inch_fraction": 0.0,
+   "width": 0.305,
+   "width_inch": 12,
+   "width_inch_fraction": 0.0
+  }
+ },
+ "desc": "Paul Michel Hossard was an amateur daguerreotypist, especially noted for his architectural views. Rather than depicting a famous monument or landmark, this informal composition captures the charm of courtyards and houses in a small city in western France. The dominant horizontal lines of the buildings are contrasted with the soft, organic forms of the foliage. The presence of a breeze is suggested by the slight blurring of the tallest trees—the result of the long exposure time needed to make this image.",
+ "prov": [
+  "Family of the artist",
+  "Pierre Marc Richard",
+  "Joachim Bonnemaison, Paris",
+  "Family of the artist; Pierre Marc Richard; Joachim Bonnemaison, Paris",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [
+  "Written in pencil on verso: \"HOSSARD\"; Angoulême\"; [additional writing in pencil is faded and unclear]"
+ ],
+ "exh": [
+  "Legacy of Light: Master Photographs from the Cleveland Museum of Art . The Cleveland Museum of Art, Cleveland, OH (organizer) (November 24, 1996-February 2, 1997).",
+  "CMA, November 20,1996 - February 2, 1997: \"Legacy of Light: Master Photographs from the Cleveland Museum of Art.\""
+ ],
+ "dyk": "",
+ "credit": "John L. Severance Fund",
+ "creators": [
+  {
+   "description": "Paul Michel Hossard (French, 1787–1862)",
+   "role": "artist",
+   "birth_year": "1787",
+   "death_year": "1862"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1996.21/1996.21_print.jpg",
+ "series": null
+}

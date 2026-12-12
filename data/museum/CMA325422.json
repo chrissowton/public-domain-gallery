@@ -1,0 +1,67 @@
+{
+ "id": "CMA325422",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "2019.51",
+ "url": "https://clevelandart.org/art/2019.51",
+ "title": "An Old Clothes Shop, Seven Dials",
+ "date": "1877",
+ "y0": 1877,
+ "y1": 1877,
+ "culture": [
+  "England, 19th century"
+ ],
+ "tech": "woodburytype",
+ "dept": "Photography",
+ "tomb": "Street Life in London: An Old Clothes Shop, Seven Dials, 1877. John Thomson (Scottish, 1837–1921). Woodburytype; image: 11.5 x 9 cm (4 1/2 x 3 9/16 in.); paper: 11.5 x 9 cm (4 1/2 x 3 9/16 in.); mounted: 27.1 x 20.8 cm (10 11/16 x 8 3/16 in.). The Cleveland Museum of Art, Photography Discretionary Fund, 2019.51",
+ "dim": "Image: 11.5 x 9 cm (4 1/2 x 3 9/16 in.); Paper: 11.5 x 9 cm (4 1/2 x 3 9/16 in.); Mounted: 27.1 x 20.8 cm (10 11/16 x 8 3/16 in.)",
+ "dims": {
+  "image": {
+   "height": 0.115,
+   "height_inch": 4,
+   "height_inch_fraction": 0.5,
+   "width": 0.09,
+   "width_inch": 3,
+   "width_inch_fraction": 0.5625
+  },
+  "paper": {
+   "height": 0.115,
+   "height_inch": 4,
+   "height_inch_fraction": 0.5,
+   "width": 0.09,
+   "width_inch": 3,
+   "width_inch_fraction": 0.5625
+  },
+  "mounted": {
+   "height": 0.271,
+   "height_inch": 10,
+   "height_inch_fraction": 0.6875,
+   "width": 0.208,
+   "width_inch": 8,
+   "width_inch_fraction": 0.1875
+  }
+ },
+ "desc": "According to John Thomson’s collaborator, journalist Adolphe Smith, the dealers in this neighborhood were sources of last resort for those trying to sell items that had already been rejected by pawnbrokers. They were also where “the majority of those individuals who earn a promiscuous livelihood in the streets of London succeed in clothing themselves for a minimum outlay.”",
+ "prov": [
+  "(Antiquariat Dr. Jens Mattow, Berlin, Germany)",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [
+  "Stamped in red ink on recto of mount: “AN OLD CLOTHES SHOP, SEVEN DIALS.”"
+ ],
+ "exh": [
+  "Photographs in Ink . The Cleveland Museum of Art, Cleveland, OH (organizer) (November 20, 2022-April 2, 2023)."
+ ],
+ "dyk": "When this photo was taken, Seven Dials, a London neighborhood linking Covent Garden to Soho, was a slum that housed shops that bought and sold used clothing and furniture.",
+ "credit": "Photography Discretionary Fund",
+ "creators": [
+  {
+   "description": "John Thomson (Scottish, 1837–1921)",
+   "role": "artist",
+   "birth_year": "1837",
+   "death_year": "1921"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/2019.51/2019.51_print.jpg",
+ "series": "Street Life in London"
+}

@@ -1,0 +1,69 @@
+{
+ "id": "CMA160883",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1999.171",
+ "url": "https://clevelandart.org/art/1999.171",
+ "title": "A Bride and Her Bridesmaids",
+ "date": "1851 or later",
+ "y0": 1851,
+ "y1": 1856,
+ "culture": [
+  "America"
+ ],
+ "tech": "whole-plate daguerreotype",
+ "dept": "Photography",
+ "tomb": "A Bride and Her Bridesmaids, 1851 or later. Josiah Johnson Hawes (American, 1808–1901), Albert Sands Southworth (American, 1811–1894). Whole-plate daguerreotype; image: 19.9 x 14.8 cm (7 13/16 x 5 13/16 in.); case: 21.7 x 16.5 cm (8 9/16 x 6 1/2 in.); matted: 61 x 50.8 cm (24 x 20 in.). The Cleveland Museum of Art, Andrew R. and Martha Holden Jennings Fund, 1999.171",
+ "dim": "Image: 19.9 x 14.8 cm (7 13/16 x 5 13/16 in.); Case: 21.7 x 16.5 cm (8 9/16 x 6 1/2 in.); Matted: 61 x 50.8 cm (24 x 20 in.)",
+ "dims": {
+  "image": {
+   "height": 0.199,
+   "height_inch": 7,
+   "height_inch_fraction": 0.8125,
+   "width": 0.148,
+   "width_inch": 5,
+   "width_inch_fraction": 0.8125
+  },
+  "case": {
+   "height": 0.217,
+   "height_inch": 8,
+   "height_inch_fraction": 0.5625,
+   "width": 0.165,
+   "width_inch": 6,
+   "width_inch_fraction": 0.5
+  },
+  "matted": {
+   "height": 0.61,
+   "height_inch": 24,
+   "height_inch_fraction": 0.0,
+   "width": 0.508,
+   "width_inch": 20,
+   "width_inch_fraction": 0.0
+  }
+ },
+ "desc": "Southworth, a druggist, and Hawes, a carpenter and self-taught painter, operated a daguerreotype studio together in Boston that served the city’s elite. Masters of the aesthetic and technical aspects of the medium, they built the first skylight in Boston to supply a clear, strong light in their studio. Another of their innovations was the addition of an extra layer of silver to their plates to enhance the luminosity and level of polish of their daguerreotypes. This medallion portrait is an example of the most difficult and expensive portrait mode of the 1850s. A daguerreotype plate was first masked and then a perforated template was moved around to take separate exposures on the same plate using a mechanism Southworth patented.",
+ "prov": [],
+ "ins": [],
+ "exh": [
+  "Icons of American Photography: A Century of Photographs from the Cleveland Museum of Art . The Cleveland Museum of Art, Cleveland, OH (organizer) (June 24-September 16, 2007).",
+  "Cheating Death: Portrait Photography’s First Half Century . The Cleveland Museum of Art, Cleveland, OH (organizer) (October 22, 2016-February 5, 2017)."
+ ],
+ "dyk": "",
+ "credit": "Andrew R. and Martha Holden Jennings Fund",
+ "creators": [
+  {
+   "description": "Josiah Johnson Hawes (American, 1808–1901)",
+   "role": "artist",
+   "birth_year": "1808",
+   "death_year": "1901"
+  },
+  {
+   "description": "Albert Sands Southworth (American, 1811–1894)",
+   "role": "artist",
+   "birth_year": "1811",
+   "death_year": "1894"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1999.171/1999.171_print.jpg",
+ "series": null
+}

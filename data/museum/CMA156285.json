@@ -1,0 +1,67 @@
+{
+ "id": "CMA156285",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1992.121",
+ "url": "https://clevelandart.org/art/1992.121",
+ "title": "Articles of Glass",
+ "date": "1844",
+ "y0": 1844,
+ "y1": 1844,
+ "culture": [
+  "England, 19th century"
+ ],
+ "tech": "salted paper print from calotype negative",
+ "dept": "Photography",
+ "tomb": "Articles of Glass, 1844. William Henry Fox Talbot (British, 1800–1877). Salted paper print from calotype negative; image: 13.2 x 15.1 cm (5 3/16 x 5 15/16 in.); paper: 18.6 x 23 cm (7 5/16 x 9 1/16 in.); matted: 40.6 x 50.8 cm (16 x 20 in.). The Cleveland Museum of Art, Andrew R. and Martha Holden Jennings Fund, 1992.121",
+ "dim": "Image: 13.2 x 15.1 cm (5 3/16 x 5 15/16 in.); Paper: 18.6 x 23 cm (7 5/16 x 9 1/16 in.); Matted: 40.6 x 50.8 cm (16 x 20 in.)",
+ "dims": {
+  "image": {
+   "height": 0.132,
+   "height_inch": 5,
+   "height_inch_fraction": 0.1875,
+   "width": 0.151,
+   "width_inch": 5,
+   "width_inch_fraction": 0.9375
+  },
+  "paper": {
+   "height": 0.186,
+   "height_inch": 7,
+   "height_inch_fraction": 0.3125,
+   "width": 0.23,
+   "width_inch": 9,
+   "width_inch_fraction": 0.0625
+  },
+  "matted": {
+   "height": 0.406,
+   "height_inch": 16,
+   "height_inch_fraction": 0.0,
+   "width": 0.508,
+   "width_inch": 20,
+   "width_inch_fraction": 0.0
+  }
+ },
+ "desc": "Pursuing such diverse interests as language, mathematics, botany, and optics, William Henry Fox Talbot was a prominent scholar and scientist. In 1839 he invented the first system of positive and negative photography—the calotype process. The basis of all modern photography, the calotype's paper negative made possible the infinite reproduction of prints from a single negative. In Articles of Glass , three rows of sparkling glass objects are isolated against a dark background, illustrating the new medium's ability to capture the nuances of light and record reality. A remarkable technical and aesthetic achievement, the image testifies to Talbot's artistry and classical sensibilities, expressed through his use of symmetry and a central focus. This image was included in Talbot's The Pencil of Nature (1844), one of the first books illustrated with actual photographic prints.",
+ "prov": [],
+ "ins": [
+  "Written in black ink on verso: \"LA 4\""
+ ],
+ "exh": [
+  "Selected Acquisitions . The Cleveland Museum of Art, Cleveland, OH (organizer) (February 9-April 11, 1993).",
+  "Legacy of Light: Master Photographs from the Cleveland Museum of Art . The Cleveland Museum of Art, Cleveland, OH (organizer) (November 24, 1996-February 2, 1997).",
+  "CMA, January 28 - March 15, 1992: \"Selected Acquisitions,\" CMA Bulletin, 80 (February 1993), p. 69, no. 130, repr. p. 47.",
+  "CMA, November 20,1996 - February 2, 1997: \"Legacy of Light: Master Photographs from the Cleveland Museum of Art,\" see Catalogue of Photography, pp. 12-13."
+ ],
+ "dyk": "",
+ "credit": "Andrew R. and Martha Holden Jennings Fund",
+ "creators": [
+  {
+   "description": "William Henry Fox Talbot (British, 1800–1877)",
+   "role": "artist",
+   "birth_year": "1800",
+   "death_year": "1877"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1992.121/1992.121_print.jpg",
+ "series": null
+}

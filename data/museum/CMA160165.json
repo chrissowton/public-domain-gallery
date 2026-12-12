@@ -1,0 +1,73 @@
+{
+ "id": "CMA160165",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1998.105",
+ "url": "https://clevelandart.org/art/1998.105",
+ "title": "Dawn and Sunset",
+ "date": "1885",
+ "y0": 1885,
+ "y1": 1885,
+ "culture": [
+  "England, 19th century"
+ ],
+ "tech": "platinum print from glass negative",
+ "dept": "Photography",
+ "tomb": "Dawn and Sunset, 1885. Henry Peach Robinson (British, 1830–1901). Platinum print from glass negative; image: 26.2 x 36.9 cm (10 5/16 x 14 1/2 in.); mounted: 29.3 x 42.9 cm (11 9/16 x 16 7/8 in.); second mount: 38.4 x 51.2 cm (15 1/8 x 20 3/16 in.); matted: 55.9 x 71.1 cm (22 x 28 in.). The Cleveland Museum of Art, Purchase from the J. H. Wade Fund, 1998.105",
+ "dim": "Image: 26.2 x 36.9 cm (10 5/16 x 14 1/2 in.); Mounted: 29.3 x 42.9 cm (11 9/16 x 16 7/8 in.); Second mount: 38.4 x 51.2 cm (15 1/8 x 20 3/16 in.); Matted: 55.9 x 71.1 cm (22 x 28 in.)",
+ "dims": {
+  "image": {
+   "height": 0.262,
+   "height_inch": 10,
+   "height_inch_fraction": 0.3125,
+   "width": 0.369,
+   "width_inch": 14,
+   "width_inch_fraction": 0.5
+  },
+  "mounted": {
+   "height": 0.293,
+   "height_inch": 11,
+   "height_inch_fraction": 0.5625,
+   "width": 0.429,
+   "width_inch": 16,
+   "width_inch_fraction": 0.875
+  },
+  "second mount": {
+   "height": 0.384,
+   "height_inch": 15,
+   "height_inch_fraction": 0.125,
+   "width": 0.512,
+   "width_inch": 20,
+   "width_inch_fraction": 0.1875
+  },
+  "matted": {
+   "height": 0.559,
+   "height_inch": 22,
+   "height_inch_fraction": 0.0,
+   "width": 0.711,
+   "width_inch": 28,
+   "width_inch_fraction": 0.0
+  }
+ },
+ "desc": "Henry Peach Robinson was a pioneer in the \"combination printing\" technique, employing a number of negatives to make one photographic print. Keenly interested in portraying picturesque narrative scenes and landscapes, he carefully staged elaborate tableaux, often relying on relatives to serve as models. In Dawn and Sunset he presented a symbolic portrayal of three generations, from infancy to old age. By using the combination method, he was able to exercise greater control over his subjects' poses, gestures, and expressions than would have been possible with a single exposure. The smaller, platinum print version provides an instructive example of how an artist's vision can change when a different process is used to print the same negative. The platinum process provided a warmer, more subtle tonal range than the albumen process. The larger, albumen print appears almost journalistic in its use of harsh, even lighting, whereas in the platinum print Robinson was able to hide many details in dark shadow. This created a sense of unity that is missing in the larger image.",
+ "prov": [],
+ "ins": [
+  "written in pencil on recto of primary mount: \"Henry P. Robinson/ Ludlow Mills\"; on secondary mount: \"Dawn and Sunset\"; on verso: \"France Esq/ S (?) alop Old Bank/ 1-1/2 oak + (?) slip of =Wednesday\""
+ ],
+ "exh": [
+  "The Art Museum, Princeton University, March 25- June 7, 1994: \"Pictorial Effect, Naturalistic Vision: The Photographs and Theories of Henry Peach Robinson and Peter Henry Emerson,\" exhibition catalogue no. 45, repr. p. 19.",
+  "The Chrysler Museum, Norfolk, Virginia, June 21-Sept. 11, 1994: \"Pictorial Effect, Naturalistic Vision: The Photographs and Theories of Henry Peach Robinson and Peter Henry Emerson,\" exhibition catalogue no. 45, repr. p. 19."
+ ],
+ "dyk": "",
+ "credit": "Purchase from the J. H. Wade Fund",
+ "creators": [
+  {
+   "description": "Henry Peach Robinson (British, 1830–1901)",
+   "role": "artist",
+   "birth_year": "1830",
+   "death_year": "1901"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1998.105/1998.105_print.jpg",
+ "series": null
+}

@@ -1,0 +1,70 @@
+{
+ "id": "CMA160277",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1998.157",
+ "url": "https://clevelandart.org/art/1998.157",
+ "title": "Well of Joab, Jerusalem",
+ "date": "1857",
+ "y0": 1857,
+ "y1": 1857,
+ "culture": [
+  "England, 19th century"
+ ],
+ "tech": "salt print from wet collodion negative",
+ "dept": "Photography",
+ "tomb": "Well of Joab, Jerusalem, 1857. James Robertson (British, 1813 (?)-aft 1865), Felice A. Beato (British, 1832–1909). Salt print from wet collodion negative; image: 25 x 29.7 cm (9 13/16 x 11 11/16 in.); mounted: 45.6 x 59.3 cm (17 15/16 x 23 3/8 in.); matted: 50.8 x 61 cm (20 x 24 in.). The Cleveland Museum of Art, John L. Severance Fund, 1998.157",
+ "dim": "Image: 25 x 29.7 cm (9 13/16 x 11 11/16 in.); Mounted: 45.6 x 59.3 cm (17 15/16 x 23 3/8 in.); Matted: 50.8 x 61 cm (20 x 24 in.)",
+ "dims": {
+  "image": {
+   "height": 0.25,
+   "height_inch": 9,
+   "height_inch_fraction": 0.8125,
+   "width": 0.297,
+   "width_inch": 11,
+   "width_inch_fraction": 0.6875
+  },
+  "mounted": {
+   "height": 0.456,
+   "height_inch": 17,
+   "height_inch_fraction": 0.9375,
+   "width": 0.593,
+   "width_inch": 23,
+   "width_inch_fraction": 0.375
+  },
+  "matted": {
+   "height": 0.508,
+   "height_inch": 20,
+   "height_inch_fraction": 0.0,
+   "width": 0.61,
+   "width_inch": 24,
+   "width_inch_fraction": 0.0
+  }
+ },
+ "desc": "This charming view of the Well of Joab resulted from the pioneering photographic collaboration of James Robertson and his brother-in-law, Felice Beato, while on a trip to the Near East in 1857. Their high quality, large, beautifully executed, and carefully composed photographs are products of the first known use of the wet-collodion process in the Holy Land. The images depict the most holy places in and near Jerusalem, typically recording the sites from striking points of view, as in the lush salt print Well of Joab, Jerusalem . The camera was pointed upward, producing a three-quarter view of the well’s architectural stone ruins, which appear to merge into the rocky surface of the hilly background. In the foreground of the composition, a solitary seated figure establishes scale and instills this otherwise desolate scene with a sense of humanity. Of the Holy Land photographers, Robertson and Beato were the first to successfully integrate human figures into the surrounding scenery of their compositions.",
+ "prov": [],
+ "ins": [
+  "written in ink on recto: \"Well of Joab;\" written in pencil: \"M2121 /#26\""
+ ],
+ "exh": [
+  "Signs of Life: Recent Photography Acquisitions . The Cleveland Museum of Art, Cleveland, OH (organizer) (November 22, 2003-April 7, 2004)."
+ ],
+ "dyk": "",
+ "credit": "John L. Severance Fund",
+ "creators": [
+  {
+   "description": "James Robertson (British, 1813 (?)-aft 1865)",
+   "role": "artist",
+   "birth_year": "1813",
+   "death_year": "1865"
+  },
+  {
+   "description": "Felice A. Beato (British, 1832–1909)",
+   "role": "artist",
+   "birth_year": "1832",
+   "death_year": "1909"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1998.157/1998.157_print.jpg",
+ "series": null
+}

@@ -1,0 +1,56 @@
+{
+ "id": "CMA161860",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "2001.148",
+ "url": "https://clevelandart.org/art/2001.148",
+ "title": "Fountaine de la Sophie, Constantinople",
+ "date": "c. 1854",
+ "y0": 1849,
+ "y1": 1859,
+ "culture": [
+  "France"
+ ],
+ "tech": "salted paper print from paper negative",
+ "dept": "Photography",
+ "tomb": "Fountaine de la Sophie, Constantinople, c. 1854. Ernest de Caranza (French, 1837–1863). Salted paper print from paper negative; image: 16.8 x 23.3 cm (6 5/8 x 9 3/16 in.); matted: 40.6 x 50.8 cm (16 x 20 in.). The Cleveland Museum of Art, John L. Severance Fund, 2001.148",
+ "dim": "Image: 16.8 x 23.3 cm (6 5/8 x 9 3/16 in.); Matted: 40.6 x 50.8 cm (16 x 20 in.)",
+ "dims": {
+  "image": {
+   "height": 0.168,
+   "height_inch": 6,
+   "height_inch_fraction": 0.625,
+   "width": 0.233,
+   "width_inch": 9,
+   "width_inch_fraction": 0.1875
+  },
+  "matted": {
+   "height": 0.406,
+   "height_inch": 16,
+   "height_inch_fraction": 0.0,
+   "width": 0.508,
+   "width_inch": 20,
+   "width_inch_fraction": 0.0
+  }
+ },
+ "desc": "Arriving in Istanbul (then Constantinople) in 1852, Ernest de Caranza, a French factory engineer, took many photographs during his extensive travels on scientific missions throughout the Asiatic part of the Ottoman Empire. Self-taught as a photographer, he relied on the waxed paper negative process, created his own materials, and formulated an excellent fixative which tended to gray the blacks, giving the images a remarkable transparency in the shadows. In this charming view, he described the surrounding streetscape while concentrating on the distinctive, ancient architecture of the centrally positioned building. His beautifully descriptive photographs helped to shape Westerners' understanding of this historic city.",
+ "prov": [],
+ "ins": [
+  "printed into the image on recto: \"E. Caranza/ gallipoli juin / 1854\" \"24\""
+ ],
+ "exh": [
+  "Signs of Life: Recent Photography Acquisitions . The Cleveland Museum of Art, Cleveland, OH (organizer) (November 22, 2003-April 7, 2004)."
+ ],
+ "dyk": "",
+ "credit": "John L. Severance Fund",
+ "creators": [
+  {
+   "description": "Ernest de Caranza (French, 1837–1863)",
+   "role": "artist",
+   "birth_year": "1837",
+   "death_year": "1863"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/2001.148/2001.148_print.jpg",
+ "series": null
+}

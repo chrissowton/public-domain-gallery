@@ -1,0 +1,58 @@
+{
+ "id": "CMA159467",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1996.242",
+ "url": "https://clevelandart.org/art/1996.242",
+ "title": "Pont-de-Buis, on the Doufine, France",
+ "date": "c. 1865",
+ "y0": 1860,
+ "y1": 1870,
+ "culture": [
+  "France"
+ ],
+ "tech": "albumen print from wet collodion negative",
+ "dept": "Photography",
+ "tomb": "Pont-de-Buis, on the Doufine, France, c. 1865. Jules DuClos (French, 1824–1879). Albumen print from wet collodion negative; image: 33.8 x 30.1 cm (13 5/16 x 11 7/8 in.); matted: 61 x 50.8 cm (24 x 20 in.). The Cleveland Museum of Art, John L. Severance Fund, 1996.242",
+ "dim": "Image: 33.8 x 30.1 cm (13 5/16 x 11 7/8 in.); Matted: 61 x 50.8 cm (24 x 20 in.)",
+ "dims": {
+  "image": {
+   "height": 0.338,
+   "height_inch": 13,
+   "height_inch_fraction": 0.3125,
+   "width": 0.301,
+   "width_inch": 11,
+   "width_inch_fraction": 0.875
+  },
+  "matted": {
+   "height": 0.61,
+   "height_inch": 24,
+   "height_inch_fraction": 0.0,
+   "width": 0.508,
+   "width_inch": 20,
+   "width_inch_fraction": 0.0
+  }
+ },
+ "desc": "The extension of railroad service from Paris across Brittany in northern France occurred in stages between 1840 and 1865. It required the construction of railway bridges such as this masonry viaduct which crosses the Doufine River near Pont-de-Buis. Jules DuClos shows it under construction, with timbers supporting the arches and a man standing in the river below.",
+ "prov": [],
+ "ins": [
+  "Written in ink on recto: \"28\"; \"Ligne de Châteaulin à Landerneau.\"; \"Viaduc de Pont-de-Buis, sur la Doufine.\"; \"Construction des voûtes\""
+ ],
+ "exh": [
+  "Industry and Photography: Selections from the Permanent Collection . The Cleveland Museum of Art, Cleveland, OH (organizer) (November 16, 1997-March 1, 1998).",
+  "France in the Time of Manet and Morisot . The Cleveland Museum of Art, Cleveland, OH (organizer) (May 10-August 23, 2026).",
+  "Cleveland, Ohio: The Cleveland Museum of Art; 11/16/97 - 3/1/98. \"Industry and Photography: Selections from the Permanent Collection.\""
+ ],
+ "dyk": "The extension of railroad service from Paris across Brittany in northern France occurred in stages between 1840 and 1865.",
+ "credit": "John L. Severance Fund",
+ "creators": [
+  {
+   "description": "Jules DuClos (French, 1824–1879)",
+   "role": "artist",
+   "birth_year": "1824",
+   "death_year": "1879"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1996.242/1996.242_print.jpg",
+ "series": null
+}

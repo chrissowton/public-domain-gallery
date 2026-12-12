@@ -1,0 +1,57 @@
+{
+ "id": "CMA159150",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1995.34",
+ "url": "https://clevelandart.org/art/1995.34",
+ "title": "View of Luxor",
+ "date": "1854",
+ "y0": 1854,
+ "y1": 1854,
+ "culture": [
+  "America"
+ ],
+ "tech": "salted paper print from waxed paper negative",
+ "dept": "Photography",
+ "tomb": "View of Luxor, 1854. John Beasley Greene (American, 1832–1856). Salted paper print from waxed paper negative; image: 23 x 30.5 cm (9 1/16 x 12 in.); matted: 50.8 x 61 cm (20 x 24 in.). The Cleveland Museum of Art, The A. W. Ellenberger, Sr., Endowment Fund, 1995.34",
+ "dim": "Image: 23 x 30.5 cm (9 1/16 x 12 in.); Matted: 50.8 x 61 cm (20 x 24 in.)",
+ "dims": {
+  "image": {
+   "height": 0.23,
+   "height_inch": 9,
+   "height_inch_fraction": 0.0625,
+   "width": 0.305,
+   "width_inch": 12,
+   "width_inch_fraction": 0.0
+  },
+  "matted": {
+   "height": 0.508,
+   "height_inch": 20,
+   "height_inch_fraction": 0.0,
+   "width": 0.61,
+   "width_inch": 24,
+   "width_inch_fraction": 0.0
+  }
+ },
+ "desc": "On the first of three trips to Egypt, John Beasley Greene created some 200 photographs. His work rarely documented favorite tourist sites in a conventionally descriptive manner; rather, he concentrated on poetic landscapes and archaeologically significant monuments. In this haunting photograph of Luxor, Greene's ability to depict expansive pictorial space is clearly evident. By surrounding the low, blocklike forms of the site's architecture with large vistas of vacant desert and sky, he emphasized a feeling of isolation and abandonment.",
+ "prov": [],
+ "ins": [
+  "Written on negative: \"43\", \"J.B. Greene\"; written in pencil on recto: \"Vue de Luxor\"; \"7 [underlined]\"; \"43\""
+ ],
+ "exh": [
+  "Legacy of Light: Master Photographs from the Cleveland Museum of Art . The Cleveland Museum of Art, Cleveland, OH (organizer) (November 24, 1996-February 2, 1997).",
+  "Pyramids & Sphinxes: Views of Egypt . The Cleveland Museum of Art, Cleveland, OH (organizer) (February 6-May 24, 2016)."
+ ],
+ "dyk": "",
+ "credit": "The A. W. Ellenberger, Sr., Endowment Fund",
+ "creators": [
+  {
+   "description": "John Beasley Greene (American, 1832–1856)",
+   "role": "artist",
+   "birth_year": "1832",
+   "death_year": "1856"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1995.34/1995.34_print.jpg",
+ "series": null
+}

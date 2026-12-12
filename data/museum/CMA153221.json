@@ -1,0 +1,66 @@
+{
+ "id": "CMA153221",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1986.193",
+ "url": "https://clevelandart.org/art/1986.193",
+ "title": "Kom Ombo",
+ "date": "c. 1858",
+ "y0": 1853,
+ "y1": 1863,
+ "culture": [
+  "England, 19th century"
+ ],
+ "tech": "albumen print from wet collodion negative",
+ "dept": "Photography",
+ "tomb": "Egypt, Sinai and Jerusalem: A Series of Twenty Photographic Views, with Descriptions by Mrs. Poole and Reginald Stuart Poole: Kom Ombo, c. 1858. Francis Frith (British, 1822–1898), William Mackenzie. Albumen print from wet collodion negative; image: 39.5 x 49 cm (15 9/16 x 19 5/16 in.); matted: 61 x 76.2 cm (24 x 30 in.). The Cleveland Museum of Art, John L. Severance Fund, 1986.193",
+ "dim": "Image: 39.5 x 49 cm (15 9/16 x 19 5/16 in.); Matted: 61 x 76.2 cm (24 x 30 in.)",
+ "dims": {
+  "image": {
+   "height": 0.395,
+   "height_inch": 15,
+   "height_inch_fraction": 0.5625,
+   "width": 0.49,
+   "width_inch": 19,
+   "width_inch_fraction": 0.3125
+  },
+  "matted": {
+   "height": 0.61,
+   "height_inch": 24,
+   "height_inch_fraction": 0.0,
+   "width": 0.762,
+   "width_inch": 30,
+   "width_inch_fraction": 0.0
+  }
+ },
+ "desc": "Frith often emulated the drawings of David Roberts in selecting monuments to illustrate and positions from which to shoot. Both artists encountered the temple at Kom Ombo still more than halfway buried in sand. “It reminds you of some grand old giant, buried to the shoulders,” wrote Frith, “not dead yet, but overpowered and imprisoned by some potent spell—majestic in his helplessness.” In his photographs, however, Frith cared less about emotional impact and more about the accuracy of his depictions. “A truthful record is of more value than the most elaborately beautiful picture,” he proclaimed.",
+ "prov": [
+  "Robert Hershkowitz, Ltd., Sussex, United Kingdom",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [
+  "Written in pencil on verso of mount: \"42 [circled]\""
+ ],
+ "exh": [
+  "Year in Review for 1986 . The Cleveland Museum of Art, Cleveland, OH (organizer) (February 4-March 15, 1987).",
+  "Pyramids & Sphinxes: Views of Egypt . The Cleveland Museum of Art, Cleveland, OH (organizer) (February 6-May 24, 2016)."
+ ],
+ "dyk": "",
+ "credit": "John L. Severance Fund",
+ "creators": [
+  {
+   "description": "Francis Frith (British, 1822–1898)",
+   "role": "artist",
+   "birth_year": "1822",
+   "death_year": "1898"
+  },
+  {
+   "description": "William Mackenzie",
+   "role": "publisher",
+   "birth_year": null,
+   "death_year": null
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1986.193/1986.193_print.jpg",
+ "series": "Egypt, Sinai and Jerusalem: A Series of Twenty Photographic Views, with Descriptions by Mrs. Poole and Reginald Stuart Poole"
+}

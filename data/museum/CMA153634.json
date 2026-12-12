@@ -1,0 +1,69 @@
+{
+ "id": "CMA153634",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1987.16",
+ "url": "https://clevelandart.org/art/1987.16",
+ "title": "Elizabeth Rigby, later Lady Eastlake (1809-1893)",
+ "date": "c. 1844–1845",
+ "y0": 1844,
+ "y1": 1845,
+ "culture": [
+  "England, 19th century"
+ ],
+ "tech": "salted paper print from calotype negative",
+ "dept": "Photography",
+ "tomb": "Elizabeth Rigby, later Lady Eastlake (1809-1893), c. 1844–1845. David Octavius Hill (British, 1802–1870), and Robert Adamson (British, 1821–1848). Salted paper print from calotype negative; image: 21.5 x 15.6 cm (8 7/16 x 6 1/8 in.); matted: 45.7 x 35.6 cm (18 x 14 in.). The Cleveland Museum of Art, Andrew R. and Martha Holden Jennings Fund, 1987.16",
+ "dim": "Image: 21.5 x 15.6 cm (8 7/16 x 6 1/8 in.); Matted: 45.7 x 35.6 cm (18 x 14 in.)",
+ "dims": {
+  "image": {
+   "height": 0.215,
+   "height_inch": 8,
+   "height_inch_fraction": 0.4375,
+   "width": 0.156,
+   "width_inch": 6,
+   "width_inch_fraction": 0.125
+  },
+  "matted": {
+   "height": 0.457,
+   "height_inch": 18,
+   "height_inch_fraction": 0.0,
+   "width": 0.356,
+   "width_inch": 14,
+   "width_inch_fraction": 0.0
+  }
+ },
+ "desc": "Among the earliest photographers to explore both the artistic and societal possibilities of the portrait were the painter David Octavius Hill and engineer Robert Adamson, partners for just three years before Adamson’s death. Elizabeth Rigby , seen here at age 35, went on to marry Sir Charles Eastlake and, in 1857, to write one of the first histories of photography as a fine art. James Nasmyth, an engineer who developed the steam hammer, holds a compass. Hill and Adamson often shot outdoors because bright sunlight allowed shorter exposure times. They subordinated the background in shadow and bathed the important details of the face and finery in areas of light.",
+ "prov": [
+  "David Octavius Hill",
+  "Royal Scottish Academy, Edinburgh",
+  "David Octavius Hill; Royal Scottish Academy, Edinburgh"
+ ],
+ "ins": [
+  "Written in pencil on recto: \"H/1163\"; \"Lady Eastlake\""
+ ],
+ "exh": [
+  "The Year in Review for 1987 . The Cleveland Museum of Art, Cleveland, OH (organizer) (February 24-April 17, 1988).",
+  "Legacy of Light: Master Photographs from the Cleveland Museum of Art . The Cleveland Museum of Art, Cleveland, OH (organizer) (November 24, 1996-February 2, 1997).",
+  "Cheating Death: Portrait Photography’s First Half Century . The Cleveland Museum of Art, Cleveland, OH (organizer) (October 22, 2016-February 5, 2017).",
+  "CMA, July 10 - August 19, 1990: \"The Camera,\" Classroom Level, no exhibition catalogue."
+ ],
+ "dyk": "",
+ "credit": "Andrew R. and Martha Holden Jennings Fund",
+ "creators": [
+  {
+   "description": "David Octavius Hill (British, 1802–1870)",
+   "role": "artist",
+   "birth_year": "1802",
+   "death_year": "1870"
+  },
+  {
+   "description": "Robert Adamson (British, 1821–1848)",
+   "role": "artist",
+   "birth_year": "1821",
+   "death_year": "1848"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1987.16/1987.16_print.jpg",
+ "series": null
+}

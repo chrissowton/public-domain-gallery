@@ -1,0 +1,59 @@
+{
+ "id": "CMA156107",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1991.40",
+ "url": "https://clevelandart.org/art/1991.40",
+ "title": "Arch in Farmyard, Swansea",
+ "date": "1845",
+ "y0": 1845,
+ "y1": 1845,
+ "culture": [
+  "England, 19th century"
+ ],
+ "tech": "salted paper print from calotype negative, gold-toned",
+ "dept": "Photography",
+ "tomb": "Arch in Farmyard, Swansea, 1845. Calvert Richard Jones (British, 1804–1877). Salted paper print from calotype negative, gold-toned; image: 23.2 x 18.7 cm (9 1/8 x 7 3/8 in.); matted: 50.8 x 40.6 cm (20 x 16 in.). The Cleveland Museum of Art, Andrew R. and Martha Holden Jennings Fund, 1991.40",
+ "dim": "Image: 23.2 x 18.7 cm (9 1/8 x 7 3/8 in.); Matted: 50.8 x 40.6 cm (20 x 16 in.)",
+ "dims": {
+  "image": {
+   "height": 0.232,
+   "height_inch": 9,
+   "height_inch_fraction": 0.125,
+   "width": 0.187,
+   "width_inch": 7,
+   "width_inch_fraction": 0.375
+  },
+  "matted": {
+   "height": 0.508,
+   "height_inch": 20,
+   "height_inch_fraction": 0.0,
+   "width": 0.406,
+   "width_inch": 16,
+   "width_inch_fraction": 0.0
+  }
+ },
+ "desc": "Educated as a mathematician, musician, and clergyman, Jones was an accomplished daguerreotypist before he was introduced to the calotype by William Henry Fox Talbot in 1845. Jones's pictures were taken primarily in Wales, England, Ireland, and the Mediterranean and often depicted complex compositions of ruins, landscape, and rustic architecture. To provide a sense of scale and human presence, he almost always included figures in his architectural views (here a lone individual leans against the archway). In this photograph Jones also alluded to the inevitable passage of time by contrasting the monumental arch in the foreground with the ruined arch in the distance.",
+ "prov": [],
+ "ins": [
+  "Written in pencil on verso: \"10726-CIWS\""
+ ],
+ "exh": [
+  "Notable Acquisitions . The Cleveland Museum of Art, Cleveland, OH (organizer) (June 7-September 15, 1991).",
+  "Legacy of Light: Master Photographs from the Cleveland Museum of Art . The Cleveland Museum of Art, Cleveland, OH (organizer) (November 24, 1996-February 2, 1997).",
+  "CMA, June 7 - September, 1991: \"Notable Acquisitions,\" CMA Bulletin, 78 (June 1991), p. 90, repr.",
+  "CMA, November 20,1996 - February 2, 1997: \"Legacy of Light: Master Photographs from the Cleveland Museum of Art.\""
+ ],
+ "dyk": "",
+ "credit": "Andrew R. and Martha Holden Jennings Fund",
+ "creators": [
+  {
+   "description": "Calvert Richard Jones (British, 1804–1877)",
+   "role": "artist",
+   "birth_year": "1804",
+   "death_year": "1877"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1991.40/1991.40_print.jpg",
+ "series": null
+}

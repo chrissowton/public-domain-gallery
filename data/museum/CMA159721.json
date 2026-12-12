@@ -1,0 +1,63 @@
+{
+ "id": "CMA159721",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1996.9",
+ "url": "https://clevelandart.org/art/1996.9",
+ "title": "Untitled (Scene of Fontainebleau)",
+ "date": "c. 1853",
+ "y0": 1848,
+ "y1": 1858,
+ "culture": [
+  "France"
+ ],
+ "tech": "salted paper print from waxed paper negative",
+ "dept": "Photography",
+ "tomb": "Untitled (Scene of Fontainebleau), c. 1853. André Giroux (French, 1801–1879). Salted paper print from waxed paper negative; image: 21.3 x 27.5 cm (8 3/8 x 10 13/16 in.); matted: 55.9 x 66 cm (22 x 26 in.). The Cleveland Museum of Art, John L. Severance Fund, 1996.9",
+ "dim": "Image: 21.3 x 27.5 cm (8 3/8 x 10 13/16 in.); Matted: 55.9 x 66 cm (22 x 26 in.)",
+ "dims": {
+  "image": {
+   "height": 0.213,
+   "height_inch": 8,
+   "height_inch_fraction": 0.375,
+   "width": 0.275,
+   "width_inch": 10,
+   "width_inch_fraction": 0.8125
+  },
+  "matted": {
+   "height": 0.559,
+   "height_inch": 22,
+   "height_inch_fraction": 0.0,
+   "width": 0.66,
+   "width_inch": 26,
+   "width_inch_fraction": 0.0
+  }
+ },
+ "desc": "Trained as a painter, Giroux was an active amateur photographer during the 1850s. His father manufactured equipment for Louis-Jacques-Mandé Daguerre, the inventor of the first photographic process, the daguerreotype. In this early example of his appealing landscape work, Giroux focused on a scene in the Forest of Fontainbleau, a favorite locale for 19th-century French artists. Inspired by the compositions of paintings and lithographs, he carefully framed an engaging, asymmetrical arrangement of rocks, trees, and a primitive pathway. This brilliantly lit wooded environment projects a feeling of peace and harmony, order and balance.",
+ "prov": [
+  "(Robert Hershkowitz, Ltd., Sussex, United Kingdom), sold to The Cleveland Museum of Art, Cleveland, OH",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [
+  "Written in pencil on recto: \"55\"; [a second mark is illegible]"
+ ],
+ "exh": [
+  "Legacy of Light: Master Photographs from the Cleveland Museum of Art . The Cleveland Museum of Art, Cleveland, OH (organizer) (November 24, 1996-February 2, 1997).",
+  "Pioneers of Landscape Photography from the Museum's Collection . The Cleveland Museum of Art, Cleveland, OH (organizer) (August 12, 2000-January 3, 2001).",
+  "Drawn with Light: Pioneering French Photography from the Cleveland Museum of Art . The Cleveland Museum of Art, Cleveland, OH (organizer) (February 26-June 16, 2005).",
+  "From Corot to Monet: Painters & Photographers in the Forest Fontainebleau . National Gallery of Art, Landover, MD (organizer) (March 2-June 8, 2008).",
+  "Mid 19th Century French Photography: A Scottish Photography Group Exhibition. Edinburgh, Scotland (August 15-September 22, 1979)."
+ ],
+ "dyk": "",
+ "credit": "John L. Severance Fund",
+ "creators": [
+  {
+   "description": "André Giroux (French, 1801–1879)",
+   "role": "artist",
+   "birth_year": "1801",
+   "death_year": "1879"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1996.9/1996.9_print.jpg",
+ "series": null
+}

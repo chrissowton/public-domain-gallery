@@ -1,13 +1,14 @@
 """Build data/photo_candidates.json: early 20th-century photograph records from open-access museum datasets (Cleveland CC0, Art Institute of Chicago public domain).
 Usage: python3 scripts/museum/prepare_photo.py <cma data.json> <extracted artic-api-data/json/artworks dir> [out]
-Keeps records with an image, an open licence flag, enough catalogue text, a maker who died before 1956 and a date from 1895 to 1935.
+Keeps records with an image, an open licence flag, enough catalogue text, a maker who died before 1956 and a date from PHOTO_Y0 to PHOTO_Y1 (default 1895-1935).
 Record format matches scripts/museum/prepare.py, so sel.py/add.py work on them (use PHOTO=1 sel.py)."""
 import json, re, sys, glob, os
 sys.path.insert(0, os.path.dirname(__file__))
 tag = lambda s: re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', s or '')).strip()
 MIN = 250
+Y0, Y1 = int(os.environ.get('PHOTO_Y0', 1895)), int(os.environ.get('PHOTO_Y1', 1935))  # date window; PHOTO_Y0=1830 for the whole history of photography
 def ok(y0, y1, death):
-    return y0 and 1895 <= y0 and (y1 or y0) <= 1935 and death and death <= 1955
+    return y0 and Y0 <= y0 and (y1 or y0) <= Y1 and death and death <= 1955
 def cma(path):
     out = []
     for a in json.load(open(path)):

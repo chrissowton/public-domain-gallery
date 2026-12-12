@@ -1,0 +1,67 @@
+{
+ "id": "CMA519100",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "2022.116",
+ "url": "https://clevelandart.org/art/2022.116",
+ "title": "Italy",
+ "date": "c. 1889",
+ "y0": 1884,
+ "y1": 1894,
+ "culture": [
+  "America"
+ ],
+ "tech": "platinum print mounted to Japanese paper",
+ "dept": "Photography",
+ "tomb": "Italy, c. 1889. Gertrude Käsebier (American, 1852–1934). Platinum print mounted to Japanese paper; image: 18.6 x 12 cm (7 5/16 x 4 3/4 in.); paper: 18.6 x 12 cm (7 5/16 x 4 3/4 in.); mounted: 30 x 21.1 cm (11 13/16 x 8 5/16 in.). The Cleveland Museum of Art, Gift of Michael Mattis and Judith Hochberg, 2022.116",
+ "dim": "Image: 18.6 x 12 cm (7 5/16 x 4 3/4 in.); Paper: 18.6 x 12 cm (7 5/16 x 4 3/4 in.); Mounted: 30 x 21.1 cm (11 13/16 x 8 5/16 in.)",
+ "dims": {
+  "image": {
+   "height": 0.186,
+   "height_inch": 7,
+   "height_inch_fraction": 0.3125,
+   "width": 0.12,
+   "width_inch": 4,
+   "width_inch_fraction": 0.75
+  },
+  "paper": {
+   "height": 0.186,
+   "height_inch": 7,
+   "height_inch_fraction": 0.3125,
+   "width": 0.12,
+   "width_inch": 4,
+   "width_inch_fraction": 0.75
+  },
+  "mounted": {
+   "height": 0.3,
+   "height_inch": 11,
+   "height_inch_fraction": 0.8125,
+   "width": 0.211,
+   "width_inch": 8,
+   "width_inch_fraction": 0.3125
+  }
+ },
+ "desc": "Italy provides insight into Käsebier’s earliest artistic productions. The woman’s pose and central placement emphasize the picture’s formalism and careful construction. Her rigid vertical posture echoes the trees in the background. Soft focus, a device borrowed from Pictorialist photography, frustrates a clear view of her features, suggesting that the image is neither portrait nor snapshot but a symbolic statement about womanhood and its association with nature.",
+ "prov": [
+  "(Lee Gallery, Winchester, MA), sold to Michael Mattis and Judith Hochberg, Scarsdale, NY",
+  "Michael Mattis and Judith Hochberg, Scarsdale, NY, sold to The Cleveland Museum of Art, Cleveland, OH",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [
+  "Written in pencil on verso of photograph: Mar/7 x 10”",
+  "Written in pencil on verso of mount: “Kasebier x 1.08”"
+ ],
+ "exh": [],
+ "dyk": "Gertrude Käsebier did not begin to study art until she was 37 and had 3 adolescent children.",
+ "credit": "Gift of Michael Mattis and Judith Hochberg",
+ "creators": [
+  {
+   "description": "Gertrude Käsebier (American, 1852–1934)",
+   "role": "artist",
+   "birth_year": "1852",
+   "death_year": "1934"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/2022.116/2022.116_print.jpg",
+ "series": null
+}

@@ -1,0 +1,68 @@
+{
+ "id": "CMA452662",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "2022.36",
+ "url": "https://clevelandart.org/art/2022.36",
+ "title": "Vue prise du Couvent des Dominicains, Chalais (Isère), France",
+ "date": "c. 1865",
+ "y0": 1860,
+ "y1": 1870,
+ "culture": [
+  "France"
+ ],
+ "tech": "albumen print from collodion negative",
+ "dept": "Photography",
+ "tomb": "Vue prise du Couvent des Dominicains, Chalais (Isère), France, c. 1865. Félix Thiollier (French, 1842–1914). Albumen print from collodion negative; image: 13.1 x 20 cm (5 3/16 x 7 7/8 in.); paper: 13.1 x 20 cm (5 3/16 x 7 7/8 in.); mounted: 31.7 x 49.1 cm (12 1/2 x 19 5/16 in.). The Cleveland Museum of Art, Gift of Michael Mattis and Judith Hochberg, 2022.36",
+ "dim": "Image: 13.1 x 20 cm (5 3/16 x 7 7/8 in.); Paper: 13.1 x 20 cm (5 3/16 x 7 7/8 in.); Mounted: 31.7 x 49.1 cm (12 1/2 x 19 5/16 in.)",
+ "dims": {
+  "image": {
+   "height": 0.131,
+   "height_inch": 5,
+   "height_inch_fraction": 0.1875,
+   "width": 0.2,
+   "width_inch": 7,
+   "width_inch_fraction": 0.875
+  },
+  "paper": {
+   "height": 0.131,
+   "height_inch": 5,
+   "height_inch_fraction": 0.1875,
+   "width": 0.2,
+   "width_inch": 7,
+   "width_inch_fraction": 0.875
+  },
+  "mounted": {
+   "height": 0.317,
+   "height_inch": 12,
+   "height_inch_fraction": 0.5,
+   "width": 0.491,
+   "width_inch": 19,
+   "width_inch_fraction": 0.3125
+  }
+ },
+ "desc": "Félix Thiollier brought to landscape photography the emotional power and mystery of the Barbizon and naturalist painters whom he collected and befriended. This dramatic view provides a deep vista more commonly found in photographs of the Western United States at the time. Underlying it, however, are a geometric structure of overlapping triangles, curved top border, and atmospheric clouds and mist that relate directly to precedents in painting.",
+ "prov": [
+  "(Galerie Michele Chomette, Paris, France), sold to Michael Mattis and Judith Hochberg, Scarsdale, NY",
+  "Michael Mattis & Judith Hochberg, Scarsdale, NY, given to The Cleveland Museum of Art, Cleveland, OH",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [
+  "Written in graphite on recto of mount: “Prise du Covent des Dominicains-Chalais (Isere)”"
+ ],
+ "exh": [
+  "France in the Time of Manet and Morisot . The Cleveland Museum of Art, Cleveland, OH (organizer) (May 10-August 23, 2026)."
+ ],
+ "dyk": "Félix Thiollier, a wealthy industrialist, retired at 35 to pursue photography and local history.",
+ "credit": "Gift of Michael Mattis and Judith Hochberg",
+ "creators": [
+  {
+   "description": "Félix Thiollier (French, 1842–1914)",
+   "role": "artist",
+   "birth_year": "1842",
+   "death_year": "1914"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/2022.36/2022.36_print.jpg",
+ "series": null
+}

@@ -1,0 +1,75 @@
+{
+ "id": "CMA518719",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "2022.115",
+ "url": "https://clevelandart.org/art/2022.115",
+ "title": "Portrait of Honoré Willsie Morrow",
+ "date": "c. 1917",
+ "y0": 1912,
+ "y1": 1922,
+ "culture": [
+  "America"
+ ],
+ "tech": "platinum print",
+ "dept": "Photography",
+ "tomb": "Portrait of Honoré Willsie Morrow, c. 1917. Gertrude Käsebier (American, 1852–1934). Platinum print; image: 12.6 x 9.5 cm (4 15/16 x 3 3/4 in.); paper: 12.6 x 9.5 cm (4 15/16 x 3 3/4 in.); primary mount: 14.2 x 10.5 cm (5 9/16 x 4 1/8 in.); secondary mount: 23 x 18 cm (9 1/16 x 7 1/16 in.). The Cleveland Museum of Art, Gift of Michael Mattis and Judith Hochberg, 2022.115",
+ "dim": "Image: 12.6 x 9.5 cm (4 15/16 x 3 3/4 in.); Paper: 12.6 x 9.5 cm (4 15/16 x 3 3/4 in.); Primary mount: 14.2 x 10.5 cm (5 9/16 x 4 1/8 in.); Secondary mount: 23 x 18 cm (9 1/16 x 7 1/16 in.)",
+ "dims": {
+  "image": {
+   "height": 0.126,
+   "height_inch": 4,
+   "height_inch_fraction": 0.9375,
+   "width": 0.095,
+   "width_inch": 3,
+   "width_inch_fraction": 0.75
+  },
+  "paper": {
+   "height": 0.126,
+   "height_inch": 4,
+   "height_inch_fraction": 0.9375,
+   "width": 0.095,
+   "width_inch": 3,
+   "width_inch_fraction": 0.75
+  },
+  "primary mount": {
+   "height": 0.142,
+   "height_inch": 5,
+   "height_inch_fraction": 0.5625,
+   "width": 0.105,
+   "width_inch": 4,
+   "width_inch_fraction": 0.125
+  },
+  "secondary mount": {
+   "height": 0.23,
+   "height_inch": 9,
+   "height_inch_fraction": 0.0625,
+   "width": 0.18,
+   "width_inch": 7,
+   "width_inch_fraction": 0.0625
+  }
+ },
+ "desc": "This bust-length portrait of Honoré Willsie Morrow demonstrates how Käsebier brought an artistic attitude to even straightforward commercial portrait commissions. Morrow (1880–1940) was a successful author of fiction and nonfiction and a magazine editor. Käsebier’s portrait, while appropriately demure, nonetheless conveys the sitter’s intelligence, energy, and directness, enlivening a formulaic composition through pose, framing, and highlighting.",
+ "prov": [
+  "(Lee Gallery, Winchester, MA), sold to Michael Mattis and Judith Hochberg, c. 2000",
+  "Michael Mattis and Judith Hochberg, Scarsdale, NY, sold to The Cleveland Museum of Art, Cleveland, OH",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [
+  "Written in pencil on recto of primary mount: “Gertrude Kasebier (signed)”",
+  "Written in pencil on verso of secondary mount: “41167”"
+ ],
+ "exh": [],
+ "dyk": "Gertrude Käsebier was one of the most revered artistic portraitists of her day.",
+ "credit": "Gift of Michael Mattis and Judith Hochberg",
+ "creators": [
+  {
+   "description": "Gertrude Käsebier (American, 1852–1934)",
+   "role": "artist",
+   "birth_year": "1852",
+   "death_year": "1934"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/2022.115/2022.115_print.jpg",
+ "series": null
+}

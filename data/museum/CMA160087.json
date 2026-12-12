@@ -1,0 +1,59 @@
+{
+ "id": "CMA160087",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1997.56",
+ "url": "https://clevelandart.org/art/1997.56",
+ "title": "Self-Portrait in Painting Studio",
+ "date": "c. 1843",
+ "y0": 1838,
+ "y1": 1848,
+ "culture": [
+  "France"
+ ],
+ "tech": "daguerreotype (full-plate)",
+ "dept": "Photography",
+ "tomb": "Self-Portrait in Painting Studio, c. 1843. Camille Dolard (French, 1810–1884). Daguerreotype (full-plate); platemark: 20.5 x 15 cm (8 1/16 x 5 7/8 in.); matted: 55.9 x 45.7 cm (22 x 18 in.). The Cleveland Museum of Art, Leonard C. Hanna Jr. Fund, 1997.56",
+ "dim": "Platemark: 20.5 x 15 cm (8 1/16 x 5 7/8 in.); Matted: 55.9 x 45.7 cm (22 x 18 in.)",
+ "dims": {
+  "platemark": {
+   "height": 0.205,
+   "height_inch": 8,
+   "height_inch_fraction": 0.0625,
+   "width": 0.15,
+   "width_inch": 5,
+   "width_inch_fraction": 0.875
+  },
+  "matted": {
+   "height": 0.559,
+   "height_inch": 22,
+   "height_inch_fraction": 0.0,
+   "width": 0.457,
+   "width_inch": 18,
+   "width_inch_fraction": 0.0
+  }
+ },
+ "desc": "Dolard, a portrait painter, may have offered photographs to prospective clients of lesser means. In this image, possibly made as an advertisement for his studio, he identifies himself as a painter, surrounded by the tools of the trade. The coat and the hookah suggest an interest in orientalism, a fashion that occupied many mid-19th-century artists. A remarkable technical achievement, this whole-plate image required Dolard to remain motionless for well over a minute, at least 30 times longer than the exposure for the smaller plates in the case below.",
+ "prov": [],
+ "ins": [
+  "Written in ink on attached label: \"L1165j\""
+ ],
+ "exh": [
+  "19th-Century French Portrait Photography from the Cleveland Museum of Art . The Cleveland Museum of Art, Cleveland, OH (organizer) (May 27-August 9, 2000).",
+  "France at the Dawn of Photography . The Cleveland Museum of Art, Cleveland, OH (organizer) (October 4, 2009-January 24, 2010).",
+  "Cheating Death: Portrait Photography’s First Half Century . The Cleveland Museum of Art, Cleveland, OH (organizer) (October 22, 2016-February 5, 2017).",
+  "France in the Time of Manet and Morisot . The Cleveland Museum of Art, Cleveland, OH (organizer) (May 10-August 23, 2026)."
+ ],
+ "dyk": "Many of the best early photographers were painters who put their training in figural arrangement, light and shadow, and composition to good use in the new medium.",
+ "credit": "Leonard C. Hanna Jr. Fund",
+ "creators": [
+  {
+   "description": "Camille Dolard (French, 1810–1884)",
+   "role": "artist",
+   "birth_year": "1810",
+   "death_year": "1884"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1997.56/1997.56_print.jpg",
+ "series": null
+}

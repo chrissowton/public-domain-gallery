@@ -1,0 +1,78 @@
+{
+ "id": "CMA156505",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1992.220",
+ "url": "https://clevelandart.org/art/1992.220",
+ "title": "Emptying a Bucket of Water",
+ "date": "1887",
+ "y0": 1887,
+ "y1": 1887,
+ "culture": [
+  "America"
+ ],
+ "tech": "collotype",
+ "dept": "Photography",
+ "tomb": "Animal Locomotion: Emptying a Bucket of Water, 1887. Eadweard J. Muybridge (American, 1830–1904). Collotype; image: 22.5 x 34 cm (8 7/8 x 13 3/8 in.); paper: 47.4 x 60.4 cm (18 11/16 x 23 3/4 in.); matted: 50.8 x 61 cm (20 x 24 in.). The Cleveland Museum of Art, Gift of Laurence Miller Gallery, New York, in honor of Evan H. Turner, 1992.220",
+ "dim": "Image: 22.5 x 34 cm (8 7/8 x 13 3/8 in.); Paper: 47.4 x 60.4 cm (18 11/16 x 23 3/4 in.); Matted: 50.8 x 61 cm (20 x 24 in.)",
+ "dims": {
+  "image": {
+   "height": 0.225,
+   "height_inch": 8,
+   "height_inch_fraction": 0.875,
+   "width": 0.34,
+   "width_inch": 13,
+   "width_inch_fraction": 0.375
+  },
+  "paper": {
+   "height": 0.474,
+   "height_inch": 18,
+   "height_inch_fraction": 0.6875,
+   "width": 0.604,
+   "width_inch": 23,
+   "width_inch_fraction": 0.75
+  },
+  "matted": {
+   "height": 0.508,
+   "height_inch": 20,
+   "height_inch_fraction": 0.0,
+   "width": 0.61,
+   "width_inch": 24,
+   "width_inch_fraction": 0.0
+  }
+ },
+ "desc": "Eadweard J. Muybridge initially used horses to capture motion as separate slices of time faster than the human eye could perceive them, then moved on to study other animal and human movements. Everyday activities, like emptying a bucket of water, were broken down and sequenced back-to-back. This series was commissioned by the University of Pennsylvania and intended to diagnose dysfunction in human movement by allowing each consecutive action to be studied in isolation. The university’s desire for distribution called for the use of collotype. The process had been recently improved to the point where editions of up to 1,000 were possible, making it an attractive option for publishers.",
+ "prov": [
+  "(Laurence Miller Gallery, New York, NY)",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [],
+ "exh": [
+  "Signs of Affection: Gifts Honoring the Museum's 75th Anniversary . The Cleveland Museum of Art, Cleveland, OH (organizer) (October 27, 1992-January 3, 1993).",
+  "The Persistence of Geometry: Form, Content and Culture in the Collection of the Cleveland Museum of Art . Museum of Contemporary Art Cleveland (MOCA), Cleveland, OH (June 9-August 20, 2006).",
+  "Icons of American Photography: A Century of Photographs from the Cleveland Museum of Art . The Cleveland Museum of Art, Cleveland, OH (organizer) (June 24-September 16, 2007).",
+  "Photographs in Ink . The Cleveland Museum of Art, Cleveland, OH (organizer) (November 20, 2022-April 2, 2023).",
+  "CMA, October 27, 1992 - January 3, 1993: \"Signs of Affection: Gifts Honoring the Museum's Seventy-Fifth Anniversary,\" CMA Bulletin, 80 (February 1993), p. 69, no. 116.",
+  "\"CMA Annual Report, 1992\" (Cleveland, CMA, 1993) p. 228 repr.",
+  "MOCA Cleveland (6/9/2006 - 8/20/2006): \"The Persistence of Geometry: Form, Content and Culture in the Collection of the Cleveland Museum of Art\", no. 45, p. 118, repr. p. 60.",
+  "The Cleveland Museum of Art (6/24/07 - 9/16/07); \"Icons of American Photography: A Century of Photographs from the Cleveland Museum of Art\", no exhibition catalogue."
+ ],
+ "dyk": "",
+ "credit": "Gift of Laurence Miller Gallery, New York, in honor of Evan H. Turner",
+ "creators": [
+  {
+   "description": "Eadweard J. Muybridge (American, 1830–1904)",
+   "role": "artist",
+   "birth_year": "1830",
+   "death_year": "1904"
+  },
+  {
+   "description": "University of Pennsylvania",
+   "role": "publisher",
+   "birth_year": null,
+   "death_year": null
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1992.220/1992.220_print.jpg",
+ "series": "Animal Locomotion"
+}

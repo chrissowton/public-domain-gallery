@@ -1,0 +1,65 @@
+{
+ "id": "CMA160784",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1999.114",
+ "url": "https://clevelandart.org/art/1999.114",
+ "title": "Matra Reinhard",
+ "date": "1868",
+ "y0": 1868,
+ "y1": 1868,
+ "culture": [
+  "France"
+ ],
+ "tech": "albumen print from wet collodion negative",
+ "dept": "Photography",
+ "tomb": "Matra Reinhard, 1868. Jacques-Philippe Potteau (French, 1807–1876). Albumen print from wet collodion negative; image: 17.2 x 12.3 cm (6 3/4 x 4 13/16 in.); mounted: 37.5 x 28.2 cm (14 3/4 x 11 1/8 in.); matted: 45.7 x 35.6 cm (18 x 14 in.). The Cleveland Museum of Art, John L. Severance Fund, 1999.114",
+ "dim": "Image: 17.2 x 12.3 cm (6 3/4 x 4 13/16 in.); Mounted: 37.5 x 28.2 cm (14 3/4 x 11 1/8 in.); Matted: 45.7 x 35.6 cm (18 x 14 in.)",
+ "dims": {
+  "image": {
+   "height": 0.172,
+   "height_inch": 6,
+   "height_inch_fraction": 0.75,
+   "width": 0.123,
+   "width_inch": 4,
+   "width_inch_fraction": 0.8125
+  },
+  "mounted": {
+   "height": 0.375,
+   "height_inch": 14,
+   "height_inch_fraction": 0.75,
+   "width": 0.282,
+   "width_inch": 11,
+   "width_inch_fraction": 0.125
+  },
+  "matted": {
+   "height": 0.457,
+   "height_inch": 18,
+   "height_inch_fraction": 0.0,
+   "width": 0.356,
+   "width_inch": 14,
+   "width_inch_fraction": 0.0
+  }
+ },
+ "desc": "Jean-Philippe Potteau’s image of five-year-old Matra Reinhard was part of an extensive series of ethnological portraits that he produced between 1860 and 1869 for the anthropology department of the National Museum of Natural History in Paris. Most of the sitters were foreigners, people who had immigrated to or were visiting Paris or were born there to immigrant parents. Each portrait was composed of two views, one frontal and the other profile.",
+ "prov": [],
+ "ins": [
+  "written in black ink on recto: \"Matra Reinhard (5 ans) Bohémienne neé à Paris, fille de Joseph et de Madeleine Reinhard. Taille/ mètie 7 centimètres/ Phot. en/ 1868\"; on verso in pencil: \"16 [circled] Collection TEXBRAUN- Paris-/ LOUIS ROUSSEAU.\""
+ ],
+ "exh": [
+  "19th-Century French Portrait Photography from the Cleveland Museum of Art . The Cleveland Museum of Art, Cleveland, OH (organizer) (May 27-August 9, 2000).",
+  "Cheating Death: Portrait Photography’s First Half Century . The Cleveland Museum of Art, Cleveland, OH (organizer) (October 22, 2016-February 5, 2017)."
+ ],
+ "dyk": "This portrait was taken as part of an anthropological study.",
+ "credit": "John L. Severance Fund",
+ "creators": [
+  {
+   "description": "Jacques-Philippe Potteau (French, 1807–1876)",
+   "role": "artist",
+   "birth_year": "1807",
+   "death_year": "1876"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1999.114/1999.114_print.jpg",
+ "series": null
+}

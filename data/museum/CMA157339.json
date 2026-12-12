@@ -1,0 +1,60 @@
+{
+ "id": "CMA157339",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1994.201",
+ "url": "https://clevelandart.org/art/1994.201",
+ "title": "The Tiber, Tuileries Garden, Paris",
+ "date": "1859",
+ "y0": 1859,
+ "y1": 1859,
+ "culture": [
+  "France"
+ ],
+ "tech": "albumen print from wet collodion negative",
+ "dept": "Photography",
+ "tomb": "The Tiber, Tuileries Garden, Paris, 1859. Charles Nègre (French, 1820–1880). Albumen print from wet collodion negative; image: 36.5 x 44.6 cm (14 3/8 x 17 9/16 in.); matted: 55.9 x 66 cm (22 x 26 in.). The Cleveland Museum of Art, Leonard C. Hanna Jr. Fund, 1994.201",
+ "dim": "Image: 36.5 x 44.6 cm (14 3/8 x 17 9/16 in.); Matted: 55.9 x 66 cm (22 x 26 in.)",
+ "dims": {
+  "image": {
+   "height": 0.365,
+   "height_inch": 14,
+   "height_inch_fraction": 0.375,
+   "width": 0.446,
+   "width_inch": 17,
+   "width_inch_fraction": 0.5625
+  },
+  "matted": {
+   "height": 0.559,
+   "height_inch": 22,
+   "height_inch_fraction": 0.0,
+   "width": 0.66,
+   "width_inch": 26,
+   "width_inch_fraction": 0.0
+  }
+ },
+ "desc": "In 1859, Charles Nègre received government support to produce 50 photographs of their statuary. He never completed the project and made only a small number of unique prints, of which this is one. This stone sculpture, created in the late 1700s, depicts a human personification of the god of the Tiber River. The waterway runs through Rome, which is symbolized by the she-wolf and twins. This is one of the garden’s four sculptures depicting water deities.",
+ "prov": [],
+ "ins": [
+  "Written in pencil on verso: \" 4/21/81 LM FH80.655\""
+ ],
+ "exh": [
+  "Legacy of Light: Master Photographs from the Cleveland Museum of Art . The Cleveland Museum of Art, Cleveland, OH (organizer) (November 24, 1996-February 2, 1997).",
+  "Drawn with Light: Pioneering French Photography from the Cleveland Museum of Art . The Cleveland Museum of Art, Cleveland, OH (organizer) (February 26-June 16, 2005).",
+  "France in the Time of Manet and Morisot . The Cleveland Museum of Art, Cleveland, OH (organizer) (May 10-August 23, 2026).",
+  "CMA, November 20,1996 - February 2, 1997: \"Legacy of Light: Master Photographs from the Cleveland Museum of Art.\"",
+  "Cleveland, Ohio: The Cleveland Museum of Art; February 26 - June 16, 2005 . \"Drawn with Light: Pioneering French Photography from the Cleveland Museum of Art\"."
+ ],
+ "dyk": "After the 1789 French Revolution, the gardens of the Tuileries palace became a public park.",
+ "credit": "Leonard C. Hanna Jr. Fund",
+ "creators": [
+  {
+   "description": "Charles Nègre (French, 1820–1880)",
+   "role": "artist",
+   "birth_year": "1820",
+   "death_year": "1880"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1994.201/1994.201_print.jpg",
+ "series": null
+}

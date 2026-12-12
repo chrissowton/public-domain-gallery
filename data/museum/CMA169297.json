@@ -1,0 +1,75 @@
+{
+ "id": "CMA169297",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "2011.172",
+ "url": "https://clevelandart.org/art/2011.172",
+ "title": "Photographie Lunaire: Copernic-Képler-Aristarique",
+ "date": "1896",
+ "y0": 1896,
+ "y1": 1896,
+ "culture": [
+  "France"
+ ],
+ "tech": "photogravure (heliogravure)",
+ "dept": "Photography",
+ "tomb": "Photographie Lunaire: Copernic-Képler-Aristarique, 1896. Maurice Loewy (French, 1833–1907), Pierre Henri Puiseaux (French, 1855–1928). Photogravure (heliogravure); sheet: 57 x 47.7 cm (22 7/16 x 18 3/4 in.); framed: 88.6 x 77.3 x 2.6 cm (34 7/8 x 30 7/16 x 1 in.); matted: 86.4 x 76.2 cm (34 x 30 in.). The Cleveland Museum of Art, Gift of Amy and Neil Viny, 2011.172",
+ "dim": "Sheet: 57 x 47.7 cm (22 7/16 x 18 3/4 in.); Framed: 88.6 x 77.3 x 2.6 cm (34 7/8 x 30 7/16 x 1 in.); Matted: 86.4 x 76.2 cm (34 x 30 in.)",
+ "dims": {
+  "sheet": {
+   "height": 0.57,
+   "height_inch": 22,
+   "height_inch_fraction": 0.4375,
+   "width": 0.477,
+   "width_inch": 18,
+   "width_inch_fraction": 0.75
+  },
+  "framed": {
+   "height": 0.886,
+   "height_inch": 34,
+   "height_inch_fraction": 0.875,
+   "width": 0.773,
+   "width_inch": 30,
+   "width_inch_fraction": 0.4375,
+   "depth": 0.026,
+   "depth_inch": 1,
+   "depth_inch_fraction": 0.0
+  },
+  "matted": {
+   "height": 0.864,
+   "height_inch": 34,
+   "height_inch_fraction": 0.0,
+   "width": 0.762,
+   "width_inch": 30,
+   "width_inch_fraction": 0.0
+  }
+ },
+ "desc": "This plate is from a deluxe 12-volume atlas of the moon created by astronomers Maurice Loewy and Pierre Henri Puiseaux. The atlas remained the most accurate reference of the moon’s surface until the age of space travel. The duo captured thousands of images at the Paris Observatory through a telescope that Loewy invented. It was equipped with a mechanism that tracked the moon’s movements during the exposures. Given weather conditions, they were only able to photograph 50 to 60 nights per year; the project thus took 15 years to complete and contained nearly 100 large-scale photogravures.",
+ "prov": [
+  "Frankel Gallery, San Francisco; Neil Viny; Cleveland Museum of Art"
+ ],
+ "ins": [
+  "Imprinted in black type on recto of photo paper: \"Grand Equatorial Coude\" Imprinted in black type on recto of photo paper: \"1896. 29 Septembre 16 h O.tin.Paris Agrandissement 8.75 Diametre Lunaire 1 m 43\" Imprinted in black type along each edge: \"1-9\" Imprinted in black type on gallery label on verso: \"Fraenkel Gallery/49 GEARY STREET SAN FRANCISCO 94108/FURTHERMORE/[30TH Anniversary Exhibition]/Fraenkel Gallery/April 22-June 26, 2010\" Imprinted in black type on gallery label on verso: \"Fraenkel Gallery/49 GEARY STREET SAN FRANCISCO 94108/LOEWY & PUISEUX/Photographie Lunaire: Copernie-Kepler-/Aristarique, Septembre 29, 1896 heliogravure/22-1/2 x 18-3/4 inches (image)/29-1/2 x 22 inches (sheet)/Plate XVI/[LP.0302.Z]\""
+ ],
+ "exh": [
+  "Photographs in Ink . The Cleveland Museum of Art, Cleveland, OH (organizer) (November 20, 2022-April 2, 2023)."
+ ],
+ "dyk": "",
+ "credit": "Gift of Amy and Neil Viny",
+ "creators": [
+  {
+   "description": "Maurice Loewy (French, 1833–1907)",
+   "role": "artist",
+   "birth_year": "1833",
+   "death_year": "1907"
+  },
+  {
+   "description": "Pierre Henri Puiseaux (French, 1855–1928)",
+   "role": "artist",
+   "birth_year": "1855",
+   "death_year": "1928"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/2011.172/2011.172_print.jpg",
+ "series": null
+}

@@ -1,0 +1,65 @@
+{
+ "id": "CMA159310",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1996.10",
+ "url": "https://clevelandart.org/art/1996.10",
+ "title": "Tomb of the Virgin, Jerusalem",
+ "date": "1854",
+ "y0": 1854,
+ "y1": 1854,
+ "culture": [
+  "France"
+ ],
+ "tech": "salted paper print, Blanquart-Évrard process, from waxed paper negative",
+ "dept": "Photography",
+ "tomb": "Jérusalem: Étude et reproduction photographique des monuments de la ville sainte depuis l'époque Judaïque jusqu'a nos jours: Tomb of the Virgin, Jerusalem, 1854. Auguste Salzmann (French, 1824–1872). Salted paper print, Blanquart-Évrard process, from waxed paper negative; image: 22.7 x 32.8 cm (8 15/16 x 12 15/16 in.); matted: 50.8 x 61 cm (20 x 24 in.). The Cleveland Museum of Art, John L. Severance Fund, 1996.10",
+ "dim": "Image: 22.7 x 32.8 cm (8 15/16 x 12 15/16 in.); Matted: 50.8 x 61 cm (20 x 24 in.)",
+ "dims": {
+  "image": {
+   "height": 0.227,
+   "height_inch": 8,
+   "height_inch_fraction": 0.9375,
+   "width": 0.328,
+   "width_inch": 12,
+   "width_inch_fraction": 0.9375
+  },
+  "matted": {
+   "height": 0.508,
+   "height_inch": 20,
+   "height_inch_fraction": 0.0,
+   "width": 0.61,
+   "width_inch": 24,
+   "width_inch_fraction": 0.0
+  }
+ },
+ "desc": "In 1854, Auguste Salzmann was commissioned by the French Ministry of Public Instruction to document the holy city of Jerusalem. His charge was to substantiate the controversial theories about dating ancient ruins proposed by his friend, Louis Félicien de Saulcy, a noted antiquarian. Unlike almost all other photographers documenting architecture in the 19th century, Salzmann relied on extreme close-up views. In this example, he eliminated most of the building, concentrating on the door of the tomb and its surrounding architectural elements. As a result, all indications of scale, terrain, placement, and context normally found in documentary photographs are absent, while the abstract textural and surface qualities of the tomb are emphasized.",
+ "prov": [
+  "(Charles Isaacs Photographs, Inc., New York, NY)",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [
+  "Written in negative: \"89\"; in pencil on verso: \"4011\""
+ ],
+ "exh": [
+  "CMA, November 20,1996 - February 2, 1997: \"Legacy of Light: Master Photographs from the Cleveland Museum of Art.\""
+ ],
+ "dyk": "",
+ "credit": "John L. Severance Fund",
+ "creators": [
+  {
+   "description": "Auguste Salzmann (French, 1824–1872)",
+   "role": "artist",
+   "birth_year": "1824",
+   "death_year": "1872"
+  },
+  {
+   "description": "Gide et J. Baudry",
+   "role": "publisher",
+   "birth_year": null,
+   "death_year": null
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1996.10/1996.10_print.jpg",
+ "series": "Jérusalem: Étude et reproduction photographique des monuments de la ville sainte depuis l'époque Judaïque jusqu'a nos jours"
+}

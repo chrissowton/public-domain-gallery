@@ -1,0 +1,61 @@
+{
+ "id": "CMA439504",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "2021.66",
+ "url": "https://clevelandart.org/art/2021.66",
+ "title": "Gioachino Antonio Rossini",
+ "date": "1856",
+ "y0": 1856,
+ "y1": 1856,
+ "culture": [
+  "France"
+ ],
+ "tech": "salt print mounted on card",
+ "dept": "Photography",
+ "tomb": "Gioachino Antonio Rossini, 1856. Nadar (French, 1820–1910). Salt print mounted on card; image: 24.4 x 18.8 cm (9 5/8 x 7 3/8 in.); paper: 47.3 x 31.2 cm (18 5/8 x 12 5/16 in.). The Cleveland Museum of Art, Gift of Michael Mattis and Judith Hochberg, 2021.66",
+ "dim": "Image: 24.4 x 18.8 cm (9 5/8 x 7 3/8 in.); Paper: 47.3 x 31.2 cm (18 5/8 x 12 5/16 in.)",
+ "dims": {
+  "image": {
+   "height": 0.244,
+   "height_inch": 9,
+   "height_inch_fraction": 0.625,
+   "width": 0.188,
+   "width_inch": 7,
+   "width_inch_fraction": 0.375
+  },
+  "paper": {
+   "height": 0.473,
+   "height_inch": 18,
+   "height_inch_fraction": 0.625,
+   "width": 0.312,
+   "width_inch": 12,
+   "width_inch_fraction": 0.3125
+  }
+ },
+ "desc": "Rossini (1792–1868) is best known for the 39 operas he completed before his 39th birthday, including The Barber of Seville , Othello , and William Tell . An ardent gourmet who inspired dishes served to this day, his love of food is hinted at in this image by Nadar, one of the early and most successful portrait photographers. Nadar was obsessed with photographing (and selling portraits of) the celebrities of his time whether they be actors, politicians, or composers.",
+ "prov": [
+  "Michael Mattis and Judith Hochberg, Scarsdale, NY",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [
+  "Imprinted in black ink on recto, lower right: \"Photo Parisienne/[illegible] des Italiens\"",
+  "Written in pencil on verso: \"Gioacchino Rossini (1792-1868/Grand Compositeur Italien (le Barbier de Seville)/ref Lewya Histoire de la Photographie\"",
+  "Written in pencil on verso: \"#5048\""
+ ],
+ "exh": [
+  "France in the Time of Manet and Morisot . The Cleveland Museum of Art, Cleveland, OH (organizer) (May 10-August 23, 2026)."
+ ],
+ "dyk": "Composer Gioachino Rossini was nicknamed “the Italian Mozart.”",
+ "credit": "Gift of Michael Mattis and Judith Hochberg",
+ "creators": [
+  {
+   "description": "Nadar (French, 1820–1910)",
+   "role": "artist",
+   "birth_year": "1820",
+   "death_year": "1910"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/2021.66/2021.66_print.jpg",
+ "series": null
+}

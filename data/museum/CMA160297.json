@@ -1,0 +1,68 @@
+{
+ "id": "CMA160297",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1998.175",
+ "url": "https://clevelandart.org/art/1998.175",
+ "title": "Battery, Malakoff",
+ "date": "1855",
+ "y0": 1855,
+ "y1": 1855,
+ "culture": [
+  "France"
+ ],
+ "tech": "varnished salt or albumen print from waxed paper negative",
+ "dept": "Photography",
+ "tomb": "Battery, Malakoff, 1855. Leon-Eugéne Méhédin (French, 1828–1905), Col. Charles Langlois (French, 1789–1870). Varnished salt or albumen print from waxed paper negative; image: 25.9 x 31.7 cm (10 3/16 x 12 1/2 in.); mounted: 42.5 x 53.1 cm (16 3/4 x 20 7/8 in.); matted: 50.8 x 61 cm (20 x 24 in.). The Cleveland Museum of Art, John L. Severance Fund, 1998.175",
+ "dim": "Image: 25.9 x 31.7 cm (10 3/16 x 12 1/2 in.); Mounted: 42.5 x 53.1 cm (16 3/4 x 20 7/8 in.); Matted: 50.8 x 61 cm (20 x 24 in.)",
+ "dims": {
+  "image": {
+   "height": 0.259,
+   "height_inch": 10,
+   "height_inch_fraction": 0.1875,
+   "width": 0.317,
+   "width_inch": 12,
+   "width_inch_fraction": 0.5
+  },
+  "mounted": {
+   "height": 0.425,
+   "height_inch": 16,
+   "height_inch_fraction": 0.75,
+   "width": 0.531,
+   "width_inch": 20,
+   "width_inch_fraction": 0.875
+  },
+  "matted": {
+   "height": 0.508,
+   "height_inch": 20,
+   "height_inch_fraction": 0.0,
+   "width": 0.61,
+   "width_inch": 24,
+   "width_inch_fraction": 0.0
+  }
+ },
+ "desc": "Léon-Eugène Méhédin (French, 1828-1905) and Colonel Jean-Charles Langlois (French 1789-1870) Battery, Malakoff, 1855 Varnished salt print from waxed paper negative Credit line 1998.175 The only known collaboration of Léon-Eugène Méhédin and Colonel Jean-Charles Langlois is their gripping documentation of the Crimean War (1853- 56). This desolate image records the aftermath of a siege on the fortifications at Malakoff, near the Russian naval base of Sebastopol. The cannons stand like sentinels, witnesses to the horrors of combat. Only vestiges of human presence remain in the scraps of debris, the sandbags, and the crumbling embankment reinforced by a woven wall of twigs. Through their careful selection of details and the stark contrast between light and dark, the photographers conveyed a bleakness that emphasizes the brutal reality of war. The Crimean conflict was the first to be covered extensively by photographers. The battles themselves could not be recorded, however, because of the technical limitations associated with early paper and glass negative processes.",
+ "prov": [],
+ "ins": [
+  "written in ink on recto of mount: \"Batterie de la Cour Malakoff\""
+ ],
+ "exh": [],
+ "dyk": "",
+ "credit": "John L. Severance Fund",
+ "creators": [
+  {
+   "description": "Leon-Eugéne Méhédin (French, 1828–1905)",
+   "role": "artist",
+   "birth_year": "1828",
+   "death_year": "1905"
+  },
+  {
+   "description": "Col. Charles Langlois (French, 1789–1870)",
+   "role": "artist",
+   "birth_year": "1789",
+   "death_year": "1870"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1998.175/1998.175_print.jpg",
+ "series": null
+}

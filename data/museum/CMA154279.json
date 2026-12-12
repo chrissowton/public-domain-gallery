@@ -1,0 +1,72 @@
+{
+ "id": "CMA154279",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1988.88",
+ "url": "https://clevelandart.org/art/1988.88",
+ "title": "Bear Lake, LVRR",
+ "date": "c. 1898–99",
+ "y0": 1893,
+ "y1": 1904,
+ "culture": [
+  "America"
+ ],
+ "tech": "albumen print from gelatin dry plate negative",
+ "dept": "Photography",
+ "tomb": "Lehigh Valley Railroad: Bear Lake, LVRR, c. 1898–99. William H. Rau (American, 1855–1920). Albumen print from gelatin dry plate negative; image: 43.5 x 51.9 cm (17 1/8 x 20 7/16 in.); paper: 45.3 x 53.7 cm (17 13/16 x 21 1/8 in.); matted: 55.9 x 66 cm (22 x 26 in.). The Cleveland Museum of Art, John L. Severance Fund, 1988.88",
+ "dim": "Image: 43.5 x 51.9 cm (17 1/8 x 20 7/16 in.); Paper: 45.3 x 53.7 cm (17 13/16 x 21 1/8 in.); Matted: 55.9 x 66 cm (22 x 26 in.)",
+ "dims": {
+  "image": {
+   "height": 0.435,
+   "height_inch": 17,
+   "height_inch_fraction": 0.125,
+   "width": 0.519,
+   "width_inch": 20,
+   "width_inch_fraction": 0.4375
+  },
+  "paper": {
+   "height": 0.453,
+   "height_inch": 17,
+   "height_inch_fraction": 0.8125,
+   "width": 0.537,
+   "width_inch": 21,
+   "width_inch_fraction": 0.125
+  },
+  "matted": {
+   "height": 0.559,
+   "height_inch": 22,
+   "height_inch_fraction": 0.0,
+   "width": 0.66,
+   "width_inch": 26,
+   "width_inch_fraction": 0.0
+  }
+ },
+ "desc": "A distinguished commercial and documentary landscape photographer in Philadelphia, William H. Rau was commissioned in the 1890s by the Lehigh Valley Railroad to execute a series of scenic views along a new line. Realizing photography's advertising potential, the railroad company employed Rau to select picturesque subjects that might be seen while traveling by rail. Contact-printed from a mammoth plate negative, the landscape's shapes, textures, and tonal ranges are richly detailed.",
+ "prov": [
+  "Lehigh University Art Gallery, Lehigh, PA",
+  "(Charles Isaacs Photographs, Inc.), New York, NY",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [
+  "Written in negative: \"570 BEAR LAKE. L.V.R.R. / WILLIAM H. RAU, PHILA.\"; in pencil on verso: \"LVF 78.1158\""
+ ],
+ "exh": [
+  "Legacy of Light: Master Photographs from the Cleveland Museum of Art . The Cleveland Museum of Art, Cleveland, OH (organizer) (November 24, 1996-February 2, 1997).",
+  "Icons of American Photography: A Century of Photographs from the Cleveland Museum of Art . The Cleveland Museum of Art, Cleveland, OH (organizer) (June 24-September 16, 2007).",
+  "CMA, March 17 - May 14: \"Photographs: Recent Acquisitions,\" Gallery D.",
+  "CMA, November 20,1996 - February 2, 1997: \"Legacy of Light: Master Photographs from the Cleveland Museum of Art.\"",
+  "The Cleveland Museum of Art (6/24/07 - 9/16/07); \"Icons of American Photography: A Century of Photographs from the Cleveland Museum of Art\", no exhibition catalogue."
+ ],
+ "dyk": "",
+ "credit": "John L. Severance Fund",
+ "creators": [
+  {
+   "description": "William H. Rau (American, 1855–1920)",
+   "role": "artist",
+   "birth_year": "1855",
+   "death_year": "1920"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1988.88/1988.88_print.jpg",
+ "series": "Lehigh Valley Railroad"
+}

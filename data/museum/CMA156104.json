@@ -1,0 +1,59 @@
+{
+ "id": "CMA156104",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1991.38",
+ "url": "https://clevelandart.org/art/1991.38",
+ "title": "Cleveland",
+ "date": "c. 1842–1843",
+ "y0": 1842,
+ "y1": 1843,
+ "culture": [
+  "France"
+ ],
+ "tech": "daguerreotype",
+ "dept": "Photography",
+ "tomb": "Cleveland, c. 1842–1843. Louis-Auguste Bisson (French, 1814–1876). Daguerreotype; image: 8.1 x 10.9 cm (3 3/16 x 4 5/16 in.); matted: 25.4 x 30.5 cm (10 x 12 in.). The Cleveland Museum of Art, Norman O. Stone and Ella A. Stone Memorial Fund, 1991.38",
+ "dim": "Image: 8.1 x 10.9 cm (3 3/16 x 4 5/16 in.); Matted: 25.4 x 30.5 cm (10 x 12 in.)",
+ "dims": {
+  "image": {
+   "height": 0.081,
+   "height_inch": 3,
+   "height_inch_fraction": 0.1875,
+   "width": 0.109,
+   "width_inch": 4,
+   "width_inch_fraction": 0.3125
+  },
+  "matted": {
+   "height": 0.254,
+   "height_inch": 10,
+   "height_inch_fraction": 0.0,
+   "width": 0.305,
+   "width_inch": 12,
+   "width_inch_fraction": 0.0
+  }
+ },
+ "desc": "Louis-Auguste Bisson's Cleveland is an outstanding example of the artistry of the French daguerreotype, aided by recent technical advances at the time. Between 1839 and 1841, for example, exposure times had been reduced from 15 minutes to one or two minutes. This descriptive portrait of the famous dark bay English stallion named Cleveland is a rare example of the small group of daguerreotypes of horses made by Bisson, who launched the 19th-century tradition of horse portrait photography. The profile pose allowed the photographer to document the anatomical details of the horse, its physiognomy, and breeding. This unusual outdoor picture is a testament to Bisson's technical ability, the speed of the exposure, and the horse's willingness to stand still.",
+ "prov": [],
+ "ins": [
+  "Written in brown ink on recto: \"Cleveland\"; in brown ink on verso: \"DAGUERRÉOTYPÉ/PAR/BISSON, [signed]/No. 65, rue St. Germain/L'Auxerroir/à Paris.\""
+ ],
+ "exh": [
+  "Notable Acquisitions . The Cleveland Museum of Art, Cleveland, OH (organizer) (June 7-September 15, 1991).",
+  "Legacy of Light: Master Photographs from the Cleveland Museum of Art . The Cleveland Museum of Art, Cleveland, OH (organizer) (November 24, 1996-February 2, 1997).",
+  "CMA, June 7 - September 15, 1991: \"Notable Acquisitions,\" CMA Bulletin, 78 (June 1991), p. 88, repr.",
+  "CMA, November 20,1996 - February 2, 1997: \"Legacy of Light: Master Photographs from the Cleveland Museum of Art,\" see Catalogue of Photography, pp. 10-11."
+ ],
+ "dyk": "",
+ "credit": "Norman O. Stone and Ella A. Stone Memorial Fund",
+ "creators": [
+  {
+   "description": "Louis-Auguste Bisson (French, 1814–1876)",
+   "role": "artist",
+   "birth_year": "1814",
+   "death_year": "1876"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1991.38/1991.38_print.jpg",
+ "series": null
+}

@@ -1,0 +1,66 @@
+{
+ "id": "CMA167530",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "2009.277",
+ "url": "https://clevelandart.org/art/2009.277",
+ "title": "The Sphinx",
+ "date": "c. 1853",
+ "y0": 1848,
+ "y1": 1858,
+ "culture": [
+  "America"
+ ],
+ "tech": "salted paper print from waxed paper negative",
+ "dept": "Photography",
+ "tomb": "The Sphinx, c. 1853. John Beasley Greene (American, 1832–1856). Salted paper print from waxed paper negative; image: 23.2 x 29.6 cm (9 1/8 x 11 5/8 in.); mounted: 39.8 x 56.5 cm (15 11/16 x 22 1/4 in.); matted: 50.8 x 61 cm (20 x 24 in.). The Cleveland Museum of Art, Norman O. Stone and Ella A. Stone Memorial Fund, 2009.277",
+ "dim": "Image: 23.2 x 29.6 cm (9 1/8 x 11 5/8 in.); Mounted: 39.8 x 56.5 cm (15 11/16 x 22 1/4 in.); Matted: 50.8 x 61 cm (20 x 24 in.)",
+ "dims": {
+  "image": {
+   "height": 0.232,
+   "height_inch": 9,
+   "height_inch_fraction": 0.125,
+   "width": 0.296,
+   "width_inch": 11,
+   "width_inch_fraction": 0.625
+  },
+  "mounted": {
+   "height": 0.398,
+   "height_inch": 15,
+   "height_inch_fraction": 0.6875,
+   "width": 0.565,
+   "width_inch": 22,
+   "width_inch_fraction": 0.25
+  },
+  "matted": {
+   "height": 0.508,
+   "height_inch": 20,
+   "height_inch_fraction": 0.0,
+   "width": 0.61,
+   "width_inch": 24,
+   "width_inch_fraction": 0.0
+  }
+ },
+ "desc": "The son of a wealthy banker, Greene was an American but born and raised in Paris. At a young age, he became an avid archaeologist focusing on the Middle East. Before embarking on his first trip to Egypt in 1853 at age 19, he learned photography so he could accurately document excavations, discoveries, and inscriptions, but he also used the relatively new medium to produce elegant landscapes such as the view of Thebes nearby. Greene, who was involved in excavations of the Great Sphinx, died in Cairo in 1856, possibly of tuberculosis.",
+ "prov": [
+  "Estate of Jonathan Stein, a New York photography collector active during the 1980s and 1990s; [Lee Gallery, Winchester, MA]"
+ ],
+ "ins": [
+  "mprinted in lower left of image: \"M: 46\" Imprinted in lower right of image: \"John Beasley Greene\" Written in pencil on recto of mount: \"75\" Written in pencil on recto of mount: \"M-46\" Written in pencil on verso of mount: \"YE1356\" Written in pencil on lower right (then erased): \"J\" Imprinted on verso: \"e\" with the remaining inscription removed"
+ ],
+ "exh": [
+  "Pyramids & Sphinxes: Views of Egypt . The Cleveland Museum of Art, Cleveland, OH (organizer) (February 6-May 24, 2016)."
+ ],
+ "dyk": "",
+ "credit": "Norman O. Stone and Ella A. Stone Memorial Fund",
+ "creators": [
+  {
+   "description": "John Beasley Greene (American, 1832–1856)",
+   "role": "artist",
+   "birth_year": "1832",
+   "death_year": "1856"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/2009.277/2009.277_print.jpg",
+ "series": null
+}

@@ -1,0 +1,58 @@
+{
+ "id": "CMA161048",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1999.272",
+ "url": "https://clevelandart.org/art/1999.272",
+ "title": "Jean Auguste Dominique Ingres",
+ "date": "1852",
+ "y0": 1852,
+ "y1": 1852,
+ "culture": [
+  "France"
+ ],
+ "tech": "salted paper print from a paper negative",
+ "dept": "Photography",
+ "tomb": "Jean Auguste Dominique Ingres, 1852. Victor Laisné (French, 1825–1897). Salted paper print from a paper negative; image: 20.8 x 15.9 cm (8 3/16 x 6 1/4 in.); matted: 50.8 x 40.6 cm (20 x 16 in.). The Cleveland Museum of Art, Gift of Susan Herzig and Paul Hertzmann, in memory of Robert P. Bergman, 1999.272",
+ "dim": "Image: 20.8 x 15.9 cm (8 3/16 x 6 1/4 in.); Matted: 50.8 x 40.6 cm (20 x 16 in.)",
+ "dims": {
+  "image": {
+   "height": 0.208,
+   "height_inch": 8,
+   "height_inch_fraction": 0.1875,
+   "width": 0.159,
+   "width_inch": 6,
+   "width_inch_fraction": 0.25
+  },
+  "matted": {
+   "height": 0.508,
+   "height_inch": 20,
+   "height_inch_fraction": 0.0,
+   "width": 0.406,
+   "width_inch": 16,
+   "width_inch_fraction": 0.0
+  }
+ },
+ "desc": "This portrait of Jean-Auguste-Dominique Ingres (1780-1867), one of the most admired painters in France at the time the image was made, is an early example of celebrity photography. Made by Victor Laisné, this print exemplifies his ambitious attempts at commercial paper negative portraiture. Unembellished and direct, the composition portrays Ingres in profile, revealing the upper three-quarters of his figure. Little is known about Laisné and his brief photographic career in the early 1850s. He contributed a number of images of noted artists to an ambitious project-Théophile Silvestre's Portraits des artistes vivants et reproductions de leurs principaux ouvrages par la photographie [Portraits of living artists and reproduction of their principal works through photography](1853).",
+ "prov": [],
+ "ins": [],
+ "exh": [
+  "19th-Century French Portrait Photography from the Cleveland Museum of Art . The Cleveland Museum of Art, Cleveland, OH (organizer) (May 27-August 9, 2000).",
+  "France at the Dawn of Photography . The Cleveland Museum of Art, Cleveland, OH (organizer) (October 4, 2009-January 24, 2010).",
+  "The Chrysler Museum, Norfolk, Virginia, April 1 - June 19, 1983: \"Nineteenth Century French Photography.\" Exhibition catalogue repr. p. 15.",
+  "Cleveland, Ohio: The Cleveland Museum of Art; 5/27/00 - 8/9/00. \"19th-Century French Portrait Photography from the Cleveland Museum of Art.\"",
+  "The Cleveland Museum of Art (10/04/2009 - 01/24/2010); \"France at the Dawn of Photography\""
+ ],
+ "dyk": "",
+ "credit": "Gift of Susan Herzig and Paul Hertzmann, in memory of Robert P. Bergman",
+ "creators": [
+  {
+   "description": "Victor Laisné (French, 1825–1897)",
+   "role": "artist",
+   "birth_year": "1825",
+   "death_year": "1897"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1999.272/1999.272_print.jpg",
+ "series": null
+}

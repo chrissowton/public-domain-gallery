@@ -1,0 +1,66 @@
+{
+ "id": "CMA161864",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "2001.151",
+ "url": "https://clevelandart.org/art/2001.151",
+ "title": "Portrait of Giacomo Meyerbeer (1791–1864)",
+ "date": "1857",
+ "y0": 1857,
+ "y1": 1857,
+ "culture": [
+  "France"
+ ],
+ "tech": "salt print from wet collodion negative",
+ "dept": "Photography",
+ "tomb": "Portrait of Giacomo Meyerbeer (1791–1864), 1857. Adrien Tournachon (French, 1825–1903). Salt print from wet collodion negative; image: 27.6 x 19.9 cm (10 7/8 x 7 13/16 in.); mounted: 48.4 x 36.1 cm (19 1/16 x 14 3/16 in.); matted: 61 x 50.8 cm (24 x 20 in.). The Cleveland Museum of Art, John L. Severance Fund, 2001.151",
+ "dim": "Image: 27.6 x 19.9 cm (10 7/8 x 7 13/16 in.); Mounted: 48.4 x 36.1 cm (19 1/16 x 14 3/16 in.); Matted: 61 x 50.8 cm (24 x 20 in.)",
+ "dims": {
+  "image": {
+   "height": 0.276,
+   "height_inch": 10,
+   "height_inch_fraction": 0.875,
+   "width": 0.199,
+   "width_inch": 7,
+   "width_inch_fraction": 0.8125
+  },
+  "mounted": {
+   "height": 0.484,
+   "height_inch": 19,
+   "height_inch_fraction": 0.0625,
+   "width": 0.361,
+   "width_inch": 14,
+   "width_inch_fraction": 0.1875
+  },
+  "matted": {
+   "height": 0.61,
+   "height_inch": 24,
+   "height_inch_fraction": 0.0,
+   "width": 0.508,
+   "width_inch": 20,
+   "width_inch_fraction": 0.0
+  }
+ },
+ "desc": "Meyerbeer's operas were the most frequently performed works in Paris and throughout Europe. This portrait of the composer is signed “Nadar jeune” or “Nadar the younger.” Adrien Tournachon was the younger, less successful brother of the famed photographer Gaspard-Félix Tournachon, known as Nadar.",
+ "prov": [],
+ "ins": [
+  "written on label adhered to mount: \"Meyerbeer [signed]\"; written on mount: \"Portrait fait fe 20 Septembre 1957\""
+ ],
+ "exh": [
+  "France at the Dawn of Photography . The Cleveland Museum of Art, Cleveland, OH (organizer) (October 4, 2009-January 24, 2010).",
+  "France in the Time of Manet and Morisot . The Cleveland Museum of Art, Cleveland, OH (organizer) (May 10-August 23, 2026).",
+  "The Cleveland Museum of Art (10/04/2009 - 01/24/2010); \"France at the Dawn of Photography\""
+ ],
+ "dyk": "German composer Giacomo Meyerbeer was one of the most popular composers of the mid- and late 1800s.",
+ "credit": "John L. Severance Fund",
+ "creators": [
+  {
+   "description": "Adrien Tournachon (French, 1825–1903)",
+   "role": "artist",
+   "birth_year": "1825",
+   "death_year": "1903"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/2001.151/2001.151_print.jpg",
+ "series": null
+}

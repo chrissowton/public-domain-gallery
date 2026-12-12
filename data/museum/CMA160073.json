@@ -1,0 +1,61 @@
+{
+ "id": "CMA160073",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1997.45",
+ "url": "https://clevelandart.org/art/1997.45",
+ "title": "Algerian Woman",
+ "date": "late 1850s",
+ "y0": 1850,
+ "y1": 1859,
+ "culture": [
+  "France"
+ ],
+ "tech": "albumen print from wet collodion negative",
+ "dept": "Photography",
+ "tomb": "Algerian Woman, late 1850s. Gustave de Beaucorps (French, 1825–1906). Albumen print from wet collodion negative; image: 21.3 x 15.4 cm (8 3/8 x 6 1/16 in.); matted: 50.8 x 40.6 cm (20 x 16 in.). The Cleveland Museum of Art, John L. Severance Fund, 1997.45",
+ "dim": "Image: 21.3 x 15.4 cm (8 3/8 x 6 1/16 in.); Matted: 50.8 x 40.6 cm (20 x 16 in.)",
+ "dims": {
+  "image": {
+   "height": 0.213,
+   "height_inch": 8,
+   "height_inch_fraction": 0.375,
+   "width": 0.154,
+   "width_inch": 6,
+   "width_inch_fraction": 0.0625
+  },
+  "matted": {
+   "height": 0.508,
+   "height_inch": 20,
+   "height_inch_fraction": 0.0,
+   "width": 0.406,
+   "width_inch": 16,
+   "width_inch_fraction": 0.0
+  }
+ },
+ "desc": "In some Muslim cultures, portrait photographs were commissioned of women who were completely veiled. However, given that De Beaucorps was a wealthy amateur photographer and art collector, he probably initiated the sitting to document the local costume. After studying photography with Gustave Le Gray in Paris, De Beaucorps photographed in Europe, North Africa, and the Middle East between 1857 and 1861.",
+ "prov": [
+  "Family of the Artist (Gustave Beaucorps), sold to Marc Pagneux, Paris, France",
+  "(Marc Pagneux, Paris, France), sold to Charles Isaacs Photographs, Inc., New York, NY",
+  "(Charles Isaacs Photographs, Inc., New York, NY), sold to The Cleveland Museum of Art, Cleveland, OH",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [
+  "Written in pencil on recto of mount: \"L1049\""
+ ],
+ "exh": [
+  "Cheating Death: Portrait Photography’s First Half Century . The Cleveland Museum of Art, Cleveland, OH (organizer) (October 22, 2016-February 5, 2017)."
+ ],
+ "dyk": "How much of a person's face do you need to see to make a photograph a portrait?",
+ "credit": "John L. Severance Fund",
+ "creators": [
+  {
+   "description": "Gustave de Beaucorps (French, 1825–1906)",
+   "role": "artist",
+   "birth_year": "1825",
+   "death_year": "1906"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1997.45/1997.45_print.jpg",
+ "series": null
+}

@@ -1,0 +1,69 @@
+{
+ "id": "CMA153656",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1987.18",
+ "url": "https://clevelandart.org/art/1987.18",
+ "title": "Newhaven Fishwives, Jeanie Wilson and Annie Linton",
+ "date": "1845",
+ "y0": 1845,
+ "y1": 1845,
+ "culture": [
+  "England, 19th century"
+ ],
+ "tech": "salted paper print from calotype negative",
+ "dept": "Photography",
+ "tomb": "Newhaven Fishwives, Jeanie Wilson and Annie Linton, 1845. David Octavius Hill (British, 1802–1870), and Robert Adamson (British, 1821–1848). Salted paper print from calotype negative; image: 29.5 x 14.4 cm (11 5/8 x 5 11/16 in.); matted: 45.7 x 35.6 cm (18 x 14 in.). The Cleveland Museum of Art, Andrew R. and Martha Holden Jennings Fund, 1987.18",
+ "dim": "Image: 29.5 x 14.4 cm (11 5/8 x 5 11/16 in.); Matted: 45.7 x 35.6 cm (18 x 14 in.)",
+ "dims": {
+  "image": {
+   "height": 0.295,
+   "height_inch": 11,
+   "height_inch_fraction": 0.625,
+   "width": 0.144,
+   "width_inch": 5,
+   "width_inch_fraction": 0.6875
+  },
+  "matted": {
+   "height": 0.457,
+   "height_inch": 18,
+   "height_inch_fraction": 0.0,
+   "width": 0.356,
+   "width_inch": 14,
+   "width_inch_fraction": 0.0
+  }
+ },
+ "desc": "Hill and Adamson’s four-year collaboration yielded around 3,000 photographs, including portraits of members of the middle and upper classes and, in what may be the first social documentary project, of the working class. Included in their survey of contemporary life were numerous portraits of the fishermen’s wives in the villages around Edinburgh. The women, garbed in distinctive striped skirts and aprons, cleaned their husbands’ catch, then carried it in wicker baskets to the city where they offered it for sale. They were reported to be hard bargainers. Hill and Adamson respectfully recorded not only their likenesses but also their names.",
+ "prov": [
+  "David Octavius Hill",
+  "Royal Scottish Academy, Edinburgh",
+  "David Octavius Hill; Royal Scottish Academy, Edinburgh"
+ ],
+ "ins": [
+  "Written in pencil on recto: \"H / 3 / 99\"; \"Jeannie [sic] Wilson (on left)\""
+ ],
+ "exh": [
+  "The Year in Review for 1987 . The Cleveland Museum of Art, Cleveland, OH (organizer) (February 24-April 17, 1988).",
+  "Cheating Death: Portrait Photography’s First Half Century . The Cleveland Museum of Art, Cleveland, OH (organizer) (October 22, 2016-February 5, 2017).",
+  "Michaelson, Katherine. A Centenary Exhibition of the Work of David Octavius Hill, 1802-1870, and Robert Adamson, 1821-1848 (Edinburgh: Scottish Arts Council, 1970). Exhibition catalogue no. 252, p. 73.",
+  "Edinburgh, Scottish National Portrait Gallery, Nov. 21, 1991-Jan. 18, 1992: \"Hill and Adamson's The Fishermen and Women of Firth of Forth.\" Exhibition catalogue Plate 36."
+ ],
+ "dyk": "",
+ "credit": "Andrew R. and Martha Holden Jennings Fund",
+ "creators": [
+  {
+   "description": "David Octavius Hill (British, 1802–1870)",
+   "role": "artist",
+   "birth_year": "1802",
+   "death_year": "1870"
+  },
+  {
+   "description": "Robert Adamson (British, 1821–1848)",
+   "role": "artist",
+   "birth_year": "1821",
+   "death_year": "1848"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1987.18/1987.18_print.jpg",
+ "series": null
+}

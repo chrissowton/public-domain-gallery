@@ -1,0 +1,64 @@
+{
+ "id": "CMA160756",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1998.9",
+ "url": "https://clevelandart.org/art/1998.9",
+ "title": "Portrait of a Young Boy",
+ "date": "c. 1848",
+ "y0": 1843,
+ "y1": 1853,
+ "culture": [
+  "France"
+ ],
+ "tech": "salted paper print from albumen on glass negative",
+ "dept": "Photography",
+ "tomb": "Portrait of a Young Boy, c. 1848. Louis-Adolphe Humbert de Molard (French, 1800–1874). Salted paper print from albumen on glass negative; image: 23.2 x 17.1 cm (9 1/8 x 6 3/4 in.); paper: 23.6 x 17.7 cm (9 5/16 x 6 15/16 in.); matted: 50.8 x 40.6 cm (20 x 16 in.). The Cleveland Museum of Art, John L. Severance Fund, 1998.9",
+ "dim": "Image: 23.2 x 17.1 cm (9 1/8 x 6 3/4 in.); Paper: 23.6 x 17.7 cm (9 5/16 x 6 15/16 in.); Matted: 50.8 x 40.6 cm (20 x 16 in.)",
+ "dims": {
+  "image": {
+   "height": 0.232,
+   "height_inch": 9,
+   "height_inch_fraction": 0.125,
+   "width": 0.171,
+   "width_inch": 6,
+   "width_inch_fraction": 0.75
+  },
+  "paper": {
+   "height": 0.236,
+   "height_inch": 9,
+   "height_inch_fraction": 0.3125,
+   "width": 0.177,
+   "width_inch": 6,
+   "width_inch_fraction": 0.9375
+  },
+  "matted": {
+   "height": 0.508,
+   "height_inch": 20,
+   "height_inch_fraction": 0.0,
+   "width": 0.406,
+   "width_inch": 16,
+   "width_inch_fraction": 0.0
+  }
+ },
+ "desc": "Baron Humbert de Molard, a wealthy amateur, began taking daguerreotypes of his friends, family, and servants in 1843. The following year he became one of the earliest Frenchmen to experiment with paper print processes. This salted paper print was made from a glass-plate negative sensitized with albumen. The stiff pose, placement of the subject’s hands, and glaring gaze are likely due to the long exposure time required by those materials. They imbue a young boy with the gravity and formality of a much older man.",
+ "prov": [],
+ "ins": [],
+ "exh": [
+  "19th-Century French Portrait Photography from the Cleveland Museum of Art . The Cleveland Museum of Art, Cleveland, OH (organizer) (May 27-August 9, 2000).",
+  "Drawn with Light: Pioneering French Photography from the Cleveland Museum of Art . The Cleveland Museum of Art, Cleveland, OH (organizer) (February 26-June 16, 2005).",
+  "Cheating Death: Portrait Photography’s First Half Century . The Cleveland Museum of Art, Cleveland, OH (organizer) (October 22, 2016-February 5, 2017)."
+ ],
+ "dyk": "",
+ "credit": "John L. Severance Fund",
+ "creators": [
+  {
+   "description": "Louis-Adolphe Humbert de Molard (French, 1800–1874)",
+   "role": "artist",
+   "birth_year": "1800",
+   "death_year": "1874"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1998.9/1998.9_print.jpg",
+ "series": null
+}

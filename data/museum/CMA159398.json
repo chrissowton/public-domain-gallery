@@ -1,0 +1,68 @@
+{
+ "id": "CMA159398",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1996.22",
+ "url": "https://clevelandart.org/art/1996.22",
+ "title": "Alice Montgomery (1850-1917)",
+ "date": "1850",
+ "y0": 1850,
+ "y1": 1850,
+ "culture": [
+  "America"
+ ],
+ "tech": "daguerreotype, applied color",
+ "dept": "Photography",
+ "tomb": "Alice Montgomery (1850-1917), 1850. Enoch Long (American, 1823–1898). Daguerreotype, applied color; image: 4.2 x 5.5 cm (1 5/8 x 2 3/16 in.); case: 8.1 x 9.4 x 1.5 cm (3 3/16 x 3 11/16 x 9/16 in.); matted: 50.8 x 61 cm (20 x 24 in.). The Cleveland Museum of Art, L. E. Holden Fund, 1996.22",
+ "dim": "Image: 4.2 x 5.5 cm (1 5/8 x 2 3/16 in.); Case: 8.1 x 9.4 x 1.5 cm (3 3/16 x 3 11/16 x 9/16 in.); Matted: 50.8 x 61 cm (20 x 24 in.)",
+ "dims": {
+  "image": {
+   "height": 0.042,
+   "height_inch": 1,
+   "height_inch_fraction": 0.625,
+   "width": 0.055,
+   "width_inch": 2,
+   "width_inch_fraction": 0.1875
+  },
+  "case": {
+   "height": 0.081,
+   "height_inch": 3,
+   "height_inch_fraction": 0.1875,
+   "width": 0.094,
+   "width_inch": 3,
+   "width_inch_fraction": 0.6875,
+   "depth": 0.015,
+   "depth_inch": 0,
+   "depth_inch_fraction": 0.5625
+  },
+  "matted": {
+   "height": 0.508,
+   "height_inch": 20,
+   "height_inch_fraction": 0.0,
+   "width": 0.61,
+   "width_inch": 24,
+   "width_inch_fraction": 0.0
+  }
+ },
+ "desc": "Children have always been particularly cherished subjects for photography. Portraits were made to preserve the memory of their stages of growth and, in an age when long-distance travel was rare, to share with faraway relatives. And, for a sadder reason: in 1840 an estimated one-third of children died before age five. Photography offered grieving parents the opportunity to immortalize their children’s features. This tragic genre of photographs, later called “post-mortems,” often depicts the children in fine clothing, laying down with eyes shut, as if merely napping.",
+ "prov": [],
+ "ins": [
+  "Written in black ink on enclosed paper: \"Alice Montgomery / 1850-1917\""
+ ],
+ "exh": [
+  "Legacy of Light: Master Photographs from the Cleveland Museum of Art . The Cleveland Museum of Art, Cleveland, OH (organizer) (November 24, 1996-February 2, 1997).",
+  "Cheating Death: Portrait Photography’s First Half Century . The Cleveland Museum of Art, Cleveland, OH (organizer) (October 22, 2016-February 5, 2017)."
+ ],
+ "dyk": "",
+ "credit": "L. E. Holden Fund",
+ "creators": [
+  {
+   "description": "Enoch Long (American, 1823–1898)",
+   "role": "artist",
+   "birth_year": "1823",
+   "death_year": "1898"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1996.22/1996.22_print.jpg",
+ "series": null
+}
