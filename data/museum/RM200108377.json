@@ -1,0 +1,50 @@
+{
+ "id": "RM200108377",
+ "src": "rijks",
+ "museum": "Rijksmuseum",
+ "acc": "SK-A-3064",
+ "url": "https://www.rijksmuseum.nl/en/collection/object/SK-A-3064--3cf51ea4e1336fd4cf075b3e29a1e519",
+ "title": "Portrait of a Girl Dressed in Blue",
+ "date": "1641",
+ "y0": 1641,
+ "y1": 1641,
+ "culture": [
+  "Dutch"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "support: height 82 cm x width 66.7 cm",
+ "dims": {
+  "unframed": {
+   "height": 0.82,
+   "width": 0.667
+  }
+ },
+ "desc": "Why is this portrait so popular? Because it depicts an adorable child dressed in her Sunday best? As was the custom of the day, the young girl is portrayed as a small adult lady. That she is playing a role is betrayed only by her facial expression. Unfortunately, we know nothing about her identity or her family. Perhaps she resided in Haarlem, like the portraitist Verspronck.",
+ "prov": [
+  "…; ? collection Von Hendorff; ? his posthumous sale, Oldenburg (auction house not known), 1800, to Peter Friedrich Ludwig, Grand Duke of Oldenburg (1755-1829), Augusteum, Oldenburg; first documented in his collection in 1805; by descent to Friedrich August, Grand Duke of Oldenburg (1852-1931); from whom purchased by Mari Paul Voûte (1856-1928), Amsterdam, through the mediation of the dealer A.W.M. Mensing, in or before 1922; from whom on loan to the museum, 1922-28; from whom, with SK-A-3065 and SK-A-3066, fl. 100,000, to the Vereniging Rembrandt, 1928; donated to the museum by the Vereniging Rembrandt, November 1928"
+ ],
+ "ins": [
+  "signature and date, bottom left (‘ver’ ligated): ‘J verSpronck an° 1641:’"
+ ],
+ "exh": [],
+ "dyk": "",
+ "credit": "Purchased with the support of the Vereniging Rembrandt",
+ "creators": [
+  {
+   "description": "Johannes Verspronck (1600–1662)",
+   "role": "painter",
+   "attr": "painter: Johannes Verspronck (signed by artist)",
+   "birth_year": "1600",
+   "death_year": "1662",
+   "rid": "2101784"
+  }
+ ],
+ "img": "https://iiif.micr.io/GYQQk/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": [
+  "canvas",
+  "oil paint (paint)"
+ ]
+}

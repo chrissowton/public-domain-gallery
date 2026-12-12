@@ -5,6 +5,7 @@ from PIL import Image
 Image.MAX_IMAGE_PIXELS = None
 UA = "public-domain-gallery/1.0 (https://github.com/chrissowton/public-domain-gallery)"
 sel = json.load(open("data/museum_selected.json"))
+if sys.argv[1:]: sel = [s for s in sel if s["id"] in sys.argv[1:]]  # optional: only these ids
 os.makedirs("library/img", exist_ok=True); os.makedirs("library/thumb", exist_ok=True)
 def fetch(url, tries=4):
     for i in range(tries):
@@ -22,4 +23,4 @@ for s in sel:
     b = im.copy(); b.thumbnail((1800, 1800), Image.LANCZOS); b.save(f"library/img/{s['id']}.jpg", quality=82, optimize=True, progressive=True)
     t = im.copy(); t.thumbnail((360, 360), Image.LANCZOS); t.save(f"library/thumb/{s['id']}.jpg", quality=74, optimize=True)
     time.sleep(0.2)
-json.dump(failed, open("data/museum_failed.json", "w")); print("failed", failed, file=sys.stderr)
+if not sys.argv[1:]: json.dump(failed, open("data/museum_failed.json", "w")); print("failed", failed, file=sys.stderr)

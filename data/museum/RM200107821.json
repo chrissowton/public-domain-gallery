@@ -1,0 +1,50 @@
+{
+ "id": "RM200107821",
+ "src": "rijks",
+ "museum": "Rijksmuseum",
+ "acc": "SK-C-200",
+ "url": "https://www.rijksmuseum.nl/en/collection/object/SK-C-200--4b9d103eaa57e17f21afb8e8aa35fe05",
+ "title": "Peasants in an Interior",
+ "date": "1661",
+ "y0": 1661,
+ "y1": 1661,
+ "culture": [
+  "Dutch"
+ ],
+ "tech": "oil on copper",
+ "dept": "",
+ "tomb": "",
+ "dim": "support: height 36.5 cm x width 46.5 cm",
+ "dims": {
+  "unframed": {
+   "height": 0.365,
+   "width": 0.465
+  }
+ },
+ "desc": "Three men and a woman discuss daily matters, and a child eats soup or porridge while a dog looks on. Peasant life does not seem at all bad. In Van Ostade’s early works, peasants regularly tumble over one another brawling, but in his later paintings, like this one, they are usually calmer and much more collected.",
+ "prov": [
+  "...; ? probate inventory, Nicolaas Cornelis Hasselaar (1703-1741), Amsterdam, 12 May 1736, in the front room;? his sale, Amsterdam (R. and J. Otten), 26 April 1742, no. 8 (), fl. 430;...; sale, Jean de Jullienne (1686-1766, Paris), Paris (P. Remy et al.), 30 March 1767 _sqq._, no. 153 (), 7,410 livres, to Béatrix de Choiseul-Stainville (1730-94), Duchesse de Gramont, Paris; her brother, Etienne-François (1719-1785), Duc de Choiseul, Paris; his sale, Paris (J.F. Boileau), 1 (6) April 1772 _sqq._, no. 42 (), 8,799.19 livres, to the dealer Louis-François-Jacques Boileau;...; ? sale, Madame du Barry (1743-1793), Paris, 17 March 1777, 7,250 livres;...; sale, Servad, Amsterdam (C. Ploos van Amstel et al.), 25 June 1778, no. 62 (), fl. 2,900, to the dealer Pierre Fouquet Jr;...; sale, Claude Tolozan (1728-1796, Paris), Paris (A. Paillet and H. Delaroche), 23 (25) February 1801 _sqq._, no. 79 (), fr. 7,025, to Baron Dominique Vivant Denon (1747-1825), for Joséphine Bonaparte (1763-1814), Impératrice de France; recorded in her collection at Malmaison, 1811; her probate inventory, Malmaison, 1814, no. 1039 ();...; collection Charles Ferdinand d’Artois (1778-1820), Duc de Berry, Paris; sale, his dowager, Marie-Caroline de Bourbon (1798-1870, Paris), Duchesse de Berry, London (Christie’s), April 1834, no. 99 (), £800, to Albertus Brondgeest, for Adriaan van der Hoop (1778-1854), Amsterdam; by whom bequeathed to the City of Amsterdam, with 223 other paintings, 1854; on loan from the City of Amsterdam to the museum since 30 June 1885"
+ ],
+ "ins": [
+  "signature and date, bottom right: ‘Av. Ostade . 1661’"
+ ],
+ "exh": [],
+ "dyk": "",
+ "credit": "On loan from the City of Amsterdam (A. van der Hoop Bequest)",
+ "creators": [
+  {
+   "description": "Adriaen van Ostade (1610–1685)",
+   "role": "painter",
+   "attr": "painter: Adriaen van Ostade (mentioned on object)",
+   "birth_year": "1610",
+   "death_year": "1685",
+   "rid": "2101216"
+  }
+ ],
+ "img": "https://iiif.micr.io/NFDsy/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": [
+  "copper (metal)",
+  "oil paint (paint)"
+ ]
+}
