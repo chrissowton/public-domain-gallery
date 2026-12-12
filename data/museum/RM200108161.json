@@ -1,0 +1,48 @@
+{
+ "id": "RM200108161",
+ "src": "rijks",
+ "museum": "Rijksmuseum",
+ "acc": "SK-A-6",
+ "url": "https://www.rijksmuseum.nl/en/collection/object/SK-A-6--e9a6374382e1a1b58f490d2d25271d8f",
+ "title": "Portrait of William IV",
+ "date": "1751",
+ "y0": 1751,
+ "y1": 1751,
+ "culture": [
+  "Dutch"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "height 107.5 cm x width 67.5 cm",
+ "dims": {
+  "unframed": {
+   "height": 1.075,
+   "width": 0.675
+  }
+ },
+ "desc": "Stadtholder William IV is shown as Captain-General and Admiral-General of the Dutch Republic. He wears the decorations of the Order of the Garter. Despite all the trappings of power, the French painter Aved did not succeed in depicting him as an impressive ruler. The portrait was finished in the year that the prince died.",
+ "prov": [],
+ "ins": [
+  "signature and date: ‘J. Aved 1751’"
+ ],
+ "exh": [],
+ "dyk": "",
+ "credit": "",
+ "creators": [
+  {
+   "description": "Jacques-André-Joseph Aved (1702–1766)",
+   "role": "painter",
+   "attr": "painter: Jacques-André-Joseph Aved",
+   "birth_year": "1702",
+   "death_year": "1766",
+   "rid": "2101565"
+  }
+ ],
+ "img": "https://iiif.micr.io/VXYYu/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": [
+  "canvas",
+  "oil paint (paint)"
+ ]
+}

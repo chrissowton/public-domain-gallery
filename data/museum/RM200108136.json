@@ -1,0 +1,49 @@
+{
+ "id": "RM200108136",
+ "src": "rijks",
+ "museum": "Rijksmuseum",
+ "acc": "SK-A-4245",
+ "url": "https://www.rijksmuseum.nl/en/collection/object/SK-A-4245--25ea0168749cf51a8c7c5a819ab0a1b1",
+ "title": "Doll’s House of Petronella Oortman",
+ "date": "c. 1710",
+ "y0": 1710,
+ "y1": 1710,
+ "culture": [
+  "Dutch"
+ ],
+ "tech": "",
+ "dept": "",
+ "tomb": "",
+ "dim": "height 87 cm x width 69 cm",
+ "dims": {
+  "unframed": {
+   "height": 0.87,
+   "width": 0.69
+  }
+ },
+ "desc": "This doll’s house was so expensive that a painting was made of it. In assembling a doll’s house, wealthy ladies showed the ideal version of a Dutch household. This included a Black servant, seen in the left room on the middle floor. All of the original dolls have been lost, except for a baby in a cradle.",
+ "prov": [],
+ "ins": [
+  "signature: ‘Jacob Appel F.’"
+ ],
+ "exh": [],
+ "dyk": "",
+ "credit": "",
+ "creators": [
+  {
+   "description": "Jacob Appel (I) (1680–1751)",
+   "role": "painter",
+   "attr": "painter: Jacob Appel (I)",
+   "birth_year": "1680",
+   "death_year": "1751",
+   "rid": "2101543"
+  }
+ ],
+ "img": "https://iiif.micr.io/vpAoJ/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": [
+  "canvas",
+  "parchment (animal material)",
+  "oil paint (paint)"
+ ]
+}

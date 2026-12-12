@@ -1,0 +1,50 @@
+{
+ "id": "RM200109336",
+ "src": "rijks",
+ "museum": "Rijksmuseum",
+ "acc": "SK-A-123",
+ "url": "https://www.rijksmuseum.nl/en/collection/object/SK-A-123--1f7c4938105718646288930493cc5a37",
+ "title": "Landscape with Two Oaks",
+ "date": "1641",
+ "y0": 1641,
+ "y1": 1641,
+ "culture": [
+  "Dutch"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "sight size: height 86.5 cm x width 108.7 cm",
+ "dims": {
+  "unframed": {
+   "height": 0.865,
+   "width": 1.087
+  }
+ },
+ "desc": "The two gnarled oak trees, brightly illuminated by a few rays of sunlight, stand out sharply against the threatening sky. Van Goyen drew the trees with his brush. He used thin, almost transparent paint for the foliage and thick, grainy paint for the furrowed trunks. The landscape’s near monochrome palette is enlivened by the blue and red doublets of the two figures resting.",
+ "prov": [
+  "…; collection Leendert Dupper Willemsz (1799-1870), Dordrecht; by whom bequeathed to the museum, 1870"
+ ],
+ "ins": [
+  "signature and date, bottom centre: ‘VG 1641’"
+ ],
+ "exh": [],
+ "dyk": "",
+ "credit": "Dupper Wzn. Bequest, Dordrecht",
+ "creators": [
+  {
+   "description": "Jan van Goyen (1596–1656)",
+   "role": "painter",
+   "attr": "painter: Jan van Goyen (signed by artist)",
+   "birth_year": "1596",
+   "death_year": "1656",
+   "rid": "21046414"
+  }
+ ],
+ "img": "https://iiif.micr.io/Hhojx/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": [
+  "canvas",
+  "oil paint (paint)"
+ ]
+}

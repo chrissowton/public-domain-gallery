@@ -1,0 +1,17 @@
+N={}
+def sp(x,y,r,t,d): return dict(x=x,y=y,r=r,t=t,d=d)
+
+N['RM200108599']=dict(src=[["Rijksmuseum: Portrait of Louis Napoleon, King of Holland", "https://www.rijksmuseum.nl/en/collection/object/SK-A-653--d1c6bb86e80b404f42aa87577598d6b2"]],about="In 1795 French troops invaded the Netherlands. The country became an ally of France and enjoyed a large degree of independence, until 1806 when Napoleon seized power and made his brother Louis Napoleon King of Holland.\nLouis showed sympathy for his new kingdom and supported Dutch interests. This had not been Napoleon's intention, and in 1810 he forced his brother to abdicate. The full-length portrait is signed and dated C.H. Hodges fec: 1809, and measures 223 centimetres high and 147 centimetres wide. It shows him standing in a landscape.",spots=[
+sp(0.45,0.28,0.1,"Louis Napoleon","Louis Napoleon, King of Holland, looks to the side with short dark hair. He showed sympathy for his new kingdom and supported Dutch interests."),
+sp(0.5,0.4,0.1,"The blue sash and star","A blue sash crosses his chest, and a star of an order is pinned at his breast. They are the marks of his rank as king."),
+sp(0.5,0.62,0.18,"The white uniform","He wears a white uniform with red facings and gold epaulettes. The portrait was painted in 1809, three years after his brother made him King of Holland."),
+sp(0.85,0.54,0.08,"The outstretched hand","His hand is stretched out to the side, pointing across the landscape. It shows his kingdom, which he supported though Napoleon had not intended it."),
+sp(0.2,0.68,0.1,"The hat","His black hat is held at his hip. The full-length portrait shows him standing in a landscape in the full uniform of his office."),
+sp(0.5,0.93,0.12,"The boots","Tall black boots reach to his knees. The canvas is 223 centimetres high, and was a gift to the museum from Lodewijk Napoleon Bonaparte himself, the sitter.")])
+
+N['RM200108674']=dict(src=[["Rijksmuseum: Still Life with Flowers in a Greek Vase: Allegory of Spring", "https://www.rijksmuseum.nl/en/collection/object/SK-A-1105--b9521a6e593eb8164cbcdfd6a8d8bddc"]],about="Van Os spent his career mainly in Paris, where he painted porcelain for the famous Sevres factory. At the same time, he created a furore with magnificently painted floral still lifes incorporating antique art objects.\nThese two paintings probably belong to a series of the Four Seasons. In this painting of Spring, the flowers are arranged in a Greek vase. The canvas is signed and dated G.J.J. van Os 1817, and measures 149 centimetres high and 116 centimetres wide. The flowers are shown against a dark background.",spots=[
+sp(0.5,0.25,0.2,"The spring bouquet","A great bouquet of spring flowers fills the upper part of the canvas. In this painting of Spring the flowers are arranged in a Greek vase."),
+sp(0.45,0.6,0.13,"The Greek vase","The flowers are arranged in a Greek vase with a painted figure in black on red. Van Os incorporated antique art objects in his floral still lifes."),
+sp(0.3,0.78,0.1,"The shell","A pale shell lies on the stone ledge in front of the vase. Antique and natural objects are grouped around the flowers, on a ledge below the vase."),
+sp(0.65,0.82,0.08,"The small flowers on the ledge","Small yellow flowers lie on the ledge at the right. They are part of the abundant flowers painted by Van Os, who created a furore with his still lifes."),
+sp(0.5,0.92,0.12,"The carved base","The ledge sits above a stone base carved with relief figures. The antique art objects in the painting are typical of Van Os's floral still lifes.")])

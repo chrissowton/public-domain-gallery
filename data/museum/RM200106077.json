@@ -1,0 +1,48 @@
+{
+ "id": "RM200106077",
+ "src": "rijks",
+ "museum": "Rijksmuseum",
+ "acc": "SK-A-2121",
+ "url": "https://www.rijksmuseum.nl/en/collection/object/SK-A-2121--02ee46679ea21b1f601a56405f90abb3",
+ "title": "Portrait of Paulus Joseph Gabriël",
+ "date": "c. 1818",
+ "y0": 1818,
+ "y1": 1818,
+ "culture": [
+  "Dutch"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "height 89 cm x width 78 cm",
+ "dims": {
+  "unframed": {
+   "height": 0.89,
+   "width": 0.78
+  }
+ },
+ "desc": "Thanks to a royal subsidy from Louis Napoleon, the painter Woutherus Mol and the sculptor Paulus Joseph Gabriël were together in Rome around 1810. Mol painted this portrait of his friend after they had returned to Amsterdam. In the background is a sculpted male head of the type produced by Gabriël (see the portrait heads of Cornelis Apostool and Johanna Ziesenis in this gallery).",
+ "prov": [],
+ "ins": [
+  "signature: ‘W. Mol.’"
+ ],
+ "exh": [],
+ "dyk": "",
+ "credit": "P.J.C. Gabriël Bequest, The Hague",
+ "creators": [
+  {
+   "description": "Woutherus Mol (1785–1857)",
+   "role": "painter",
+   "attr": "painter: Woutherus Mol (mentioned on object)",
+   "birth_year": "1785",
+   "death_year": "1857",
+   "rid": "21036962"
+  }
+ ],
+ "img": "https://iiif.micr.io/LsoAQ/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": [
+  "canvas",
+  "oil paint (paint)"
+ ]
+}

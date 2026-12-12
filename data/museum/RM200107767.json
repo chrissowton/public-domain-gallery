@@ -1,0 +1,46 @@
+{
+ "id": "RM200107767",
+ "src": "rijks",
+ "museum": "Rijksmuseum",
+ "acc": "SK-A-3119",
+ "url": "https://www.rijksmuseum.nl/en/collection/object/SK-A-3119--ed6e9ab33c8c528e45d65c088bea4e0f",
+ "title": "Portraits of Sir Thomas Gresham and Anne Fernely",
+ "date": "c. 1560–c. 1565",
+ "y0": 1560,
+ "y1": 1565,
+ "culture": [
+  "Dutch"
+ ],
+ "tech": "oil on panel transferred to canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "height 88 cm x width 75.5 cm",
+ "dims": {
+  "unframed": {
+   "height": 0.88,
+   "width": 0.755
+  }
+ },
+ "desc": "Sir Thomas Gresham (1519–1579) was the leading English merchant in Antwerp and also the English king’s financial agent in the Low Countries. He and his wife, Anne Fernely, are expensively, yet soberly dressed. Their status is also evident in their choice of painter: Anthonis Mor was one of the pre-eminent portraitists of his day and court painter to the Spanish king.",
+ "prov": [],
+ "ins": [],
+ "exh": [],
+ "dyk": "",
+ "credit": "Purchased with the support of the Vereniging Rembrandt",
+ "creators": [
+  {
+   "description": "Anthonis Mor (1519–1575)",
+   "role": "painter",
+   "attr": "painter: Anthonis Mor, Antwerp",
+   "birth_year": "1519",
+   "death_year": "1575",
+   "rid": "21047630"
+  }
+ ],
+ "img": "https://iiif.micr.io/HBBRZ/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": [
+  "canvas",
+  "oil paint (paint)"
+ ]
+}
