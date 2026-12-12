@@ -1,0 +1,48 @@
+{
+ "id": "RM200510275",
+ "src": "rijks",
+ "museum": "Rijksmuseum",
+ "acc": "SK-A-5006",
+ "url": "https://www.rijksmuseum.nl/en/collection/object/SK-A-5006--1743a12644295ef0053d008e4cc6a1a0",
+ "title": "Fantasy landscape with St Charles Borromeo",
+ "date": "c. 1700–c. 1720",
+ "y0": 1700,
+ "y1": 1720,
+ "culture": [
+  "Dutch"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "height 130.5 cm x width 195.5 cm",
+ "dims": {
+  "unframed": {
+   "height": 1.305,
+   "width": 1.955
+  }
+ },
+ "desc": "Ferguson, who was born in Holland but spent much of his life in France, specialised in painting sculpture and ruins. This elaborate fantasy is based on the French classicising landscape tradition, and includes the figure of St Charles Borromeo indicating an oversized antique sarcophagus which bears a relief of Christ’s nativity. It is clearly allegorical, but the exact meaning is obscure.",
+ "prov": [
+  "…; private collection Lyon, France, since the mid nineteenth century; anonymous sale, Paris (Sotheby's), 27 June 2002, no. 6, € 45,600, to the dealer Jack Kilgore, New York; from whom, $ 30,000, to a private collector, 2009; from whom on loan to the museum, 2009 (inv. no. SK-C-1704); by whom donated to the museum, 2009"
+ ],
+ "ins": [],
+ "exh": [],
+ "dyk": "",
+ "credit": "Gift of H.B. van der Ven, The Hague",
+ "creators": [
+  {
+   "description": "Henry Ferguson (1665–1730)",
+   "role": "painter",
+   "attr": "painter: Henry Ferguson, France (possibly)",
+   "birth_year": "1665",
+   "death_year": "1730",
+   "rid": "21065855"
+  }
+ ],
+ "img": "https://iiif.micr.io/BDFPC/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": [
+  "canvas",
+  "oil paint (paint)"
+ ]
+}

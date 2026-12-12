@@ -1,0 +1,54 @@
+{
+ "id": "RM200494333",
+ "src": "rijks",
+ "museum": "Rijksmuseum",
+ "acc": "SK-A-5001",
+ "url": "https://www.rijksmuseum.nl/en/collection/object/SK-A-5001--1191f5bec96b653b8eacceb80ff799c4",
+ "title": "View of the Gardens of Villa Medici",
+ "date": "1811–1816",
+ "y0": 1811,
+ "y1": 1816,
+ "culture": [
+  "Dutch"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "height 48.4 cm x width 61.5 cm",
+ "dims": {
+  "unframed": {
+   "height": 0.484,
+   "width": 0.615
+  }
+ },
+ "desc": "Drölling won the French Prix de Rome in 1810 and went to Rome the next year. He lived in the Villa Medici, which housed the French academy, where many Dutch artists also took drawing lessons. This view of the manor’s grand gardens, with the Villa Borghese in the distance, can still be seen today. Only the aqueduct was destroyed in 1843.",
+ "prov": [
+  "Inv.; …; anonymous sale [section 'l’Ancienne Collection Joanny Benoît Peytel' (1844-1929, Paris)], Paris (Christie’s), 22 June 2006, no. 67, € 258,400; purchased from the dealer Simon C. Dickinson by the museum, 2008"
+ ],
+ "ins": [
+  "label: ‘Dickinson, London’",
+  "name: ‘COROT.... Droling, 435.. , Y. M. d... Conte...’",
+  "number: ‘5562’",
+  "title: ‘Michel Martin Drolling 1786-1851 Le jardin de la villa de Medici’"
+ ],
+ "exh": [],
+ "dyk": "",
+ "credit": "Purchased with the support of the BankGiro Lottery",
+ "creators": [
+  {
+   "description": "Michel-Martin Drolling (1786–1851)",
+   "role": "painter",
+   "attr": "painter: Michel-Martin Drolling, Rome",
+   "birth_year": "1786",
+   "death_year": "1851",
+   "rid": "21063212"
+  }
+ ],
+ "img": "https://iiif.micr.io/mLVTD/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": [
+  "canvas",
+  "paper",
+  "oil paint (paint)"
+ ]
+}

@@ -1,0 +1,21 @@
+N={}
+def sp(x,y,r,t,d): return dict(x=x,y=y,r=r,t=t,d=d)
+
+N['RM200544233']=dict(src=[["Rijksmuseum: Dutch Ships in a Calm Sea", "https://www.rijksmuseum.nl/en/collection/object/SK-C-1707--c726c1d696aa0f30815f174a8f4fb646"]],about="A few warships in a calm sea: their sails are being hoisted, their anchors raised. The small squadron is getting ready to depart. A sloop with dignitaries rows past the ships, to the sounding of trumpets and firing of salutes.\nAlready in 1778, this painting was described in a sales catalogue as being exceptional: 'one of the best gems by this outstanding marine painter.' Willem van de Velde the Younger signed it, and big white clouds drift across a pale blue sky above the pale water.",spots=[
+sp(0.22,0.68,0.16,"The great warship","The great warship at the left, with its dark hull and high stern, hoists its sails as the small squadron gets ready to depart."),
+sp(0.23,0.25,0.07,"The blue pennant","A tall mast with a blue pennant rises above the warship at the left, its flag and rigging sharp against the pale sky. It flies bright."),
+sp(0.85,0.62,0.1,"The ship at the right","At the right another warship with large white sails stands on the water, balancing the great ship at the left as the squadron prepares to depart."),
+sp(0.53,0.89,0.08,"The sloop with dignitaries","A sloop full of dignitaries rows past the ships in the foreground, to the sounding of trumpets and firing of salutes, its dark hull low in the calm water. Rowers fill the boat."),
+sp(0.7,0.15,0.2,"The billowing clouds","Great billowing clouds in white and soft grey rise over the calm sea, lit from one side against a clear blue sky that takes up more than half of the picture."),
+sp(0.45,0.72,0.08,"The smaller ships","Smaller ships with hoisted sails lie in the middle distance, while others fade into the haze toward the horizon, showing the wide calm sea."),
+sp(0.3,0.93,0.14,"The calm water","The calm sea mirrors the ships and the sky in soft, silvery reflections, with hardly a ripple disturbing the glassy surface under the pale light.")])
+
+N['RM20054535']=dict(src=[["Rijksmuseum: The Artist at his Studio", "https://www.rijksmuseum.nl/en/collection/object/SK-A-4890--93e373935737d797b24e44c4a08831c5"]],about="A little nervously, the painter watches as his visitor reviews his latest painting. To judge from the name on the portfolio, this is Oberman himself.\nAll the attributes an artist might need lay spread about the studio: plaster models, to the left on the table, a pestle to grind pigments, while the powder mixed with oil was preserved in the pig's bladders on the chimneypiece. Anthony Oberman signed and dated the canvas in 1820. A green curtain with a fringe hangs above the fireplace, and a stove stands at the right.",spots=[
+sp(0.5,0.6,0.15,"The nervous painter","The painter, in a dark coat with a palette and brushes in one hand, watches his visitor a little nervously. The name on the portfolio suggests he is Oberman himself."),
+sp(0.27,0.58,0.13,"The visitor","The visitor sits with his back to us in a yellow coat and a tall black hat, on a ladder-back chair, reviewing the painter's latest painting."),
+sp(0.24,0.4,0.1,"The latest painting","The latest painting stands on an easel, a green landscape with trees under a pale sky that the visitor studies with attention. Its sky is soft."),
+sp(0.32,0.85,0.12,"The portfolio","A large pink portfolio stands against the chair in the foreground, carrying a name label, which suggests that the painter is Oberman himself. It is pale pink."),
+sp(0.2,0.12,0.1,"The plaster models","At the upper left small plaster models of animals stand on a high shelf, among the attributes an artist might need in his studio."),
+sp(0.75,0.28,0.12,"The green curtain","A green curtain with a gold fringe hangs in swags above the fireplace, giving a splash of colour to the otherwise earthy studio. The fringe hangs loose."),
+sp(0.68,0.62,0.1,"The stove","A black iron stove with a tall pipe stands at the right, with a pot beside it, warming the plain wooden room. Its pipe rises high."),
+sp(0.88,0.9,0.1,"The scattered papers","Rolled papers and a few small objects lie scattered on the floorboards at the lower right, showing how the artist's attributes lie spread about the studio.")])
