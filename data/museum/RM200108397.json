@@ -1,0 +1,50 @@
+{
+ "id": "RM200108397",
+ "src": "rijks",
+ "museum": "Rijksmuseum",
+ "acc": "SK-A-3618",
+ "url": "https://www.rijksmuseum.nl/en/collection/object/SK-A-3618--5e4410b028f37d2ce97609fc9a353496",
+ "title": "Cellar of the Artist’s Home in The Hague",
+ "date": "1888",
+ "y0": 1888,
+ "y1": 1888,
+ "culture": [
+  "Dutch"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "height 39 cm x width 51 cm",
+ "dims": {
+  "unframed": {
+   "height": 0.39,
+   "width": 0.51
+  }
+ },
+ "desc": "On rainy days even a Hague School artist could not work outside. Weissenbruch would then turn to his own house, painting views of the cellar, attic and courtyard. Such paintings allowed him to study the effect of light and the resulting range of colours. A few green cabbage leaves on the tile floor enliven the otherwise subdued palette.",
+ "prov": [
+  "…; on loan from Jean Charles Joseph Drucker (1862-1944, Montreux) and Maria Lydia Drucker-Fraser (1886-1944, Montreux), with 70 other paintings, to the museum, 1919; by whom bequeathed, with 71 other paintings, to the museum, 1944"
+ ],
+ "ins": [
+  "signature and date: ‘J.H. Weissenbruch f 88’"
+ ],
+ "exh": [],
+ "dyk": "",
+ "credit": "Mr and Mrs Drucker-Fraser Bequest, Montreux",
+ "creators": [
+  {
+   "description": "Johan Hendrik Weissenbruch (1824–1903)",
+   "role": "painter",
+   "attr": "painter: Johan Hendrik Weissenbruch (mentioned on object)",
+   "birth_year": "1824",
+   "death_year": "1903",
+   "rid": "2102302"
+  }
+ ],
+ "img": "https://iiif.micr.io/FogPx/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": [
+  "canvas",
+  "oil paint (paint)"
+ ]
+}

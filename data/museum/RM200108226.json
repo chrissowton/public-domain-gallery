@@ -1,0 +1,48 @@
+{
+ "id": "RM200108226",
+ "src": "rijks",
+ "museum": "Rijksmuseum",
+ "acc": "SK-A-3072",
+ "url": "https://www.rijksmuseum.nl/en/collection/object/SK-A-3072--0ccecf86228a0717654735ca15630ac1",
+ "title": "Woodland Pond at Sunset",
+ "date": "c. 1862",
+ "y0": 1862,
+ "y1": 1862,
+ "culture": [
+  "Dutch"
+ ],
+ "tech": "oil on panel",
+ "dept": "",
+ "tomb": "",
+ "dim": "height 22 cm x width 35 cm",
+ "dims": {
+  "unframed": {
+   "height": 0.22,
+   "width": 0.35
+  }
+ },
+ "desc": "Bilders painted this small panel in the vicinity of Lochem in the province of Gelderland. He was fasci-nated by the colours of nature and tried to recreate them as closely as possible. This painting is about the effect of the sunset, which is mirrored in the pond. The branches of the trees stand out starkly against the glowing sky.",
+ "prov": [],
+ "ins": [
+  "signature: ‘Gerard Bilders’"
+ ],
+ "exh": [],
+ "dyk": "",
+ "credit": "J.B.A.M. Westerwoudt Bequest, Haarlem",
+ "creators": [
+  {
+   "description": "Gerard Bilders (1838–1865)",
+   "role": "painter",
+   "attr": "painter: Gerard Bilders (mentioned on object)",
+   "birth_year": "1838",
+   "death_year": "1865",
+   "rid": "2101653"
+  }
+ ],
+ "img": "https://iiif.micr.io/ffnha/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": [
+  "panel",
+  "oil paint (paint)"
+ ]
+}

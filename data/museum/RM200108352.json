@@ -1,0 +1,50 @@
+{
+ "id": "RM200108352",
+ "src": "rijks",
+ "museum": "Rijksmuseum",
+ "acc": "SK-A-1293",
+ "url": "https://www.rijksmuseum.nl/en/collection/object/SK-A-1293--bd2a963f2a5be7a219a45c27c8f76fc9",
+ "title": "The Cattle Ferry",
+ "date": "1622",
+ "y0": 1622,
+ "y1": 1622,
+ "culture": [
+  "Dutch"
+ ],
+ "tech": "oil on panel",
+ "dept": "",
+ "tomb": "",
+ "dim": "support: height 75.5 cm x width 113 cm",
+ "dims": {
+  "unframed": {
+   "height": 0.755,
+   "width": 1.13
+  }
+ },
+ "desc": "This painting is a milestone, for never before had a Dutch painter depicted his native flat, watery landscape\r\nin such a monumental format. Dusk is falling, and the light is beginning to fade. The glistening river winds its way into the distance, drawing the viewer along, too, past countless little figures.",
+ "prov": [
+  "…; collection Mr P. VerLoren van Themaat, Utrecht; his sale, Amsterdam (F. Muller _et al_.), 30 October 1885, no. 100, fl. 755, to C.F. Roos for the museum"
+ ],
+ "ins": [
+  "signature and date, lower right: ‘E. V. VELDE 1622’"
+ ],
+ "exh": [],
+ "dyk": "",
+ "credit": "",
+ "creators": [
+  {
+   "description": "Esaias van de Velde (1587–1630)",
+   "role": "painter",
+   "attr": "painter: Esaias van de Velde",
+   "birth_year": "1587",
+   "death_year": "1630",
+   "rid": "21043036"
+  }
+ ],
+ "img": "https://iiif.micr.io/Lamtm/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": [
+  "panel",
+  "oil paint (paint)"
+ ]
+}

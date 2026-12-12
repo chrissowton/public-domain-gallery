@@ -1,0 +1,48 @@
+{
+ "id": "RM200108465",
+ "src": "rijks",
+ "museum": "Rijksmuseum",
+ "acc": "SK-A-239",
+ "url": "https://www.rijksmuseum.nl/en/collection/object/SK-A-239--1d0780b62fbc334ae6d377acd308cd26",
+ "title": "Maria Theresa, Archduchess of Austria, Queen of Hungary and Bohemia, and Holy Roman Empress",
+ "date": "1747",
+ "y0": 1747,
+ "y1": 1747,
+ "culture": [
+  "Dutch"
+ ],
+ "tech": "enamel on copper",
+ "dept": "",
+ "tomb": "",
+ "dim": "height 62 cm x width 51 cm",
+ "dims": {
+  "unframed": {
+   "height": 0.62,
+   "width": 0.51
+  }
+ },
+ "desc": "Liotard made this enamel during a visit to Lyon, basing it on one of several portraits of the sovereign he had earlier done in Vienna. He was particularly proud of the ‘brilliance’ of the hard gem-like surface and colouring. It is one of the largest enamel paintings ever made, and the technique gave Liotard some difficulty: an inscription on the back records that this was the ‘second attempt.’",
+ "prov": [],
+ "ins": [
+  ": ‘2e essai’",
+  "inscription: ‘Marie Therese Imperatrice Reine de hongrie & de Boheme, peinte par Liotard de Geneve a Lion 1747’"
+ ],
+ "exh": [],
+ "dyk": "",
+ "credit": "Bequeathed by Miss Marie-Anne Liotard, Amsterdam",
+ "creators": [
+  {
+   "description": "Jean-Etienne Liotard (1702–1789)",
+   "role": "painter",
+   "attr": "painter: Jean-Etienne Liotard",
+   "birth_year": "1702",
+   "death_year": "1789",
+   "rid": "2106343"
+  }
+ ],
+ "img": "https://iiif.micr.io/BhPAM/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": [
+  "copper (metal)"
+ ]
+}
