@@ -1,0 +1,61 @@
+{
+ "id": "CMA160821",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1999.130",
+ "url": "https://clevelandart.org/art/1999.130",
+ "title": "Leaf from a Book of Hours: The Last Judgment",
+ "date": "1430s",
+ "y0": 1430,
+ "y1": 1440,
+ "culture": [
+  "Flanders, Ghent (?), 15th century"
+ ],
+ "tech": "ink, tempera and gold on vellum",
+ "dept": "Medieval Art",
+ "tomb": "Leaf from a Book of Hours: The Last Judgment, 1430s. Master of Guillebert de Mets (Flemish), and Workshop. Ink, tempera and gold on vellum; each leaf: 12.6 x 8.5 cm (4 15/16 x 3 3/8 in.). The Cleveland Museum of Art, The Jeanne Miles Blackburn Collection, 1999.130",
+ "dim": "Each leaf: 12.6 x 8.5 cm (4 15/16 x 3 3/8 in.)",
+ "dims": {
+  "each leaf": {
+   "height": 0.126,
+   "height_inch": 4,
+   "height_inch_fraction": 0.9375,
+   "width": 0.085,
+   "width_inch": 3,
+   "width_inch_fraction": 0.375
+  }
+ },
+ "desc": "The Master of Guillebert de Mets is named after the scribe who records his name in an illuminated copy of the Decameron , made for Duke Philip the Good of Burgundy, and for which he contributed many of its miniatures. He was active from about 1410 to 1445. So far there is no proof that allows us to follow his career or to know precisely where he worked. Calendars in other manuscripts with which he is associated suggest his shop may have been in Tournai, Liège, Bruges, and more credibly, Ghent. His commissions may have been linked to the itinerant Burgundian court, though no original provenance survives for any of his manuscripts. The Master of Guillebert de Mets painted in an easily recognizable style. His figures have prominent heads with well-delineated eyes and small mouths, slender torsos with thin, spindly legs, and long, finely worked fingers. Many of his miniatures, such as the Crucifixion and the Last Judgment here, show that he often favored mosaic backgrounds of delicately worked checkered patterns.",
+ "prov": [
+  "[Bruce Ferrini, Akron]"
+ ],
+ "ins": [],
+ "exh": [
+  "The Jeanne Miles Blackburn Collection of Manuscript Illuminations . The Cleveland Museum of Art, Cleveland, OH (organizer) (December 19, 1999-February 27, 2000).",
+  "Illuminated Manuscripts . The Cleveland Museum of Art (organizer) (October 10, 2004-October 2, 2005).",
+  "The Glory of the Painted Page: Manuscript Illuminations from the Permanent Collection . The Cleveland Museum of Art, Cleveland, OH (organizer) (November 6, 2010-April 17, 2011).",
+  "The Netherlandish Miniature, 1260–1550 . The Cleveland Museum of Art, Cleveland, OH (organizer) (December 16, 2013-December 8, 2014).",
+  "Creation, Birth, and Rebirth . The Cleveland Museum of Art, Cleveland, OH (organizer) (August 17, 2024-July 16, 2025).",
+  "CMA, 19 December 1999 - 27 February 2000, The Jeanne Miles Blackburn Collection of Manuscript Illuminations, cat. 43, illus. p. 46.",
+  "The Cleveland Museum of Art (10/10/2004 - 10/02/2005); \"Illuminated Manuscripts\"",
+  "Cleveland Museum of Art, (11/06/2010 - 04/17/2011); \"The Glory Of the Painted Page: Manuscript Illuminations from the Permanent Collections\""
+ ],
+ "dyk": "",
+ "credit": "The Jeanne Miles Blackburn Collection",
+ "creators": [
+  {
+   "description": "Master of Guillebert de Mets (Flemish)",
+   "role": "artist",
+   "birth_year": null,
+   "death_year": null
+  },
+  {
+   "description": "Workshop",
+   "role": "artist",
+   "birth_year": null,
+   "death_year": null
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1999.130/1999.130_print.jpg",
+ "series": null
+}
