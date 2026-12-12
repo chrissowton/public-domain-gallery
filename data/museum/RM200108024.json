@@ -1,0 +1,51 @@
+{
+ "id": "RM200108024",
+ "src": "rijks",
+ "museum": "Rijksmuseum",
+ "acc": "SK-A-3920",
+ "url": "https://www.rijksmuseum.nl/en/collection/object/SK-A-3920--bc322475273582bf54cd6f6ebb6da09f",
+ "title": "Portrait of a Goldsmith, Probably Bartholomeus Jansz van Assendelft",
+ "date": "1617",
+ "y0": 1617,
+ "y1": 1617,
+ "culture": [
+  "Dutch"
+ ],
+ "tech": "oil on panel",
+ "dept": "",
+ "tomb": "",
+ "dim": "support: height 66 cm x width 49.5 cm",
+ "dims": {
+  "unframed": {
+   "height": 0.66,
+   "width": 0.495
+  }
+ },
+ "desc": "The man leans out of a window. In his right hand he holds up a gold ring set with a stone. His left hand rests on a touchstone, an instrument for assessing the purity of gold and silver objects. The sitter might be the goldsmith Bartholomeus Jansz van Assendelft. In 1617, the year the portrait was painted, he was appointed assay-master of the Leiden goldsmiths’ guild, which would explain the inclusion of the touchstone.",
+ "prov": [
+  "? Commissioned by Bartholomeus Jansz van Assendelft (1585-1658), Leiden; ? his son, Jan van Assendelft (1620-68), Leiden; ? his son, Barthout Jansz van Assendelft (1659-1722), Leiden; ? or his son, Adriaan van Assendelft (1626-97), Leiden; ? his son, Jan Adriaansz van Assendelft (1659-1728), Leiden; ? his son, Adriaan van Assendelft (1691-1752), Leiden; ? his son, Barthout Adriaansz van Assendelft (1733-84), Leiden; ? the daughter of his half-sister, Maria Anna Pompe van Slingelandt (1746-1805), the wife of Hugo de Wildt, Leiden; ? by descent to Frans de Wildt (1805-69), Leiden; ? Agnes W. de Wildt (1835-1905), Leiden; her daughter, Jonkvrouw Isabella F. Mollerus (1863-1920), Leiden, wife of Baron Dirk van Asbeck; his sale, Amsterdam (F. Muller), 30 November 1920, no. 1015, to Antoon van Welie (1866-1956), The Hague; from his estate, fl. 7,500, to the museum, 1957"
+ ],
+ "ins": [
+  "label, on the reverse: ‘[...] de Van Wely peint après sa mort. La bibliographie de Van Mander [...] que Jan van Wely était un [...] a été assassiné le 1 Mai 1616 à la Haye au Binnenhof.’",
+  "signature and date, bottom centre: ‘W.v. Valckert / fe. 1617’"
+ ],
+ "exh": [],
+ "dyk": "",
+ "credit": "",
+ "creators": [
+  {
+   "description": "Werner van den Valckert (1580–1627)",
+   "role": "painter",
+   "attr": "painter: Werner van den Valckert (signed by artist)",
+   "birth_year": "1580",
+   "death_year": "1627",
+   "rid": "2106758"
+  }
+ ],
+ "img": "https://iiif.micr.io/pAJRo/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": [
+  "panel",
+  "oil paint (paint)"
+ ]
+}

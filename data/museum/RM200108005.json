@@ -1,0 +1,48 @@
+{
+ "id": "RM200108005",
+ "src": "rijks",
+ "museum": "Rijksmuseum",
+ "acc": "SK-A-3855",
+ "url": "https://www.rijksmuseum.nl/en/collection/object/SK-A-3855--9af7de6b6d75bb9ed9b601fdfbe08cb6",
+ "title": "Portrait of Joseph Deutz",
+ "date": "c. 1648–c. 1649",
+ "y0": 1648,
+ "y1": 1649,
+ "culture": [
+  "Dutch"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "height 99.5 cm x width 74.5 cm",
+ "dims": {
+  "unframed": {
+   "height": 0.995,
+   "width": 0.745
+  }
+ },
+ "desc": "This is an unusual portrait: a young man direct engaging the viewer, as though he is about to speak. Sweerts portrayed Joseph Deutz in Rome, while he was sojourning there with his brothers. Deutz (1624–1684) was a member of one of the wealthiest families in Amsterdam. His art collection also included Sweerts’ paintings of the ‘Seven Works of Mercy’, four of which are presented in this gallery.",
+ "prov": [
+  "…; collection of the sitter's sister, Agneta Deutz (1633-1692), Amsterdam, 1692; ? by descent through the families Deutz, Rendorp van Marquette, Van Reenen to Mr. J.J.H.J. van Reenen (1886-1964), Bergen; from whom, fl.5,000, to the museum, 1953"
+ ],
+ "ins": [],
+ "exh": [],
+ "dyk": "",
+ "credit": "",
+ "creators": [
+  {
+   "description": "Michael Sweerts (1618–1664)",
+   "role": "painter",
+   "attr": "painter: Michael Sweerts",
+   "birth_year": "1618",
+   "death_year": "1664",
+   "rid": "2101451"
+  }
+ ],
+ "img": "https://iiif.micr.io/ZSgbb/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": [
+  "canvas",
+  "oil paint (paint)"
+ ]
+}
