@@ -52,6 +52,8 @@ for p in lib:
         ok = died is not None and int(re.search(r"\d{3,4}", str(died)).group()) < PD_BEFORE
     except (ValueError, AttributeError):
         ok = False
+    if not ok and p.get("pd"):  # open-access museum paintings (scripts/museum): the museum's CC0/public-domain flag is the basis
+        ok = True
     if not ok and p.get("p") != "Sculpture" and p.get("p") != "Botanical prints":
         errs.append(f"{tag}: public-domain basis unclear (artist death year {died})")
 for k in notes:
