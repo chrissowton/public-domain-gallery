@@ -1,0 +1,46 @@
+{
+ "id": "RM200100988",
+ "src": "rijks",
+ "museum": "Rijksmuseum",
+ "acc": "SK-C-1726",
+ "url": "https://www.rijksmuseum.nl/en/collection/object/SK-C-1726--d6666ce4b09b319db68940ed0db5573b",
+ "title": "Misty Sea",
+ "date": "1899",
+ "y0": 1899,
+ "y1": 1899,
+ "culture": [
+  "Dutch"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "height 39.5 cm x width 43.5 cm",
+ "dims": {
+  "unframed": {
+   "height": 0.395,
+   "width": 0.435
+  }
+ },
+ "desc": "This work is painted in the Pointillist style, the basic principle of which is creating an optical effect through the application of hundreds of small dots of pure unmixed pigment that are perceived by the viewer’s eye as variegated mixed colours. The light ground shining through between the dots lends the picture luminosity. In this way, Toorop obtained the effect of translucency in this mysterious, tenuous seascape.",
+ "prov": [],
+ "ins": [],
+ "exh": [],
+ "dyk": "",
+ "credit": "On loan from the Triton Collection Foundation",
+ "creators": [
+  {
+   "description": "Jan Toorop (1858–1928)",
+   "role": "painter",
+   "attr": "painter: Jan Toorop, Katwijk (Zuid-Holland)",
+   "birth_year": "1858",
+   "death_year": "1928",
+   "rid": "2103209"
+  }
+ ],
+ "img": "https://iiif.micr.io/mPymb/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": [
+  "canvas",
+  "oil paint (paint)"
+ ]
+}

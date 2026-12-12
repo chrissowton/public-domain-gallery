@@ -1,0 +1,51 @@
+{
+ "id": "RM20028040",
+ "src": "rijks",
+ "museum": "Rijksmuseum",
+ "acc": "SK-A-153",
+ "url": "https://www.rijksmuseum.nl/en/collection/object/SK-A-153--5ea178321b44d69e54170f89c08096aa",
+ "title": "The Drawbridge",
+ "date": "1660–1672",
+ "y0": 1660,
+ "y1": 1672,
+ "culture": [
+  "Dutch"
+ ],
+ "tech": "oil on panel",
+ "dept": "",
+ "tomb": "",
+ "dim": "depth 6.3 cm",
+ "dims": {},
+ "desc": "Summer light bathes a drawbridge and a row of canal houses. This city view may have sprouted from Van der Heyden’s imagination, but it was based on actual sites in Amsterdam. In the right foreground a dog relieves itself on the column of an antiquated building that resembles the old town hall, which burned down in 1652. The two millstones in the centre foreground are objects that were traded near the Amsterdam harbour.",
+ "prov": [],
+ "ins": [
+  "signature: ‘VHeyde f’"
+ ],
+ "exh": [],
+ "dyk": "",
+ "credit": "",
+ "creators": [
+  {
+   "description": "Adriaen van de Velde (1636–1672)",
+   "role": "painter",
+   "attr": "painter: Adriaen van de Velde",
+   "birth_year": "1636",
+   "death_year": "1672",
+   "rid": "2101767"
+  },
+  {
+   "description": "Jan van der Heyden (1637–1712)",
+   "role": "painter",
+   "attr": "painter: Jan van der Heyden",
+   "birth_year": "1637",
+   "death_year": "1712",
+   "rid": "2102313"
+  }
+ ],
+ "img": "https://iiif.micr.io/jXOGc/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": [
+  "panel",
+  "oil paint (paint)"
+ ]
+}
