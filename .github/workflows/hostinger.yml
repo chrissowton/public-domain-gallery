@@ -52,7 +52,6 @@ jobs:
           set net:reconnect-interval-base 10
           set net:persist-retries 5
           set net:timeout 30
-          set xfer:timeout 60
           set net:idle 30
           set cmd:fail-exit true
           mirror -R --ignore-time --parallel=2 --verbose=1 _site/img "$D/img"
