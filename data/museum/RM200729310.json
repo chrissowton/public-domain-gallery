@@ -1,0 +1,56 @@
+{
+ "id": "RM200729310",
+ "src": "rijks",
+ "museum": "Rijksmuseum",
+ "acc": "SK-C-1799",
+ "url": "https://www.rijksmuseum.nl/en/collection/object/SK-C-1799--a75d1e6fcd91f612cd6f016d76c096fd",
+ "title": "Interior of a Gothic Church",
+ "date": "1641",
+ "y0": 1641,
+ "y1": 1641,
+ "culture": [
+  "Dutch"
+ ],
+ "tech": "",
+ "dept": "",
+ "tomb": "",
+ "dim": "height 47.1 cm x width 63.7 cm",
+ "dims": {
+  "unframed": {
+   "height": 0.47100000000000003,
+   "width": 0.637
+  }
+ },
+ "desc": "Bright light shines through the windows of this imaginary interior in a non-existent church. Dirck van Delen included details actually found in\r\nchurches, such as the large organ at the left, the pulpit, and the choir screen with the Tablets of the Law. Van Delen lived and worked in Arnemuiden in the province of Zeeland and had the figural groups in this picture painted by the Delft artist Anthonie Palamedesz.",
+ "prov": [],
+ "ins": [
+  "signature and date: ‘d. v. delen. f. 1641’"
+ ],
+ "exh": [],
+ "dyk": "",
+ "credit": "On loan from the Broere Charitable Foundation",
+ "creators": [
+  {
+   "description": "Anthonie Palamedesz (1601–1673)",
+   "role": "painter",
+   "attr": "painter: Anthonie Palamedesz, Arnemuiden",
+   "birth_year": "1601",
+   "death_year": "1673",
+   "rid": "2101228"
+  },
+  {
+   "description": "Dirck van Delen (1604–1671)",
+   "role": "painter",
+   "attr": "painter: Dirck van Delen, Arnemuiden",
+   "birth_year": "1604",
+   "death_year": "1671",
+   "rid": "2102465"
+  }
+ ],
+ "img": "https://iiif.micr.io/CxDAv/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": [
+  "panel",
+  "oil paint (paint)"
+ ]
+}

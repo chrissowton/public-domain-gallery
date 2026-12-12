@@ -1,0 +1,49 @@
+{
+ "id": "RM200730036",
+ "src": "rijks",
+ "museum": "Rijksmuseum",
+ "acc": "SK-A-5051",
+ "url": "https://www.rijksmuseum.nl/en/collection/object/SK-A-5051--c4be6ee37edf99a212abbef06ee028d9",
+ "title": "Memory",
+ "date": "1893",
+ "y0": 1893,
+ "y1": 1893,
+ "culture": [
+  "Dutch"
+ ],
+ "tech": "oil on canvas on panel",
+ "dept": "",
+ "tomb": "",
+ "dim": "height 35 cm x width 26 cm",
+ "dims": {
+  "unframed": {
+   "height": 0.35,
+   "width": 0.26
+  }
+ },
+ "desc": "The Zaandam painter Jan Verkade was a member of Les Nabis, a group of French painters around Paul Gauguin in Brittany. They had a marked\r\npreference for subjects taken from traditional village life, and worked in a colourful, stylized manner. In 1892 Verkade left for Fiesole in Italy, where he would live for three years. His memories of Brittany and appreciation of 15th-century Italian painting resulted in this charming ‘Breton Madonna.’",
+ "prov": [],
+ "ins": [
+  "date: ‘1893’"
+ ],
+ "exh": [],
+ "dyk": "",
+ "credit": "Purchased with the support of the Otto van Noppen Fonds/Rijksmuseum Fonds and the BankGiro Lottery",
+ "creators": [
+  {
+   "description": "Jan Verkade (1868–1946)",
+   "role": "painter",
+   "attr": "painter: Jan Verkade (signed by artist), Fiesole",
+   "birth_year": "1868",
+   "death_year": "1946",
+   "rid": "21098911"
+  }
+ ],
+ "img": "https://iiif.micr.io/njGEs/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": [
+  "panel",
+  "linen (material)",
+  "oil paint (paint)"
+ ]
+}

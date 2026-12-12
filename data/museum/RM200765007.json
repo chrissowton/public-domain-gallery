@@ -1,0 +1,46 @@
+{
+ "id": "RM200765007",
+ "src": "rijks",
+ "museum": "Rijksmuseum",
+ "acc": "SK-C-1811",
+ "url": "https://www.rijksmuseum.nl/en/collection/object/SK-C-1811--9d341cd9b446c7c65e953e6ca35f8cce",
+ "title": "Portrait of Hendrik Voogd (1768-1839)",
+ "date": "1828",
+ "y0": 1828,
+ "y1": 1828,
+ "culture": [
+  "Dutch"
+ ],
+ "tech": "",
+ "dept": "",
+ "tomb": "",
+ "dim": "height 73 cm x width 60 cm",
+ "dims": {
+  "unframed": {
+   "height": 0.73,
+   "width": 0.6
+  }
+ },
+ "desc": "The Dutch landscape painter Hendrik Voogd had a successful career in Italy. During a visit to his homeland, he was portrayed by the celebrated English portraitist Charles Howard Hodges, who worked in the Netherlands. Hodges must have been honoured by the commission and portrayed Voogd not as an artist, but as a gentleman. The distinguished demeanour and serious gaze confirm Voogd’s established position \r\nas an artist.",
+ "prov": [],
+ "ins": [],
+ "exh": [],
+ "dyk": "",
+ "credit": "On loan from a private collector",
+ "creators": [
+  {
+   "description": "Charles Howard Hodges (1764–1837)",
+   "role": "painter",
+   "attr": "painter: Charles Howard Hodges, Amsterdam",
+   "birth_year": "1764",
+   "death_year": "1837",
+   "rid": "2101969"
+  }
+ ],
+ "img": "https://iiif.micr.io/JLQuM/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": [
+  "canvas",
+  "oil paint (paint)"
+ ]
+}
