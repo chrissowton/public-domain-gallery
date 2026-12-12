@@ -1,0 +1,48 @@
+{
+ "id": "RM200107886",
+ "src": "rijks",
+ "museum": "Rijksmuseum",
+ "acc": "SK-A-2333",
+ "url": "https://www.rijksmuseum.nl/en/collection/object/SK-A-2333--5564c15a85d5598a7b833e450d1e4dbb",
+ "title": "Brazilian Landscape",
+ "date": "1670–1680",
+ "y0": 1670,
+ "y1": 1680,
+ "culture": [
+  "Dutch"
+ ],
+ "tech": "oil on panel",
+ "dept": "",
+ "tomb": "",
+ "dim": "height 22.5 cm x width 28 cm",
+ "dims": {
+  "unframed": {
+   "height": 0.225,
+   "width": 0.28
+  }
+ },
+ "desc": "Frans Post travelled to Brazil in 1637 as part of the entourage of Governor Johan Maurits of NassauSiegen. Once there, he made paintings and drawings of the landscape. On the artist’s return to the Dutch Republic in 1644, he continued making romanticized ‘Brazilian’ landscapes, like this little panel.",
+ "prov": [],
+ "ins": [
+  "signature: ‘F. Post’"
+ ],
+ "exh": [],
+ "dyk": "",
+ "credit": "Purchased with the support of the Vereniging Rembrandt",
+ "creators": [
+  {
+   "description": "Frans Jansz Post (1612–1680)",
+   "role": "painter",
+   "attr": "painter: Frans Jansz Post (mentioned on object)",
+   "birth_year": "1612",
+   "death_year": "1680",
+   "rid": "2101266"
+  }
+ ],
+ "img": "https://iiif.micr.io/nykBz/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": [
+  "panel",
+  "oil paint (paint)"
+ ]
+}

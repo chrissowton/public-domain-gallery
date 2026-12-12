@@ -1,0 +1,49 @@
+{
+ "id": "RM200107815",
+ "src": "rijks",
+ "museum": "Rijksmuseum",
+ "acc": "SK-C-1608",
+ "url": "https://www.rijksmuseum.nl/en/collection/object/SK-C-1608--d89934842f5b3ab66af90df429b387b2",
+ "title": "Triptych with the Virgin and Child, and Saints Mary Magdalene and Ansanus",
+ "date": "1350",
+ "y0": 1350,
+ "y1": 1350,
+ "culture": [
+  "Dutch"
+ ],
+ "tech": "tempera on panel",
+ "dept": "",
+ "tomb": "",
+ "dim": "height 146 cm x width 119.5 cm x thickness 8 cm",
+ "dims": {
+  "unframed": {
+   "height": 1.46,
+   "width": 1.195
+  }
+ },
+ "desc": "Orcagna was the leading Florentine painter of the mid-14th century. This altarpiece, which has survived almost intact, was commissioned in 1350 by a promi-nent citizen for a side-altar in a church. The depiction of the figures of the Virgin and Child and two saints reflects the rather stiff, hieratical style of the period. The frame is reminiscent of Gothic architecture.",
+ "prov": [],
+ "ins": [
+  "inscription: ‘Ne desperetis vos qui peccar[e] soletis exemplo que meo vos re[parate deo].’",
+  "inscription: ‘Sca. Maria Madale / Hoc opus fecit fieri Tommas Baronci anni MCCCL / Scs. Anusmas’"
+ ],
+ "exh": [],
+ "dyk": "",
+ "credit": "On loan from the Cultural Heritage Agency of the Netherlands, Amersfoort",
+ "creators": [
+  {
+   "description": "Andrea di Cione named Orcagna (1320–1368)",
+   "role": "painter",
+   "attr": "painter: Andrea di Cione named Orcagna, Florence",
+   "birth_year": "1320",
+   "death_year": "1368",
+   "rid": "210112053"
+  }
+ ],
+ "img": "https://iiif.micr.io/QtBeY/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": [
+  "panel",
+  "tempera"
+ ]
+}

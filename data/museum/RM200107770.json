@@ -1,0 +1,50 @@
+{
+ "id": "RM200107770",
+ "src": "rijks",
+ "museum": "Rijksmuseum",
+ "acc": "SK-A-276",
+ "url": "https://www.rijksmuseum.nl/en/collection/object/SK-A-276--b15dce7ab755cf2da7aa38302d531f00",
+ "title": "A Shepherdess",
+ "date": "1630",
+ "y0": 1630,
+ "y1": 1630,
+ "culture": [
+  "Dutch"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "support: height 81.5 cm x width 64.5 cm",
+ "dims": {
+  "unframed": {
+   "height": 0.815,
+   "width": 0.645
+  }
+ },
+ "desc": "This shepherdess comes straight out of Arcadia, a fairytale realm celebrated in 17th-century Dutch poems, inhabited by beautiful shepherds and shepherdesses. These verses glorified simple country life. Artists, including Paulus Moreelse, drew inspiration from\r\nthem. He painted several ‘Arcadian’ shepherds and shepherdesses, often semi-nude and adorned with flowers in their hair, like this rose-crowned shepherdess.",
+ "prov": [
+  "…; collection Bernardus Ocke (c. 1755-1816), Leiden, 1816; his sale, Leiden (W. van Veen et al.), 21 April 1817, no. 82 (), fl. 2,150, to Van der Willigen, for the museum"
+ ],
+ "ins": [
+  "signature and date, top right, with ligated monogram: ‘PM / 1630’"
+ ],
+ "exh": [],
+ "dyk": "",
+ "credit": "",
+ "creators": [
+  {
+   "description": "Paulus Moreelse (1571–1638)",
+   "role": "painter",
+   "attr": "painter: Paulus Moreelse (signed by artist)",
+   "birth_year": "1571",
+   "death_year": "1638",
+   "rid": "2101097"
+  }
+ ],
+ "img": "https://iiif.micr.io/Vsdnv/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": [
+  "canvas",
+  "oil paint (paint)"
+ ]
+}

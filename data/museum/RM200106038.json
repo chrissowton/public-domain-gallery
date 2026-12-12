@@ -1,0 +1,48 @@
+{
+ "id": "RM200106038",
+ "src": "rijks",
+ "museum": "Rijksmuseum",
+ "acc": "SK-A-1935",
+ "url": "https://www.rijksmuseum.nl/en/collection/object/SK-A-1935--d27d7ce1f58c87131f14425799c2d0a4",
+ "title": "Landscape with a Stone Bridge",
+ "date": "c. 1638",
+ "y0": 1638,
+ "y1": 1638,
+ "culture": [
+  "Dutch"
+ ],
+ "tech": "oil on panel",
+ "dept": "",
+ "tomb": "",
+ "dim": "height 29.5 cm x width 42.5 cm x depth 5.5 cm",
+ "dims": {
+  "unframed": {
+   "height": 0.295,
+   "width": 0.425
+  }
+ },
+ "desc": "Rembrandt painted only a few landscapes, mostly imaginary mountain scenes. Although The Stone Bridge is composed of elements studied from reality, it probably does not represent a specific place. The painting’s magical quality derives from its dramatic illumination: a beam of sunlight breaks through the clouds, making the approaching storm seem twice as menacing.",
+ "prov": [
+  "… ; ? sale, Aubert fils, Paris (A.J. Paillet), 17 April 1806, no. 38 (), fr. 250, to the dealer B. Montigneul; … ; sale, J.J.P.A. Lapeyrière (1779-1831, Paris), Paris (A.N. Pérignon), 14 April 1817 sqq., no. 46 (), fr. 1505, to C.W. Huybens for the dealer W. Buchanan; by whom sold to Edward Gray (?-1838), Harringay House, Hornsey, Middlesex, by 1824; … ; collection Henry Petty-Fitzmaurice (1780-1863), 3rd Marquess of Lansdowne, Bowood House, Calne, Wiltshire, by 1850; his son, Henry Petty-Fitzmaurice (1816-66), 4th Marquess of Lansdowne, Bowood House, Calne, Wiltshire; his son, Henry Charles Keith Petty-Fitzmaurice (1845-1927), 5th Marquess of Lansdowne, Bowood House, Calne, Wiltshire; by whom sold, 1883; … ; sale, James Reiss (1812-99, Manchester and London), London (Christie's), 12 May 1900, no. 63, gns 2,200, to the museum with support from the Vereniging Rembrandt and Dr Abraham Bredius"
+ ],
+ "ins": [],
+ "exh": [],
+ "dyk": "",
+ "credit": "Purchased with the support of the Vereniging Rembrandt and A. Bredius, Amsterdam",
+ "creators": [
+  {
+   "description": "Rembrandt van Rijn (1606–1669)",
+   "role": "painter",
+   "attr": "painter: Rembrandt van Rijn",
+   "birth_year": "1606",
+   "death_year": "1669",
+   "rid": "2103429"
+  }
+ ],
+ "img": "https://iiif.micr.io/hodeb/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": [
+  "panel",
+  "oil paint (paint)"
+ ]
+}

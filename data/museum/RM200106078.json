@@ -1,0 +1,48 @@
+{
+ "id": "RM200106078",
+ "src": "rijks",
+ "museum": "Rijksmuseum",
+ "acc": "SK-C-1535",
+ "url": "https://www.rijksmuseum.nl/en/collection/object/SK-C-1535--ce63a7a77530ce7ddf9707a732e9b76d",
+ "title": "The Raampoortje in Amsterdam",
+ "date": "1809",
+ "y0": 1809,
+ "y1": 1809,
+ "culture": [
+  "Dutch"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "height 57 cm x width 48 cm",
+ "dims": {
+  "unframed": {
+   "height": 0.57,
+   "width": 0.48
+  }
+ },
+ "desc": "The 18th-century Raampoortje was part of Amsterdam’s city rampart near the Bloemgracht. The small gate gave access to the bleaching fields outside the city wall, where dyed cloth was laid out to dry on wooden frames, from which the Raampoortje (Frame Gate) got its name. Here we look from the bleaching fields past the houses on the Bloemgracht towards the cold and wintry city. The Westertoren rises in the distance. The gate was demolished in 1846.",
+ "prov": [],
+ "ins": [
+  "signature and date: ‘W.J. van Troostwijk 1809’"
+ ],
+ "exh": [],
+ "dyk": "",
+ "credit": "On loan from the Koninklijk Oudheidkundig Genootschap",
+ "creators": [
+  {
+   "description": "Wouter Johannes van Troostwijk (1782–1810)",
+   "role": "painter",
+   "attr": "painter: Wouter Johannes van Troostwijk",
+   "birth_year": "1782",
+   "death_year": "1810",
+   "rid": "2101487"
+  }
+ ],
+ "img": "https://iiif.micr.io/vHCad/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": [
+  "canvas",
+  "oil paint (paint)"
+ ]
+}
