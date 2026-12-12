@@ -1530,7 +1530,7 @@ function renderRoom(){
     <div class="dims"><div><span>Length</span><button data-dim="len:-1" aria-label="Shorter">−</button><b>${lay.D.toFixed(1)} m</b><button data-dim="len:1" aria-label="Longer">+</button></div>
      <div><span>Width</span><button data-dim="wd:-0.5" aria-label="Narrower">−</button><b>${lay.W.toFixed(1)} m</b><button data-dim="wd:0.5" aria-label="Wider">+</button></div>
      <div><span>Height</span><button data-dim="ht:-0.2" aria-label="Lower ceiling">−</button><b>${lay.ST.H.toFixed(1)} m</b><button data-dim="ht:0.2" aria-label="Higher ceiling">+</button></div></div></div></div>
-   <div class="rwbtns"><label class="feat"><input type="checkbox" data-sky ${R.sky?"checked":""}> Skylight in this room</label><label class="feat">After this room the route <select data-turn><option value="">goes straight on</option><option value="L"${R.turn==="L"?" selected":""}>turns left</option><option value="R"${R.turn==="R"?" selected":""}>turns right</option></select></label></div>
+   <div class="rwbtns"><label class="feat"><input type="checkbox" data-sky ${R.sky?"checked":""}> Skylight in this room</label><label class="feat"><input type="checkbox" data-win ${R.win?"checked":""}> High windows</label><label class="feat">After this room the route <select data-turn><option value="">goes straight on</option><option value="L"${R.turn==="L"?" selected":""}>turns left</option><option value="R"${R.turn==="R"?" selected":""}>turns right</option></select></label></div>
    <div class="rwbtns">${R.pos?`<button data-auto>↺ Back to automatic</button>`:""}<button data-arr>Hanging style, frames, lighting, introduction · all walls…</button></div></section>
   <section class="sec"><div class="sech"><h3>Pictures <small style="font-weight:400;color:var(--mute)">${R.items.length} of ${MAXP}</small></h3><button class="setbtn" data-sets aria-expanded="${ARRI.sets}">Fill with a ready-made set ${ARRI.sets?"▴":"▾"}</button></div>${setsHTML}
    ${ARRI.mv&&R.items.includes(ARRI.mv)?`<div class="mvmenu"><span>Move “${esc(mvTitle.length>40?mvTitle.slice(0,39)+"…":mvTitle)}” to</span>${G.rooms.map((r,i)=>i===k?"":`<button data-mvto="${i}">${esc(r.name||"Room "+(i+1))}</button>`).join("")}${G.rooms.length<MAXR?`<button data-mvto="new">+ A new room</button>`:""}<button data-mvx>Cancel</button></div>`:""}
@@ -1587,6 +1587,7 @@ $("rp").addEventListener("click",e=>{
 function confirmInline(b){if(b.dataset.sure){return true}b.dataset.sure=1;b.textContent="Sure?";b.style.width="auto";b.style.padding="0 8px";setTimeout(()=>{if(b.isConnected){delete b.dataset.sure;b.textContent="🗑";b.style.width="";b.style.padding=""}},2500);return false}
 $("rp").addEventListener("change",e=>{const R=G.rooms[act];if(!R)return;const t=e.target;
  if(t.matches("[data-turn]")){if(t.value)R.turn=t.value;else delete R.turn;changed();return}
+ if(t.matches("[data-win]")){if(t.checked)R.win=1;else delete R.win;changed();return}
  if(t.matches("[data-sky]")){if(t.checked)R.sky=1;else delete R.sky;changed();return}
  if(t.matches("[data-hang]")){if(t.value)R.hang=t.value;else delete R.hang;delete R.pos;delete R.len;delete R.lab;changed();return}
  if(t.matches("[data-preset]")&&t.value){const p=PRESETS().find(x=>x.k===t.value);if(!p)return;const S=p.R,keep=new Set(G.rooms.flatMap((r,i)=>i===act?[]:r.items));
@@ -1620,7 +1621,7 @@ function unb32(s){const out=[];let v=0,b=0;for(const ch of s){const i=B32.indexO
 async function pipe(bytes,S){const s=new Blob([bytes]).stream().pipeThrough(new S("deflate-raw"));return new Uint8Array(await new Response(s).arrayBuffer())}
 async function pack(){
  const HC={classic:"c",salon:"s",grid:"g",centre:"m",symmetric:"y",cluster:"k"};
-const ro=R=>{const o={};if(R.hang)o.h=HC[R.hang]||"c";if(R.wd)o.w=R.wd;if(R.ht)o.t=R.ht;if(R.fr)o.fr=R.fr;if(R.mt)o.mt=1;if(R.lt)o.lt=R.lt;if(R.gr)o.gr=R.gr;if(R.uni)o.u=1;if(R.sky)o.sk=1;if(R.turn)o.tn=R.turn;if(R.lab!==undefined)o.l=R.lab?1:0;if(R.len)o.n=R.len;if(R.intro===false)o.i=0;else if(typeof R.intro==="string"&&R.intro.trim())o.i=R.intro.trim();
+const ro=R=>{const o={};if(R.hang)o.h=HC[R.hang]||"c";if(R.wd)o.w=R.wd;if(R.ht)o.t=R.ht;if(R.fr)o.fr=R.fr;if(R.mt)o.mt=1;if(R.lt)o.lt=R.lt;if(R.gr)o.gr=R.gr;if(R.uni)o.u=1;if(R.sky)o.sk=1;if(R.win)o.wn=1;if(R.turn)o.tn=R.turn;if(R.lab!==undefined)o.l=R.lab?1:0;if(R.len)o.n=R.len;if(R.intro===false)o.i=0;else if(typeof R.intro==="string"&&R.intro.trim())o.i=R.intro.trim();
   if(R.pos)o.p=Object.entries(R.pos).filter(([id])=>R.items.includes(id)).map(([id,[w,u,y,k]])=>`${enc36(id)}:${w}:${Math.round(u*100)}:${Math.round(y*100)}${k?":"+Math.round(k*100):""}`).join(",");return Object.keys(o).length?o:null};
  const o={v:2,s:G.style||"ng",h:G.hang&&G.hang!=="classic"?HC[G.hang]:undefined,t:G.title,f:G.forN,m:G.fromN,r:G.rooms.filter(R=>R.items.length).map(R=>{const a=[R.name,R.c,R.items.map(enc36).join(".")],x=ro(R);if(x)a.push(x);return a})};
  const raw=new TextEncoder().encode(JSON.stringify(o));
@@ -1633,7 +1634,7 @@ async function unpack(h){
  const o=JSON.parse(new TextDecoder().decode(raw));
  const q=x=>x[0]==="~"?x.slice(1):x[0]==="B"?"B"+parseInt(x.slice(1),36):"Q"+parseInt(x,36),HD={c:"classic",s:"salon",g:"grid",m:"centre",y:"symmetric",k:"cluster"};
  return{style:o.s||"ng",hang:HD[o.h]||"classic",title:o.t||"",forN:o.f||"",fromN:o.m||"",rooms:(o.r||[]).map(([n,c,s,x])=>{const R={name:n||"",c:typeof c==="string"&&/^#[0-9a-f]{6}$/i.test(c)?c:+c||0,items:String(s).split(".").map(q).filter(id=>BY[id])};
-  if(x){if(x.h)R.hang=HD[x.h]||"classic";if(x.w)R.wd=+x.w;if(x.t)R.ht=+x.t;if(x.fr)R.fr=String(x.fr);if(x.mt)R.mt=true;if(x.lt)R.lt=String(x.lt);if(x.gr)R.gr=+x.gr;if(x.u)R.uni=true;if(x.sk)R.sky=1;if(x.tn==="L"||x.tn==="R")R.turn=x.tn;if(x.l!==undefined)R.lab=!!x.l;if(x.n)R.len=+x.n;if(x.i===0)R.intro=false;else if(typeof x.i==="string")R.intro=x.i;
+  if(x){if(x.h)R.hang=HD[x.h]||"classic";if(x.w)R.wd=+x.w;if(x.t)R.ht=+x.t;if(x.fr)R.fr=String(x.fr);if(x.mt)R.mt=true;if(x.lt)R.lt=String(x.lt);if(x.gr)R.gr=+x.gr;if(x.u)R.uni=true;if(x.sk)R.sky=1;if(x.wn)R.win=1;if(x.tn==="L"||x.tn==="R")R.turn=x.tn;if(x.l!==undefined)R.lab=!!x.l;if(x.n)R.len=+x.n;if(x.i===0)R.intro=false;else if(typeof x.i==="string")R.intro=x.i;
    if(x.p){R.pos={};for(const e of String(x.p).split(",")){const [id,w,u,y,kk]=e.split(":");if(BY[q(id)]&&"LREF".includes(w)){R.pos[q(id)]=[w,+u/100,+y/100];if(kk)R.pos[q(id)].push(+kk/100)}}}}
   return R}).filter(R=>R.items.length)}}
 $("shareBtn").onclick=async()=>{const code=await pack();try{history.replaceState(null,"","#"+code)}catch(e){try{location.hash=code}catch(_){}}
@@ -2128,8 +2129,9 @@ function floorTex(kind,hex){const key="f"+kind+(hex||"");if(TX[key])return TX[ke
  const add=(geo,mat,x,y,z,ry=0)=>{const m=new THREE.Mesh(geo,mat);m.position.set(x,y,z);m.rotation.y=ry;scene.add(m);return m};
  const box=(w,h,d,m,x,y,z)=>{const e=add(new THREE.BoxGeometry(w,h,d),m,x,y,z);if(m.userData.pt)boxuv(e,w,h,d,m.userData.pt);return e};
  let UVK=.5;
- function shapeWall(len,H,hole,mat){const s=new THREE.Shape();s.moveTo(-len/2,0);s.lineTo(len/2,0);s.lineTo(len/2,H);s.lineTo(-len/2,H);s.closePath();
+ function shapeWall(len,H,hole,mat,extra){const s=new THREE.Shape();s.moveTo(-len/2,0);s.lineTo(len/2,0);s.lineTo(len/2,H);s.lineTo(-len/2,H);s.closePath();
   if(hole){const p=new THREE.Path(),w=hole.w/2;p.moveTo(-w,0);p.lineTo(w,0);if(hole.arch){p.lineTo(w,hole.h-w);p.absarc(0,hole.h-w,w,0,Math.PI,false)}else{p.lineTo(w,hole.h);p.lineTo(-w,hole.h)}p.lineTo(-w,0);s.holes.push(p)}
+  if(extra)for(const [x,y,w,h] of extra){const p=new THREE.Path();p.moveTo(x-w/2,y);p.lineTo(x+w/2,y);p.lineTo(x+w/2,y+h);p.lineTo(x-w/2,y+h);p.lineTo(x-w/2,y);s.holes.push(p)}
   const g=new THREE.ExtrudeGeometry(s,{depth:.2,bevelEnabled:false});const a=g.attributes.uv;for(let i=0;i<a.count;i++)a.setXY(i,a.getX(i)*UVK,a.getY(i)*UVK);return new THREE.Mesh(g,mat)}
  function textPlane(lines,w,h,S,font){const c=cnv(Math.round(w*S),Math.round(h*S)),g=c.getContext("2d");let y=S*.12;
   for(const [t,sz,wt,col] of lines){g.font=`${wt} ${sz}px ${font||'"Instrument Sans",system-ui,sans-serif'}`;g.fillStyle=col;let line="";
@@ -2312,7 +2314,11 @@ function floorTex(kind,hex){const key="f"+kind+(hex||"");if(TX[key])return TX[ke
   {const tile=wph?PHOTO[wph].tile:({damask:.7,fabric:1.2,paper:1.4,concrete:3,brick:2,oldbrick:2,whitebrick:2,timber:2,travertine:2,paint:2.4})[ST.wall]||2;UVK=1/tile;
   const bs=({brick:1.1,oldbrick:1.1,whitebrick:.9,concrete:.3,timber:.7,damask:.5,fabric:.6,paper:.5,plaster:.5,paint:.05})[ST.wall];if(bs){wm.bumpMap=wt;wm.bumpScale=bs}
   if(wph)usePhoto(wm,wph,col)}
-  for(const s of [-1,1]){const m=shapeWall(D,H,null,wm);if(s<0){m.rotation.y=Math.PI/2;m.position.set(-WD/2-.2,0,cz)}else{m.rotation.y=-Math.PI/2;m.position.set(WD/2+.2,0,cz)}scene.add(m);walls.push(m)}
+  const WN=[];if(Rm&&Rm.win&&H>=3.2&&D>=5){const n=Math.max(1,Math.floor(D/4.2)),gap=D/n,wy=H-1.5,wh=1.05;for(let i=0;i<n;i++)WN.push([-D/2+gap*(i+.5),wy,1.3,wh])}
+  for(const s of [-1,1]){const m=shapeWall(D,H,null,wm,WN.length?WN:null);if(s<0){m.rotation.y=Math.PI/2;m.position.set(-WD/2-.2,0,cz)}else{m.rotation.y=-Math.PI/2;m.position.set(WD/2+.2,0,cz)}scene.add(m);walls.push(m);
+   if(WN.length){const gm=new THREE.MeshBasicMaterial({color:"#f4f9ff",side:THREE.DoubleSide}),fr=new THREE.MeshStandardMaterial({color:"#3a3530",roughness:.6});gm.userData.own=1;fr.userData.own=1;
+    for(const [wx,wy,ww,wh] of WN){const zc=cz+(s<0?-wx:wx),xo=s*(WD/2+.1);const pn=new THREE.Mesh(new THREE.PlaneGeometry(ww,wh),gm);pn.position.set(xo,wy+wh/2,zc);pn.rotation.y=Math.PI/2;scene.add(pn);
+     for(const [bw,bh,bz,by] of [[ww+.1,.06,0,wy+wh],[ww+.1,.06,0,wy],[.05,wh,ww/2,wy+wh/2],[.05,wh,-ww/2,wy+wh/2],[.04,wh,0,wy+wh/2]]){const b=new THREE.Mesh(new THREE.BoxGeometry(.14,bh,bw),fr);b.position.set(s*(WD/2+.02),by,zc+bz);scene.add(b)}}}}
   for(const [zw,hasDoor,front] of [[z0,!first,true],[z1,!last,false]]){const m=shapeWall(WD+.4,H,hasDoor?{w:DOOR,h:ST.doorH,arch:ST.arch}:null,wm);m.position.set(0,0,front?zw-.2:zw);scene.add(m);walls.push(m);
    if(hasDoor)decorateDoor(zw,front)}
   ceiling(cz,D,H,col);
