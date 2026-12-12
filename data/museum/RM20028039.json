@@ -1,0 +1,54 @@
+{
+ "id": "RM20028039",
+ "src": "rijks",
+ "museum": "Rijksmuseum",
+ "acc": "SK-A-152",
+ "url": "https://www.rijksmuseum.nl/en/collection/object/SK-A-152--3357fdbd6145031a121234818e167971",
+ "title": "The Stone Bridge",
+ "date": "c. 1660–c. 1672",
+ "y0": 1660,
+ "y1": 1672,
+ "culture": [
+  "Dutch"
+ ],
+ "tech": "oil on panel",
+ "dept": "",
+ "tomb": "",
+ "dim": "height 37 cm x width 44.5 cm",
+ "dims": {
+  "unframed": {
+   "height": 0.37,
+   "width": 0.445
+  }
+ },
+ "desc": "This work depicts an imaginary canal. While it is clearly inspired by Amsterdam models, Jan van der Heyden gave it his own twist. A striking aspect is the way he rendered the canal, which runs from the foreground to the centre of the composition. Adriaen van der Velde painted the figures, which he was regularly asked to do by other artists as well.",
+ "prov": [],
+ "ins": [],
+ "exh": [],
+ "dyk": "",
+ "credit": "",
+ "creators": [
+  {
+   "description": "Adriaen van de Velde (1636–1672)",
+   "role": "painter",
+   "attr": "painter: Adriaen van de Velde",
+   "birth_year": "1636",
+   "death_year": "1672",
+   "rid": "2101767"
+  },
+  {
+   "description": "Jan van der Heyden (1637–1712)",
+   "role": "painter",
+   "attr": "painter: Jan van der Heyden",
+   "birth_year": "1637",
+   "death_year": "1712",
+   "rid": "2102313"
+  }
+ ],
+ "img": "https://iiif.micr.io/vFQSC/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": [
+  "panel",
+  "oil paint (paint)"
+ ]
+}
