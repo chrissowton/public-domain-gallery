@@ -1497,20 +1497,20 @@ const WALL_HINT=(w,first)=>({L:"Standing in the room, the entrance is on your le
 function renderRoom(){
  const k=act,R=G.rooms[k];if(!R){$("rp").innerHTML="";return}
  const last=R.items.length?isLastRoom(R):k===G.rooms.length-1,first=R.items.length?isFirstRoom(R):k===0,lay=layoutRoom(R,G,last);
- const wl=ARRI.wall,len=wallLen(lay,wl),inner=Math.max(240,($("rp").clientWidth||420)-26-26),s=Math.min(120,inner/len);ARRI.s=s;
+ const wl=ARRI.wall,len=wallLen(lay,wl),inner=Math.max(240,($("rp").clientWidth||420)-26-26),s=Math.min(120,Math.max(inner/len,64));ARRI.s=s;
  const pre=PRESETS(),q=ARRI.q.toLowerCase();
  let setsHTML="";if(ARRI.sets){const groups={};for(const p of pre){const g=p.label.replace(/^.*\((.*)\)$/,"$1");const txt=(p.R.name+" "+g+" "+p.R.items.map(id=>BY[id]?BY[id].a||"":"").join(" ")).toLowerCase();if(q&&!txt.includes(q))continue;(groups[g]=groups[g]||[]).push(p)}
   const gs=Object.keys(groups);setsHTML=`<div class="sets"><input data-setq placeholder="Search sets: artist, subject, gallery…" value="${esc(ARRI.q)}" aria-label="Search ready-made sets"><div class="sl">${gs.length?gs.map(g=>`<div class="sg">${esc(g.replace(/^The /,""))}</div>`+groups[g].map(p=>`<button class="si" data-set="${p.k}"><span class="mi">${p.R.items.filter(id=>BY[id]).slice(0,3).map(id=>`<img src="${th(id)}" alt="">`).join("")}</span><span>${esc(p.R.name)}</span><small>${p.R.items.filter(id=>BY[id]).length}</small></button>`).join("")).join(""):`<div class="none">No sets match “${esc(ARRI.q)}”.</div>`}</div></div>`}
  const mvTitle=ARRI.mv&&BY[ARRI.mv]?BY[ARRI.mv].t:"";
  $("rp").innerHTML=`<div class="top"><input value="${esc(R.name)}" data-name maxlength="40" aria-label="Room name" placeholder="Room ${k+1}">${G.rooms.length>1?`<button class="ic" data-del aria-label="Remove this room" title="Remove this room">🗑</button>`:""}</div>
   <section class="rwalls"><div class="sech"><h3>✥ Arrange the walls</h3><span class="rst">${R.pos?"Arranged by hand":"Arranged automatically"}</span></div>
+   <div class="wsw" role="group" aria-label="Choose a wall">${["L","R","E","F"].map(w=>`<button type="button" data-wsel="${w}" aria-pressed="${w===wl}">${WALL_NAME[w]}</button>`).join("")}</div><div class="welev">${wallHTML(lay,R,wl,s,last,first)}</div>
+   <p class="bad" hidden>Some paintings overlap each other, the door or a panel (outlined in red).</p>
+   <p class="fnote">Drag a painting to move it along or up the wall. Drag it onto another wall on the plan to move it there. Arrow keys nudge a selected painting by 10 cm.</p>
    <div class="rwrow">${roomPlanSVG(lay,R,last,first)}<div class="rwside"><b>${WALL_NAME[wl]}</b><small>${WALL_HINT(wl,first)} Click a wall on the plan to see it.</small>
     <div class="dims"><div><span>Length</span><button data-dim="len:-1" aria-label="Shorter">−</button><b>${lay.D.toFixed(1)} m</b><button data-dim="len:1" aria-label="Longer">+</button></div>
      <div><span>Width</span><button data-dim="wd:-0.5" aria-label="Narrower">−</button><b>${lay.W.toFixed(1)} m</b><button data-dim="wd:0.5" aria-label="Wider">+</button></div>
      <div><span>Height</span><button data-dim="ht:-0.2" aria-label="Lower ceiling">−</button><b>${lay.ST.H.toFixed(1)} m</b><button data-dim="ht:0.2" aria-label="Higher ceiling">+</button></div></div></div></div>
-   <div class="wsw" role="group" aria-label="Choose a wall">${["L","R","E","F"].map(w=>`<button type="button" data-wsel="${w}" aria-pressed="${w===wl}">${WALL_NAME[w]}</button>`).join("")}</div><div class="welev">${wallHTML(lay,R,wl,s,last,first)}</div>
-   <p class="bad" hidden>Some paintings overlap each other, the door or a panel (outlined in red).</p>
-   <p class="fnote">Drag a painting to move it along or up the wall. Drag it onto another wall on the plan to move it there. Arrow keys nudge a selected painting by 10 cm.</p>
    <div class="rwbtns">${R.pos?`<button data-auto>↺ Back to automatic</button>`:""}<button data-arr>Hanging style, frames, lighting, introduction · all walls…</button></div></section>
   <section class="sec"><div class="sech"><h3>Pictures <small style="font-weight:400;color:var(--mute)">${R.items.length} of ${MAXP}</small></h3><button class="setbtn" data-sets aria-expanded="${ARRI.sets}">Fill with a ready-made set ${ARRI.sets?"▴":"▾"}</button></div>${setsHTML}
    ${ARRI.mv&&R.items.includes(ARRI.mv)?`<div class="mvmenu"><span>Move “${esc(mvTitle.length>40?mvTitle.slice(0,39)+"…":mvTitle)}” to</span>${G.rooms.map((r,i)=>i===k?"":`<button data-mvto="${i}">${esc(r.name||"Room "+(i+1))}</button>`).join("")}${G.rooms.length<MAXR?`<button data-mvto="new">+ A new room</button>`:""}<button data-mvx>Cancel</button></div>`:""}
@@ -1632,6 +1632,7 @@ function wallHTML(lay,R,id,s,last,first){const ST=lay.ST,D=lay.D,W=lay.W,H=ST.H,
  const wallBg=WLC[ST.wall]||col,dk=ST.dado,fl=ST.floor==="carpet"?(ST.carpet||"#5b2326"):(FLC[ST.floor]||"#7a5534");
  const dw=ST.door+.36;
  return `<div class="wv" data-wall="${id}" style="width:${len*s}px;height:${H*s}px;background:${wallBg};border-bottom-color:${fl}">`+
+  (()=>{const [gx,gy]=gridFor(R);return `<div class="gridov" style="background-size:${gx*s}px ${(gy||0)*s||9999}px;background-position:left bottom"></div>`})()+
   (dk?`<div class="dado" style="height:${1.15*s}px;background:${ST.panel||"#4a2e1a"}"></div>`:"")+
   (id==="E"&&!last?`<div class="door" style="left:${(W/2-dw/2)*s}px;width:${dw*s}px;height:${(ST.doorH+.1)*s}px"><span>Door to the next room</span></div>`:"")+
   (id==="F"&&!first?`<div class="door" style="left:${(W/2-dw/2)*s}px;width:${dw*s}px;height:${(ST.doorH+.1)*s}px"><span>Door you came in by</span></div>`:"")+
@@ -1643,12 +1644,15 @@ function wallHTML(lay,R,id,s,last,first){const ST=lay.ST,D=lay.D,W=lay.W,H=ST.H,
 function markBad(box){const rects=[...box.querySelectorAll(".pz")].map(el=>({el,r:el.getBoundingClientRect(),w:el.closest(".wv")}));const blocks=[...box.querySelectorAll(".door,.ibox")].map(el=>({r:el.getBoundingClientRect(),w:el.closest(".wv")}));
  const hit=(a,b)=>a.left<b.right-1&&b.left<a.right-1&&a.top<b.bottom-1&&b.top<a.bottom-1;
  for(const a of rects)a.el.classList.toggle("bad",rects.some(b=>b!==a&&b.w===a.w&&hit(a.r,b.r))||blocks.some(b=>b.w===a.w&&hit(a.r,b.r)));return !!box.querySelector(".pz.bad")}
-function placeOn(k,id,wl,x,y){const R=G.rooms[k],lay=layoutRoom(R,G,isLastRoom(R)),it=lay.items.find(i=>i.r.id===id);if(!it)return;const len=wallLen(lay,wl),hw=OW(it.dm)/2,hh=OH(it.dm)/2,LW=lay.lab?LGAP+LBL:0,snap=v=>Math.round(v/.05)*.05;
+const GRIDS={classic:[.1,0],centre:[.1,0],symmetric:[.1,0],grid:[.25,.25],cluster:[.1,.1],salon:[.2,.2]};
+function gridFor(R){const h=roomHang(R,G);return GRIDS[h]||[.1,.1]}
+function placeOn(k,id,wl,x,y){const R=G.rooms[k],lay=layoutRoom(R,G,isLastRoom(R)),it=lay.items.find(i=>i.r.id===id);if(!it)return;const len=wallLen(lay,wl),hw=OW(it.dm)/2,hh=OH(it.dm)/2,LW=lay.lab?LGAP+LBL:0,[gx,gy]=gridFor(R),snapX=v=>Math.round(v/gx)*gx,snap=v=>Math.round(v/.05)*.05;
  // on the end walls, keep clear of the door or the gallery name, and shrink a work that is too wide for the space beside it
  const last=isLastRoom(R),first=isFirstRoom(R),blocked=(wl==="E"&&!last)?lay.ST.door+.36:wl==="F"?(first?2.24:lay.ST.door+.36):0,seg=blocked?(len-blocked)/2-.1:len-.2;
  let sk=it.dm.w/dims(it.r,lay.ST).w,dm=it.dm;if(OW(dm)+LW>seg){const f=Math.max(.2,(seg-LW)/OW(dm));sk*=f;dm=scaleDm(dm,f)}
  const hw2=OW(dm)/2,hh2=OH(dm)/2;
  if(x===null)x=blocked?seg/2+.05-LW/2:len/2-LW/2;if(y===null)y=hangY(dm,lay.ST);
+ if(x!==null&&gx)x=snapX(x);if(y!==null&&gy)y=Math.round(y/gy)*gy;else if(y!==null&&!gy)y=hangY(dm,lay.ST);
  x=Math.max(hw2+.05,Math.min(len-hw2-.05-LW,snap(x)));y=Math.max(hh2+.05,Math.min(lay.ST.H-hh2-.05,snap(y)));
  freeze(R,lay);const p=[wl,+(wl==="R"?lay.D-x:x).toFixed(3),+y.toFixed(3)];if(Math.abs(sk-1)>.01)p.push(+sk.toFixed(3));R.pos[id]=p;save()}
 function openArr(k){if(!G.rooms[k]||!G.rooms[k].items.length){toast("Hang some paintings in this room first");return}ARR.k=k;$("arr").classList.add("show");renderArr();setTimeout(()=>$("arrX").focus(),30)}
@@ -2860,8 +2864,9 @@ renderPlan();
 #plan .rwalls{border:0;padding:0;background:none}
 .rwrow{grid-template-columns:auto 1fr}
 .wsw{display:flex;gap:4px;flex-wrap:wrap}.wsw button{min-height:38px;padding:0 14px;border:1.5px solid var(--ink);border-radius:6px 6px 0 0;background:#e3edf6;font-size:17px;color:var(--ink)}.wsw button[aria-pressed=true]{background:#e3edff;box-shadow:0 0 0 2px var(--gilt);font-weight:700}
-.welev{background:#f2e9d8;border:1.5px dashed #6d8bab;padding:14px 8px;border-radius:4px}
+.welev .wv{margin:0}.welev{background:#f2e9d8;border:1.5px dashed #6d8bab;padding:14px 8px;border-radius:4px}
 .credit{font-size:15px}
+.wv .gridov{position:absolute;inset:0;pointer-events:none;background-image:linear-gradient(90deg,#ffffff30 1px,transparent 1px),linear-gradient(0deg,#ffffff30 1px,transparent 1px);z-index:0}.wv .pz{z-index:1}
 @media(max-width:1100px){#roomsWrap{grid-template-columns:1fr}#bpBox{position:static}}
 @media(max-width:700px){
  #planBar h2{font-size:30px}
