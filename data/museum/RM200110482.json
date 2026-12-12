@@ -1,0 +1,50 @@
+{
+ "id": "RM200110482",
+ "src": "rijks",
+ "museum": "Rijksmuseum",
+ "acc": "SK-A-3953",
+ "url": "https://www.rijksmuseum.nl/en/collection/object/SK-A-3953--9c3b4221a400473444aad9cefcab6ce7",
+ "title": "Portrait of Ambrogio Spinola",
+ "date": "1609",
+ "y0": 1609,
+ "y1": 1609,
+ "culture": [
+  "Dutch"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "support: height 119 cm x width 87.5 cm",
+ "dims": {
+  "unframed": {
+   "height": 1.19,
+   "width": 0.875
+  }
+ },
+ "desc": "Between 1601 and 1627 Ambrogio Spinola is by far the most important general of the Spanish army. During the Siege of Ostend, which lasts from 1601 to 1604, Spinola provides not only his services, but also his money for this cause. These additional means are most welcome, for now he can pay his troops should the funds from Spain be delayed. Under his command the Spanish army recaptures Oldenzaal and Groenlo, and in 1625 even the most important fortified city, Breda.",
+ "prov": [
+  "...; sale, The Earl of Ancaster et al. [section W.D. Clark], London (Sotheby’s), 26 November 1958, no. 30, to the dealer D.A. Hoogendijk, Amsterdam; from whom, fl. 6,500, to the museum, 1959"
+ ],
+ "ins": [
+  "signature, date and inscription, centre left: ‘Effigie MARCH AMBR. / SPINOLÆ, Ætatis.39 / Pitore Michiel Mierevelde 1609’"
+ ],
+ "exh": [],
+ "dyk": "",
+ "credit": "",
+ "creators": [
+  {
+   "description": "Michiel Jansz van Mierevelt (1567–1641)",
+   "role": "painter",
+   "attr": "painter: Michiel Jansz van Mierevelt (signed by artist)",
+   "birth_year": "1567",
+   "death_year": "1641",
+   "rid": "21011824"
+  }
+ ],
+ "img": "https://iiif.micr.io/TdmCy/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": [
+  "canvas",
+  "oil paint (paint)"
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "id": "RM200110753",
+ "src": "rijks",
+ "museum": "Rijksmuseum",
+ "acc": "SK-C-303",
+ "url": "https://www.rijksmuseum.nl/en/collection/object/SK-C-303--808eee31cf55475dcb68d46e9ec9c872",
+ "title": "Saint Clare",
+ "date": "c. 1838",
+ "y0": 1838,
+ "y1": 1838,
+ "culture": [
+  "Dutch"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "height 83 cm x width 66 cm",
+ "dims": {
+  "unframed": {
+   "height": 0.83,
+   "width": 0.66
+  }
+ },
+ "desc": "Saint Clare is reading the Bible, bathed in light. Also known as ‘the luminous one,’ Saint Clare was a 13th-century Italian nun who devoted herself to spirituality and renounced all earthly possessions. She gained a vast following and was canonized just four days after her death. The painter Court chose not to depict her in a habit, instead inventing a medievalinspired version of her clothing and hairstyle.",
+ "prov": [],
+ "ins": [
+  "signature: ‘court.’"
+ ],
+ "exh": [],
+ "dyk": "",
+ "credit": "On loan from the City of Amsterdam (A. van der Hoop Bequest)",
+ "creators": [
+  {
+   "description": "Joseph Désiré Court (1797–1865)",
+   "role": "painter",
+   "attr": "painter: Joseph Désiré Court",
+   "birth_year": "1797",
+   "death_year": "1865",
+   "rid": "2103079"
+  }
+ ],
+ "img": "https://iiif.micr.io/JWsms/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": [
+  "canvas",
+  "oil paint (paint)"
+ ]
+}

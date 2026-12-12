@@ -1,0 +1,18 @@
+N={}
+def sp(x,y,r,t,d): return dict(x=x,y=y,r=r,t=t,d=d)
+
+N['RM200110483']=dict(src=[["Rijksmuseum: Head of a Young Woman", "https://www.rijksmuseum.nl/en/collection/object/SK-A-3956--e02360b1e50b3985630f8a3164d7acd2"]],about="Frans van der Mijn was just a child when he moved with his father Herman to London, where he would make a career for himself. This painting is not a portrait, but an idealized, imaginary rendering of a young woman.\nThe use of brown, grey and white tones imitates graphic art. With this painterly device, Van der Mijn showed off his artistic skills. The canvas is signed and dated F: V: M. 1756, and measures 53.5 by 42.2 centimetres. It was bought for the museum in 1959.",spots=[
+sp(0.5,0.35,0.13,"The young woman","This is not a portrait but an idealized, imaginary young woman, with a calm gaze and dark curled hair. She is painted in grey tones."),
+sp(0.5,0.12,0.2,"The straw hat","A broad hat with a ribbon and flowers sits on her head. The brown, grey and white tones imitate graphic art such as a print."),
+sp(0.5,0.52,0.1,"The pearl necklace","A string of pearls lies at her neck above the pale dress. The painterly device shows off the skills of Van der Mijn. It is the one bright accent at her throat."),
+sp(0.15,0.62,0.12,"The ribbon and veil","A small ribbon bow and a thin veil fall at the left side of her shoulder. They are painted in soft strokes in grey tones."),
+sp(0.5,0.8,0.2,"The loose dress","A loose pale dress with soft folds fills the lower half of the canvas. The tones are brown, grey and white. They are shaped with quick brushstrokes."),
+sp(0.08,0.97,0.06,"The signature","The canvas is signed and dated F: V: M. 1756 at the lower left. Van der Mijn moved to London as a child. It is a small mark in the corner.")])
+
+N['RM200110490']=dict(src=[["Rijksmuseum: The Music Lesson", "https://www.rijksmuseum.nl/en/collection/object/SK-A-4037--0b828a19abfc28d7158d9dbfa74275ae"]],about="Two women are rehearsing a duet for guitar and voice under the guidance of a music teacher. Given that women were not supposed to become professional musicians at that time, they usually received musical training in the home. Recitals also took place there.\nWind instruments were not considered suitable for women, but singing, or playing the piano, harp and guitar were. The panel is signed L. Moritz, dates from 1808, and measures 47 by 53 centimetres. It was bought for the museum in 1960. The scene is set in a domestic room at the start of the nineteenth century.",spots=[
+sp(0.3,0.55,0.15,"The singer","One woman, seen from behind in a long white dress, stands and sings. The women rehearse a duet for guitar and voice. Her arm is raised as she sings, and her hair is pinned up."),
+sp(0.62,0.65,0.13,"The guitarist","The second woman sits and plays the guitar. Women were not supposed to become professional musicians, so they received training in the home. She wears a brown gown with a blue ribbon."),
+sp(0.5,0.35,0.1,"The music teacher","A music teacher stands behind the women and guides the rehearsal with a raised hand. Wind instruments were not considered suitable for women. He is dressed in a dark coat and looks at the singer."),
+sp(0.45,0.62,0.1,"The table with music","A table with sheets of music and a green cloth stands between the figures. Singing and playing the guitar were suitable for women. The women gather around it."),
+sp(0.85,0.55,0.12,"The tall window","A tall window lets pale light into the room at the right. Recitals also took place in the home. It is framed by tall pilasters."),
+sp(0.9,0.93,0.08,"Music on the floor","Sheets and a case lie on the floor at the lower right. The panel is signed L. Moritz and dated 1808. A rug lies beneath them.")])

@@ -1,0 +1,49 @@
+{
+ "id": "RM200110519",
+ "src": "rijks",
+ "museum": "Rijksmuseum",
+ "acc": "SK-A-4271",
+ "url": "https://www.rijksmuseum.nl/en/collection/object/SK-A-4271--787c88d5576082a405a27a4ea4eca82a",
+ "title": "View of the Island of Itamaracá, Brazil",
+ "date": "1637",
+ "y0": 1637,
+ "y1": 1637,
+ "culture": [
+  "Dutch"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "height 63.5 cm x width 89.5 cm",
+ "dims": {
+  "unframed": {
+   "height": 0.635,
+   "width": 0.895
+  }
+ },
+ "desc": "This is the earliest known painting of Post, made on 3 November 1637. At first Johan Maurits wanted to build the new capital on the island of Itamaracá. The group of men, including two enslaved, in the foreground are probably exploring the island. On the hill across the water lies Schoppestad, with on the right Fort Oranje, which can still be visited today.",
+ "prov": [],
+ "ins": [
+  "inscription: ‘Het Eijlant I. Tamaraca gelijck hetselve int Zuijden verthoont, de stadt legt boven op de Berg beneden is het Fort Orangien; het welcke leit inden mont van de Zee, op dese manier sitten de Portugisen de peert.’",
+  "signature and date: ‘F. Post 1637 D3’"
+ ],
+ "exh": [],
+ "dyk": "",
+ "credit": "",
+ "creators": [
+  {
+   "description": "Frans Jansz Post (1612–1680)",
+   "role": "painter",
+   "attr": "painter: Frans Jansz Post",
+   "birth_year": "1612",
+   "death_year": "1680",
+   "rid": "2101266"
+  }
+ ],
+ "img": "https://iiif.micr.io/XcAqL/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": [
+  "canvas",
+  "oil paint (paint)"
+ ]
+}

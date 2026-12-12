@@ -1,0 +1,48 @@
+{
+ "id": "RM200110888",
+ "src": "rijks",
+ "museum": "Rijksmuseum",
+ "acc": "SK-C-537",
+ "url": "https://www.rijksmuseum.nl/en/collection/object/SK-C-537--6ac1299bd274e6ed8cbbfd660b9ef41f",
+ "title": "The Sculpture Gallery of the Felix Meritis Society",
+ "date": "1806–1809",
+ "y0": 1806,
+ "y1": 1809,
+ "culture": [
+  "Dutch"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "height 100 cm x width 133 cm",
+ "dims": {
+  "unframed": {
+   "height": 1.0,
+   "width": 1.33
+  }
+ },
+ "desc": "In the sculpture gallery of the Felix Meritis Society, plaster casts of sculptures from Roman museums and the Musée Napoléon in Paris were exhibited against pale blue walls. De Lelie, a member of the society, portrayed himself from the back amidst the commis-sioners and directors of the scoiety’s departments.",
+ "prov": [],
+ "ins": [
+  "signature: ‘A. de Lelie’"
+ ],
+ "exh": [],
+ "dyk": "",
+ "credit": "On loan from the City of Amsterdam",
+ "creators": [
+  {
+   "description": "Adriaan de Lelie (1755–1820)",
+   "role": "painter",
+   "attr": "painter: Adriaan de Lelie",
+   "birth_year": "1755",
+   "death_year": "1820",
+   "rid": "2102124"
+  }
+ ],
+ "img": "https://iiif.micr.io/XJgOb/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": [
+  "canvas",
+  "oil paint (paint)"
+ ]
+}
