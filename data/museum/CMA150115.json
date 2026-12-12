@@ -1,0 +1,67 @@
+{
+ "id": "CMA150115",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1980.37",
+ "url": "https://clevelandart.org/art/1980.37",
+ "title": "Kitchen Utensils with Leeks, Fish, and Eggs",
+ "date": "c. 1734",
+ "y0": 1729,
+ "y1": 1739,
+ "culture": [
+  "France"
+ ],
+ "tech": "oil on canvas",
+ "dept": "European Painting and Sculpture",
+ "tomb": "Kitchen Utensils with Leeks, Fish, and Eggs, c. 1734. Jean-Siméon Chardin (French, 1699–1779). Oil on canvas; framed: 52.5 x 60.5 x 7.5 cm (20 11/16 x 23 13/16 x 2 15/16 in.); unframed: 32.2 x 40.7 cm (12 11/16 x 16 in.). The Cleveland Museum of Art, Leonard C. Hanna Jr. Fund, 1980.37",
+ "dim": "Framed: 52.5 x 60.5 x 7.5 cm (20 11/16 x 23 13/16 x 2 15/16 in.); Unframed: 32.2 x 40.7 cm (12 11/16 x 16 in.)",
+ "dims": {
+  "framed": {
+   "height": 0.525,
+   "height_inch": 20,
+   "height_inch_fraction": 0.6875,
+   "width": 0.605,
+   "width_inch": 23,
+   "width_inch_fraction": 0.8125,
+   "depth": 0.075,
+   "depth_inch": 2,
+   "depth_inch_fraction": 0.9375
+  },
+  "unframed": {
+   "height": 0.322,
+   "height_inch": 12,
+   "height_inch_fraction": 0.6875,
+   "width": 0.407,
+   "width_inch": 16,
+   "width_inch_fraction": 0.0
+  }
+ },
+ "desc": "Chardin was already famous by 1730, when he began to paint small, sparse still lifes of kitchen utensils. He often used the same elements in his compositions, varying slightly the position of the objects and adding or subtracting a utensil—always carefully placing each in relation to the rest to achieve a balanced design. Chardin was the contemporary of François Boucher (1703–1770) and he taught Jean-Honoré Fragonard (1732–1806), but his work is a contrast to theirs, representing the naturalistic tendency that persisted alongside the more fashionable lightness, grace, and playfulness of the Rococo. Chardin discovered a hidden poetry in even the most humble objects, bringing the viewer into an earthly world experienced with directness and simplicity.",
+ "prov": [
+  "Probably Baron Maurice Sigismund Sulzbach [1853-1922], Paris, France",
+  "Charlotte de Castellan, Comtesse de Forges",
+  "(David Carritt, Ltd., London, sold to the Cleveland Museum of Art)",
+  "The Cleveland Museum of Art, Cleveland, Ohio"
+ ],
+ "ins": [
+  "Signed lower right: \"Chardin\""
+ ],
+ "exh": [
+  "Year in Review: 1980 . The Cleveland Museum of Art (organizer) (June 24-July 19, 1981).",
+  "Conserving the Past for the Future . The Cleveland Museum of Art, Cleveland, OH (organizer) (March 4-May 6, 2001).",
+  "Masterworks from The Phillips Collection . The Cleveland Museum of Art, Cleveland, OH (organizer) (February 20-May 29, 2005).",
+  "Chardin, 1699-1779 , Grand Palais, Paris, France (January 29-April 30, 1979); Cleveland Museum of Art, Cleveland, OH (June 6-Aug. 12, 1979); Museum of Fine Arts, Boston, MA (September 11- November 19, 1979)."
+ ],
+ "dyk": "",
+ "credit": "Leonard C. Hanna Jr. Fund",
+ "creators": [
+  {
+   "description": "Jean-Siméon Chardin (French, 1699–1779)",
+   "role": "artist",
+   "birth_year": "1699",
+   "death_year": "1779"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1980.37/1980.37_print.jpg",
+ "series": null
+}

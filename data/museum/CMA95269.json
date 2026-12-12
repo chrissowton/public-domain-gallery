@@ -1,0 +1,69 @@
+{
+ "id": "CMA95269",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1916.1041",
+ "url": "https://clevelandart.org/art/1916.1041",
+ "title": "Portrait of Jane Hoskyns",
+ "date": "c. 1778–1780",
+ "y0": 1778,
+ "y1": 1780,
+ "culture": [
+  "England, 18th century"
+ ],
+ "tech": "oil on canvas",
+ "dept": "European Painting and Sculpture",
+ "tomb": "Portrait of Jane Hoskyns, c. 1778–1780. George Romney (British, 1734–1802). Oil on canvas; framed: 102 x 89 x 10.5 cm (40 3/16 x 35 1/16 x 4 1/8 in.); unframed: 69.8 x 59 cm (27 1/2 x 23 1/4 in.). The Cleveland Museum of Art, Gift of Mr. and Mrs. J. H. Wade, 1916.1041",
+ "dim": "Framed: 102 x 89 x 10.5 cm (40 3/16 x 35 1/16 x 4 1/8 in.); Unframed: 69.8 x 59 cm (27 1/2 x 23 1/4 in.)",
+ "dims": {
+  "framed": {
+   "height": 1.02,
+   "height_inch": 40,
+   "height_inch_fraction": 0.1875,
+   "width": 0.89,
+   "width_inch": 35,
+   "width_inch_fraction": 0.0625,
+   "depth": 0.105,
+   "depth_inch": 4,
+   "depth_inch_fraction": 0.125
+  },
+  "unframed": {
+   "height": 0.698,
+   "height_inch": 27,
+   "height_inch_fraction": 0.5,
+   "width": 0.59,
+   "width_inch": 23,
+   "width_inch_fraction": 0.25
+  }
+ },
+ "desc": "The sitter married Sir John Read in 1774, who also sat for a portrait by the artist in 1788. Born in Lancashire, Romney first apprenticed in his father’s cabinetmaker’s shop. He worked in the north of England until 1762, when he settled in London. There he became a successful portraitist, alongside Joshua Reynolds and Thomas Gainsborough. As with many successful portraitists, his heart lay elsewhere and he dreamed of making history paintings, but his plans for grandiose compositions rarely advanced beyond drawings.",
+ "prov": [
+  "Sir John Chandos Reade (the sitter's son)",
+  "Shipton Court (sale: Christie's London, 13 July 1895, no. 14)",
+  "(A. Tooth, London, 1895)",
+  "Mr. and Mrs. J. H. Wade",
+  "Sir John Chandos Reade, Seventh Bart. (1785-1868), Shipton Court, Axon, England (sold, Christie’s, London, July 13, 1895, no. 14, to Tooth and Sons, London);",
+  "Tooth and Sons (London, England), sold to Mr. and Mrs. J.H. Wade, 1895",
+  "1895-1916 Mr. and Mrs. J.H. Wade (Gates Mills, Ohio), by gift to the Cleveland Museum of Art, 1916.",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [],
+ "exh": [
+  "The Twentieth Anniversary Exhibition: The Official Art Exhibit of the Great Lakes Exposition . The Cleveland Museum of Art, Cleveland, OH (organizer) (June 26-October 4, 1936).",
+  "The Silver Jubilee Exhibition . The Cleveland Museum of Art, Cleveland, OH (organizer) (June 23-September 28, 1941).",
+  "British Gallery Reinstallation (June 2020) . The Cleveland Museum of Art (organizer).",
+  "Cleveland Art Loan Exposition . Cleveland Museum of Art, Cleveland, OH (November 25-December 17, 1913)."
+ ],
+ "dyk": "",
+ "credit": "Gift of Mr. and Mrs. J. H. Wade",
+ "creators": [
+  {
+   "description": "George Romney (British, 1734–1802)",
+   "role": "artist",
+   "birth_year": "1734",
+   "death_year": "1802"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1916.1041/1916.1041_print.jpg",
+ "series": null
+}

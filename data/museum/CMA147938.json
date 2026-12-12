@@ -1,0 +1,69 @@
+{
+ "id": "CMA147938",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1974.39",
+ "url": "https://clevelandart.org/art/1974.39",
+ "title": "Interior of the Pantheon, Rome",
+ "date": "1747",
+ "y0": 1747,
+ "y1": 1747,
+ "culture": [
+  "Italy"
+ ],
+ "tech": "oil on canvas",
+ "dept": "European Painting and Sculpture",
+ "tomb": "Interior of the Pantheon, Rome, 1747. Giovanni Paolo Panini (Italian, 1691–1765). Oil on canvas; framed: 147.5 x 120 x 5 cm (58 1/16 x 47 1/4 x 1 15/16 in.); unframed: 127 x 97.8 cm (50 x 38 1/2 in.). The Cleveland Museum of Art, Purchase from the J. H. Wade Fund, 1974.39",
+ "dim": "Framed: 147.5 x 120 x 5 cm (58 1/16 x 47 1/4 x 1 15/16 in.); Unframed: 127 x 97.8 cm (50 x 38 1/2 in.)",
+ "dims": {
+  "framed": {
+   "height": 1.475,
+   "height_inch": 58,
+   "height_inch_fraction": 0.0625,
+   "width": 1.2,
+   "width_inch": 47,
+   "width_inch_fraction": 0.25,
+   "depth": 0.05,
+   "depth_inch": 1,
+   "depth_inch_fraction": 0.9375
+  },
+  "unframed": {
+   "height": 1.27,
+   "height_inch": 50,
+   "height_inch_fraction": 0.0,
+   "width": 0.978,
+   "width_inch": 38,
+   "width_inch_fraction": 0.5
+  }
+ },
+ "desc": "Created as a temple under the Roman emperor Hadrian around the year AD 125, the Pantheon became a Christian church in 609. Significant restoration took place in the early 1700s, a period of renewed attention to early Christian monuments. The site was a major monument of antiquity, an active church, and its portico, visible through the door, held the most important art fair in the city. Panini shows the complexity of this public space by representing foreign tourists, local churchgoers, Roman nobles, and artists mingling under the dome.",
+ "prov": [
+  "Tyrwhitt-Drake (\"Shardeloes,\" Amersham, Buckinghamshire, UK) (sold, Christie’s, London, July 25, 1952, no. 148, to Reder)",
+  "1952 - Reder",
+  "David Koetser (New York, New York)",
+  "- 1969 Walter P. Chrysler",
+  "1969 - 1974 Eugene V. Thaw (New York, New York), sold to the Cleveland Museum of Art."
+ ],
+ "ins": [
+  "Signed lower left: \"ROMAE / [I] P. PANINI. 1747.\""
+ ],
+ "exh": [
+  "Year in Review: 1974 . The Cleveland Museum of Art, Cleveland, OH (organizer) (March 11-April 6, 1975).",
+  "Collecting Drawings in England . The Cleveland Museum of Art, Cleveland, OH (organizer) (November 3, 1987-January 17, 1988).",
+  "The Persistence of Geometry: Form, Content and Culture in the Collection of the Cleveland Museum of Art . Museum of Contemporary Art Cleveland (MOCA), Cleveland, OH (June 9-August 20, 2006).",
+  "Gallery One 2012 . The Cleveland Museum of Art, Cleveland, OH (organizer) (December 12, 2012-March 5, 2017).",
+  "Year in Review for 1974. The Cleveland Museum of Art, Cleveland, OH (organizer) (March 11-April 6, 1975)."
+ ],
+ "dyk": "Panini's depictions of contemporary and ancient Rome were popular with foreigners who visited the city on their Grand Tours.",
+ "credit": "Purchase from the J. H. Wade Fund",
+ "creators": [
+  {
+   "description": "Giovanni Paolo Panini (Italian, 1691–1765)",
+   "role": "artist",
+   "birth_year": "1691",
+   "death_year": "1765"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1974.39/1974.39_print.jpg",
+ "series": null
+}

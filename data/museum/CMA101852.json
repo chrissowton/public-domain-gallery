@@ -1,0 +1,75 @@
+{
+ "id": "CMA101852",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1920.514",
+ "url": "https://clevelandart.org/art/1920.514",
+ "title": "Portrait of Mrs. George Collier",
+ "date": "18th century",
+ "y0": 1700,
+ "y1": 1799,
+ "culture": [
+  "England, 18th century"
+ ],
+ "tech": "oil on canvas",
+ "dept": "European Painting and Sculpture",
+ "tomb": "Portrait of Mrs. George Collier, 18th century. Follower of Joshua Reynolds (British, 1723–1792). Oil on canvas; framed: 112 x 101 x 12 cm (44 1/8 x 39 3/4 x 4 3/4 in.); unframed: 80 x 67.3 cm (31 1/2 x 26 1/2 in.). The Cleveland Museum of Art, Gift of J. H. Wade, 1920.514",
+ "dim": "Framed: 112 x 101 x 12 cm (44 1/8 x 39 3/4 x 4 3/4 in.); Unframed: 80 x 67.3 cm (31 1/2 x 26 1/2 in.)",
+ "dims": {
+  "framed": {
+   "height": 1.12,
+   "height_inch": 44,
+   "height_inch_fraction": 0.125,
+   "width": 1.01,
+   "width_inch": 39,
+   "width_inch_fraction": 0.75,
+   "depth": 0.12,
+   "depth_inch": 4,
+   "depth_inch_fraction": 0.75
+  },
+  "unframed": {
+   "height": 0.8,
+   "height_inch": 31,
+   "height_inch_fraction": 0.5,
+   "width": 0.673,
+   "width_inch": 26,
+   "width_inch_fraction": 0.5
+  }
+ },
+ "desc": "Given to the Cleveland Museum in 1920 by the collector Jeptha H. Wade, this painting was thought to be an authentic work by Joshua Reynolds. However, after considerable study, the museum attributed it to a follower of Reynolds working in a similar style around the same time. This portrait depicts the wife of the captain (and later admiral) George Collier. The artist draws an analogy between this woman and Lesbia, a married woman who provided much artistic inspiration for the Roman poet Catullus (c. 84–c. 54 BC). The poet's writings document a love affair with Lesbia, and one poem in particular documents the death of the woman's beloved pet sparrow. The viewer can barely see the sparrow in this painting, since it lies on a table partially obscured by her right elbow. The muted colors evoke a sense of melancholy as the woman mourns with her head turned away from the viewer.",
+ "prov": [
+  "(possibly Mary Horneck Gwynn, sister in law of the sitter (1823)",
+  "Sir William W. Knighton, Hampshire (1864, Christie's, London sale 21 May, 1885, no. 457",
+  "Mrs. Adelaide Ross",
+  "J. H. Wade, Cleveland (by 1913)",
+  "Possib;y Mrs. George Collier, possibly by inheritance to her sister-in-law, Mary Horneck Gwynn,",
+  "Possibly Mary Horneck Gwynn",
+  "William Wellesley Knighton, 2nd Bt., 1836-1855 (London, England, and Blendworth Lodge, Hampshire, England), upon his death, held in trust by the estate",
+  "Estate of William Wellesley Knighton, sold, Christie's, London, May 21, 1885, lot 457",
+  "Mrs. Adelaide Ross (Stachelberg, New York)",
+  "Jeptha Homer Wade, 1857-1926 (Cleveland, Ohio), by gift to the Cleveland Museum of Art, 1920."
+ ],
+ "ins": [],
+ "exh": [
+  "The Twentieth Anniversary Exhibition: The Official Art Exhibit of the Great Lakes Exposition . The Cleveland Museum of Art, Cleveland, OH (organizer) (June 26-October 4, 1936).",
+  "The Silver Jubilee Exhibition . The Cleveland Museum of Art, Cleveland, OH (organizer) (June 23-September 28, 1941).",
+  "London, British Insititution, 1823, no. 50.",
+  "London, British Insititution, 1864, no. 148.",
+  "London Grosvenor Gallery, 1884, no. 134.",
+  "Cleveland, Nov 25-Dec. 17, 1913: \"Cleveland Art Loan Exhibition,' no. 145 b.",
+  "CMA, 1936: \"Twentieth Anniversary Exhibition,\" no. 234.",
+  "Pittsburgh, Carnegie Institute, 1938: \"Survey of English Painting,\" no. 19."
+ ],
+ "dyk": "",
+ "credit": "Gift of J. H. Wade",
+ "creators": [
+  {
+   "description": "Joshua Reynolds (British, 1723–1792)",
+   "role": "artist",
+   "birth_year": "1723",
+   "death_year": "1792"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1920.514/1920.514_print.jpg",
+ "series": null
+}

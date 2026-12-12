@@ -1,0 +1,69 @@
+{
+ "id": "CMA148861",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1976.97.1",
+ "url": "https://clevelandart.org/art/1976.97.1",
+ "title": "The Colonnade of Saint Peter's, Rome, during the Conclave",
+ "date": "c.1769",
+ "y0": 1764,
+ "y1": 1774,
+ "culture": [
+  "France"
+ ],
+ "tech": "oil on canvas",
+ "dept": "European Painting and Sculpture",
+ "tomb": "The Colonnade of Saint Peter's, Rome, during the Conclave, c.1769. Hubert Robert (French, 1733–1808). Oil on canvas; framed: 56 x 47.5 x 6 cm (22 1/16 x 18 11/16 x 2 3/8 in.); unframed: 42.6 x 33.4 cm (16 3/4 x 13 1/8 in.). The Cleveland Museum of Art, Mr. and Mrs. William H. Marlatt Fund, 1976.97.1",
+ "dim": "Framed: 56 x 47.5 x 6 cm (22 1/16 x 18 11/16 x 2 3/8 in.); Unframed: 42.6 x 33.4 cm (16 3/4 x 13 1/8 in.)",
+ "dims": {
+  "framed": {
+   "height": 0.56,
+   "height_inch": 22,
+   "height_inch_fraction": 0.0625,
+   "width": 0.475,
+   "width_inch": 18,
+   "width_inch_fraction": 0.6875,
+   "depth": 0.06,
+   "depth_inch": 2,
+   "depth_inch_fraction": 0.375
+  },
+  "unframed": {
+   "height": 0.426,
+   "height_inch": 16,
+   "height_inch_fraction": 0.75,
+   "width": 0.334,
+   "width_inch": 13,
+   "width_inch_fraction": 0.125
+  }
+ },
+ "desc": "Hubert Robert studied and worked in Italy from 1754–65. Upon returning to Paris, he entered the Royal Academy as an architectural painter and full member in 1766. His time in Italy would prove to be influential and classical architectural subjects would dominate his subsequent oeuvre. Interior of the Colonnade of St. Peter's is based on a drawing dated 1758, the same year that Pope Clement XIII Rezzonico was elected. Given his interest in classical subjects, Robert has antiquated his subject by aging the condition of the columns and including a soldier dressed in ancient Roman armor. Similarly, Robert imaginatively portrays the Grotto of Posillipo. Measuring over 2000 feet in length, this tunnel was carved from the volcanic rock by ancient Romans to connect Naples with Pozzuoli. While this passageway was improved by repaving and reinforcing the arches during the reign of Charles III of Naples (1734–59), this structure was never the grand tunnel Robert depicts with coffered vaults and engaged columns.",
+ "prov": [
+  "Denis-Pierre Papillon de la Ferte",
+  "Marius Paulme (sold, Paris, Galerie Georges Petit, November 22, 1923, lots 76 and 77, to Henri Boudonneau)",
+  "1923 - 1949 Henri Boudonneau (Paris, France), by inheritance to his son, Rene Boudonneau, 1949",
+  "1949 - 1961 Rene Boudonneau, by inheritance to his wife, Mme S. A. Boudonneau, 1961",
+  "1961 - 1974 Mme S. A. Boudonneau (Geneva, Switzerland) (sold, Christie's, London, December 13, 1974, lot 146, to Gallerie Cailleux",
+  "1974 - 1976 Gallery Cailleux (Paris, France) sold to the Cleveland Museum of Art, 1976."
+ ],
+ "ins": [
+  "back of the original canvas : Mr de/Laferté"
+ ],
+ "exh": [
+  "Paris, Salon of 1769, nos. 95 and 96.",
+  "Paris, Galerie Charpentier, June 1922: \"Hubert Robert et Louis Moreau,\" cat. nos. 31 and 32.",
+  "Paris, Galerie Cailleux, 1975: \"Eloge del'ovale,\" cat. nos. 26 and 27, repr.",
+  "CMA, February 1977: \"Year in Review,\" cat., Bull., LXIV (Feb. 1977), p. 49, nos. 41 and 42, illus."
+ ],
+ "dyk": "",
+ "credit": "Mr. and Mrs. William H. Marlatt Fund",
+ "creators": [
+  {
+   "description": "Hubert Robert (French, 1733–1808)",
+   "role": "artist",
+   "birth_year": "1733",
+   "death_year": "1808"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1976.97.1/1976.97.1_print.jpg",
+ "series": null
+}

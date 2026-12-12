@@ -1,0 +1,70 @@
+{
+ "id": "CMA147479",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1973.212",
+ "url": "https://clevelandart.org/art/1973.212",
+ "title": "Pan and Syrinx",
+ "date": "1720",
+ "y0": 1720,
+ "y1": 1720,
+ "culture": [
+  "France"
+ ],
+ "tech": "oil on canvas",
+ "dept": "European Painting and Sculpture",
+ "tomb": "Pan and Syrinx, 1720. Jean François de Troy (French, 1679–1752). Oil on canvas; framed: 123.5 x 159.5 x 12 cm (48 5/8 x 62 13/16 x 4 3/4 in.); unframed: 106 x 139 cm (41 3/4 x 54 3/4 in.). The Cleveland Museum of Art, Mr. and Mrs. William H. Marlatt Fund, 1973.212",
+ "dim": "Framed: 123.5 x 159.5 x 12 cm (48 5/8 x 62 13/16 x 4 3/4 in.); Unframed: 106 x 139 cm (41 3/4 x 54 3/4 in.)",
+ "dims": {
+  "framed": {
+   "height": 1.235,
+   "height_inch": 48,
+   "height_inch_fraction": 0.625,
+   "width": 1.595,
+   "width_inch": 62,
+   "width_inch_fraction": 0.8125,
+   "depth": 0.12,
+   "depth_inch": 4,
+   "depth_inch_fraction": 0.75
+  },
+  "unframed": {
+   "height": 1.06,
+   "height_inch": 41,
+   "height_inch_fraction": 0.75,
+   "width": 1.39,
+   "width_inch": 54,
+   "width_inch_fraction": 0.75
+  }
+ },
+ "desc": "Subjects drawn from classical mythology posed a challenge for painters: they demanded skill in depicting the human body in complex poses, as well as knowledge of ancient texts and an ability to interpret them imaginatively. Jean François de Troy’s rich colors and voluptuous figure types were ideal for depicting the sorts of mythological subjects favored by his elite patrons, which generally focused on themes of love. In a myth recounted in the Roman poet Ovid’s Metamorphoses , the nymph Syrinx fled from the lecherous advances of the god Pan. Trapped at the edge of a river, she begged for a way to escape, and the gods transformed her into reeds. Pan later gathered these reeds to form the pan pipes, the musical instrument forever associated with him.",
+ "prov": [
+  "The Cleveland Museum of Art, Cleveland, Ohio",
+  "(Herner Wengraf/Old Masters Galleries, London, sold to the Cleveland Museum of Art)",
+  "(Christie’s, London, sale, June 29, 1973, no. 93, sold to Herner Wengraf)",
+  "George Ortiz [1927-2013], Geneva, consigned to Christie’s",
+  "Graziella Patiño de Ortiz-Linares [b. c. 1908-1980], to her son, George Ortiz",
+  "Page?1",
+  "(Galerie Charpentier, Paris, Chaix d’Est-Ange sale, Dec. 11, 1934, lot 46, sold to “Page”)",
+  "Family of Gustave Chaix d’Est-Ange III, consigned to Galerie Charpentier",
+  "Gustave Chaix d’Est-Ange III [1863-1923], by descent to his family",
+  "Jeanne Sipière Chaix d’Est-Ange [1843-1917], to her son, Gustave Chaix d’Est-Ange III"
+ ],
+ "ins": [
+  "Signed lower center: \"De Troy 1720\""
+ ],
+ "exh": [
+  "Year in Review: 1973 . The Cleveland Museum of Art, Cleveland, OH (organizer) (January 30-March 17, 1974)."
+ ],
+ "dyk": "",
+ "credit": "Mr. and Mrs. William H. Marlatt Fund",
+ "creators": [
+  {
+   "description": "Jean François de Troy (French, 1679–1752)",
+   "role": "artist",
+   "birth_year": "1679",
+   "death_year": "1752"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1973.212/1973.212_print.jpg",
+ "series": null
+}

@@ -1,0 +1,62 @@
+{
+ "id": "CMA130161",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1952.540",
+ "url": "https://clevelandart.org/art/1952.540",
+ "title": "Summer",
+ "date": "c. 1720–36",
+ "y0": 1720,
+ "y1": 1736,
+ "culture": [
+  "France"
+ ],
+ "tech": "oil on canvas",
+ "dept": "European Painting and Sculpture",
+ "tomb": "Summer, c. 1720–36. Jean-Baptiste Pater (French, 1695–1736). Oil on canvas; framed: 76.5 x 66 x 9 cm (30 1/8 x 26 x 3 9/16 in.); unframed: 65.3 x 53.5 cm (25 11/16 x 21 1/16 in.). The Cleveland Museum of Art, Gift of Harry D. Kendrick, 1952.540",
+ "dim": "Framed: 76.5 x 66 x 9 cm (30 1/8 x 26 x 3 9/16 in.); Unframed: 65.3 x 53.5 cm (25 11/16 x 21 1/16 in.)",
+ "dims": {
+  "framed": {
+   "height": 0.765,
+   "height_inch": 30,
+   "height_inch_fraction": 0.125,
+   "width": 0.66,
+   "width_inch": 26,
+   "width_inch_fraction": 0.0,
+   "depth": 0.09,
+   "depth_inch": 3,
+   "depth_inch_fraction": 0.5625
+  },
+  "unframed": {
+   "height": 0.653,
+   "height_inch": 25,
+   "height_inch_fraction": 0.6875,
+   "width": 0.535,
+   "width_inch": 21,
+   "width_inch_fraction": 0.0625
+  }
+ },
+ "desc": "Spring and Summer are two scenes from a series of the four seasons. Both Autumn and Winter are now in the Museu d'Art de Catalunya in Barcelona. These landscapes were originally a part of a screen or a decorative panel, as indicated by their floral borders and oval shape. The setting of Spring is believed to be the grounds of Montmorency, the country estate of Pierre Crozat (1665-1740), a wealthy financier and art collector in early eighteenth-century Paris. The walkway is very similar to other scenes by Watteau known to depict the estate of his close friend and patron Crozat. As a student of Watteau, Pater would have also been familiar with this setting. Summer counters Spring 's aristocratic leisure by depicting rural labor. However, befitting the work's decorative origins, Pater's scene belongs to the tradition of the timeless pastoral. More idyllic than a statement about class differences, the reapers peacefully gather sheaves of wheat as shepherds rest with their flocks in the foreground.",
+ "prov": [
+  "Victor-Amédée, prince de Carignan, 1690-1741 (Paris, France)",
+  "possibly claimed by L. J. Landrin (Paris, France), 1736",
+  "Duc de Choiseul et Mantachef",
+  "Wildenstein, Paris",
+  "Henry G. Dalton, Cleveland",
+  "Harry E. Kendrick (Cleveland, Ohio), by gift to the Cleveland Museum of Art, 1952."
+ ],
+ "ins": [],
+ "exh": [],
+ "dyk": "",
+ "credit": "Gift of Harry D. Kendrick",
+ "creators": [
+  {
+   "description": "Jean-Baptiste Pater (French, 1695–1736)",
+   "role": "artist",
+   "birth_year": "1695",
+   "death_year": "1736"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1952.540/1952.540_print.jpg",
+ "series": null
+}

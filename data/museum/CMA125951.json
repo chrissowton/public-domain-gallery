@@ -1,0 +1,71 @@
+{
+ "id": "CMA125951",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1948.183",
+ "url": "https://clevelandart.org/art/1948.183",
+ "title": "Portrait of a Woman",
+ "date": "c. 1748",
+ "y0": 1743,
+ "y1": 1753,
+ "culture": [
+  "France"
+ ],
+ "tech": "oil on canvas",
+ "dept": "European Painting and Sculpture",
+ "tomb": "Portrait of a Woman, c. 1748. Jean-Marc Nattier (French, 1685–1766). Oil on canvas; framed: 108 x 92.5 x 11 cm (42 1/2 x 36 7/16 x 4 5/16 in.); unframed: 82 x 65 cm (32 5/16 x 25 9/16 in.). The Cleveland Museum of Art, Gift of the Louis Dudley Beaumont Foundation, 1948.183",
+ "dim": "Framed: 108 x 92.5 x 11 cm (42 1/2 x 36 7/16 x 4 5/16 in.); Unframed: 82 x 65 cm (32 5/16 x 25 9/16 in.)",
+ "dims": {
+  "framed": {
+   "height": 1.08,
+   "height_inch": 42,
+   "height_inch_fraction": 0.5,
+   "width": 0.925,
+   "width_inch": 36,
+   "width_inch_fraction": 0.4375,
+   "depth": 0.11,
+   "depth_inch": 4,
+   "depth_inch_fraction": 0.3125
+  },
+  "unframed": {
+   "height": 0.82,
+   "height_inch": 32,
+   "height_inch_fraction": 0.3125,
+   "width": 0.65,
+   "width_inch": 25,
+   "width_inch_fraction": 0.5625
+  }
+ },
+ "desc": "Jean-Marc Nattier was a favorite portraitist of King Louis XV of France. He held the lucrative position as the court painter for Queen Mary Lesczynski, the daughter of the exiled king of Poland. The portrait was long thought to be of Madame Henriette de France, one of the daughters of Louis XV and Queen Mary Lesczynski, but this identification is no longer accepted and the sitter remains unknown. There has been considerable confusion over the identity of many of Nattier's sitters, as they tend to conform to an idealized concept of female beauty.",
+ "prov": [
+  "Maurice de Talleyrand-Perigord, Duc de Dino, Paris, France, to second wife, Ms. Adele Livingston Sampson",
+  "Ms. Adele Livingston Sampson, by descent to her daughter, Mrs. Frederick H. Allen",
+  "Mr. and Mrs. Frederick H. Allen, Pelham Manor, New York, from whom purchased by Duveen Brothers",
+  "Duveen Brothers (New York, NY), sold to Commodore and Mrs. Louis Dudley Beaumont",
+  "Commodore and Mrs. Louis Dudley Beaumont, Cap d'Antibes, France",
+  "Louis Dudley Beaumont Foundation, by gift to the Cleveland Museum of Art, 1948.",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [],
+ "exh": [
+  "35th Anniversary Exhibition . The Cleveland Museum of Art, Cleveland, OH (organizer) (June 20-September 30, 1951).",
+  "Artlens Exhibition 2019 . The Cleveland Museum of Art, Cleveland, OH (organizer).",
+  "New York World's Fair: Pavilion of France, 1939: \"Five Centuries of History Mirrored in Five Centuries of French Art.\" Cat. no. 212.",
+  "Columbus (Ohio) Gallery of Fine Arts, October 1-November 5, 1950: \"Twentieth-Anniversary Celebration,\" cat. no. 23.",
+  "University of Michigan Museum of Art, (Ann Arbor), Nov. 1-Nov. 28, 1951: \"Italian, Spanish, and French Paintings of the 17th and 18th Centuries,\" cat. no. 40. Grand Rapids (Michigan) Art Gallery, Dec. 12, 1951-Jan 9, 1952.",
+  "Tulsa, Oklahoma, Philbrook Art Center, April-May, 1953: \"18th and 19th Century French Painting.”",
+  "Art Institute of Zanesville, (Ohio), April 4-April 28, 1954: \"Masterpieces of Paintings Owned by Ohio Museums.”"
+ ],
+ "dyk": "Though the sitters in his portraits often lack individualized traits, Nattier was fervently sought by French aristocratic women.",
+ "credit": "Gift of the Louis Dudley Beaumont Foundation",
+ "creators": [
+  {
+   "description": "Jean-Marc Nattier (French, 1685–1766)",
+   "role": "artist",
+   "birth_year": "1685",
+   "death_year": "1766"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1948.183/1948.183_print.jpg",
+ "series": null
+}

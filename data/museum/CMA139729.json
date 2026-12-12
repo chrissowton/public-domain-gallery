@@ -1,0 +1,71 @@
+{
+ "id": "CMA139729",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1963.502",
+ "url": "https://clevelandart.org/art/1963.502",
+ "title": "Sleep",
+ "date": "c. 1771",
+ "y0": 1766,
+ "y1": 1776,
+ "culture": [
+  "France"
+ ],
+ "tech": "oil on canvas",
+ "dept": "European Painting and Sculpture",
+ "tomb": "Sleep, c. 1771. Jean Bernard Restout (French, 1732–1797). Oil on canvas; framed: 127.5 x 160 x 14 cm (50 3/16 x 63 x 5 1/2 in.); unframed: 97.6 x 130 cm (38 7/16 x 51 3/16 in.). The Cleveland Museum of Art, Leonard C. Hanna Jr. Fund, 1963.502",
+ "dim": "Framed: 127.5 x 160 x 14 cm (50 3/16 x 63 x 5 1/2 in.); Unframed: 97.6 x 130 cm (38 7/16 x 51 3/16 in.)",
+ "dims": {
+  "framed": {
+   "height": 1.275,
+   "height_inch": 50,
+   "height_inch_fraction": 0.1875,
+   "width": 1.6,
+   "width_inch": 63,
+   "width_inch_fraction": 0.0,
+   "depth": 0.14,
+   "depth_inch": 5,
+   "depth_inch_fraction": 0.5
+  },
+  "unframed": {
+   "height": 0.976,
+   "height_inch": 38,
+   "height_inch_fraction": 0.4375,
+   "width": 1.3,
+   "width_inch": 51,
+   "width_inch_fraction": 0.1875
+  }
+ },
+ "desc": "The tradition of painting nude male figures in a studio setting was the cornerstone of artistic practice, teaching artists to depict the human body in complex poses in order to create larger narratives. However, by the late 1700s, some artists began to see these studies as independent works of art. By adding the wings and the poppies, Restout transformed his study into a more specific subject, and he first exhibited the work in a privately organized exhibition in 1783 under the title of Morpheus, the god of sleep.",
+ "prov": [
+  "possibly exhibited at the Paris Salon of 1771, cat. 137 (\"Sommeil, figure d'etude)",
+  "possibly exhibited at the Salon de la Correspondance of 1783, cat. 144 (as \"Morphée\")",
+  "possibly listed as \"Morphée\" in the inventory made at the artist's death, 1797",
+  "(Sold, Boussod, Valadon et Cie., Paris [as attributed to Fragonard])",
+  "(sold, Hotel Drouot, Paris, December 2, 1910, no. 13, as attributed to Fragonard)",
+  "Octave Linet (1870-1962), Paris and Tours, France",
+  "(Octave Linet, sold, Palais Galliera, Paris, March 23, 1963, no. 16, as \"Le genie du sommeil,\" as by François Boucher)",
+  "(Galerie Cailleux, Paris, France), sold to the Cleveland Museum of Art, 1963.",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [],
+ "exh": [
+  "Year in Review (1963) . The Cleveland Museum of Art, Cleveland, OH (organizer) (November 27, 1963-January 5, 1964).",
+  "Gods and Heroes, Baroque Images of Antiquity . Wildenstein & Co., New York, NY (organizer) (October 29, 1968-January 4, 1969).",
+  "A Painting in Focus: Jean-Bernard Restout's Sleep and the French Royal Academy . The Cleveland Museum of Art, Cleveland, OH (organizer) (March 14-May 23, 1999).",
+  "Neoclassicism: A Taste for the Antique, 1720-1790 . Museum of Fine Arts, Houston, Houston, TX (organizer) (March 20-May 30, 2011).",
+  "America Collects Eighteenth-Century French Painting . National Gallery of Art, Washington, DC (organizer) (May 21-August 20, 2017)."
+ ],
+ "dyk": "A source of inspiration for this painting was probably the Roman poet Ovid's Metamorphoses , which describes the god of sleep as living in a cave with sleep-inducing poppies at the entrance.",
+ "credit": "Leonard C. Hanna Jr. Fund",
+ "creators": [
+  {
+   "description": "Jean Bernard Restout (French, 1732–1797)",
+   "role": "artist",
+   "birth_year": "1732",
+   "death_year": "1797"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1963.502/1963.502_print.jpg",
+ "series": null
+}
