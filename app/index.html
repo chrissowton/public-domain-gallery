@@ -1878,7 +1878,7 @@ const STY={
 };
 const WLUM={white:.93,chalk:.9,whitebrick:.9,brick:.3,oldbrick:.5,concrete:.5,timber:.68,travertine:.8};
 function roomIdx(R,gal){const rs=gal.rooms||[];let i=rs.indexOf(R);if(i<0)i=rs.findIndex(x=>x&&R&&x.name===R.name&&x.items&&R.items&&x.items[0]===R.items[0]);return Math.max(0,i)}
-const WD=6,LBL=.6,LGAP=.1,GAP=.85,ENDM=1.3,D0=9,D0S=8,LMIN=4.5,INTRO_W=1.1,INTRO_H=1.3;
+const WD=6,LBL=.42,LGAP=.1,GAP=.85,ENDM=1.3,D0=9,D0S=8,LMIN=4.5,INTRO_W=1.1,INTRO_H=1.3;
 const HANG_LIST=[["classic","Classic line","One row at eye level, a label beside each painting."],["centre","Centre line","Every painting's centre at the same height (1.45 m), as in most museums."],["symmetric","Symmetrical","The largest work in the middle of each wall, matching pairs mirrored either side."],["grid","Grid","Equal rows and columns with identical gaps. Ideal for prints and series."],["cluster","Gallery-wall cluster","One tight, homely group in the middle of each wall."],["salon","Salon picture wall","Packed several rows high, frame to frame, like a 19th-century exhibition."]];
 const HANG_NAME=Object.fromEntries(HANG_LIST.map(([k,t])=>[k,t]));
 const NOLAB=new Set(["salon","grid","cluster"]);
@@ -2262,11 +2262,11 @@ function floorTex(kind,hex){const key="f"+kind+(hex||"");if(TX[key])return TX[ke
   const lh=LBL*.66,lx=ow/2+LGAP+LBL/2;let sy=(ST.dado?1.5:1.42)-cy;if(roomHangNow==="salon"||Math.abs(sy)>oh/2-lh/2)sy=-oh/2+lh/2;it.sy=sy;
   if(lab){
   const LC_=labelCols();const cm=std({color:LC_.bg,roughness:.8,envMapIntensity:.35});cm.userData.own=1;
-  const bm=new THREE.Mesh(new THREE.BoxGeometry(LBL+.016,lh+.016,.006),giltM);bm.position.set(lx,sy,.003);bm.userData.sign=idx;g.add(bm);signs.push(bm);
-  const lsh=new THREE.Mesh(new THREE.PlaneGeometry(LBL+.12,lh+.12),new THREE.MeshBasicMaterial({map:blobTex(),transparent:true,depthWrite:false,opacity:.8}));lsh.material.userData.own=1;lsh.position.set(lx,sy-.02,.002);lsh.userData.sign=idx;g.add(lsh);signs.push(lsh);
-  const card=new THREE.Mesh(new THREE.BoxGeometry(LBL,lh,.008),cm);card.position.set(lx,sy,.0045);card.userData.sign=idx;g.add(card);signs.push(card);
+  const sgl=[];it.sg=sgl;const bm=new THREE.Mesh(new THREE.BoxGeometry(LBL+.016,lh+.016,.006),giltM);bm.position.set(lx,sy,.003);bm.userData.sign=idx;g.add(bm);signs.push(bm);sgl.push(bm);
+  const lsh=new THREE.Mesh(new THREE.PlaneGeometry(LBL+.12,lh+.12),new THREE.MeshBasicMaterial({map:blobTex(),transparent:true,depthWrite:false,opacity:.8}));lsh.material.userData.own=1;lsh.position.set(lx,sy-.02,.002);lsh.userData.sign=idx;g.add(lsh);signs.push(lsh);sgl.push(lsh);
+  const card=new THREE.Mesh(new THREE.BoxGeometry(LBL,lh,.008),cm);card.position.set(lx,sy,.0045);card.userData.sign=idx;g.add(card);signs.push(card);sgl.push(card);
   const lb=labelPlane(r,LBL,lh,LC_);
-  lb.material.userData.own=1;lb.material.userData.ownMap=1;lb.position.set(lx,sy,.0092);lb.userData.sign=idx;g.add(lb);signs.push(lb);}
+  lb.material.userData.own=1;lb.material.userData.ownMap=1;lb.position.set(lx,sy,.0092);lb.userData.sign=idx;g.add(lb);signs.push(lb);sgl.push(lb);}
   it.k=roomK;stops[idx]=mkStop(idx,cwv(pos),rotY+CM.phi,ow,oh,cy);
  }
  // ---------- sculpture ----------
@@ -2305,7 +2305,7 @@ function floorTex(kind,hex){const key="f"+kind+(hex||"");if(TX[key])return TX[ke
   stops[idx]=mkStop(idx,cwv(pos),rotY+CM.phi,Math.max(pw,.9),ph+fh,Math.max(1.3,ph+fh*.6));stops[idx].dist=Math.max(stops[idx].dist,2.4);
   {const s=stops[idx];s.base.set(s.wp.x+s.n.x*s.dist,EYE,s.wp.z+s.n.z*s.dist);s.pos.copy(s.base)}}
  function mkStop(idx,pos,rotY,w,h,cy){const Y=new THREE.Vector3(0,1,0),n=new THREE.Vector3(0,0,1).applyAxisAngle(Y,rotY),rt=new THREE.Vector3(1,0,0).applyAxisAngle(Y,rotY);
-  const dist=Math.min(4.3,Math.max(1.3,Math.max(w,h*.95)*1.2+.5));
+  const dist=Math.min(3.3,Math.max(1,(Math.max(w,h*.95)*1.2+.5)/1.35));
   return{idx,n,wp:new THREE.Vector3(pos.x,0,pos.z),ow:w,oh:h,base:new THREE.Vector3(pos.x+n.x*dist,EYE,pos.z+n.z*dist),rt,shift:w*.22+.3,pos:new THREE.Vector3(pos.x+n.x*dist,EYE,pos.z+n.z*dist),yaw:Math.atan2(n.x,n.z),pitch:Math.atan2(cy-EYE,dist),cy,dist}}
  // screen rectangle of a hung painting (frame included), for placing panels beside it
  function screenRect(i){const it=placed[i];if(!it)return null;const v=new THREE.Vector3();let x0=1e9,y0=1e9,x1=-1e9,y1=-1e9,behind=0;
@@ -2388,7 +2388,7 @@ function floorTex(kind,hex){const key="f"+kind+(hex||"");if(TX[key])return TX[ke
   if(ST.rug&&ST.floor!=="carpet"&&D>=8){const rm=std({map:rugTex(roomK),roughness:1});rm.userData.own=1;const rug=add(new THREE.PlaneGeometry(3.2,Math.min(5.5,D-3)),rm,0,.006,cz);rug.rotation.x=-Math.PI/2}
   if(D>=8&&!(lay.floor&&lay.floor.length)){const SF=ST.sofa&&SOFA[ST.sofa];if(SF){const l=[{m:ST.sofa,len:SF,x:0,z:cz,ry:Math.PI/2,long:1}];if(ST.pillows)l.push({m:"throw_pillows_01",len:.62,x:0,z:cz-.55,y:.42,ry:Math.PI/2,long:1});swapModels(()=>bench(cz),l)}else bench(cz)}
   if(ST.feat==="plants"&&D>=7){const pm=ST.plantM||["potted_plant_02","potted_plant_04"];const pp=[[-(WD/2-.5),z0-.55,1.3],[-(WD/2-.5),z1+.55,1.1]];pp.forEach((p,i)=>{const m=pm[i%pm.length];swapModels(()=>plant(p[0],p[1],p[2]),[{m,h:m==="potted_plant_04"?.8:1.25,x:p[0],z:p[1]}])})}
-  if(ST.rope&&D>=9)roped(k%2?z0-1.5:z1+1.5);
+  
   if(!ST.noGrime){for(const sd of [-1,1]){const gm=new THREE.MeshBasicMaterial({map:grimeTex(),transparent:true,depthWrite:false,opacity:.5,polygonOffset:true,polygonOffsetFactor:-2,polygonOffsetUnits:-2});gm.userData.own=1;const gp=new THREE.Mesh(new THREE.PlaneGeometry(D,H),gm);gp.position.set(sd*(WD/2-.0012),H/2,cz);gp.rotation.y=-sd*Math.PI/2;gp.renderOrder=-2;scene.add(gp)}}
   if(THREE.RectAreaLightUniformsLib){const lw=ST.ceil==="vault"?2.6:ST.ceil==="cove"?WD*.55:WD*.6,ll=D*.75;const L=new THREE.RectAreaLight(ST.ceil==="track"?0xfff6ea:0xfff1dc,(({flat:3.4,pend:3.8,track:4.2,beams:4.2,coffer:4.4,slats:4.6,facet:4.4})[ST.ceil]||5)*ST.amb,lw,ll);L.position.set(0,ST.ceil==="vault"?H+WD/2-.6:H+(ST.ceil==="cove"?.85:0)-.05,cz);L.lookAt(0,0,cz);scene.add(L)}
   else{const L=new THREE.PointLight(0xfff1dc,1.2,18,2);L.position.set(0,H-.4,cz);scene.add(L)}
@@ -2558,8 +2558,8 @@ function floorTex(kind,hex){const key="f"+kind+(hex||"");if(TX[key])return TX[ke
  function go(i,direct){if(!stops.length)return;cur=(i+stops.length)%stops.length;const s=stops[cur],wide=false;closeBase(s);s.pos.copy(s.base);{const it=placed[cur],H=it&&RS[it.k]?RS[it.k].H:ST.H;eyeT=Math.max(1,Math.min(H-.4,s.cy));if(window.onEyeChange)onEyeChange(eyeT)}let k=0;while(!ok(s.pos.x,s.pos.z)&&k++<10)s.pos.addScaledVector(s.rt,-s.shift/10);travel(s.pos,s);setNow()}
  const angD=(a,b)=>{let d=b-a;while(d>Math.PI)d-=2*Math.PI;while(d<-Math.PI)d+=2*Math.PI;return d};
  function setNow(){const el=$("wNow");if(cur<0){el.textContent="Start the tour →";return}el.innerHTML=`${cur+1} / ${stops.length} · <b></b>`;el.querySelector("b").textContent=placed[cur].r.t}
- function showCard(i,open,si=-1){const r=placed[i].r,n=NOTES[r.id];const sr=screenRect(i),c0=$("wCard");c0.classList.toggle("left",!!sr&&innerWidth>700&&(sr.left+sr.right)/2>innerWidth*.55);if(si>=0&&n){$("wDet").innerHTML=`<div class="spotbox"><b>✦ ${esc(n.spots[si].t)}</b>${esc(n.spots[si].d)}</div><div class="sumb"><button class="lcgo" data-lcgo="${esc(r.id)}" data-spot="${si}">✦ Look closer</button><button class="lcgo" id="wSpotFull">Full details</button></div>`;const c=$("wCard");c.classList.remove("min");c.classList.add("show");cardFor=i;$("wSpotFull").onclick=()=>showCard(i,true);return}
-  $("wDet").innerHTML=detailsHTML(r,true)+`<button class="more" id="wMore">Show details</button>`;const c=$("wCard");c.classList.toggle("min",!open&&innerWidth<=700);c.classList.add("show");cardFor=i;$("wMore").onclick=()=>c.classList.remove("min")}
+ function showCard(i,open,si=-1){const r=placed[i].r,n=NOTES[r.id];const sr=screenRect(i),c0=$("wCard");c0.classList.toggle("left",!!sr&&innerWidth>700&&(sr.left+sr.right)/2>innerWidth*.55);if(si>=0&&n){$("wDet").innerHTML=`<div class="spotbox"><b>✦ ${esc(n.spots[si].t)}</b>${esc(n.spots[si].d)}</div><div class="sumb"><button class="lcgo" data-lcgo="${esc(r.id)}" data-spot="${si}">✦ Look closer</button><button class="lcgo" id="wSpotFull">Full details</button></div>`;const c=$("wCard");c.classList.remove("min");c.classList.add("show");cardFor=i;syncSigns();$("wSpotFull").onclick=()=>showCard(i,true);return}
+  $("wDet").innerHTML=detailsHTML(r,true)+`<button class="more" id="wMore">Show details</button>`;const c=$("wCard");c.classList.toggle("min",!open&&innerWidth<=700);c.classList.add("show");cardFor=i;syncSigns();$("wMore").onclick=()=>c.classList.remove("min")}
  function showIntroCard(k){const a=introAt[k];if(!a)return;const Rm=roomsC[k],its=(Rm?Rm.items:[]).map(id=>BY[id]).filter(Boolean);
   const ys=its.map(r=>+r.y).filter(Boolean).sort((x,y)=>x-y),arts=[...new Set(its.map(r=>r.a).filter(Boolean))],mvs=[...new Set(its.flatMap(r=>r.mv||[]))].slice(0,4);
   const facts=[`${its.length} work${its.length===1?"":"s"}`,arts.length?`${arts.length} artist${arts.length===1?"":"s"}`:"",ys.length?(ys[0]===ys[ys.length-1]?`${ys[0]}`:`${ys[0]}\u2013${ys[ys.length-1]}`):"",mvs.length?mvs.join(", "):""].filter(Boolean);
@@ -2574,8 +2574,9 @@ function floorTex(kind,hex){const key="f"+kind+(hex||"");if(TX[key])return TX[ke
   return bits.join(" ")}
  function showSum(i){const it=placed[i];if(!it)return;const r=it.r,life=(r.ab||r.ad)?` (${esc(r.ab||"?")}–${esc(r.ad||"?")})`:"";const sr=screenRect(i),c=$("wCard");c.classList.toggle("left",!!sr&&innerWidth>700&&(sr.left+sr.right)/2>innerWidth*.55);
   $("wDet").innerHTML=`<h3>${esc(r.t)}${r.d?` <span class="dt">(${esc(r.d)})</span>`:""}</h3><div class="who">${esc(r.a||"Unknown artist")}${life}</div><div class="about sum"><p>${esc(summaryOf(r))}</p></div><div class="sumb">${it.sculpt?"":`<button class="lcgo" id="wSumMag">🔍 Magnify</button>`}<button class="lcgo" id="wSumFull">Full details</button></div>`;
-  c.classList.remove("min");c.classList.add("show");cardFor=i;$("wSumFull").onclick=()=>showCard(i,true);const mg=$("wSumMag");if(mg)mg.onclick=()=>setMag(true)}
- function hideCard(){$("wCard").classList.remove("show");cardFor=-1}
+  c.classList.remove("min");c.classList.add("show");cardFor=i;syncSigns();$("wSumFull").onclick=()=>showCard(i,true);const mg=$("wSumMag");if(mg)mg.onclick=()=>setMag(true)}
+ function syncSigns(){placed.forEach((it,i)=>{if(it.sg){const v=i!==cardFor;for(const m of it.sg)m.visible=v}})}
+ function hideCard(){$("wCard").classList.remove("show");cardFor=-1;syncSigns()}
  $("wCardX").onclick=hideCard;$("wNext").onclick=()=>go(cur+1);$("wPrev").onclick=()=>go(cur<0?stops.length-1:cur-1);
  const ray=new THREE.Raycaster(),ndc=new THREE.Vector2();let down=null;
  function spotAt(h){if(!SPOTS||!h||h.object.userData.idx===undefined||!h.uv||h.distance>7)return -1;const it=placed[h.object.userData.idx],n=NOTES[it.r.id];if(!n)return -1;
