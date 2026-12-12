@@ -1,0 +1,48 @@
+{
+ "id": "RM200109296",
+ "src": "rijks",
+ "museum": "Rijksmuseum",
+ "acc": "SK-A-2150",
+ "url": "https://www.rijksmuseum.nl/en/collection/object/SK-A-2150--8fa4df643e7cf7542a4e1603df185efa",
+ "title": "The Adoration of the Magi",
+ "date": "c. 1480–c. 1485",
+ "y0": 1480,
+ "y1": 1485,
+ "culture": [
+  "Dutch"
+ ],
+ "tech": "oil on panel",
+ "dept": "",
+ "tomb": "",
+ "dim": "painted surface: height 89.2 cm x width 69.2 cm",
+ "dims": {
+  "unframed": {
+   "height": 0.892,
+   "width": 0.6920000000000001
+  }
+ },
+ "desc": "The painter Geertgen tot Sint-Jans lived in Haarlem in the monastery of the Sint-Jansheren (the Commandery of the Knights of Saint John), from which he took his name.The three magi represent the three generations and hail from the three continents known in the Middle Ages: Europe, Asia and Africa. They are paying tribute to the newborn baby Jesus.",
+ "prov": [
+  "…; sale, Willem Hekking Jr (1825-1904, Amsterdam), Amsterdam (L. Gijselman), 20 April 1904, no. 7, fl. 3,000; …; purchased by the museum, fl. 3,920, July 1904; on loan to the Museum Boijmans Van Beuningen, Rotterdam, 2004-10"
+ ],
+ "ins": [],
+ "exh": [],
+ "dyk": "",
+ "credit": "",
+ "creators": [
+  {
+   "description": "Geertgen tot Sint Jans (1455–1485)",
+   "role": "painter",
+   "attr": "painter: Geertgen tot Sint Jans, Haarlem",
+   "birth_year": "1455",
+   "death_year": "1485",
+   "rid": "2101938"
+  }
+ ],
+ "img": "https://iiif.micr.io/rPTyJ/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": [
+  "panel",
+  "oil paint (paint)"
+ ]
+}
