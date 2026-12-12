@@ -1,0 +1,66 @@
+{
+ "id": "CMA149563",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1979.138",
+ "url": "https://clevelandart.org/art/1979.138",
+ "title": "The Thinker",
+ "date": "c. 1880",
+ "y0": 1875,
+ "y1": 1885,
+ "culture": [
+  "France"
+ ],
+ "tech": "bronze",
+ "dept": "Modern European Painting and Sculpture",
+ "tomb": "The Thinker, c. 1880. Auguste Rodin (French, 1840–1917). Bronze; overall: 70.8 x 34.9 x 59.7 cm (27 7/8 x 13 3/4 x 23 1/2 in.). The Cleveland Museum of Art, Gift of Alexandre P. Rosenberg, 1979.138",
+ "dim": "Overall: 70.8 x 34.9 x 59.7 cm (27 7/8 x 13 3/4 x 23 1/2 in.)",
+ "dims": {
+  "overall": {
+   "height": 0.708,
+   "height_inch": 27,
+   "height_inch_fraction": 0.875,
+   "width": 0.349,
+   "width_inch": 13,
+   "width_inch_fraction": 0.75,
+   "depth": 0.597,
+   "depth_inch": 23,
+   "depth_inch_fraction": 0.5
+  }
+ },
+ "desc": "Rodin originally conceived <em>The Thinker</em> as a depiction of the Italian poet Dante Alighieri (1265–1321) sitting in the upper center of a monumental sculptural doorway titled <em>The Gates of Hell</em> (below). Inspired by Dante’s description of a journey through the underworld in his epic poem <em>The Divine Comedy</em> (about 1320), <em>The Thinker</em> contemplates mankind’s fate while gazing at a host of damned figures writhing in anguish below. Stripped of clothing, the figure’s rippling muscles convey an inner, animating life force symbolic of mental activity or creative effort. The figure leans forward, as if ready to spring from his perch, yet seems simultaneously caught in the inaction of deep thought. Rodin produced independent versions of <em>The Thinker</em>, first in this original size and later in a monumental version.",
+ "prov": [
+  "Alexandre P. Rosenberg, New York, NY, given to the Cleveland Museum of Art",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [],
+ "exh": [
+  "<i>Year in Review: 1979</i>. The Cleveland Museum of Art (organizer) (February 13-March 9, 1980).",
+  "<i>The Persistence of Classicism in Sculpture</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (November 16, 1988-January 15, 1989).",
+  "<i>Rodin and His Contemporaries</i>. Sunrise Art Museum, Charleston, WV (organizer) (January 10-March 8, 1998).",
+  "<i>Conserving the Past for the Future</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (March 4-May 6, 2001).",
+  "<i>Monet to Dalí: Modern Masters from the Cleveland Museum of Art</i>. Beijing World Art Museum (May 26-August 27, 2006); Mori Art Center (September 16-November 26, 2006); Seoul Art Center, South Korea (December 22, 2006-March 28, 2007); Seoul Olympic Museum of Art, South Korea (April 7-May 20, 2007); Vancouver Art Gallery, Vancouver, Canada (June 9-September 16, 2007); The Cleveland Museum of Art, Cleveland, OH (organizer) (October 21, 2007-January 13, 2008); Frist Art Museum, Nashville, TN (February 15-June 1, 2008); Utah Museum of Fine Arts, Salt Lake City, UT (June 22-September 21, 2008); The Detroit Institute of Arts, Detroit, MI (October 12, 2008-January 18, 2009).",
+  "<i>Rodin-100 Years</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (September 1, 2017-May 13, 2018).",
+  "<i>Rodin—100 Years</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (September 1, 2017-May 13, 2018)."
+ ],
+ "dyk": "",
+ "credit": "Gift of Alexandre P. Rosenberg",
+ "creators": [
+  {
+   "id": 5925,
+   "description": "Auguste Rodin (French, 1840–1917)",
+   "extent": null,
+   "qualifier": null,
+   "role": "artist",
+   "biography": null,
+   "name_in_original_language": null,
+   "birth_year": "1840",
+   "death_year": "1917",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1979.138/1979.138_print.jpg",
+ "find": ""
+}

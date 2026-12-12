@@ -1,0 +1,64 @@
+{
+ "id": "CMA136511",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1960.82",
+ "url": "https://clevelandart.org/art/1960.82",
+ "title": "Head of Beethoven",
+ "date": "1891",
+ "y0": 1891,
+ "y1": 1891,
+ "culture": [
+  "France"
+ ],
+ "tech": "bronze",
+ "dept": "Modern European Painting and Sculpture",
+ "tomb": "Head of Beethoven, 1891. Emile Antoine Bourdelle (French, 1861–1929). Bronze; overall: 59.2 x 42 x 52.1 cm (23 5/16 x 16 9/16 x 20 1/2 in.). The Cleveland Museum of Art, Gift of Carrie Moss Halle in memory of Salmon Portland Halle, 1960.82",
+ "dim": "Overall: 59.2 x 42 x 52.1 cm (23 5/16 x 16 9/16 x 20 1/2 in.)",
+ "dims": {
+  "overall": {
+   "height": 0.592,
+   "height_inch": 23,
+   "height_inch_fraction": 0.3125,
+   "width": 0.42,
+   "width_inch": 16,
+   "width_inch_fraction": 0.5625,
+   "depth": 0.521,
+   "depth_inch": 20,
+   "depth_inch_fraction": 0.5
+  }
+ },
+ "desc": "A pioneer of modern sculpture, Antoine Bourdelle studied at the École des Beaux-Arts in Paris and worked as an assistant to Augustin Rodin, who greatly admired the younger artist’s work. In 1888 Bourdelle produced the first of a series of sculptural portraits of Ludwig van Beethoven, in which the artist orchestrated powerful billowing shapes to convey the creative spirit or genius of the composer. The artist inscribed a quote from Beethoven in the lower left: “My domain is the air; when the wind rises my soul swirls.”",
+ "prov": [
+  "Carrie Moss Halle [1871–1965], Shaker Heights, OH, given to the Cleveland Museum of Art",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [
+  "Signed left side: \"Bourdelle / Sculpt.\"; inscribed right side: \"FONRIENATLE DES BRONZES / J PETERMANN: ST GILLES BRUXELLES\"; inscribed on front: \"Mon domaine c'est l'air / quand le vent, se leve / mon âme tourbillonne / Beethoven\""
+ ],
+ "exh": [
+  "<i>Year in Review: 1965</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (October 27-November 14, 1965).",
+  "<i>Object Lessons: Cleveland Creates an Art Museum</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 7-September 8, 1991).",
+  "CMA 1965: \"Year in Review,\" Bulletin LII (November 1965), p. 152, repr. 140"
+ ],
+ "dyk": "",
+ "credit": "Gift of Carrie Moss Halle in memory of Salmon Portland Halle",
+ "creators": [
+  {
+   "id": 18938,
+   "description": "Emile Antoine Bourdelle (French, 1861–1929)",
+   "extent": null,
+   "qualifier": null,
+   "role": "artist",
+   "biography": null,
+   "name_in_original_language": null,
+   "birth_year": "1861",
+   "death_year": "1929",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1960.82/1960.82_print.jpg",
+ "find": ""
+}

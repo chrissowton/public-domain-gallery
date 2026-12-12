@@ -1,0 +1,57 @@
+{
+ "id": "CMA105616",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1923.726",
+ "url": "https://clevelandart.org/art/1923.726",
+ "title": "Amor Caritas",
+ "date": "modeled 1898, cast after 1898",
+ "y0": 1898,
+ "y1": 1900,
+ "culture": [
+  "United States"
+ ],
+ "tech": "bronze",
+ "dept": "American Painting and Sculpture",
+ "tomb": "Amor Caritas, modeled 1898, cast after 1898. Augustus Saint-Gaudens (American, born Ireland, 1848–1907). Bronze; overall: 101 x 45.2 cm (39 3/4 x 17 13/16 in.). The Cleveland Museum of Art, Gift of Mrs. Henry A. Everett for the Dorothy Burnham Everett Memorial Collection, 1923.726",
+ "dim": "Overall: 101 x 45.2 cm (39 3/4 x 17 13/16 in.)",
+ "dims": {
+  "overall": {
+   "height": 1.01,
+   "height_inch": 39,
+   "height_inch_fraction": 0.75,
+   "width": 0.452,
+   "width_inch": 17,
+   "width_inch_fraction": 0.8125
+  }
+ },
+ "desc": "Saint-Gaudens based this angelic figure, an allegory of Love and Charity, on his longtime model and mistress, Davida Johnson Clark. The initial life-size bronze cast of the composition received much acclaim, and the artist regarded it as “one of the things I care for most that I have done.” Due to its popularity, approximately 20 smaller-scale versions, including this example, were produced by Saint-Gaudens and sold through high-end retail outlets such as Tiffany &amp; Co. in New York.",
+ "prov": [],
+ "ins": [
+  "Signed and dated lower left: Augustus Saint-Gaudens MDCCCXCVIII; inscribed on table:  AMOR CARITAS"
+ ],
+ "exh": [
+  "<i>The American Way in Sculpture 1890-1930</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (August 12-October 19, 1986).",
+  "<i>Cleveland Collects American Art of the Gilded Age</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (February 23-May 18, 2003)."
+ ],
+ "dyk": "An elementary school in Manhattan is named in Saint-Gaudens's honor.",
+ "credit": "Gift of Mrs. Henry A. Everett for the Dorothy Burnham Everett Memorial Collection",
+ "creators": [
+  {
+   "id": 19356,
+   "description": "Augustus Saint-Gaudens (American, born Ireland, 1848–1907)",
+   "extent": null,
+   "qualifier": null,
+   "role": "sculptor",
+   "biography": null,
+   "name_in_original_language": null,
+   "birth_year": "1848",
+   "death_year": "1907",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1923.726/1923.726_print.jpg",
+ "find": ""
+}

@@ -1,0 +1,66 @@
+{
+ "id": "CMA136514",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1960.85",
+ "url": "https://clevelandart.org/art/1960.85",
+ "title": "The Fall of the Angels",
+ "date": "c. 1890–1900",
+ "y0": 1890,
+ "y1": 1900,
+ "culture": [
+  "France, late 19th-early 20th Century"
+ ],
+ "tech": "marble",
+ "dept": "Modern European Painting and Sculpture",
+ "tomb": "The Fall of the Angels, c. 1890–1900. Auguste Rodin (French, 1840–1917). Marble; overall: 53.5 x 69.9 x 40.6 cm (21 1/16 x 27 1/2 x 16 in.). The Cleveland Museum of Art, Gift of Carrie Moss Halle in memory of Salmon Portland Halle, 1960.85",
+ "dim": "Overall: 53.5 x 69.9 x 40.6 cm (21 1/16 x 27 1/2 x 16 in.)",
+ "dims": {
+  "overall": {
+   "height": 0.535,
+   "height_inch": 21,
+   "height_inch_fraction": 0.0625,
+   "width": 0.699,
+   "width_inch": 27,
+   "width_inch_fraction": 0.5,
+   "depth": 0.406,
+   "depth_inch": 16,
+   "depth_inch_fraction": 0.0
+  }
+ },
+ "desc": "The entwined couple in this sculpture recalls the figures on Rodin’s monumental doorway <em>The Gates of Hell</em>. Struck by Dante Alighieri’s descriptions of the damned suffering in hell because of their sins of the flesh, Rodin populated his portal with embracing lovers symbolic of carnal desire and sensual pleasure. Here, a winged figure alludes to the biblical account of the angels who were cast out of Heaven after siding with Satan (Revelation 12:4). Rodin preferred marble for erotic subjects. The juxtaposition between the smooth, sensual surfaces of the figures and the rough-hewn areas below gives the impression that the couple is blossoming into life from hard, lifeless stone.",
+ "prov": [
+  "Mrs. Salmon P. Halle, Shaker Heights, Ohio."
+ ],
+ "ins": [
+  "signed under dexter wing of male figure:  A. Rodin."
+ ],
+ "exh": [
+  "<i>Year in Review: 1965</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (October 27-November 14, 1965).",
+  "<i>Object Lessons: Cleveland Creates an Art Museum</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 7-September 8, 1991).",
+  "<i>Monet to Dalí: Modern Masters from the Cleveland Museum of Art</i>. Beijing World Art Museum (May 26-August 27, 2006); Mori Art Center (September 16-November 26, 2006); Seoul Art Center, South Korea (December 22, 2006-March 28, 2007); Seoul Olympic Museum of Art, South Korea (April 7-May 20, 2007); Vancouver Art Gallery, Vancouver, Canada (June 9-September 16, 2007); The Cleveland Museum of Art, Cleveland, OH (organizer) (October 21, 2007-January 13, 2008); Frist Art Museum, Nashville, TN (February 15-June 1, 2008); Utah Museum of Fine Arts, Salt Lake City, UT (June 22-September 21, 2008); The Detroit Institute of Arts, Detroit, MI (October 12, 2008-January 18, 2009).",
+  "<i>Picasso and the Mysteries of Life: La Vie</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (December 12, 2012-April 21, 2013).",
+  "<i>Rodin-100 Years</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (September 1, 2017-May 13, 2018).",
+  "<i>Rodin—100 Years</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (September 1, 2017-May 13, 2018)."
+ ],
+ "dyk": "",
+ "credit": "Gift of Carrie Moss Halle in memory of Salmon Portland Halle",
+ "creators": [
+  {
+   "id": 5925,
+   "description": "Auguste Rodin (French, 1840–1917)",
+   "extent": null,
+   "qualifier": null,
+   "role": "artist",
+   "biography": null,
+   "name_in_original_language": null,
+   "birth_year": "1840",
+   "death_year": "1917",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1960.85/1960.85_print.jpg",
+ "find": ""
+}

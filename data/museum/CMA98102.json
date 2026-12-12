@@ -1,0 +1,62 @@
+{
+ "id": "CMA98102",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1917.722",
+ "url": "https://clevelandart.org/art/1917.722",
+ "title": "Heroic Head of Pierre de Wissant, One of the Burghers of Calais",
+ "date": "1886",
+ "y0": 1886,
+ "y1": 1886,
+ "culture": [
+  "France, late 19th-early 20th Century"
+ ],
+ "tech": "plaster",
+ "dept": "Modern European Painting and Sculpture",
+ "tomb": "Heroic Head of Pierre de Wissant, One of the Burghers of Calais, 1886. Auguste Rodin (French, 1840–1917). Plaster; overall: 85.1 x 61 x 50.8 cm (33 1/2 x 24 x 20 in.). The Cleveland Museum of Art, Gift of Loïe Fuller, 1917.722",
+ "dim": "Overall: 85.1 x 61 x 50.8 cm (33 1/2 x 24 x 20 in.)",
+ "dims": {
+  "overall": {
+   "height": 0.851,
+   "height_inch": 33,
+   "height_inch_fraction": 0.5,
+   "width": 0.61,
+   "width_inch": 24,
+   "width_inch_fraction": 0.0,
+   "depth": 0.508,
+   "depth_inch": 20,
+   "depth_inch_fraction": 0.0
+  }
+ },
+ "desc": "This sculpture depicts one of the figures in Rodin’s large public monument <em>The Burghers of Calais</em> (1884–89), featuring six French men who volunteered to be taken prisoner by the English in exchange for lifting the siege of Calais during the Hundred Years War (1337–1453). Pierre de Wissant’s anguished expression suggests extreme mental suffering as he contemplates his expected execution. Rodin exhibited a life-size version of the figure as an independent work before completing the monument. He later made multiple versions in various sizes and media. This plaster features a highly expressive, hand-worked surface inscribed in places with graphite and covered with delicate, tinted washes.",
+ "prov": [
+  "Loïe Fuller, Paris, France."
+ ],
+ "ins": [],
+ "exh": [
+  "<i>Loïe Fuller</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (April 10-June 3, 1984).",
+  "<i>Monet to Dalí: Modern Masters from the Cleveland Museum of Art</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (October 21, 2007-January 13, 2008).",
+  "<i>Rodin-100 Years</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (September 1, 2017-May 13, 2018).",
+  "<i>Rodin—100 Years</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (September 1, 2017-May 13, 2018)."
+ ],
+ "dyk": "",
+ "credit": "Gift of Loïe Fuller",
+ "creators": [
+  {
+   "id": 5925,
+   "description": "Auguste Rodin (French, 1840–1917)",
+   "extent": null,
+   "qualifier": null,
+   "role": "artist",
+   "biography": null,
+   "name_in_original_language": null,
+   "birth_year": "1840",
+   "death_year": "1917",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1917.722/1917.722_print.jpg",
+ "find": ""
+}

@@ -1,0 +1,65 @@
+{
+ "id": "CMA146868",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1972.277",
+ "url": "https://clevelandart.org/art/1972.277",
+ "title": "Study of Honoré de Balzac",
+ "date": "1891–1892",
+ "y0": 1891,
+ "y1": 1892,
+ "culture": [
+  "France"
+ ],
+ "tech": "bronze",
+ "dept": "Modern European Painting and Sculpture",
+ "tomb": "Study of Honoré de Balzac, 1891–1892. Auguste Rodin (French, 1840–1917). Bronze; overall: 52.7 x 39.4 x 32.4 cm (20 3/4 x 15 1/2 x 12 3/4 in.). The Cleveland Museum of Art, Bequest of Edgar A. Hahn, 1972.277",
+ "dim": "Overall: 52.7 x 39.4 x 32.4 cm (20 3/4 x 15 1/2 x 12 3/4 in.)",
+ "dims": {
+  "overall": {
+   "height": 0.527,
+   "height_inch": 20,
+   "height_inch_fraction": 0.75,
+   "width": 0.394,
+   "width_inch": 15,
+   "width_inch_fraction": 0.5,
+   "depth": 0.324,
+   "depth_inch": 12,
+   "depth_inch_fraction": 0.75
+  }
+ },
+ "desc": "In 1891 Rodin was commissioned to create a monument honoring the celebrated French writer Honoré de Balzac. The figure evolved through multiple stages over a seven-year period as Rodin explored different methods of conveying the author’s genius and personality. This bust is a study for the first version, in which the full figure stands upright with legs apart, arms crossed over his corpulent belly. Rodin’s unglamorous portrayal of a national hero shocked the public accustomed to idealized figures in public monuments. The final design was even more intensely criticized because Rodin reduced the body to a powerful, abstract mass intended to convey the symbolic essence of the writer’s creative vitality.",
+ "prov": [
+  "Estate of Edgar A. Hahn"
+ ],
+ "ins": [
+  "Signed on side, under left arm: \"A. Rodin\""
+ ],
+ "exh": [
+  "<i>Year in Review: 1972</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (February 27-March 18, 1973).",
+  "<i>Sculpture in Public Places</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (May 9-September 15, 1985).",
+  "<i>Monet to Dalí: Modern Masters from the Cleveland Museum of Art</i>. Beijing World Art Museum (May 26-August 27, 2006); Mori Art Center (September 16-November 26, 2006); Seoul Art Center, South Korea (December 22, 2006-March 28, 2007); Seoul Olympic Museum of Art, South Korea (April 7-May 20, 2007); Vancouver Art Gallery, Vancouver, Canada (June 9-September 16, 2007); The Cleveland Museum of Art, Cleveland, OH (organizer) (October 21, 2007-January 13, 2008); Frist Art Museum, Nashville, TN (February 15-June 1, 2008); Utah Museum of Fine Arts, Salt Lake City, UT (June 22-September 21, 2008); The Detroit Institute of Arts, Detroit, MI (October 12, 2008-January 18, 2009).",
+  "<i>Rodin-100 Years</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (September 1, 2017-May 13, 2018).",
+  "<i>Rodin—100 Years</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (September 1, 2017-May 13, 2018)."
+ ],
+ "dyk": "",
+ "credit": "Bequest of Edgar A. Hahn",
+ "creators": [
+  {
+   "id": 5925,
+   "description": "Auguste Rodin (French, 1840–1917)",
+   "extent": null,
+   "qualifier": null,
+   "role": "artist",
+   "biography": null,
+   "name_in_original_language": null,
+   "birth_year": "1840",
+   "death_year": "1917",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1972.277/1972.277_print.jpg",
+ "find": ""
+}
