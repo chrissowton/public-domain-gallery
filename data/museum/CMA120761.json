@@ -1,0 +1,52 @@
+{
+ "id": "CMA120761",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1941.493",
+ "url": "https://clevelandart.org/art/1941.493",
+ "title": "Self-Portrait",
+ "date": "1915",
+ "y0": 1915,
+ "y1": 1915,
+ "culture": [
+  "Germany, 20th century"
+ ],
+ "tech": "lithograph",
+ "cls": "Print",
+ "dept": "Prints",
+ "tomb": "Self-Portrait, 1915. Käthe Kollwitz (German, 1867–1945). Lithograph; overall: 27.2 x 23.4 cm (10 11/16 x 9 3/16 in.). The Cleveland Museum of Art, Mr. and Mrs. Lewis B. Williams Collection, 1941.493",
+ "dim": "Overall: 27.2 x 23.4 cm (10 11/16 x 9 3/16 in.)",
+ "dims": {
+  "overall": {
+   "height": 0.272,
+   "height_inch": 10,
+   "height_inch_fraction": 0.6875,
+   "width": 0.234,
+   "width_inch": 9,
+   "width_inch_fraction": 0.1875
+  }
+ },
+ "desc": "",
+ "prov": [],
+ "ins": [],
+ "exh": [
+  "Käthe Kollwitz. The Cleveland Museum of Art, Cleveland, OH (May 13-July 13, 1980).",
+  "Paper: The Continuous Thread. The Cleveland Museum of Art, Cleveland, OH (organizer) (August 31-October 24, 1982).",
+  "Generous Donors: A Tribute to The Print Club of Cleveland. The Cleveland Museum of Art, Cleveland, OH (organizer) (April 2-August 4, 1991)."
+ ],
+ "bib": [
+  "Klipstein 130b"
+ ],
+ "dyk": "",
+ "credit": "Mr. and Mrs. Lewis B. Williams Collection",
+ "creators": [
+  {
+   "description": "Käthe Kollwitz (German, 1867–1945)",
+   "role": "artist",
+   "birth_year": "1867",
+   "death_year": "1945"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1941.493/1941.493_print.jpg",
+ "state": ""
+}
