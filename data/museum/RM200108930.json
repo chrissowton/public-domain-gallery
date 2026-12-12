@@ -1,0 +1,56 @@
+{
+ "id": "RM200108930",
+ "src": "rijks",
+ "museum": "Rijksmuseum",
+ "acc": "SK-A-2231",
+ "url": "https://www.rijksmuseum.nl/en/collection/object/SK-A-2231--dfe38443dde4f6e3059c0eead4fcc40e",
+ "title": "General Daendels Taking Leave of Lieutenant-Colonel Krayenhoff",
+ "date": "1795",
+ "y0": 1795,
+ "y1": 1795,
+ "culture": [
+  "Dutch"
+ ],
+ "tech": "oil on panel",
+ "dept": "",
+ "tomb": "",
+ "dim": "height 45 cm x width 60 cm",
+ "dims": {
+  "unframed": {
+   "height": 0.45,
+   "width": 0.6
+  }
+ },
+ "desc": "The French army, which had invaded the Netherlands at the request of the Dutch Patriots, had already reached Utrecht when Daendels, a Dutch general in French service, sent Krayenhoff to Amsterdam. He was to ask the city council to step aside so that a new –Patriot –government could be installed before the French arrived. The change of authority took place in Amsterdam that same evening, 18 January 1795.",
+ "prov": [],
+ "ins": [
+  "signature and date: ‘E. van Drielst pinx A. de Lelie Aº 1795.’"
+ ],
+ "exh": [],
+ "dyk": "",
+ "credit": "",
+ "creators": [
+  {
+   "description": "Adriaan de Lelie (1755–1820)",
+   "role": "painter",
+   "attr": "painter: Adriaan de Lelie (mentioned on object)",
+   "birth_year": "1755",
+   "death_year": "1820",
+   "rid": "2102124"
+  },
+  {
+   "description": "Egbert van Drielst (1745–1818)",
+   "role": "painter",
+   "attr": "painter: Egbert van Drielst (mentioned on object)",
+   "birth_year": "1745",
+   "death_year": "1818",
+   "rid": "2102258"
+  }
+ ],
+ "img": "https://iiif.micr.io/WagBc/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": [
+  "panel",
+  "oil paint (paint)"
+ ]
+}

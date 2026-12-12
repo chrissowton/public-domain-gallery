@@ -1,0 +1,46 @@
+{
+ "id": "RM200108505",
+ "src": "rijks",
+ "museum": "Rijksmuseum",
+ "acc": "SK-A-424",
+ "url": "https://www.rijksmuseum.nl/en/collection/object/SK-A-424--f33e61968bd9c31c869c8be959e76cb2",
+ "title": "The Batavians Defeating the Romans on the Rhine",
+ "date": "1600–1613",
+ "y0": 1600,
+ "y1": 1613,
+ "culture": [
+  "Dutch"
+ ],
+ "tech": "oil on panel",
+ "dept": "",
+ "tomb": "",
+ "dim": "height 38 cm x width 52 cm",
+ "dims": {
+  "unframed": {
+   "height": 0.38,
+   "width": 0.52
+  }
+ },
+ "desc": "In 1613, the Dutch parliament (States General) commissioned Otto van Veen to paint twelve paintings depicting the revolt of the Batavians against the Romans in AD 69 and 70. These were displayed in Binnenhof, the central government building in The Hague. In the early years of the Dutch Republic, many compared their own revolt against Spain to the Batavian uprising.",
+ "prov": [],
+ "ins": [],
+ "exh": [],
+ "dyk": "",
+ "credit": "",
+ "creators": [
+  {
+   "description": "Otto van Veen (1556–1629)",
+   "role": "painter",
+   "attr": "painter: Otto van Veen",
+   "birth_year": "1556",
+   "death_year": "1629",
+   "rid": "2105690"
+  }
+ ],
+ "img": "https://iiif.micr.io/jQFoM/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": [
+  "panel",
+  "oil paint (paint)"
+ ]
+}

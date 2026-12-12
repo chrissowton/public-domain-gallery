@@ -1,0 +1,49 @@
+{
+ "id": "RM200108393",
+ "src": "rijks",
+ "museum": "Rijksmuseum",
+ "acc": "SK-A-461",
+ "url": "https://www.rijksmuseum.nl/en/collection/object/SK-A-461--bc9fd11e22240b7cc9f4b32824fcae9b",
+ "title": "The Death of Epaminondas",
+ "date": "1726",
+ "y0": 1726,
+ "y1": 1726,
+ "culture": [
+  "Dutch"
+ ],
+ "tech": "oil on panel",
+ "dept": "",
+ "tomb": "",
+ "dim": "height 61 cm x width 80 cm",
+ "dims": {
+  "unframed": {
+   "height": 0.61,
+   "width": 0.8
+  }
+ },
+ "desc": "Epaminondas was a Theban general who led the battle against Sparta in ancient Greece. His death from this struggle is an episode that was seldom depicted. These kinds of far-fetched and complex compositions were popular in the early 18th century. They allowed the painter to display his erudition and his masterly command of the full range of human feelings and emotional states.",
+ "prov": [],
+ "ins": [
+  "inscription: ‘Aº 1738 op de verkoping van Leyden is dit schilderij door Gildemeester gekocht voor 1200,- guldens en kosten de Heer Locquet op de verkoping van Walraven 1560 guld. Aº 1800 verkogt ...’",
+  "signature and date: ‘Isaak Walraven Fecit Aº 1726’"
+ ],
+ "exh": [],
+ "dyk": "",
+ "credit": "",
+ "creators": [
+  {
+   "description": "Isaac Walraven (1686–1765)",
+   "role": "painter",
+   "attr": "painter: Isaac Walraven",
+   "birth_year": "1686",
+   "death_year": "1765",
+   "rid": "21026476"
+  }
+ ],
+ "img": "https://iiif.micr.io/BjQua/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": [
+  "panel",
+  "oil paint (paint)"
+ ]
+}
