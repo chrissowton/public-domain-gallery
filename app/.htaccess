@@ -1,0 +1,21 @@
+# Force HTTPS (Hostinger's "Force HTTPS" writes the same rule)
+RewriteEngine On
+RewriteCond %{HTTPS} off
+RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# Always revalidate the page and the data so a deploy shows up straight away.
+# Images and 3D assets keep normal caching (they are large and rarely change).
+<IfModule mod_headers.c>
+  <FilesMatch "\.(html|json|js|css)$">
+    Header set Cache-Control "no-cache, must-revalidate"
+  </FilesMatch>
+  <FilesMatch "^$">
+    Header set Cache-Control "no-cache, must-revalidate"
+  </FilesMatch>
+</IfModule>
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType text/html "access plus 0 seconds"
+  ExpiresByType application/json "access plus 0 seconds"
+</IfModule>
+DirectoryIndex index.html
