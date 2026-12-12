@@ -1,0 +1,74 @@
+{
+ "id": "CMA152822",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1985.71.1",
+ "url": "https://clevelandart.org/art/1985.71.1",
+ "title": "Elephant, Horse, and Hare",
+ "date": "1788",
+ "y0": 1788,
+ "y1": 1788,
+ "culture": [
+  "China, Qing dynasty (1644-1911)"
+ ],
+ "tech": "album leaf, ink on paper",
+ "dept": "Chinese Art",
+ "tomb": "Album of Miscellaneous Subjects (雑畫圖冊): Elephant, Horse, and Hare, 1788. Min Zhen (Chinese, 1730–after 1788). Album leaf, ink on paper; overall single page: 36.8 x 22.1 cm (14 1/2 x 8 11/16 in.); painting: 29 x 18.4 cm (11 7/16 x 7 1/4 in.). The Cleveland Museum of Art, John L. Severance Fund, 1985.71.1",
+ "dim": "Overall single page: 36.8 x 22.1 cm (14 1/2 x 8 11/16 in.); Painting: 29 x 18.4 cm (11 7/16 x 7 1/4 in.)",
+ "dims": {
+  "painting": {
+   "height": 0.29,
+   "height_inch": 11,
+   "height_inch_fraction": 0.4375,
+   "width": 0.184,
+   "width_inch": 7,
+   "width_inch_fraction": 0.25
+  },
+  "overall single page": {
+   "height": 0.368,
+   "height_inch": 14,
+   "height_inch_fraction": 0.5,
+   "width": 0.221,
+   "width_inch": 8,
+   "width_inch_fraction": 0.6875
+  },
+  "overall double pages": {
+   "height": 0.353,
+   "height_inch": 13,
+   "height_inch_fraction": 0.875,
+   "width": 0.446,
+   "width_inch": 17,
+   "width_inch_fraction": 0.5625
+  }
+ },
+ "desc": "Min Zhen, who was orphaned at age 12 and developed an eccentric personality, was trained by Tang Yin (1682–1756), a writer, playwright, and superintendent of the imperial porcelain workshops in Jingdezhen. The connection to him may have enabled Min to stay in Beijing for a decade from around 1773. It is not clear whether he ever resided in Yangzhou, but his style is in many instances reminiscent of that of Yangzhou artist Huang Shen. The album was painted for the artist's friend Dailili Shanren in exchange for a scholar’s stone. The paintings demonstrate Min Zhen’s versatility and mature style in the last years of his life. This leaf, Elephant, Horse, and Hare , seems to exhibit a contest, and may be associated with the recipient’s affinity to Buddhism (elephant), Confucianism (horse), and Daoism (hare).",
+ "prov": [
+  "Daili Shanren 戴笠山人 [active late 1700s]",
+  "Ni Yun 倪耘 [d. 1864]",
+  "Yan Shiqing 顏世清 [1873–1929]",
+  "Xu Xiaopu 徐小圃 [1887–1961]",
+  "Ding Nianxian 丁念先 [1906–1969]",
+  "(Eskenazi Ltd., London, England, sold to the Cleveland Museum of Art)",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [
+  "Six seals appearing on the leaves: Min Zhen 閔貞; Zheng zhai 正齋; Qingqiao 青橋; Zhen 貞; Liao tang 蓼塘; Min Zhen zhi yin 閔貞之印。"
+ ],
+ "exh": [
+  "When Salt was Gold: Yangzhou, City of Riches and Art . The Cleveland Museum of Art, Cleveland, OH (organizer) (May 12-November 5, 2023).",
+  "Gallery 122 Rotation . The Cleveland Museum of Art, Cleveland, OH (January 26–April 26, 2000).",
+  "Gallery 122 Rotation . The Cleveland Museum of Art, Cleveland, OH (March 27–June 25, 2001)."
+ ],
+ "dyk": "The artist might have seen an elephant in the imperial zoo when he worked in Beijing from 1773 to 1784.",
+ "credit": "John L. Severance Fund",
+ "creators": [
+  {
+   "description": "Min Zhen (Chinese, 1730–after 1788)",
+   "role": "artist",
+   "birth_year": "1730",
+   "death_year": "1788"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1985.71.1/1985.71.1_print.jpg",
+ "series": "Album of Miscellaneous Subjects"
+}

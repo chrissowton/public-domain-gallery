@@ -1,0 +1,64 @@
+{
+ "id": "CMA148839",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1976.8",
+ "url": "https://clevelandart.org/art/1976.8",
+ "title": "Portrait of Kō Sūkoku",
+ "date": "possibly 1817",
+ "y0": 1817,
+ "y1": 1817,
+ "culture": [
+  "Japan, Edo period (1615–1868)"
+ ],
+ "tech": "Fan, wood with ink, color, gold, and silver on paper",
+ "dept": "Japanese Art",
+ "tomb": "Portrait of Kō Sūkoku, possibly 1817. Watanabe Kazan (Japanese, 1793–1841), Tani Buncho (Japanese, 1763–1840). Fan, wood with ink, color, gold, and silver on paper; overall: 17.8 x 45.7 cm (7 x 18 in.). The Cleveland Museum of Art, James Parmelee Fund, 1976.8",
+ "dim": "Overall: 17.8 x 45.7 cm (7 x 18 in.)",
+ "dims": {
+  "overall": {
+   "height": 0.178,
+   "height_inch": 7,
+   "height_inch_fraction": 0.0,
+   "width": 0.457,
+   "width_inch": 18,
+   "width_inch_fraction": 0.0,
+   "length": 0.312,
+   "length_inch": 12,
+   "length_inch_fraction": 0.3125
+  }
+ },
+ "desc": "Master of portraiture Watanabe Kazan’s memorial fan painting of the artist Kō Sūkoku (1730–1804) features a variant on one of the deceased’s poems by painter Tani Bunchō on the reverse. The short, unorthodox or comic poem ( haikai ) reads: The grave is readied / and the sake warmed. / Oh, the cold! Kazan was a disciple of Tani Bunchō, one of the most prominent painters of his day. The two first met in 1817, the year of the 13th anniversary of Kō Sūkoku’s death. In Japanese Buddhist practice, the 13th death anniversary requires special memorial services, so it has been speculated that the two collaborated on the fan at that time. Many painters and print designers of the Edo period socialized with one another through poetry circles where linked verse poems ( renga ) and haikai were composed.",
+ "prov": [
+  "(Katsuhiro Kobayashi, Tokyo, Japan, sold to the Cleveland Museum of Art)",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [
+  "The grave is readied / and the sake warmed. / Oh, the cold!"
+ ],
+ "exh": [
+  "Year in Review, 1976 . The Cleveland Museum of Art, Cleveland, OH (organizer) (February 1-March 6, 1977).",
+  "Reflections of Reality in Japanese Art . The Cleveland Museum of Art, Cleveland, OH (organizer) (March 16-May 1, 1983).",
+  "Portraiture: The Image of the Individual . The Cleveland Museum of Art, Cleveland, OH (organizer) (November 22, 1983-January 22, 1984).",
+  "Fans: East and West . The Cleveland Museum of Art, Cleveland, OH (organizer) (December 15, 1992-March 7, 1993).",
+  "Japanese Gallery 235 Rotation . The Cleveland Museum of Art (organizer) (January 2-July 9, 2018)."
+ ],
+ "dyk": "",
+ "credit": "James Parmelee Fund",
+ "creators": [
+  {
+   "description": "Watanabe Kazan (Japanese, 1793–1841)",
+   "role": "painter",
+   "birth_year": "1793",
+   "death_year": "1841"
+  },
+  {
+   "description": "Tani Buncho (Japanese, 1763–1840)",
+   "role": "calligrapher",
+   "birth_year": "1763",
+   "death_year": "1841"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1976.8/1976.8_print.jpg",
+ "series": null
+}
