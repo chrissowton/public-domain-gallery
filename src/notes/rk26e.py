@@ -1,0 +1,19 @@
+N={}
+def sp(x,y,r,t,d): return dict(x=x,y=y,r=r,t=t,d=d)
+
+N['RM20026635']=dict(src=[["Rijksmuseum: Lane of Oaks in Late Summer", "https://www.rijksmuseum.nl/en/collection/object/SK-A-1922--9a728e82fb74058554e79c5b499d40d3"]],about="Marie Bilders-van Bosse likely painted this picture in the vicinity of Oosterbeek, where she moved after her marriage. She was a member of the Hague School, a group of painters who focussed on capturing the atmosphere and light of nature.\nIn this painting three full-grown trees dominate the composition. It is only upon closer inspection that one notices the country lane and the figure of a woman. The canvas is signed M. Bilders-van Bosse and dates from between 1880 and 1900. It shows a shady lane of oaks in the warm light of late summer.",spots=[
+sp(0.3,0.4,0.2,"The three oaks","Three full-grown trees dominate the composition, with heavy trunks and thick foliage that fills the canvas. The painter captured the atmosphere and light of nature."),
+sp(0.65,0.62,0.06,"The woman on the lane","It is only upon closer inspection that one notices the small figure of a woman. She walks along the country lane under the tall trees."),
+sp(0.72,0.55,0.15,"The great trunk","A thick, gnarled trunk rises at the right of the lane with a dark knot on it. The members of the Hague School focussed on such moods of nature."),
+sp(0.45,0.5,0.12,"The open fields","A light, distant field glows between the trunks at the left of the picture. Beyond the oaks lies the open countryside, likely near Oosterbeek, with a few small figures."),
+sp(0.5,0.1,0.25,"The leaves in late summer","The leaves are in the colours of late summer, green with touches of yellow and rust. The foliage is painted in short, quick strokes of the brush."),
+sp(0.1,0.93,0.08,"The signature","The painter signed the canvas at the lower left, M. Bilders-van Bosse. She was a member of the Hague School and moved to Oosterbeek after her marriage.")])
+
+N['RM20026644']=dict(src=[["Rijksmuseum: The Patricides, \u2018Each According to Their Own Nature\u2019", "https://www.rijksmuseum.nl/en/collection/object/SK-A-1009--886dd0c46c4b82f7a611ddfdd558735f"]],about="Just as cats instinctively chase mice, so do these children playing war resemble their father, who is in the armed forces. The Bible on the lectern is more in keeping with his wife and the youngest child, who do not join in the fray.\nWith this painting Bles may have meant to show that a harmonious family can include members with different dispositions, in which some children take after their father, and others their mother. The panel is signed and dated David Bles f. 69.",spots=[
+sp(0.26,0.5,0.12,"The father in uniform","The father, who is in the armed forces, stands in a red uniform coat with a stick in his hand. His children playing war resemble him."),
+sp(0.77,0.55,0.1,"The child with the stick","A girl raises a stick and a flag as the children play at war around her. Like cats chasing mice, they resemble their father."),
+sp(0.63,0.6,0.1,"The mother","The mother sits among the children in a pale gown. She does not join in the fray, as is more in keeping with the Bible."),
+sp(0.65,0.72,0.07,"The youngest child","The youngest child sits near the mother and does not join in the play. Some children take after their father and others take after their mother."),
+sp(0.1,0.55,0.08,"The Bible on the lectern","The Bible on the lectern is more in keeping with the mother and the youngest child. It stands at the left of the room."),
+sp(0.56,0.9,0.1,"The drum","A drum lies on the checkered floor in the foreground of the room. It belongs to the toy war that the children play with their father."),
+sp(0.92,0.57,0.07,"The old woman at the right","An older woman stands at the right edge beside a bow and quiver. She is another member of the household around the family at the right.")])

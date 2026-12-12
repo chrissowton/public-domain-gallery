@@ -1,0 +1,18 @@
+N={}
+def sp(x,y,r,t,d): return dict(x=x,y=y,r=r,t=t,d=d)
+
+N['RM20026440']=dict(src=[["Rijksmuseum: Flower Painter Maria van Oosterwijck", "https://www.rijksmuseum.nl/en/collection/object/SK-A-1292--ce0e1972dbe3091d2b1c85c968fa70e3"]],about="Maria van Oosterwijck is portrayed here as a pious and accomplished artist. The palette and brushes allude to her profession, while the Bible symbolizes her virtue and piety.\nVan Oosterwijck's flower still lifes garnered her fame at home and abroad. Her work could be found in the art collections of Emperor Leopold I, Louis XIV, and the English royal couple William III and Mary Stuart. Wallerant Vaillant signed and dated her portrait 1671, and it measures 96 by 77.8 centimetres. It was bought by the museum at a sale in 1885.",spots=[
+sp(0.53,0.27,0.1,"Maria van Oosterwijck","The flower painter looks out calmly with dark curls and a composed expression, turning her head toward the viewer. She is portrayed as a pious and accomplished artist."),
+sp(0.51,0.82,0.12,"The palette","The palette on her lap alludes to her profession as a painter of flowers. Her flower still lifes won her fame at home and abroad, even at royal courts."),
+sp(0.26,0.76,0.08,"The brushes","A bunch of brushes rests in her hand. Together with the palette they allude to her profession as a painter of flower still lifes."),
+sp(0.2,0.87,0.12,"The Bible","An open Bible lies on her lap at the lower left, with her hand resting on its pages. It symbolizes her virtue and piety, which the portrait wants to show."),
+sp(0.7,0.55,0.2,"The yellow silk gown","Her gown of yellow silk shimmers in the light, with a white chemise beneath it and wide sleeves. It fills most of the canvas, in a portrait of a famous woman."),
+sp(0.48,0.5,0.08,"The ribbons on her bodice","Dark blue ribbons are fixed down the front of her bodice. They are a refined detail in a portrait of a famous woman painter.")])
+
+N['RM20026443']=dict(src=[["Rijksmuseum: Mountainous landscape", "https://www.rijksmuseum.nl/en/collection/object/SK-A-1559--d2a3456b91e1db0b1237ac28e53d04c2"]],about="This small landscape painting is unusual in that there is no story behind it. Almost all the surviving landscapes from this period are in some way depictions of a biblical or mythological tale.\nThe rocky landscape is portrayed in a realistic manner. It is reminiscent of the area where the painter was born, near the river Maas. Lucas van Valckenborch painted the panel in 1582 and signed it L.V.V. at the lower right with the date. The panel was bought by the museum in 1892 and shows a wide view over the river valley.",spots=[
+sp(0.4,0.5,0.25,"The rocky mountain","A great mass of rock rises in the middle of the panel. It is portrayed in a realistic manner and is reminiscent of the area near the river Maas."),
+sp(0.1,0.2,0.1,"The tower on the cliff","A tower with a spire stands on the cliff at the upper left. It gives a human scale to the landscape without any story."),
+sp(0.66,0.62,0.1,"The rock arch","A rock forms a natural arch at the right of the mountain, with dark space beneath it. Such details make the rocky landscape feel realistic and without any story."),
+sp(0.85,0.5,0.15,"The river and the plain","A wide river winds through a distant plain at the right, with a castle on a rock beside it. The painter was born near the river Maas."),
+sp(0.75,0.12,0.2,"The sky","Soft clouds drift in a blue sky above the plain and mountain. There is no story in this landscape, which was unusual in its time."),
+sp(0.85,0.82,0.12,"The trees below","Trees and bushes grow on the slopes at the lower right of the panel. The landscape is shown realistically, without a biblical or mythological tale.")])

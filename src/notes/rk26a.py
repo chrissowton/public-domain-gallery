@@ -1,0 +1,18 @@
+N={}
+def sp(x,y,r,t,d): return dict(x=x,y=y,r=r,t=t,d=d)
+
+N['RM20026426']=dict(src=[["Rijksmuseum: The Sea", "https://www.rijksmuseum.nl/en/collection/object/SK-A-4226--801db5968bf8af0f580b6ead0b5a6748"]],about="Jan Toorop made this seascape in Katwijk, where he was living in 1887. It is painted partly with a paintbrush and partly with a palette knife, as can be seen in the flat strokes.\nThrough this technique he succeeded in suggesting the effect of the waves breaking on the seashore in a realistic, almost tangible way. But if you look more closely, you can see a fantastic medley of colours. The canvas is signed and dated J. Toorop 1887 and was a gift from I. Lohr of Basel.",spots=[
+sp(0.5,0.62,0.25,"The breaking waves","White foam and green and blue water seem almost tangible as the waves break on the shore. The effect looks realistic from a distance."),
+sp(0.3,0.77,0.15,"The palette-knife strokes","Flat strokes show where Toorop used a palette knife instead of a brush. Thick, broad patches of paint suggest the rushing, churning water of the sea."),
+sp(0.5,0.3,0.2,"The horizon","The sea meets the sky in a low, slightly hazy horizon line across the picture. Toorop painted the view while he was living in Katwijk in 1887."),
+sp(0.5,0.1,0.2,"The sky","The sky is made of short strokes of pale blue and white paint. Seen up close, it also shows a fantastic medley of colours in its clouds."),
+sp(0.1,0.97,0.08,"The signature","The painter signed and dated the canvas J. Toorop 1887 at the lower left corner. It was given to the museum in 1973 by Ina Lohr, the daughter of its first owner."),
+sp(0.6,0.93,0.25,"The shore","The dark, wet beach borders the lower edge of the canvas below the foam. Waves break on the seashore here, in a medley of colours.")])
+
+N['RM20026430']=dict(src=[["Rijksmuseum: Front View of Buitenzorg Palace during the Earthquake of 10 October 1834", "https://www.rijksmuseum.nl/en/collection/object/SK-A-4025--e2eb422d9cd1688f18f3684b16044cba"]],about="In 1834, when J.C. Baud was the governor-general, an earthquake struck Buitenzorg (Bogor) Palace. Upon his return to the Netherlands, Baud engaged Willem Troost to paint two pictures of his former residence: one before and one after the earthquake.\nTroost had never been to Indonesia and must have relied on sketches made by other artists. The injured woman on the chairs in the left foreground is probably Baud's wife. The canvas is signed WTroost fec. and dates from about 1834 to 1836. It was a gift from F.E. Knoote of Bussum.",spots=[
+sp(0.65,0.68,0.13,"The damaged palace","The main block of Buitenzorg Palace shows damage from the earthquake of 10 October 1834. Troost painted it after the disaster, with cracks and broken walls."),
+sp(0.47,0.8,0.08,"The collapsed section","Part of the palace's central wing has fallen in, leaving a pile of rubble. The picture shows the state of the residence after the earthquake struck."),
+sp(0.24,0.9,0.1,"The injured woman","The injured woman on the chairs in the left foreground is probably Baud's wife. People gather around her on the lawn in the left foreground, in front of the damaged palace."),
+sp(0.68,0.88,0.12,"The people fleeing","Small figures run across the open ground in front of the palace. They flee from the earthquake that struck the residence of the governor-general in Buitenzorg."),
+sp(0.85,0.82,0.1,"The rubble and roof","A heap of rubble lies beside a red-tiled roof at the right of the palace. It is part of the destruction shown in the picture."),
+sp(0.13,0.77,0.1,"The tree and the lawn","A broad tree stands at the left of a wide lawn where small animals graze. Troost had never been to Indonesia and relied on sketches made by other artists.")])

@@ -1,0 +1,34 @@
+N={}
+def sp(x,y,r,t,d): return dict(x=x,y=y,r=r,t=t,d=d)
+
+N['RM20026673']=dict(src=[["Rijksmuseum: Venus and Adonis", "https://www.rijksmuseum.nl/en/collection/object/SK-A-4823--0c276f3257f5c9fe73db1bb820005aa8"]],about="Bol here painted a scene from Ovid's Metamorphoses. The goddess of love, Venus, and young Amor try to deter Adonis from going on a boar hunt. Venus fears for his life.\nBol, a pupil of Rembrandt, displays a smooth and bright manner of painting very different from his master's darker, coarser style. Bol used it to conjure an idealized image of reality. The canvas is signed FBol and dates from about 1658. It was bought for the museum in 1983 with the support of the Rijksmuseum-Stichting.",spots=[
+sp(0.59,0.35,0.1,"Venus","The goddess of love, Venus, tries to deter Adonis from going on a boar hunt. She fears for his life and points away to the left."),
+sp(0.45,0.3,0.14,"Adonis","Adonis stands in a red cloak, ready to leave for the boar hunt. Venus and young Amor try to hold him back by his hand and his leg."),
+sp(0.54,0.68,0.08,"Amor","Young Amor clings to Adonis's leg and holds him back with all his strength. He helps his mother Venus in her attempt to deter the hunter."),
+sp(0.3,0.68,0.1,"The hound","A hound looks up at Adonis, ready for the hunt, with its ears pricked. The hounds and the spear point to the boar hunt that Venus fears."),
+sp(0.92,0.91,0.07,"The doves","Doves, the birds of Venus, sit at the lower right beside her foot and the drapery. They belong to the goddess of love, who fears for Adonis."),
+sp(0.86,0.1,0.07,"The hunting spear","A hunting spear leans against the tree at the upper right. It is the weapon for the boar hunt from which Venus tries to hold Adonis back."),
+sp(0.08,0.85,0.08,"The second dog","A second dog sniffs at the ground at the lower left of the canvas. The hounds are impatient for the hunt that threatens Adonis's life.")])
+
+N['RM20026687']=dict(src=[["Rijksmuseum: Cydippe with the Apple of Acontius", "https://www.rijksmuseum.nl/en/collection/object/SK-A-4666--bc6e25c457a326efbffe05a532fe2d60"]],about="This scene is taken from the Heroides by the Roman poet Ovid. When Cydippe went to make an offering at the temple of Diana, Acontius, who was secretly in love with her, threw an apple inside with the following words written on it: I swear by the sanctuary of Diana that I will marry Acontius.\nCydippe read the words aloud, thus turning them into a solemn vow. Paulus Bor painted her holding the apple in the middle of a classical setting, in a canvas dating from about 1645 to 1655.",spots=[
+sp(0.51,0.28,0.1,"Cydippe","Cydippe looks at the apple in her hand with a thoughtful expression. She read the words on the apple aloud and thereby made a solemn vow."),
+sp(0.44,0.38,0.07,"The apple of Acontius","The apple was thrown into the temple by Acontius, who was secretly in love with her. The words written on it became a solemn vow."),
+sp(0.84,0.58,0.12,"The altar","A stone altar with a garland and an animal skull stands at the right in the temple of Diana. Cydippe went there to make an offering."),
+sp(0.92,0.85,0.07,"The helmet","A helmet lies on the ground at the lower right beside the altar. Together with the altar it belongs to the classical setting of the temple."),
+sp(0.2,0.5,0.15,"The blue mantle","A blue mantle falls from her shoulder over her white dress. It spreads across the lower left of the canvas, in a classical manner."),
+sp(0.45,0.78,0.15,"The dark skirt","A dark skirt falls in wide folds to the red shoe at the bottom. Cydippe is painted on a large canvas of 151 by 113.5 centimetres.")])
+
+N['RM20026700']=dict(src=[["Rijksmuseum: Self-portrait", "https://www.rijksmuseum.nl/en/collection/object/SK-A-2241--38c0fe5dbb2b974107ba2c463ffcbe82"]],about="Moses ter Borch must have been barely fifteen years old when he recorded his features on this small canvas with all the skill of an experienced master.\nHe peers out at us with the same searching gaze with which he looked at himself in the mirror. A ray of light grazes his young adolescent face, framed by golden locks of hair. The self-portrait dates from 1660 to 1661 and is a close-up of his head and shoulders. He later died in the Second Anglo-Dutch War at the age of twenty-two.",spots=[
+sp(0.25,0.55,0.15,"The young face","A ray of light grazes his young adolescent face. He was barely fifteen when he recorded his features with the skill of an experienced master."),
+sp(0.3,0.48,0.07,"The searching gaze","He peers out at us with the same searching gaze with which he looked at himself in the mirror. His lips are slightly parted."),
+sp(0.9,0.6,0.12,"The golden locks","Golden locks of hair frame his face and fall to his shoulders on both sides. They are painted in warm, loose strokes of orange and yellow."),
+sp(0.5,0.17,0.15,"The cap","A pale cap or hat sits on his head and casts a shadow over his brow. It frames the golden hair beneath it, in a soft grey tone."),
+sp(0.5,0.9,0.15,"The collar","A pale collar shows at the bottom of the picture beneath his chin. The rest of his clothing disappears into the dark background of the canvas.")])
+
+N['RM20026732']=dict(src=[["Rijksmuseum: Friedrich Christian, Prince-Elector of Saxony, Prince of Poland", "https://www.rijksmuseum.nl/en/collection/object/SK-A-971--0b2be73b7d538458734d65e5641893d5"]],about="The court painter Gottfried Boy portrayed Friedrich Christian of Saxony in full regalia. The likeness conceals the fact that he had a physical disability and used a wheelchair.\nAgainst the wishes of his mother, who wanted one of his younger brothers to ascend the throne, he became Elector of Saxony in 1763. He began instituting major administrative reforms, but died of smallpox after a reign of only 74 days. The portrait is dated 1751 and signed Peint par Godefr. Boy, Peintre du Roy, meaning painter to the king.",spots=[
+sp(0.5,0.21,0.1,"Friedrich Christian","The prince looks out with a powdered wig and a gentle smile at the viewer. The likeness conceals the fact that he had a physical disability and used a wheelchair."),
+sp(0.8,0.42,0.17,"The ermine mantle","A mantle lined with ermine falls over his shoulders in a rich red. It is part of the full regalia in which the court painter portrayed him."),
+sp(0.5,0.58,0.17,"The armour and orders","He wears polished armour with the star and a blue ribbon of an order on his chest. Gottfried Boy portrayed him in full regalia, as a ruler."),
+sp(0.2,0.62,0.1,"The baton","He holds a baton in one hand, resting it across his lap in a relaxed way. It is a sign of command that matches the armour."),
+sp(0.12,0.82,0.08,"The helmet","A helmet lies at the lower left beside his foot on the ground. It completes the military regalia in which he is portrayed as prince-elector."),
+sp(0.85,0.85,0.12,"The pink drapery","A pink drapery with ermine edging falls across the lower right of the canvas. It adds a bright colour next to the yellow of his coat.")])
