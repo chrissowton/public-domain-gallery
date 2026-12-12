@@ -609,7 +609,7 @@ body.showVisit #visit{display:flex}
 <div id="app">
  <header>
   <h1>Gallery <span>Maker</span></h1>
-  <nav id="tabs" aria-label="Sections"><button id="tLib" aria-pressed="true">Browse paintings</button><button id="tVisit" aria-pressed="false">Visit galleries</button><button id="tPlan" aria-pressed="false">Design a gallery <b id="tCount"></b></button><button id="tGames" aria-pressed="false">Gallery Games</button></nav>
+  <nav id="tabs" aria-label="Sections"><button id="tLib" aria-pressed="true">Browse artworks</button><button id="tVisit" aria-pressed="false">Visit galleries</button><button id="tPlan" aria-pressed="false">Design a gallery <b id="tCount"></b></button><button id="tGames" aria-pressed="false">Gallery Games</button></nav>
   <div class="sp"></div>
   <select id="langSel" class="btn" aria-label="Language" title="Translate the page"></select>
   <button class="btn" id="shareBtn" disabled>Share</button>
@@ -622,14 +622,14 @@ body.showVisit #visit{display:flex}
    <p class="vnote">Every gallery here is imaginary. The paintings come from Wikimedia Commons and are in the public domain.</p>
   </section>
   <section id="games" aria-label="Gallery Games">
-   <div id="gHome"><div class="gh"><span class="vk">Gallery Games</span><h2>Play with the paintings</h2><p>Games built from the paintings in the library, and from any you have added yourself.</p></div><div id="gList"></div></div>
+   <div id="gHome"><div class="gh"><span class="vk">Gallery Games</span><h2>Play with the artworks</h2><p>Games built from the paintings and photographs in the library, and from any you have added yourself.</p></div><div id="gList"></div></div>
    <div id="gPlay" hidden></div>
   </section>
   <section id="lib" aria-label="Painting library">
    <div id="tools">
     <div id="fsHead"><b>Filters</b><button type="button" id="fsX" aria-label="Close filters">✕</button></div>
     <div id="bar">
-     <div id="qw"><input id="q" type="search" placeholder="Search…" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="sug" aria-label="Search paintings, artists and subjects"><div id="sug" role="listbox"></div><button class="fx" type="button" data-clr="q" aria-label="Clear search">✕</button></div>
+     <div id="qw"><input id="q" type="search" placeholder="Search…" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="sug" aria-label="Search works, artists and subjects"><div id="sug" role="listbox"></div><button class="fx" type="button" data-clr="q" aria-label="Clear search">✕</button></div>
      <button class="chip" id="fOpen" type="button" aria-haspopup="dialog">⚙ Filters <i id="fOpenN"></i></button>
      <button class="chip" id="fAll" aria-pressed="false" disabled title="Clear every filter, the timeline and the search">↺ Reset all</button>
      <span class="fw ms" id="fwMv"><button type="button" class="msb" id="fMv" aria-haspopup="true" aria-expanded="false" aria-label="Movement (you can pick several)">All movements</button><div class="msp" id="pMv" hidden><input class="msq" type="search" placeholder="Find…" aria-label="Find in list"><div class="msl"></div></div><button class="fx" type="button" data-clr="mv" aria-label="Clear movement filter">✕</button></span>
@@ -649,7 +649,7 @@ body.showVisit #visit{display:flex}
      <div id="tlTicks" aria-hidden="true"></div>
     </div>
     <div id="countRow"><div id="count">Loading the library…</div><label class="colw" title="Show everything, or only the paintings you have collected or changed"><span>Show</span><select id="fCol" aria-label="Show"></select></label><button class="chip" id="fHang" title="Hang every painting that matches the filters in one of your galleries">＋ Hang all in a gallery…</button><button class="chip" id="fSc" aria-pressed="false" title="Only statues and other sculptures, which you can walk round in 3D">🗿 Statues only</button><button class="chip" id="fStudio" title="Back up or restore your favourites, notes and uploaded paintings">⚙ Backup &amp; restore</button></div>
-    <div id="fsFoot"><button type="button" class="btn" id="fsReset">Reset all</button><button type="button" class="btn main" id="fsApply">Show paintings</button></div>
+    <div id="fsFoot"><button type="button" class="btn" id="fsReset">Reset all</button><button type="button" class="btn main" id="fsApply">Show works</button></div>
    </div>
    <div id="grid"></div>
   </section>
@@ -1139,7 +1139,9 @@ const YMIN=-500,YMAX=1935,BIN=25,YKNEE=1400,PKNEE=.16,YLOG=60;
 // Timeline scale: 1400 onwards is linear; before 1400 the years are squeezed on a log-style scale so antiquity fits at the left.
 const yPos=y=>{y=Math.max(YMIN,Math.min(YMAX,y));return y>=YKNEE?PKNEE+(1-PKNEE)*(y-YKNEE)/(YMAX-YKNEE):PKNEE*(1-Math.log1p((YKNEE-y)/YLOG)/Math.log1p((YKNEE-YMIN)/YLOG))};
 const yFromPos=p=>{if(p>=PKNEE)return Math.round(YKNEE+(p-PKNEE)/(1-PKNEE)*(YMAX-YKNEE));const y=YKNEE-YLOG*Math.expm1((1-p/PKNEE)*Math.log1p((YKNEE-YMIN)/YLOG));return Math.round(y/5)*5};
-const MVORDER=["Medieval and Gothic","Renaissance","Mannerism","Baroque","Ukiyo-e","Rococo","Neoclassicism","Romanticism","Pre-Raphaelite Brotherhood","Realism","Academic art","Orientalism","Barbizon School","Aesthetic Movement","Arts and Crafts Movement","Impressionism","Symbolism","Neo-Impressionism","Pointillism","Post-Impressionism","Nabis","Art Nouveau","Naïve art","Fauvism","Expressionism","Cubism","Futurism","Vorticism","Suprematism","Constructivism","Dadaism","De Stijl","Neoplasticism","Bauhaus","Art Deco","Modernism","Abstract art","Harlem Renaissance","New Objectivity","Regionalism","Surrealism","Social Realism","Abstract Expressionism","Botanical illustration","Classical antiquity","Non-Western art"];
+// "painting", "photograph" or "work", depending on what is in the list (ids or records), pluralised for n
+function wkN(l,n){const ph=l.map(x=>typeof x==="string"?BY[x]:x).filter(r=>r&&!r.sc),k=ph.length&&ph.every(r=>(r.m||[]).includes("Photography"))?"photograph":ph.some(r=>(r.m||[]).includes("Photography"))?"work":"painting";return k+(n===1?"":"s")}
+const MVORDER=["Medieval and Gothic","Renaissance","Mannerism","Baroque","Ukiyo-e","Rococo","Neoclassicism","Romanticism","Pre-Raphaelite Brotherhood","Realism","Academic art","Orientalism","Barbizon School","Aesthetic Movement","Arts and Crafts Movement","Impressionism","Symbolism","Neo-Impressionism","Pointillism","Post-Impressionism","Nabis","Art Nouveau","Naïve art","Fauvism","Expressionism","Cubism","Futurism","Vorticism","Suprematism","Constructivism","Dadaism","De Stijl","Neoplasticism","Bauhaus","Art Deco","Modernism","Abstract art","Harlem Renaissance","New Objectivity","Regionalism","Surrealism","Social Realism","Abstract Expressionism","Botanical illustration","Photography","Classical antiquity","Non-Western art"];
 const PART=new Set(["van","von","de","da","del","della","di","le","la","du","der","den","ten","ter","el","al"]);
 const NAMEFIX={"Curtis's Botanical Magazine":["Curtis's Botanical Magazine",""],"after Myron":["Myron","after"],"Unknown Greek sculptor":["Unknown Greek sculptor",""],"Joseph Wright of Derby":["Wright of Derby","Joseph"],"Giuseppe Pellizza da Volpedo":["Pellizza da Volpedo","Giuseppe"],"Élisabeth Louise Vigée Le Brun":["Vigée Le Brun","Élisabeth Louise"],"Antonio da Correggio":["Correggio","Antonio da"],"Leonardo da Vinci":["Leonardo da Vinci",""],"Andrea del Verrocchio":["Verrocchio","Andrea del"],"Andrea del Sarto":["Andrea del Sarto",""],"Piero della Francesca":["Piero della Francesca",""],"Amadeo de Souza Cardoso":["de Souza Cardoso","Amadeo"],"Julio Romero de Torres":["Romero de Torres","Julio"],"Tivadar Csontváry Kosztka":["Csontváry Kosztka","Tivadar"],"Osman Hamdi Bey":["Osman Hamdi Bey",""],"Huang Gongwang":["Huang Gongwang",""],"El Greco":["El Greco",""],"Fra Angelico":["Fra Angelico",""]};
 function nameParts(a){if(NAMEFIX[a])return NAMEFIX[a];let t=a.split(" "),suf="";if(t.length>2&&/^the$/i.test(t[t.length-2])&&/^(Elder|Younger)$/.test(t[t.length-1])){suf=" "+t.slice(-2).join(" ");t=t.slice(0,-2)}if(t.length===1)return[t[0]+suf,""];let i=t.length-1;while(i>1&&PART.has(t[i-1].toLowerCase()))i--;return[t.slice(i).join(" ")+suf,t.slice(0,i).join(" ")]}
@@ -1200,7 +1202,7 @@ document.addEventListener("pointerdown",e=>{if(!e.target.closest(".ms"))msOpen(n
 addEventListener("keydown",e=>{if(e.key==="Escape"&&document.querySelector(".msp:not([hidden])")){msOpen(null,false);e.stopPropagation()}},true);
 // phone: filters live in a full-screen sheet
 function fsUpd(){const n=F.mv.length+F.ar.length+F.co.length+F.kw.length+(F.y0!=null||F.y1!=null?1:0)+(F.sc?1:0)+(colOf()?1:0)+(F.rec?1:0),b=$("fOpenN");if(b){b.textContent=n;b.classList.toggle("on",n>0)}
- const c=gridList.length,a=$("fsApply");if(a)a.textContent=c?`Show ${c} painting${c===1?"":"s"}`:"No paintings match";$("fsReset").disabled=!anyFilter()&&!F.q}
+ const c=gridList.length,a=$("fsApply");if(a)a.textContent=c?`Show ${c} work${c===1?"":"s"}`:"No works match";$("fsReset").disabled=!anyFilter()&&!F.q}
 function fsSet(o){document.body.classList.toggle("fsOpen",o);if(!o)msOpen(null,false);if(o){$("tools").scrollTop=0;requestAnimationFrame(()=>renderTimeline())}}
 $("fOpen").onclick=()=>fsSet(true);$("fsX").onclick=$("fsApply").onclick=()=>fsSet(false);$("fsReset").onclick=()=>$("fAll").onclick();
 for(const k in MSK)$(MSK[k][0]).addEventListener("click",()=>{if(document.body.classList.contains("fsOpen"))setTimeout(()=>{const P=$(MSK[k][1]);if(!P.hidden)$(MSK[k][2]).scrollIntoView({block:"start",behavior:"smooth"})},30)});
@@ -1208,7 +1210,7 @@ addEventListener("keydown",e=>{if(e.key==="Escape"&&document.body.classList.cont
 matchMedia("(min-width:701px)").addEventListener("change",e=>{if(e.matches)fsSet(false)});
 $("fHang").onclick=()=>openHang(gridList.map(r=>r.id));
 $("fSc").onclick=()=>{F.sc=!F.sc;refresh()};
-const COLS=[["","All paintings"],["fav","♥ My favourites"],["up","⬆ My uploads"],["notes","✎ With my own notes"],["gal","In the gallery I am designing"]];
+const COLS=[["","All works"],["fav","♥ My favourites"],["up","⬆ My uploads"],["notes","✎ With my own notes"],["gal","In the gallery I am designing"]];
 const colOf=()=>F.fav?"fav":F.my?"up":F.notes?"notes":F.mine?"gal":"";
 function setCol(v){F.fav=v==="fav";F.my=v==="up";F.notes=v==="notes";F.mine=v==="gal";refresh()}
 function updCol(){const sel=$("fCol");if(!sel)return;const n={fav:[...FAVS].filter(id=>BY[id]).length,up:myCount(),notes:Object.keys(STUDIO).filter(id=>BY[id]&&!BY[id].u).length,gal:G.rooms.reduce((a,R)=>a+R.items.length,0)};
@@ -1226,7 +1228,7 @@ function buildSug(q){
  const out=[],take=(type,head,arr,n)=>{const r=arr.filter(x=>x.sc>0).sort((a,b)=>b.sc-a.sc||a.t.localeCompare(b.t)).slice(0,n);if(r.length){out.push({head});for(const x of r)out.push(Object.assign({type},x))}};
  const arts=[...new Set(LIB.map(r=>r.a))].filter(Boolean);
  take("ar","Artists",arts.map(a=>({t:artLabel(a),v:a,sc:Math.max(sc(a,q),sc(artLabel(a),q))})),4);
- take("ti","Paintings",LIB.map(r=>({t:r.t,v:r.id,sub:r.a,sc:sc(r.t,q)})),6);
+ take("ti","Works",LIB.map(r=>({t:r.t,v:r.id,sub:r.a,sc:sc(r.t,q)})),6);
  take("co","Collections",COLS_ALL().map(c=>({t:c,v:c,sc:sc(c,q)})),3);
  take("mv","Movements",MVORDER.filter(m=>LIB.some(r=>r.m.includes(m))).map(m=>({t:m,v:m,sc:sc(m,q)})),2);
  if(/^fav/.test(q)&&FAVS.size)out.unshift({head:"Your paintings"},{type:"fav",t:`♥ Your favourites (${FAVS.size})`,v:"fav",sc:3});
@@ -1270,11 +1272,11 @@ function renderGrid(reset){updCol();
  $("recMsg").textContent=F.rec?(gridList.length?`Showing the best ${gridList.length} of ${F.rec.found} painting${F.rec.found===1?"":"s"} that mention ${F.rec.terms.map(t=>"“"+t+"”").join(", ")}. Matching more of your words ranks higher.`:"Nothing matches those words with the filters you have set. Try other words or press Reset all."):"";const g=$("grid");
  if(reset){gridN=CHUNK;g.scrollTop=0}else gridN=Math.max(gridN,CHUNK);
  gridN=Math.min(gridN,gridList.length);const st=g.scrollTop;
- const bits=[];if(F.notes)bits.push("paintings you have written notes for");if(F.mine)bits.push("paintings in your gallery");if(F.my)bits.push("your own paintings");if(F.sc)bits.push("statues and sculptures");if(F.fav)bits.push("your favourites");if(F.rec)bits.unshift(`best matches for “${F.rec.terms.join(", ")}”`);if(F.q)bits.push(`matching “${F.q}”`);if(F.mv.length)bits.push(F.mv.join(" or "));if(F.ar.length)bits.push(F.ar.map(artLabel).join(" or "));if(F.co.length)bits.push(F.co.join(" or "));if(F.kw.length)bits.push(F.kw.join(" or "));if(F.y0!==null||F.y1!==null)bits.push($("tlTxt").textContent);
- $("count").textContent=`${gridList.length} painting${gridList.length===1?"":"s"}`+(bits.length?" · "+bits.join(" · "):"");
+ const bits=[];if(F.notes)bits.push("works you have written notes for");if(F.mine)bits.push("works in your gallery");if(F.my)bits.push("your own paintings");if(F.sc)bits.push("statues and sculptures");if(F.fav)bits.push("your favourites");if(F.rec)bits.unshift(`best matches for “${F.rec.terms.join(", ")}”`);if(F.q)bits.push(`matching “${F.q}”`);if(F.mv.length)bits.push(F.mv.join(" or "));if(F.ar.length)bits.push(F.ar.map(artLabel).join(" or "));if(F.co.length)bits.push(F.co.join(" or "));if(F.kw.length)bits.push(F.kw.join(" or "));if(F.y0!==null||F.y1!==null)bits.push($("tlTxt").textContent);
+ $("count").textContent=`${gridList.length} work${gridList.length===1?"":"s"}`+(bits.length?" · "+bits.join(" · "):"");
  {const h=$("fHang"),n=gridList.length;h.hidden=!n;h.textContent=n>CAP?`＋ Hang the first ${CAP} of these ${n} in a gallery…`:n===1?"＋ Hang this one in a gallery…":`＋ Hang all ${n} in a gallery…`}
  fsUpd();
- g.innerHTML=gridList.slice(0,gridN).map(tileHTML).join("")||`<div class="empty" style="grid-column:1/-1">No paintings match. Try loosening a filter, or press “All”.</div>`;g.scrollTop=st}
+ g.innerHTML=gridList.slice(0,gridN).map(tileHTML).join("")||`<div class="empty" style="grid-column:1/-1">No works match. Try loosening a filter, or press “All”.</div>`;g.scrollTop=st}
 $("grid").addEventListener("scroll",()=>{const g=$("grid");if(gridN<gridList.length&&g.scrollTop+g.clientHeight>g.scrollHeight-700){const a=gridN;gridN=Math.min(gridList.length,gridN+CHUNK);g.insertAdjacentHTML("beforeend",gridList.slice(a,gridN).map(tileHTML).join(""))}},{passive:true});
 function refresh(keepSlider){renderFilters();renderGrid(true)}
 $("grid").addEventListener("click",e=>{const t=e.target.closest(".tile");if(!t)return;const r=BY[t.dataset.id];
@@ -1323,7 +1325,7 @@ function planHang(g,ri,ids){const single=ids.length===1,have=new Set(g.rooms.fla
 const HM={ids:[],gi:0,ri:0};
 function hmSummary(g,pl){if(!pl.place.length)return pl.single?"This painting is already in that room.":"Nothing to hang: every one of these is already in this gallery, or there is no room left.";
  const by=new Map();for(const [id,k] of pl.place)by.set(k,(by.get(k)||0)+1);
- let t=pl.single?`It will hang in ${pl.names[pl.place[0][1]]}${pl.place[0][1]>=pl.fresh?" (a new room)":""}.`:`${pl.place.length} paintings: `+[...by].map(([k,n])=>`${n} in ${pl.names[k]}${k>=pl.fresh?" (new room)":""}`).join(", ")+".";
+ let t=pl.single?`It will hang in ${pl.names[pl.place[0][1]]}${pl.place[0][1]>=pl.fresh?" (a new room)":""}.`:`${pl.place.length} ${wkN(pl.list,pl.place.length)}: `+[...by].map(([k,n])=>`${n} in ${pl.names[k]}${k>=pl.fresh?" (new room)":""}`).join(", ")+".";
  if(pl.dupe)t+=` ${pl.dupe} already in this gallery ${pl.dupe===1?"is":"are"} left as they are.`;
  if(pl.capped)t+=` To keep a gallery manageable, one go hangs at most ${CAP}; ${pl.capped} more ${pl.capped===1?"was":"were"} left out. Narrow the filters or hang them in a second go.`;
  if(pl.over)t+=` There is no space for ${pl.over} more (a gallery holds up to ${MAXR} rooms of ${MAXP}).`;
@@ -1334,7 +1336,7 @@ function renderHM(){
  if(isNew)HM.ri=0;else if(HM.ri>=g.rooms.length)HM.ri=0;
  const pl=planHang(g,HM.ri,ids),needName=isNew||!(g.title||"").trim();
  const old=$("hmName")?$("hmName").value:"";
- $("hmBox").innerHTML=`<h2 id="hmT">Hang ${single?`“${esc(BY[ids[0]].t)}”`:ids.length>CAP?`the first ${CAP} of these ${ids.length} paintings`:`these ${ids.length} paintings`} in…</h2>`+
+ $("hmBox").innerHTML=`<h2 id="hmT">Hang ${single?`“${esc(BY[ids[0]].t)}”`:ids.length>CAP?`the first ${CAP} of these ${ids.length} ${wkN(ids,ids.length)}`:`these ${ids.length} ${wkN(ids,ids.length)}`} in…</h2>`+
   (none?`<p class="hmn">You haven't started a gallery yet, so this will start one for you. You can rename it and add more rooms in the Design tab.</p>`:"")+
   `<h3>Which gallery</h3><div class="hml" role="radiogroup">`+GALS.map((x,i)=>`<label class="hmo"><input type="radio" name="hmg" value="${i}"${HM.gi===i?" checked":""}><b>${esc(gname(x,i))}${i===AI?" (open now)":""}</b><small>${isEmptyG(x)?"Empty":`${x.rooms.length} room${x.rooms.length>1?"s":""} · ${gcnt(x)} painting${gcnt(x)===1?"":"s"}`}</small></label>`).join("")+
   (canNew?`<label class="hmo"><input type="radio" name="hmg" value="-1"${isNew?" checked":""}><b>＋ A new gallery</b><small>Your other galleries are kept</small></label>`:"")+`</div>`+
@@ -1358,7 +1360,7 @@ $("hm").addEventListener("click",e=>{if(!e.target.closest("#hmGo"))return;let g;
  const first=pl.place[0][1],where=`${rname(g,first)} of “${gname(g,GALS.indexOf(g))}”`;
  if(g===G){act=first;syncInputs()}
  closeHM();changed();if(LC.id)updLcAdd();
- toast(pl.single?`Hung in ${where}`:`Hung ${pl.place.length} paintings, starting in ${where}`+(pl.capped||pl.over?`. ${pl.capped+pl.over} left out.`:""))});
+ toast(pl.single?`Hung in ${where}`:`Hung ${pl.place.length} ${wkN(pl.list,pl.place.length)}, starting in ${where}`+(pl.capped||pl.over?`. ${pl.capped+pl.over} left out.`:""))});
 addEventListener("keydown",e=>{if(e.key==="Escape"&&!LC.id&&$("hm").classList.contains("show"))closeHM()});
 
 // ---------- hanging plan ----------
@@ -1924,7 +1926,7 @@ function autoIntro(R){const items=R.items.map(id=>BY[id]).filter(Boolean),n=item
  const PO=["Medieval and early Renaissance","Renaissance","Baroque and Golden Age","Rococo and Enlightenment","Romantic era","Impressionist era and after","Modern art to 1930","Sculpture","Botanical prints"],PN=["late Middle Ages","Renaissance","Baroque","eighteenth century","Romantic era","Impressionist era","early 20th century","sculpture","botanical prints"];
  const ys=items.map(r=>+r.y).filter(Boolean).sort((a,b)=>a-b),arts=[...new Set(items.map(r=>r.a).filter(Boolean))],per=[...new Set(items.map(r=>r.p).filter(Boolean))].sort((a,b)=>PO.indexOf(a)-PO.indexOf(b)).map(p=>PN[PO.indexOf(p)]||p);
  const names=arts.length<=3?arts.join(arts.length===3?", ":" and ").replace(/, ([^,]*)$/,", and $1"):arts.slice(0,3).join(", ")+` and ${arts.length-3} other${arts.length-3>1?"s":""}`;
- let t=`This room brings together ${n} painting${n>1?"s":""}`+(ys.length?(ys[0]===ys[ys.length-1]?` from ${ys[0]}`:` made between ${ys[0]} and ${ys[ys.length-1]}`):"")+(arts.length?`, by ${names}`:"")+".";
+ let t=`This room brings together ${n} ${wkN(items,n)}`+(ys.length?(ys[0]===ys[ys.length-1]?` from ${ys[0]}`:` made between ${ys[0]} and ${ys[ys.length-1]}`):"")+(arts.length?`, by ${names}`:"")+".";
  if(per.length>1)t+=` Together they span ${per.length} chapters of European art history, from the ${per[0]} to the ${per[per.length-1]}, so look out for how ideas about light, space and the human figure change from one picture to the next.`;
  else t+=` Look out for what these works share, and for what each artist does differently.`;
  return{title:R.name||"This room",text:t,kind:"mix"}}
@@ -2207,7 +2209,7 @@ function floorTex(kind,hex){const key="f"+kind+(hex||"");if(TX[key])return TX[ke
   for(const [zw,isDoor,ry] of [[z0-.2,!first,Math.PI/2],[z1+.2,!last,-Math.PI/2]]){
    if(isDoor&&doorGap){const l=WD/2-DOOR/2;for(const s of [-1,1])mould(prof,l,s*(DOOR/2+l/2),y,zw,ry,m)}else mould(prof,WD,0,y,zw,ry,m)}}
 
- let loaded=0,want=0;function prog(){loaded++;$("wProg").textContent=loaded<want?`Hanging the pictures… ${loaded} of ${want}`:`All ${want} paintings are on the walls.`}
+ let loaded=0,want=0;function prog(){loaded++;$("wProg").textContent=loaded<want?`Hanging the pictures… ${loaded} of ${want}`:`All ${want} pictures are on the walls.`}
  let roomHangNow="classic",roomK=0;
  // ---------- plinth with urn, behind rope stanchions ----------
  function roped(pz){const wx=WD/2,px=wx-.42,om=(c,r,m)=>{const q=std({color:c,roughness:r,metalness:m||0});q.userData.own=1;return q};
@@ -2279,7 +2281,7 @@ function floorTex(kind,hex){const key="f"+kind+(hex||"");if(TX[key])return TX[ke
    introAt[k]={g,intro}}
   const c=Rm.items.filter(id=>BY[id]).length;
   const lightW=ST.wl!==undefined?ST.wl>.5:lum(col)>.5,ink=lightW?"#1d1710":"#f2eee6",sub=lightW?"#3b3125":"#e2d9c8",acc=lightW?"#7a5a1c":"#d4ab55";
-  const ns=Rm.items.filter(id=>BY[id]&&BY[id].sc).length,np=c-ns,cnt=[np?`${np} painting${np>1?"s":""}`:"",ns?`${ns} sculpture${ns>1?"s":""}`:""].filter(Boolean).join(" · ");
+  const ns=Rm.items.filter(id=>BY[id]&&BY[id].sc).length,np=c-ns,cnt=[np?`${np} ${wkN(Rm.items.filter(id=>BY[id]&&!BY[id].sc),np)}`:"",ns?`${ns} sculpture${ns>1?"s":""}`:""].filter(Boolean).join(" · ");
   const wt2=textPlane([[`Room ${k+1}`,62,"600",acc],[Rm.name||`Room ${k+1}`,118,"600",ink]],2.5,.75,400);wt2.material.userData.own=1;wt2.material.userData.ownMap=1;
   {const eT=lay.items.filter(x=>x.wall==="E").reduce((a,x)=>Math.max(a,x.y+OH(x.dm)/2),0);
    if(!last){wt2.scale.setScalar(.5);wt2.position.set(0,Math.min(H-.22,(ST.doorH+.35+H)/2),z1+.212)}
@@ -2653,12 +2655,12 @@ async function palOf(id){if(palCache[id])return palCache[id];
  for(const col of all){if(pal.length>=5)break;if(!pal.includes(col))pal.push(col)}
  const n=d.length/4;return palCache[id]={pal,avg:[ar/n,ag/n,ab/n]}}
 async function roundPalette(body,finish,roundNo){
- const P=gPool().filter(r=>NOTES[r.id]),r=P[Math.floor(Math.random()*P.length)],pr=await palOf(r.id),hex=c=>"#"+c.map(v=>v.toString(16).padStart(2,"0")).join("");
+ const P=gPool().filter(r=>NOTES[r.id]&&!r.m.includes("Photography")),r=P[Math.floor(Math.random()*P.length)],pr=await palOf(r.id),hex=c=>"#"+c.map(v=>v.toString(16).padStart(2,"0")).join("");
  roundPalette.n=(roundPalette.n||0)+1;const byArtist=roundPalette.n%2===0;
  const sw=`<div class="pal">${pr.pal.map(c=>`<span style="background:${hex(c)}" title="${hex(c)}"></span>`).join("")}</div>`;let opts,right,label;
  if(!byArtist){const cand=shuf(P.filter(x=>x.id!==r.id&&x.t!==r.t)).slice(0,14),dec=[];for(const x of cand){const px=await palOf(x.id);if(gDist(px.avg,pr.avg)>35&&dec.length<3)dec.push(x)}
   opts=shuf([r,...dec]);right=opts.indexOf(r);label="Which painting do these colours come from?"}
- else{const by={};for(const x of gPool())(by[x.a]=by[x.a]||[]).push(x);const others=shuf(Object.keys(by).filter(a=>a!==r.a&&by[a].length>=4)).slice(0,3);opts=shuf([r.a,...others]);right=opts.indexOf(r.a);label="Which artist painted the work these colours come from?"}
+ else{const by={};for(const x of P)(by[x.a]=by[x.a]||[]).push(x);const others=shuf(Object.keys(by).filter(a=>a!==r.a&&by[a].length>=4)).slice(0,3);opts=shuf([r.a,...others]);right=opts.indexOf(r.a);label="Which artist painted the work these colours come from?"}
  body.innerHTML=`<h3>${label}</h3>${sw}<div class="${byArtist?"zopt":"gpick pq"}">${opts.map((o,i)=>byArtist?`<button type="button" class="btn" data-i="${i}">${esc(o)}</button>`:`<button type="button" class="gt" data-i="${i}" aria-label="Painting ${i+1}"><img src="${th(o.id)}" alt=""><span class="gcap" hidden>${esc(o.t)}<br><small>${esc(o.a)}</small></span></button>`).join("")}</div>`;
  let tries=0,over=false;
  body.onclick=e=>{const b=e.target.closest("[data-i]");if(!b||over||b.dataset.used)return;const i=+b.dataset.i;
