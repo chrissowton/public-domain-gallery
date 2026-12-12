@@ -1,0 +1,77 @@
+{
+ "id": "CMA149390",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1978.47.1",
+ "url": "https://clevelandart.org/art/1978.47.1",
+ "title": "White-Robed Guanyin",
+ "date": "late 1200s–early 1300s",
+ "y0": 1250,
+ "y1": 1349,
+ "culture": [
+  "China, Yuan dynasty (1271-1368)"
+ ],
+ "tech": "hanging scroll; ink on paper",
+ "dept": "Chinese Art",
+ "tomb": "White-Robed Guanyin (白衣觀音菩薩像), late 1200s–early 1300s. Jueji Yongzhong (Chinese, active around 1300), inscribed by Zhongfeng Mingben (Chinese, 1263–1323). Hanging scroll; ink on paper; painting: 78.7 x 31.7 cm (31 x 12 1/2 in.); overall with knobs: 164 x 38 cm (64 9/16 x 14 15/16 in.). The Cleveland Museum of Art, Purchase from the J. H. Wade Fund, 1978.47.1",
+ "dim": "Painting: 78.7 x 31.7 cm (31 x 12 1/2 in.); Overall with knobs: 164 x 38 cm (64 9/16 x 14 15/16 in.)",
+ "dims": {
+  "painting": {
+   "height": 0.787,
+   "height_inch": 31,
+   "height_inch_fraction": 0.0,
+   "width": 0.317,
+   "width_inch": 12,
+   "width_inch_fraction": 0.5
+  },
+  "overall": {
+   "height": 1.64,
+   "height_inch": 64,
+   "height_inch_fraction": 0.5625,
+   "width": 0.335,
+   "width_inch": 13,
+   "width_inch_fraction": 0.1875
+  },
+  "overall with knobs": {
+   "height": 1.64,
+   "height_inch": 64,
+   "height_inch_fraction": 0.5625,
+   "width": 0.38,
+   "width_inch": 14,
+   "width_inch_fraction": 0.9375
+  }
+ },
+ "desc": "Guanyin, the bodhisattva of infinite compassion (Avalokiteshvara, in Sanskrit), reveals himself in many forms. According to Buddhist belief, one such manifestation is the white-robed Guanyin sitting on a rock on the island of Putuo (Potalaka, in Sanskrit), located along the coast not far from Ningbo, in Zhejiang Province, China. Here, the figure was swiftly drawn in only a few ink lines. The inscription above is by Zhongfeng Mingben, perhaps the most widely respected and influential Chan (Zen in Japanese) master in the Yuan dynasty. The artist’s signature is a single line below on the left: Huanzhu Yongzhong .",
+ "prov": [
+  "(Yamanaka and Company, Ltd., Kyoto, Japan, sold to the Cleveland Museum of Art)",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [
+  "Artist's signature: Huanzhu Yongzhong. Inscription by Zhongfeng Mingben: The right thinking [Samkalpa] is embodied within His deep meditation on the Buddha [naga-samadhi]. Retaining not even one single object of thought, A perfect harmony was wonderfully achieved. In the endless time and space, His all-embracing compassion prevails. [signed] Mingben of Huanzhu paying his respects."
+ ],
+ "exh": [
+  "Eight Dynasties of Chinese Painting . The Nelson-Atkins Museum of Art (November 7, 1980-January 4, 1981); The Cleveland Museum of Art (February 11-March 29, 1981); Tokyo National Museum (October 4-November 17, 1982); The Asia Society Museum, New York, NY (December 3, 1982-February 28, 1983).",
+  "Highlights of Asian Paintings from The Cleveland Museum of Art . Nara National Museum (organizer) (February 21-March 29, 1998); Suntory Museum of Art (April 28-June 21, 1998).",
+  "Taming Tigers and Releasing Dragons: Masterpieces of Chinese Buddhist Art – Chinese Gallery Rotation 240a, 241c . The Cleveland Museum of Art (organizer) (February 8-August 11, 2019).",
+  "Kannon no kaiga: sono bi to rekishi [ 觀音の繪畫]. Yamato Bunkakan, Kyoto, Japan (April 25-May 26, 1974).",
+  "Main Asian Rotation (Gallery 119) . The Cleveland Museum of Art, Cleveland, OH (October 29, 2003-March 15, 2004)."
+ ],
+ "dyk": "The CMA collection includes a drawing by a Japanese priest, CMA 1978.47.2 , inspired by this composition.",
+ "credit": "Purchase from the J. H. Wade Fund",
+ "creators": [
+  {
+   "description": "Jueji Yongzhong (Chinese, active around 1300)",
+   "role": "artist",
+   "birth_year": null,
+   "death_year": null
+  },
+  {
+   "description": "Zhongfeng Mingben (Chinese, 1263–1323)",
+   "role": "inscription by",
+   "birth_year": "1263",
+   "death_year": "1323"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1978.47.1/1978.47.1_print.jpg",
+ "series": null
+}

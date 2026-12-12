@@ -1,0 +1,64 @@
+{
+ "id": "CMA174005",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "2015.498",
+ "url": "https://clevelandart.org/art/2015.498",
+ "title": "Squirrel on a Pine Branch",
+ "date": "1500s",
+ "y0": 1500,
+ "y1": 1599,
+ "culture": [
+  "China, Ming dynasty (1368–1644)"
+ ],
+ "tech": "hanging scroll, ink on paper",
+ "dept": "Chinese Art",
+ "tomb": "Squirrel on a Pine Branch (松鼠圖), 1500s. Song Tian (Chinese, active 1300s). Hanging scroll, ink on paper; overall: 119.7 x 66.4 cm (47 1/8 x 26 1/8 in.). The Cleveland Museum of Art, Gift from the Collection of George Gund III, 2015.498",
+ "dim": "Overall: 119.7 x 66.4 cm (47 1/8 x 26 1/8 in.)",
+ "dims": {
+  "painting only": {
+   "height": 0.277,
+   "height_inch": 10,
+   "height_inch_fraction": 0.875,
+   "width": 0.517,
+   "width_inch": 20,
+   "width_inch_fraction": 0.375
+  },
+  "overall": {
+   "height": 1.197,
+   "height_inch": 47,
+   "height_inch_fraction": 0.125,
+   "width": 0.664,
+   "width_inch": 26,
+   "width_inch_fraction": 0.125
+  },
+  "overall including roller ends": {
+   "width": 0.74,
+   "width_inch": 29,
+   "width_inch_fraction": 0.125
+  }
+ },
+ "desc": "This painting captures a squirrel in action, distracted and twisting its head while climbing and looking at a little bug to the right. The painter skillfully employs a combination of ink washes and fine brushstrokes to simulate the animal’s fur. Only three simple curved lines depict the squirrel’s claws. The subject of squirrels did not appear in Chinese painting before the late Southern Song (1127–1279) and Yuan periods (1279–1368). The painter Songtian was one of the few Yuan painters who specialized in this theme.",
+ "prov": [
+  "(Heisondo Co., Ltd., Tokyo, Japan, sold to George Gund III)",
+  "George Gund III [1937-2013] bequest to the Cleveland Museum of Art",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [],
+ "exh": [
+  "Greeting the Spring (Chinese art rotation, galleries 240a, 239, 241c) . The Cleveland Museum of Art (organizer) (February 11-August 13, 2017).",
+  "Layers of Meaning: China’s Flora and Fauna in Painting and on Porcelain . The Cleveland Museum of Art, Cleveland, OH (organizer) (November 6, 2020-June 6, 2021)."
+ ],
+ "dyk": "Although the evergreen pine does not indicate a time of year, the lively activity of the squirrel and the insect suggest a warm season.",
+ "credit": "Gift from the Collection of George Gund III",
+ "creators": [
+  {
+   "description": "Song Tian (Chinese, active 1300s)",
+   "role": "artist",
+   "birth_year": "1300",
+   "death_year": "1399"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/2015.498/2015.498_print.jpg",
+ "series": null
+}
