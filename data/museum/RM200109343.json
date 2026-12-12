@@ -1,0 +1,50 @@
+{
+ "id": "RM200109343",
+ "src": "rijks",
+ "museum": "Rijksmuseum",
+ "acc": "SK-A-1796",
+ "url": "https://www.rijksmuseum.nl/en/collection/object/SK-A-1796--d170fe4812ca921948f4535112b57881",
+ "title": "The Fête champêtre",
+ "date": "1627",
+ "y0": 1627,
+ "y1": 1627,
+ "culture": [
+  "Dutch"
+ ],
+ "tech": "oil on panel",
+ "dept": "",
+ "tomb": "",
+ "dim": "support: height 77.6 cm x width 135.7 cm",
+ "dims": {
+  "unframed": {
+   "height": 0.7759999999999999,
+   "width": 1.357
+  }
+ },
+ "desc": "The 17th-century public would have delighted in this amusing spectacle. At the same time, viewers would have been aware of its hidden message: there is more to life on earth than eating, drinking and merrymaking. A telling detail is the chained monkey: it stands for sinful man, who allows himself to be fettered by his base instincts.",
+ "prov": [
+  "…; collection Mr Straeter, Rheine, early 19th century;…; from Mrs P. Driessen-Hooreman, Delft, fl. 6,000, to the museum, 1899"
+ ],
+ "ins": [
+  "signature and date, centre left (visible only with infrared reflectography): ‘D HALS 1627’"
+ ],
+ "exh": [],
+ "dyk": "",
+ "credit": "",
+ "creators": [
+  {
+   "description": "Dirck Hals (1591–1656)",
+   "role": "painter",
+   "attr": "painter: Dirck Hals (signed by artist)",
+   "birth_year": "1591",
+   "death_year": "1656",
+   "rid": "21014349"
+  }
+ ],
+ "img": "https://iiif.micr.io/GzjAh/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": [
+  "panel",
+  "oil paint (paint)"
+ ]
+}

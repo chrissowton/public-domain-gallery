@@ -1,0 +1,50 @@
+{
+ "id": "RM200109432",
+ "src": "rijks",
+ "museum": "Rijksmuseum",
+ "acc": "SK-C-1598",
+ "url": "https://www.rijksmuseum.nl/en/collection/object/SK-C-1598--e8ad3074fb4a615c3661ab30c76996f9",
+ "title": "Portrait of Rembrandt van Rijn",
+ "date": "c. 1629",
+ "y0": 1629,
+ "y1": 1629,
+ "culture": [
+  "Dutch"
+ ],
+ "tech": "oil on panel",
+ "dept": "",
+ "tomb": "",
+ "dim": "height 57 cm x width 44.7 cm",
+ "dims": {
+  "unframed": {
+   "height": 0.57,
+   "width": 0.447
+  }
+ },
+ "desc": "As young artists, Rembrandt and Lievens shared a workshop in Leiden. Lievens painted his friend wearing a metal gorget and a beret. Rembrandt also portrayed himself in the same outfit a number of times during this period. In this little painting Lievens not only recorded his friend’s likeness, but also imitated his style, adopting Rembrandt’s characteristic dark colours, powerful contrasts of light and shade and tiny scratches in the paint.",
+ "prov": [
+  "…; ? purchased in Holland for £5 by Hamlet Winstanley (1694-1756) for James Stanley (1664-1736), 10th Earl of Derby, Knowsley Hall, near Liverpool; first recorded in an inventory of the paintings at Knowsley Hall, 1736 (); by descent to Edward John Stanley (1919-94), 18th Earl of Derby, Knowsley Hall; sale [section The Earl of Derby], London (Christie’s), 17 July 1964, no. 48, as Portrait of a gentleman, to Daniël Hendrik Cevat (1913-1990), Saint Peter Port, Guersney…; on loan from a private collection to the museum, since 1979"
+ ],
+ "ins": [
+  "signature: ‘I.L.’"
+ ],
+ "exh": [],
+ "dyk": "",
+ "credit": "On loan from a private collector",
+ "creators": [
+  {
+   "description": "Jan Lievens (1607–1674)",
+   "role": "painter",
+   "attr": "painter: Jan Lievens",
+   "birth_year": "1607",
+   "death_year": "1674",
+   "rid": "21044004"
+  }
+ ],
+ "img": "https://iiif.micr.io/xXtHY/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": [
+  "panel",
+  "oil paint (paint)"
+ ]
+}

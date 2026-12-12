@@ -1,0 +1,50 @@
+{
+ "id": "RM200107781",
+ "src": "rijks",
+ "museum": "Rijksmuseum",
+ "acc": "SK-A-3245",
+ "url": "https://www.rijksmuseum.nl/en/collection/object/SK-A-3245--dba7201e0bdbd418d44a1acf79ac1be1",
+ "title": "River View by Moonlight",
+ "date": "c. 1650–c. 1655",
+ "y0": 1650,
+ "y1": 1655,
+ "culture": [
+  "Dutch"
+ ],
+ "tech": "oil on panel",
+ "dept": "",
+ "tomb": "",
+ "dim": "support: height 55.7 cm x width 102.6 cm",
+ "dims": {
+  "unframed": {
+   "height": 0.557,
+   "width": 1.026
+  }
+ },
+ "desc": "Van der Neer was a painter with two specialities: winter scenes and nocturnal moonlit landscapes. With a limited range of colours, Van der Neer here created the perfect illusion of a moonlit night. The chilly moonlight is reflected in the water, glances off the windowpanes of the houses at left, and lights up the white feathers of the ducks in the foreground.",
+ "prov": [
+  "…; ? probate inventory, Jan Six (1618-1700), Lord of Vromade and Wimmenum, and Margareta Tulp (1634-1709), Herengracht, Amsterdam, 6 January 1710, in the art room (); by descent to Jonkheer Jan Six (1857-1926), Lord of Hillegom and Wimmenum, Amsterdam; his sale, Amsterdam (F. Muller), 16 October 1928, no. 30, fl. 44,000, to Beels;…; collection Sir Henri W.A. Deterding (1866-1939), London, 1929; by whom donated to the museum, with 17 other paintings, 1936"
+ ],
+ "ins": [
+  "signature, with monogram, right of bottom centre (AV and DN ligated): ‘AV DN’"
+ ],
+ "exh": [],
+ "dyk": "",
+ "credit": "Gift of H.W.A. Deterding, London",
+ "creators": [
+  {
+   "description": "Aert van der Neer (1603–1677)",
+   "role": "painter",
+   "attr": "painter: Aert van der Neer (mentioned on object)",
+   "birth_year": "1603",
+   "death_year": "1677",
+   "rid": "2101142"
+  }
+ ],
+ "img": "https://iiif.micr.io/VzZmq/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": [
+  "panel",
+  "oil paint (paint)"
+ ]
+}

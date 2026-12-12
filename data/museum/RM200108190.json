@@ -1,0 +1,58 @@
+{
+ "id": "RM200108190",
+ "src": "rijks",
+ "museum": "Rijksmuseum",
+ "acc": "SK-A-864",
+ "url": "https://www.rijksmuseum.nl/en/collection/object/SK-A-864--e2f7dd30e1312fe4f9c01eddecdf9650",
+ "title": "Interior with a Company",
+ "date": "c. 1622–c. 1624",
+ "y0": 1622,
+ "y1": 1624,
+ "culture": [
+  "Dutch"
+ ],
+ "tech": "oil on panel",
+ "dept": "",
+ "tomb": "",
+ "dim": "support: height 71 cm x width 101.2 cm",
+ "dims": {
+  "unframed": {
+   "height": 0.71,
+   "width": 1.012
+  }
+ },
+ "desc": "Van Bassen painted the interior, and his colleague Van de Velde the figures. The composition represents an elegant company in a grand, stylish  residence with paintings on the walls, decorated cabinets, a monumental chimneypiece and an elaborate wooden coffered ceiling. The decorations were inspired by designs by the architect Hans Vredeman de Vries. This interior never actually existed – it is an idealized image.",
+ "prov": [
+  "…; ? collection Christiaan Kramm (1797-1875), Utrecht, 1857 (); ? his (†) sale, at the premises (J.L. Beyers), 7 (15) December 1875 _sqq._, no. 1, as Bertholt van Bassen (‘In eene prachtige zaal (Hall) houdt een jeugdig gezelschap een luisterrijk feest. Op den voorgrond eene groep beelden, die voor de muziek en zang daar geplaatst zijn. […] Op de deur regts, vóóraan, met zijnen naam beteekend. H. 0.69, br. 0.99. Paneel, in verg. lijst.’), fl. 300;…; purchased by J.H. Balfoort for the Nederlandsch Museum voor Geschiedenis en Kunst, The Hague, 1876; transferred to the museum, February 1885; on loan to the Frans Hals Museum, Haarlem, since 2004"
+ ],
+ "ins": [
+  "signature, lower right, on the door (V and B ligated): ‘vBassen’"
+ ],
+ "exh": [],
+ "dyk": "",
+ "credit": "",
+ "creators": [
+  {
+   "description": "Bartholomeus van Bassen (1590–1652)",
+   "role": "painter",
+   "attr": "painter: Bartholomeus van Bassen (signed by artist)",
+   "birth_year": "1590",
+   "death_year": "1652",
+   "rid": "2101598"
+  },
+  {
+   "description": "Esaias van de Velde (1587–1630)",
+   "role": "painter",
+   "attr": "painter: Esaias van de Velde",
+   "birth_year": "1587",
+   "death_year": "1630",
+   "rid": "21043036"
+  }
+ ],
+ "img": "https://iiif.micr.io/mHKLO/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": [
+  "panel",
+  "oil paint (paint)"
+ ]
+}

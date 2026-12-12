@@ -1,0 +1,51 @@
+{
+ "id": "RM200107966",
+ "src": "rijks",
+ "museum": "Rijksmuseum",
+ "acc": "SK-C-1409",
+ "url": "https://www.rijksmuseum.nl/en/collection/object/SK-C-1409--1561063abe285d09ccdc66ed07029ec0",
+ "title": "The Old Town Hall of Amsterdam",
+ "date": "1657",
+ "y0": 1657,
+ "y1": 1657,
+ "culture": [
+  "Dutch"
+ ],
+ "tech": "oil on panel",
+ "dept": "",
+ "tomb": "",
+ "dim": "support: height 65.5 cm x width 84.5 cm",
+ "dims": {
+  "unframed": {
+   "height": 0.655,
+   "width": 0.845
+  }
+ },
+ "desc": "Saenredam based this painting on a drawing he had made sixteen years earlier. On the step of the portico, he noted that the dilapidated town hall had in the meantime been destroyed by fire and replaced by a new monumental one (now the Palace on Dam Square). From 1658 this painting hung in the stately chamber\r\nof the mayors in the new Town Hall as a memento of the old building.",
+ "prov": [
+  "From the artist, fl. 400, to the treasurers of the City of Amsterdam, Johan Huijdecoper and Dr Nicolaes Tulp, for the burgomasters of Amsterdam, through the mediation of Karel Godin, 30 July 1658; first mentioned in the Burgomasters’ Chamber of the new town hall, Amsterdam, 1663; temporarily stored with three other paintings from the town hall in the house of Jan Spaan, 1808; transferred to the Burgomasters’ Chamber of the Prinsenhof, Amsterdam; on loan to the museum from the City of Amsterdam since 1945"
+ ],
+ "ins": [
+  "inscription, lower centre, on the step: ‘Dit is het oude Raethuijs der stadt Amsterdam, welck afbrande int jaer 1651 den 7 julij, in 3 uren tyt sonder meer.’",
+  "signature, date and inscription, lower right, on the front of the shed roofs of the shops: ‘Pieter Saenredam, Heeft dit eerst naer t'Leeven Geteeckent met al sijn Coleuren int Jaer 1641. en dit Geschildert, int jaer 1657.’"
+ ],
+ "exh": [],
+ "dyk": "",
+ "credit": "On loan from the City of Amsterdam",
+ "creators": [
+  {
+   "description": "Pieter Jansz Saenredam (1597–1665)",
+   "role": "painter",
+   "attr": "painter: Pieter Jansz Saenredam (signed by artist)",
+   "birth_year": "1597",
+   "death_year": "1665",
+   "rid": "2101346"
+  }
+ ],
+ "img": "https://iiif.micr.io/xgUtS/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": [
+  "panel",
+  "oil paint (paint)"
+ ]
+}
