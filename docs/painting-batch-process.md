@@ -36,7 +36,7 @@ Run `python3 /tmp/nb/<batch>.py && python3 src/tools/merge.py <batch>`. A clean 
 - Paraphrase sources; at most one quote per source, under 15 words. No source names in note text (museum names are fine as locations or owners).
 - Do not invent facts. Audit every claim against the source text; if unsupported, drop it or use neutral wording.
 - Public domain only: artist died before 1956 (skip e.g. Feininger, Nolde, Balla, Severini, Carra, Chagall, Serebriakova, Qi Baishi, Yokoyama Taikan).
-- Sensitive subjects (nudes, nude or semi-nude minors, erotic scenes, violence including to animals, suicide, gore, corpses, executions, starvation/suffering): skip the painting, or describe only composition, colour, setting and provenance. No murder or violence in artist biographies.
+- Sensitive subjects: Chris (2026-12-12) said nudes etc. are fine. Classic artistic nudes and dark or violent historical scenes are allowed; write them factually (composition, history, symbolism, provenance) without lurid detail. Still skip anything explicitly sexual involving minors, anything that is not a proper painting, and anything with a weak source. No murder or violence in artist biographies.
 - Check hotspot placement: `python3 scripts/batch/ov.py /tmp/o.png <up to 4 ids>` and view the PNG; move any circle that is off its subject.
 
 ## 5. Push
