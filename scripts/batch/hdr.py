@@ -1,0 +1,17 @@
+import json,os
+ROOT=os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..'))
+n={}
+LIBP={p['id']:p for p in json.load(open(ROOT+'/app/library.json'))['paintings']}
+D={}
+ALT={}  # id -> [[title,url],...] for paintings without a Wikipedia title (wk)
+def W(i,*x):
+    if i in ALT: return ALT[i]
+    t=LIBP[i]['wk'];return [["Wikipedia: "+t,"https://en.wikipedia.org/wiki/"+t.replace(" ","_")]]+list(x)
+def add(i,about,spots,src=None):
+    D[i]=dict(src=src or W(i),about=about.replace("\n\n","\n"),spots=spots)
+def build(name):
+    out=["N={}","def sp(x,y,r,t,d): return dict(x=x,y=y,r=r,t=t,d=d)",""]
+    for k,v in D.items():
+        sps=[f"sp({x},{y},{r},{json.dumps(t)},{json.dumps(d)})" for x,y,r,t,d in v['spots']]
+        out.append(f"N[{k!r}]=dict(src={json.dumps(v['src'])},about={json.dumps(v['about'])},spots=[\n"+",\n".join(sps)+"])\n")
+    open(f'{ROOT}/src/notes/{name}.py','w').write("\n".join(out))

@@ -1,7 +1,8 @@
 """usage: python3 src/tools/merge.py b4a b4b ... [--publish-msg 'text']
 Loads src/notes/<name>.py (N dict), validates, merges into app/notes.json (compact), prints flags."""
 import sys,json,importlib.util,urllib.parse
-R='/home/claude/public-domain-gallery/'
+import os
+R=os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..'))+'/'
 def load(f):
     s=importlib.util.spec_from_file_location(f,R+'src/notes/'+f+'.py');m=importlib.util.module_from_spec(s);s.loader.exec_module(m);return m
 lib={p['id']:p for p in json.load(open(R+'app/library.json'))['paintings']}
