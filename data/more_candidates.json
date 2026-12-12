@@ -1,70 +1,4359 @@
 [
 {
-"id": "Q572953",
-"sitelinks": 9,
-"image": "Het treurende ouderpaar - Käthe Kolwitz.JPG",
-"title": "Vladslo German war cemetery",
-"description": "war cemetery in Vladslo, Belgium",
-"artist": "Käthe Kollwitz",
-"artistId": "Q142472",
-"artistBorn": "1867",
-"artistDied": "1945",
-"date": null,
-"collection": [],
-"location": [
-"Vladslo"
+"id": "Q2247406",
+"sitelinks": 25,
+"image": "Artemisia Gentileschi - Judith Beheading Holofernes - WGA8563.jpg",
+"title": "Judith Slaying Holofernes",
+"description": "painting by Artemisia Gentileschi",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "1613",
+"collection": [
+"Museo di Capodimonte"
 ],
-"movement": [],
-"genre": [],
-"medium": [],
-"depicts": [],
-"heightCm": null,
-"widthCm": null,
-"enwiki": "Vladslo German war cemetery"
-},
-{
-"id": "Q56825917",
-"sitelinks": 5,
-"image": "Deutscher Soldatenfriedhof Vladslo - Trauernde Eltern.jpg",
-"title": "Mourning Parents",
-"description": "sculpture by Käthe Kollwitz at Vladslo German war cemetery, Belgium",
-"artist": "Käthe Kollwitz",
-"artistId": "Q142472",
-"artistBorn": "1867",
-"artistDied": "1945",
-"date": "1932",
-"collection": [],
 "location": [
-"Vladslo German war cemetery"
+"Museo di Capodimonte"
 ],
 "movement": [],
 "genre": [
-"public art"
+"religious art"
 ],
 "medium": [
-"granite"
+"oil paint",
+"canvas"
 ],
 "depicts": [
-"mourning",
-"ancestor",
+"Judith",
+"woman",
+"Holofernes",
+"man",
+"decapitation",
+"homicide"
+],
+"heightCm": 158.8,
+"widthCm": 125.4,
+"enwiki": "Judith Slaying Holofernes (Artemisia Gentileschi, Naples)"
+},
+{
+"id": "Q532486",
+"sitelinks": 18,
+"image": "Gentileschi judith1.jpg",
+"title": "Judith and Her Maidservant",
+"description": "painting by Artemisia Gentileschi in the Galleria Palatina",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "1610",
+"collection": [
+"Galleria Palatina"
+],
+"location": [
+"Galleria Palatina"
+],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Judith and Holofernes",
+"Judith",
+"beheaded head"
+],
+"heightCm": 114.0,
+"widthCm": 93.5,
+"enwiki": "Judith and Her Maidservant (Artemisia Gentileschi, Florence)"
+},
+{
+"id": "Q3172226",
+"sitelinks": 18,
+"image": "Mary Cassatt - The Child's Bath - Google Art Project.jpg",
+"title": "The Child's Bath",
+"description": "painting by Mary Cassatt",
+"artist": "Mary Cassatt",
+"artistId": "Q173223",
+"artistBorn": "1844",
+"artistDied": "1926",
+"date": "1893",
+"collection": [
+"Art Institute of Chicago"
+],
+"location": [
+"Art Institute of Chicago"
+],
+"movement": [
+"Impressionism"
+],
+"genre": [
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"washing",
+"woman",
+"child",
+"wash basin",
+"jug",
+"sitting",
+"navel",
+"carpet",
+"nudity",
+"dress",
+"stripe"
+],
+"heightCm": 100.3,
+"widthCm": 66.1,
+"enwiki": "The Child's Bath"
+},
+{
+"id": "Q3978274",
+"sitelinks": 17,
+"image": "Susanna and the Elders (1610), Artemisia GentileschiFXD.jpg",
+"title": "Susanna and the Elders",
+"description": "painting by Artemisia Gentileschi (Pommersfelden)",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "1610",
+"collection": [
+"Schloss Weißenstein"
+],
+"location": [
+"Schloss Weißenstein"
+],
+"movement": [],
+"genre": [
+"religious art",
+"nude"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Susanna",
+"woman",
+"nudity",
+"washing",
+"sexual harassment"
+],
+"heightCm": 170.0,
+"widthCm": 121.0,
+"enwiki": "Susanna and the Elders (Artemisia Gentileschi, Pommersfelden)"
+},
+{
+"id": "Q3630745",
+"sitelinks": 16,
+"image": "Self-Portrait as the Allegory of Painting (La Pittura) - Artemisia Gentileschi.jpg",
+"title": "Self-Portrait as the Allegory of Painting",
+"description": "painting by Artemisia Gentileschi",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "c.1638",
+"collection": [
+"Royal Collection"
+],
+"location": [
+"Buckingham Palace"
+],
+"movement": [],
+"genre": [
+"self-portrait",
+"allegory",
+"historiated portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Artemisia Gentileschi",
+"woman",
+"painter",
+"black hair",
+"waist-length hair",
+"chignon",
+"palette",
+"paintbrush",
+"paint",
+"painting",
+"painting material",
+"necklace"
+],
+"heightCm": 98.6,
+"widthCm": 75.2,
+"enwiki": "Self-Portrait as the Allegory of Painting"
+},
+{
+"id": "Q3612415",
+"sitelinks": 15,
+"image": "A Gentileschi Allegoria dell'inclinazione.jpg",
+"title": "Allegory of Inclination",
+"description": "painting by Artemisia Gentileschi",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "c.1610",
+"collection": [
+"Casa Buonarroti"
+],
+"location": [
+"Casa Buonarroti"
+],
+"movement": [],
+"genre": [
+"allegory",
+"nude"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 152.0,
+"widthCm": 61.0,
+"enwiki": "Allegory of Inclination"
+},
+{
+"id": "Q3769169",
+"sitelinks": 15,
+"image": "Judith Beheading Holofernes.jpg",
+"title": "Judith Beheading Holofernes",
+"description": "painting by Artemisia Gentileschi",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "c.1620",
+"collection": [
+"Uffizi Gallery"
+],
+"location": [
+"Uffizi Gallery"
+],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Judith",
+"woman",
+"Holofernes",
+"man",
+"decapitation",
+"homicide"
+],
+"heightCm": 199.0,
+"widthCm": 162.5,
+"enwiki": "Judith Slaying Holofernes (Artemisia Gentileschi, Florence)"
+},
+{
+"id": "Q3701418",
+"sitelinks": 14,
+"image": "Artemisia Gentileschi - Danaë - 93-1986 - Saint Louis Art Museum.jpg",
+"title": "Danaë",
+"description": "painting by Artemisia Gentileschi",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "c.1612",
+"collection": [
+"Saint Louis Art Museum"
+],
+"location": [
+"Saint Louis Art Museum"
+],
+"movement": [],
+"genre": [
+"mythological painting",
+"nude"
+],
+"medium": [
+"oil paint",
+"copper"
+],
+"depicts": [
+"Danaë",
+"woman",
+"nudity",
+"waist-length hair",
+"red hair",
+"bed",
+"cushion",
+"lying",
+"navel",
+"shower of gold"
+],
+"heightCm": 41.3,
+"widthCm": 52.7,
+"enwiki": "Danaë (Artemisia Gentileschi)"
+},
+{
+"id": "Q23008305",
+"sitelinks": 13,
+"image": "The Chess Game (Sofonisba Anguissola) 1555 (4096x3236px).jpg",
+"title": "Portrait of the Artist's Sisters Playing Chess",
+"description": "painting by Sofonisba Anguissola Nationalmuseum Poznan",
+"artist": "Sofonisba Anguissola",
+"artistId": "Q236038",
+"artistBorn": "1531",
+"artistDied": "1625",
+"date": "1555",
+"collection": [
+"National Museum in Poznań"
+],
+"location": [
+"National Museum in Poznań"
+],
+"movement": [
+"Mannerism"
+],
+"genre": [
+"group portrait",
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas",
+"tempera"
+],
+"depicts": [
+"chess",
+"girl",
+"Lucia Anguissola",
+"Minerva Anguissola",
+"Europa Anguissola",
+"domestic worker",
+"woman",
+"chessboard",
+"checkmate"
+],
+"heightCm": 72.0,
+"widthCm": 97.0,
+"enwiki": "The Game of Chess (Sofonisba Anguissola)"
+},
+{
+"id": "Q3689716",
+"sitelinks": 12,
+"image": "Artemisia Gentileschi Mary Magdalene Pitti.jpg",
+"title": "Conversion of the Magdalene",
+"description": "painting by Artemisia Gentileschi",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "1616",
+"collection": [
+"Galleria Palatina"
+],
+"location": [
+"Galleria Palatina"
+],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Mary Magdalene",
+"Penitent Magdalene",
+"waist-length hair",
+"sitting",
+"chair",
+"blond hair",
+"dress",
+"décolletage",
+"eyebrow",
+"table",
+"toe",
+"barefoot"
+],
+"heightCm": 146.5,
+"widthCm": 108.0,
+"enwiki": "Mary Magdalene (Artemisia Gentileschi)"
+},
+{
+"id": "Q3733425",
+"sitelinks": 12,
+"image": "Gentileschi, Artemisia - Esther before Ahasuerus - c. 1628–1635.jpg",
+"title": "Esther before Ahasuerus",
+"description": "painting by Artemisia Gentileschi",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "1629",
+"collection": [
+"Metropolitan Museum of Art"
+],
+"location": [
+"Metropolitan Museum of Art"
+],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Esther",
+"Ahasuerus",
+"woman",
+"man"
+],
+"heightCm": 208.3,
+"widthCm": 273.7,
+"enwiki": "Esther Before Ahasuerus (Artemisia Gentileschi)"
+},
+{
+"id": "Q3762348",
+"sitelinks": 12,
+"image": "Giaele e Sisara (ca.1620) - Artemisia Gentileschi (Museum of Fine Arts, Budapest).jpg",
+"title": "Jael and Sisera",
+"description": "painting by Artemisia Gentileschi",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "1620",
+"collection": [
+"Museum of Fine Arts, Budapest"
+],
+"location": [
+"Museum of Fine Arts, Budapest"
+],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Sisera",
+"Yael",
+"woman",
+"man",
+"Judges"
+],
+"heightCm": 93.0,
+"widthCm": 128.0,
+"enwiki": "Jael and Sisera (Artemisia Gentileschi)"
+},
+{
+"id": "Q3640080",
+"sitelinks": 12,
+"image": "Cassat - Blue Armchair NGA.jpg",
+"title": "Little Girl in a Blue Armchair",
+"description": "painting by Mary Cassatt",
+"artist": "Mary Cassatt",
+"artistId": "Q173223",
+"artistBorn": "1844",
+"artistDied": "1926",
+"date": "1878",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"fauteuil",
+"girl",
+"dress",
+"child",
+"dog",
+"sitting",
+"living room"
+],
+"heightCm": 89.5,
+"widthCm": 129.8,
+"enwiki": "Little Girl in a Blue Armchair"
+},
+{
+"id": "Q15130000",
+"sitelinks": 12,
+"image": "Mary Stevenson Cassatt, American - Woman with a Pearl Necklace in a Loge - Google Art Project.jpg",
+"title": "Woman with a Pearl Necklace in a Loge",
+"description": "painting by Mary Cassatt",
+"artist": "Mary Cassatt",
+"artistId": "Q173223",
+"artistBorn": "1844",
+"artistDied": "1926",
+"date": "1879",
+"collection": [
+"Philadelphia Museum of Art"
+],
+"location": [
+"Philadelphia Museum of Art"
+],
+"movement": [
+"Impressionism"
+],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 81.5,
+"widthCm": 59.5,
+"enwiki": "Woman with a Pearl Necklace in a Loge"
+},
+{
+"id": "Q3680519",
+"sitelinks": 11,
+"image": "Artemisia Gentileschi Cleopatra Ferrara.jpg",
+"title": "Cleopatra",
+"description": "painting by Artemisia Gentileschi",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "c.1620",
+"collection": [
+"Cavallini Sgarbi Foundation"
+],
+"location": [
+"Ferrara"
+],
+"movement": [
+"Caravaggisti"
+],
+"genre": [
+"nude",
+"history painting"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Cleopatra",
+"woman",
+"toplessness",
+"sitting",
+"breast",
+"navel",
+"overweight",
+"waist-length hair",
+"aspic viper",
+"snakebite",
+"suicide",
+"shoulder"
+],
+"heightCm": 97.0,
+"widthCm": 71.5,
+"enwiki": "Cleopatra (Artemisia Gentileschi, Ferrara)"
+},
+{
+"id": "Q3842443",
+"sitelinks": 11,
+"image": "Madonna-and-child-Gentileschi.jpg",
+"title": "Madonna and Child",
+"description": "painting by Artemisia Gentileschi in the Galleria Spada",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "c.1612",
+"collection": [
+"Galleria Spada",
+"Spada collection"
+],
+"location": [
+"Galleria Spada"
+],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Mary",
+"woman",
+"Christ Child",
+"boy",
+"mother"
+],
+"heightCm": 116.5,
+"widthCm": 86.5,
+"enwiki": "Madonna and Child (Artemisia Gentileschi)"
+},
+{
+"id": "Q23010133",
+"sitelinks": 11,
+"image": "Artemisia Gentileschi - Autoritratto come suonatrice di liuto (ca. 1615-18).jpg",
+"title": "Self-Portrait as a Lute Player",
+"description": "painting by Artemisia Gentileschi",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "1616",
+"collection": [
+"Wadsworth Atheneum Museum of Art",
+"Villa Medici"
+],
+"location": [
+"Wadsworth Atheneum Museum of Art"
+],
+"movement": [],
+"genre": [
+"self-portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman",
+"lute",
+"Artemisia Gentileschi",
+"musician"
+],
+"heightCm": 77.5,
+"widthCm": 71.8,
+"enwiki": "Self-Portrait as a Lute Player"
+},
+{
+"id": "Q5966403",
+"sitelinks": 11,
+"image": "Berthe Morisot - Le berceau.jpg",
+"title": "The Cradle",
+"description": "painting by Berthe Morisot",
+"artist": "Berthe Morisot",
+"artistId": "Q105320",
+"artistBorn": "1841",
+"artistDied": "1895",
+"date": "1872",
+"collection": [
+"Musée d'Orsay",
+"Department of Paintings of the Louvre"
+],
+"location": [
+"Musée d'Orsay"
+],
+"movement": [
+"Impressionism"
+],
+"genre": [
+"genre art",
+"portrait"
+],
+"medium": [
+"canvas",
+"oil paint"
+],
+"depicts": [
+"Edma Morisot",
+"Blanche Pontillon",
+"bassinet",
 "mother",
-"father"
+"toddler",
+"net curtain",
+"sleep",
+"mosquito net",
+"sitting",
+"chestnut hair",
+"dress",
+"choker"
+],
+"heightCm": 56.0,
+"widthCm": 46.5,
+"enwiki": "The Cradle (Morisot)"
+},
+{
+"id": "Q14942039",
+"sitelinks": 11,
+"image": "Berthe Morisot - Jour d'été, 1879.jpg",
+"title": "Summer's Day",
+"description": "painting by Berthe Morisot",
+"artist": "Berthe Morisot",
+"artistId": "Q105320",
+"artistBorn": "1841",
+"artistDied": "1895",
+"date": "1879",
+"collection": [
+"National Gallery",
+"Hugh Lane Gallery"
+],
+"location": [
+"National Gallery"
+],
+"movement": [
+"Impressionism"
+],
+"genre": [
+"Impressionism"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"summer",
+"bark",
+"bois de Boulogne",
+"lake",
+"duck",
+"woman",
+"sitting",
+"banquette",
+"straw hat",
+"red hair",
+"chestnut hair",
+"chignon"
+],
+"heightCm": 45.7,
+"widthCm": 75.2,
+"enwiki": "Summer's Day"
+},
+{
+"id": "Q3630748",
+"sitelinks": 10,
+"image": "Artemisia Gentileschi Selfportrait Martyr.jpg",
+"title": "Self-Portrait as a Female Martyr",
+"description": "painting by Artemisia Gentileschi",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "1615",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"self-portrait"
+],
+"medium": [
+"oil paint",
+"panel"
+],
+"depicts": [
+"Artemisia Gentileschi",
+"woman"
+],
+"heightCm": 31.7,
+"widthCm": 24.8,
+"enwiki": "Self-Portrait as a Female Martyr"
+},
+{
+"id": "Q3978272",
+"sitelinks": 10,
+"image": "Suzanne et les Vieillards, par Artemisia Gentileschi.jpg",
+"title": "Susanna and the Elders",
+"description": "painting by Artemisia Gentileschi in Burghley House",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "1622",
+"collection": [
+"Burghley House"
+],
+"location": [
+"Burghley House"
+],
+"movement": [],
+"genre": [
+"religious art",
+"nude"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Susanna",
+"woman",
+"nudity",
+"washing",
+"overweight"
+],
+"heightCm": 161.5,
+"widthCm": 123.0,
+"enwiki": "Susanna and the Elders (Artemisia Gentileschi, Burghley)"
+},
+{
+"id": "Q29016365",
+"sitelinks": 10,
+"image": "Artemisia Gentileschi - St Catherine of Alexandria - WGA8560.jpg",
+"title": "Saint Catherine of Alexandria",
+"description": "1619 painting by Artemisia Gentileschi",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "c.1615",
+"collection": [
+"Uffizi Gallery"
+],
+"location": [
+"Uffizi Gallery"
+],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Catherine of Alexandria"
+],
+"heightCm": 77.0,
+"widthCm": 63.0,
+"enwiki": "Saint Catherine of Alexandria (Artemisia Gentileschi, Florence)"
+},
+{
+"id": "Q12859910",
+"sitelinks": 10,
+"image": "Cassatt Mary The Cup of Tea 1880.jpg",
+"title": "The Cup of Tea",
+"description": "painting by Mary Cassatt",
+"artist": "Mary Cassatt",
+"artistId": "Q173223",
+"artistBorn": "1844",
+"artistDied": "1926",
+"date": "1880",
+"collection": [
+"Metropolitan Museum of Art"
+],
+"location": [
+"Metropolitan Museum of Art"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman",
+"teacup",
+"bonnet",
+"lace",
+"glove",
+"spoon",
+"flowerpot",
+"tea",
+"Lydia Cassatt"
+],
+"heightCm": 92.4,
+"widthCm": 65.4,
+"enwiki": "The Cup of Tea"
+},
+{
+"id": "Q21204021",
+"sitelinks": 10,
+"image": "Sofonisba Anguissola, Portrætgruppe med kunstnerens fader Amilcare Anguissola og hendes søskende Minerva og Astrubale, ca. 1559, 0001NMK, Nivaagaards Malerisamling.jpg",
+"title": "Portrait Group with the Artist’s Father, Brother and Sister",
+"description": "painting by Sofonisba Anguissola",
+"artist": "Sofonisba Anguissola",
+"artistId": "Q236038",
+"artistBorn": "1531",
+"artistDied": "1625",
+"date": "c.1559",
+"collection": [
+"Nivaagaard Museum"
+],
+"location": [
+"Nivaagaard Museum"
+],
+"movement": [
+"Mannerism"
+],
+"genre": [
+"family portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Amilcare Anguissola",
+"Minerva Anguissola",
+"dog",
+"family"
+],
+"heightCm": 157.0,
+"widthCm": 122.0,
+"enwiki": "Portrait of the Artist's Family (Sofonisba Anguissola)"
+},
+{
+"id": "Q55429769",
+"sitelinks": 10,
+"image": "Self-Portrait as Saint Catherine of Alexandria (Gentileschi).jpg",
+"title": "Self-Portrait as Saint Catherine of Alexandria",
+"description": "painting by Artemisia Gentileschi",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "c.1616",
+"collection": [
+"National Gallery"
+],
+"location": [
+"National Gallery"
+],
+"movement": [],
+"genre": [
+"religious art",
+"self-portrait",
+"historiated portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Catherine of Alexandria",
+"Artemisia Gentileschi"
+],
+"heightCm": 71.4,
+"widthCm": 69.0,
+"enwiki": "Self-Portrait as Saint Catherine of Alexandria"
+},
+{
+"id": "Q3948947",
+"sitelinks": 9,
+"image": "Saint Cecilia by Artemisia Gentileschi.jpg",
+"title": "Saint Cecilia",
+"description": "painting by Artemisia Gentileschi (Galleria Spada)",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "c.1620",
+"collection": [
+"Galleria Spada",
+"Spada collection"
+],
+"location": [
+"Galleria Spada"
+],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Saint Cecilia"
+],
+"heightCm": 108.0,
+"widthCm": 78.5,
+"enwiki": "Saint Cecilia (Artemisia Gentileschi)"
+},
+{
+"id": "Q29016921",
+"sitelinks": 9,
+"image": "Gentileschi, Artemisia - Lot and his Daughters - 1635-1638.jpg",
+"title": "Lot and his Daughters",
+"description": "painting by Artemisia Gentileschi",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "c.1630",
+"collection": [
+"Toledo Museum of Art"
+],
+"location": [
+"Toledo Museum of Art"
+],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman",
+"Lot",
+"Lot's daughters"
+],
+"heightCm": 230.5,
+"widthCm": 182.9,
+"enwiki": "Lot and His Daughters (Artemisia Gentileschi)"
+},
+{
+"id": "Q3633620",
+"sitelinks": 9,
+"image": "Mary Cassatt - Girl Arranging Her Hair - Google Art Project.jpg",
+"title": "Girl Arranging Her Hair",
+"description": "painting by Mary Cassatt",
+"artist": "Mary Cassatt",
+"artistId": "Q173223",
+"artistBorn": "1844",
+"artistDied": "1926",
+"date": "1886",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"girl",
+"head hair"
+],
+"heightCm": 75.1,
+"widthCm": 62.5,
+"enwiki": "Girl Arranging Her Hair"
+},
+{
+"id": "Q15876324",
+"sitelinks": 9,
+"image": "Mary Cassatt - The Boating Party - Google Art Project.jpg",
+"title": "The Boating Party",
+"description": "painting by Mary Cassatt",
+"artist": "Mary Cassatt",
+"artistId": "Q173223",
+"artistBorn": "1844",
+"artistDied": "1926",
+"date": "1893",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"boat",
+"child",
+"woman",
+"man"
+],
+"heightCm": 90.0,
+"widthCm": 117.3,
+"enwiki": "The Boating Party"
+},
+{
+"id": "Q23012270",
+"sitelinks": 9,
+"image": "Autoritratto alla spinetta, Sofonisba Anguissola 001.JPG",
+"title": "Self-portrait at the Spinnet",
+"description": "painting by Sofonisba Anguissola",
+"artist": "Sofonisba Anguissola",
+"artistId": "Q236038",
+"artistBorn": "1531",
+"artistDied": "1625",
+"date": "c.1555",
+"collection": [
+"Museo di Capodimonte"
+],
+"location": [
+"Museo di Capodimonte"
+],
+"movement": [],
+"genre": [
+"self-portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman",
+"Sofonisba Anguissola",
+"spinet"
+],
+"heightCm": 56.0,
+"widthCm": 48.0,
+"enwiki": "Self-Portrait at a Spinet"
+},
+{
+"id": "Q3630761",
+"sitelinks": 9,
+"image": "Sofonisba Anguissola - Self-Portrait - c. 1556.jpg",
+"title": "Miniature Self Portrait (Anguissola, Boston)",
+"description": "painting by Sofonisba Anguissola",
+"artist": "Sofonisba Anguissola",
+"artistId": "Q236038",
+"artistBorn": "1531",
+"artistDied": "1625",
+"date": "c.1556",
+"collection": [
+"Museum of Fine Arts Boston"
+],
+"location": [
+"Museum of Fine Arts Boston"
+],
+"movement": [],
+"genre": [
+"self-portrait"
+],
+"medium": [
+"oil paint",
+"parchment"
+],
+"depicts": [
+"Sofonisba Anguissola",
+"woman"
+],
+"heightCm": 8.3,
+"widthCm": 6.4,
+"enwiki": "Miniature Self-Portrait (Anguissola, Boston)"
+},
+{
+"id": "Q23009835",
+"sitelinks": 9,
+"image": "Sofonisba Anguissola - Autoritratto (1554).jpg",
+"title": "Self-portrait",
+"description": "painting by Sofonisba Anguissola in the Kunsthistorisches Museum",
+"artist": "Sofonisba Anguissola",
+"artistId": "Q236038",
+"artistBorn": "1531",
+"artistDied": "1625",
+"date": "1554",
+"collection": [
+"Kunsthistorisches Museum"
+],
+"location": [
+"Kunsthistorisches Museum"
+],
+"movement": [],
+"genre": [
+"self-portrait"
+],
+"medium": [
+"oil paint",
+"panel"
+],
+"depicts": [
+"Sofonisba Anguissola",
+"woman"
+],
+"heightCm": 19.5,
+"widthCm": 12.5,
+"enwiki": "Self-Portrait (Sofonisba Anguissola)"
+},
+{
+"id": "Q4271772",
+"sitelinks": 9,
+"image": "Evelyn De Morgan - The Love Potion (1903) - Google Cultural Institute.jpg",
+"title": "The Love Potion",
+"description": "painting by Evelyn De Morgan",
+"artist": "Evelyn De Morgan",
+"artistId": "Q235903",
+"artistBorn": "1855",
+"artistDied": "1919",
+"date": "1903",
+"collection": [
+"De Morgan Centre"
+],
+"location": [
+"De Morgan Centre"
+],
+"movement": [
+"Pre-Raphaelite Brotherhood"
+],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"alchemist"
+],
+"heightCm": 104.1,
+"widthCm": 52.0,
+"enwiki": "The Love Potion"
+},
+{
+"id": "Q3605519",
+"sitelinks": 8,
+"image": "Adoration of the Magi by Artemisia Gentileschi.jpg",
+"title": "Adoration of the Magi",
+"description": "painting by Artemisia Gentileschi",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "1636",
+"collection": [
+"Pozzuoli Cathedral"
+],
+"location": [
+"Pozzuoli Cathedral"
+],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Christ Child",
+"boy",
+"Mary",
+"woman",
+"Biblical Magi",
+"adoration"
+],
+"heightCm": 311.0,
+"widthCm": 206.0,
+"enwiki": "Adoration of the Magi (Artemisia Gentileschi)"
+},
+{
+"id": "Q3769173",
+"sitelinks": 8,
+"image": "Artemisia Gentileschi - Judith and Her Maidservant with the Head of Holofernes - 52.253 - Detroit Institute of Arts.jpg",
+"title": "Judith and Maidservant with Head of Holofernes",
+"description": "painting by Artemisia Gentileschi in the Detroit Institute of Arts",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "c.1623",
+"collection": [
+"Detroit Institute of Arts"
+],
+"location": [
+"Detroit Institute of Arts"
+],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Judith and Holofernes",
+"Judith"
+],
+"heightCm": 187.2,
+"widthCm": 142.0,
+"enwiki": "Judith and Her Maidservant (Artemisia Gentileschi, Detroit)"
+},
+{
+"id": "Q3937737",
+"sitelinks": 8,
+"image": "Artemisia Gentileschi Condottiero Bologna.jpg",
+"title": "Portrait of a Gonfaloniere",
+"description": "painting by Artemisia Gentileschi",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "1622",
+"collection": [
+"Palazzo d'Accursio"
+],
+"location": [
+"Palazzo d'Accursio"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"gonfalon",
+"military leader",
+"Gonfaloniere"
+],
+"heightCm": 208.4,
+"widthCm": 128.4,
+"enwiki": "Portrait of a Gonfaloniere"
+},
+{
+"id": "Q3978273",
+"sitelinks": 8,
+"image": "Susanna and the Elders.jpg",
+"title": "Susanna and the Elders",
+"description": "painting by Artemisia Gentileschi (Brno)",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "1649",
+"collection": [
+"Moravian Gallery in Brno"
+],
+"location": [
+"Moravian Gallery in Brno"
+],
+"movement": [],
+"genre": [
+"religious art",
+"nude"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Susanna",
+"woman",
+"nudity",
+"washing"
+],
+"heightCm": 206.0,
+"widthCm": 167.5,
+"enwiki": "Susanna and the Elders (Artemisia Gentileschi, Brno)"
+},
+{
+"id": "Q29016880",
+"sitelinks": 8,
+"image": "Gentileschi-Lucrezia-Potsdam.jpg",
+"title": "Lucretia",
+"description": "painting by Artemisia Gentileschi in the Neues Palais, Potsdam",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "c.1626",
+"collection": [
+"New Palace"
+],
+"location": [
+"New Palace"
+],
+"movement": [],
+"genre": [
+"history painting"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman",
+"Lucretia",
+"Lucius Tarquinius Superbus"
+],
+"heightCm": 261.0,
+"widthCm": 218.0,
+"enwiki": "Lucretia (Artemisia Gentileschi, Potsdam)"
+},
+{
+"id": "Q20190957",
+"sitelinks": 8,
+"image": "Mother and Child - Cassatt 1905.jpg",
+"title": "Woman with a Sunflower",
+"description": "painting by Mary Cassatt",
+"artist": "Mary Cassatt",
+"artistId": "Q173223",
+"artistBorn": "1844",
+"artistDied": "1926",
+"date": "c.1905",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"mother",
+"child",
+"common sunflower",
+"girl",
+"woman",
+"chair",
+"mirror"
+],
+"heightCm": 92.1,
+"widthCm": 73.7,
+"enwiki": "Woman with a Sunflower"
+},
+{
+"id": "Q3947174",
+"sitelinks": 7,
+"image": "The Martyrdom of St Januarius in the Amphitheatre at Pozzuoli.jpg",
+"title": "The Martyrdom of St Januarius in the Amphitheatre at Pozzuoli",
+"description": "painting by Artemisia Gentileschi",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "1636",
+"collection": [
+"Pozzuoli Cathedral"
+],
+"location": [
+"Pozzuoli Cathedral"
+],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 308.0,
+"widthCm": 200.0,
+"enwiki": "Saint Januarius in the Amphitheatre at Pozzuoli"
+},
+{
+"id": "Q18711755",
+"sitelinks": 7,
+"image": "3415 María Magdalena como melancolía.jpg",
+"title": "Mary Magdalene as Melancholy",
+"description": "painting by Artemisia Gentileschi",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "c.1620",
+"collection": [
+"Museo Soumaya"
+],
+"location": [
+"Museo Soumaya"
+],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman",
+"Mary Magdalene",
+"waist-length hair",
+"sitting",
+"dress",
+"fauteuil",
+"armrest",
+"décolletage",
+"scarf",
+"earring",
+"pearl",
+"bracelet"
+],
+"heightCm": 136.5,
+"widthCm": 100.0,
+"enwiki": "Mary Magdalene as Melancholy"
+},
+{
+"id": "Q19890804",
+"sitelinks": 7,
+"image": "Artemisia Gentileschi Cleopatra2.jpg",
+"title": "Death of Cleopatra",
+"description": "painting by Orazio or Artemisia Gentileschi, ca. 1613 (if by Orazio), or 1621-1622 (if by Artemisia)",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "1613",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"nude",
+"history painting"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Cleopatra",
+"woman",
+"bed",
+"pillow",
+"suicide",
+"snakebite",
+"aspic viper",
+"waist-length hair",
+"breast",
+"areola",
+"nipple",
+"navel"
+],
+"heightCm": 118.0,
+"widthCm": 181.0,
+"enwiki": "Cleopatra (Artemisia Gentileschi, Milan)"
+},
+{
+"id": "Q25218172",
+"sitelinks": 7,
+"image": "Gentileschi - Venus and Cupid (c. 1625-30 VMFA).jpg",
+"title": "Venus and Cupid (Sleeping Venus)",
+"description": "painting by Artemisia Gentileschi",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "1627",
+"collection": [
+"Virginia Museum of Fine Arts"
+],
+"location": [
+"Virginia Museum of Fine Arts"
+],
+"movement": [],
+"genre": [
+"mythological painting",
+"nude"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Venus",
+"Cupid"
+],
+"heightCm": 96.5,
+"widthCm": 143.8,
+"enwiki": "Venus and Cupid (Gentileschi)"
+},
+{
+"id": "Q29017022",
+"sitelinks": 7,
+"image": "Gentileschi-allegoria.jpg",
+"title": "An Allegory of Painting",
+"description": "painting attributed to Artemisia Gentileschi, in the Musée de Tessé",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "1640",
+"collection": [
+"Musée de Tessé"
+],
+"location": [
+"Musée de Tessé"
+],
+"movement": [],
+"genre": [
+"allegory"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman"
+],
+"heightCm": 95.7,
+"widthCm": 132.6,
+"enwiki": "Allegory of Painting (Le Mans)"
+},
+{
+"id": "Q29017592",
+"sitelinks": 7,
+"image": "David and Bathsheba by Artemisia Gentileschi.jpg",
+"title": "Bathsheba",
+"description": "painting by Artemisia Gentileschi, Viviano Codazzi and Domenico Gargiulo",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "1637",
+"collection": [
+"Columbus Museum of Art"
+],
+"location": [
+"Columbus Museum of Art"
+],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman",
+"Bathsheba"
+],
+"heightCm": 265.43,
+"widthCm": 209.55,
+"enwiki": "Bathsheba (Gentileschi)"
+},
+{
+"id": "Q29018074",
+"sitelinks": 7,
+"image": "Artemisia Gentileschi - The Annunciation.png",
+"title": "Annunciation",
+"description": "painting by Artemisia Gentileschi",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "1630",
+"collection": [
+"Museo di Capodimonte"
+],
+"location": [
+"Museo di Capodimonte"
+],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman",
+"Mary",
+"angel"
+],
+"heightCm": 257.0,
+"widthCm": 179.0,
+"enwiki": "Annunciation (Artemisia Gentileschi)"
+},
+{
+"id": "Q9498617",
+"sitelinks": 7,
+"image": "Berthe Morisot - Psyché.JPG",
+"title": "The Psyche mirror",
+"description": "painting by Berthe Morisot",
+"artist": "Berthe Morisot",
+"artistId": "Q105320",
+"artistBorn": "1841",
+"artistDied": "1895",
+"date": "1876",
+"collection": [
+"Thyssen-Bornemisza Museum"
+],
+"location": [
+"Thyssen-Bornemisza Museum"
+],
+"movement": [
+"Impressionism"
+],
+"genre": [
+"Impressionism"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman",
+"psyche",
+"chestnut hair",
+"mule",
+"specular reflection",
+"carpet",
+"couch",
+"window",
+"curtain",
+"net curtain",
+"washing",
+"shirt"
+],
+"heightCm": 65.0,
+"widthCm": 54.0,
+"enwiki": "The Psyche Mirror"
+},
+{
+"id": "Q80112683",
+"sitelinks": 7,
+"image": "Morisot - Dans le parc, Vers 1874.jpg",
+"title": "In a Park",
+"description": "painting by Berthe Morisot",
+"artist": "Berthe Morisot",
+"artistId": "Q105320",
+"artistBorn": "1841",
+"artistDied": "1895",
+"date": "c.1874",
+"collection": [
+"Musée des Beaux-Arts de la ville de Paris"
+],
+"location": [
+"Petit Palais"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"pastel",
+"paper"
+],
+"depicts": [],
+"heightCm": 72.5,
+"widthCm": 91.8,
+"enwiki": "In a Park"
+},
+{
+"id": "Q14915747",
+"sitelinks": 7,
+"image": "Mary Stevenson Cassatt - In the Loge - Google Art Project.jpg",
+"title": "In the Loge",
+"description": "painting by Mary Cassatt",
+"artist": "Mary Cassatt",
+"artistId": "Q173223",
+"artistBorn": "1844",
+"artistDied": "1926",
+"date": "1878",
+"collection": [
+"Museum of Fine Arts Boston"
+],
+"location": [
+"Museum of Fine Arts Boston"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 81.3,
+"widthCm": 66.0,
+"enwiki": "In the Loge"
+},
+{
+"id": "Q18688169",
+"sitelinks": 7,
+"image": "Mary Stevenson Cassatt, American - A Woman and a Girl Driving - Google Art Project.jpg",
+"title": "A Woman and a Girl Driving",
+"description": "painting by Mary Cassatt",
+"artist": "Mary Cassatt",
+"artistId": "Q173223",
+"artistBorn": "1844",
+"artistDied": "1926",
+"date": "1881",
+"collection": [
+"Philadelphia Museum of Art"
+],
+"location": [
+"Philadelphia Museum of Art"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 89.764,
+"widthCm": 130.607,
+"enwiki": "A Woman and a Girl Driving"
+},
+{
+"id": "Q19924621",
+"sitelinks": 7,
+"image": "Young Mother Sewing MET DP139632.jpg",
+"title": "Young Mother Sewing",
+"description": "painting by Mary Cassatt",
+"artist": "Mary Cassatt",
+"artistId": "Q173223",
+"artistBorn": "1844",
+"artistDied": "1926",
+"date": "1900",
+"collection": [
+"Metropolitan Museum of Art"
+],
+"location": [
+"Metropolitan Museum of Art"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman",
+"sewing",
+"girl",
+"vase",
+"flower",
+"tree",
+"chair",
+"mother"
+],
+"heightCm": 92.4,
+"widthCm": 73.7,
+"enwiki": "Young Mother Sewing (Mary Cassatt)"
+},
+{
+"id": "Q19925426",
+"sitelinks": 7,
+"image": "Lady at the Tea Table MET DT516.jpg",
+"title": "Lady at the Tea Table",
+"description": "painting by Mary Cassatt",
+"artist": "Mary Cassatt",
+"artistId": "Q173223",
+"artistBorn": "1844",
+"artistDied": "1926",
+"date": "1884",
+"collection": [
+"Metropolitan Museum of Art"
+],
+"location": [
+"Metropolitan Museum of Art"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman",
+"teapot",
+"teacup",
+"lace",
+"ring",
+"portrait",
+"tea"
+],
+"heightCm": 73.7,
+"widthCm": 61.0,
+"enwiki": "Lady at the Tea Table"
+},
+{
+"id": "Q20170935",
+"sitelinks": 7,
+"image": "Cassat1.jpg",
+"title": "Mother and Child (The Oval Mirror)",
+"description": "painting by Mary Cassatt",
+"artist": "Mary Cassatt",
+"artistId": "Q173223",
+"artistBorn": "1844",
+"artistDied": "1926",
+"date": "c.1899",
+"collection": [
+"Metropolitan Museum of Art"
+],
+"location": [
+"Metropolitan Museum of Art"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman",
+"mother",
+"child",
+"boy",
+"dressing table",
+"dressing room",
+"nudity"
+],
+"heightCm": 81.6,
+"widthCm": 65.7,
+"enwiki": "Mother and Child (Cassatt)"
+},
+{
+"id": "Q23008421",
+"sitelinks": 7,
+"image": "EvelyndeMorgan.jpg",
+"title": "Flora",
+"description": "painting by Evelyn De Morgan",
+"artist": "Evelyn De Morgan",
+"artistId": "Q235903",
+"artistBorn": "1855",
+"artistDied": "1919",
+"date": "1894",
+"collection": [
+"De Morgan Foundation",
+"National Trust"
+],
+"location": [
+"De Morgan Centre"
+],
+"movement": [
+"Pre-Raphaelite Brotherhood"
+],
+"genre": [
+"mythological painting"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Flora"
+],
+"heightCm": 198.1,
+"widthCm": 86.4,
+"enwiki": "Flora (De Morgan)"
+},
+{
+"id": "Q29021696",
+"sitelinks": 7,
+"image": "Artemisia Gentileschi - Mary Magdalene in Ecstasy 2025.88.1.jpg",
+"title": "Mary Magdalene in Ecstasy",
+"description": "painting by Artemisia Gentileschi",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "1623",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman",
+"Mary Magdalene"
+],
+"heightCm": 81.0,
+"widthCm": 105.0,
+"enwiki": "Mary Magdalene in Ecstasy"
+},
+{
+"id": "Q18602467",
+"sitelinks": 6,
+"image": "Nacimiento de San Juan Bautista (Artemisia Gentileschi).jpg",
+"title": "Nativity of St. John the Baptist",
+"description": "painting by Artemisia Gentileschi",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "1635",
+"collection": [
+"Museo del Prado"
+],
+"location": [
+"Museo del Prado"
+],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"John the Baptist",
+"Elizabeth",
+"Zechariah"
+],
+"heightCm": 184.0,
+"widthCm": 258.0,
+"enwiki": "The Birth of Saint John the Baptist (Artemisia Gentileschi)"
+},
+{
+"id": "Q27830965",
+"sitelinks": 6,
+"image": "Saint Apollonia by Artemisia Gentileschi ca. 1642-1644.jpg",
+"title": "Saint Apollonia",
+"description": "Picture by Artemisia Gentileschi",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "1642",
+"collection": [
+"Museo Soumaya"
+],
+"location": [
+"Museo Soumaya"
+],
+"movement": [
+"Baroque painting",
+"Italian Baroque art"
+],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint"
+],
+"depicts": [
+"Saint Apollonia"
+],
+"heightCm": 74.0,
+"widthCm": 57.0,
+"enwiki": "Saint Apollonia (Artemisia Gentileschi)"
+},
+{
+"id": "Q29016818",
+"sitelinks": 6,
+"image": "Artemisia Gentileschi — Conversione della Maddalena (Maria Maddalena penitente.jpg",
+"title": "Repentant Mary Magdalene",
+"description": "painting by Artemisia Gentileschi",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "c.1625",
+"collection": [
+"Seville Cathedral"
+],
+"location": [
+"Kimbell Art Museum"
+],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint"
+],
+"depicts": [
+"woman",
+"Mary Magdalene"
+],
+"heightCm": 122.0,
+"widthCm": 96.0,
+"enwiki": "Penitent Magdalene (Artemisia Gentileschi)"
+},
+{
+"id": "Q29016865",
+"sitelinks": 6,
+"image": "Lucretia by Artemisia Gentileschi.jpg",
+"title": "Lucretia",
+"description": "painting by Artemisia Gentileschi in the Palazzo Cattaneo-Adorno, Genoa",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "1623",
+"collection": [
+"Palazzo Cattaneo Adorno"
+],
+"location": [
+"Palazzo Cattaneo Adorno"
+],
+"movement": [],
+"genre": [
+"history painting"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman",
+"Lucretia"
+],
+"heightCm": 100.0,
+"widthCm": 77.0,
+"enwiki": "Lucretia (Artemisia Gentileschi, Milan)"
+},
+{
+"id": "Q3225805",
+"sitelinks": 6,
+"image": "Berthe Morisot, The Harbor at Lorient, 1869, NGA 52192.jpg",
+"title": "The Port at Lorient",
+"description": "painting by Berthe Morisot, 1869",
+"artist": "Berthe Morisot",
+"artistId": "Q105320",
+"artistBorn": "1841",
+"artistDied": "1895",
+"date": "1869",
+"collection": [],
+"location": [],
+"movement": [
+"Impressionism"
+],
+"genre": [
+"landscape painting",
+"marine art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Lorient",
+"Edma Morisot",
+"boat",
+"port"
+],
+"heightCm": 43.5,
+"widthCm": 73.0,
+"enwiki": "The Harbor at Lorient"
+},
+{
+"id": "Q20188721",
+"sitelinks": 6,
+"image": "Berthe Morisot 006.jpg",
+"title": "The Mother and Sister of the Artist",
+"description": "painting by Berthe Morisot",
+"artist": "Berthe Morisot",
+"artistId": "Q105320",
+"artistBorn": "1841",
+"artistDied": "1895",
+"date": "c.1869",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"double portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Edma Morisot",
+"Marie Joséphine Cornélie Thomas"
+],
+"heightCm": 101.0,
+"widthCm": 81.8,
+"enwiki": "The Mother and Sister of the Artist"
+},
+{
+"id": "Q26164546",
+"sitelinks": 6,
+"image": "Berthe Morisot - Eugène Manet on the Isle of Wight (1875, Musée Marmottan Monet, Paris).jpg",
+"title": "Eugène Manet on Isle of Wight",
+"description": "painting by Berthe Morisot",
+"artist": "Berthe Morisot",
+"artistId": "Q105320",
+"artistBorn": "1841",
+"artistDied": "1895",
+"date": "1875",
+"collection": [
+"Musée Marmottan Monet"
+],
+"location": [
+"Musée Marmottan Monet"
+],
+"movement": [],
+"genre": [
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"man",
+"window",
+"girl",
+"woman"
+],
+"heightCm": 38.0,
+"widthCm": 46.0,
+"enwiki": "Eugène Manet on the Isle of Wight"
+},
+{
+"id": "Q17008188",
+"sitelinks": 6,
+"image": "Mary Cassat - Lilacs in a Window - MMA 1997.207.jpg",
+"title": "Lilacs in a Window",
+"description": "painting by Mary Cassatt",
+"artist": "Mary Cassatt",
+"artistId": "Q173223",
+"artistBorn": "1844",
+"artistDied": "1926",
+"date": "1880",
+"collection": [
+"Metropolitan Museum of Art"
+],
+"location": [
+"Metropolitan Museum of Art"
+],
+"movement": [],
+"genre": [
+"still life"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Syringa",
+"vase",
+"window",
+"purple",
+"flower",
+"Syringa vulgaris"
+],
+"heightCm": 61.5,
+"widthCm": 51.1,
+"enwiki": "Lilacs in a Window"
+},
+{
+"id": "Q23012274",
+"sitelinks": 6,
+"image": "Portrait of Bianca Ponzoni Anguissola, by Sofonisba Anguissola.jpg",
+"title": "Portrait of Bianca Ponzoni Anguissola",
+"description": "painting by Sofonisba Anguissola",
+"artist": "Sofonisba Anguissola",
+"artistId": "Q236038",
+"artistBorn": "1531",
+"artistDied": "1625",
+"date": "1557",
+"collection": [
+"Gemäldegalerie Berlin"
+],
+"location": [
+"Gemäldegalerie Berlin"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"paint",
+"canvas"
+],
+"depicts": [
+"woman",
+"Bianca Ponzoni Anguissola"
+],
+"heightCm": 98.0,
+"widthCm": 75.0,
+"enwiki": "Portrait of Bianca Ponzoni Anguissola"
+},
+{
+"id": "Q15974358",
+"sitelinks": 6,
+"image": "Sofonisba Anguissola - Portrait of Minerva Anguissola - WGA0700.jpg",
+"title": "Portrait of Minerva Anguissola",
+"description": "painting by Sofonisba Anguissola",
+"artist": "Sofonisba Anguissola",
+"artistId": "Q236038",
+"artistBorn": "1531",
+"artistDied": "1625",
+"date": "1560",
+"collection": [
+"Pinacoteca di Brera"
+],
+"location": [
+"Pinacoteca di Brera"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Sofonisba Anguissola",
+"woman"
+],
+"heightCm": 36.0,
+"widthCm": 29.0,
+"enwiki": "Portrait of Minerva Anguissola (Milan)"
+},
+{
+"id": "Q20170951",
+"sitelinks": 6,
+"image": "Lydia Crocheting in the Garden at Marly MET DP165250.jpg",
+"title": "Lydia Crocheting in the Garden at Marly",
+"description": "painting by Mary Cassatt",
+"artist": "Mary Cassatt",
+"artistId": "Q173223",
+"artistBorn": "1844",
+"artistDied": "1926",
+"date": "1880",
+"collection": [
+"Metropolitan Museum of Art"
+],
+"location": [
+"Metropolitan Museum of Art"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"crocheting",
+"woman",
+"elder sister",
+"Lydia Cassatt",
+"hat",
+"flower",
+"garden",
+"needlework"
+],
+"heightCm": 65.6,
+"widthCm": 92.6,
+"enwiki": "Lydia Crocheting in the Garden at Marly"
+},
+{
+"id": "Q23009799",
+"sitelinks": 6,
+"image": "Portrait of Elena Anguissola - Sonofisba Anguissola (Southampton City Art Gallery).jpg",
+"title": "The Artist's Sister Elena in the Garb of a Nun",
+"description": "painting by Sofonisba Aguissola",
+"artist": "Sofonisba Anguissola",
+"artistId": "Q236038",
+"artistBorn": "1531",
+"artistDied": "1625",
+"date": "1551",
+"collection": [
+"Southampton City Art Gallery"
+],
+"location": [
+"Southampton City Art Gallery"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Elena Anguissola"
+],
+"heightCm": 68.5,
+"widthCm": 53.3,
+"enwiki": "Portrait of Elena Anguissola (Southampton)"
+},
+{
+"id": "Q23009844",
+"sitelinks": 6,
+"image": "Sofonisba Anguissola, Selvportræt ved staffeliet, 1556, Museum Castle in Łańcut.jpg",
+"title": "Self-portrait at an Easel",
+"description": "painting by Sofonisba Anguissola",
+"artist": "Sofonisba Anguissola",
+"artistId": "Q236038",
+"artistBorn": "1531",
+"artistDied": "1625",
+"date": "1556",
+"collection": [
+"Łańcut Castle"
+],
+"location": [
+"Łańcut Castle"
+],
+"movement": [],
+"genre": [
+"self-portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman",
+"Sofonisba Anguissola"
+],
+"heightCm": 66.0,
+"widthCm": 57.0,
+"enwiki": "Self-portrait at an Easel (Sofonisba Anguissola)"
+},
+{
+"id": "Q23011335",
+"sitelinks": 6,
+"image": "MassimilianoStampa.jpg",
+"title": "Portrait of Marquess Massimiliano Stampa",
+"description": "painting by Sofonisba Anguissola",
+"artist": "Sofonisba Anguissola",
+"artistId": "Q236038",
+"artistBorn": "1531",
+"artistDied": "1625",
+"date": "1557",
+"collection": [
+"Walters Art Museum"
+],
+"location": [
+"Walters Art Museum"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"canvas",
+"oil paint"
+],
+"depicts": [
+"boy",
+"Massimiliano Stampa",
+"dog",
+"Massimiliano II Stampa"
+],
+"heightCm": 134.9,
+"widthCm": 71.1,
+"enwiki": "Portrait of Massimiliano II Stampa"
+},
+{
+"id": "Q23011388",
+"sitelinks": 6,
+"image": "Alessandro Farnese, S. Anguisciola.jpg",
+"title": "Portrait of Prince Alessandro Farnese",
+"description": "painting by Sofonisba Anguissola",
+"artist": "Sofonisba Anguissola",
+"artistId": "Q236038",
+"artistBorn": "1531",
+"artistDied": "1625",
+"date": "c.1560",
+"collection": [
+"National Gallery of Ireland"
+],
+"location": [
+"National Gallery of Ireland"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"man",
+"Alexander Farnese, Duke of Parma"
+],
+"heightCm": 107.0,
+"widthCm": 79.0,
+"enwiki": "Portrait of Prince Alessandro Farnese"
+},
+{
+"id": "Q29018413",
+"sitelinks": 6,
+"image": "Artemisia Gentileschi Cleopatra3.jpg",
+"title": "Cleopatra discovered by her servants",
+"description": "painting by Artemisia Gentileschi",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "1635",
+"collection": [],
+"location": [
+"private collection"
+],
+"movement": [],
+"genre": [
+"history painting"
+],
+"medium": [
+"oil paint"
+],
+"depicts": [
+"woman",
+"Cleopatra",
+"snake",
+"bed",
+"domestic worker"
+],
+"heightCm": 117.0,
+"widthCm": 175.5,
+"enwiki": "Cleopatra (Artemisia Gentileschi, Rome)"
+},
+{
+"id": "Q30606473",
+"sitelinks": 6,
+"image": "Artemisia Gentileschi - Autoritratto (Palazzo Barberini).jpg",
+"title": "A Woman Painting a Man (Autoritratto - Allegoria della Pittura)",
+"description": "painting by follower of Simon Vouet or Artemisia Gentileschi",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "1630",
+"collection": [
+"Galleria Nazionale d'Arte Antica"
+],
+"location": [
+"Palazzo Barberini"
+],
+"movement": [],
+"genre": [
+"self-portrait",
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Artemisia Gentileschi",
+"man",
+"woman",
+"easel",
+"palette",
+"Simon Vouet"
+],
+"heightCm": 98.0,
+"widthCm": 74.5,
+"enwiki": "Self-Portrait (Artemisia Gentileschi, Rome)"
+},
+{
+"id": "Q71254844",
+"sitelinks": 6,
+"image": "Artemisia Gentileschi - Lucretia - J. Paul Getty Museum.jpg",
+"title": "Lucretia",
+"description": "painting by Artemisia Gentileschi in the J. Paul Getty Museum",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "c.1630",
+"collection": [
+"J. Paul Getty Museum"
+],
+"location": [
+"Getty Center"
+],
+"movement": [],
+"genre": [
+"history painting"
+],
+"medium": [
+"oil paint"
+],
+"depicts": [
+"woman",
+"Lucretia",
+"nudity"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": "Lucretia (Artemisia Gentileschi, Los Angeles)"
+},
+{
+"id": "Q5703468",
+"sitelinks": 6,
+"image": "Helen of Troy.jpg",
+"title": "Helen of Troy",
+"description": "1898 painting by Evelyn De Morgan",
+"artist": "Evelyn De Morgan",
+"artistId": "Q235903",
+"artistBorn": "1855",
+"artistDied": "1919",
+"date": "1898",
+"collection": [
+"De Morgan Centre"
+],
+"location": [
+"De Morgan Centre"
+],
+"movement": [
+"Pre-Raphaelite Brotherhood"
+],
+"genre": [
+"mythological painting"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Helen of Troy",
+"woman",
+"red hair",
+"waist-length hair",
+"diadem",
+"eyebrow",
+"lipstick",
+"chiton",
+"drapery",
+"armpit",
+"bracelet",
+"mirror"
+],
+"heightCm": 124.0,
+"widthCm": 73.8,
+"enwiki": "Helen of Troy (painting)"
+},
+{
+"id": "Q29016943",
+"sitelinks": 5,
+"image": "La Vergine e il Bambino con il rosario Artemisia.jpg",
+"title": "Virgin and Child with a Rosary",
+"description": "painting by Artemisia Gentileschi",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "1651",
+"collection": [
+"El Escorial"
+],
+"location": [
+"El Escorial"
+],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint",
+"copper"
+],
+"depicts": [
+"woman",
+"Mary",
+"Christ Child"
+],
+"heightCm": 59.5,
+"widthCm": 38.5,
+"enwiki": "Virgin and Child with a Rosary"
+},
+{
+"id": "Q14940548",
+"sitelinks": 5,
+"image": "Morisot Jeune fille dans un parc (RO 708).jpg",
+"title": "Young girl in a park",
+"description": "painting by Berthe Morisot",
+"artist": "Berthe Morisot",
+"artistId": "Q105320",
+"artistBorn": "1841",
+"artistDied": "1895",
+"date": "1893",
+"collection": [
+"Musée des Augustins",
+"Musée des Augustins"
+],
+"location": [
+"Salon rouge du Musée des Augustins de Toulouse"
+],
+"movement": [
+"Impressionism"
+],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman",
+"public bench",
+"straw hat",
+"garden",
+"flower",
+"sitting",
+"red hair",
+"waist-length hair",
+"bracelet",
+"ring",
+"blue",
+"dress"
+],
+"heightCm": 90.0,
+"widthCm": 81.0,
+"enwiki": "Young Girl in a Park"
+},
+{
+"id": "Q23011676",
+"sitelinks": 5,
+"image": "Elizabeth.of.Valois.JPG",
+"title": "Portrait of Elisabeth of Valois",
+"description": "painting by Sofonisba Anguissola",
+"artist": "Sofonisba Anguissola",
+"artistId": "Q236038",
+"artistBorn": "1531",
+"artistDied": "1625",
+"date": "1561",
+"collection": [
+"Museo del Prado"
+],
+"location": [
+"Museo del Prado"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Elisabeth of Valois",
+"Philip II of Spain",
+"gemstone"
+],
+"heightCm": 206.0,
+"widthCm": 123.0,
+"enwiki": "Portrait of Elisabeth of Valois"
+},
+{
+"id": "Q59973393",
+"sitelinks": 5,
+"image": "Sofonisba Anguissola Giovanni Battista Caselli.jpg",
+"title": "Portrait of Giovanni Battista Caselli",
+"description": "painting by Sofonisba Anguissola",
+"artist": "Sofonisba Anguissola",
+"artistId": "Q236038",
+"artistBorn": "1531",
+"artistDied": "1625",
+"date": "1557",
+"collection": [
+"Museo del Prado"
+],
+"location": [
+"Museo del Prado"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"book",
+"pen",
+"ring",
+"painting"
+],
+"heightCm": 77.7,
+"widthCm": 61.4,
+"enwiki": "Portrait of Giovanni Battista Caselli"
+},
+{
+"id": "Q19924628",
+"sitelinks": 5,
+"image": "Mary Cassatt - Portrait of the Artist - MMA 1975.319.1.jpg",
+"title": "Portrait of the Artist",
+"description": "painting by Mary Cassatt",
+"artist": "Mary Cassatt",
+"artistId": "Q173223",
+"artistBorn": "1844",
+"artistDied": "1926",
+"date": "1874",
+"collection": [
+"Metropolitan Museum of Art"
+],
+"location": [
+"Metropolitan Museum of Art"
+],
+"movement": [],
+"genre": [
+"self-portrait"
+],
+"medium": [
+"gouache paint",
+"paper"
+],
+"depicts": [
+"woman",
+"Mary Cassatt",
+"bonnet",
+"ribbon",
+"self-portrait"
+],
+"heightCm": 60.0,
+"widthCm": 41.1,
+"enwiki": "Portrait of the Artist (Mary Cassatt)"
+},
+{
+"id": "Q29019536",
+"sitelinks": 5,
+"image": "Portrait of a nun by Artemisia Gentileschi ca. 1613-1618.jpg",
+"title": "Portrait of a nun",
+"description": "painting by Artemisia Gentileschi",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "1618",
+"collection": [],
+"location": [
+"private collection"
+],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint"
+],
+"depicts": [
+"woman",
+"nun",
+"unidentified woman"
+],
+"heightCm": 70.0,
+"widthCm": 52.5,
+"enwiki": "Portrait of a Nun (Artemisia Gentileschi)"
+},
+{
+"id": "Q29021053",
+"sitelinks": 5,
+"image": "Judith and her maid Abra with the Head of Holofernes by Artemisia Gentileschi ca. 1645-1650.jpg",
+"title": "Judith and Maidservant with Head of Holofernes",
+"description": "painting by Artemisia Gentileschi in the Museo di Capodimonte",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "c.1645",
+"collection": [
+"Museo di Capodimonte"
+],
+"location": [
+"Museo di Capodimonte"
+],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint"
+],
+"depicts": [
+"woman",
+"head",
+"domestic worker",
+"Judith and Holofernes"
+],
+"heightCm": 272.0,
+"widthCm": 221.0,
+"enwiki": "Judith and Her Maidservant (Artemisia Gentileschi, Naples)"
+},
+{
+"id": "Q29021098",
+"sitelinks": 5,
+"image": "Judith and her maid with the Head of Holofernes by Artemisia Gentileschi ca. 1645-1650.jpg",
+"title": "Judith and Maidservant with Head of Holofernes",
+"description": "painting by Artemisia Gentileschi in the Musée de la Castre",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "1645",
+"collection": [
+"Musée des Explorations du Monde"
+],
+"location": [
+"Musée des Explorations du Monde"
+],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint"
+],
+"depicts": [
+"woman",
+"head",
+"domestic worker",
+"Judith and Holofernes"
+],
+"heightCm": 235.0,
+"widthCm": 172.0,
+"enwiki": "Judith and Her Maidservant (Artemisia Gentileschi, Cannes)"
+},
+{
+"id": "Q30605361",
+"sitelinks": 5,
+"image": "Artemisia Gentileschi - Susanna and the Elders near a Balcony.jpg",
+"title": "Susanna and the Elders",
+"description": "painting by Artemisia Gentileschi in the Pinacoteca Nazionale di Bologna",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "1652",
+"collection": [
+"Pinacoteca Nazionale di Bologna"
+],
+"location": [
+"Pinacoteca Nazionale di Bologna"
+],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Susanna and the Elders"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": "Susanna and the Elders (Artemisia Gentileschi, Bologna)"
+},
+{
+"id": "Q104865823",
+"sitelinks": 5,
+"image": "Artemisia Gentileschi, Dame assise de trois-quarts.jpg",
+"title": "Portrait of a seated lady (possibly Caterina Savelli)",
+"description": "painting by Artemisia Gentileschi",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "c.1625",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman"
+],
+"heightCm": 128.3,
+"widthCm": 95.9,
+"enwiki": "Portrait of a Lady, dressed in a gold embroidered costume"
+},
+{
+"id": "Q104875925",
+"sitelinks": 5,
+"image": "A female martyr saint, probably Saint Catherine of Alexandria.jpg",
+"title": "Saint Catherine of Alexandria",
+"description": "painting by Artemisia Gentileschi in the Nationalmuseum, Stockholm",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "c.1640",
+"collection": [
+"Nationalmuseum",
+"Nationalmuseum"
+],
+"location": [
+"Nationalmuseum"
+],
+"movement": [],
+"genre": [
+"religious art",
+"historiated portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman",
+"Catherine of Alexandria"
+],
+"heightCm": 90.2,
+"widthCm": 75.5,
+"enwiki": "Saint Catherine of Alexandria (Artemisia Gentileschi, Stockholm)"
+},
+{
+"id": "Q4822621",
+"sitelinks": 5,
+"image": "Morgan, Evelyn de - Aurora Triumphans - c. 1886.jpg",
+"title": "Aurora Triumphans",
+"description": "painting by Evelyn de Morgan",
+"artist": "Evelyn De Morgan",
+"artistId": "Q235903",
+"artistBorn": "1855",
+"artistDied": "1919",
+"date": "1877",
+"collection": [
+"Russell-Cotes Art Gallery & Museum"
+],
+"location": [
+"Russell-Cotes Art Gallery & Museum"
+],
+"movement": [],
+"genre": [
+"mythological painting"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Aurora"
+],
+"heightCm": 116.84,
+"widthCm": 172.72,
+"enwiki": "Aurora Triumphans"
+},
+{
+"id": "Q17491778",
+"sitelinks": 4,
+"image": "Berthe Morisot - Young Girl in a Ball Gown - Google Art Project.jpg",
+"title": "Young Girl in a Ball Gown",
+"description": "painting by Berthe Morisot",
+"artist": "Berthe Morisot",
+"artistId": "Q105320",
+"artistBorn": "1841",
+"artistDied": "1895",
+"date": "1879",
+"collection": [
+"Musée d'Orsay"
+],
+"location": [
+"Musée d'Orsay"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman",
+"flower",
+"dress"
+],
+"heightCm": 71.5,
+"widthCm": 54.0,
+"enwiki": null
+},
+{
+"id": "Q19973935",
+"sitelinks": 4,
+"image": "Berthe Morisot 003.jpg",
+"title": "In the Dining Room",
+"description": "painting by Berthe Morisot",
+"artist": "Berthe Morisot",
+"artistId": "Q105320",
+"artistBorn": "1841",
+"artistDied": "1895",
+"date": "1886",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 61.3,
+"widthCm": 50.0,
+"enwiki": "In the Dining Room"
+},
+{
+"id": "Q23926250",
+"sitelinks": 4,
+"image": "La petite Niçoise (1889) Berthe Morisot.JPG",
+"title": "The Little Girl from Nice",
+"description": "painting by Berthe Morisot",
+"artist": "Berthe Morisot",
+"artistId": "Q105320",
+"artistBorn": "1841",
+"artistDied": "1895",
+"date": "1889",
+"collection": [
+"Museum of Fine Arts of Lyon"
+],
+"location": [
+"Museum of Fine Arts of Lyon"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint"
+],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": "La Petite Niçoise"
+},
+{
+"id": "Q3796141",
+"sitelinks": 4,
+"image": "Mary Cassatt - The Tea - MFA Boston 42.178.jpg",
+"title": "Five O'Clock Tea",
+"description": "painting by Mary Cassatt",
+"artist": "Mary Cassatt",
+"artistId": "Q173223",
+"artistBorn": "1844",
+"artistDied": "1926",
+"date": "1880",
+"collection": [
+"Museum of Fine Arts Boston"
+],
+"location": [
+"Museum of Fine Arts Boston"
+],
+"movement": [
+"Impressionism"
+],
+"genre": [
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"tea-time",
+"tea set",
+"living room",
+"woman",
+"sitting",
+"teacup",
+"saucer",
+"teapot",
+"tray",
+"drink",
+"tea",
+"table"
+],
+"heightCm": 64.8,
+"widthCm": 92.1,
+"enwiki": "The Tea"
+},
+{
+"id": "Q29604552",
+"sitelinks": 4,
+"image": "Sofonisba Anguissola - Asdrubale Bitten by a Crawfish - WGA00698.jpg",
+"title": "Child Bitten by a Lobster",
+"description": "1550s drawing by Sofonisba Anguissola",
+"artist": "Sofonisba Anguissola",
+"artistId": "Q236038",
+"artistBorn": "1531",
+"artistDied": "1625",
+"date": "1554",
+"collection": [
+"Museo di Capodimonte"
+],
+"location": [],
+"movement": [
+"Mannerism"
+],
+"genre": [
+"portrait"
+],
+"medium": [
+"pencil",
+"paper",
+"charcoal"
+],
+"depicts": [
+"child",
+"crayfish"
+],
+"heightCm": 33.3,
+"widthCm": 38.5,
+"enwiki": "Child Bitten by a Lobster"
+},
+{
+"id": "Q23011453",
+"sitelinks": 4,
+"image": "Portrait of Philip II of Spain by Sofonisba Anguissola - 002b.jpg",
+"title": "Portrait of Philip II of Spain",
+"description": "painting by Sofonisba Anguissola",
+"artist": "Sofonisba Anguissola",
+"artistId": "Q236038",
+"artistBorn": "1531",
+"artistDied": "1625",
+"date": "1565",
+"collection": [
+"Museo del Prado"
+],
+"location": [
+"Prado Hall 055"
+],
+"movement": [
+"Mannerism"
+],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Philip II of Spain"
+],
+"heightCm": 88.0,
+"widthCm": 72.0,
+"enwiki": null
+},
+{
+"id": "Q29352367",
+"sitelinks": 4,
+"image": "Cristo e la samaritana al pozzo (1637) - Artemisia Gentileschi.jpg",
+"title": "Christ and the Samaritan Woman",
+"description": "painting by Artemisia Gentileschi",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "1637",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Christ and the Woman of Samaria",
+"water well"
+],
+"heightCm": 267.5,
+"widthCm": 206.0,
+"enwiki": "Christ and the Samaritan Woman (Artemisia Gentileschi)"
+},
+{
+"id": "Q83296124",
+"sitelinks": 4,
+"image": "Eos.jpg",
+"title": "Eos",
+"description": "painting by Evelyn De Morgan",
+"artist": "Evelyn De Morgan",
+"artistId": "Q235903",
+"artistBorn": "1855",
+"artistDied": "1919",
+"date": "1895",
+"collection": [
+"Columbia Museum of Art"
+],
+"location": [
+"Columbia Museum of Art"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": "Eos (painting)"
+},
+{
+"id": "Q91095575",
+"sitelinks": 4,
+"image": "Portrait of a Lady with a Fan by Artemisia Gentileschi ca. 1620-1625.jpg",
+"title": "Portrait of a Lady Holding a Fan",
+"description": "painting by Artemisia Gentileschi",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "1620",
+"collection": [
+"Sovereign Military Order of Malta"
+],
+"location": [
+"Magistral Palace"
+],
+"movement": [],
+"genre": [
+"portrait",
+"self-portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"unidentified woman"
+],
+"heightCm": 127.5,
+"widthCm": 95.3,
+"enwiki": "Portrait of a Lady Holding a Fan"
+},
+{
+"id": "Q114417791",
+"sitelinks": 4,
+"image": "Artemisia Gentileschi - Judith and her Maidservant with the Head of Holofernes - NMK.LAAN.2022.0028 - National Museum of Art, Architecture and Design.jpg",
+"title": "Judith and her Maidservant with the Head of Holofernes",
+"description": "painting by Artemisia Gentileschi in the Nasjonalmuseet",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "c.1639",
+"collection": [
+"National Museum of Art, Architecture and Design"
+],
+"location": [
+"National Museum of Art, Architecture and Design"
+],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint",
+"linen"
+],
+"depicts": [
+"Judith and Holofernes"
+],
+"heightCm": 73.2,
+"widthCm": 92.5,
+"enwiki": "Judith and Her Maidservant (Artemisia Gentileschi, Oslo)"
+},
+{
+"id": "Q7033595",
+"sitelinks": 4,
+"image": "Night & Sleep.jpg",
+"title": "Night and Sleep",
+"description": "painting by Evelyn De Morgan",
+"artist": "Evelyn De Morgan",
+"artistId": "Q235903",
+"artistBorn": "1855",
+"artistDied": "1919",
+"date": "1878",
+"collection": [],
+"location": [
+"Cannon Hall"
+],
+"movement": [
+"Pre-Raphaelite Brotherhood"
+],
+"genre": [
+"allegory"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 108.8,
+"widthCm": 157.8,
+"enwiki": "Night and Sleep"
+},
+{
+"id": "Q17105762",
+"sitelinks": 4,
+"image": "De Morgan - Guilded Cage.jpg",
+"title": "The Gilded Cage",
+"description": "painting by Evelyn De Morgan",
+"artist": "Evelyn De Morgan",
+"artistId": "Q235903",
+"artistBorn": "1855",
+"artistDied": "1919",
+"date": "1919",
+"collection": [
+"De Morgan Centre",
+"De Morgan Foundation"
+],
+"location": [
+"Surrey"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman",
+"dancer",
+"bird"
+],
+"heightCm": 89.535,
+"widthCm": 106.68,
+"enwiki": "The Gilded Cage (De Morgan)"
+},
+{
+"id": "Q27862974",
+"sitelinks": 3,
+"image": "Saint Lucy by Artemisia Gentileschi ca. 1642-1644.jpg",
+"title": "Saint Lucy",
+"description": "Attributed picture by Artemisia Gentileschi",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "1642",
+"collection": [
+"Museo Soumaya"
+],
+"location": [
+"Museo Soumaya"
+],
+"movement": [
+"Baroque painting",
+"Italian Baroque art"
+],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint"
+],
+"depicts": [
+"Saint Lucy"
+],
+"heightCm": 74.4,
+"widthCm": 57.0,
+"enwiki": null
+},
+{
+"id": "Q29016638",
+"sitelinks": 3,
+"image": "Artemisia Gentileschi - Minerva - WGA8568.jpg",
+"title": "Minerva",
+"description": "painting by Artemisia Gentileschi",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "c.1635",
+"collection": [
+"Uffizi Gallery"
+],
+"location": [
+"Uffizi Gallery"
+],
+"movement": [],
+"genre": [
+"mythological painting"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Minerva"
+],
+"heightCm": 131.0,
+"widthCm": 103.0,
+"enwiki": null
+},
+{
+"id": "Q29016906",
+"sitelinks": 3,
+"image": "Corisca and the Satyr by Artemisia Gentileschi.jpg",
+"title": "Corisca and the Satyr",
+"description": "painting by Artemisia Gentileschi",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "1630",
+"collection": [],
+"location": [
+"private collection"
+],
+"movement": [
+"Baroque"
+],
+"genre": [
+"mythological painting"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Corisca",
+"satyr",
+"nymph",
+"wig"
+],
+"heightCm": 155.0,
+"widthCm": 210.0,
+"enwiki": "Corisca and the Satyr"
+},
+{
+"id": "Q19275001",
+"sitelinks": 3,
+"image": "Berthe Morisot - Bergère nue couchée.jpg",
+"title": "Reclining Nude Shepherdess",
+"description": "painting by Berthe Morisot",
+"artist": "Berthe Morisot",
+"artistId": "Q105320",
+"artistBorn": "1841",
+"artistDied": "1895",
+"date": "1891",
+"collection": [
+"Thyssen-Bornemisza Museum",
+"Carmen Thyssen Collection"
+],
+"location": [
+"Thyssen-Bornemisza Museum"
+],
+"movement": [],
+"genre": [
+"nude"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 57.5,
+"widthCm": 86.4,
+"enwiki": null
+},
+{
+"id": "Q20268114",
+"sitelinks": 3,
+"image": "Berthe Morisot - Woman at Her Toilette - 1924.127 - Art Institute of Chicago.jpg",
+"title": "Woman at Her Toilette",
+"description": "painting by Berthe Morisot",
+"artist": "Berthe Morisot",
+"artistId": "Q105320",
+"artistBorn": "1841",
+"artistDied": "1895",
+"date": "c.1877",
+"collection": [
+"Art Institute of Chicago"
+],
+"location": [
+"Art Institute of Chicago"
+],
+"movement": [],
+"genre": [
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman"
+],
+"heightCm": 60.3,
+"widthCm": 80.4,
+"enwiki": "Woman at her Toilette"
+},
+{
+"id": "Q85225074",
+"sitelinks": 3,
+"image": "Morisot - Jeune Femme arrosant un arbuste, 1876.jpg",
+"title": "Young Woman Watering a Shrub",
+"description": "painting by Berthe Morisot",
+"artist": "Berthe Morisot",
+"artistId": "Q105320",
+"artistBorn": "1841",
+"artistDied": "1895",
+"date": "1876",
+"collection": [
+"Virginia Museum of Fine Arts"
+],
+"location": [
+"Virginia Museum of Fine Arts"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 40.0,
+"widthCm": 31.75,
+"enwiki": null
+},
+{
+"id": "Q3766193",
+"sitelinks": 3,
+"image": "Cassat - The Loge NGA.jpg",
+"title": "The Loge",
+"description": "painting by Mary Cassatt",
+"artist": "Mary Cassatt",
+"artistId": "Q173223",
+"artistBorn": "1844",
+"artistDied": "1926",
+"date": "c.1878",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"double portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman",
+"theatre building",
+"hand fan",
+"bouquet",
+"chandelier"
+],
+"heightCm": 79.8,
+"widthCm": 63.8,
+"enwiki": null
+},
+{
+"id": "Q18822396",
+"sitelinks": 3,
+"image": "Mary CASSATT, Portrait de fillette.JPG",
+"title": "Portrait of a Little Girl",
+"description": "painting by Mary Cassatt",
+"artist": "Mary Cassatt",
+"artistId": "Q173223",
+"artistBorn": "1844",
+"artistDied": "1926",
+"date": "1879",
+"collection": [
+"Musée des Beaux-Arts de Bordeaux"
+],
+"location": [
+"Musée des Beaux-Arts de Bordeaux"
+],
+"movement": [
+"Impressionism"
+],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"girl",
+"hat",
+"dress",
+"lace"
+],
+"heightCm": 62.3,
+"widthCm": 41.0,
+"enwiki": null
+},
+{
+"id": "Q23015472",
+"sitelinks": 3,
+"image": "Sofonisba Anguissola - Portrait of Juana of Austria with a Young Girl, 1561.jpg",
+"title": "Portrait of Joanna of Austria with a Young Girl",
+"description": "painting by Sofonisba Anguissola",
+"artist": "Sofonisba Anguissola",
+"artistId": "Q236038",
+"artistBorn": "1531",
+"artistDied": "1625",
+"date": "1561",
+"collection": [
+"Isabella Stewart Gardner Museum"
+],
+"location": [
+"Isabella Stewart Gardner Museum"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint"
+],
+"depicts": [
+"girl",
+"woman",
+"Joanna of Austria, Princess of Portugal"
+],
+"heightCm": 194.0,
+"widthCm": 108.3,
+"enwiki": "Portrait of Juana of Austria and a Young Girl"
+},
+{
+"id": "Q29018744",
+"sitelinks": 3,
+"image": "Aurora-Gentileschi.jpg",
+"title": "Aurora",
+"description": "painting by Artemisia Gentileschi",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "1627",
+"collection": [],
+"location": [
+"private collection"
+],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint"
+],
+"depicts": [
+"woman",
+"Aurora"
+],
+"heightCm": 218.0,
+"widthCm": 146.0,
+"enwiki": "Aurora (Artemisia Gentileschi)"
+},
+{
+"id": "Q29019486",
+"sitelinks": 3,
+"image": "Artemisia gentileschi, i santi procolo e nicea, 1631 ca..JPG",
+"title": "Saint Proculus of Pozzuoli and his mother Santa Nicaea",
+"description": "painting by Artemsia Gentileschi",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "1637",
+"collection": [
+"Pozzuoli Cathedral"
+],
+"location": [
+"Pozzuoli Cathedral"
+],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Proculus and Nicea",
+"Proculus",
+"Nicea"
+],
+"heightCm": 300.0,
+"widthCm": 180.0,
+"enwiki": "Saints Proculus and Nicea (painting)"
+},
+{
+"id": "Q104865153",
+"sitelinks": 3,
+"image": "PORTRAIT OF A GENTLEMAN, PROBABLY ANTOINE DE VILLE.PNG",
+"title": "Portrait of a Gentleman, probably Antoine de Ville",
+"description": "painting by Artemisia Gentileschi",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "c.1626",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Antoine de Ville"
+],
+"heightCm": 203.2,
+"widthCm": 109.2,
+"enwiki": null
+},
+{
+"id": "Q111678072",
+"sitelinks": 3,
+"image": "CadmusHarmoniaEvelynMorgan.jpg",
+"title": "Cadmus and Harmonia",
+"description": "painting by Evelyn De Morgan",
+"artist": "Evelyn De Morgan",
+"artistId": "Q235903",
+"artistBorn": "1855",
+"artistDied": "1919",
+"date": "1877",
+"collection": [
+"Wightwick Manor"
+],
+"location": [
+"Wightwick Manor"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": "Cadmus and Harmonia (painting)"
+},
+{
+"id": "Q42877953",
+"sitelinks": 2,
+"image": "Jeunes Femmes cueillant des fruits, par Mary Cassatt.jpg",
+"title": "Young Women Picking Fruit",
+"description": "painting by Mary Cassatt",
+"artist": "Mary Cassatt",
+"artistId": "Q173223",
+"artistBorn": "1844",
+"artistDied": "1926",
+"date": "1891",
+"collection": [
+"Carnegie Museum of Art"
+],
+"location": [
+"Carnegie Museum of Art"
+],
+"movement": [],
+"genre": [
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 131.4,
+"widthCm": 90.2,
+"enwiki": null
+},
+{
+"id": "Q64960365",
+"sitelinks": 2,
+"image": "Mary Cassatt, The Coiffure, 1890-1891, NGA 5933.jpg",
+"title": "The Coiffure",
+"description": "print by Mary Cassatt",
+"artist": "Mary Cassatt",
+"artistId": "Q173223",
+"artistBorn": "1844",
+"artistDied": "1926",
+"date": "1890",
+"collection": [
+"Prints in the National Gallery of Art",
+"Rosenwald Collection"
+],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [
+"laid paper"
+],
+"depicts": [],
+"heightCm": 36.6,
+"widthCm": 26.7,
+"enwiki": "The Coiffure"
+},
+{
+"id": "Q29016129",
+"sitelinks": 2,
+"image": "Artemisia Gentileschi - Madonna con Bambino (1609-1610).jpg",
+"title": "Madonna and Child",
+"description": "painting by Artemisia Gentileschi or Giovanni Francesco Guerrieri",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "1630",
+"collection": [
+"Galleria Palatina"
+],
+"location": [
+"Galleria Palatina"
+],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Mary",
+"woman",
+"Christ Child",
+"boy",
+"mother"
+],
+"heightCm": 118.0,
+"widthCm": 86.0,
+"enwiki": null
+},
+{
+"id": "Q29016877",
+"sitelinks": 2,
+"image": "Lucretia by Artemisia Gentileschi2.jpg",
+"title": "Lucretia",
+"description": "painting by Artemisia Gentileschi from 1643",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "1643",
+"collection": [
+"Museo di Capodimonte"
+],
+"location": [
+"Museo di Capodimonte"
+],
+"movement": [],
+"genre": [
+"history painting"
+],
+"medium": [
+"oil paint"
+],
+"depicts": [
+"woman",
+"Lucretia"
+],
+"heightCm": 206.0,
+"widthCm": 182.0,
+"enwiki": null
+},
+{
+"id": "Q15906838",
+"sitelinks": 2,
+"image": "Berthe morisot femme et enfant au balcon.jpg",
+"title": "Woman and child on a balcony",
+"description": "painting by Berthe Morisot",
+"artist": "Berthe Morisot",
+"artistId": "Q105320",
+"artistBorn": "1841",
+"artistDied": "1895",
+"date": "1872",
+"collection": [
+"Artizon Museum"
+],
+"location": [
+"Artizon Museum"
+],
+"movement": [],
+"genre": [
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 61.0,
+"widthCm": 50.0,
+"enwiki": null
+},
+{
+"id": "Q17493923",
+"sitelinks": 2,
+"image": "Portrait de Louise Riesener (Morisot).jpg",
+"title": "Louise Riesener",
+"description": "painting by Berthe Morisot",
+"artist": "Berthe Morisot",
+"artistId": "Q105320",
+"artistBorn": "1841",
+"artistDied": "1895",
+"date": "1888",
+"collection": [
+"Musée d'Orsay"
+],
+"location": [
+"Musée de l'Évêché de Limoges"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman",
+"sitting",
+"tableware",
+"Louise Riesener"
+],
+"heightCm": 73.3,
+"widthCm": 92.0,
+"enwiki": null
+},
+{
+"id": "Q59773478",
+"sitelinks": 2,
+"image": "Jeune Fille au divan.jpg",
+"title": "Young girl on the couch",
+"description": "painting by Berthe Morisot",
+"artist": "Berthe Morisot",
+"artistId": "Q105320",
+"artistBorn": "1841",
+"artistDied": "1895",
+"date": "1893",
+"collection": [
+"Musée Léon-Dierx"
+],
+"location": [
+"Musée Léon-Dierx"
+],
+"movement": [],
+"genre": [
+"figure painting"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"girl",
+"divan"
+],
+"heightCm": 45.9,
+"widthCm": 55.1,
+"enwiki": null
+},
+{
+"id": "Q63928690",
+"sitelinks": 2,
+"image": "Berthe Morisot - Girl with Greyhound - 1893.jpg",
+"title": "Julie Manet and her Greyhound, Laertes",
+"description": "painting by Berthe Morisot",
+"artist": "Berthe Morisot",
+"artistId": "Q105320",
+"artistBorn": "1841",
+"artistDied": "1895",
+"date": "1893",
+"collection": [
+"Musée Marmottan Monet"
+],
+"location": [
+"Musée Marmottan Monet"
+],
+"movement": [
+"Impressionism"
+],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Julie Manet",
+"sighthound"
+],
+"heightCm": 73.0,
+"widthCm": 80.0,
+"enwiki": null
+},
+{
+"id": "Q65966433",
+"sitelinks": 2,
+"image": "Berthe Morisot - Le corsage rouge - Ordrupgaard.jpg",
+"title": "Young Girl with Cage",
+"description": "painting by Berthe Morisot",
+"artist": "Berthe Morisot",
+"artistId": "Q105320",
+"artistBorn": "1841",
+"artistDied": "1895",
+"date": "1885",
+"collection": [
+"Museum Ordrupgaard"
+],
+"location": [
+"Museum Ordrupgaard"
+],
+"movement": [],
+"genre": [
+"figure painting"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"girl",
+"cage",
+"straw hat",
+"dress",
+"birdcage",
+"flower",
+"plant",
+"garden",
+"woman"
+],
+"heightCm": 73.5,
+"widthCm": 60.0,
+"enwiki": null
+},
+{
+"id": "Q73295242",
+"sitelinks": 2,
+"image": "Berthe Morisot - The Cage, 1885.jpg",
+"title": "The Cage",
+"description": "painting by Berthe Morisot",
+"artist": "Berthe Morisot",
+"artistId": "Q105320",
+"artistBorn": "1841",
+"artistDied": "1895",
+"date": "1885",
+"collection": [
+"National Museum of Women in the Arts"
+],
+"location": [
+"National Museum of Women in the Arts"
+],
+"movement": [],
+"genre": [
+"still life"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 50.5,
+"widthCm": 38.1,
+"enwiki": null
+},
+{
+"id": "Q116143395",
+"sitelinks": 2,
+"image": "Child among the Hollyhocks - Berthe Morisot - Paris 1863 – 1874- Revolution in der Kunst-9810 (without frame).jpg",
+"title": "Child among the Hollyhocks",
+"description": "painting by Berthe Morisot",
+"artist": "Berthe Morisot",
+"artistId": "Q105320",
+"artistBorn": "1841",
+"artistDied": "1895",
+"date": "1881",
+"collection": [
+"Wallraf–Richartz Museum",
+"Fondation Corboud"
+],
+"location": [
+"Wallraf–Richartz Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"child",
+"Alcea"
+],
+"heightCm": 50.5,
+"widthCm": 42.0,
+"enwiki": null
+},
+{
+"id": "Q3822819",
+"sitelinks": 2,
+"image": "Mary Cassatt, Reading “Le Figaro”, 1878, Collection Mrs. Eric de Spoelberch, Haverford, Pennsylvania.jpg",
+"title": "Reading “Le Figaro”",
+"description": "painting by Mary Cassatt",
+"artist": "Mary Cassatt",
+"artistId": "Q173223",
+"artistBorn": "1844",
+"artistDied": "1926",
+"date": "1878",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Le Figaro"
+],
+"heightCm": 104.0,
+"widthCm": 83.7,
+"enwiki": null
+},
+{
+"id": "Q29343479",
+"sitelinks": 2,
+"image": "Sofonisba Anguissola - Old Woman Studying the Alphabet with a Laughing Girl - WGA00699.jpg",
+"title": "Old Woman Studying the Alphabet with a Laughing Girl",
+"description": "drawing by Sofonisba Anguissola",
+"artist": "Sofonisba Anguissola",
+"artistId": "Q236038",
+"artistBorn": "1531",
+"artistDied": "1625",
+"date": "1559",
+"collection": [
+"Uffizi Gallery"
+],
+"location": [],
+"movement": [
+"Mannerism"
+],
+"genre": [
+"portrait"
+],
+"medium": [
+"pencil",
+"white lead"
+],
+"depicts": [
+"old age",
+"girl"
+],
+"heightCm": 30.1,
+"widthCm": 34.5,
+"enwiki": null
+},
+{
+"id": "Q106366876",
+"sitelinks": 2,
+"image": "Self portrait, by Sofonisba Anguissola.jpg",
+"title": "Self-portrait",
+"description": "painting by Sofonisba Anguissola",
+"artist": "Sofonisba Anguissola",
+"artistId": "Q236038",
+"artistBorn": "1531",
+"artistDied": "1625",
+"date": "1558",
+"collection": [
+"Fondation Custodia"
+],
+"location": [
+"Fondation Custodia"
+],
+"movement": [],
+"genre": [
+"self-portrait"
+],
+"medium": [
+"oil paint",
+"panel"
+],
+"depicts": [
+"Sofonisba Anguissola"
 ],
 "heightCm": null,
 "widthCm": null,
 "enwiki": null
 },
 {
-"id": "Q138338148",
-"sitelinks": 1,
-"image": "Self-portrait bust (Käthe Kollwitz) LACMA.jpg",
-"title": "Self-portrait",
-"description": "Bronze Self-portrait bust by Käthe Kollwitz, LACMA, Los Angeles, California, United States",
-"artist": "Käthe Kollwitz",
-"artistId": "Q142472",
-"artistBorn": "1867",
-"artistDied": "1945",
-"date": "c.1920",
+"id": "Q20189811",
+"sitelinks": 2,
+"image": "Mary Cassatt, Child in a Straw Hat, c. 1886, NGA 61367.jpg",
+"title": "Child in a Straw Hat",
+"description": "painting by Mary Cassatt",
+"artist": "Mary Cassatt",
+"artistId": "Q173223",
+"artistBorn": "1844",
+"artistDied": "1926",
+"date": "c.1886",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"child",
+"straw hat"
+],
+"heightCm": 65.3,
+"widthCm": 49.2,
+"enwiki": null
+},
+{
+"id": "Q20190284",
+"sitelinks": 2,
+"image": "Mary Cassatt, Woman with a Red Zinnia, 1891, NGA 46574.jpg",
+"title": "Woman with a Red Zinnia",
+"description": "painting by Mary Cassatt",
+"artist": "Mary Cassatt",
+"artistId": "Q173223",
+"artistBorn": "1844",
+"artistDied": "1926",
+"date": "1891",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman",
+"flower"
+],
+"heightCm": 73.6,
+"widthCm": 60.3,
+"enwiki": null
+},
+{
+"id": "Q20881318",
+"sitelinks": 2,
+"image": "Mary Cassatt - Mother About to Wash Her Sleepy Child - Google Art Project.jpg",
+"title": "A Child's Bath",
+"description": "painting by Mary Cassatt",
+"artist": "Mary Cassatt",
+"artistId": "Q173223",
+"artistBorn": "1844",
+"artistDied": "1926",
+"date": "1880",
 "collection": [
 "Los Angeles County Museum of Art"
 ],
@@ -72,98 +4361,2698 @@
 "Los Angeles County Museum of Art"
 ],
 "movement": [],
-"genre": [],
+"genre": [
+"double portrait"
+],
 "medium": [
-"bronze"
+"oil paint",
+"canvas"
 ],
 "depicts": [
-"Käthe Kollwitz"
+"woman"
 ],
-"heightCm": null,
-"widthCm": null,
+"heightCm": 100.3,
+"widthCm": 65.7,
 "enwiki": null
 },
 {
-"id": "Q22049133",
-"sitelinks": 1,
-"image": "Kaethe Kollwitz - Frau mit totem Kind.jpg",
-"title": "Woman with Dead Child",
-"description": "print by Käthe Kollwitz",
-"artist": "Käthe Kollwitz",
-"artistId": "Q142472",
-"artistBorn": "1867",
-"artistDied": "1945",
-"date": "1903",
-"collection": [
-"British Museum",
-"Prints in the National Gallery of Art"
-],
+"id": "Q23001602",
+"sitelinks": 2,
+"image": "Evelyn De Morgan The Cadence of Autumn 1905.png",
+"title": "The Cadence of Autumn",
+"description": "painting by Evelyn De Morgan",
+"artist": "Evelyn De Morgan",
+"artistId": "Q235903",
+"artistBorn": "1855",
+"artistDied": "1919",
+"date": "1905",
+"collection": [],
 "location": [],
 "movement": [],
 "genre": [],
 "medium": [
-"wove paper"
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q139864601",
+"sitelinks": 2,
+"image": "Julie rêveuse, par Berthe Morisot.jpg",
+"title": "Julie Daydreaming",
+"description": "painting by Berthe Morisot",
+"artist": "Berthe Morisot",
+"artistId": "Q105320",
+"artistBorn": "1841",
+"artistDied": "1895",
+"date": "1893",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Julie Manet"
+],
+"heightCm": 65.2,
+"widthCm": 54.5,
+"enwiki": null
+},
+{
+"id": "Q123781302",
+"sitelinks": 2,
+"image": "(Bemberg Foundation) - 'Portrait of a Young Woman in a White Hat' by Mary Cassatt (1879) Oil on canvas.jpg",
+"title": "Portrait of a Young Girl in a White Hat",
+"description": "painting by Mary Cassatt",
+"artist": "Mary Cassatt",
+"artistId": "Q173223",
+"artistBorn": "1844",
+"artistDied": "1926",
+"date": "1879",
+"collection": [
+"Collection Bemberg"
+],
+"location": [
+"hôtel d'Assézat"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 46.0,
+"widthCm": 38.0,
+"enwiki": null
+},
+{
+"id": "Q138007627",
+"sitelinks": 2,
+"image": "Enfants jouant avec un chat, par Mary Cassatt.jpg",
+"title": "Children Playing with a Cat",
+"description": "painting by Mary Cassatt",
+"artist": "Mary Cassatt",
+"artistId": "Q173223",
+"artistBorn": "1844",
+"artistDied": "1926",
+"date": "1907",
+"collection": [
+"Lucas Museum of Narrative Art"
+],
+"location": [
+"Lucas Museum of Narrative Art"
+],
+"movement": [
+"Impressionism"
+],
+"genre": [
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 81.3,
+"widthCm": 100.3,
+"enwiki": null
+},
+{
+"id": "Q25569523",
+"sitelinks": 2,
+"image": "De Morgan Medea.jpg",
+"title": "Medea",
+"description": "painting by Evelyn De Morgan",
+"artist": "Evelyn De Morgan",
+"artistId": "Q235903",
+"artistBorn": "1855",
+"artistDied": "1919",
+"date": "1889",
+"collection": [
+"Williamson Art Gallery and Museum"
+],
+"location": [
+"Williamson Art Gallery and Museum"
+],
+"movement": [
+"Pre-Raphaelite Brotherhood"
+],
+"genre": [
+"mythological painting"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Medea"
+],
+"heightCm": 148.0,
+"widthCm": 88.0,
+"enwiki": null
+},
+{
+"id": "Q29021527",
+"sitelinks": 2,
+"image": "Samson und delilah.jpg",
+"title": "Samson and Delilah",
+"description": "painting by Artemisia Gentileschi",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "1638",
+"collection": [
+"Museo di Capodimonte",
+"Gallerie d'Italia"
+],
+"location": [
+"Museo di Capodimonte"
+],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint"
 ],
 "depicts": [
 "woman",
-"child",
-"death",
-"mother"
+"Delilah",
+"Samson",
+"domestic worker"
 ],
-"heightCm": 41.7,
-"widthCm": 47.2,
-"enwiki": "Woman with Dead Child"
+"heightCm": 90.5,
+"widthCm": 109.5,
+"enwiki": null
 },
 {
-"id": "Q62061526",
-"sitelinks": 1,
-"image": "'Die Gefangenen' (The Prisoners) by Käthe Kollwitz, Honolulu Museum of Art.JPG",
-"title": "Die Gefangenen",
-"description": "print by Käthe Kollwitz",
-"artist": "Käthe Kollwitz",
-"artistId": "Q142472",
-"artistBorn": "1867",
-"artistDied": "1945",
-"date": "1908",
-"collection": [
-"Westphalian State Museum of Art and Cultural History"
-],
+"id": "Q29352307",
+"sitelinks": 2,
+"image": "Medea - A. Gentileschi.jpg",
+"title": "Medea",
+"description": "painting by Artemisia Gentileschi",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "c.1620",
+"collection": [],
 "location": [],
-"movement": [
-"Expressionism"
+"movement": [],
+"genre": [
+"mythological painting"
 ],
-"genre": [],
+"medium": [],
+"depicts": [
+"Medea"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": "Medea (Artemisia Gentileschi)"
+},
+{
+"id": "Q86689932",
+"sitelinks": 2,
+"image": "David with the head of Goliath).jpg",
+"title": "David and Goliath",
+"description": "painting by Artemisia Gentileschi",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "1630",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"religious art"
+],
 "medium": [
-"paper"
+"oil paint",
+"canvas"
 ],
 "depicts": [
-"German Peasants' War"
+"David and Goliath",
+"sword",
+"head",
+"beheaded head"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": "David and Goliath (Artemisia Gentileschi)"
+},
+{
+"id": "Q123821093",
+"sitelinks": 2,
+"image": "Susanna and the Elders, by Artemisia Gentileschi (c.1638-40).jpg",
+"title": "Susanna and the Elders",
+"description": "painting by Artemisia Gentileschi in the Royal Collection of the United Kingdom",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "1639",
+"collection": [
+"Royal Collection"
+],
+"location": [
+"Windsor Castle"
+],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [],
+"depicts": [],
+"heightCm": 198.0,
+"widthCm": 143.0,
+"enwiki": "Susanna and the Elders (Artemisia Gentileschi, Edinburgh)"
+},
+{
+"id": "Q123821733",
+"sitelinks": 2,
+"image": "Ulysses finding Achilles at the Court of King Lycomedes by Artemisia Gentileschi 1641.jpg",
+"title": "Ulysses finding Achilles at the Court of King Lycomedes",
+"description": null,
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "c.1640",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"mythological painting"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 166.5,
+"widthCm": 236.0,
+"enwiki": null
+},
+{
+"id": "Q48133816",
+"sitelinks": 2,
+"image": "Front cover The Norman Album.jpg",
+"title": "The Norman Album",
+"description": "photo album by Julia Margaret Cameron",
+"artist": "Julia Margaret Cameron",
+"artistId": "Q230120",
+"artistBorn": "1815",
+"artistDied": "1879",
+"date": null,
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [
+"Morocco leather"
+],
+"depicts": [],
+"heightCm": 45.9,
+"widthCm": 31.4,
+"enwiki": "The Norman Album"
+},
+{
+"id": "Q141645840",
+"sitelinks": 2,
+"image": "Jeune Fille au banjo, par Mary Cassatt.jpg",
+"title": "Girl with a Banjo",
+"description": "pastel by Mary Cassatt",
+"artist": "Mary Cassatt",
+"artistId": "Q173223",
+"artistBorn": "1844",
+"artistDied": "1926",
+"date": "1894",
+"collection": [
+"Musée d'Orsay"
+],
+"location": [
+"Musée d'Orsay"
+],
+"movement": [],
+"genre": [
+"figure painting"
+],
+"medium": [
+"pastel",
+"wove paper"
+],
+"depicts": [
+"girl",
+"banjo"
+],
+"heightCm": 60.0,
+"widthCm": 73.0,
+"enwiki": null
+},
+{
+"id": "Q134297470",
+"sitelinks": 1,
+"image": "Moll davis.jpg",
+"title": "Portrait of Mary Moll Davis",
+"description": null,
+"artist": "Mary Beale",
+"artistId": "Q2347846",
+"artistBorn": "1633",
+"artistDied": "1699",
+"date": "c.1675",
+"collection": [
+"Philip Mould & Company"
+],
+"location": [],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Moll Davis"
+],
+"heightCm": 45.6,
+"widthCm": 38.0,
+"enwiki": null
+},
+{
+"id": "Q19863040",
+"sitelinks": 1,
+"image": "Artemisia Gentileschi - Bathsheba - WGA08558.jpg",
+"title": "Bathsheba",
+"description": "painting by Artemisia Gentileschi",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "1645",
+"collection": [
+"Prussian Palaces and Gardens Foundation Berlin-Brandenburg"
+],
+"location": [
+"New Palace"
+],
+"movement": [],
+"genre": [
+"religious art",
+"nude",
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Bathsheba",
+"woman",
+"washing",
+"sitting",
+"tree",
+"breast",
+"nipple",
+"group of humans",
+"palace",
+"garden",
+"balustrade",
+"nudity"
+],
+"heightCm": 259.0,
+"widthCm": 218.0,
+"enwiki": null
+},
+{
+"id": "Q20177361",
+"sitelinks": 1,
+"image": "The Triumph of Galatea by Bernardo Cavallino or Artemisia Gentileschi ca. 1650.jpg",
+"title": "The Triumph of Galatea",
+"description": "painting by Bernardo Cavallino",
+"artist": "Bernardo Cavallino",
+"artistId": "Q822982",
+"artistBorn": "1616",
+"artistDied": "1656",
+"date": "1650",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"mythological painting"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Galatea"
+],
+"heightCm": 152.1,
+"widthCm": 205.1,
+"enwiki": null
+},
+{
+"id": "Q29015025",
+"sitelinks": 1,
+"image": "Artemisia Gentileschi - Bathsheba at Her Bath (ca. 1640-1645).jpg",
+"title": "Bathsheba",
+"description": "painting by Artemisia Gentileschi in Italy",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "1640",
+"collection": [],
+"location": [
+"Italy"
+],
+"movement": [],
+"genre": [
+"religious art",
+"nude",
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Bathsheba",
+"woman",
+"washing",
+"sitting",
+"tree",
+"breast",
+"group of humans",
+"palace",
+"garden",
+"balustrade",
+"nudity",
+"domestic worker"
+],
+"heightCm": 288.0,
+"widthCm": 228.0,
+"enwiki": null
+},
+{
+"id": "Q29016299",
+"sitelinks": 1,
+"image": "Bathsheba at Her Bath by Artemisia Gentileschi ca. 1640-1645 (Vienna).jpg",
+"title": "Bathsheba",
+"description": "painting by Artemisia Gentileschi in Vienna",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "1640",
+"collection": [],
+"location": [
+"Vienna"
+],
+"movement": [],
+"genre": [
+"religious art",
+"nude",
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Bathsheba",
+"woman",
+"washing",
+"sitting",
+"tree",
+"breast",
+"group of humans",
+"palace",
+"garden",
+"balustrade",
+"nudity",
+"domestic worker"
 ],
 "heightCm": null,
 "widthCm": null,
 "enwiki": null
 },
 {
-"id": "Q62554462",
+"id": "Q29017580",
 "sitelinks": 1,
-"image": "'Die Gefangenen' (The Prisoners) by Käthe Kollwitz, Honolulu Museum of Art.JPG",
-"title": "Bauernkrieg",
-"description": "series of prints by Käthe Kollwitz",
-"artist": "Käthe Kollwitz",
-"artistId": "Q142472",
-"artistBorn": "1867",
-"artistDied": "1945",
-"date": "1901",
+"image": "Gentileschi palatina betsabe.jpg",
+"title": "David and Bathsheba",
+"description": "painting by Artemisia Gentileschi",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "1645",
+"collection": [
+"Galleria Palatina"
+],
+"location": [
+"Galleria Palatina"
+],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint"
+],
+"depicts": [
+"woman",
+"Bathsheba",
+"David"
+],
+"heightCm": 286.0,
+"widthCm": 214.0,
+"enwiki": null
+},
+{
+"id": "Q29017671",
+"sitelinks": 1,
+"image": "Artemisia Gentileschi - Bathsheba at Her Bath (ca. 1637-1638).jpg",
+"title": "Bathsheba at Her Bath",
+"description": "painting by Artemisia Gentileschi",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "1638",
+"collection": [],
+"location": [
+"private collection"
+],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint"
+],
+"depicts": [
+"woman",
+"Bathsheba"
+],
+"heightCm": 204.5,
+"widthCm": 155.5,
+"enwiki": null
+},
+{
+"id": "Q29018109",
+"sitelinks": 1,
+"image": "Artemisia Gentileschi Mary Magdalene3.jpg",
+"title": "Mary Magdalene holding a Skull",
+"description": "1631 painting by Artemisia Gentileschi",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "1631",
+"collection": [],
+"location": [
+"private collection"
+],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint"
+],
+"depicts": [
+"woman",
+"Mary Magdalene",
+"skull"
+],
+"heightCm": 65.7,
+"widthCm": 50.8,
+"enwiki": null
+},
+{
+"id": "Q17491014",
+"sitelinks": 1,
+"image": "Berthe Morisot Chasse aux papillons.jpg",
+"title": "The butterfly hunt",
+"description": "painting by Berthe Morisot",
+"artist": "Berthe Morisot",
+"artistId": "Q105320",
+"artistBorn": "1841",
+"artistDied": "1895",
+"date": "1874",
+"collection": [
+"Musée d'Orsay"
+],
+"location": [
+"Musée d'Orsay"
+],
+"movement": [
+"Impressionism"
+],
+"genre": [
+"genre art",
+"family portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman",
+"broad-leaved tree",
+"girl",
+"Maurecourt"
+],
+"heightCm": 46.0,
+"widthCm": 56.0,
+"enwiki": null
+},
+{
+"id": "Q17491784",
+"sitelinks": 1,
+"image": "Jeune Femme se poudrant, par Berthe Morisot.jpg",
+"title": "Young woman powdering",
+"description": "painting by Berthe Morisot",
+"artist": "Berthe Morisot",
+"artistId": "Q105320",
+"artistBorn": "1841",
+"artistDied": "1895",
+"date": "1877",
+"collection": [
+"Musée d'Orsay"
+],
+"location": [
+"Musée d'Orsay"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman",
+"make-up",
+"mirror",
+"sitting"
+],
+"heightCm": 46.0,
+"widthCm": 39.0,
+"enwiki": null
+},
+{
+"id": "Q17493685",
+"sitelinks": 1,
+"image": "Les enfants de Gabriel Thomas.jpg",
+"title": "The Children of Gabriel Thomas",
+"description": "painting by Berthe Morisot",
+"artist": "Berthe Morisot",
+"artistId": "Q105320",
+"artistBorn": "1841",
+"artistDied": "1895",
+"date": "1894",
+"collection": [
+"Musée d'Orsay"
+],
+"location": [
+"Musée de l'Évêché de Limoges"
+],
+"movement": [],
+"genre": [
+"double portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"dog",
+"girl",
+"boy",
+"sitting"
+],
+"heightCm": 100.0,
+"widthCm": 81.2,
+"enwiki": null
+},
+{
+"id": "Q17493865",
+"sitelinks": 1,
+"image": "Morisot - L'hortensia, 1894.jpg",
+"title": "The Hydrangea",
+"description": "painting by Berthe Morisot",
+"artist": "Berthe Morisot",
+"artistId": "Q105320",
+"artistBorn": "1841",
+"artistDied": "1895",
+"date": "1894",
+"collection": [
+"Musée d'Orsay"
+],
+"location": [
+"Musée d'Orsay"
+],
+"movement": [
+"Impressionism"
+],
+"genre": [
+"double portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"hairstyle",
+"Hydrangea"
+],
+"heightCm": 73.1,
+"widthCm": 60.4,
+"enwiki": null
+},
+{
+"id": "Q18600994",
+"sitelinks": 1,
+"image": "In the Bois de Boulogne (Berthe Morisot) - Nationalmuseum - 22575.tif",
+"title": "In the Bois de Boulogne",
+"description": "painting by Berthe Morisot",
+"artist": "Berthe Morisot",
+"artistId": "Q105320",
+"artistBorn": "1841",
+"artistDied": "1895",
+"date": "c.1880",
+"collection": [
+"Nationalmuseum"
+],
+"location": [
+"Nationalmuseum"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"bois de Boulogne"
+],
+"heightCm": 61.0,
+"widthCm": 73.5,
+"enwiki": null
+},
+{
+"id": "Q20188714",
+"sitelinks": 1,
+"image": "The Artist's Sister at a Window A16570.jpg",
+"title": "The Artist's Sister at a Window",
+"description": "painting by Berthe Morisot",
+"artist": "Berthe Morisot",
+"artistId": "Q105320",
+"artistBorn": "1841",
+"artistDied": "1895",
+"date": "1869",
 "collection": [],
 "location": [],
-"movement": [
-"Expressionism"
+"movement": [],
+"genre": [
+"portrait"
 ],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Edma Morisot"
+],
+"heightCm": 54.8,
+"widthCm": 46.3,
+"enwiki": null
+},
+{
+"id": "Q20188724",
+"sitelinks": 1,
+"image": "Berthe Morisot, The Sisters, 1869, NGA 42285.jpg",
+"title": "The Sisters",
+"description": "painting by Berthe Morisot, National Gallery of Art",
+"artist": "Berthe Morisot",
+"artistId": "Q105320",
+"artistBorn": "1841",
+"artistDied": "1895",
+"date": "1869",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"group portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Berthe Morisot",
+"Edma Morisot"
+],
+"heightCm": 52.1,
+"widthCm": 81.3,
+"enwiki": null
+},
+{
+"id": "Q20272561",
+"sitelinks": 1,
+"image": "Berthe Morisot - Woman in a Garden - 1999.363 - Art Institute of Chicago.jpg",
+"title": "Woman in a Garden",
+"description": "painting by Berthe Morisot",
+"artist": "Berthe Morisot",
+"artistId": "Q105320",
+"artistBorn": "1841",
+"artistDied": "1895",
+"date": "1882",
+"collection": [
+"Art Institute of Chicago"
+],
+"location": [
+"Art Institute of Chicago"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 123.0,
+"widthCm": 94.0,
+"enwiki": null
+},
+{
+"id": "Q23940222",
+"sitelinks": 1,
+"image": "Berthe Morisot -Deux femmes à leur toilette.jpg",
+"title": "Two Girls",
+"description": "painting by Berthe Morisot",
+"artist": "Berthe Morisot",
+"artistId": "Q105320",
+"artistBorn": "1841",
+"artistDied": "1895",
+"date": "c.1894",
+"collection": [
+"The Phillips Collection"
+],
+"location": [
+"The Phillips Collection"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 2.5629999999999997,
+"widthCm": 2.125,
+"enwiki": null
+},
+{
+"id": "Q27954346",
+"sitelinks": 1,
+"image": "Berthe Morisot - La Coiffure, 1894.jpg",
+"title": "The Coiffure",
+"description": "painting by Berthe Marie Pauline Morisot",
+"artist": "Berthe Morisot",
+"artistId": "Q105320",
+"artistBorn": "1841",
+"artistDied": "1895",
+"date": "1894",
+"collection": [
+"National Museum of Fine Arts, Argentina"
+],
+"location": [
+"National Museum of Fine Arts, Argentina"
+],
+"movement": [],
+"genre": [
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 55.0,
+"widthCm": 46.0,
+"enwiki": null
+},
+{
+"id": "Q55432230",
+"sitelinks": 1,
+"image": "Berthe Morisot - On the Banks of the Seine at Bougival - NG.M.01544 - National Museum of Art, Architecture and Design.jpg",
+"title": "Banks of the Seine",
+"description": "painting by Berthe Morisot",
+"artist": "Berthe Morisot",
+"artistId": "Q105320",
+"artistBorn": "1841",
+"artistDied": "1895",
+"date": "1883",
+"collection": [
+"National Museum of Art, Architecture and Design"
+],
+"location": [
+"National Museum of Art, Architecture and Design"
+],
+"movement": [],
+"genre": [
+"cityscape"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 55.5,
+"widthCm": 46.0,
+"enwiki": null
+},
+{
+"id": "Q67123715",
+"sitelinks": 1,
+"image": "Berthe Morisot - Jeune fille à la poupée.jpg",
+"title": "Young girl with a doll",
+"description": "1884 painting by Berthe Morisot",
+"artist": "Berthe Morisot",
+"artistId": "Q105320",
+"artistBorn": "1841",
+"artistDied": "1895",
+"date": "1884",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Julie Manet"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q67609616",
+"sitelinks": 1,
+"image": "Cassatt L'Enfant bleu.jpg",
+"title": "Baby in Blue in Its Carriage",
+"description": null,
+"artist": "Mary Cassatt",
+"artistId": "Q173223",
+"artistBorn": "1844",
+"artistDied": "1926",
+"date": "1881",
+"collection": [
+"Museum Langmatt Sidney and Jenny Brown Foundation"
+],
+"location": [
+"Museum Langmatt Sidney and Jenny Brown Foundation"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"pastel",
+"paper"
+],
+"depicts": [],
+"heightCm": 44.0,
+"widthCm": 43.0,
+"enwiki": null
+},
+{
+"id": "Q81726378",
+"sitelinks": 1,
+"image": "Mary Cassatt, Automne, portrait de Lydia Cassatt, 1880, ppp706, Petit Palais.jpg",
+"title": "Autumn, Portrait of Lydia Cassatt",
+"description": "painting by Mary Cassatt",
+"artist": "Mary Cassatt",
+"artistId": "Q173223",
+"artistBorn": "1844",
+"artistDied": "1926",
+"date": "1880",
+"collection": [
+"Musée des Beaux-Arts de la ville de Paris"
+],
+"location": [
+"Petit Palais"
+],
+"movement": [
+"Impressionism"
+],
+"genre": [
+"portrait",
+"allegory"
+],
+"medium": [
+"canvas",
+"oil paint"
+],
+"depicts": [
+"Lydia Cassatt"
+],
+"heightCm": 92.5,
+"widthCm": 65.5,
+"enwiki": null
+},
+{
+"id": "Q104445859",
+"sitelinks": 1,
+"image": "Mary Cassatt - Le bain - PPP742 - Musée des Beaux-Arts de la ville de Paris.jpg",
+"title": "Bathing",
+"description": "painting by Mary Cassatt",
+"artist": "Mary Cassatt",
+"artistId": "Q173223",
+"artistBorn": "1844",
+"artistDied": "1926",
+"date": "1910",
+"collection": [
+"Musée des Beaux-Arts de la ville de Paris"
+],
+"location": [
+"Petit Palais"
+],
+"movement": [
+"Impressionism"
+],
+"genre": [
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 98.0,
+"widthCm": 129.0,
+"enwiki": null
+},
+{
+"id": "Q113957838",
+"sitelinks": 1,
+"image": "Breakfast in Bed (1897) by Mary Cassatt, Huntington Library.jpg",
+"title": "Breakfast in Bed",
+"description": "painting by Mary Cassatt",
+"artist": "Mary Cassatt",
+"artistId": "Q173223",
+"artistBorn": "1844",
+"artistDied": "1926",
+"date": "1897",
+"collection": [
+"The Huntington Library, Art Museum, and Botanical Gardens"
+],
+"location": [
+"The Huntington Library, Art Museum, and Botanical Gardens"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"bed",
+"mother",
+"cup",
+"child"
+],
+"heightCm": 58.4,
+"widthCm": 73.7,
+"enwiki": null
+},
+{
+"id": "Q77975918",
+"sitelinks": 1,
+"image": "Berthe Morisot Seattle 02.JPG",
+"title": "Lucie Léon at the Piano",
+"description": "painting by Berthe Morisot",
+"artist": "Berthe Morisot",
+"artistId": "Q105320",
+"artistBorn": "1841",
+"artistDied": "1895",
+"date": "1892",
+"collection": [
+"Seattle Art Museum"
+],
+"location": [
+"Seattle Art Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q77994413",
+"sitelinks": 1,
+"image": "Morisot - Le Corsage Noir, 1878.jpg",
+"title": "Le Corsage Noir",
+"description": "painting by Berthe Morisot",
+"artist": "Berthe Morisot",
+"artistId": "Q105320",
+"artistBorn": "1841",
+"artistDied": "1895",
+"date": "1878",
+"collection": [
+"National Gallery of Ireland"
+],
+"location": [
+"National Gallery of Ireland"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 73.0,
+"widthCm": 65.0,
+"enwiki": "Le Corsage Noir"
+},
+{
+"id": "Q79158918",
+"sitelinks": 1,
+"image": "Berthe Morisot Winter aka Woman with a Muff.jpg",
+"title": "Winter",
+"description": "painting by Berthe Morisot",
+"artist": "Berthe Morisot",
+"artistId": "Q105320",
+"artistBorn": "1841",
+"artistDied": "1895",
+"date": "1880",
+"collection": [
+"Dallas Museum of Art"
+],
+"location": [
+"Dallas Museum of Art"
+],
+"movement": [
+"Impressionism"
+],
+"genre": [
+"portrait",
+"allegory"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman"
+],
+"heightCm": 74.9,
+"widthCm": 61.6,
+"enwiki": null
+},
+{
+"id": "Q105639010",
+"sitelinks": 1,
+"image": "1879 Morisot Boote auf der Seine anagoria.jpg",
+"title": "Boats on the River Seine",
+"description": "painting by Berthe Morisot",
+"artist": "Berthe Morisot",
+"artistId": "Q105320",
+"artistBorn": "1841",
+"artistDied": "1895",
+"date": "1879",
+"collection": [
+"Wallraf–Richartz Museum",
+"Fondation Corboud"
+],
+"location": [
+"Wallraf–Richartz Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [],
+"heightCm": 27.0,
+"widthCm": 50.7,
+"enwiki": null
+},
+{
+"id": "Q108479186",
+"sitelinks": 1,
+"image": "MB-Mori-01 Morisot Die-Themse 1.jpg",
+"title": "The Thames",
+"description": "painting by Berthe Morisot",
+"artist": "Berthe Morisot",
+"artistId": "Q105320",
+"artistBorn": "1841",
+"artistDied": "1895",
+"date": "1875",
+"collection": [
+"Impressionism: The Hasso Plattner Collection"
+],
+"location": [
+"Museum Barberini"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 46.0,
+"widthCm": 38.0,
+"enwiki": null
+},
+{
+"id": "Q115660118",
+"sitelinks": 1,
+"image": "Jeune femme près d'une fenêtre, ou L'été - Morisot.jpg",
+"title": "l'Été",
+"description": "painting by Berthe Morisot",
+"artist": "Berthe Morisot",
+"artistId": "Q105320",
+"artistBorn": "1841",
+"artistDied": "1895",
+"date": "1879",
+"collection": [
+"Musée Fabre"
+],
+"location": [
+"Musée Fabre"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman"
+],
+"heightCm": 76.0,
+"widthCm": 61.0,
+"enwiki": null
+},
+{
+"id": "Q116143439",
+"sitelinks": 1,
+"image": "Nice Harbour - Berthe Morisot - Paris 1863 – 1874- Revolution in der Kunst-9808 (without frame).jpg",
+"title": "Nice Harbour",
+"description": "painting by Berthe Morisot (WRM Dep. FC 710)",
+"artist": "Berthe Morisot",
+"artistId": "Q105320",
+"artistBorn": "1841",
+"artistDied": "1895",
+"date": "1882",
+"collection": [
+"Wallraf–Richartz Museum",
+"Fondation Corboud"
+],
+"location": [
+"Wallraf–Richartz Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q123810026",
+"sitelinks": 1,
+"image": "The Shuttlecock.jpg",
+"title": "The Shuttlecock",
+"description": "painting by Berthe Morisot",
+"artist": "Berthe Morisot",
+"artistId": "Q105320",
+"artistBorn": "1841",
+"artistDied": "1895",
+"date": "1888",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q127946823",
+"sitelinks": 1,
+"image": "Berthe Morisot - Study at the Water's Edge - Paris 1863 – 1874- Revolution in der Kunst-9835 (cropped).jpg",
+"title": "Study at the Water's Edge",
+"description": "painting by Berthe Morisot",
+"artist": "Berthe Morisot",
+"artistId": "Q105320",
+"artistBorn": "1841",
+"artistDied": "1895",
+"date": "1864",
+"collection": [],
+"location": [],
+"movement": [],
 "genre": [],
 "medium": [],
 "depicts": [],
 "heightCm": null,
 "widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q3713900",
+"sitelinks": 1,
+"image": "Brooklyn Museum - La Toilette - Mary Cassatt.jpg",
+"title": "The Toilette",
+"description": "painting by Mary Cassatt",
+"artist": "Mary Cassatt",
+"artistId": "Q173223",
+"artistBorn": "1844",
+"artistDied": "1926",
+"date": "1890",
+"collection": [
+"Brooklyn Museum"
+],
+"location": [
+"Brooklyn Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [],
+"depicts": [
+"bathing"
+],
+"heightCm": 43.3,
+"widthCm": 30.2,
+"enwiki": null
+},
+{
+"id": "Q17003464",
+"sitelinks": 1,
+"image": "Mary Cassatt - Gardner (Cassatt) Held by his Mother - C-HM 1898-6-29.jpg",
+"title": "Gardner Held by His Mother",
+"description": "print by Mary Cassatt",
+"artist": "Mary Cassatt",
+"artistId": "Q173223",
+"artistBorn": "1844",
+"artistDied": "1926",
+"date": "1889",
+"collection": [
+"Cooper Hewitt, Smithsonian Design Museum"
+],
+"location": [
+"Cooper Hewitt, Smithsonian Design Museum"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"ink",
+"paper"
+],
+"depicts": [
+"infant",
+"mother"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": "Gardner (Cassatt) Held by His Mother"
+},
+{
+"id": "Q17491792",
+"sitelinks": 1,
+"image": "Mary Cassatt - Girl in the Garden - Google Art Project.jpg",
+"title": "Girl in the Garden",
+"description": "painting by Mary Cassatt",
+"artist": "Mary Cassatt",
+"artistId": "Q173223",
+"artistBorn": "1844",
+"artistDied": "1926",
+"date": "1880",
+"collection": [
+"Musée d'Orsay"
+],
+"location": [
+"Musée d'Orsay"
+],
+"movement": [
+"Impressionism"
+],
+"genre": [
+"figure painting"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman",
+"garden",
+"sitting"
+],
+"heightCm": 92.5,
+"widthCm": 65.0,
+"enwiki": null
+},
+{
+"id": "Q23029923",
+"sitelinks": 1,
+"image": "Mary Beale - Zelfportret van Mary Beale (1633-1699) - NPG 1687 - National Portrait Gallery.jpg",
+"title": "Self-portrait",
+"description": "painting by Mary Beale, 1675",
+"artist": "Mary Beale",
+"artistId": "Q2347846",
+"artistBorn": "1633",
+"artistDied": "1699",
+"date": "c.1665",
+"collection": [
+"National Portrait Gallery"
+],
+"location": [
+"National Portrait Gallery"
+],
+"movement": [],
+"genre": [
+"self-portrait",
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Mary Beale"
+],
+"heightCm": 109.2,
+"widthCm": 87.6,
+"enwiki": null
+},
+{
+"id": "Q126010607",
+"sitelinks": 1,
+"image": "'The Holy Family with Sts. Anne & John the Baptist' by Sofonisba Anguissola.JPG",
+"title": "The Holy Family with Saints Anne and John the Baptist",
+"description": "painting by Sofonisba Anguissola",
+"artist": "Sofonisba Anguissola",
+"artistId": "Q236038",
+"artistBorn": "1531",
+"artistDied": "1625",
+"date": "1592",
+"collection": [
+"Lowe Art Museum"
+],
+"location": [
+"Lowe Art Museum"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q20189683",
+"sitelinks": 1,
+"image": "Children Playing on the Beach A14816.jpg",
+"title": "Children Playing on the Beach",
+"description": "painting by Mary Cassatt",
+"artist": "Mary Cassatt",
+"artistId": "Q173223",
+"artistBorn": "1844",
+"artistDied": "1926",
+"date": "1884",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"child",
+"beach"
+],
+"heightCm": 97.4,
+"widthCm": 74.2,
+"enwiki": null
+},
+{
+"id": "Q20268831",
+"sitelinks": 1,
+"image": "Mary Cassatt - After the Bullfight - 1969.332 - Art Institute of Chicago.jpg",
+"title": "After the Bullfight",
+"description": "painting by Mary Cassatt",
+"artist": "Mary Cassatt",
+"artistId": "Q173223",
+"artistBorn": "1844",
+"artistDied": "1926",
+"date": "1873",
+"collection": [
+"Art Institute of Chicago"
+],
+"location": [
+"Chrysler Museum of Art"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"raseteur"
+],
+"heightCm": 82.5,
+"widthCm": 64.0,
+"enwiki": null
+},
+{
+"id": "Q20270963",
+"sitelinks": 1,
+"image": "Mary Cassatt - On a Balcony - 1938.18 - Art Institute of Chicago.jpg",
+"title": "On a Balcony",
+"description": "painting by Mary Cassatt",
+"artist": "Mary Cassatt",
+"artistId": "Q173223",
+"artistBorn": "1844",
+"artistDied": "1926",
+"date": "c.1879",
+"collection": [
+"Art Institute of Chicago"
+],
+"location": [
+"Art Institute of Chicago"
+],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman"
+],
+"heightCm": 90.17,
+"widthCm": 65.278,
+"enwiki": null
+},
+{
+"id": "Q21723003",
+"sitelinks": 1,
+"image": "Sofonisba Anguissola - Bildnis einer jungen Frau im Profil.jpeg",
+"title": "Portrait of a Young Woman in Profile",
+"description": "painting by Sofonisba Anguisciola (Anguissola)",
+"artist": "Sofonisba Anguissola",
+"artistId": "Q236038",
+"artistBorn": "1531",
+"artistDied": "1625",
+"date": "1580",
+"collection": [
+"Hermitage Museum"
+],
+"location": [
+"Hermitage Museum"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman"
+],
+"heightCm": 67.0,
+"widthCm": 52.5,
+"enwiki": null
+},
+{
+"id": "Q23009582",
+"sitelinks": 1,
+"image": "Sofonisba anguissola, autoritratto (1552-53).jpg",
+"title": "Self-portrait",
+"description": "painting by Sofonisba Aguissola in the Uffizi",
+"artist": "Sofonisba Anguissola",
+"artistId": "Q236038",
+"artistBorn": "1531",
+"artistDied": "1625",
+"date": "1552",
+"collection": [
+"Uffizi Gallery"
+],
+"location": [
+"Uffizi Gallery"
+],
+"movement": [],
+"genre": [
+"self-portrait"
+],
+"medium": [
+"oil paint",
+"panel"
+],
+"depicts": [
+"woman",
+"Sofonisba Anguissola"
+],
+"heightCm": 88.5,
+"widthCm": 69.0,
+"enwiki": null
+},
+{
+"id": "Q23010343",
+"sitelinks": 1,
+"image": "DianedAndouins1565.jpg",
+"title": "Portrait of Elisabeth of Valois (1545-1568), Queen consort of Spain and her daughter Isabella Clara Eugenia (1566-1633)",
+"description": "painting by Sofonisba Anguissola",
+"artist": "Sofonisba Anguissola",
+"artistId": "Q236038",
+"artistBorn": "1531",
+"artistDied": "1625",
+"date": "1565",
+"collection": [
+"Basque Museum in Bayonne"
+],
+"location": [
+"Basque Museum in Bayonne"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Elisabeth of Valois",
+"Isabella Clara Eugenia of Spain",
+"mother and daughter"
+],
+"heightCm": 170.0,
+"widthCm": 120.0,
+"enwiki": null
+},
+{
+"id": "Q28796404",
+"sitelinks": 1,
+"image": "Mary Stevenson Cassatt - Mary Cassatt Self-Portrait - Google Art Project.jpg",
+"title": "Mary Cassatt Self-Portrait",
+"description": "watercolor by Mary Stevenson Cassatt",
+"artist": "Mary Cassatt",
+"artistId": "Q173223",
+"artistBorn": "1844",
+"artistDied": "1926",
+"date": "c.1880",
+"collection": [
+"National Portrait Gallery"
+],
+"location": [
+"National Portrait Gallery"
+],
+"movement": [],
+"genre": [
+"self-portrait"
+],
+"medium": [],
+"depicts": [
+"Mary Cassatt"
+],
+"heightCm": 32.7,
+"widthCm": 24.6,
+"enwiki": null
+},
+{
+"id": "Q116213364",
+"sitelinks": 1,
+"image": "Cassatt Mary - Sara mit einem dunklen Haeubchen.jpg",
+"title": "Sara in a Dark Bonnet with Right Hand on Arm of Chair",
+"description": "painting by Mary Cassatt",
+"artist": "Mary Cassatt",
+"artistId": "Q173223",
+"artistBorn": "1844",
+"artistDied": "1926",
+"date": "1901",
+"collection": [
+"Wallraf–Richartz Museum",
+"Fondation Corboud"
+],
+"location": [
+"Wallraf–Richartz Museum"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"girl"
+],
+"heightCm": 67.0,
+"widthCm": 56.0,
+"enwiki": null
+},
+{
+"id": "Q130520930",
+"sitelinks": 1,
+"image": "Mary Cassatt, Susan assise dans un jardin, environ 1882-83.png",
+"title": "Susan Seated in a Garden",
+"description": "painting by Mary Cassatt",
+"artist": "Mary Cassatt",
+"artistId": "Q173223",
+"artistBorn": "1844",
+"artistDied": "1926",
+"date": "c.1882",
+"collection": [
+"Mougins Museum of Classical Art"
+],
+"location": [
+"Mougins Museum of Classical Art"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 65.1,
+"widthCm": 50.7,
+"enwiki": null
+},
+{
+"id": "Q133801954",
+"sitelinks": 1,
+"image": "L'Enfant Jésus endormi, par Artemisia Gentileschi.jpg",
+"title": "The Sleeping Christ Child",
+"description": "painting by Artemisia Gentileschi",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "1630",
+"collection": [
+"Museum of Fine Arts Boston"
+],
+"location": [
+"Museum of Fine Arts Boston"
+],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint",
+"copper panel"
+],
+"depicts": [
+"Christ Child"
+],
+"heightCm": 12.4,
+"widthCm": 17.5,
+"enwiki": null
+},
+{
+"id": "Q137698002",
+"sitelinks": 1,
+"image": "Mary Cassatt - Baby's First Caress.jpg",
+"title": "A Caress",
+"description": "pastel painting by Mary Cassatt",
+"artist": "Mary Cassatt",
+"artistId": "Q173223",
+"artistBorn": "1844",
+"artistDied": "1926",
+"date": "1891",
+"collection": [
+"New Britain Museum of American Art"
+],
+"location": [],
+"movement": [],
+"genre": [
+"double portrait"
+],
+"medium": [
+"pastel",
+"paper"
+],
+"depicts": [
+"mother and son"
+],
+"heightCm": 74.3,
+"widthCm": 60.3,
+"enwiki": null
+},
+{
+"id": "Q23011366",
+"sitelinks": 1,
+"image": "Portrait of a Boy at the Spanish Court by Sofonisba Anguissola, San Diego Museum of Art.JPG",
+"title": "Portrait of a Boy at the Spanish Court",
+"description": "painting in San Diego Museum of Art, San Diego, United States of America, by Sofonisba Anguissola",
+"artist": "Sofonisba Anguissola",
+"artistId": "Q236038",
+"artistBorn": "1531",
+"artistDied": "1625",
+"date": "1567",
+"collection": [
+"San Diego Museum of Art"
+],
+"location": [
+"San Diego Museum of Art"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"boy"
+],
+"heightCm": 59.06,
+"widthCm": 48.26,
+"enwiki": null
+},
+{
+"id": "Q23011587",
+"sitelinks": 1,
+"image": "La reina Ana de Austria, por Sofonisba Anguissola.jpg",
+"title": "Portrait of Anna of Austria (1549-1580)",
+"description": "painting by Sofonisba Anguissola",
+"artist": "Sofonisba Anguissola",
+"artistId": "Q236038",
+"artistBorn": "1531",
+"artistDied": "1625",
+"date": "1573",
+"collection": [
+"Museo del Prado"
+],
+"location": [
+"Prado Hall 055"
+],
+"movement": [],
+"genre": [
+"portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Anna of Austria, Queen of Spain",
+"gemstone"
+],
+"heightCm": 86.0,
+"widthCm": 67.5,
+"enwiki": null
+},
+{
+"id": "Q29018356",
+"sitelinks": 1,
+"image": "Susanna e i vecchioni di Artemisia Gentileschi, Museo Civico di Bassano del Grappa.JPG",
+"title": "Susannah and the Elders",
+"description": "painting by Artemisia Gentileschi (Bassano del Grappo)",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "1650",
+"collection": [
+"Bassano Civic Museum"
+],
+"location": [
+"Bassano Civic Museum"
+],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint"
+],
+"depicts": [
+"woman",
+"Susanna and the Elders"
+],
+"heightCm": 168.0,
+"widthCm": 112.0,
+"enwiki": null
+},
+{
+"id": "Q29018620",
+"sitelinks": 1,
+"image": "Artemisia Gentileschi - Susanna and the Elders NOT NCMG 1964 77.jpg",
+"title": "Susanna and the Elders",
+"description": "painting by Artemisia Gentileschi in Nottingham Castle",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "1630",
+"collection": [
+"Nottingham Castle Ducal Mansion"
+],
+"location": [
+"Nottingham Castle Ducal Mansion"
+],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman",
+"Susanna and the Elders"
+],
+"heightCm": 162.5,
+"widthCm": 121.9,
+"enwiki": null
+},
+{
+"id": "Q29021344",
+"sitelinks": 1,
+"image": "Sinite Parvulos - A. Gentileschi.png",
+"title": "Christ Blessing the Children",
+"description": "painting by Artemisia Gentileschi",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "1640",
+"collection": [
+"San Carlo al Corso",
+"Metropolitan Museum of Art"
+],
+"location": [
+"San Carlo al Corso"
+],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint"
+],
+"depicts": [
+"Jesus Christ",
+"child"
+],
+"heightCm": 134.6,
+"widthCm": 97.7,
+"enwiki": "Christ Blessing the Children"
+},
+{
+"id": "Q29021642",
+"sitelinks": 1,
+"image": "Gentileschi Judith Lemme.jpg",
+"title": "Judith and her Servant with the Head of Holofernes",
+"description": "painting by Artemisia Gentileschi",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "1610",
+"collection": [],
+"location": [
+"private collection"
+],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint"
+],
+"depicts": [
+"woman",
+"Judith and Holofernes",
+"Judith",
+"Holofernes",
+"Abra"
+],
+"heightCm": 130.0,
+"widthCm": 99.0,
+"enwiki": null
+},
+{
+"id": "Q29022638",
+"sitelinks": 1,
+"image": "Maddalena penitente Artemisia.jpg",
+"title": "Penitent Magdalene",
+"description": "1629 painting by Artemisia Gentileschi",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "1629",
+"collection": [
+"Museum Correale"
+],
+"location": [
+"Museum Correale"
+],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint"
+],
+"depicts": [
+"woman",
+"Mary Magdalene"
+],
+"heightCm": 100.0,
+"widthCm": 73.0,
+"enwiki": null
+},
+{
+"id": "Q29023223",
+"sitelinks": 1,
+"image": "Artemisia Gentileschi - St Catherine of Alexandria - WGA8571.jpg",
+"title": "St Catherine of Alexandria",
+"description": "painting by Artemisia Gentileschi",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "1630",
+"collection": [],
+"location": [
+"private collection"
+],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman",
+"Catherine of Alexandria"
+],
+"heightCm": 76.0,
+"widthCm": 60.0,
+"enwiki": null
+},
+{
+"id": "Q29023829",
+"sitelinks": 1,
+"image": "Artemisia Gentileschi - 'Saint Catherine of Alexandria', oil on canvas painting, c. 1620, El Paso Museum of Art.jpg",
+"title": "St. Catherine of Alexandria",
+"description": "painting by Artemisia Gentileschi",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "1620",
+"collection": [
+"El Paso Museum of Art"
+],
+"location": [
+"El Paso Museum of Art"
+],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint"
+],
+"depicts": [
+"woman",
+"Catherine of Alexandria"
+],
+"heightCm": 97.8,
+"widthCm": 74.9,
+"enwiki": null
+},
+{
+"id": "Q29023889",
+"sitelinks": 1,
+"image": "Salome with the Head of Saint John the Baptist by Artemisia Gentileschi ca. 1610-1615.jpg",
+"title": "Salome with the Head of Saint John the Baptist",
+"description": "painting by (possibly) Artemisia Gentileschi",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "1615",
+"collection": [
+"Museum of Fine Arts, Budapest"
+],
+"location": [
+"Museum of Fine Arts, Budapest"
+],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman",
+"Salome",
+"executioner",
+"head",
+"John the Baptist"
+],
+"heightCm": 84.0,
+"widthCm": 92.0,
+"enwiki": null
+},
+{
+"id": "Q29044280",
+"sitelinks": 1,
+"image": "Orazio Gentileschi, Artemisia Gentileschi - Judith and her Maidservant with the Head of Holofernes - NG.M.02073 - National Museum of Art, Architecture and Design.jpg",
+"title": "Judith and her maidservant with the head of Holofernes",
+"description": "painting by Orazio Gentileschi",
+"artist": "Orazio Gentileschi",
+"artistId": "Q367360",
+"artistBorn": "1563",
+"artistDied": "1639",
+"date": "c.1608",
+"collection": [
+"National Museum of Art, Architecture and Design"
+],
+"location": [
+"National Gallery of Norway"
+],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"woman",
+"Judith"
+],
+"heightCm": 136.0,
+"widthCm": 160.0,
+"enwiki": null
+},
+{
+"id": "Q104865509",
+"sitelinks": 1,
+"image": "Saint Lucy by Artemisia Gentileschi ca. 1636-1638.jpg",
+"title": "Saint Lucy",
+"description": "painting by Artemisia Gentileschi (facing left)",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "c.1637",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"historiated portrait",
+"religious art"
+],
+"medium": [
+"oil paint"
+],
+"depicts": [
+"woman",
+"Saint Lucy"
+],
+"heightCm": 63.0,
+"widthCm": 53.0,
+"enwiki": null
+},
+{
+"id": "Q104876062",
+"sitelinks": 1,
+"image": "Magdalene by Artemisia Gentileschi ca. 1630.jpg",
+"title": "Mary Magdalene",
+"description": "painting by Artemisia Gentileschi (exhibited in Naples)",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "c.1630",
+"collection": [],
+"location": [
+"private collection"
+],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint"
+],
+"depicts": [
+"woman",
+"Mary Magdalene"
+],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q105255267",
+"sitelinks": 1,
+"image": "Allegory of Astronomy by Artemisia Gentileschi 1640s.jpg",
+"title": "Allegory of Astronomy",
+"description": "painting by Artemisia Gentileschi",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "1640",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"allegory"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 97.5,
+"widthCm": 72.5,
+"enwiki": null
+},
+{
+"id": "Q105288627",
+"sitelinks": 1,
+"image": "Allegory of Fame by Artemisia Gentileschi ca. 1630-1635.jpg",
+"title": "The Allegory of Fame",
+"description": "painting by Artemisia Gentileschi",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "1630",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"allegory"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q105289045",
+"sitelinks": 1,
+"image": "Saint Catherine of Alexandria by Artemisia Gentileschi ca. 1635.jpg",
+"title": "Saint Catherine of Alexandria",
+"description": "painting by Artemisia Gentileschi from c. 1635",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "c.1635",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 76.0,
+"widthCm": 67.0,
+"enwiki": null
+},
+{
+"id": "Q105289804",
+"sitelinks": 1,
+"image": "Woman Playing a Lute by Artemisia.jpg",
+"title": "Woman Playing a Lute",
+"description": "painting by Artemisia Gentileschi",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "1628",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"genre art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 64.0,
+"widthCm": 78.0,
+"enwiki": null
+},
+{
+"id": "Q110734802",
+"sitelinks": 1,
+"image": "Artemisia Gentileschi - Susanna and the Elders.jpg",
+"title": "Susanna and the Elders",
+"description": "painting by Artemisia Gentileschi sold 27-jan-2022 for USD 2,137,500",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "c.1638",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint"
+],
+"depicts": [
+"woman",
+"Susanna and the Elders"
+],
+"heightCm": 265.0,
+"widthCm": 210.0,
+"enwiki": "Susanna and the Elders (Artemisia Gentileschi, private collection)"
+},
+{
+"id": "Q112860995",
+"sitelinks": 1,
+"image": "Judith portant la tête d'Holopherne, par Artemisia Gentileschi.jpg",
+"title": "Judith carrying the head of Holofernes",
+"description": "painting attributed to Artemisia Gentileschi",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "c.1635",
+"collection": [
+"Musée des Beaux-Arts de Quimper"
+],
+"location": [
+"Musée des Beaux-Arts de Quimper"
+],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Judith"
+],
+"heightCm": 118.4,
+"widthCm": 93.5,
+"enwiki": null
+},
+{
+"id": "Q119132804",
+"sitelinks": 1,
+"image": "Evelyn De Morgan - Angel of Death.jpg",
+"title": "The Angel of Death I",
+"description": "painting by Evelyn De Morgan (1855–1919), De Morgan Collection",
+"artist": "Evelyn De Morgan",
+"artistId": "Q235903",
+"artistBorn": "1855",
+"artistDied": "1919",
+"date": "1880",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 112.8,
+"widthCm": 93.0,
+"enwiki": null
+},
+{
+"id": "Q119148001",
+"sitelinks": 1,
+"image": "Earthbound.jpg",
+"title": "Earthbound",
+"description": "painting by Evelyn De Morgan (1855–1919), De Morgan Collection",
+"artist": "Evelyn De Morgan",
+"artistId": "Q235903",
+"artistBorn": "1855",
+"artistDied": "1919",
+"date": "1897",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 87.6,
+"widthCm": 118.1,
+"enwiki": null
+},
+{
+"id": "Q123785710",
+"sitelinks": 1,
+"image": "St-cecilia.jpg",
+"title": "Santa Cecilia",
+"description": "painting attributed to Artemisia Gentileschi",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "c.1620",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"religious art",
+"self-portrait"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [
+"Artemisia Gentileschi"
+],
+"heightCm": 92.0,
+"widthCm": 72.0,
+"enwiki": null
+},
+{
+"id": "Q123785743",
+"sitelinks": 1,
+"image": "Justice embracing Peace by Artemisia Gentileschi ca. 1635.JPG",
+"title": "Justice embracing Peace",
+"description": null,
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "c.1635",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"allegory"
+],
+"medium": [
+"oil paint",
+"panel"
+],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q123785848",
+"sitelinks": 1,
+"image": "Gentileschi-retorica.jpg",
+"title": "Allegory of Rhetoric",
+"description": null,
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "c.1650",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"allegory"
+],
+"medium": [],
+"depicts": [],
+"heightCm": null,
+"widthCm": null,
+"enwiki": null
+},
+{
+"id": "Q123785856",
+"sitelinks": 1,
+"image": "Artemisia Gentileschi - Bathsheba at Her Bath (ca. 1636-1638).jpg",
+"title": "Bathsheba at Her Bath",
+"description": "1637 painting by Artemisia Gentileschi",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "c.1637",
+"collection": [
+"Matthiesen Gallery"
+],
+"location": [
+"Matthiesen Gallery"
+],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 185.2,
+"widthCm": 145.4,
+"enwiki": null
+},
+{
+"id": "Q123785895",
+"sitelinks": 1,
+"image": "The Virgin nursing the Child by Artemisia Gentileschi ca. 1616-1618.jpg",
+"title": "The Virgin nursing the Child\"",
+"description": null,
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "c.1617",
+"collection": [],
+"location": [],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 118.0,
+"widthCm": 86.0,
+"enwiki": null
+},
+{
+"id": "Q130333490",
+"sitelinks": 1,
+"image": "Marie Madeleine pénitente.jpg",
+"title": "Penitent Mary Magdalene",
+"description": "painting by Artemisia Gentileschi",
+"artist": "Artemisia Gentileschi",
+"artistId": "Q212657",
+"artistBorn": "1593",
+"artistDied": "1653",
+"date": "1625",
+"collection": [
+"Kimbell Art Museum"
+],
+"location": [
+"Kimbell Art Museum"
+],
+"movement": [],
+"genre": [
+"religious art"
+],
+"medium": [
+"oil paint",
+"canvas"
+],
+"depicts": [],
+"heightCm": 108.8,
+"widthCm": 93.0,
 "enwiki": null
 }
 ]
