@@ -1,0 +1,50 @@
+{
+ "id": "RM200109455",
+ "src": "rijks",
+ "museum": "Rijksmuseum",
+ "acc": "SK-A-2436",
+ "url": "https://www.rijksmuseum.nl/en/collection/object/SK-A-2436--b4e1a24a9d0311277430584f743bbd2f",
+ "title": "The Studio of the Haarlem Painter Pieter Frederik van Os",
+ "date": "c. 1856–c. 1857",
+ "y0": 1856,
+ "y1": 1857,
+ "culture": [
+  "Dutch"
+ ],
+ "tech": "",
+ "dept": "",
+ "tomb": "",
+ "dim": "height 49 cm x width 61 cm",
+ "dims": {
+  "unframed": {
+   "height": 0.49,
+   "width": 0.61
+  }
+ },
+ "desc": "This painter’s studio was located in the Town Hall of Haarlem. All manner of studio attributes are shown: drawings of nude models, a painted nocturnal land-scape and some plaster casts. A small oil sketch of a goat, a set of deer antlers and a horseshoe indicate that Van Os was mainly an animal painter. A young pupil kneels before the monumental 17th-century fireplace and looks through a portfolio of sketches.",
+ "prov": [],
+ "ins": [
+  "inscription: ‘Het atelier (thans de oudheidkamer op het Stadhuis te Haarlem) van den Kunstschilder P. van Os door diens leerling A. Mauve geschilderd’",
+  "signature: ‘A. Mauve’"
+ ],
+ "exh": [],
+ "dyk": "",
+ "credit": "Gift of Mr and Mrs Drucker-Fraser, Montreux",
+ "creators": [
+  {
+   "description": "Anton Mauve (1838–1888)",
+   "role": "painter",
+   "attr": "painter: Anton Mauve",
+   "birth_year": "1838",
+   "death_year": "1888",
+   "rid": "2102301"
+  }
+ ],
+ "img": "https://iiif.micr.io/NtoVO/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": [
+  "canvas",
+  "paper",
+  "oil paint (paint)"
+ ]
+}
