@@ -668,6 +668,7 @@ body.showVisit #visit{display:flex}
      <div id="startMore" hidden>
      <div id="galSw"><span>Your galleries</span><select id="gSel" aria-label="Switch to another of your galleries"></select><button class="btn" id="gNew" type="button">＋ New gallery</button><button class="btn" id="gDel" type="button" title="Delete this gallery" aria-label="Delete this gallery">🗑</button></div>
      <div class="two"><div class="field"><label for="gFor">For</label><input id="gFor" maxlength="40" placeholder="Optional"></div><div class="field"><label for="gFrom">From</label><input id="gFrom" maxlength="40" placeholder="Optional"></div></div>
+     <div class="tpl"><span class="hand">Start from a floor plan, loosely inspired by a real gallery</span><div id="tplGrid" class="pgrid"></div></div>
      <div class="seg" role="group" aria-label="How to start"><button type="button" id="stOwn" aria-pressed="true">Design my own</button><button type="button" id="stCopy" aria-pressed="false">Copy a ready-made gallery</button></div>
      <div id="stOwnP"><div class="rowc"><span>How many rooms?</span><div class="stepper" role="group" aria-label="Number of rooms"><button id="rMinus" aria-label="Remove the last room">−</button><b id="rN"></b><button id="rPlus" aria-label="Add a room">+</button></div></div></div>
      <div id="stCopyP" hidden><div class="presets" id="starters"></div></div>
@@ -1399,12 +1400,26 @@ function hangThumb(k){const r=(x,y,w,h)=>`<rect x="${x}" y="${y}" width="${w}" h
  else if(k==="cluster")b=r(30,16,26,34)+r(58,16,30,20)+r(58,38,30,22)+r(40,52,14,12)+r(90,24,14,28);
  else b=r(6,6,22,30)+r(30,6,34,20)+r(66,6,22,24)+r(90,6,24,28)+r(6,38,28,28)+r(36,28,24,38)+r(62,32,28,32)+r(92,36,22,28);
  return `<svg viewBox="0 0 120 70" aria-hidden="true"><rect width="120" height="70" fill="#f2e9d8"/>${b}</svg>`}
+const TPLS=[
+ ["soane","A top-lit town house","After Sir John Soane's Museum, London: small rooms, a turn, skylights","frick",[["Entrance hall",8,5,{sky:1,turn:"L"}],["Picture room",9,6,{sky:1}],["Cabinet",7,5,{sky:1,turn:"R"}],["Dome room",8,6,{sky:1}]],"classic"],
+ ["uffizi","A U-shaped corridor gallery","After the Uffizi, Florence: two long corridors joined by a short end gallery","ng",[["East corridor",24,5,{turn:"R"}],["Tribune",8,8,{sky:1,turn:"R"}],["West corridor",24,5,{}]],"classic"],
+ ["grande","A grand long gallery","After the Louvre's Grande Galerie, Paris: one vast vaulted hall","louvre",[["Salon d'honneur",14,9,{}],["Grande Galerie",36,9,{}],["Pavilion room",12,9,{}]],"salon"],
+ ["tate","A white-cube enfilade","After a modern museum like Tate Modern: a run of plain rooms with roof light","modern",[["Room 1",12,8,{sky:1}],["Room 2",12,8,{sky:1}],["Room 3",12,8,{sky:1}],["Room 4",12,8,{sky:1}]],"centre"],
+ ["lshape","An L-shaped museum","After a regional museum wing: a long room, then a turn into a second wing","scandinavian",[["Entrance wing",16,6,{turn:"L"}],["Middle room",9,6,{}],["East wing",16,6,{}]],"symmetric"],
+ ["frick","A collector's house","After the Frick Collection, New York: a winding suite of panelled rooms","frick",[["Vestibule",6,5,{turn:"R"}],["West gallery",14,6,{turn:"R"}],["Oval-ish room",9,7,{sky:1,turn:"L"}],["Library",10,6,{}]],"cluster"]];
+function tplThumb(t){const rs=t[4];let h=[0,1],o=[0,0];const rc=[];for(const [,D,W,f] of rs){const hh=h.slice(),oo=o.slice(),pp=[hh[1],-hh[0]],P=(lx,ly)=>[oo[0]+ly*hh[0]+lx*pp[0],oo[1]+ly*hh[1]+lx*pp[1]];rc.push([D,W,P,f]);if(f.turn){const sd=f.turn==="L"?1:-1,pt=P(sd*W/2,D-Math.min(W,D)/2);h=f.turn==="L"?[h[1],-h[0]]:[-h[1],h[0]];o=pt}else o=P(0,D)}
+ const pts=rc.flatMap(([D,W,P])=>[P(-W/2,0),P(W/2,0),P(W/2,D),P(-W/2,D)]),x0=Math.min(...pts.map(c=>c[0])),x1=Math.max(...pts.map(c=>c[0])),y0=Math.min(...pts.map(c=>c[1])),y1=Math.max(...pts.map(c=>c[1])),k=Math.min(104/(x1-x0||1),64/(y1-y0||1)),T=c=>[8+(c[0]-x0)*k,8+(c[1]-y0)*k];
+ return `<svg viewBox="0 0 120 80" aria-hidden="true"><rect width="120" height="80" fill="#fbfdff"/>`+rc.map(([D,W,P,f])=>`<polygon points="${[P(-W/2,0),P(W/2,0),P(W/2,D),P(-W/2,D)].map(T).map(c=>c[0].toFixed(1)+","+c[1].toFixed(1)).join(" ")}" fill="${f.sky?"#cfe3ff":"#fff"}" stroke="#23364f" stroke-width="1.6"/>`).join("")+`</svg>`}
+function applyTpl(id){const t=TPLS.find(x=>x[0]===id);if(!t)return;const all=G.rooms.flatMap(r=>r.items),per=Math.ceil(all.length/t[4].length)||0;if(all.length>t[4].length*MAXP){toast("This plan has too few rooms for all your pictures ("+all.length+"). Remove some first.");return}
+ G.style=t[3];G.hang=t[5];G.rooms=t[4].map(([name,len,wd,f],i)=>{const R={name,c:i%COLORS.length,len,items:all.slice(i*per,(i+1)*per)};if(wd!==WD)R.wd=wd;if(f.sky)R.sky=1;if(f.turn)R.turn=f.turn;return R});act=0;changed();toast("“"+t[1]+"” floor plan applied"+(all.length?"; your pictures are spread across the rooms":""))}
+$("tplGrid").onclick=e=>{const b=e.target.closest("[data-tpl]");if(b)applyTpl(b.dataset.tpl)};
+function renderTpl(){$("tplGrid").innerHTML=TPLS.map(t=>`<button data-tpl="${t[0]}" title="${esc(t[2])}">${tplThumb(t)}<span>${t[1]}</span><small>${esc(t[2].split(":")[0])}</small></button>`).join("")}
 function renderStyles(){
  const hg=G.hang||"classic",st=G.style||"ng";
  $("hangs").innerHTML=HANG_LIST.map(([k,t,d])=>`<button data-hg="${k}" aria-pressed="${hg===k}" title="${esc(d)}">${hangThumb(k)}<span>${t}</span></button>`).join("");
  $("stys").innerHTML=STYLES.map(([k,t,d])=>`<button data-sty="${k}" aria-pressed="${st===k}" title="${esc(d)}">${styleThumb(k)}<span>${t}</span></button>`).join("");
  const S=STYLES.find(x=>x[0]===st)||STYLES[0],H=HANG_LIST.find(x=>x[0]===hg)||HANG_LIST[0];
- $("pkStyV").textContent=S[1];$("pkHangV").textContent=H[1];renderMusPick();
+ if(!$("tplGrid").firstChild)renderTpl();$("pkStyV").textContent=S[1];$("pkHangV").textContent=H[1];renderMusPick();
  $("gsum").textContent=S[1]+" · "+H[1]}
 function renderMusPick(){const cur=$("musSel").value;
  $("musGrid").innerHTML=TRACKS.map(t=>`<button data-mus="${t[0]}" aria-pressed="${cur===t[0]}" title="${esc(t[2])}"><i class="mg">${t[3]}</i><span>${esc(t[1])}</span><small>${esc(t[2])}</small></button>`).join("");
@@ -2864,6 +2879,7 @@ renderPlan();
 .pgrid button:hover{border-color:var(--gilt)}.pgrid button[aria-pressed=true]{border-color:var(--gilt);box-shadow:0 0 0 2px var(--gilt);background:#e3edff}
 .pgrid .mg{display:grid;place-items:center;height:56px;font-size:30px;font-style:normal;background:#e3edff;border-radius:3px}
 .pgrid small{font-size:13px;color:var(--mute);line-height:1.1}#musGrid button{align-content:start}.pfoot{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:8px}
+.tpl{display:grid;gap:6px}#tplGrid{max-width:620px}#tplGrid button{border:2px solid #9db4cc;border-radius:6px;background:#fff;padding:4px;display:grid;gap:3px;font-size:15px;text-align:center}#tplGrid button:hover{border-color:var(--gilt)}#tplGrid svg{width:100%;height:auto;border-radius:3px}#tplGrid small{font-size:12.5px;color:var(--mute)}
 #startMore{display:grid;gap:10px;margin-top:10px;padding-top:10px;border-top:1.5px dashed #9db4cc}#startMore[hidden]{display:none}
 /* folder tabs */
 #roomTabs{display:flex;gap:3px;align-items:flex-end;overflow-x:auto;padding:6px 4px 0;scrollbar-width:thin}
