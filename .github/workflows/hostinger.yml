@@ -29,6 +29,13 @@ jobs:
         with:
           python-version: "3.12"
       - run: python scripts/build_pages.py
+      - name: Write version marker
+        run: |
+          python - <<'PY'
+          import json, os
+          n = len(json.load(open("_site/library.json"))["paintings"])
+          json.dump({"commit": os.environ["GITHUB_SHA"], "paintings": n}, open("_site/version.json", "w"))
+          PY
       - run: sudo apt-get install -y lftp
       - name: Upload
         env:
@@ -49,3 +56,13 @@ jobs:
           mirror -R --parallel=2 --exclude-glob .nojekyll --exclude-glob img/ --verbose=1 _site "$D"
           bye
           EOF
+      - name: Verify the live site matches this build
+        run: |
+          want=$(cat _site/version.json)
+          for i in 1 2 3 4 5 6; do
+            got=$(curl -fsS -H 'Cache-Control: no-cache' "https://makeyourown.gallery/version.json?cb=$(date +%s)" || true)
+            if [ "$got" = "$want" ]; then echo "Live site matches: $got"; exit 0; fi
+            echo "Attempt $i: live=[$got] expected=[$want]"; sleep 20
+          done
+          echo "::error::Live site does not match this build. The upload went to the wrong folder or was incomplete."
+          exit 1
