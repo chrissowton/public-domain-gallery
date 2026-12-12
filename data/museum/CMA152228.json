@@ -1,0 +1,58 @@
+{
+ "id": "CMA152228",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1985.114",
+ "url": "https://clevelandart.org/art/1985.114",
+ "title": "Versailles, Fountain of Triumphant France",
+ "date": "1904",
+ "y0": 1904,
+ "y1": 1904,
+ "culture": [
+  "France, 20th century"
+ ],
+ "tech": "albumen print, gold toned",
+ "dept": "Photography",
+ "tomb": "Versailles, Fountain of Triumphant France, 1904. Eugène Atget (French, 1857–1927). Albumen print, gold toned; image: 22 x 18.2 cm (8 11/16 x 7 3/16 in.); matted: 45.7 x 35.6 cm (18 x 14 in.). The Cleveland Museum of Art, John L. Severance Fund, 1985.114",
+ "dim": "Image: 22 x 18.2 cm (8 11/16 x 7 3/16 in.); Matted: 45.7 x 35.6 cm (18 x 14 in.)",
+ "dims": {
+  "image": {
+   "height": 0.22,
+   "height_inch": 8,
+   "height_inch_fraction": 0.6875,
+   "width": 0.182,
+   "width_inch": 7,
+   "width_inch_fraction": 0.1875
+  },
+  "matted": {
+   "height": 0.457,
+   "height_inch": 18,
+   "height_inch_fraction": 0.0,
+   "width": 0.356,
+   "width_inch": 14,
+   "width_inch_fraction": 0.0
+  }
+ },
+ "desc": "From 1901 until his death in 1927, Atget devoted much of his time to documenting châteaus and parks in and around Paris. Initially and most frequently, he was attracted to the gardens of Versailles, first working there until 1906. This intriguing detail of the Fountain of Triumphant France isolates two of its three allegorical figures: the seated representation of the French Empire behind Jean-Baptiste Tubi’s sculpture denoting Spain. The fountain was commissioned by Louis XIV to celebrate the French victory over Spain and Holland. The sharply focused composition filled with decorative and sculptural details is typical of Atget’s early photographs, which he understood to be \"documents for artists\"—raw material for painters, sculptors, stage designers, and craftsmen.",
+ "prov": [],
+ "ins": [
+  "Written in pencil on verso: \"Versailles\"; \"#6493\""
+ ],
+ "exh": [
+  "Drawn with Light: Pioneering French Photography from the Cleveland Museum of Art . The Cleveland Museum of Art, Cleveland, OH (organizer) (February 26-June 16, 2005).",
+  "CMA, February 12 - April 20, 1986: \"Year in Review 1985,\" CMA Bulletin, 73 (Feb. 1986), p. 64, no. 57.",
+  "Cleveland, Ohio: The Cleveland Museum of Art; February 26 - June 16, 2005 . \"Drawn with Light: Pioneering French Photography from the Cleveland Museum of Art\"."
+ ],
+ "dyk": "",
+ "credit": "John L. Severance Fund",
+ "creators": [
+  {
+   "description": "Eugène Atget (French, 1857–1927)",
+   "role": "artist",
+   "birth_year": "1857",
+   "death_year": "1927"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1985.114/1985.114_print.jpg",
+ "series": null
+}
