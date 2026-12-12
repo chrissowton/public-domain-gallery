@@ -1,0 +1,82 @@
+{
+ "id": "CMA142472",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1966.237",
+ "url": "https://clevelandart.org/art/1966.237",
+ "title": "Virgin and Child with Saints",
+ "date": "c. 1230s",
+ "y0": 1225,
+ "y1": 1235,
+ "culture": [
+  "Italy"
+ ],
+ "tech": "triptych (tabernacle); tempera and gold on poplar panel",
+ "dept": "Medieval Art",
+ "tomb": "Virgin and Child with Saints, c. 1230s. Berlinghiero (Italian, before 1242). Triptych (tabernacle); tempera and gold on poplar panel; overall: 42.6 x 51.5 cm (16 3/4 x 20 1/4 in.); center: 42.8 x 27 cm (16 7/8 x 10 5/8 in.); left: 42.5 x 12.5 cm (16 3/4 x 4 15/16 in.); right: 42.4 x 12 cm (16 11/16 x 4 3/4 in.). The Cleveland Museum of Art, Gift of the John Huntington Art and Polytechnic Trust, 1966.237",
+ "dim": "Overall: 42.6 x 51.5 cm (16 3/4 x 20 1/4 in.); Center: 42.8 x 27 cm (16 7/8 x 10 5/8 in.); Left: 42.5 x 12.5 cm (16 3/4 x 4 15/16 in.); Right: 42.4 x 12 cm (16 11/16 x 4 3/4 in.)",
+ "dims": {
+  "overall": {
+   "height": 0.426,
+   "height_inch": 16,
+   "height_inch_fraction": 0.75,
+   "width": 0.515,
+   "width_inch": 20,
+   "width_inch_fraction": 0.25
+  },
+  "center": {
+   "height": 0.428,
+   "height_inch": 16,
+   "height_inch_fraction": 0.875,
+   "width": 0.27,
+   "width_inch": 10,
+   "width_inch_fraction": 0.625
+  },
+  "left": {
+   "height": 0.425,
+   "height_inch": 16,
+   "height_inch_fraction": 0.75,
+   "width": 0.125,
+   "width_inch": 4,
+   "width_inch_fraction": 0.9375
+  },
+  "right": {
+   "height": 0.424,
+   "height_inch": 16,
+   "height_inch_fraction": 0.6875,
+   "width": 0.12,
+   "width_inch": 4,
+   "width_inch_fraction": 0.75
+  }
+ },
+ "desc": "This small altarpiece, intended for a domestic interior or private chapel, consists of three panels, allowing it to be folded and easily transported. Surrounding the Virgin and Child in the center are various saints. On the left is Saint Andrew crucified, with St. Francis and St. Paul below; on the right, Christ with the instruments of the Passion, and St. Stephen and St. Lawrence below. The long expressive lines that define the clothing and hands of the figures are typical of Byzantine painting, which spread from Constantinople to Italy in the Middle Ages. Berlinghiero is one of the earliest Italian painters known by name. He lived in Lucca, the most important artistic center in Tuscany before the rise of Siena and Florence. Berlinghiero headed a large, influential workshop that included his sons.",
+ "prov": [
+  "(Theodore Bonjean, Paris, France)",
+  "(Peter Matthiesen, Matthiesen Gallery, London, England)",
+  "Adolphe Stoclet (1871-1949), Brussels, Belgium",
+  "Mme. Michele Stoclet, Barcelona, Spain",
+  "(Sale: Sotherby's, London, June 30, 1965, no. 21)",
+  "Rudolf J. Heinemann, New York, NY, sold to the Cleveland Museum of Art",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [
+  "Inscribed on central panel flanking Virgin: MP OV. On back of panel: XC IC HS NI"
+ ],
+ "exh": [
+  "Golden Anniversary of Acquisitions . The Cleveland Museum of Art, Cleveland, OH (organizer) (September 10-October 16, 1966).",
+  "Florence and the Arts: Five Centuries of Patronage . The Cleveland Museum of Art, Cleveland, OH (organizer) (July 13-September 19, 1971).",
+  "Golden Anniversary Acquisitions, Cleveland Museum of Art, Cleveland, OH (September 10-October 16, 1966)."
+ ],
+ "dyk": "This tabernacle was recognized as being by Berlinghiero while in the the collection of Adolphe Stoclet, a wealthy Belgian engineer and collector.",
+ "credit": "Gift of the John Huntington Art and Polytechnic Trust",
+ "creators": [
+  {
+   "description": "Berlinghiero (Italian, before 1242)",
+   "role": "artist",
+   "birth_year": null,
+   "death_year": "1242"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1966.237/1966.237_print.jpg",
+ "series": null
+}
