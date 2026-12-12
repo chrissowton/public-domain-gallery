@@ -1,0 +1,65 @@
+{
+ "id": "CMA159838",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1997.15",
+ "url": "https://clevelandart.org/art/1997.15",
+ "title": "The Sleeping Faun",
+ "date": "modeled 1864, carved c. 1870",
+ "y0": 1864,
+ "y1": 1870,
+ "culture": [
+  "United States"
+ ],
+ "tech": "marble",
+ "dept": "American Painting and Sculpture",
+ "tomb": "The Sleeping Faun, modeled 1864, carved c. 1870. Harriet Goodhue Hosmer (American, 1830–1908). Marble; overall: 127 cm (50 in.). The Cleveland Museum of Art, Leonard C. Hanna Jr. Fund, 1997.15",
+ "dim": "Overall: 127 cm (50 in.)",
+ "dims": {
+  "overall": {
+   "height": 1.27,
+   "height_inch": 50,
+   "height_inch_fraction": 0.0,
+   "length": 1.524,
+   "length_inch": 60,
+   "length_inch_fraction": 0.0
+  }
+ },
+ "desc": "Hosmer is the best known female member of a large group of American artists working in Italy during the mid-1800s. <em>The Sleeping Faun</em>, a depiction of a pointed-eared woodland spirit, demonstrates her mastery of the neoclassical style, which was inspired by the art of ancient Greece and Rome. Hosmer’s playful sense of humor infuses the composition: a half-human, half-goat satyr mischievously ties the unwitting faun’s animal skin garment to a tree stump.",
+ "prov": [
+  "Prince of Wales",
+  "Jacob Wakefield",
+  "Kendal Museum, Kendal, Cumbria, England",
+  "Sotheby's, London, sale, March 16, 1977",
+  "Christopher Forbes, New York",
+  "[Hirschl & Adler Galleries, Inc., New York]"
+ ],
+ "ins": [
+  "Signed and inscribed on base: \"H HOSMER Fecit -- Romae\"; titled on base: \"THE SLEEPING FAUN\""
+ ],
+ "exh": [
+  "<i>Maestá di Roma, da Napoleon all'Unita d'Italia: Universale ed Eterna</i>. Scuderie del Quirinale, Rome, Italy (organizer) (March 5-June 29, 2003).",
+  "The Art Museum, Princeton University, Princeton, NJ, 1989-1996.",
+  "Scudiere del Quirinale (3/5/2003 - 6/29/2003): \"Maestá di Roma, da Napoleon all'Unita d'Italia: Il Mito Classico e Christiano\", figure XII.10, p. 275."
+ ],
+ "dyk": "Hosmer said, \"I honor every woman who has strength enough to step out of the beaten path. . . .\"",
+ "credit": "Leonard C. Hanna Jr. Fund",
+ "creators": [
+  {
+   "id": 6683,
+   "description": "Harriet Goodhue Hosmer (American, 1830–1908)",
+   "extent": null,
+   "qualifier": null,
+   "role": "sculptor",
+   "biography": null,
+   "name_in_original_language": null,
+   "birth_year": "1830",
+   "death_year": "1908",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1997.15/1997.15_print.jpg",
+ "find": ""
+}

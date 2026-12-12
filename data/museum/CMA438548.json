@@ -1,0 +1,68 @@
+{
+ "id": "CMA438548",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "2021.2",
+ "url": "https://clevelandart.org/art/2021.2",
+ "title": "Dido",
+ "date": "c. 1525",
+ "y0": 1520,
+ "y1": 1530,
+ "culture": [
+  "Italy"
+ ],
+ "tech": "marble",
+ "dept": "European Painting and Sculpture",
+ "tomb": "Dido, c. 1525. Aurelio Lombardo (Italian, 1501–1563). Marble; overall: 50 x 26.5 x 14 cm (19 11/16 x 10 7/16 x 5 1/2 in.). The Cleveland Museum of Art, Mr. and Mrs. William H. Marlatt Fund, 2021.2",
+ "dim": "Overall: 50 x 26.5 x 14 cm (19 11/16 x 10 7/16 x 5 1/2 in.)",
+ "dims": {
+  "overall": {
+   "height": 0.5,
+   "height_inch": 19,
+   "height_inch_fraction": 0.6875,
+   "width": 0.265,
+   "width_inch": 10,
+   "width_inch_fraction": 0.4375,
+   "depth": 0.14,
+   "depth_inch": 5,
+   "depth_inch_fraction": 0.5
+  }
+ },
+ "desc": "Artists customarily portrayed Dido as a forlorn lover abandoned by the Trojan hero, Aeneas, but here she is a conquering queen. Dido draws aside an oxhide curtain, a reference to the mythical founding of Carthage (in modern-day Tunisia, North Africa), when she was given an oxhide to demarcate granted land. By cutting it into thin strips she was able to encircle the future city. <em>Dido</em> was likely created for display in a <em>studiolo</em>, a place of study featuring refined works of art appreciated by humanist scholars and aficionados during the Renaissance.",
+ "prov": [
+  "Private Collection, England",
+  "Henry Duke & Son, Dorchester, England",
+  "Thomas Agnew & Sons, London, in association with Daniel Katz, Ltd., London",
+  "Barbara Piasecka Johnson (1937-2013), Princeton, Sobótka, Poland",
+  "[Christie's Sale: Collection of Barbara Piasecka Johnson, December, 14, 1999, London, lot 74]",
+  "Hester Diamond (1928-2020), New York, NY",
+  "[Sotheby's Sale: The Collection of Hester Diamond Part I, January 29, 2021, New York, NY, lot 120]",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [
+  "PVNICA SVM [DIDO ERE]XI QVAE MOENIA BYRSA"
+ ],
+ "exh": [
+  "Long Term Loan, The Metropolitan Museum of Art, New York, NY (September – December 2006)"
+ ],
+ "dyk": "Dido’s nudity and hairstyle are allusions to ancient Greek images of Aphrodite.",
+ "credit": "Mr. and Mrs. William H. Marlatt Fund",
+ "creators": [
+  {
+   "id": 438545,
+   "description": "Aurelio Lombardo (Italian, 1501–1563)",
+   "extent": "execution",
+   "qualifier": null,
+   "role": null,
+   "biography": "Italian sculptor, 1501-1563",
+   "name_in_original_language": null,
+   "birth_year": "1501",
+   "death_year": "1563",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 0
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/2021.2/2021.2_print.jpg",
+ "find": ""
+}

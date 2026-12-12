@@ -1,0 +1,64 @@
+{
+ "id": "CMA149359",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1978.22",
+ "url": "https://clevelandart.org/art/1978.22",
+ "title": "Sir H. C. Englefield, Bart.",
+ "date": "1818",
+ "y0": 1818,
+ "y1": 1818,
+ "culture": [
+  "England, 19th century"
+ ],
+ "tech": "marble",
+ "dept": "Modern European Painting and Sculpture",
+ "tomb": "Sir H. C. Englefield, Bart., 1818. Francis Legatt Chantrey (British, 1781–1841). Marble; overall: 55.3 x 35.1 x 26.7 cm (21 3/4 x 13 13/16 x 10 1/2 in.). The Cleveland Museum of Art, Andrew R. and Martha Holden Jennings Fund, 1978.22",
+ "dim": "Overall: 55.3 x 35.1 x 26.7 cm (21 3/4 x 13 13/16 x 10 1/2 in.)",
+ "dims": {
+  "overall": {
+   "height": 0.553,
+   "height_inch": 21,
+   "height_inch_fraction": 0.75,
+   "width": 0.351,
+   "width_inch": 13,
+   "width_inch_fraction": 0.8125,
+   "depth": 0.267,
+   "depth_inch": 10,
+   "depth_inch_fraction": 0.5
+  }
+ },
+ "desc": "To modern eyes, a bare-chested portrait of a man in his mid-60s might seem undignified. However, it was fashionable for gentlemen of Englefield’s generation to be portrayed in this manner, deliberately referencing the antique sculptures of Roman statesmen they admired. As a Catholic, Englefield was barred from taking part in politics in England; however, he was a member of several clubs devoted to the amateur study of art, science, and history. Among these were the Society of Dilettanti, which championed the works of antiquity and promoted the creation of modern art in the same spirit—like this marble bust by celebrated sculptor Francis Legatt Chantrey.",
+ "prov": [
+  "(Michael Hall Fine Arts,  New York, NY, sold to the Cleveland Museum of Art)",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [
+  "inscribed left side: Chantrey/Sculptor/1818; rear:  Sir H. C. Englefield, Bart."
+ ],
+ "exh": [
+  "<i>Year in Review: 1978</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (February 13-March 18, 1979).",
+  "<i>British Gallery Reinstallation  (June 2020)</i>. The Cleveland Museum of Art (organizer).",
+  "Royal Academy, London, United Kingdom (1818)."
+ ],
+ "dyk": "Initially, Chantrey tried to establish himself as a portrait painter. After 1805, he painted only on occasion and from 1811–20, he became the leading portrait sculptor in Regency Era Great Britain.",
+ "credit": "Andrew R. and Martha Holden Jennings Fund",
+ "creators": [
+  {
+   "id": 9038,
+   "description": "Francis Legatt Chantrey (British, 1781–1841)",
+   "extent": null,
+   "qualifier": null,
+   "role": "sculptor",
+   "biography": null,
+   "name_in_original_language": null,
+   "birth_year": "1781",
+   "death_year": "1841",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1978.22/1978.22_print.jpg",
+ "find": ""
+}

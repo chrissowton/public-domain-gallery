@@ -1,0 +1,75 @@
+{
+ "id": "CMA144284",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1969.121",
+ "url": "https://clevelandart.org/art/1969.121",
+ "title": "A Philosopher",
+ "date": "1662",
+ "y0": 1662,
+ "y1": 1662,
+ "culture": [
+  "France, made in Rome, 17th century"
+ ],
+ "tech": "marble",
+ "dept": "European Painting and Sculpture",
+ "tomb": "A Philosopher, 1662. Pierre Puget (French, 1620–1694). Marble; overall: 39.4 x 22.6 x 25.4 cm (15 1/2 x 8 7/8 x 10 in.); base: 20.5 x 20.5 x 20 cm (8 1/16 x 8 1/16 x 7 7/8 in.). The Cleveland Museum of Art, Leonard C. Hanna Jr. Fund, 1969.121",
+ "dim": "Overall: 39.4 x 22.6 x 25.4 cm (15 1/2 x 8 7/8 x 10 in.); Base: 20.5 x 20.5 x 20 cm (8 1/16 x 8 1/16 x 7 7/8 in.)",
+ "dims": {
+  "overall": {
+   "height": 0.394,
+   "height_inch": 15,
+   "height_inch_fraction": 0.5,
+   "width": 0.226,
+   "width_inch": 8,
+   "width_inch_fraction": 0.875,
+   "depth": 0.254,
+   "depth_inch": 10,
+   "depth_inch_fraction": 0.0
+  },
+  "base": {
+   "height": 0.205,
+   "height_inch": 8,
+   "height_inch_fraction": 0.0625,
+   "width": 0.205,
+   "width_inch": 8,
+   "width_inch_fraction": 0.0625,
+   "depth": 0.2,
+   "depth_inch": 7,
+   "depth_inch_fraction": 0.875
+  }
+ },
+ "desc": "Puget traveled to Rome in the early 1660s, where he closely studied ancient busts in the collections of wealthy nobles. Although inspired by Greek and Roman depictions of individual philosophers, orators, and writers, Puget created a generalized image of this type—a mature, bearded man with a furrowed brow— rather than a portrait of a particular historical figure. The rounded forms of the flesh and individual locks of hair are particularly characteristic of 17th-century baroque taste.",
+ "prov": [
+  "Société pour le Commerce des Tableaux., S.A. (Geneva, Switzerland), sold to the Cleveland Museum of Art, 1969."
+ ],
+ "ins": [
+  "inscribed:  \"P. Puget S. Romae / 1662.\""
+ ],
+ "exh": [
+  "<i>Year in Review: 1969</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (January 27-February 22, 1970).",
+  "<i>The Persistence of Classicism in Sculpture</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (November 16, 1988-January 15, 1989).",
+  "<i>Pierre Puget</i>. Musée des Beaux-Arts, Marseille (organizer) (October 28, 1994-January 31, 1995).",
+  "Marseille, France, Musée des Beaux Arts, October 28, 1994-January 30, 1995: \"Pierre Puget,\" cat. #27, p. 106-107"
+ ],
+ "dyk": "",
+ "credit": "Leonard C. Hanna Jr. Fund",
+ "creators": [
+  {
+   "id": 5515,
+   "description": "Pierre Puget (French, 1620–1694)",
+   "extent": null,
+   "qualifier": null,
+   "role": "artist",
+   "biography": null,
+   "name_in_original_language": null,
+   "birth_year": "1620",
+   "death_year": "1694",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1969.121/1969.121_print.jpg",
+ "find": ""
+}

@@ -1,0 +1,60 @@
+{
+ "id": "CMA136790",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1961.29",
+ "url": "https://clevelandart.org/art/1961.29",
+ "title": "Adam and Eve",
+ "date": "c. 1520",
+ "y0": 1515,
+ "y1": 1525,
+ "culture": [
+  "Germany, Nuremberg"
+ ],
+ "tech": "bronze",
+ "dept": "European Painting and Sculpture",
+ "tomb": "Adam and Eve, c. 1520. Workshop of Peter Vischer (German, 1487–1528). Bronze; overall: 14.6 x 12 x 12.7 cm (5 3/4 x 4 3/4 x 5 in.). The Cleveland Museum of Art, Norman O. Stone and Ella A. Stone Memorial Fund, 1961.29",
+ "dim": "Overall: 14.6 x 12 x 12.7 cm (5 3/4 x 4 3/4 x 5 in.)",
+ "dims": {
+  "overall": {
+   "height": 0.146,
+   "height_inch": 5,
+   "height_inch_fraction": 0.75,
+   "width": 0.12,
+   "width_inch": 4,
+   "width_inch_fraction": 0.75,
+   "depth": 0.127,
+   "depth_inch": 5,
+   "depth_inch_fraction": 0.0
+  }
+ },
+ "desc": "The figures of Adam and Eve embrace on a bench. Together, the figures straddle an upright cornucopia that is meant to serve as an inkwell. The drapery strewn across the figures' laps—and thus covering their genitals—suggests that the scene takes place after the Fall. One can see a remnant of the Tree of Life to the right of Eve. Numerous bronze inkwells of the period survive, though they usually feature a single figure, usually allegorical, and not such an elaborate composition as seen here. This inkwell was formerly in the collection of the Duke of Arenberg, a noble house of the Habsburg Netherlands. The Vischers (Hermann I, Peter the elder, Hermann II, Peter the younger, Hans, Jakob, Paulus, and Georg) were the most renowned bronze casters of Renaissance Nuremberg, and had drawn patrons from across Europe. Because of certain ambiguities in its style, in the past the inkwell had been attributed to Georg Vischer. Stylistically, it resembles some of the miniature figures in Peter Vischer the younger's Shrine of St. Sebald (Church of St. Sebald, Nuremberg), portions of which had been cast at approximately the same time. South German bronze foundries in the sixteenth century would often adapt stylistic elements of Venetian bronzes to suit local tastes, and this inkwell is a product of this phenomenon.",
+ "prov": [
+  "Duke of Arenberg",
+  "Herbert N. Bier (London, England), sold to the Cleveland Museum of Art, 1961."
+ ],
+ "ins": [],
+ "exh": [
+  "<i>Year in Review (1961)</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (November 1-26, 1961)."
+ ],
+ "dyk": "",
+ "credit": "Norman O. Stone and Ella A. Stone Memorial Fund",
+ "creators": [
+  {
+   "id": 10099,
+   "description": "Peter Vischer (German, 1487–1528)",
+   "extent": null,
+   "qualifier": "workshop of",
+   "role": "artist",
+   "biography": null,
+   "name_in_original_language": null,
+   "birth_year": "1487",
+   "death_year": "1528",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1961.29/1961.29_print.jpg",
+ "find": ""
+}

@@ -1,0 +1,79 @@
+{
+ "id": "CMA143775",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1968.212",
+ "url": "https://clevelandart.org/art/1968.212",
+ "title": "Terpsichore Lyran (Muse of Lyric Poetry)",
+ "date": "1816",
+ "y0": 1816,
+ "y1": 1816,
+ "culture": [
+  "Italy, 19th century"
+ ],
+ "tech": "marble",
+ "dept": "Modern European Painting and Sculpture",
+ "tomb": "Terpsichore Lyran (Muse of Lyric Poetry), 1816. Antonio Canova (Italian, 1757–1822). Marble; overall: 177.5 x 78.1 x 61 cm (69 7/8 x 30 3/4 x 24 in.). The Cleveland Museum of Art, Leonard C. Hanna Jr. Fund, 1968.212",
+ "dim": "Overall: 177.5 x 78.1 x 61 cm (69 7/8 x 30 3/4 x 24 in.)",
+ "dims": {
+  "overall": {
+   "height": 1.775,
+   "height_inch": 69,
+   "height_inch_fraction": 0.875,
+   "width": 0.781,
+   "width_inch": 30,
+   "width_inch_fraction": 0.75,
+   "depth": 0.61,
+   "depth_inch": 24,
+   "depth_inch_fraction": 0.0
+  },
+  "No Extent Specified": {
+   "height": 1.781,
+   "height_inch": 70,
+   "height_inch_fraction": 0.125,
+   "width": 0.784,
+   "width_inch": 30,
+   "width_inch_fraction": 0.875,
+   "depth": 0.613,
+   "depth_inch": 24,
+   "depth_inch_fraction": 0.125
+  }
+ },
+ "desc": "In Greek mythology, Terpsichore was one of the nine Muses, or goddesses of creative inspiration. The lyre, the Greek inscription on the short column, and the caduceus (entwined snakes) on the side identify the figure as Terpsichore Lyran, muse of lyric poetry. This sculpture began with a commission from Napoleon's brother, Lucien, for an idealized portrait of his wife, Alexandrine. Antonio Canova made this version for a British aristocrat and exhibited it in 1817 at the Royal Academy in London to great acclaim.",
+ "prov": [
+  "Simon H. Clarke, 9th Bt., 1764-1832 (Oak Hill, East Barnet, England);",
+  "Alfred de Rothschild, 1842-1918 (Halton, Buckinghamshire, England), by inheritance to his nephew, Lionel de Rothschild, 1918;",
+  "Lionel Nathan de Rothschild, 1882-1942 (Exbury, Hampshire, England), 1918-1942, by inheritance to his first son, Edmund Leopold de Rothschild, 1942;",
+  "Edmund Leopold de Rothschild, born 1916 (Exbury, Hampshire, England), sold to Wildenstein & Co., 1963;",
+  "Wildenstein & Co. (New York, New York), sold to the Cleveland Museum of Art, 1968.",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [
+  "inscribed on front of column:  \"Terpsichore Lyran\" [Terpsichore as the Muse of lyric poetry]; inscribed at base of column:  \"Canova Fact: 1816\""
+ ],
+ "exh": [
+  "<i>Year in Review for 1968</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (January 29-March 9, 1969).",
+  "<i>Canova: Sketching in Clay</i>. National Gallery of Art, Washington, DC (organizer) (June 11-October 9, 2023) https://www.nga.gov/exhibitions/2023/canova-sketching-in-clay.html.",
+  "Royal Academy, London, United Kingdom (1817)."
+ ],
+ "dyk": "Trained by his grandfather, an Italian stonemason, Canova began modeling clay and carving marble sculptures before age ten.",
+ "credit": "Leonard C. Hanna Jr. Fund",
+ "creators": [
+  {
+   "id": 5801,
+   "description": "Antonio Canova (Italian, 1757–1822)",
+   "extent": null,
+   "qualifier": null,
+   "role": "artist",
+   "biography": null,
+   "name_in_original_language": null,
+   "birth_year": "1757",
+   "death_year": "1822",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1968.212/1968.212_print.jpg",
+ "find": ""
+}

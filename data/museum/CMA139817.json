@@ -1,0 +1,62 @@
+{
+ "id": "CMA139817",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1963.576",
+ "url": "https://clevelandart.org/art/1963.576",
+ "title": "Model for a Fallen Warrior",
+ "date": "c. 1520",
+ "y0": 1515,
+ "y1": 1525,
+ "culture": [
+  "Italy"
+ ],
+ "tech": "wax on a metal armature, mounted on wood",
+ "dept": "European Painting and Sculpture",
+ "tomb": "Model for a Fallen Warrior, c. 1520. Attributed to Giovanni Francesco Rustici (Italian, 1474–1554). Wax on a metal armature, mounted on wood; overall: 22.2 x 14.2 cm (8 3/4 x 5 9/16 in.). The Cleveland Museum of Art, John L. Severance Fund, 1963.576",
+ "dim": "Overall: 22.2 x 14.2 cm (8 3/4 x 5 9/16 in.)",
+ "dims": {
+  "overall": {
+   "height": 0.222,
+   "height_inch": 8,
+   "height_inch_fraction": 0.75,
+   "width": 0.142,
+   "width_inch": 5,
+   "width_inch_fraction": 0.5625
+  }
+ },
+ "desc": "Giorgio Vasari (1511–1574), an influential writer and painter, notes in his biography of his contemporary Rustici, that the artist sculpted terracotta battle scenes of groups of horses \"with men on their backs or under them.\" This wax model may be a study for such a group, showing a contorted, helmeted warrior bracing himself after falling to the ground. The figures for these projects were most likely inspired by those in Leonardo's monumental wall painting depicting the Battle of Anghiari for the Hall of the Five Hundred in the Palazzo Vecchio, Florence. Although the fresco was never completed, its pictorial scheme was well known. Rustici later collaborated with Leonardo, and was undoubtedly aware of the major commission and its dynamic portrayal of war.",
+ "prov": [
+  "J. P. Heseltine, 1843-1929 (England)",
+  "E. L. Paget (London, England)",
+  "Herbert N. Bier (London, England), sold to the Cleveland Museum of Art, 1963."
+ ],
+ "ins": [],
+ "exh": [
+  "<i>Year in Review (1964)</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (December 8, 1964-January 31, 1965).",
+  "<i>Michelangelo: Mind of the Master</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (September 22, 2019-January 5, 2020).",
+  "London, Burlington Fine Arts Club, 1912, no. 60",
+  "London, Burlington Fine Arts Club, 1938-39, no. 33",
+  "Milan, Leonardo da Vinci, 1939, p. 141"
+ ],
+ "dyk": "Sixteenth-century sculptors often sketched their ideas in three dimensions using wax, clay, or stucco.",
+ "credit": "John L. Severance Fund",
+ "creators": [
+  {
+   "id": 5512,
+   "description": "Giovanni Francesco Rustici (Italian, 1474–1554)",
+   "extent": null,
+   "qualifier": "attributed to",
+   "role": "artist",
+   "biography": null,
+   "name_in_original_language": null,
+   "birth_year": "1474",
+   "death_year": "1554",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1963.576/1963.576_print.jpg",
+ "find": ""
+}

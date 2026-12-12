@@ -1,0 +1,59 @@
+{
+ "id": "CMA452906",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "2022.2",
+ "url": "https://clevelandart.org/art/2022.2",
+ "title": "Why Born Enslaved!",
+ "date": "1867",
+ "y0": 1867,
+ "y1": 1867,
+ "culture": [
+  "France"
+ ],
+ "tech": "Plaster, original polychromed surface",
+ "dept": "Modern European Painting and Sculpture",
+ "tomb": "Why Born Enslaved!, 1867. Jean-Baptiste Carpeaux (French, 1827–1875). Plaster, original polychromed surface; 67 cm (26 3/8 in.). The Cleveland Museum of Art, Leonard C. Hanna Jr. Fund, 2022.2",
+ "dim": "67 cm (26 3/8 in.)",
+ "dims": {
+  "No Extent Specified": {
+   "height": 0.67,
+   "height_inch": 26,
+   "height_inch_fraction": 0.375
+  }
+ },
+ "desc": "One of the most powerful expressions of abolitionist sentiment in the visual arts, <em>Why Born Enslaved!</em> depicts an African woman bound by ropes and looking defiantly upward. The ropes press painfully into her breasts; her torn blouse alludes to the violence responsible for her condition. The original, polychromed surface is covered with complex, nuanced hatchings and subtle modeling. Evidence indicates that this masterpiece of 19th-century French sculpture served as the master model for numerous casts in other museum collections.",
+ "prov": [
+  "Artist's studio, Paris",
+  "Jean-Baptiste Carpeaux, by descent to Louis and Louise-Clement Carpeaux, the artist's children",
+  "Louis and Louise-Clement Carpeaux, their sale, Studio J-B Carpeaux, Galerie Manzi-Joyant, Paris, 30 May 1913, lot 42, acquired by Stefanos (\"Etienne\") Eugenidi",
+  "Stefanos (\"Etienne\") Eugenidi [1879–1957], France",
+  "A noble family, Normandy, France, from at least the 1930s until 2017",
+  "Private Collection, Switzerland",
+  "(Koller Auktionen, Zürich, 10 September 2021, lot 1199, acquired by Stuart Lochhead Sculpture, London)",
+  "(Stuart Lochhead, London, sold to the Cleveland Museum of Art",
+  "The Cleveland Museum of Art, acquired from Stuart Lochhead Sculpture, London"
+ ],
+ "ins": [],
+ "exh": [],
+ "dyk": "Although officially abolished in France since 1848, slavery remained a hotly contested issue in Carpeaux’s time as it remained legal or tolerated in various countries around the world.",
+ "credit": "Leonard C. Hanna Jr. Fund",
+ "creators": [
+  {
+   "id": 5856,
+   "description": "Jean-Baptiste Carpeaux (French, 1827–1875)",
+   "extent": null,
+   "qualifier": null,
+   "role": null,
+   "biography": null,
+   "name_in_original_language": null,
+   "birth_year": "1827",
+   "death_year": "1875",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/2022.2/2022.2_print.jpg",
+ "find": ""
+}

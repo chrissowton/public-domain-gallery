@@ -1,0 +1,60 @@
+{
+ "id": "CMA149641",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1979.37",
+ "url": "https://clevelandart.org/art/1979.37",
+ "title": "Portrait of Napoléone Elisa Baciocchi, Niece of Napoleon I",
+ "date": "1810–12",
+ "y0": 1810,
+ "y1": 1812,
+ "culture": [
+  "Italy, 19th century"
+ ],
+ "tech": "marble",
+ "dept": "Modern European Painting and Sculpture",
+ "tomb": "Portrait of Napoléone Elisa Baciocchi, Niece of Napoleon I, 1810–12. Lorenzo Bartolini (Italian, 1777–1850). Marble; overall: 113 x 39.1 cm (44 1/2 x 15 3/8 in.). The Cleveland Museum of Art, The Thomas L. Fawick Memorial Collection, 1979.37",
+ "dim": "Overall: 113 x 39.1 cm (44 1/2 x 15 3/8 in.)",
+ "dims": {
+  "overall": {
+   "height": 1.13,
+   "height_inch": 44,
+   "height_inch_fraction": 0.5,
+   "width": 0.391,
+   "width_inch": 15,
+   "width_inch_fraction": 0.375
+  }
+ },
+ "desc": "To extend power across the continent, Napoleon arranged for his sisters to marry into the courts of Europe. The sitter is his niece, daughter of the Grand-Duke of Tuscany (the bee on her cup is a Napoleonic emblem). While the girl’s nakedness might startle us today, in the early 1800s depicting children nude emphasized their purity and innocence. The work takes its cues from ancient sculpture, and while the pet dog adds a note of tenderness, it also refers to Diana, goddess of the moon and hunt.",
+ "prov": [
+  "Comtesse Lecoat de Kerveguen (Paris, France)",
+  "Wildenstein & Co., Inc. (New York, New York), sold to the Cleveland Museum of Art, 1979."
+ ],
+ "ins": [
+  "inscribed in Greek on dog's collar: ARTEMIS (letters originally filled with red pigment)"
+ ],
+ "exh": [
+  "<i>Year in Review: 1979</i>. The Cleveland Museum of Art (organizer) (February 13-March 9, 1980).",
+  "<i>Rococo, Revolution, Restoration</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (July 11-September 24, 1989)."
+ ],
+ "dyk": "Felice Pasquale Baciocchi, the father of the subject of this sculpture, was an avid violinist and studied with violin virtuoso Niccolò Paganini for a decade.",
+ "credit": "The Thomas L. Fawick Memorial Collection",
+ "creators": [
+  {
+   "id": 5807,
+   "description": "Lorenzo Bartolini (Italian, 1777–1850)",
+   "extent": null,
+   "qualifier": null,
+   "role": "artist",
+   "biography": null,
+   "name_in_original_language": null,
+   "birth_year": "1777",
+   "death_year": "1850",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1979.37/1979.37_print.jpg",
+ "find": ""
+}

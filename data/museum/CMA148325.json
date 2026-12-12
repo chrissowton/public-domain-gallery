@@ -1,0 +1,63 @@
+{
+ "id": "CMA148325",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1975.5",
+ "url": "https://clevelandart.org/art/1975.5",
+ "title": "Bust of a Lady (possibly Fanny Coleman)",
+ "date": "1872",
+ "y0": 1872,
+ "y1": 1872,
+ "culture": [
+  "France"
+ ],
+ "tech": "marble",
+ "dept": "Modern European Painting and Sculpture",
+ "tomb": "Bust of a Lady (possibly Fanny Coleman), 1872. Jean-Baptiste Carpeaux (French, 1827–1875). Marble; overall: 83.2 x 58.5 x 39.4 cm (32 3/4 x 23 1/16 x 15 1/2 in.). The Cleveland Museum of Art, John L. Severance Fund, 1975.5",
+ "dim": "Overall: 83.2 x 58.5 x 39.4 cm (32 3/4 x 23 1/16 x 15 1/2 in.)",
+ "dims": {
+  "overall": {
+   "height": 0.832,
+   "height_inch": 32,
+   "height_inch_fraction": 0.75,
+   "width": 0.585,
+   "width_inch": 23,
+   "width_inch_fraction": 0.0625,
+   "depth": 0.394,
+   "depth_inch": 15,
+   "depth_inch_fraction": 0.5
+  }
+ },
+ "desc": "Abandoning the strict frontality and symmetry of the neoclassical style, Carpeaux was instead inspired by French portrait busts of the 1600s and 1700s. This bust probably depicts Fanny Coleman, an English actress with whom Carpeaux may have had a romantic relationship. The turn of the head and the undulating drapery infuse the figure with a sense of drama. Patronized by Napoleon III, Carpeaux created the celebrated figural group <em>La Danse</em> for the facade of the Opera Garnier in Paris, a work renowned for its sensual nudes, but denounced by contemporaries as an affront to public decency.",
+ "prov": [
+  "Fanny Coleman (?), London;  [Leon Helft, Paris];  David Weill, Paris; [Heim Gallery, Paris]"
+ ],
+ "ins": [
+  "inscribed on base:  J. Bte CARPEAUX 1872."
+ ],
+ "exh": [
+  "<i>Year in Review: 1975</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (February 3-March 7, 1976).",
+  "Paris, Musée des Arts Decoratifs, April-July 1933:  \"Le Decor de la Vie sous la IIIe Republique,\" p. 110, no. 853.",
+  "CMA 1976:  \"Year in Review 1975,\" Bulletin LXIII (February 1976), p. 65, #10, repr. p. 45."
+ ],
+ "dyk": "",
+ "credit": "John L. Severance Fund",
+ "creators": [
+  {
+   "id": 5856,
+   "description": "Jean-Baptiste Carpeaux (French, 1827–1875)",
+   "extent": null,
+   "qualifier": null,
+   "role": "artist",
+   "biography": null,
+   "name_in_original_language": null,
+   "birth_year": "1827",
+   "death_year": "1875",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1975.5/1975.5_print.jpg",
+ "find": ""
+}

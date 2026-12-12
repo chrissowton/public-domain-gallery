@@ -1,0 +1,62 @@
+{
+ "id": "CMA147921",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1974.273",
+ "url": "https://clevelandart.org/art/1974.273",
+ "title": "The Wrath of Neptune",
+ "date": "late 1500s–early 1600s",
+ "y0": 1575,
+ "y1": 1625,
+ "culture": [
+  "Italy"
+ ],
+ "tech": "bronze",
+ "dept": "European Painting and Sculpture",
+ "tomb": "The Wrath of Neptune, late 1500s–early 1600s. Cast after a model by Tiziano Minio (Italian, 1511/12–1552). Bronze; overall: 36.7 x 17.2 x 19.4 cm (14 7/16 x 6 3/4 x 7 5/8 in.). The Cleveland Museum of Art, Gift of Barrie Morrison, 1974.273",
+ "dim": "Overall: 36.7 x 17.2 x 19.4 cm (14 7/16 x 6 3/4 x 7 5/8 in.)",
+ "dims": {
+  "overall": {
+   "height": 0.367,
+   "height_inch": 14,
+   "height_inch_fraction": 0.4375,
+   "width": 0.172,
+   "width_inch": 6,
+   "width_inch_fraction": 0.75,
+   "depth": 0.194,
+   "depth_inch": 7,
+   "depth_inch_fraction": 0.625
+  }
+ },
+ "desc": "In Roman mythology, Neptune (or Poseidon in Greek mythology) is the god of flowing water and is believed to protect against droughts. This small bronze is likely a sculptural representation of the Wrath of Neptune from the Aeneid. During the Trojan War, Juno incited winds to sink Trojan ships. Infuriated by Juno's incursion into his domain of the sea, Neptune rides out in his chariot, saving the Trojan army and threatening to punish the winds for their insolence. The massive, muscular nude male figure stands upright on his seahorse-drawn chariot, twisting to face the wind. The turbulent waves and the windblown hair and beard of the figure give life to this small bronze. The figure's left hand would have originally held reins, while the right hand, which once held a trident, is outstretched in the act of commanding the waves to be still. This bronze was once attributed by art historian Wilhelm von Bode to Jacopo Sansovino based on its similarity to known works, such as the over-life-size marble figure of Neptune of the Scala di Giganti outside of the Doge's Palace in Venice. However, by 1921 Leo Planiscig had noted the CMA Neptune's similarity to bronzes and reliefs by Sansovino's pupil, Tiziano Minio, in the Loggetta at San Marco Square, Venice. In Minio's Jupiter on the Island of Candia for the Loggetta, the waves are represented with the same incised, undulating grooves as in this work. Neptune possesses the same stocky proportions and heavy musculature which was characteristic of Minio. The high polish and sweeping contours of the figure are characteristic of Sansovino, but the heightened drama of the subject display Minio's stylistic advancement from his teacher.",
+ "prov": [
+  "1961 - 1967  Dr. M. Hugo Oelze (Amsterdam, Netherlands) (sold, Paul Brandt, Amsterdam, April 23-36, 1968, no. 42).",
+  "- 1974  Barrie Morrison (Riverside, Connecticut), by gift to the Cleveland Museum of Art, 1974."
+ ],
+ "ins": [],
+ "exh": [
+  "<i>Year in Review: 1974</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (March 11-April 6, 1975).",
+  "<i>The Persistence of Classicism in Sculpture</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (November 16, 1988-January 15, 1989).",
+  "Museum Fur Kunst Und Gewerbe, Hamburg, \"Sechs Sammler Stellen Aus\", April-June 1961, attributed to Sansovino"
+ ],
+ "dyk": "",
+ "credit": "Gift of Barrie Morrison",
+ "creators": [
+  {
+   "id": 5717,
+   "description": "Tiziano Minio (Italian, 1511/12–1552)",
+   "extent": null,
+   "qualifier": "cast after a model by",
+   "role": "artist",
+   "biography": null,
+   "name_in_original_language": null,
+   "birth_year": "1511",
+   "death_year": "1552",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1974.273/1974.273_print.jpg",
+ "find": ""
+}

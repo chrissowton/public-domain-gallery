@@ -1,0 +1,66 @@
+{
+ "id": "CMA169187",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "2011.110",
+ "url": "https://clevelandart.org/art/2011.110",
+ "title": "Indian Combat",
+ "date": "1868",
+ "y0": 1868,
+ "y1": 1868,
+ "culture": [
+  "United States"
+ ],
+ "tech": "marble",
+ "dept": "American Painting and Sculpture",
+ "tomb": "Indian Combat, 1868. Edmonia Lewis (American, c. 1844–1907). Marble; overall: 76.2 x 48.3 x 36.5 cm (30 x 19 x 14 3/8 in.). The Cleveland Museum of Art, American Painting and Sculpture Sundry Purchase Fund and Purchase from the J. H. Wade Fund, 2011.110",
+ "dim": "Overall: 76.2 x 48.3 x 36.5 cm (30 x 19 x 14 3/8 in.)",
+ "dims": {
+  "overall": {
+   "height": 0.762,
+   "height_inch": 30,
+   "height_inch_fraction": 0.0,
+   "width": 0.483,
+   "width_inch": 19,
+   "width_inch_fraction": 0.0,
+   "depth": 0.365,
+   "depth_inch": 14,
+   "depth_inch_fraction": 0.375
+  }
+ },
+ "desc": "A spiraling composition with three intertwined figures, <em>Indian Combat </em>ranks as Edmonia Lewis’s most dynamic and complex creation. Although her Native American subjects typically exist in multiple versions, this example appears to be unique. Of Indigenous (Mississauga) and African American ancestry, Edmonia Lewis studied at Oberlin College and apprenticed with a sculptor in Boston before moving to Rome in 1866. Her sculptures were readily purchased by patrons on both sides of the Atlantic.",
+ "prov": [
+  "[Unidentified antique/estate consignment shop, Newton, MA]",
+  "William (1916-2006) and Betty (1926-2010) Bresnick, Weston, MA",
+  "[Gabriel's Auctioneers and Appraisers, Norwood, MA]",
+  "[Gerald Peters Gallery, New York]",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [
+  "The base of the sculpture is inscribed: \"EDMONIA LEWIS / FECIT A ROME 1868\"\r\n"
+ ],
+ "exh": [
+  "<i>Artlens Exhibition 2019</i>. The Cleveland Museum of Art, Cleveland, OH (organizer).",
+  "<i>Edmonia Lewis: Said in Stone</i>. Peabody Essex Museum, Salem, MA (organizer) (co-organizer) (February 14-June 7, 2026) https://www.pem.org/exhibitions/edmonia-lewis-said-in-stone; Georgia Museum of Art, Athens, GA (co-organizer) (August 8, 2026-January 3, 2027); North Carolina Museum of Art, Raleigh, NC (April 3-July 11, 2027)."
+ ],
+ "dyk": "Growing up in her Indigenous community, Lewis went by a name that translates as \"Wildfire.\"",
+ "credit": "American Painting and Sculpture Sundry Purchase Fund and Purchase from the J. H. Wade Fund",
+ "creators": [
+  {
+   "id": 61503,
+   "description": "Edmonia Lewis (American, c. 1844–1907)",
+   "extent": null,
+   "qualifier": null,
+   "role": "artist",
+   "biography": null,
+   "name_in_original_language": null,
+   "birth_year": "1844",
+   "death_year": "1907",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/2011.110/2011.110_print.jpg",
+ "find": ""
+}

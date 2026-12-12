@@ -1,0 +1,63 @@
+{
+ "id": "CMA156517",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1992.230",
+ "url": "https://clevelandart.org/art/1992.230",
+ "title": "Apollo and Daphne",
+ "date": "c. 1700",
+ "y0": 1695,
+ "y1": 1705,
+ "culture": [
+  "Italy, Florence"
+ ],
+ "tech": "terracotta",
+ "dept": "European Painting and Sculpture",
+ "tomb": "Apollo and Daphne, c. 1700. Massimiliano Soldani (Italian, 1656–1740). Terracotta; overall: 55.5 x 34.2 x 21.9 cm (21 7/8 x 13 7/16 x 8 5/8 in.). The Cleveland Museum of Art, The Severance and Greta Millikin Purchase Fund, 1992.230",
+ "dim": "Overall: 55.5 x 34.2 x 21.9 cm (21 7/8 x 13 7/16 x 8 5/8 in.)",
+ "dims": {
+  "overall": {
+   "height": 0.555,
+   "height_inch": 21,
+   "height_inch_fraction": 0.875,
+   "width": 0.342,
+   "width_inch": 13,
+   "width_inch_fraction": 0.4375,
+   "depth": 0.219,
+   "depth_inch": 8,
+   "depth_inch_fraction": 0.625
+  }
+ },
+ "desc": "Apollo, the Greek and Roman god of the sun and the arts, fell in love with the nymph Daphne. Chased to a riverbank, Daphne prayed to her father, the river god, Peneus, for help. At the moment Apollo reached out to touch her, she transformed into a laurel tree, branches and roots sprouting from her body. This work reveals key preoccupations of artists working in Italy in the 1600s: novel, active compositions; fleeting moments; and transformation from one physical form into another. Soldani based this work on a large-scale marble sculpture from 1622–25 by the Roman artist Gian Lorenzo Bernini.",
+ "prov": [
+  "Private collection of Mrs. Elizabeth Parke Firestone (Newport, Rhode Island).",
+  "Upon her death, held in trust by the estate of Mrs. Elizabeth Parke Firestone.",
+  "Estate of Elizabeth Parke Firestone [sold, Christie's, New York, lot no. 840, to Daniel Katz., Ltd.).",
+  "Daniel Katz., Ltd., sold to the Cleveland Museum of Art."
+ ],
+ "ins": [],
+ "exh": [
+  "<i>Selected Acquisitions</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (February 9-April 11, 1993).",
+  "<i>Artlens Exhibition 2017</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 24, 2017-May 29, 2019)."
+ ],
+ "dyk": "Soldani shows Daphne in the process of turning into a tree to escape the persistent Apollo.",
+ "credit": "The Severance and Greta Millikin Purchase Fund",
+ "creators": [
+  {
+   "id": 5746,
+   "description": "Massimiliano Soldani (Italian, 1656–1740)",
+   "extent": null,
+   "qualifier": null,
+   "role": "artist",
+   "biography": null,
+   "name_in_original_language": null,
+   "birth_year": "1656",
+   "death_year": "1740",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1992.230/1992.230_print.jpg",
+ "find": ""
+}

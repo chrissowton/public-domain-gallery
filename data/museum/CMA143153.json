@@ -1,0 +1,63 @@
+{
+ "id": "CMA143153",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1967.135",
+ "url": "https://clevelandart.org/art/1967.135",
+ "title": "Hercules and the Nemean Lion",
+ "date": "1500s",
+ "y0": 1500,
+ "y1": 1599,
+ "culture": [
+  "Italy"
+ ],
+ "tech": "bronze",
+ "dept": "European Painting and Sculpture",
+ "tomb": "Hercules and the Nemean Lion, 1500s. Moderno (Italian, 1467–1528). Bronze; overall: 7.6 x 5.7 cm (3 x 2 1/4 in.). The Cleveland Museum of Art, Sundry Purchase Fund, 1967.135",
+ "dim": "Overall: 7.6 x 5.7 cm (3 x 2 1/4 in.)",
+ "dims": {
+  "overall": {
+   "height": 0.076,
+   "height_inch": 3,
+   "height_inch_fraction": 0.0,
+   "width": 0.057,
+   "width_inch": 2,
+   "width_inch_fraction": 0.25
+  }
+ },
+ "desc": "This plaquette by Moderno, a Northern Italian sculptor active in the early 1500s, displays the ancient subject of Hercules wrestling the Nemean lion. The subject of this plaquette finds its origins in the ancient myth of the Twelve Labors of Hercules, a popular theme during the Renaissance. After killing his wife and child in a fit of rage, Hercules was sent by an oracle to be punished by King Eurystheus of Tiryns. The King presented Hercules with twelve challenges, the first of which was to kill the Nemean lion. Twice as large as a normal lion, it had an impenetrable hide, symbolic of the uncontrollability of nature. Hercules tracked the lion to its cave, and after failing to kill it with the arrows of Apollo, Hercules strangled the lion with his bare hands. As Hercules' strength allowed him to defeat the lion, the myth expresses human dominance over nature. Hercules then used the lion's razor-sharp claws to remove its skin and returned to King Eurystheus wearing the impenetrable skin as protection. To honor the lion's struggle against Hercules, Zeus transformed the lion into the constellation Leo. In this scene, the nude Hercules stands in profile facing left with his left foot resting on the plaquette's lower border. The plaquette has no background other than a barren tree against which rest Hercules's club and Apollo's quiver and bow. The lion rests its rear paw on Hercules' thigh as Hercules lifts the lion off of the ground. The lion's body and mane consists of stylized tufts of fur which contrast with the smooth, naturalistic form of Hercules' body. The minute, short curling lines of the hair and mane create a rhythmic effect while the smooth curves of the forms place an emphasis on contour-this contrast of visual rhythm with smooth form is in fact characteristic of Moderno's bronze relief sculpture. The composition meanwhile has its origin in ancient Greek coins as well as Renaissance cameos.",
+ "prov": [
+  "J. P. Heseltine, died 1929 (London, England), upon his death, held in trust by the estate",
+  "Estate of J.P. Heseltine (sold, Sotheby's, London, May 1935, lot 933)",
+  "Adda (sold, Palais Galliera, Paris, November 29 to December 3, 1965, lot 283);",
+  "Alavoine Antiquities (Paris, France), sold to the Cleveland Museum of Art, 1967."
+ ],
+ "ins": [],
+ "exh": [
+  "<i>Year in Review: 1967</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (November 29-December 31, 1967).",
+  "<i>A Cleveland Bestiary</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (October 15-December 16, 1981).",
+  "<i>Collecting Drawings in England</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (November 3, 1987-January 17, 1988).",
+  "<i>The Persistence of Classicism in Sculpture</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (November 16, 1988-January 15, 1989).",
+  "<i>Gods and Heroes: Ancient Legends in Renaissance Art</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (August 26-December 31, 2017)."
+ ],
+ "dyk": "",
+ "credit": "Sundry Purchase Fund",
+ "creators": [
+  {
+   "id": 5699,
+   "description": "Moderno (Italian, 1467–1528)",
+   "extent": null,
+   "qualifier": null,
+   "role": "artist",
+   "biography": null,
+   "name_in_original_language": null,
+   "birth_year": "1467",
+   "death_year": "1528",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1967.135/1967.135_print.jpg",
+ "find": ""
+}

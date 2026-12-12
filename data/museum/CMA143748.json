@@ -1,0 +1,64 @@
+{
+ "id": "CMA143748",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1968.191",
+ "url": "https://clevelandart.org/art/1968.191",
+ "title": "Solidarity",
+ "date": "1898",
+ "y0": 1898,
+ "y1": 1898,
+ "culture": [
+  "Belgium, late 19th century"
+ ],
+ "tech": "marble",
+ "dept": "Modern European Painting and Sculpture",
+ "tomb": "Solidarity, 1898. George Minne (Belgian, 1866–1941). Marble; overall: 69.9 x 63.6 x 24.2 cm (27 1/2 x 25 1/16 x 9 1/2 in.). The Cleveland Museum of Art, Andrew R. and Martha Holden Jennings Fund, 1968.191",
+ "dim": "Overall: 69.9 x 63.6 x 24.2 cm (27 1/2 x 25 1/16 x 9 1/2 in.)",
+ "dims": {
+  "overall": {
+   "height": 0.699,
+   "height_inch": 27,
+   "height_inch_fraction": 0.5,
+   "width": 0.636,
+   "width_inch": 25,
+   "width_inch_fraction": 0.0625,
+   "depth": 0.242,
+   "depth_inch": 9,
+   "depth_inch_fraction": 0.5
+  }
+ },
+ "desc": "In 1898, the Belgian Labor Party commissioned George Minne to make a memorial for Jean Volders, the Socialist movement leader. Rather than making a traditional portrait, Minne represented the socialist ideal of prioritizing cooperation over competition, creating an allegory of brotherhood with two nude men standing in a boat, anxiously trying to keep their balance in a storm. The Labor Party disliked Minne’s design and withdrew the commission. In anger, Minne destroyed his nearly 10-foot-tall plaster model, but the artist’s friends and contemporary critics recognized the power of the sculpture. A smaller study survived and was later cast in bronze. This marble version is the only carved example of the composition known to have been completed",
+ "prov": [
+  "(H. Schickman Gallery, New York, NY, sold to the Cleveland Museum of Art)",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [
+  "Signed near left foot of taller figure: \"G. Minne\""
+ ],
+ "exh": [
+  "<i>Year in Review for 1968</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (January 29-March 9, 1969).",
+  "<i>Traditions and Revisions: Themes from the History of Sculpture</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (September 24-November 16, 1975).",
+  "<i>Monet to Dalí: Modern Masters from the Cleveland Museum of Art</i>. Beijing World Art Museum (May 26-August 27, 2006); Mori Art Center (September 16-November 26, 2006); Seoul Art Center, South Korea (December 22, 2006-March 28, 2007); Seoul Olympic Museum of Art, South Korea (April 7-May 20, 2007); Vancouver Art Gallery, Vancouver, Canada (June 9-September 16, 2007); The Cleveland Museum of Art, Cleveland, OH (organizer) (October 21, 2007-January 13, 2008); Frist Art Museum, Nashville, TN (February 15-June 1, 2008); Utah Museum of Fine Arts, Salt Lake City, UT (June 22-September 21, 2008); The Detroit Institute of Arts, Detroit, MI (October 12, 2008-January 18, 2009)."
+ ],
+ "dyk": "Minnne’s sculpture explores spiritual life and inner conflict. His work focused on premodern themes and greatly influenced artists in Belgium, France, and Germany.",
+ "credit": "Andrew R. and Martha Holden Jennings Fund",
+ "creators": [
+  {
+   "id": 19183,
+   "description": "George Minne (Belgian, 1866–1941)",
+   "extent": null,
+   "qualifier": null,
+   "role": "artist",
+   "biography": null,
+   "name_in_original_language": null,
+   "birth_year": "1866",
+   "death_year": "1941",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1968.191/1968.191_print.jpg",
+ "find": ""
+}
