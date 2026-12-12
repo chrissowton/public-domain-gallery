@@ -1,0 +1,76 @@
+{
+ "id": "CMA115783",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1936.496",
+ "url": "https://clevelandart.org/art/1936.496",
+ "title": "Death of the Virgin",
+ "date": "c. 1400",
+ "y0": 1395,
+ "y1": 1405,
+ "culture": [
+  "Austria, possibly Bohemia, early 15th Century"
+ ],
+ "tech": "tempera and oil with gold on panel",
+ "dept": "Medieval Art",
+ "tomb": "Death of the Virgin, c. 1400. Master of Heiligenkreuz (Austrian). Tempera and oil with gold on panel; image: 66 x 53.3 cm (26 x 21 in.); framed: 74 x 61.5 x 4.5 cm (29 1/8 x 24 3/16 x 1 3/4 in.); unframed: 71 x 54 cm (27 15/16 x 21 1/4 in.). The Cleveland Museum of Art, Gift of the Friends of The Cleveland Museum of Art in memory of John Long Severance, 1936.496",
+ "dim": "Image: 66 x 53.3 cm (26 x 21 in.); Framed: 74 x 61.5 x 4.5 cm (29 1/8 x 24 3/16 x 1 3/4 in.); Unframed: 71 x 54 cm (27 15/16 x 21 1/4 in.)",
+ "dims": {
+  "image": {
+   "height": 0.66,
+   "height_inch": 26,
+   "height_inch_fraction": 0.0,
+   "width": 0.533,
+   "width_inch": 21,
+   "width_inch_fraction": 0.0
+  },
+  "framed": {
+   "height": 0.74,
+   "height_inch": 29,
+   "height_inch_fraction": 0.125,
+   "width": 0.615,
+   "width_inch": 24,
+   "width_inch_fraction": 0.1875,
+   "depth": 0.045,
+   "depth_inch": 1,
+   "depth_inch_fraction": 0.75
+  },
+  "unframed": {
+   "height": 0.71,
+   "height_inch": 27,
+   "height_inch_fraction": 0.9375,
+   "width": 0.54,
+   "width_inch": 21,
+   "width_inch_fraction": 0.25
+  }
+ },
+ "desc": "Christ’s apostles visit the Virgin upon her deathbed. Saint Peter, wearing white robes and the papal tiara, performs funerary rites, reciting prayers and sprinkling holy water on the Virgin’s body. Above, angels engraved upon the golden background celebrate the assumption of the Virgin heavenward. Once joined to another panel titled The Death of Saint Clare (National Gallery, Washington, D.C.), this double representation of saintly deaths may have been used in funerary services in the convent of Clarissan nuns for which it was made.",
+ "prov": [
+  "(Walter Schnackenberg, Munich, Germany)",
+  "(Julius Boehler, Munich, Germany)",
+  "(Jacob Hirsch, New York, NY)",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [],
+ "exh": [
+  "The Twentieth Anniversary Exhibition: The Official Art Exhibit of the Great Lakes Exposition . The Cleveland Museum of Art, Cleveland, OH (organizer) (June 26-October 4, 1936).",
+  "The Silver Jubilee Exhibition . The Cleveland Museum of Art, Cleveland, OH (organizer) (June 23-September 28, 1941).",
+  "Gothic Art 1360-1440 . The Cleveland Museum of Art, Cleveland, OH (organizer) (August 6-September 15, 1963).",
+  "Object Lessons: Cleveland Creates an Art Museum . The Cleveland Museum of Art, Cleveland, OH (organizer) (June 7-September 8, 1991).",
+  "Sacred Gifts and Worldly Treasures: Medieval Masterworks from the Cleveland Museum of Art . J. Paul Getty Museum, Los Angeles, CA (October 30, 2007-January 20, 2008); Frist Art Museum, Nashville, TN (February 13-June 7, 2009).",
+  "Master of Heiligenkreuz . Kunsthistorisches Museum Wien, Wien, Austria (organizer) (March 26-June 30, 2019).",
+  "Alte Pinakothek, Munich, Germany (1926)."
+ ],
+ "dyk": "The artist was named for a painting that was once in the Cistercian monastery of Heiligenkreuz in Austria.",
+ "credit": "Gift of the Friends of The Cleveland Museum of Art in memory of John Long Severance",
+ "creators": [
+  {
+   "description": "Master of Heiligenkreuz (Austrian)",
+   "role": "artist",
+   "birth_year": null,
+   "death_year": null
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1936.496/1936.496_print.jpg",
+ "series": null
+}

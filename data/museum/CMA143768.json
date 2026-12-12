@@ -1,0 +1,60 @@
+{
+ "id": "CMA143768",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1968.206",
+ "url": "https://clevelandart.org/art/1968.206",
+ "title": "Madonna and Child Enthroned",
+ "date": "c. 1350",
+ "y0": 1345,
+ "y1": 1355,
+ "culture": [
+  "Italy"
+ ],
+ "tech": "tempera and gold on poplar panel",
+ "dept": "Medieval Art",
+ "tomb": "Madonna and Child Enthroned, c. 1350. Master of San Lucchese (Italian, c. 1335–1380). Tempera and gold on poplar panel; framed: 122.5 x 61 x 7.5 cm (48 1/4 x 24 x 2 15/16 in.); unframed: 113.7 x 54 cm (44 3/4 x 21 1/4 in.). The Cleveland Museum of Art, Leonard C. Hanna Jr. Fund, 1968.206",
+ "dim": "Framed: 122.5 x 61 x 7.5 cm (48 1/4 x 24 x 2 15/16 in.); Unframed: 113.7 x 54 cm (44 3/4 x 21 1/4 in.)",
+ "dims": {
+  "framed": {
+   "height": 1.225,
+   "height_inch": 48,
+   "height_inch_fraction": 0.25,
+   "width": 0.61,
+   "width_inch": 24,
+   "width_inch_fraction": 0.0,
+   "depth": 0.075,
+   "depth_inch": 2,
+   "depth_inch_fraction": 0.9375
+  },
+  "unframed": {
+   "height": 1.137,
+   "height_inch": 44,
+   "height_inch_fraction": 0.75,
+   "width": 0.54,
+   "width_inch": 21,
+   "width_inch_fraction": 0.25
+  }
+ },
+ "desc": "Seated on an elaborate throne, the Madonna’s weighty majesty emphasizes her role as the Queen of Heaven as she gazes at her infant son. The child, in turn, stares at the viewer. To Christ’s right is a fluttering goldfinch, a bird that was believed to nest in thorny trees and, according to legend, removed a painful spine from Christ’s crown of thorns. At that moment, a drop of his blood fell onto the goldfinch, forever giving it red markings. The precise identity of this artist has not yet been discovered, and little is known about his training or career. He receives his name after an altarpiece in the church of San Lucchese in Poggibonsi, near Siena.",
+ "prov": [
+  "A. Artaud de Montor, Paris (1808, c. 1845); Challamel family, Paris; (Paris sale 1967); (Wildenstein)"
+ ],
+ "ins": [],
+ "exh": [
+  "Year in Review for 1968 . The Cleveland Museum of Art, Cleveland, OH (organizer) (January 29-March 9, 1969).",
+  "Florence and the Arts: Five Centuries of Patronage . The Cleveland Museum of Art, Cleveland, OH (organizer) (July 13-September 19, 1971)."
+ ],
+ "dyk": "",
+ "credit": "Leonard C. Hanna Jr. Fund",
+ "creators": [
+  {
+   "description": "Master of San Lucchese (Italian, c. 1335–1380)",
+   "role": "artist",
+   "birth_year": "1335",
+   "death_year": "1380"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1968.206/1968.206_print.jpg",
+ "series": null
+}

@@ -1,0 +1,61 @@
+{
+ "id": "CMA152842",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1985.8",
+ "url": "https://clevelandart.org/art/1985.8",
+ "title": "Madonna and Child",
+ "date": "c. 1400",
+ "y0": 1395,
+ "y1": 1405,
+ "culture": [
+  "Italy, Florence, active in Spain, late 14th-early 15th century"
+ ],
+ "tech": "oil and gilding on wood panel",
+ "dept": "Medieval Art",
+ "tomb": "Madonna and Child, c. 1400. Gherardo Starnina (Italian, c. 1360–before 1413). Oil and gilding on wood panel; framed: 80.5 x 53.5 x 5.5 cm (31 11/16 x 21 1/16 x 2 3/16 in.); unframed: 60.4 x 41.4 cm (23 3/4 x 16 5/16 in.). The Cleveland Museum of Art, Leonard C. Hanna Jr. Fund, 1985.8",
+ "dim": "Framed: 80.5 x 53.5 x 5.5 cm (31 11/16 x 21 1/16 x 2 3/16 in.); Unframed: 60.4 x 41.4 cm (23 3/4 x 16 5/16 in.)",
+ "dims": {
+  "framed": {
+   "height": 0.805,
+   "height_inch": 31,
+   "height_inch_fraction": 0.6875,
+   "width": 0.535,
+   "width_inch": 21,
+   "width_inch_fraction": 0.0625,
+   "depth": 0.055,
+   "depth_inch": 2,
+   "depth_inch_fraction": 0.1875
+  },
+  "unframed": {
+   "height": 0.604,
+   "height_inch": 23,
+   "height_inch_fraction": 0.75,
+   "width": 0.414,
+   "width_inch": 16,
+   "width_inch_fraction": 0.3125
+  }
+ },
+ "desc": "Although Gherardo Starnina is regarded as one of the most important painters of his time in Florence, little is known about him. He probably studied with a well-regarded Florentine painter who made numerous frescoes. He is claimed to have participated in the painting of the frescoes in the Castellani Chapel in Santa Croce, Florence. Documents show that he worked extensively in Spain, specifically Toledo and Valencia, executing many panel paintings and frescoes there. Most of his known paintings are altarpieces, often illustrating scenes from the lives of the saints. Stylistically, Starnina drew from many sources, including the Late Gothic style he witnessed while in Spain, and he developed a uniquely independent, progressive manner. The lyrical grace of this Madonna and her Valencian-style crown owe much to his experience in Spain.",
+ "prov": [
+  "Parson coll., New York (1932); Erich Lederer, Vienna (1932); (E. V. Thaw)"
+ ],
+ "ins": [],
+ "exh": [
+  "Year in Review for 1984 . The Cleveland Museum of Art, Cleveland, OH (organizer) (April 3-May 5, 1985).",
+  "Object Lessons: Cleveland Creates an Art Museum . The Cleveland Museum of Art, Cleveland, OH (organizer) (June 7-September 8, 1991).",
+  "A la manera de Italia . Museo Nacional del Prado, Madrid, Spain (organizer) (May 26-September 20, 2026) https://www.museodelprado.es/actualidad/exposicion/a-la-manera-de-italia-espaa-y-el-gotico/ba6db59c-501f-650b-583a-b9587ded7e47."
+ ],
+ "dyk": "",
+ "credit": "Leonard C. Hanna Jr. Fund",
+ "creators": [
+  {
+   "description": "Gherardo Starnina (Italian, c. 1360–before 1413)",
+   "role": "artist",
+   "birth_year": "1360",
+   "death_year": "1413"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1985.8/1985.8_print.jpg",
+ "series": null
+}
