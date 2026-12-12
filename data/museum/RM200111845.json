@@ -1,0 +1,50 @@
+{
+ "id": "RM200111845",
+ "src": "rijks",
+ "museum": "Rijksmuseum",
+ "acc": "SK-A-4100",
+ "url": "https://www.rijksmuseum.nl/en/collection/object/SK-A-4100--01a1742c9b17d32c1e8b27d0827aac5a",
+ "title": "The Art Gallery of Jan Gildemeester Jansz",
+ "date": "1794–1795",
+ "y0": 1794,
+ "y1": 1795,
+ "culture": [
+  "Dutch"
+ ],
+ "tech": "oil on panel",
+ "dept": "",
+ "tomb": "",
+ "dim": "height 63.7 cm x width 85.7 cm",
+ "dims": {
+  "unframed": {
+   "height": 0.637,
+   "width": 0.857
+  }
+ },
+ "desc": "In 1792, the merchant Gildemeester converted two large rooms in his house on Amsterdam’s Herengracht into a picture gallery. Here we see that the walls are densely hung with paintings in gilded frames. Gildemeester stands in the middle of the front room, conversing with one of his guests. The visitors are studying the famous works, including a Rembrandt, visible above Gildemeester’s head.",
+ "prov": [
+  "Inv.;…; ? purchased from a private collection, Bordeaux, by Fernand Lacorre, Les Eyzies, Dordogne, 1920s; from whom, fl. 46,154.01, to the museum, 1964"
+ ],
+ "ins": [
+  "signature and date: ‘A. de Lelie f. Aº 1794-95’"
+ ],
+ "exh": [],
+ "dyk": "",
+ "credit": "",
+ "creators": [
+  {
+   "description": "Adriaan de Lelie (1755–1820)",
+   "role": "painter",
+   "attr": "painter: Adriaan de Lelie",
+   "birth_year": "1755",
+   "death_year": "1820",
+   "rid": "2102124"
+  }
+ ],
+ "img": "https://iiif.micr.io/CCSup/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": [
+  "panel",
+  "oil paint (paint)"
+ ]
+}

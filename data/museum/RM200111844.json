@@ -1,0 +1,48 @@
+{
+ "id": "RM200111844",
+ "src": "rijks",
+ "museum": "Rijksmuseum",
+ "acc": "SK-C-538",
+ "url": "https://www.rijksmuseum.nl/en/collection/object/SK-C-538--08f7dab91c61f9689dc1657668c8c64a",
+ "title": "The Drawing Gallery of the Felix Meritis Society",
+ "date": "1801",
+ "y0": 1801,
+ "y1": 1801,
+ "culture": [
+  "Dutch"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "height 100 cm x width 131 cm",
+ "dims": {
+  "unframed": {
+   "height": 1.0,
+   "width": 1.31
+  }
+ },
+ "desc": "Founded in 1777, the Amsterdam society called Felix Meritis (‘Happy through Merit’) grew into the cultural centre for the upper middle class. It had five depart-ments: commerce, natural science, music, literature and drawing. The drawing gallery could accommodate about sixty artists for life drawing classes in both daylight and lamplight. De Lelie, seated on the podium, looks out at us.",
+ "prov": [],
+ "ins": [
+  "signature: ‘A. de Lelie’"
+ ],
+ "exh": [],
+ "dyk": "",
+ "credit": "On loan from the City of Amsterdam",
+ "creators": [
+  {
+   "description": "Adriaan de Lelie (1755–1820)",
+   "role": "painter",
+   "attr": "painter: Adriaan de Lelie",
+   "birth_year": "1755",
+   "death_year": "1820",
+   "rid": "2102124"
+  }
+ ],
+ "img": "https://iiif.micr.io/FAtEp/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": [
+  "canvas",
+  "oil paint (paint)"
+ ]
+}

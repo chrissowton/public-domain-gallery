@@ -1,0 +1,50 @@
+{
+ "id": "RM200109168",
+ "src": "rijks",
+ "museum": "Rijksmuseum",
+ "acc": "SK-A-2784",
+ "url": "https://www.rijksmuseum.nl/en/collection/object/SK-A-2784--ff60dc29cec0f49525b6ba73647c5bdc",
+ "title": "Heraclitus",
+ "date": "1628",
+ "y0": 1628,
+ "y1": 1628,
+ "culture": [
+  "Dutch"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "support: height 85.5 cm x width 70 cm",
+ "dims": {
+  "unframed": {
+   "height": 0.855,
+   "width": 0.7
+  }
+ },
+ "desc": "The Greek sage Heraclitus was known as the crying philosopher because he mourned the folly of mankind, while his opposite Democritus (the nearby pendant) could only laugh at it. Here Heraclitus looks like a melancholy old man. Downcast, he leans on a terrestrial globe and gestures dismissively with his left hand, as if to say: ‘All is for nought, the world will come to nothing.’",
+ "prov": [
+  "**For both the present painting (SK-A-2784) and its pendant (SK-A-2783)** …; donated to the museum by the dealers B. Asscher and H. Koetser, London, 1916; on loan to the Centraal Museum, Utrecht, 1924-36"
+ ],
+ "ins": [
+  "signature and date, upper right (H, T and B ligated): ‘HTBrugghen fecit 1628’"
+ ],
+ "exh": [],
+ "dyk": "",
+ "credit": "Gift of B. Asscher, Amsterdam and H. Koetser, Amsterdam",
+ "creators": [
+  {
+   "description": "Hendrick ter Brugghen (1588–1629)",
+   "role": "painter",
+   "attr": "painter: Hendrick ter Brugghen (signed by artist)",
+   "birth_year": "1588",
+   "death_year": "1629",
+   "rid": "2102374"
+  }
+ ],
+ "img": "https://iiif.micr.io/ROvPP/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": [
+  "canvas",
+  "oil paint (paint)"
+ ]
+}

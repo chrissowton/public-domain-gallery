@@ -1,0 +1,50 @@
+{
+ "id": "RM200109167",
+ "src": "rijks",
+ "museum": "Rijksmuseum",
+ "acc": "SK-A-2783",
+ "url": "https://www.rijksmuseum.nl/en/collection/object/SK-A-2783--0aa99818e07cf5d4497d5409791430a3",
+ "title": "Democritus",
+ "date": "1628",
+ "y0": 1628,
+ "y1": 1628,
+ "culture": [
+  "Dutch"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "support: height 85.7 cm x width 70 cm",
+ "dims": {
+  "unframed": {
+   "height": 0.857,
+   "width": 0.7
+  }
+ },
+ "desc": "The Greek philosophers Democritus and Heraclitus were considered to be polar opposites. In contrast to the old, melancholy Heraclitus (the nearby pendant), Democritus appears as a young, laughing hedonist. He points to the distance, as though that is where the folly of mankind is found. Together, the pair of paintings conveys a moralizing message: whether you laugh or cry, the world remains incurably foolish.",
+ "prov": [
+  "**For both the present painting (SK-A-2783) and its pendant (SK-A-2784)** …; donated to the museum by the dealers B. Asscher and H. Koetser, London, 1916; on loan to the Centraal Museum, Utrecht, 1924-36"
+ ],
+ "ins": [
+  "signature and date, upper left (H, T and B ligated): ‘HtBrugghen fecit 1628’"
+ ],
+ "exh": [],
+ "dyk": "",
+ "credit": "Gift of B. Asscher, Amsterdam and H. Koetser, Amsterdam",
+ "creators": [
+  {
+   "description": "Hendrick ter Brugghen (1588–1629)",
+   "role": "painter",
+   "attr": "painter: Hendrick ter Brugghen (signed by artist)",
+   "birth_year": "1588",
+   "death_year": "1629",
+   "rid": "2102374"
+  }
+ ],
+ "img": "https://iiif.micr.io/Czcha/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": [
+  "canvas",
+  "oil paint (paint)"
+ ]
+}

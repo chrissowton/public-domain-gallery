@@ -1,0 +1,46 @@
+{
+ "id": "RM200108007",
+ "src": "rijks",
+ "museum": "Rijksmuseum",
+ "acc": "SK-A-1957",
+ "url": "https://www.rijksmuseum.nl/en/collection/object/SK-A-1957--05c1f4252fe6f5efd051af686df52d52",
+ "title": "A Painter’s Studio",
+ "date": "c. 1646–c. 1650",
+ "y0": 1646,
+ "y1": 1650,
+ "culture": [
+  "Dutch"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "height 71 cm x width 74 cm",
+ "dims": {
+  "unframed": {
+   "height": 0.71,
+   "width": 0.74
+  }
+ },
+ "desc": "Like so many artists, Sweerts undertook a study trip to Rome. There he painted this scene of a painter’s studio, in which all the phases of artistic training are to be seen. At the left a young artist studies a large\r\nanatomical figure; piled up at the right are fragments of antique statues. In the left background a painter sketches from a nude model; a completed painting hangs on the wall.",
+ "prov": [],
+ "ins": [],
+ "exh": [],
+ "dyk": "",
+ "credit": "",
+ "creators": [
+  {
+   "description": "Michael Sweerts (1618–1664)",
+   "role": "painter",
+   "attr": "painter: Michael Sweerts",
+   "birth_year": "1618",
+   "death_year": "1664",
+   "rid": "2101451"
+  }
+ ],
+ "img": "https://iiif.micr.io/TYTyL/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": [
+  "canvas",
+  "oil paint (paint)"
+ ]
+}
