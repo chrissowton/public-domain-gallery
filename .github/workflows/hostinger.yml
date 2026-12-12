@@ -4,16 +4,10 @@ name: Deploy to Hostinger
 # Images: only files whose size differs are uploaded. Other files are re-sent (small).
 # Nothing is ever deleted on the server.
 # Repo secrets: HOSTINGER_FTP_HOST, HOSTINGER_FTP_USER, HOSTINGER_FTP_PASSWORD, HOSTINGER_FTP_DIR
-# When it runs:
-#  - 10 minutes after the last push to main (a burst of painting batches becomes ONE deploy)
-#  - hourly at :17 as a backstop (GitHub sometimes skips scheduled runs)
-#  - manually from the Actions tab (a manual run always uploads, with no wait)
-# A run does nothing if the live site already has identical content.
+# When it runs: ONLY when started by hand (Actions tab > Deploy to Hostinger > Run workflow).
+# Automatic deploys (push, debounce, hourly) are switched off until the big release.
+# A manual run always uploads, then checks the live site matches.
 on:
-  schedule:
-    - cron: "17 * * * *"
-  push:
-    branches: [main]
   workflow_dispatch:
 
 concurrency:
@@ -21,17 +15,7 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  debounce:
-    if: github.event_name == 'push'
-    runs-on: ubuntu-latest
-    concurrency:
-      group: hostinger-debounce
-      cancel-in-progress: true
-    steps:
-      - run: sleep 600
   deploy:
-    needs: debounce
-    if: always() && (needs.debounce.result == 'success' || needs.debounce.result == 'skipped')
     runs-on: ubuntu-latest
     timeout-minutes: 120
     steps:
