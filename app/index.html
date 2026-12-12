@@ -6,7 +6,7 @@
 <title>Gallery Maker</title>
 <meta name="claude:search" content="A gallery maker: choose from 400 public-domain paintings, from Botticelli and Vermeer to Van Gogh, arrange them in coloured rooms, add a dedication, then walk through your own 3D gallery and send it to someone. Each wall sign shows the painting's details on hover. Like a virtual museum or pocket gallery you curate yourself.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Caveat:wght@500;700&family=Patrick+Hand&display=swap" rel="stylesheet">
 <style>
 /* VOICE: a quiet gallery after hours; the tool steps aside for the pictures
    IDEA: a curator's hanging plan: a picture store on one side, your rooms on the other, then the real walk-through
@@ -657,21 +657,26 @@ body.showVisit #visit{display:flex}
   <section id="plan" aria-label="Design your gallery">
    <div id="planBar"><div><h2>Design your gallery</h2><span id="planSub">Everything here is about your own gallery. The paintings are on the other tab.</span></div><div class="sp"></div><button class="btn" id="planFull" type="button" aria-pressed="false"><span id="planFullT">⤢ Full screen</span></button></div>
    <div id="planIn">
-    <section class="nbs" id="secStart"><h3><i>1</i>Start your gallery <button class="ib" type="button" aria-label="More information" data-t="Type a name, then either design your own gallery room by room, or copy one of the ready-made galleries and change anything you like.">i</button></h3>
+    <section class="nbs" id="secStart">
+     <div class="strip">
+      <div class="field nm"><label for="gTitle">Gallery name</label><input id="gTitle" maxlength="70" placeholder="My gallery"></div>
+      <div class="pkw"><button class="pk" id="pkSty" type="button" aria-haspopup="true" aria-expanded="false"><small>Building</small><b id="pkStyV"></b><span class="car">▾</span></button><div class="pop" id="popSty" hidden><div class="pophd">Choose a building style</div><div class="pgrid" id="stys"></div></div></div>
+      <div class="pkw"><button class="pk" id="pkHang" type="button" aria-haspopup="true" aria-expanded="false"><small>Hanging</small><b id="pkHangV"></b><span class="car">▾</span></button><div class="pop" id="popHang" hidden><div class="pophd">Choose how pictures are hung</div><div class="pgrid g2" id="hangs"></div></div></div>
+      <div class="pkw"><button class="pk" id="pkMus" type="button" aria-haspopup="true" aria-expanded="false"><small>Music</small><b id="pkMusV"></b><span class="car">▾</span></button><div class="pop" id="popMus" hidden><div class="pophd">Choose the music</div><div class="pgrid" id="musGrid"></div><div class="pfoot"><button class="btn" id="musOff" type="button">No music</button><label class="vol">Volume <input id="musVol" type="range" min="0" max="100" step="5"></label></div><select id="musSel" hidden aria-label="Background music"><option value="off">Off</option><option value="bach">Bach: Prelude in C (1722)</option><option value="satie">Slow waltz, in the style of Satie</option><option value="pad">Quiet ambient hall</option><option value="harp">Slow harp arpeggios</option><option value="box">Music box</option><option value="dance">Old court dance (D dorian)</option><option value="lull">Lullaby</option><option value="noct">Night piece</option><option value="drops">Water and bells</option></select></div></div>
+      <button class="btn more" id="startMoreB" type="button" aria-expanded="false">⋯ Galleries, names, ready-made</button>
+     </div>
+     <div id="startMore" hidden>
      <div id="galSw"><span>Your galleries</span><select id="gSel" aria-label="Switch to another of your galleries"></select><button class="btn" id="gNew" type="button">＋ New gallery</button><button class="btn" id="gDel" type="button" title="Delete this gallery" aria-label="Delete this gallery">🗑</button></div>
-     <div class="two"><div class="field"><label for="gTitle">Gallery name</label><input id="gTitle" maxlength="70" placeholder="My gallery"></div>
-     <div class="two"><div class="field"><label for="gFor">For</label><input id="gFor" maxlength="40" placeholder="Optional"></div><div class="field"><label for="gFrom">From</label><input id="gFrom" maxlength="40" placeholder="Optional"></div></div></div>
+     <div class="two"><div class="field"><label for="gFor">For</label><input id="gFor" maxlength="40" placeholder="Optional"></div><div class="field"><label for="gFrom">From</label><input id="gFrom" maxlength="40" placeholder="Optional"></div></div>
      <div class="seg" role="group" aria-label="How to start"><button type="button" id="stOwn" aria-pressed="true">Design my own</button><button type="button" id="stCopy" aria-pressed="false">Copy a ready-made gallery</button></div>
      <div id="stOwnP"><div class="rowc"><span>How many rooms?</span><div class="stepper" role="group" aria-label="Number of rooms"><button id="rMinus" aria-label="Remove the last room">−</button><b id="rN"></b><button id="rPlus" aria-label="Add a room">+</button></div></div></div>
      <div id="stCopyP" hidden><div class="presets" id="starters"></div></div>
+     </div>
     </section>
-    <section class="nbs" id="secRooms"><h3><i>▦</i>Your rooms and floor plan <button class="ib" type="button" aria-label="More information" data-t="Click a room on the plan to work on it. Use + on a picture in the Browse tab to hang it in the selected room, or click a picture to see it large. Drag a picture from the room list onto another room to move it.">i</button></h3>
-     <div id="roomsWrap"><div id="bpBox"><svg id="bp" role="img" aria-label="Floor plan of your gallery"></svg></div>
+    <section class="nbs" id="secRooms"><div id="roomTabs" role="tablist" aria-label="Rooms"></div>
+     <div id="roomsWrap"><div id="bpBox"><h3 class="hand">Floor plan</h3><svg id="bp" role="img" aria-label="Floor plan of your gallery"></svg></div>
      <div id="rp"></div></div>
     </section>
-    <section class="nbs" id="secBuild"><h3><i>2</i>The building <span class="ib" id="styI" role="button" tabindex="0" aria-label="More information" data-t="">i</span></h3><div class="tiles" id="stys"></div></section>
-    <section class="nbs" id="secHang"><h3><i>3</i>How the pictures are hung <span class="ib" id="hangI" role="button" tabindex="0" aria-label="More information" data-t="">i</span></h3><div class="tiles" id="hangs"></div></section>
-    <section class="nbs" id="secMus"><h3><i>4</i>Music <button class="ib" type="button" aria-label="More information" data-t="Every tune is made here from scratch, so none of it is anyone's recording.">i</button></h3><div class="two"><select id="musSel" aria-label="Background music"><option value="off">Off</option><option value="bach">Bach: Prelude in C (1722)</option><option value="satie">Slow waltz, in the style of Satie</option><option value="pad">Quiet ambient hall</option><option value="harp">Slow harp arpeggios</option><option value="box">Music box</option><option value="dance">Old court dance (D dorian)</option><option value="lull">Lullaby</option><option value="noct">Night piece</option><option value="drops">Water and bells</option></select><label class="vol">Volume <input id="musVol" type="range" min="0" max="100" step="5"></label></div></section>
     <span id="gsum" hidden></span>
     <p class="credit">Facts: Wikidata. Images: Wikimedia Commons (public domain). Notes and close-up details: written by Claude and checked against museum and scholarly sources, listed with each painting. Room introductions: written by Claude.</p>
    </div>
@@ -1375,15 +1380,45 @@ addEventListener("keydown",e=>{if(e.key==="Escape"&&!LC.id&&$("hm").classList.co
 
 // ---------- hanging plan ----------
 ["gTitle","gFor","gFrom"].forEach((k,i)=>{const f=["title","forN","fromN"][i];$(k).value=G[f]||"";$(k).oninput=e=>{G[f]=e.target.value;save();renderGalSw()}});
+const TW={white:"#ebe8e2",chalk:"#ebe5da",brick:"#8a4a34",oldbrick:"#b99a8a",travertine:"#e3d8c2",whitebrick:"#e4e1da",concrete:"#8e8c88",timber:"#cdb48c",plaster:"#d9cdb4"},TF={concrete:"#8d8b87",polished:"#a29f99",slab:"#6f6d69",darkboards:"#3b271a",checker:"#8a8782",marble:"#e3e1dc",marble2:"#b9bec3",travertine:"#d9ccb0",terrazzo2:"#d6cdbd",zigzag:"#b07a3a",oak:"#cdb58f",herring:"#9a7448",terrazzo:"#d9d3c8",encaustic:"#b5472f",chevron:"#6b4a2c",boards:"#7a5534",carpet:"#5b2326"},TFR={gilt:"#c9a24a",black:"#1c1c1c",oak:"#b88b4a"};
+function styleThumb(k){const S=STY[k]||STY.ng,wall=S.wall==="paint"?S.paint:(TW[S.wall]||"#d9cdb4"),fl=S.floor==="carpet"?(S.carpet||"#5b2326"):(TF[S.floor]||"#7a5534"),fr=TFR[S.frame]||"#c9a24a",ce=S.ceil;
+ let x=`<svg viewBox="0 0 120 80" aria-hidden="true"><rect width="120" height="80" fill="${wall}"/><rect y="0" width="120" height="9" fill="#0002"/>`;
+ if(ce==="beams")x+=`<path d="M0 3h120M0 8h120" stroke="#222" stroke-width="2.5"/>`;if(ce==="vault")x+=`<path d="M0 12Q60 -6 120 12" fill="#fff4" stroke="#fff6"/>`;if(ce==="coffer")x+=`<path d="M20 0v9M50 0v9M80 0v9M105 0v9" stroke="#0004" stroke-width="2"/>`;if(ce==="slats")x+=`<path d="M0 2h120M0 5h120M0 8h120" stroke="#8a6a3a" stroke-width="1.6"/>`;
+ if(S.dado)x+=`<rect y="44" width="120" height="14" fill="${S.panel||"#4a2e1a"}"/><rect y="44" width="120" height="2" fill="#0004"/>`;
+ x+=`<rect y="58" width="120" height="22" fill="${fl}"/><path d="M0 58h120" stroke="#0003"/>`;
+ if(S.floor==="checker"||S.floor==="encaustic")x+=`<path d="M0 66h120M0 74h120M30 58l-12 22M60 58v22M90 58l12 22" stroke="#0003"/>`;
+ x+=`<rect x="14" y="16" width="26" height="32" fill="${fr}"/><rect x="17" y="19" width="20" height="26" fill="#6f8aa8"/><rect x="50" y="22" width="36" height="22" fill="${fr}"/><rect x="53" y="25" width="30" height="16" fill="#a8956b"/>`;
+ if(S.columns)x+=`<rect x="0" y="9" width="8" height="49" fill="#efe9dd" opacity=".9"/><rect x="112" y="9" width="8" height="49" fill="#efe9dd" opacity=".9"/>`;
+ if(S.feat==="plants")x+=`<circle cx="104" cy="54" r="8" fill="#3d7a46"/>`;if(S.arch)x+=`<path d="M92 58v-26a10 10 0 0 1 20 0v26z" fill="#0006"/>`;
+ return x+`</svg>`}
+function hangThumb(k){const r=(x,y,w,h)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="#9db4cc" stroke="#23364f" stroke-width="1.2"/>`;let b="";
+ if(k==="classic")b=r(8,26,24,30)+r(40,30,34,22)+r(82,28,28,26);
+ else if(k==="centre")b=r(8,22,24,36)+r(40,30,34,20)+r(82,26,28,28)+`<path d="M4 40h112" stroke="#c0392b" stroke-dasharray="3 3"/>`;
+ else if(k==="symmetric")b=r(44,18,32,44)+r(14,26,24,28)+r(82,26,24,28);
+ else if(k==="grid")b=[0,1,2].map(i=>[0,1].map(j=>r(10+i*36,14+j*30,30,24)).join("")).join("");
+ else if(k==="cluster")b=r(30,16,26,34)+r(58,16,30,20)+r(58,38,30,22)+r(40,52,14,12)+r(90,24,14,28);
+ else b=r(6,6,22,30)+r(30,6,34,20)+r(66,6,22,24)+r(90,6,24,28)+r(6,38,28,28)+r(36,28,24,38)+r(62,32,28,32)+r(92,36,22,28);
+ return `<svg viewBox="0 0 120 70" aria-hidden="true"><rect width="120" height="70" fill="#f2e9d8"/>${b}</svg>`}
 function renderStyles(){
  const hg=G.hang||"classic",st=G.style||"ng";
- $("hangs").innerHTML=HANG_LIST.map(([k,t,d])=>`<button data-hg="${k}" data-tip="${esc(d)}" aria-pressed="${hg===k}">${t}</button>`).join("");
- $("stys").innerHTML=STYLES.map(([k,t,d])=>`<button data-sty="${k}" data-tip="${esc(d)}" aria-pressed="${st===k}">${t}</button>`).join("");
+ $("hangs").innerHTML=HANG_LIST.map(([k,t,d])=>`<button data-hg="${k}" aria-pressed="${hg===k}" title="${esc(d)}">${hangThumb(k)}<span>${t}</span></button>`).join("");
+ $("stys").innerHTML=STYLES.map(([k,t,d])=>`<button data-sty="${k}" aria-pressed="${st===k}" title="${esc(d)}">${styleThumb(k)}<span>${t}</span></button>`).join("");
  const S=STYLES.find(x=>x[0]===st)||STYLES[0],H=HANG_LIST.find(x=>x[0]===hg)||HANG_LIST[0];
- $("styI").dataset.t=S[2];$("hangI").dataset.t=H[2]+" Each room can also be hung its own way.";
+ $("pkStyV").textContent=S[1];$("pkHangV").textContent=H[1];renderMusPick();
  $("gsum").textContent=S[1]+" · "+H[1]}
-$("hangs").onclick=e=>{const b=e.target.closest("[data-hg]");if(!b)return;G.hang=b.dataset.hg;for(const R of G.rooms){if(!R.hang){delete R.pos;delete R.lab}}save();renderPlan()};
-$("stys").onclick=e=>{const b=e.target.closest("[data-sty]");if(!b)return;G.style=b.dataset.sty;save();renderStyles()};
+const MUSMETA={bach:["♪","Baroque"],satie:["❦","Early 1900s"],pad:["☁","Ambient"],harp:["𝄞","Harp"],box:["♫","Music box"],dance:["♩","Court dance"],lull:["☾","Lullaby"],noct:["✧","Night piece"],drops:["◌","Bells"]};
+function renderMusPick(){const o=[...$("musSel").options].filter(x=>x.value!=="off"),cur=$("musSel").value;
+ $("musGrid").innerHTML=o.map(x=>{const m=MUSMETA[x.value]||MUSMETA[x.value.split("-")[0]]||["♪",""],[t,sub]=x.textContent.split(/:\s*|,\s*/,2);return `<button data-mus="${x.value}" aria-pressed="${cur===x.value}"><i class="mg">${m[0]}</i><span>${esc(x.textContent)}</span></button>`}).join("");
+ const cv=$("musSel").selectedOptions[0];$("pkMusV").textContent=cur==="off"?"Off":(cv?cv.textContent.replace(/[:,(].*$/,"").trim():"")}
+function closePops(except){for(const [b,p] of [["pkSty","popSty"],["pkHang","popHang"],["pkMus","popMus"]]){if(p===except)continue;$(p).hidden=true;$(b).setAttribute("aria-expanded","false")}document.body.classList.toggle("popOpen",!!except&&!$(except).hidden)}
+for(const [b,p] of [["pkSty","popSty"],["pkHang","popHang"],["pkMus","popMus"]])$(b).onclick=e=>{e.stopPropagation();const open=$(p).hidden;closePops(open?p:null);$(p).hidden=!open;$(b).setAttribute("aria-expanded",open);document.body.classList.toggle("popOpen",open)};
+document.addEventListener("click",e=>{if(!e.target.closest(".pkw"))closePops(null)});
+document.addEventListener("keydown",e=>{if(e.key==="Escape")closePops(null)});
+$("startMoreB").onclick=()=>{const h=$("startMore").hidden;$("startMore").hidden=!h;$("startMoreB").setAttribute("aria-expanded",h)};
+$("musGrid").onclick=e=>{const b=e.target.closest("[data-mus]");if(!b)return;$("musSel").value=b.dataset.mus;$("musSel").onchange();renderMusPick()};
+$("musOff").onclick=()=>{$("musSel").value="off";$("musSel").onchange();renderMusPick()};
+$("hangs").onclick=e=>{const b=e.target.closest("[data-hg]");if(!b)return;closePops(null);G.hang=b.dataset.hg;for(const R of G.rooms){if(!R.hang){delete R.pos;delete R.lab}}save();renderPlan()};
+$("stys").onclick=e=>{const b=e.target.closest("[data-sty]");if(!b)return;closePops(null);G.style=b.dataset.sty;save();renderStyles()};
 const PRESETS=()=>{const out=[];(STARTERS||[]).forEach((s,i)=>s.rooms.forEach((R,j)=>out.push({k:i+":"+j,label:R.name+" ("+s.title+")",R})));return out};
 
 function useGallery(s,go){const had=!isEmptyG(G);if(had){GALS[AI]=G;GALS.push(null);AI=GALS.length-1}G={title:s.title,style:s.style||G.style||"ng",hang:s.hang||G.hang||"classic",forN:G.forN,fromN:G.fromN,rooms:s.rooms.map(R=>Object.assign({},R,{items:R.items.filter(id=>BY[id])}))};act=0;GALS[AI]=G;syncInputs();changed();setStart("own");if(go)setTab("plan");toast(had?`“${s.title}” is copied as a new gallery. Your other gallery is kept.`:`“${s.title}” is copied. Change anything you like.`)}
@@ -1462,7 +1497,7 @@ const WALL_HINT=(w,first)=>({L:"Standing in the room, the entrance is on your le
 function renderRoom(){
  const k=act,R=G.rooms[k];if(!R){$("rp").innerHTML="";return}
  const last=R.items.length?isLastRoom(R):k===G.rooms.length-1,first=R.items.length?isFirstRoom(R):k===0,lay=layoutRoom(R,G,last);
- const wl=ARRI.wall,len=wallLen(lay,wl),inner=Math.max(240,($("rp").clientWidth||420)-26-26),s=Math.min(60,inner/len);ARRI.s=s;
+ const wl=ARRI.wall,len=wallLen(lay,wl),inner=Math.max(240,($("rp").clientWidth||420)-26-26),s=Math.min(120,inner/len);ARRI.s=s;
  const pre=PRESETS(),q=ARRI.q.toLowerCase();
  let setsHTML="";if(ARRI.sets){const groups={};for(const p of pre){const g=p.label.replace(/^.*\((.*)\)$/,"$1");const txt=(p.R.name+" "+g+" "+p.R.items.map(id=>BY[id]?BY[id].a||"":"").join(" ")).toLowerCase();if(q&&!txt.includes(q))continue;(groups[g]=groups[g]||[]).push(p)}
   const gs=Object.keys(groups);setsHTML=`<div class="sets"><input data-setq placeholder="Search sets: artist, subject, gallery…" value="${esc(ARRI.q)}" aria-label="Search ready-made sets"><div class="sl">${gs.length?gs.map(g=>`<div class="sg">${esc(g.replace(/^The /,""))}</div>`+groups[g].map(p=>`<button class="si" data-set="${p.k}"><span class="mi">${p.R.items.filter(id=>BY[id]).slice(0,3).map(id=>`<img src="${th(id)}" alt="">`).join("")}</span><span>${esc(p.R.name)}</span><small>${p.R.items.filter(id=>BY[id]).length}</small></button>`).join("")).join(""):`<div class="none">No sets match “${esc(ARRI.q)}”.</div>`}</div></div>`}
@@ -1473,7 +1508,7 @@ function renderRoom(){
     <div class="dims"><div><span>Length</span><button data-dim="len:-1" aria-label="Shorter">−</button><b>${lay.D.toFixed(1)} m</b><button data-dim="len:1" aria-label="Longer">+</button></div>
      <div><span>Width</span><button data-dim="wd:-0.5" aria-label="Narrower">−</button><b>${lay.W.toFixed(1)} m</b><button data-dim="wd:0.5" aria-label="Wider">+</button></div>
      <div><span>Height</span><button data-dim="ht:-0.2" aria-label="Lower ceiling">−</button><b>${lay.ST.H.toFixed(1)} m</b><button data-dim="ht:0.2" aria-label="Higher ceiling">+</button></div></div></div></div>
-   <div class="welev">${wallHTML(lay,R,wl,s,last,first)}</div>
+   <div class="wsw" role="group" aria-label="Choose a wall">${["L","R","E","F"].map(w=>`<button type="button" data-wsel="${w}" aria-pressed="${w===wl}">${WALL_NAME[w]}</button>`).join("")}</div><div class="welev">${wallHTML(lay,R,wl,s,last,first)}</div>
    <p class="bad" hidden>Some paintings overlap each other, the door or a panel (outlined in red).</p>
    <p class="fnote">Drag a painting to move it along or up the wall. Drag it onto another wall on the plan to move it there. Arrow keys nudge a selected painting by 10 cm.</p>
    <div class="rwbtns">${R.pos?`<button data-auto>↺ Back to automatic</button>`:""}<button data-arr>Hanging style, frames, lighting, introduction · all walls…</button></div></section>
@@ -1492,6 +1527,7 @@ function stepDim(k,kind,dv){const R=G.rooms[k],st=STY[G.style]||STY.ng,lay=layou
 wallDrag($("rp"),()=>({k:act,s:ARRI.s,plan:$("rp").querySelector(".rplan"),redraw:w=>{if(w)ARRI.wall=w;renderBP();renderRoom()}}));
 $("rp").addEventListener("click",e=>{const R=G.rooms[act];if(!R)return;let t;
  if(t=e.target.closest("[data-pw]")){ARRI.wall=t.dataset.pw;renderRoom();return}
+ if(t=e.target.closest("[data-wsel]")){ARRI.wall=t.dataset.wsel;renderRoom();return}
  if(t=e.target.closest("[data-dim]")){const [kd,dv]=t.dataset.dim.split(":");stepDim(act,kd,+dv);return}
  if(t=e.target.closest("[data-auto]")){delete R.pos;delete R.len;save();renderBP();renderRoom();return}
  if(t=e.target.closest("[data-sets]")){ARRI.sets=!ARRI.sets;renderRoom();if(ARRI.sets){const i=$("rp").querySelector("[data-setq]");if(i)i.focus()}return}
@@ -1503,13 +1539,20 @@ $("rp").addEventListener("click",e=>{const R=G.rooms[act];if(!R)return;let t;
 function addRoomQuiet(){G.rooms.push({name:"Room "+["one","two","three","four","five","six","seven","eight"][G.rooms.length],c:G.rooms.length%COLORS.length,items:[]})}
 $("rp").addEventListener("input",e=>{if(e.target.matches("[data-setq]")){ARRI.q=e.target.value;const pos=e.target.selectionStart;renderRoom();const i=$("rp").querySelector("[data-setq]");if(i){i.focus();i.setSelectionRange(pos,pos)}}});
 $("rp").addEventListener("dragstart",e=>{const t=e.target.closest&&e.target.closest(".t[data-tid]");if(!t)return;e.dataTransfer.setData("text/plain","mv:"+act+":"+t.dataset.tid);e.dataTransfer.effectAllowed="move"});
+function renderTabs(){const T=$("roomTabs");if(!T)return;
+ T.innerHTML=G.rooms.map((R,k)=>`<button class="rt" role="tab" data-rt="${k}" aria-selected="${k===act}" title="${esc(R.name||"Room "+(k+1))}"><span>${esc(R.name||"Room "+(k+1))}</span><small>${R.items.length}</small></button>`).join("")+(G.rooms.length<MAXR?`<button class="rt add" type="button" data-rtadd aria-label="Add a room" title="Add a room">＋</button>`:"");
+ const on=T.querySelector('[aria-selected="true"]');if(on&&T.scrollWidth>T.clientWidth)on.scrollIntoView({block:"nearest",inline:"center"})}
+$("roomTabs").addEventListener("click",e=>{const a=e.target.closest("[data-rtadd]");if(a){addRoom();return}const b=e.target.closest("[data-rt]");if(!b||+b.dataset.rt===act)return;act=+b.dataset.rt;ARRI.mv=null;ARRI.sets=false;renderPlan()});
+$("roomTabs").addEventListener("dragover",e=>{const g=e.target.closest("[data-rt]");for(const x of $("roomTabs").querySelectorAll(".rt"))x.classList.toggle("dropon",x===g);if(g)e.preventDefault()});
+$("roomTabs").addEventListener("dragleave",()=>{for(const x of $("roomTabs").querySelectorAll(".rt"))x.classList.remove("dropon")});
+$("roomTabs").addEventListener("drop",e=>{const g=e.target.closest("[data-rt]");for(const x of $("roomTabs").querySelectorAll(".rt"))x.classList.remove("dropon");if(!g)return;e.preventDefault();const d=(e.dataTransfer.getData("text/plain")||"").split(":");if(d[0]!=="mv")return;moveItem(+d[1],d[2],+g.dataset.rt)});
 function renderPlan(){
  const n=total();renderStyles();renderGalSw();$("tCount").textContent=n?`(${n})`:"";
  $("walkBtn").disabled=$("shareBtn").disabled=n===0;
  if(act>=G.rooms.length)act=G.rooms.length-1;
  $("rN").textContent=G.rooms.length+(G.rooms.length>1?" rooms":" room");
  $("rMinus").disabled=G.rooms.length<=1;$("rPlus").disabled=G.rooms.length>=MAXR;
- renderBP();renderRoom()}
+ renderBP();renderRoom();renderTabs()}
 new ResizeObserver(()=>renderBP()).observe($("bp"));
 function addRoom(){if(G.rooms.length>=MAXR)return;G.rooms.push({name:"Room "+["one","two","three","four","five","six","seven","eight"][G.rooms.length],c:G.rooms.length%COLORS.length,items:[]});act=G.rooms.length-1;changed()}
 $("rPlus").onclick=addRoom;
@@ -2779,5 +2822,58 @@ fetch("library.json",{cache:"no-cache"}).then(r=>r.json()).then(async data=>{
 renderPlan();
 }
 </script>
+<style id="draft">
+/* architect's drawing board: blueprint paper, ink lines, handwriting */
+#plan{--bg:#e3edf6;--bg2:#fbfdff;--bg3:#d3e3f1;--ink:#23364f;--mute:#4f6683;--gilt:#1f5fbf;--line:#23364f;--hand:"Patrick Hand","Caveat","Segoe Print","Bradley Hand",cursive;--head:"Caveat","Patrick Hand","Segoe Print",cursive;
+ background-color:#dfe9f2;background-image:linear-gradient(#b3cbe0 1px,transparent 1px),linear-gradient(90deg,#b3cbe0 1px,transparent 1px),linear-gradient(#c8dbea 1px,transparent 1px),linear-gradient(90deg,#c8dbea 1px,transparent 1px);background-size:96px 96px,96px 96px,16px 16px,16px 16px;font-family:var(--hand);font-size:18px}
+#plan *{font-family:var(--hand)}
+#planBar h2,#plan h3,.hand,.rt.add{font-family:var(--head)!important;font-weight:700}
+#planBar h2{font-size:38px;color:var(--ink)}#planSub{font-size:17px}
+#plan .nbs{border:2px solid var(--ink);border-radius:4px;box-shadow:3px 4px 0 #23364f22;background:#fbfdff}
+#plan .btn,#plan .field input,#plan select{border:1.5px solid var(--ink);border-radius:6px;font-size:17px}
+#planIn{display:grid;grid-template-columns:1fr;grid-template-areas:"start" "rooms" "credit";gap:16px;max-width:1700px}
+#secStart{grid-area:start;padding:10px 14px}#secRooms{grid-area:rooms;padding:0;background:none;border:0;box-shadow:none;gap:0}
+.strip{display:flex;gap:12px;align-items:flex-end;flex-wrap:wrap}
+.strip .nm{flex:1 1 260px;min-width:200px}.strip .nm label{font-family:var(--head);font-size:20px}.strip .nm input{font-size:30px;font-family:var(--head);font-weight:700;min-height:48px}
+.pkw{position:relative}
+.pk{display:grid;grid-template-columns:1fr auto;grid-template-rows:auto auto;column-gap:10px;align-items:center;text-align:left;min-height:54px;min-width:150px;padding:4px 12px;background:#fff;border:1.5px solid var(--ink);border-radius:6px;color:var(--ink)}
+.pk small{grid-column:1;font-size:14px;color:var(--mute);line-height:1}.pk b{grid-column:1;font-size:18px;font-weight:400;white-space:nowrap;max-width:190px;overflow:hidden;text-overflow:ellipsis}.pk .car{grid-row:1/3;grid-column:2}
+.pk[aria-expanded=true]{background:#e3edff;box-shadow:0 0 0 2px var(--gilt)}
+.pop{position:absolute;z-index:60;top:calc(100% + 6px);left:0;width:min(560px,92vw);background:#fbfdff;border:2px solid var(--ink);border-radius:6px;box-shadow:6px 8px 0 #23364f33;padding:10px}
+.pop[hidden]{display:none}.pophd{font-family:var(--head);font-size:24px;color:var(--gilt);margin-bottom:6px}
+.pgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.pgrid.g2{grid-template-columns:repeat(3,1fr)}
+.pgrid button{display:grid;gap:3px;padding:4px;border:2px solid #9db4cc;border-radius:6px;background:#fff;color:var(--ink);font-size:16px;line-height:1.1;text-align:center}
+.pgrid button svg{width:100%;height:auto;display:block;border-radius:3px}
+.pgrid button:hover{border-color:var(--gilt)}.pgrid button[aria-pressed=true]{border-color:var(--gilt);box-shadow:0 0 0 2px var(--gilt);background:#e3edff}
+.pgrid .mg{display:grid;place-items:center;height:56px;font-size:30px;font-style:normal;background:#e3edff;border-radius:3px}
+.pfoot{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:8px}
+#startMore{display:grid;gap:10px;margin-top:10px;padding-top:10px;border-top:1.5px dashed #9db4cc}#startMore[hidden]{display:none}
+/* folder tabs */
+#roomTabs{display:flex;gap:3px;align-items:flex-end;overflow-x:auto;padding:6px 4px 0;scrollbar-width:thin}
+.rt{flex:none;display:flex;gap:6px;align-items:baseline;max-width:210px;padding:7px 18px 5px;border:2px solid var(--ink);border-bottom:none;border-radius:12px 12px 0 0;background:#c5d9ec;color:var(--ink);font-size:19px;margin-top:6px;position:relative}
+.rt span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.rt small{font-size:14px;color:var(--mute)}
+.rt[aria-selected=true]{background:#fbfdff;margin-top:0;padding-top:13px;font-weight:700;z-index:2;margin-bottom:-2px;padding-bottom:7px}
+.rt.dropon{background:#ffe9a8}.rt.add{background:#dfe9f2;font-size:26px;padding:2px 16px}
+#roomsWrap{display:grid;grid-template-columns:minmax(250px,330px) minmax(0,1fr);gap:14px;align-items:start;background:#fbfdff;border:2px solid var(--ink);border-radius:0 4px 4px 4px;padding:12px;position:relative;z-index:1;box-shadow:3px 4px 0 #23364f22}
+#bpBox{background:#fff;border:1.5px dashed #6d8bab;border-radius:4px;position:sticky;top:8px}
+#rp{background:none;border:0;padding:0}
+#plan .rwalls{border:0;padding:0;background:none}
+.rwrow{grid-template-columns:auto 1fr}
+.wsw{display:flex;gap:4px;flex-wrap:wrap}.wsw button{min-height:38px;padding:0 14px;border:1.5px solid var(--ink);border-radius:6px 6px 0 0;background:#e3edf6;font-size:17px;color:var(--ink)}.wsw button[aria-pressed=true]{background:#e3edff;box-shadow:0 0 0 2px var(--gilt);font-weight:700}
+.welev{background:#f2e9d8;border:1.5px dashed #6d8bab;padding:14px 8px;border-radius:4px}
+.credit{font-size:15px}
+@media(max-width:1100px){#roomsWrap{grid-template-columns:1fr}#bpBox{position:static}}
+@media(max-width:700px){
+ #planBar h2{font-size:30px}
+ .strip{gap:6px}.strip .nm{flex:1 1 100%}.pkw{flex:1 1 0}.pk{min-width:0;width:100%;padding:4px 8px}.pk b{max-width:96px;font-size:16px}.pk small{font-size:12px}
+ .strip .more{flex:1 1 100%}
+ body.popOpen::after{content:"";position:fixed;inset:0;background:#0007;z-index:55}
+ .pop{position:fixed;left:0;right:0;bottom:0;top:auto;width:auto;max-height:78vh;overflow-y:auto;border-radius:14px 14px 0 0;border-width:3px 0 0;z-index:60;padding-bottom:calc(10px + env(safe-area-inset-bottom))}
+ .pgrid{gap:6px}.pgrid button{font-size:14px;padding:3px}
+ #roomsWrap{padding:8px;border-radius:0}
+ .rt{font-size:17px;padding:6px 12px 4px;max-width:150px}
+ .rwrow{grid-template-columns:1fr}
+}
+</style>
 </body>
 </html>
