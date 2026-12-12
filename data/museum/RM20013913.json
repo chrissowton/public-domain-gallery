@@ -1,0 +1,49 @@
+{
+ "id": "RM20013913",
+ "src": "rijks",
+ "museum": "Rijksmuseum",
+ "acc": "SK-A-5124",
+ "url": "https://www.rijksmuseum.nl/en/collection/object/SK-A-5124--829e0ee2d1f7e1fe73502150a12c6984",
+ "title": "Portrait of Moses ter Borch as a Two-Year-Old",
+ "date": "in or after 1667",
+ "y0": 1667,
+ "y1": 1667,
+ "culture": [
+  "Dutch"
+ ],
+ "tech": "",
+ "dept": "",
+ "tomb": "",
+ "dim": "support: height 56.2 cm x width 45 cm x height 55 cm x width 43.8 cm x depth 1.5 cm",
+ "dims": {
+  "unframed": {
+   "height": 0.562,
+   "width": 0.45
+  }
+ },
+ "desc": "Moses ter Borch died in the Second Anglo-Dutch War at the age of 22. Shortly thereafter, his older sister Gesina painted a portrait of him as a two-year-old as a memento and tribute. We see him beating a drum, surrounded by toy weapons that allude to the virtues of courage and patriotism. The message seems to be that he was fearless, even as a toddler.",
+ "prov": [],
+ "ins": [
+  "inscription: ‘Aº. i647. / Aetatis. suæ . 2 .’",
+  "signature: ‘Gesina Ter Borch’"
+ ],
+ "exh": [],
+ "dyk": "",
+ "credit": "Purchased with the support of the Women of the Rijksmuseum Fund",
+ "creators": [
+  {
+   "description": "Gesina ter Borch (1633–1690)",
+   "role": "painter",
+   "attr": "painter: Gesina ter Borch, Zwolle",
+   "birth_year": "1633",
+   "death_year": "1690",
+   "rid": "21022056"
+  }
+ ],
+ "img": "https://iiif.micr.io/oVLSQ/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": [
+  "canvas",
+  "oil paint (paint)"
+ ]
+}

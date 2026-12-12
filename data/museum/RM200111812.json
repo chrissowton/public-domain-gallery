@@ -1,0 +1,49 @@
+{
+ "id": "RM200111812",
+ "src": "rijks",
+ "museum": "Rijksmuseum",
+ "acc": "SK-A-646",
+ "url": "https://www.rijksmuseum.nl/en/collection/object/SK-A-646--a1bdc80b35902abef0e3c57d3d06d8ad",
+ "title": "The Entrance to the Park of Saint-Cloud, Paris",
+ "date": "1809",
+ "y0": 1809,
+ "y1": 1809,
+ "culture": [
+  "Dutch"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "height 100 cm x width 130 cm",
+ "dims": {
+  "unframed": {
+   "height": 1.0,
+   "width": 1.3
+  }
+ },
+ "desc": "Kleijn spent two years in Paris on a grant from King Louis Napoleon. During his time in Paris, he painted the park of the Château de Saint-Cloud, to the west of the city. The low sun casts long shadows across the sandy ground. Behind the trees is the River Seine, with the Pont de Sèvres in the distance. The strolling figures are dwarfed by the imposing rows of trees.",
+ "prov": [],
+ "ins": [
+  "inscription: ‘Tableau de Mr P.R.Kleyn representant l'entrée du Parc de St. Cloud. Faict pour le Roi d'Hollande selon le règlement des pensionnaires le 2 Octobre 1809’",
+  "signature and date: ‘PRKleyn 1809’"
+ ],
+ "exh": [],
+ "dyk": "",
+ "credit": "",
+ "creators": [
+  {
+   "description": "Pieter Rudolph Kleijn (1785–1816)",
+   "role": "painter",
+   "attr": "painter: Pieter Rudolph Kleijn, Paris",
+   "birth_year": "1785",
+   "death_year": "1816",
+   "rid": "2101967"
+  }
+ ],
+ "img": "https://iiif.micr.io/KyXjf/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": [
+  "canvas",
+  "oil paint (paint)"
+ ]
+}
