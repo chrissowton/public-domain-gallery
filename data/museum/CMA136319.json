@@ -1,0 +1,81 @@
+{
+ "id": "CMA136319",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1960.197",
+ "url": "https://clevelandart.org/art/1960.197",
+ "title": "Buddha of Infinite Life and Light (Amida Nyorai)",
+ "date": "1269",
+ "y0": 1269,
+ "y1": 1269,
+ "culture": [
+  "Japan, Kamakura period (1185–1333)"
+ ],
+ "tech": "Cypress with lacquer, color, gold, cut gold, rock-crystal inlaid eyes, and quartz",
+ "dept": "Japanese Art",
+ "tomb": "Buddha of Infinite Life and Light (Amida Nyorai) (阿弥陀如来像), 1269. Kōshun (Japanese, active mid-1200s), assisted by Koshin (Japanese, active mid-1200s), assisted by Joshun (Japanese, active mid-1200s). Cypress with lacquer, color, gold, cut gold, rock-crystal inlaid eyes, and quartz; overall: 94.6 cm (37 1/4 in.). The Cleveland Museum of Art, John L. Severance Fund, 1960.197",
+ "dim": "Overall: 94.6 cm (37 1/4 in.)",
+ "dims": {
+  "overall": {
+   "height": 0.946,
+   "height_inch": 37,
+   "height_inch_fraction": 0.25
+  }
+ },
+ "desc": "This ornate Buddha Amida stands in a posture of welcome, greeting the dying who will accompany him back to his Pure Land. Documents inserted into the sculpture’s hollow core around the time of its creation include a copy of the sacred text <em>Amida Sutra</em>, a register of donors who desired to be joined together in generating karmic merit (<em>kechien</em>) through the creation and dedication of the sculpture, and a record asserting that the image was completed over the course of 33 days in 1269 at Shitennōji Temple in Osaka.",
+ "prov": [
+  "Shitenno-ji Temple, Osaka, Japan",
+  "(Mayuyama and Company, Tokyo, Japan, sold to the Cleveland Museum of Art)",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [],
+ "exh": [
+  "<i>Year in Review - Nineteen Hundred Sixty</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (November 30, 1960-January 1, 1961).",
+  "<i>Juxtapositions</i>. The Cleveland Museum of Art, Cleveland, OH (September 11-October 10, 1965).",
+  "<i>Streams and Mountains Without End: Asian Art and the Legacy of Sherman E. Lee at the Cleveland Museum of Art</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 27-August 23, 2009).",
+  "<i>Japanese Gallery 235 Rotation - July 2017-January 2018</i>. The Cleveland Museum of Art (organizer) (July 15, 2017-January 2, 2018).",
+  "<em>One Thousand Years of Japanese Art (650-1650) from The Cleveland Museum of Art. </em>Japan House Gallery, New York, NY (March 19-May 17, 1981)."
+ ],
+ "dyk": "The lead sculptor was Kōshun, who had been granted the lofty title “Bridge of the Law.”",
+ "credit": "John L. Severance Fund",
+ "creators": [
+  {
+   "id": 33725,
+   "description": "Kōshun (Japanese, active mid-1200s)",
+   "extent": null,
+   "qualifier": null,
+   "role": "artist",
+   "biography": null,
+   "name_in_original_language": null,
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1
+  },
+  {
+   "id": 33728,
+   "description": "Koshin (Japanese, active mid-1200s)",
+   "extent": null,
+   "qualifier": "assisted by",
+   "role": "artist",
+   "biography": null,
+   "name_in_original_language": null,
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 2
+  },
+  {
+   "id": 33731,
+   "description": "Joshun (Japanese, active mid-1200s)",
+   "extent": null,
+   "qualifier": "assisted by",
+   "role": "artist",
+   "biography": null,
+   "name_in_original_language": null,
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 3
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1960.197/1960.197_print.jpg",
+ "find": ""
+}
