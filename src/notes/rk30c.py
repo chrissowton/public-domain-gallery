@@ -1,0 +1,16 @@
+N={}
+def sp(x,y,r,t,d): return dict(x=x,y=y,r=r,t=t,d=d)
+
+N['RM20028274']=dict(src=[["Rijksmuseum: Brook in the Woods near Oosterbeek", "https://www.rijksmuseum.nl/en/collection/object/SK-A-2275--8338c23f6138e22a3815f819d8ae6da9"]],about="This sketch dates from Matthijs Maris's formative years, when he spent summers working together with his brother Jacob in the vicinity of Oosterbeek. The wooded hills on the edge of the Rhine Valley were full of picturesque spots.\nThis idyllic scene strikes one as still Romantic, but Maris took great pains to observe and render accurately the fall of sunlight on the flowing water. A shallow brook winds down out of dark woods between mossy banks and ferns. The sketch is signed with the initials MM.",spots=[
+sp(0.65,0.8,0.18,"The sunlit brook","Sunlight falls on the flowing water of the shallow brook in bright, pale patches. Maris took great pains to render this accurately and with care."),
+sp(0.3,0.15,0.2,"The dark canopy of the trees","Heavy green foliage of tall trees closes over the brook at the top of the sketch. The wooded hills were full of picturesque spots to paint."),
+sp(0.15,0.35,0.15,"The tree trunk","A thick dark tree trunk rises at the left beside the path in the shade. It frames the idyllic scene in a Romantic way."),
+sp(0.8,0.55,0.15,"The mossy bank","A bank of moss, grass and ferns slopes toward the water at the right in warm browns and greens, lit by the sun from above."),
+sp(0.15,0.85,0.12,"The reddish bank at the left","Reddish earth and plants line the left bank in the foreground of the sketch. Maris worked here in summer with his brother Jacob near Oosterbeek.")])
+
+N['RM20028278']=dict(src=[["Rijksmuseum: Meadow with Cows by the Water", "https://www.rijksmuseum.nl/en/collection/object/SK-A-2428--f5a3a83bd627fd611963404fd295dad4"]],about="A vast polder, cows in the meadow and, in the background, a windmill: these have been the hallmarks of the Dutch countryside since the seventeenth century. Such landscapes with cows near a ditch were Willem Maris's speciality.\nHe especially lavished attention on the atmosphere and, indeed, the warmth of a summer day is almost palpable in this painting. Cows stand at the water's edge in a wet meadow with a thin tree and a small windmill on the horizon, under a pale hazy sky. It is signed Willem Maris.",spots=[
+sp(0.48,0.74,0.12,"The brown cow","A brown cow stands at the edge of the water in the meadow, with its head lowered. Such landscapes with cows were Willem Maris's speciality."),
+sp(0.7,0.75,0.08,"The dark cow","A darker cow stands to the right of the first one, reflected in the ditch below. Cows near a ditch are hallmarks of the countryside."),
+sp(0.35,0.62,0.08,"The windmill","A small windmill rises on the far horizon beside a thin tree. A windmill in the background is typical of the flat Dutch polder."),
+sp(0.5,0.25,0.3,"The hazy summer sky","A pale, hazy sky with thin wisps of cloud fills the upper two-thirds of the picture. The warmth of a summer day is almost palpable here."),
+sp(0.35,0.88,0.15,"The wet meadow","Green grass, marshy ground and still water fill the foreground of the picture. Maris lavished attention on the atmosphere over the vast polder here.")])
