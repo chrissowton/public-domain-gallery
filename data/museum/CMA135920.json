@@ -1,0 +1,63 @@
+{
+ "id": "CMA135920",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1959.42",
+ "url": "https://clevelandart.org/art/1959.42",
+ "title": "Saint Lawrence",
+ "date": "1502–8",
+ "y0": 1502,
+ "y1": 1508,
+ "culture": [
+  "Germany, Würzburg, 16th century"
+ ],
+ "tech": "lindenwood with polychromy and gilding",
+ "dept": "Medieval Art",
+ "tomb": "Saint Lawrence, 1502–8. Tilman Riemenschneider (German, active Würzburg, c. 1460–1531). Lindenwood with polychromy and gilding; overall: 93.8 x 38.5 x 21.8 cm (36 15/16 x 15 3/16 x 8 9/16 in.). The Cleveland Museum of Art, Leonard C. Hanna Jr. Fund, 1959.42",
+ "dim": "Overall: 93.8 x 38.5 x 21.8 cm (36 15/16 x 15 3/16 x 8 9/16 in.)",
+ "dims": {
+  "overall": {
+   "height": 0.938,
+   "height_inch": 36,
+   "height_inch_fraction": 0.9375,
+   "width": 0.385,
+   "width_inch": 15,
+   "width_inch_fraction": 0.1875,
+   "depth": 0.218,
+   "depth_inch": 8,
+   "depth_inch_fraction": 0.5625
+  }
+ },
+ "desc": "This sculpture, along with that of Saint Stephen (1959.43), and two female saints preserved in Frankfurt (Historisches Museum), are believed to be the remaining fragments of a large altarpiece carved by Riemenschneider for the Dominican convent in Rothenburg in Franconia (demolished in 1813). Saints Stephen and Lawrence both wear the dalmatic to indicate their status as deacons in the early church. Each holds a symbol of his martyrdom; here, Saint Lawrence holds a grill to indicate his death by burning. Late Gothic Style Art in Germany through the early 1500s remained firmly anchored in the late Gothic style with its associated interests in realism. Riemenschneider was one of the most prolific and versatile sculptors of this style, a recognized master in both stone and wood. His flourishing workshop employed as many as 40 apprentices in sculpting, woodcarving, and painting. His sculptures are noted for the dreamy, melancholy, and introspective quality in their expressions, as well as their remarkable attention to detail.",
+ "prov": [
+  "Richard von Passavant-Gontard, Frankfurt-am-Main, Germany",
+  "C. von Pannwitz, Bennebroek, The Netherlands",
+  "(Rosenberg & Stiebel, Inc., New York, NY, sold to the Cleveland Museum of Art)",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [],
+ "exh": [
+  "<i>Traditions and Revisions: Themes from the History of Sculpture</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (September 24-November 16, 1975).",
+  "<i>Tilman Riemenschneider:  Master Sculptor of the Late Middle Ages</i>. National Gallery of Art, Landover, MD (organizer) (October 3, 1999-January 9, 2000); The Metropolitan Museum of Art, New York, NY (February 7-May 14, 2000).",
+  "<i>Sacred Gifts and Worldly Treasures: Medieval Masterworks from the Cleveland Museum of Art</i>. J. Paul Getty Museum, Los Angeles, CA (October 30, 2007-January 20, 2008)."
+ ],
+ "dyk": "Before Riemenschneider finally settled in Würzburg, Germany, in 1484, he traveled to Strasbourg and Colmar, where he became acquainted with the works of the engraver Martin Schongauer.",
+ "credit": "Leonard C. Hanna Jr. Fund",
+ "creators": [
+  {
+   "id": 9821,
+   "description": "Tilman Riemenschneider (German, active Würzburg, c. 1460–1531)",
+   "extent": null,
+   "qualifier": null,
+   "role": "artist",
+   "biography": null,
+   "name_in_original_language": null,
+   "death_year": "1531",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1959.42/1959.42_print.jpg",
+ "find": ""
+}

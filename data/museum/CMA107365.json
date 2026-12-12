@@ -1,0 +1,57 @@
+{
+ "id": "CMA107365",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1925.1343",
+ "url": "https://clevelandart.org/art/1925.1343",
+ "title": "Angel from a Tomb",
+ "date": "1330–50",
+ "y0": 1325,
+ "y1": 1335,
+ "culture": [
+  "Italy"
+ ],
+ "tech": "marble",
+ "dept": "Medieval Art",
+ "tomb": "Angel from a Tomb, 1330–50. Workshop of Tino di Camaino (Italian, c. 1285–1337). Marble; overall: 99.7 x 63.2 x 20.3 cm (39 1/4 x 24 7/8 x 8 in.). The Cleveland Museum of Art, Gift of the John Huntington Art and Polytechnic Trust, 1925.1343",
+ "dim": "Overall: 99.7 x 63.2 x 20.3 cm (39 1/4 x 24 7/8 x 8 in.)",
+ "dims": {
+  "overall": {
+   "height": 0.997,
+   "height_inch": 39,
+   "height_inch_fraction": 0.25,
+   "width": 0.632,
+   "width_inch": 24,
+   "width_inch_fraction": 0.875,
+   "depth": 0.203,
+   "depth_inch": 8,
+   "depth_inch_fraction": 0.0
+  }
+ },
+ "desc": "Tino da Camaino was active in Siena, Pisa, and Florence after 1311 where he established his reputation as an important and gifted sculptor. In 1323 he was summoned to the Angevin court at Naples, probably by King Robert of Anjou to work on the sepulchral monument of the king's daughter-in-law, Catherine of Austria. During the remainder of his life, Tino created a remarkable series of tomb sculptures in Naples. This pair of marble angels most likely represents the work of a member of Tino's workshop produced for one of these Neapolitan tombs, either during the final years of the master's life, or else independently after Tino's death in 1337.",
+ "prov": [],
+ "ins": [],
+ "exh": [
+  "<i>Florence and the Arts: Five Centuries of Patronage</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (July 13-September 19, 1971)."
+ ],
+ "dyk": "",
+ "credit": "Gift of the John Huntington Art and Polytechnic Trust",
+ "creators": [
+  {
+   "id": 9509,
+   "description": "Tino di Camaino (Italian, c. 1285–1337)",
+   "extent": null,
+   "qualifier": "workshop of",
+   "role": "artist",
+   "biography": null,
+   "name_in_original_language": null,
+   "birth_year": "1285",
+   "death_year": "1337",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1925.1343/1925.1343_print.jpg",
+ "find": ""
+}

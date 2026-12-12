@@ -1,0 +1,74 @@
+{
+ "id": "CMA119143",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1940.129",
+ "url": "https://clevelandart.org/art/1940.129",
+ "title": "Mourner from the Tomb of John the Fearless and Margaret of Bavaria",
+ "date": "1443–45",
+ "y0": 1443,
+ "y1": 1445,
+ "culture": [
+  "Spanish, Burgundy, Dijon, 15th century"
+ ],
+ "tech": "salins alabaster",
+ "dept": "Medieval Art",
+ "tomb": "Mourner from the Tomb of John the Fearless and Margaret of Bavaria, 1443–45. Jean de la Huerta (Spanish, active Burgundy, 1431–62). Salins alabaster; overall: 41 x 20.3 x 12.4 cm (16 1/8 x 8 x 4 7/8 in.). The Cleveland Museum of Art, Purchase from the J. H. Wade Fund, 1940.129",
+ "dim": "Overall: 41 x 20.3 x 12.4 cm (16 1/8 x 8 x 4 7/8 in.)",
+ "dims": {
+  "overall": {
+   "height": 0.41,
+   "height_inch": 16,
+   "height_inch_fraction": 0.125,
+   "width": 0.203,
+   "width_inch": 8,
+   "width_inch_fraction": 0.0,
+   "depth": 0.124,
+   "depth_inch": 4,
+   "depth_inch_fraction": 0.875
+  }
+ },
+ "desc": "This monklike figure has a variously textured monochrome surface. Alabaster’s softness made it easy to carve details like the fabric and fur of the mourner’s robe and the codex pages in his hand. This is one of 40 mourners from an elaborate funeral procession beneath an intricately carved alabaster arcade.<br><br>This mourner comes from the monastery of Champmol near Dijon, which became a primary burial place for Burgundian dukes. The sculpture was part of the tomb of John the Fearless (1371–1419), commissioned by his son Philip the Good (1396–1467), modeled after the earlier monument for Philip the Bold.",
+ "prov": [
+  "M. M. Hocquart, Dijon, France",
+  "Vicomte Edouard de Broissia & son, Georges (d. 1875), Dijon, France",
+  "(M. Legay, Nancy, sold to Charles Stein)",
+  "(Charles Stein, Paris, France)",
+  "Baron Arthur de Schickler, Paris, France",
+  "Count de Pourtales, Paris, France",
+  "(Duveen Bros., Paris, France)",
+  "Clarence Mackay (d. 1939), New York, NY",
+  "(Jacques Seligmann, New York, NY, sold to the Cleveland Museum of Art)",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [],
+ "exh": [
+  "<i>The Silver Jubilee Exhibition</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 23-September 28, 1941).",
+  "<i>Treasures of Medieval France</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (November 16, 1966-January 29, 1967).",
+  "<i>The Scholar in Art</i>. The Cleveland Museum of Art, Cleveland, OH (April 19-28, 1968).",
+  "<i>Dukes and Angels: Art from the Court of Burgundy (1364-1419)</i>. Musée des Beaux-Arts, Dijon, Dijon, France (May 27-September 15, 2004); The Cleveland Museum of Art, Cleveland, OH (organizer) (October 24, 2004-January 9, 2005).",
+  "<i>Sacred Gifts and Worldly Treasures: Medieval Masterworks from the Cleveland Museum of Art</i>. National Museum of Bavaria, Munich, Germany (May 10-September 16, 2007); J. Paul Getty Museum, Los Angeles, CA (October 30, 2007-January 20, 2008); Frist Art Museum, Nashville, TN (February 13-June 7, 2009).",
+  "<i>The Mourners: Medieval Tomb Sculptures from the Court of Burgundy</i>. The Metropolitan Museum of Art, New York, NY (March 1-May 23, 2010); Saint Louis Art Museum, St. Louis, MO (June 20-September 12, 2010); The Dallas Museum of Art, Dallas, TX (organizer) (October 3, 2010-January 2, 2011); Minneapolis Institute of Art, Minneapolis, MN (January 23-April 17, 2011).",
+  "<i>Riemenschneider and Late Medieval Alabaster</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (March 26-July 23, 2023).",
+  "<em>Les Pleurant dans la Sculpture du Moyen Age en Europe,</em> Musée de Dijon, Palais des États de Bourgoge, France (July 3-September 12, 1971).",
+  "<em>Deux Pleurants de Jaume Cascalle Provenant des Sepultures Royales de Poblet</em>, Musées de France, Paris (May, 1949)."
+ ],
+ "dyk": "A plaster cast of this mourner adorns the Tomb of John the Fearless and Margaret of Bavaria in Dijon, France.",
+ "credit": "Purchase from the J. H. Wade Fund",
+ "creators": [
+  {
+   "id": 9766,
+   "description": "Jean de la Huerta (Spanish, active Burgundy, 1431–62)",
+   "extent": null,
+   "qualifier": null,
+   "role": "artist",
+   "biography": null,
+   "name_in_original_language": null,
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1940.129/1940.129_print.jpg",
+ "find": ""
+}

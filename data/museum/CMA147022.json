@@ -1,0 +1,75 @@
+{
+ "id": "CMA147022",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1972.51",
+ "url": "https://clevelandart.org/art/1972.51",
+ "title": "Madonna and Child",
+ "date": "c. 1330–40",
+ "y0": 1325,
+ "y1": 1345,
+ "culture": [
+  "Italy, Florence"
+ ],
+ "tech": "marble with traces of gilding",
+ "dept": "Medieval Art",
+ "tomb": "Madonna and Child, c. 1330–40. Attributed to Andrea Pisano (Italian, c. 1295–1348/49). Marble with traces of gilding; base: 5 x 15.9 x 15.1 cm (1 15/16 x 6 1/4 x 5 15/16 in.); without base: 32.7 x 15 x 9.6 cm (12 7/8 x 5 7/8 x 3 3/4 in.). The Cleveland Museum of Art, Leonard C. Hanna Jr. Fund, 1972.51",
+ "dim": "Base: 5 x 15.9 x 15.1 cm (1 15/16 x 6 1/4 x 5 15/16 in.); without base: 32.7 x 15 x 9.6 cm (12 7/8 x 5 7/8 x 3 3/4 in.)",
+ "dims": {
+  "base": {
+   "height": 0.05,
+   "height_inch": 1,
+   "height_inch_fraction": 0.9375,
+   "width": 0.159,
+   "width_inch": 6,
+   "width_inch_fraction": 0.25,
+   "depth": 0.151,
+   "depth_inch": 5,
+   "depth_inch_fraction": 0.9375
+  },
+  "without base": {
+   "height": 0.327,
+   "height_inch": 12,
+   "height_inch_fraction": 0.875,
+   "width": 0.15,
+   "width_inch": 5,
+   "width_inch_fraction": 0.875,
+   "depth": 0.096,
+   "depth_inch": 3,
+   "depth_inch_fraction": 0.75
+  }
+ },
+ "desc": "One of the most important and beautiful sculptures that still exist by this artist, this work is believed to be the only sculpture by Andrea Pisano in the US. The attribution to Pisano is based upon a comparison with his bronze reliefs for the Baptistry doors in Florence, fully documented examples of his work. A large body of other statues and reliefs that were unquestionably produced in Andrea's workshop survive. While his style is based upon sculpture typical to Pisa, with its bulk and sense of drama, Pisano was much influenced by the art of Florentine painter Giotto (1267–1337) and by French Gothic metalwork. Pisano became master of works at Orvieto Cathedral in 1347.",
+ "prov": [
+  "William Graham, London; Lady (Kenneth) Muir MacKenzie; Hon. Mrs. Mark (Dorothea) Hambourg, Freibourg; (David Carritt, Ltd., London)."
+ ],
+ "ins": [],
+ "exh": [
+  "<i>Year in Review: 1972</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (February 27-March 18, 1973).",
+  "<i>Traditions and Revisions: Themes from the History of Sculpture</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (September 24-November 16, 1975).",
+  "<i>When Angels Bent Near the Earth to Touch Their Harps of Gold: The Christmas Story</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (December 1, 1981-January 17, 1982).",
+  "CMA 1973:  \"Year in Review 1972,\" Bulletin LX (March, 1973), cat. #13, p. 106",
+  "CMA 1975:  \"Traditions and Revisions,\" cat. #47, repr.",
+  "CMA 1981:  \"Wen Angels Bent Near the Earth to Touch Their Harps of Gold:  The Christmas Story,\" gallery A, no cat."
+ ],
+ "dyk": "",
+ "credit": "Leonard C. Hanna Jr. Fund",
+ "creators": [
+  {
+   "id": 10587,
+   "description": "Andrea Pisano (Italian, c. 1295–1348/49)",
+   "extent": null,
+   "qualifier": "attributed to",
+   "role": "artist",
+   "biography": null,
+   "name_in_original_language": null,
+   "birth_year": "1295",
+   "death_year": "1349",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1972.51/1972.51_print.jpg",
+ "find": ""
+}

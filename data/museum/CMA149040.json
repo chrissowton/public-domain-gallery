@@ -1,0 +1,60 @@
+{
+ "id": "CMA149040",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1977.181",
+ "url": "https://clevelandart.org/art/1977.181",
+ "title": "Head of a Prophet",
+ "date": "c. 1300–1325",
+ "y0": 1300,
+ "y1": 1325,
+ "culture": [
+  "Italy, Siena"
+ ],
+ "tech": "marble",
+ "dept": "Medieval Art",
+ "tomb": "Head of a Prophet, c. 1300–1325. Workshop of Giovanni Pisano (Italian, c. 1240-c. 1320). Marble; overall: 31.8 x 18.6 x 13.4 cm (12 1/2 x 7 5/16 x 5 1/4 in.). The Cleveland Museum of Art, Leonard C. Hanna Jr. Fund, 1977.181",
+ "dim": "Overall: 31.8 x 18.6 x 13.4 cm (12 1/2 x 7 5/16 x 5 1/4 in.)",
+ "dims": {
+  "overall": {
+   "height": 0.318,
+   "height_inch": 12,
+   "height_inch_fraction": 0.5,
+   "width": 0.186,
+   "width_inch": 7,
+   "width_inch_fraction": 0.3125,
+   "depth": 0.134,
+   "depth_inch": 5,
+   "depth_inch_fraction": 0.25
+  }
+ },
+ "desc": "This head exhibits many of the characteristics of the style associated with the workshop of Giovanni Pisano. These are particularly noteworthy in the sensitive carving of the haunting face and its strikingly drilled beard. The head compares favorably to the sculpture made while Giovanni was master of works at Siena Cathedral (1285-97). Recent research suggests that it may once have belonged to a full-length Old Testament prophet looming on the exterior of Siena Cathedral.",
+ "prov": [
+  "Royal Würtemberg Collections, said to have been given by King William I (1816-1864) to Würtembergisches Landesmuseum, Stuttgart; Mertz Bank of Hamburg; Dr. Salb, Hamburg; private collection; (Heim Gallery, London)."
+ ],
+ "ins": [],
+ "exh": [
+  "<i>Set in Stone: The Face in Medieval Sculpture</i>. The Metropolitan Museum of Art, New York, NY (organizer) (September 26, 2006-February 19, 2007).",
+  "Metropolitan Museum of Art (9/26/2006 - 2/19/2007):  \"Set in Stone: The Face in Medieval Sculpture\""
+ ],
+ "dyk": "",
+ "credit": "Leonard C. Hanna Jr. Fund",
+ "creators": [
+  {
+   "id": 59870,
+   "description": "Giovanni Pisano (Italian, c. 1240-c. 1320)",
+   "extent": null,
+   "qualifier": "workshop of",
+   "role": "artist",
+   "biography": null,
+   "name_in_original_language": null,
+   "birth_year": "1240",
+   "death_year": "1320",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1977.181/1977.181_print.jpg",
+ "find": ""
+}
