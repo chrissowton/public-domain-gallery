@@ -1,0 +1,49 @@
+{
+ "id": "CMA161744",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "2000.97",
+ "url": "https://clevelandart.org/art/2000.97",
+ "title": "The Skeleton of the Buses",
+ "date": "c. 1900–10",
+ "y0": 1900,
+ "y1": 1910,
+ "culture": [
+  "Mexico, 20th century"
+ ],
+ "tech": "relief etching and letterpress",
+ "dept": "Prints",
+ "tomb": "The Skeleton of the Buses, c. 1900–10. José Guadalupe Posada (Mexican, 1852–1913). Relief etching and letterpress; sheet: 39.4 x 29.3 cm (15 1/2 x 11 9/16 in.). The Cleveland Museum of Art, Gift from funds of various donors to the Department of Prints and Drawings, 2000.97",
+ "dim": "Sheet: 39.4 x 29.3 cm (15 1/2 x 11 9/16 in.)",
+ "dims": {
+  "sheet": {
+   "height": 0.394,
+   "height_inch": 15,
+   "height_inch_fraction": 0.5,
+   "width": 0.293,
+   "width_inch": 11,
+   "width_inch_fraction": 0.5625
+  }
+ },
+ "desc": "A number of 20th-century Mexican artists admired José Guadalupe Posada for reaching a broad public through striking imagery and inexpensively printed works. Posada combined image and text in his depictions of social and political issues so that they were accessible to workers, many of whom were illiterate. This print is part of a series in which he used skeletons to humorously comment on current events, such as the danger of electric trams in Mexico City. A streetcar delivers passengers to the figure of Death, who beckons them forward, suggesting that the graveyard where he stands is an inevitable stop on their journey.",
+ "prov": [
+  "(Tobey C. Moss Gallery, Los Angeles, sold to the Cleveland Museum of Art, Cleveland, OH)",
+  "Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [],
+ "exh": [
+  "A Graphic Revolution: Prints and Drawings in Latin America . The Cleveland Museum of Art, Cleveland, OH (organizer) (March 14-August 2, 2020)."
+ ],
+ "dyk": "José Guadalupe Posada used inexpensive materials and printmaking techniques designed for mass production to make his works accessible to all.",
+ "credit": "Gift from funds of various donors to the Department of Prints and Drawings",
+ "creators": [
+  {
+   "description": "José Guadalupe Posada (Mexican, 1852–1913)",
+   "role": "artist",
+   "birth_year": "1852",
+   "death_year": "1913"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/2000.97/2000.97_print.jpg",
+ "series": null
+}
