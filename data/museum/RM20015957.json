@@ -1,0 +1,49 @@
+{
+ "id": "RM20015957",
+ "src": "rijks",
+ "museum": "Rijksmuseum",
+ "acc": "SK-A-3092",
+ "url": "https://www.rijksmuseum.nl/en/collection/object/SK-A-3092--87e98bf1287055f88688a01f240f827d",
+ "title": "View of Notre Dame de Lorette and Rue Fléchier in Paris",
+ "date": "c. 1860–c. 1900",
+ "y0": 1860,
+ "y1": 1900,
+ "culture": [
+  "Dutch"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "height 73.5 cm x width 60 cm",
+ "dims": {
+  "unframed": {
+   "height": 0.735,
+   "width": 0.6
+  }
+ },
+ "desc": "In the 19th century, the city of Paris underwent a radical transformation. A completely new district was created, Nouvelle Athènes, which quickly became popular with artists. Although Vollon lived nearby, he immortalized this view from another apartment. In quick strokes, he painted the church and Rue Fléchier, the street still wet from a passing rain shower.",
+ "prov": [],
+ "ins": [
+  "dedication: ‘Esquisse à mon ami / Albert Wolff’",
+  "signature: ‘A. Volon’"
+ ],
+ "exh": [],
+ "dyk": "",
+ "credit": "J.B.A.M. Westerwoudt Bequest, Haarlem",
+ "creators": [
+  {
+   "description": "Antoine Vollon (1833–1900)",
+   "role": "painter",
+   "attr": "painter: Antoine Vollon",
+   "birth_year": "1833",
+   "death_year": "1900",
+   "rid": "2102208"
+  }
+ ],
+ "img": "https://iiif.micr.io/SfGFn/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": [
+  "canvas",
+  "oil paint (paint)"
+ ]
+}

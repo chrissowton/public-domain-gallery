@@ -1,0 +1,18 @@
+N={}
+def sp(x,y,r,t,d): return dict(x=x,y=y,r=r,t=t,d=d)
+
+N['RM20025895']=dict(src=[["Rijksmuseum: Portrait of Francisco Hurtado de Mendoza", "https://www.rijksmuseum.nl/en/collection/object/SK-A-3912--e12c2e8e851ff15e344d2e1523df59b8"]],about="In 1600 came the Battle of Nieuwpoort, a familiar date for many Dutch people. The Dutch States and Spanish armies met on the beach near Nieuwpoort in Flanders, and Maurice won narrowly.\nThe Spanish general Mendoza was removed to the Republic as a prisoner of war, an embarrassing situation and a major loss of face. And yet while in captivity Mendoza had himself portrayed in full regalia and with befitting dignity by a Dutch artist. The inscription gives his age as 55 and the year 1601.",spots=[
+sp(0.5,0.22,0.13,"Francisco Hurtado de Mendoza","The Spanish general Mendoza looks out with a long grey beard and a calm expression. He had himself portrayed with befitting dignity while a prisoner."),
+sp(0.5,0.6,0.2,"The embroidered armour","He wears a black costume covered in gold embroidery, in full regalia. Even in captivity he wished to be shown with befitting dignity, in all his finery."),
+sp(0.45,0.4,0.1,"The red sash","A red sash crosses his chest over the embroidered armour. It forms part of the full regalia in which the general had himself portrayed."),
+sp(0.1,0.1,0.1,"The coat of arms at the left","A coat of arms appears at the upper left, with an inscription below. It records his age of 55 and the second year of his captivity in 1601."),
+sp(0.9,0.08,0.1,"The insignia at the right","An emblem of a knightly order shines at the upper right. It adds to the full regalia in which the Spanish general is shown."),
+sp(0.9,0.85,0.1,"The hand with the gold object","His hand at the lower right holds a small gold object. The portrait was made in captivity after the Battle of Nieuwpoort in 1600.")])
+
+N['RM20025943']=dict(src=[["Rijksmuseum: Magdalena Moons Begging her Fianc\u00e9 to Postpone the Storming of Leiden, 1574", "https://www.rijksmuseum.nl/en/collection/object/SK-C-294--e09159419899e179a94c0a648b9dae8d"]],about="In the spring of 1574 the inhabitants of Leiden were starving because of the long siege by the Spaniards. The Spanish general Valdez decided to invade the weakened town.\nHis lover Magdalena Moons promised to marry him if he would wait one more night. He agreed to do so, but that very night the land was flooded because the Beggars, the resistance fighters, broke through the dykes. The Spanish troops fled and Magdalena Moons became the heroine of the Relief of Leiden, a story that Simon Opzoomer painted in the nineteenth century.",spots=[
+sp(0.42,0.4,0.1,"Magdalena Moons","Magdalena Moons begs her fianc\u00e9 to wait, leaning toward him. She promised to marry him if he would postpone the storming of Leiden for one night."),
+sp(0.56,0.35,0.1,"The Spanish general Valdez","The Spanish general Valdez sits beside her in a Spanish costume. He decided to invade the weakened town but agreed to wait one more night."),
+sp(0.16,0.43,0.08,"The pointing hand","Her hand points away, as though toward the town outside the window. The inhabitants of Leiden were starving because of the long siege by the Spaniards."),
+sp(0.94,0.42,0.08,"The armour","A helmet and armour stand at the right, near a red cloth. They are the equipment of the Spanish general who was to storm the town."),
+sp(0.08,0.25,0.1,"The window","A window at the left opens onto a distant view under a draped curtain. That night the Beggars broke through the dykes and flooded the land."),
+sp(0.85,0.7,0.12,"The red cloth","A heavy red cloth with a white fabric lies at the right. The scene is set in an opulent room during the siege of Leiden.")])
