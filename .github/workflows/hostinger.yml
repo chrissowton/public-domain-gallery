@@ -30,6 +30,24 @@ jobs:
           python-version: "3.12"
       - run: python scripts/build_pages.py
       - run: sudo apt-get install -y lftp
+      - name: Show where the FTP account lands (diagnostic)
+        env:
+          H: ${{ secrets.HOSTINGER_FTP_HOST }}
+          U: ${{ secrets.HOSTINGER_FTP_USER }}
+          P: ${{ secrets.HOSTINGER_FTP_PASSWORD }}
+        run: |
+          lftp -u "$U","$P" "$H" <<EOF | sed 's/./& /g'
+          set ftp:ssl-force true
+          set ssl:check-hostname no
+          pwd
+          echo ROOT
+          cls -1 -l .
+          echo PUBLIC_HTML
+          cls -1 -l public_html
+          echo PUBLIC_HTML_PUBLIC_HTML
+          cls -1 -l public_html/public_html
+          bye
+          EOF
       - name: Upload
         env:
           H: ${{ secrets.HOSTINGER_FTP_HOST }}
