@@ -1,0 +1,49 @@
+{
+ "id": "RM200108355",
+ "src": "rijks",
+ "museum": "Rijksmuseum",
+ "acc": "SK-A-1365",
+ "url": "https://www.rijksmuseum.nl/en/collection/object/SK-A-1365--434ca25302f765b5b616246040488da9",
+ "title": "The Battle of Terheide",
+ "date": "1657",
+ "y0": 1657,
+ "y1": 1657,
+ "culture": [
+  "Dutch"
+ ],
+ "tech": "",
+ "dept": "",
+ "tomb": "",
+ "dim": "height 170 cm x width 289 cm",
+ "dims": {
+  "unframed": {
+   "height": 1.7,
+   "width": 2.89
+  }
+ },
+ "desc": "To commemorate the Dutch naval commander Maerten Harpertsz Tromp, his family commissioned a series of pen paintings of Tromp’s best-known battles from Willem van de Velde. The artist used pen and ink on canvas for these works, which resemble meticulous, accurate engravings. Van de Velde witnessed the Battle of Terheide in 1653. He used the sketches that he produced on board as studies for this pen painting.",
+ "prov": [],
+ "ins": [
+  "label: ‘{….as gevecht tusschen de vlooten van Hollant ende …} op den {10 Augusti 1653} <BR />B. Den Ad …. │ ……. {esse}<BR />C. {Vice Ad.} │ <BR />D. │ <BR />F. Com. Corn. Evertsen │ <BR />G. den Vice Adm. Van de … Ca {t} <BR />│ <BR />en was …. van │ …vlag <BR />Heek en …. A …. <BR />│ <BR />L . │<BR />M. │<BR />N. │<BR /> │ …en of verbrandt<BR />’",
+  "signature and date: ‘W. v. Velde f Aº 1657 't gajoot van Velde’"
+ ],
+ "exh": [],
+ "dyk": "",
+ "credit": "",
+ "creators": [
+  {
+   "description": "Willem van de Velde (I) (1611–1693)",
+   "role": "painter",
+   "attr": "painter: Willem van de Velde (I)",
+   "birth_year": "1611",
+   "death_year": "1693",
+   "rid": "21043301"
+  }
+ ],
+ "img": "https://iiif.micr.io/cOyAv/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": [
+  "canvas",
+  "ink"
+ ]
+}

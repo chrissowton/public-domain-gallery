@@ -1,0 +1,49 @@
+{
+ "id": "RM200109446",
+ "src": "rijks",
+ "museum": "Rijksmuseum",
+ "acc": "SK-A-2993",
+ "url": "https://www.rijksmuseum.nl/en/collection/object/SK-A-2993--760f2d7afe3b9acd95c8f9ea4ed05ba6",
+ "title": "Boat with a Pollard Willow",
+ "date": "1863",
+ "y0": 1863,
+ "y1": 1863,
+ "culture": [
+  "Dutch"
+ ],
+ "tech": "",
+ "dept": "",
+ "tomb": "",
+ "dim": "height 23 cm x width 30 cm",
+ "dims": {
+  "unframed": {
+   "height": 0.23,
+   "width": 0.3
+  }
+ },
+ "desc": "This small painting was probably executed en plein air, much as the artist in this boat is doing. A piece of paper is clipped to the lid of his paintbox. He uses a maulstick as a support while painting. The brilliant backlighting creates a powerful light-dark contrast in this painting. A striking element of the composition is the diagonal placement of the pollard willow, which blocks the view of the landscape.",
+ "prov": [],
+ "ins": [
+  "signature: ‘MM 63’"
+ ],
+ "exh": [],
+ "dyk": "",
+ "credit": "C.D. Reich Bequest",
+ "creators": [
+  {
+   "description": "Matthijs Maris (1839–1917)",
+   "role": "painter",
+   "attr": "painter: Matthijs Maris",
+   "birth_year": "1839",
+   "death_year": "1917",
+   "rid": "21021336"
+  }
+ ],
+ "img": "https://iiif.micr.io/yYtAQ/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": [
+  "panel",
+  "paper",
+  "oil paint (paint)"
+ ]
+}
