@@ -68,7 +68,7 @@ jobs:
         if: steps.what.outputs.moreimg == '1'
         run: SEL=data/more_selected.json python scripts/images.py
       - name: Download images for museum_selected (open-access museum collections)
-        if: steps.what.outputs.museum == '1'
+        if: steps.what.outputs.museum == '1' || github.event_name == 'workflow_dispatch'
         run: python scripts/museum_images.py
       - name: Download images
         if: steps.what.outputs.img == '1'

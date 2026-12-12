@@ -30,6 +30,7 @@ def size(r):
     for k in ('unframed', 'mounted', 'image', 'overall', 'framed'):
         if isinstance(d.get(k), dict) and d[k].get('height'): return round(d[k]['height'] * 100, 1), round(d[k]['width'] * 100, 1)
     return None, None
+OV = json.load(open('data/museum_overrides.json')) if os.path.exists('data/museum_overrides.json') else {}  # per-id fixes to garbled catalogue fields (t, d, a, ab, ad)
 n = 0
 for i in sys.argv[1:]:
     r = json.load(open(f'data/museum/{i}.json'))
@@ -41,6 +42,7 @@ for i in sys.argv[1:]:
     hh, ww = size(r)
     o = {'id': i, 't': r['title'], 'a': a, 'ab': ab, 'ad': ad, 'd': r['date'], 'c': [r['museum']], 'md': [r['tech']] if r.get('tech') else None,
          'h': hh, 'w': ww, 'p': period(y), 'ar': round(w / h, 4), 'pd': r['museum'] + ' open access'}
+    o.update(OV.get(i, {}))
     lib['paintings'].append({k: v for k, v in o.items() if v not in (None, [], '')}); n += 1
 lib['packs'] = []
 json.dump(lib, open('app/library.json', 'w'), ensure_ascii=False, separators=(',', ':'))
