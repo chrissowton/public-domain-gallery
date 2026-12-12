@@ -1,0 +1,46 @@
+{
+ "id": "RM200109377",
+ "src": "rijks",
+ "museum": "Rijksmuseum",
+ "acc": "SK-A-1048",
+ "url": "https://www.rijksmuseum.nl/en/collection/object/SK-A-1048--bfa5b3a84783b9f28469a9bc650d3c2f",
+ "title": "Portrait of Emma Jane Hodges",
+ "date": "c. 1810",
+ "y0": 1810,
+ "y1": 1810,
+ "culture": [
+  "Dutch"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "height 77 cm x width 62 cm",
+ "dims": {
+  "unframed": {
+   "height": 0.77,
+   "width": 0.62
+  }
+ },
+ "desc": "This portrait of Emma Jane Hodges was painted by her father when she was about 20 years old. The striking contrast between the dark cloudy sky and her white collar draws attention to her face. The Hodges family hailed from England; the open-air setting of the\r\nportrait exudes an English style. Emma Jane took care of her father and bequeathed this likeness together with his self-portrait to the Rijksmuseum.",
+ "prov": [],
+ "ins": [],
+ "exh": [],
+ "dyk": "",
+ "credit": "E.J. Hodges Bequest, Amsterdam",
+ "creators": [
+  {
+   "description": "Charles Howard Hodges (1764–1837)",
+   "role": "painter",
+   "attr": "painter: Charles Howard Hodges",
+   "birth_year": "1764",
+   "death_year": "1837",
+   "rid": "2101969"
+  }
+ ],
+ "img": "https://iiif.micr.io/AZYrA/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": [
+  "canvas",
+  "oil paint (paint)"
+ ]
+}

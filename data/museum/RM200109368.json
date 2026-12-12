@@ -1,0 +1,49 @@
+{
+ "id": "RM200109368",
+ "src": "rijks",
+ "museum": "Rijksmuseum",
+ "acc": "SK-A-146",
+ "url": "https://www.rijksmuseum.nl/en/collection/object/SK-A-146--1e7f837c473cb3401947de9bda6adee9",
+ "title": "Portrait of Andries Bicker",
+ "date": "1642",
+ "y0": 1642,
+ "y1": 1642,
+ "culture": [
+  "Dutch"
+ ],
+ "tech": "oil on panel",
+ "dept": "",
+ "tomb": "",
+ "dim": "height 93.5 cm x width 70.5 cm",
+ "dims": {
+  "unframed": {
+   "height": 0.935,
+   "width": 0.705
+  }
+ },
+ "desc": "Andries Bicker, a merchant in Russia and dealer in spices, wielded enormous administrative power. He was elected mayor of Amsterdam ten times, represented the city in the States-General, and served as ambassador to the Scandinavian nations, Poland and the Duchy of Brandenburg. When he sat to the celebrated Amsterdam portraitist Van der Helst, the Bickers were the most powerful family in the city.",
+ "prov": [],
+ "ins": [
+  "inscription: ‘Aetas 56’",
+  "signature and date: ‘B. vander helst 1642.’"
+ ],
+ "exh": [],
+ "dyk": "",
+ "credit": "",
+ "creators": [
+  {
+   "description": "Bartholomeus van der Helst (1613–1670)",
+   "role": "painter",
+   "attr": "painter: Bartholomeus van der Helst",
+   "birth_year": "1613",
+   "death_year": "1670",
+   "rid": "2101893"
+  }
+ ],
+ "img": "https://iiif.micr.io/SjURy/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": [
+  "panel",
+  "oil paint (paint)"
+ ]
+}
