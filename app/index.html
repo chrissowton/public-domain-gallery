@@ -662,7 +662,7 @@ body.showVisit #visit{display:flex}
       <div class="field nm"><label for="gTitle">Gallery name</label><input id="gTitle" maxlength="70" placeholder="My gallery"></div>
       <div class="pkw"><button class="pk" id="pkSty" type="button" aria-haspopup="true" aria-expanded="false"><small>Building</small><b id="pkStyV"></b><span class="car">▾</span></button><div class="pop" id="popSty" hidden><div class="pophd">Choose a building style</div><div class="pgrid" id="stys"></div></div></div>
       <div class="pkw"><button class="pk" id="pkHang" type="button" aria-haspopup="true" aria-expanded="false"><small>Hanging</small><b id="pkHangV"></b><span class="car">▾</span></button><div class="pop" id="popHang" hidden><div class="pophd">Choose how pictures are hung</div><div class="pgrid g2" id="hangs"></div></div></div>
-      <div class="pkw"><button class="pk" id="pkMus" type="button" aria-haspopup="true" aria-expanded="false"><small>Music</small><b id="pkMusV"></b><span class="car">▾</span></button><div class="pop" id="popMus" hidden><div class="pophd">Choose the music</div><div class="pgrid" id="musGrid"></div><div class="pfoot"><button class="btn" id="musOff" type="button">No music</button><label class="vol">Volume <input id="musVol" type="range" min="0" max="100" step="5"></label></div><select id="musSel" hidden aria-label="Background music"><option value="off">Off</option><option value="bach">Bach: Prelude in C (1722)</option><option value="satie">Slow waltz, in the style of Satie</option><option value="pad">Quiet ambient hall</option><option value="harp">Slow harp arpeggios</option><option value="box">Music box</option><option value="dance">Old court dance (D dorian)</option><option value="lull">Lullaby</option><option value="noct">Night piece</option><option value="drops">Water and bells</option></select></div></div>
+      <div class="pkw"><button class="pk" id="pkMus" type="button" aria-haspopup="true" aria-expanded="false"><small>Music</small><b id="pkMusV"></b><span class="car">▾</span></button><div class="pop" id="popMus" hidden><div class="pophd">Choose the music</div><div class="pgrid" id="musGrid"></div><div class="pfoot"><button class="btn" id="musOff" type="button">No music</button><label class="vol">Volume <input id="musVol" type="range" min="0" max="100" step="5"></label></div><select id="musSel" hidden aria-label="Background music"></select></div></div>
       <button class="btn more" id="startMoreB" type="button" aria-expanded="false">⋯ Galleries, names, ready-made</button>
      </div>
      <div id="startMore" hidden>
@@ -678,7 +678,7 @@ body.showVisit #visit{display:flex}
      <div id="rp"></div></div>
     </section>
     <span id="gsum" hidden></span>
-    <p class="credit">Facts: Wikidata. Images: Wikimedia Commons (public domain). Notes and close-up details: written by Claude and checked against museum and scholarly sources, listed with each painting. Room introductions: written by Claude.</p>
+    <p class="credit">Facts: Wikidata. Images: Wikimedia Commons (public domain). Notes and close-up details: written by Claude and checked against museum and scholarly sources, listed with each painting. Room introductions: written by Claude. Music: Kimiko Ishizaka (Goldberg Aria, CC0), Karine Gilanyan, Luke Faulkner and Musopen performers (public domain), and Edison disc recordings from 1913 to 1919 (Edison Sound Recordings Project, public domain), all via the Internet Archive.</p>
    </div>
   </section>
  </main>
@@ -1406,10 +1406,9 @@ function renderStyles(){
  const S=STYLES.find(x=>x[0]===st)||STYLES[0],H=HANG_LIST.find(x=>x[0]===hg)||HANG_LIST[0];
  $("pkStyV").textContent=S[1];$("pkHangV").textContent=H[1];renderMusPick();
  $("gsum").textContent=S[1]+" · "+H[1]}
-const MUSMETA={bach:["♪","Baroque"],satie:["❦","Early 1900s"],pad:["☁","Ambient"],harp:["𝄞","Harp"],box:["♫","Music box"],dance:["♩","Court dance"],lull:["☾","Lullaby"],noct:["✧","Night piece"],drops:["◌","Bells"]};
-function renderMusPick(){const o=[...$("musSel").options].filter(x=>x.value!=="off"),cur=$("musSel").value;
- $("musGrid").innerHTML=o.map(x=>{const m=MUSMETA[x.value]||MUSMETA[x.value.split("-")[0]]||["♪",""],[t,sub]=x.textContent.split(/:\s*|,\s*/,2);return `<button data-mus="${x.value}" aria-pressed="${cur===x.value}"><i class="mg">${m[0]}</i><span>${esc(x.textContent)}</span></button>`}).join("");
- const cv=$("musSel").selectedOptions[0];$("pkMusV").textContent=cur==="off"?"Off":(cv?cv.textContent.replace(/[:,(].*$/,"").trim():"")}
+function renderMusPick(){const cur=$("musSel").value;
+ $("musGrid").innerHTML=TRACKS.map(t=>`<button data-mus="${t[0]}" aria-pressed="${cur===t[0]}" title="${esc(t[2])}"><i class="mg">${t[3]}</i><span>${esc(t[1])}</span><small>${esc(t[2])}</small></button>`).join("");
+ const tr=TRACKS.find(t=>t[0]===cur);$("pkMusV").textContent=tr?tr[1].split(":")[0]:"Off"}
 function closePops(except){for(const [b,p] of [["pkSty","popSty"],["pkHang","popHang"],["pkMus","popMus"]]){if(p===except)continue;$(p).hidden=true;$(b).setAttribute("aria-expanded","false")}document.body.classList.toggle("popOpen",!!except&&!$(except).hidden)}
 for(const [b,p] of [["pkSty","popSty"],["pkHang","popHang"],["pkMus","popMus"]])$(b).onclick=e=>{e.stopPropagation();const open=$(p).hidden;closePops(open?p:null);$(p).hidden=!open;$(b).setAttribute("aria-expanded",open);document.body.classList.toggle("popOpen",open)};
 document.addEventListener("click",e=>{if(!e.target.closest(".pkw"))closePops(null)});
@@ -1778,37 +1777,38 @@ function setArrMode(v){}
 $("wOpts").onclick=()=>{const t=$("wTop"),o=!t.classList.contains("open");t.classList.toggle("open",o);t.scrollTop=0;$("wOpts").setAttribute("aria-expanded",o);$("wOpts").textContent=o?"✕ Close options":"☰ Options"};
 window.onArranged=k=>{if(!WV)save()};
 // ---------- background music (synthesised: no recordings, so nothing to license) ----------
-const MUS={ctx:null,gain:null,mode:"off",timer:null,vol:.5,i:0,next:0};
-try{const m=localStorage.getItem("gm-music");if(m)MUS.mode=m;const v=localStorage.getItem("gm-musvol");if(v!==null)MUS.vol=+v/100}catch(e){}
-const MF=n=>440*Math.pow(2,(n-69)/12);
-function mNote(n,t,d,v,type,att){const c=MUS.ctx,o=c.createOscillator(),g=c.createGain(),f=c.createBiquadFilter();o.type=type||"triangle";o.frequency.value=MF(n);f.type="lowpass";f.frequency.value=type==="sine"?2400:1800;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(v,t+(att||.012));g.gain.exponentialRampToValueAtTime(.0008,t+d);o.connect(f);f.connect(g);g.connect(MUS.gain);o.start(t);o.stop(t+d+.05)}
-const BACH=[[48,52,55,60,64],[48,50,57,62,65],[47,50,55,62,65],[48,52,55,60,64],[48,52,57,64,69],[48,50,54,57,62],[47,50,55,62,67],[47,48,55,60,64]];
-const SATIE=[[43,[59,62,66]],[38,[57,62,66]],[43,[59,62,66]],[38,[57,62,66]],[43,[59,62,66]],[38,[57,62,66]],[45,[57,61,64]],[40,[56,61,64]]];
-const PAD=[[50,57,62,66],[47,54,59,62],[43,50,55,59],[45,52,57,61]];
-function musTick(){const c=MUS.ctx;if(!c||MUS.mode==="off")return;
- while(MUS.next<c.currentTime+1.2){const t=Math.max(MUS.next,c.currentTime+.05);
-  if(MUS.mode==="bach"){const b=BACH[MUS.i%BACH.length],st=.2;
-   const seq=[0,1,2,3,4,2,3,4];for(let h=0;h<2;h++)for(let k=0;k<8;k++){const n=b[seq[k]];mNote(n,t+(h*8+k)*st,2.4,k===0&&h===0?.2:.13)}mNote(b[0]-12,t,3.2,.16);MUS.next=t+16*st;MUS.i++}
-  else if(MUS.mode==="satie"){const bar=SATIE[MUS.i%SATIE.length],b=.95;mNote(bar[0],t,2.6,.17,"sine",.02);for(const k of [1,2])for(const n of bar[1])mNote(n,t+b*k,1.7,.075,"sine",.03);if(MUS.i%8>=4){const mel=[78,76,74,73,71,73,74,76][(MUS.i%8)-4];mNote(mel,t+b,2.2,.1,"sine",.03)}MUS.next=t+3*b;MUS.i++}
-  else if(MUS.mode==="box"){const sc=[72,74,76,79,81,84,86],st=.34;let p=MUS.p??2;for(let k=0;k<8;k++){p=Math.max(0,Math.min(6,p+[-2,-1,-1,0,1,1,2][Math.floor(Math.random()*7)]));if(Math.random()<.82){mNote(sc[p],t+k*st,2.2,.09,"sine",.004);if(Math.random()<.15)mNote(sc[p]-12,t+k*st,2,.04,"sine",.004)}}MUS.p=p;if(MUS.i%4===0)mNote(48,t,3,.06,"sine",.02);MUS.next=t+8*st;MUS.i++}
-  else if(MUS.mode==="harp"){const CH=[[45,52,57,60,64],[41,48,53,57,60],[48,55,60,64,67],[43,50,55,59,62]],ch=CH[MUS.i%4],st=.3,sq=[0,1,2,3,4,3,2,1,0,1,2,3,4,3,2,1];sq.forEach((q,k)=>mNote(ch[q]+(k>7?12*(k%2):0),t+k*st,3.4,.1,"triangle",.006));mNote(ch[0]-12,t,4.5,.12,"sine",.03);MUS.next=t+16*st;MUS.i++}
-  else if(MUS.mode==="dance"){const MEL=[[62,64,65,67,69,67,65,64],[65,67,69,70,69,67,65,62],[64,65,67,69,67,65,64,62],[62,64,65,64,62,60,62,62]],m=MEL[MUS.i%4],st=.5;m.forEach((n,k)=>{mNote(n,t+k*st,.9,.13,"triangle",.005);if(k%4===0){mNote(50,t+k*st,2,.1,"triangle",.01);mNote(57,t+k*st,2,.07,"triangle",.01)}if(k%2===0)mNote(n-12,t+k*st+.25,.6,.05,"square",.004)});MUS.next=t+8*st;MUS.i++}
-  else if(MUS.mode==="drops"){for(const n of [43,50,55])mNote(n,t,9,.035,"sine",3);for(let k=0;k<7;k++){if(Math.random()<.6)mNote([74,76,79,81,83,86][Math.floor(Math.random()*6)],t+Math.random()*6,3,.045,"sine",.005)}MUS.next=t+6.5;MUS.i++}
-  else if(MUS.mode==="noct"){const BS=[[40,47,52,56],[45,52,57,60],[38,45,50,54],[43,50,55,59]],b=BS[MUS.i%4],st=.42;for(let k=0;k<12;k++)mNote(b[[0,1,2,3,2,1][k%6]],t+k*st,2.6,.085,"sine",.015);mNote(b[0]-12,t,5,.12,"sine",.04);if(MUS.i%2){const M=[71,76,75,71,73,71];M.slice(0,3).forEach((n,k)=>mNote(n,t+k*1.6,3,.07,"sine",.03))}MUS.next=t+12*st;MUS.i++}
-  else if(MUS.mode==="lull"){const M=[[67,64,60,64,67,67,67,0],[65,62,59,62,65,65,65,0],[64,62,60,62,64,64,64,0],[62,62,64,62,60,0,0,0]],m=M[MUS.i%4],st=.55;m.forEach((n,k)=>{if(n)mNote(n,t+k*st,1.5,.11,"sine",.01)});for(let k=0;k<4;k++)mNote([48,43,45,43][k]+0,t+k*2*st,2,.07,"sine",.02);MUS.next=t+8*st;MUS.i++}
-  else{const ch=PAD[MUS.i%PAD.length];for(const n of ch)mNote(n,t,9,.05,"sine",3);MUS.next=t+7;MUS.i++}}
-}
-function musApply(){if(MUS.gain)MUS.gain.gain.value=MUS.vol*.8;const b=$("wMus");if(b){b.setAttribute("aria-pressed",MUS.mode!=="off"&&MUS.playing);b.classList.toggle("on",MUS.mode!=="off"&&!!MUS.playing)}}
-function musStart(){if(MUS.mode==="off")return;try{if(!MUS.ctx){const C=window.AudioContext||window.webkitAudioContext;MUS.ctx=new C();MUS.gain=MUS.ctx.createGain();MUS.gain.connect(MUS.ctx.destination)}MUS.ctx.resume();MUS.next=MUS.ctx.currentTime+.1;MUS.i=0;clearInterval(MUS.timer);MUS.timer=setInterval(musTick,400);MUS.playing=true;musApply();musTick()}catch(e){}}
-function musStop(){clearInterval(MUS.timer);MUS.playing=false;if(MUS.ctx&&MUS.ctx.state==="running")MUS.ctx.suspend();musApply()}
-$("musSel").value=MUS.mode;$("musVol").value=Math.round(MUS.vol*100);
-$("musSel").onchange=()=>{MUS.mode=$("musSel").value;if($("wMusSel"))$("wMusSel").value=MUS.mode;try{localStorage.setItem("gm-music",MUS.mode)}catch(e){}if(MUS.mode==="off")musStop();else{if(MUS.ctx){musStop();MUS.ctx.resume()}musStart()}};
+// ---------- background music: real public-domain recordings in app/music, crossfaded one into the next ----------
+const TRACKS=[
+ ["goldberg-aria","Bach: Goldberg Aria","Baroque piano · Kimiko Ishizaka, 2012 (CC0)","♪"],
+ ["beethoven-andante","Beethoven: Pastoral Sonata, Andante","Classical piano · Karine Gilanyan (public domain)","♫"],
+ ["chopin-waltz-a-minor","Chopin: Waltz in A minor","Romantic piano (CC0)","❦"],
+ ["chopin-waltz-op69","Chopin: Waltz in A flat, Op. 69 no. 1","Romantic piano · Luke Faulkner, Musopen","❧"],
+ ["chopin-mazurka","Chopin: Mazurka, Op. 24 no. 4","Romantic piano (CC0)","♩"],
+ ["rachmaninoff-prelude-1919","Rachmaninoff plays his Prelude in C sharp minor","Edison disc, 1919","𝄞"],
+ ["frosini-1916","New York Blues: Pietro Frosini","Accordion rag, Edison disc, 1916","♬"],
+ ["ragtime-echoes-1918","Ragtime Echoes","Edison disc, 1918","♪"],
+ ["hungarian-rhapsody-1913","Liszt: Hungarian Rhapsody no. 2","Edison Concert Band, 1913","♫"]];
+const MUS={mode:"off",vol:.5,playing:false,a:null,cur:null,fade:null};
+try{let m=localStorage.getItem("gm-music");if(m&&m!=="off"&&!TRACKS.some(t=>t[0]===m))m="goldberg-aria";if(m)MUS.mode=m;const v=localStorage.getItem("gm-musvol");if(v!==null)MUS.vol=+v/100}catch(e){}
+const XF=5;// seconds of overlap between tracks
+function musEl(id){const a=new Audio("music/"+id+".mp3");a.preload="auto";a.volume=0;a._id=id;return a}
+function musNextId(id){const i=TRACKS.findIndex(t=>t[0]===id);return TRACKS[(i+1)%TRACKS.length][0]}
+function musTick(){if(!MUS.playing)return;const now=MUS.cur,t=now&&now.currentTime,d=now&&now.duration;
+ if(now&&isFinite(d)&&d-t<=XF&&!now._nx){now._nx=1;const n=musEl(musNextId(now._id));n._start=performance.now();(MUS.fading=MUS.fading||[]).push({el:now,dir:-1,t0:performance.now()});n.play().catch(()=>{});MUS.cur=n;(MUS.fading).push({el:n,dir:1,t0:performance.now()})}
+ if(MUS.fading){const nw=performance.now();for(const f of MUS.fading){const k=Math.min(1,(nw-f.t0)/(XF*1000)),g=f.dir>0?Math.sin(k*Math.PI/2):Math.cos(k*Math.PI/2);f.el.volume=Math.max(0,Math.min(1,g*MUS.vol));if(k>=1){f.done=1;if(f.dir<0){f.el.pause();f.el.src=""}}}MUS.fading=MUS.fading.filter(f=>!f.done)}
+ if(now&&!(MUS.fading&&MUS.fading.length))now.volume=MUS.vol}
+function musApply(){if(MUS.cur&&!(MUS.fading&&MUS.fading.length))MUS.cur.volume=MUS.vol;const b=$("wMus");if(b){b.setAttribute("aria-pressed",MUS.mode!=="off"&&MUS.playing);b.classList.toggle("on",MUS.mode!=="off"&&!!MUS.playing)}}
+function musStart(){if(MUS.mode==="off")return;musKill();const a=musEl(MUS.mode);MUS.cur=a;MUS.fading=[{el:a,dir:1,t0:performance.now()}];MUS.playing=true;a.play().catch(()=>{MUS.playing=false;musApply()});clearInterval(MUS.timer);MUS.timer=setInterval(musTick,150);musApply()}
+function musKill(){clearInterval(MUS.timer);for(const f of MUS.fading||[]){try{f.el.pause();f.el.src=""}catch(e){}}if(MUS.cur){try{MUS.cur.pause();MUS.cur.src=""}catch(e){}}MUS.cur=null;MUS.fading=null}
+function musStop(){musKill();MUS.playing=false;musApply()}
+$("musSel").innerHTML=`<option value="off">Off</option>`+TRACKS.map(t=>`<option value="${t[0]}">${t[1]}</option>`).join("");$("musSel").value=MUS.mode;$("musVol").value=Math.round(MUS.vol*100);
+$("musSel").onchange=()=>{MUS.mode=$("musSel").value;if($("wMusSel"))$("wMusSel").value=MUS.mode;try{localStorage.setItem("gm-music",MUS.mode)}catch(e){}if(MUS.mode==="off")musStop();else musStart();if(typeof renderMusPick==="function")renderMusPick()};
 $("musVol").oninput=()=>{MUS.vol=+$("musVol").value/100;$("wMusVol").value=$("musVol").value;try{localStorage.setItem("gm-musvol",$("musVol").value)}catch(e){}musApply()};
 $("wMusSel").innerHTML=$("musSel").innerHTML;$("wMusSel").value=MUS.mode;$("wMusVol").value=Math.round(MUS.vol*100);
 function musSync(){$("wMusSel").value=MUS.mode;$("musSel").value=MUS.mode}
 $("wMusSel").onchange=()=>{$("musSel").value=$("wMusSel").value;$("musSel").onchange()};
 $("wMusVol").oninput=()=>{$("musVol").value=$("wMusVol").value;$("musVol").oninput()};
-$("wMus").onclick=()=>{if(MUS.mode==="off"){MUS.mode="bach";musSync();try{localStorage.setItem("gm-music","bach")}catch(e){}musStart();return}if(MUS.playing)musStop();else musStart()};
+$("wMus").onclick=()=>{if(MUS.mode==="off"){MUS.mode="goldberg-aria";musSync();try{localStorage.setItem("gm-music","goldberg-aria")}catch(e){}musStart();return}if(MUS.playing)musStop();else musStart()};
 
 // ---------- translation (Google Translate widget, loaded only when a language is chosen) ----------
 const LANGS=[["en","English"],["fr","Français"],["de","Deutsch"],["es","Español"],["it","Italiano"],["pt","Português"],["nl","Nederlands"],["ru","Русский"],["uk","Українська"],["pl","Polski"],["tr","Türkçe"],["ar","العربية"],["hi","हिन्दी"],["zh-CN","中文 (简体)"],["zh-TW","中文 (繁體)"],["ja","日本語"],["ko","한국어"],["el","Ελληνικά"],["sv","Svenska"],["cy","Cymraeg"]];
@@ -2851,13 +2851,13 @@ renderPlan();
 .pk small{grid-column:1;font-size:14px;color:var(--mute);line-height:1}.pk b{grid-column:1;font-size:18px;font-weight:400;white-space:nowrap;max-width:190px;overflow:hidden;text-overflow:ellipsis}.pk .car{grid-row:1/3;grid-column:2}
 .pk[aria-expanded=true]{background:#e3edff;box-shadow:0 0 0 2px var(--gilt)}
 .pop{position:absolute;z-index:60;top:calc(100% + 6px);left:0;width:min(560px,92vw);background:#fbfdff;border:2px solid var(--ink);border-radius:6px;box-shadow:6px 8px 0 #23364f33;padding:10px}
-.pop[hidden]{display:none}.pophd{font-family:var(--head);font-size:24px;color:var(--gilt);margin-bottom:6px}
+#popMus,#popHang{left:auto;right:0}.pop[hidden]{display:none}.pophd{font-family:var(--head);font-size:24px;color:var(--gilt);margin-bottom:6px}
 .pgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.pgrid.g2{grid-template-columns:repeat(3,1fr)}
 .pgrid button{display:grid;gap:3px;padding:4px;border:2px solid #9db4cc;border-radius:6px;background:#fff;color:var(--ink);font-size:16px;line-height:1.1;text-align:center}
 .pgrid button svg{width:100%;height:auto;display:block;border-radius:3px}
 .pgrid button:hover{border-color:var(--gilt)}.pgrid button[aria-pressed=true]{border-color:var(--gilt);box-shadow:0 0 0 2px var(--gilt);background:#e3edff}
 .pgrid .mg{display:grid;place-items:center;height:56px;font-size:30px;font-style:normal;background:#e3edff;border-radius:3px}
-.pfoot{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:8px}
+.pgrid small{font-size:13px;color:var(--mute);line-height:1.1}#musGrid button{align-content:start}.pfoot{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:8px}
 #startMore{display:grid;gap:10px;margin-top:10px;padding-top:10px;border-top:1.5px dashed #9db4cc}#startMore[hidden]{display:none}
 /* folder tabs */
 #roomTabs{display:flex;gap:3px;align-items:flex-end;overflow-x:auto;padding:6px 4px 0;scrollbar-width:thin}
@@ -2880,7 +2880,7 @@ renderPlan();
  .strip{gap:6px}.strip .nm{flex:1 1 100%}.pkw{flex:1 1 0}.pk{min-width:0;width:100%;padding:4px 8px}.pk b{max-width:96px;font-size:16px}.pk small{font-size:12px}
  .strip .more{flex:1 1 100%}
  body.popOpen::after{content:"";position:fixed;inset:0;background:#0007;z-index:55}
- .pop{position:fixed;left:0;right:0;bottom:0;top:auto;width:auto;max-height:78vh;overflow-y:auto;border-radius:14px 14px 0 0;border-width:3px 0 0;z-index:60;padding-bottom:calc(10px + env(safe-area-inset-bottom))}
+ #popMus,#popHang{left:0}.pop{position:fixed;left:0;right:0;bottom:0;top:auto;width:auto;max-height:78vh;overflow-y:auto;border-radius:14px 14px 0 0;border-width:3px 0 0;z-index:60;padding-bottom:calc(10px + env(safe-area-inset-bottom))}
  .pgrid{gap:6px}.pgrid button{font-size:14px;padding:3px}
  #roomsWrap{padding:8px;border-radius:0}
  .rt{font-size:17px;padding:6px 12px 4px;max-width:150px}
