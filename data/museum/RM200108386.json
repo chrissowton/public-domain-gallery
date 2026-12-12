@@ -1,0 +1,50 @@
+{
+ "id": "RM200108386",
+ "src": "rijks",
+ "museum": "Rijksmuseum",
+ "acc": "SK-A-4094",
+ "url": "https://www.rijksmuseum.nl/en/collection/object/SK-A-4094--7ee510b90611ba053f842bde2c843101",
+ "title": "Italianate Landscape with Pines",
+ "date": "1795",
+ "y0": 1795,
+ "y1": 1795,
+ "culture": [
+  "Dutch"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "height 72.5 cm x width 90 cm",
+ "dims": {
+  "unframed": {
+   "height": 0.725,
+   "width": 0.9
+  }
+ },
+ "desc": "In 1788 the financial support of an Amsterdam art patron allowed Hendrik Voogd to travel to Rome, where he joined the colony of international artists. This painting, the artist’s earliest known work, is a good example of his speciality: the campagna landscape around Rome, dotted with ancient remains, painted in a cool, clear light.",
+ "prov": [
+  "…; collection Jonkvrouw Joanna Francisca van Oldenborgh, née Berg (1877-1965), Overveen; sale, John Frensel Wegener et al., Amsterdam (P. Brandt), 9 April 1963 sqq., no. 66, fl. 1,200, to the museum"
+ ],
+ "ins": [
+  "signature and date: ‘H. Voogd fec.t Roma 1795’"
+ ],
+ "exh": [],
+ "dyk": "",
+ "credit": "",
+ "creators": [
+  {
+   "description": "Hendrik Voogd (1768–1839)",
+   "role": "painter",
+   "attr": "painter: Hendrik Voogd, Rome",
+   "birth_year": "1768",
+   "death_year": "1839",
+   "rid": "2101813"
+  }
+ ],
+ "img": "https://iiif.micr.io/TwvEJ/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": [
+  "canvas",
+  "oil paint (paint)"
+ ]
+}
