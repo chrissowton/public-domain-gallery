@@ -50,20 +50,24 @@ jobs:
           if echo "$changed" | grep -q "data/more.request"; then echo "more=1" >> $GITHUB_OUTPUT; fi
           if echo "$changed" | grep -q "data/more_selected.json"; then echo "moreimg=1" >> $GITHUB_OUTPUT; fi
           if echo "$changed" | grep -q "data/museum_selected.json"; then echo "museum=1" >> $GITHUB_OUTPUT; fi
+      - name: Public-domain cut-offs by date
+        # Life+70 and the US 95-year rule open on 1 January: from 2027 artists who died in 1956 and works from 1931 qualify.
+        run: |
+          if [ "$(date -u +%Y)" -ge 2027 ]; then echo "DEATH_MAX=1957" >> $GITHUB_ENV; echo "MADE_BEFORE=1932" >> $GITHUB_ENV; else echo "DEATH_MAX=1956" >> $GITHUB_ENV; echo "MADE_BEFORE=1931" >> $GITHUB_ENV; fi
       - name: Candidates from Wikidata
         if: steps.what.outputs.cand == '1'
         run: |
           if grep -q "^names:" data/candidates.request; then
-            CREATOR_NAMES="$(sed -n 's/^names://p' data/candidates.request)" MIN_SITELINKS=1 DEATH_MIN=1900 DEATH_MAX=1956 MADE_BEFORE=1931 OUT=data/candidates_artists.json python scripts/candidates.py
+            CREATOR_NAMES="$(sed -n 's/^names://p' data/candidates.request)" MIN_SITELINKS=1 DEATH_MIN=1900 DEATH_MAX=$DEATH_MAX MADE_BEFORE=$MADE_BEFORE OUT=data/candidates_artists.json python scripts/candidates.py
           elif grep -q modern data/candidates.request; then
-            MIN_SITELINKS=4 DEATH_MIN=1900 DEATH_MAX=1956 MADE_BEFORE=1931 OUT=data/candidates_modern.json python scripts/candidates.py
+            MIN_SITELINKS=4 DEATH_MIN=1900 DEATH_MAX=$DEATH_MAX MADE_BEFORE=$MADE_BEFORE OUT=data/candidates_modern.json python scripts/candidates.py
           else
             MIN_SITELINKS=8 python scripts/candidates.py
           fi
       - name: More candidates (named artists) from Wikidata
         if: steps.what.outputs.more == '1'
         run: |
-          CREATOR_NAMES="$(sed -n 's/^names://p' data/more.request)" MIN_SITELINKS=1 DEATH_MIN=1 DEATH_MAX=1956 MADE_BEFORE=1931 OUT=data/more_candidates.json python scripts/candidates.py
+          CREATOR_NAMES="$(sed -n 's/^names://p' data/more.request)" MIN_SITELINKS=1 DEATH_MIN=1 DEATH_MAX=$DEATH_MAX MADE_BEFORE=$MADE_BEFORE OUT=data/more_candidates.json python scripts/candidates.py
       - name: Download images for more_selected
         if: steps.what.outputs.moreimg == '1'
         run: SEL=data/more_selected.json python scripts/images.py

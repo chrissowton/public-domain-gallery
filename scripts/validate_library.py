@@ -5,12 +5,13 @@ Checks every entry in app/library.json against app/notes.json, library/img and l
   at least one hotspot, all inside the image (0..1) with a title and text;
   at least one source; public-domain basis (artist death year before 1956).
 """
-import json, os, re, sys
+import datetime, json, os, re, sys
 
 root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 lib = json.load(open(os.path.join(root, "app/library.json"), encoding="utf-8"))["paintings"]
 notes = json.load(open(os.path.join(root, "app/notes.json"), encoding="utf-8"))
-PD_BEFORE = 1956
+# Life+70 opens on 1 January: artists who died in 1956 qualify from 1 Jan 2027.
+PD_BEFORE = 1957 if datetime.date.today() >= datetime.date(2027, 1, 1) else 1956
 errs = []
 seen = set()
 for p in lib:
