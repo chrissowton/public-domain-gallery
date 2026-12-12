@@ -1,0 +1,50 @@
+{
+ "id": "RM200107771",
+ "src": "rijks",
+ "museum": "Rijksmuseum",
+ "acc": "SK-C-1440",
+ "url": "https://www.rijksmuseum.nl/en/collection/object/SK-C-1440--4ecb52c80fa2bb832ba787236e875691",
+ "title": "Portrait of a Man, Probably from the Pauw Family",
+ "date": "1625",
+ "y0": 1625,
+ "y1": 1625,
+ "culture": [
+  "Dutch"
+ ],
+ "tech": "oil on panel",
+ "dept": "",
+ "tomb": "",
+ "dim": "support: height 127.5 cm x width 94 cm",
+ "dims": {
+  "unframed": {
+   "height": 1.275,
+   "width": 0.94
+  }
+ },
+ "desc": "This is an archetypal image of an affluent Dutch citizen at the beginning of the 17th century: confident – even a touch pompous – and fashionably dressed, but without undue excess. Although the sitter’s identity is unknown, he was probably a member of the fabulously wealthy Pauw family of Amsterdam merchants. The picture is still in its original black painted and parcel-gilt oak frame.",
+ "prov": [
+  "…; ? through the family of the sitter to Maarten Iman Pauw (1774-1846), The Hague; his son, Matthieu Christiaan Hendrik Pauw van Wieldrecht (1816-95), The Hague (placed in the Grote Zaal of the Oude Mannenhuis, The Hague, 1846-52); his son, Maarten Iman ridder Pauw van Wieldrecht (1860-1913), Kasteel Broekhuizen, Leersum; his son, Reinier ridder Pauw van Wieldrecht (1893-1939), The Hague, but given in usufruct to Maria Pauw van Wieldrecht-Repelaer (1863-1939), Kasteel Broekhuizen, Leersum;…; on loan from a private collector to the museum, since 1953"
+ ],
+ "ins": [
+  "signature and date, upper left, with ligated monogram: ‘1625 / PM’"
+ ],
+ "exh": [],
+ "dyk": "",
+ "credit": "On loan from a private collector",
+ "creators": [
+  {
+   "description": "Paulus Moreelse (1571–1638)",
+   "role": "painter",
+   "attr": "painter: Paulus Moreelse (signed by artist)",
+   "birth_year": "1571",
+   "death_year": "1638",
+   "rid": "2101097"
+  }
+ ],
+ "img": "https://iiif.micr.io/ApPZn/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": [
+  "panel",
+  "oil paint (paint)"
+ ]
+}

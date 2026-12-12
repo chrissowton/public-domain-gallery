@@ -1,0 +1,50 @@
+{
+ "id": "RM200107989",
+ "src": "rijks",
+ "museum": "Rijksmuseum",
+ "acc": "SK-A-4705",
+ "url": "https://www.rijksmuseum.nl/en/collection/object/SK-A-4705--daeee2f099800b08bc3299500f896da3",
+ "title": "The Grotto of Posillipo at Naples",
+ "date": "1826",
+ "y0": 1826,
+ "y1": 1826,
+ "culture": [
+  "Dutch"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "height 52 cm x width 39.3 cm",
+ "dims": {
+  "unframed": {
+   "height": 0.52,
+   "width": 0.39299999999999996
+  }
+ },
+ "desc": "The grotto of Posillipo at Naples is a natural tunnel, 700 metres long and six metres high. The cave was a regular attraction for artists and tourists in Italy. Pitloo represented the passage as a narrow opening that swallows up the light. Closer inspection reveals a faint gleam at the far end of the tunnel. The dark cave contrasts dramatically with the sun-drenched rock wall.",
+ "prov": [
+  "…; anonymous sale, Amsterdam (Sotheby’s Mak van Waay), 7 November 1977, no. 232, fl. 15,000, to the museum"
+ ],
+ "ins": [
+  "signature and date: ‘A.S. Pitloo Depinto dal vero 1826’"
+ ],
+ "exh": [],
+ "dyk": "",
+ "credit": "",
+ "creators": [
+  {
+   "description": "Antonie Sminck Pitloo (1790–1837)",
+   "role": "painter",
+   "attr": "painter: Antonie Sminck Pitloo, Naples",
+   "birth_year": "1790",
+   "death_year": "1837",
+   "rid": "2101411"
+  }
+ ],
+ "img": "https://iiif.micr.io/CgesX/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": [
+  "canvas",
+  "oil paint (paint)"
+ ]
+}

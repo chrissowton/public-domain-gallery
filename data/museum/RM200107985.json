@@ -1,0 +1,48 @@
+{
+ "id": "RM200107985",
+ "src": "rijks",
+ "museum": "Rijksmuseum",
+ "acc": "SK-A-372",
+ "url": "https://www.rijksmuseum.nl/en/collection/object/SK-A-372--9f57e2dc4c3c546e1ddef2246281e0dd",
+ "title": "Mary Magdalene",
+ "date": "c. 1530",
+ "y0": 1530,
+ "y1": 1530,
+ "culture": [
+  "Dutch"
+ ],
+ "tech": "oil on panel",
+ "dept": "",
+ "tomb": "",
+ "dim": "height 86.5 cm x width 96 cm x thickness 5.5 cm",
+ "dims": {
+  "unframed": {
+   "height": 0.865,
+   "width": 0.96
+  }
+ },
+ "desc": "Mary Magdalene can be recognized by the jar of ointment in her hands with which she cared for Jesus’ feet following her conversion to Christianity. She is usually depicted as a prostitute, referencing her alleged past. The influence of Italian painting, which Van Scorel encountered during a sojourn in Rome and Venice, is evident in her clothing.",
+ "prov": [
+  "…; estate inventory, Commandery of St John, Haarlem, 1572, in the great hall (); stored at an unknown location, 1572-1606; estate inventory, Commandery of St John, Haarlem, 1606, in the commander’s chamber (‘Noch een Magdalena van Schoorl’); estate inventory, Commandery of St John, Haarlem, 1625, in the commander’s bedchamber (‘Een Taeffereeltgen van Maria magdalena’); transferred to the Prinsenhof, Haarlem, 1628; estate inventory, Prinsenhof, Haarlem, 28 April 1667, in the reception room (‘van maria magdalena’); Prince’s room, at the Prinsenhof, Haarlem, c. 1750; acquired by the Dutch state and transferred to the museum, as Anonymous, 1804; on loan to the Frans Hals Museum, Haarlem, 2004-10"
+ ],
+ "ins": [],
+ "exh": [],
+ "dyk": "",
+ "credit": "",
+ "creators": [
+  {
+   "description": "Jan van Scorel (1495–1562)",
+   "role": "painter",
+   "attr": "painter: Jan van Scorel, Haarlem (possibly)",
+   "birth_year": "1495",
+   "death_year": "1562",
+   "rid": "2101398"
+  }
+ ],
+ "img": "https://iiif.micr.io/VGOCe/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": [
+  "panel",
+  "oil paint (paint)"
+ ]
+}

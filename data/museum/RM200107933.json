@@ -1,0 +1,50 @@
+{
+ "id": "RM200107933",
+ "src": "rijks",
+ "museum": "Rijksmuseum",
+ "acc": "SK-A-3137",
+ "url": "https://www.rijksmuseum.nl/en/collection/object/SK-A-3137--d7f4ad468c66e1ad0738384bd708f620",
+ "title": "The Denial of St Peter",
+ "date": "1660",
+ "y0": 1660,
+ "y1": 1660,
+ "culture": [
+  "Dutch"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "height 154.5 cm x width 169.5 cm x thickness 3.6 cm",
+ "dims": {
+  "unframed": {
+   "height": 1.545,
+   "width": 1.695
+  }
+ },
+ "desc": "While Christ is being questioned by the high priests in the dead of night, Peter waits outside. A maidservant recognizes him as one of Christ’s disciples, but Peter is afraid and denies it three times. In the right background, Christ is being led away, looking back over his shoulder at Peter who has betrayed him.",
+ "prov": [
+  "? Estate inventory, Marten Davidsz van Ceulen (1617-87), Oudezijds Voorburgwal [no. 246], Amsterdam, Op de Saal, (); …; ? collection Marc René de Voyer de Paulmy d’Argenson, marquis de Voyer (1722-82), Paris, by 1752; by whom sold to Claude-Alexandre de Villeneuve, comte de Vence (1702-1760), Paris, probably in 1759 or 1760; his sale, Paris (P. Remy), 9 February 1761 sqq., no. 49, (), frs. 500; … ; collection Silvain-Raphaël, comte de Baudouin (1715-97), Paris, 1780; by whom sold with 118 other paintings through the mediation of Melchior Grimm to Empress Catharina II of Russia for the Hermitage, Saint Petersburg, 1781; from the Soviet Union, through the mediation of Colnaghi London, fl. 800,000, together with Titus in monk’s habit by Rembrandt (SK-A-3138/no. XX), to the Vereniging Rembrandt for the museum, 1933"
+ ],
+ "ins": [
+  "signature and date: ‘Rembrandt 1660’"
+ ],
+ "exh": [],
+ "dyk": "",
+ "credit": "Purchased with the support of the Vereniging Rembrandt",
+ "creators": [
+  {
+   "description": "Rembrandt van Rijn (1606–1669)",
+   "role": "painter",
+   "attr": "painter: Rembrandt van Rijn (mentioned on object)",
+   "birth_year": "1606",
+   "death_year": "1669",
+   "rid": "2103429"
+  }
+ ],
+ "img": "https://iiif.micr.io/bAqDD/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": [
+  "canvas",
+  "oil paint (paint)"
+ ]
+}

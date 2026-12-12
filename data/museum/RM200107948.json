@@ -1,0 +1,50 @@
+{
+ "id": "RM200107948",
+ "src": "rijks",
+ "museum": "Rijksmuseum",
+ "acc": "SK-A-3004",
+ "url": "https://www.rijksmuseum.nl/en/collection/object/SK-A-3004--d5412d2e8d13843fbef7ad1db5eda949",
+ "title": "Lake near Loosdrecht",
+ "date": "1887",
+ "y0": 1887,
+ "y1": 1887,
+ "culture": [
+  "Dutch"
+ ],
+ "tech": "",
+ "dept": "",
+ "tomb": "",
+ "dim": "height 30 cm x width 45 cm",
+ "dims": {
+  "unframed": {
+   "height": 0.3,
+   "width": 0.45
+  }
+ },
+ "desc": "From the inscription ‘effet de matin’, it is clear that Roelofs made this painting in the early morning. The painter devoted great attention to the shimmer-ing and sparkling of the sky and the reflective surface of the water. As he himself wrote: ‘Far more difficult than expressing the colour of the sky is to render its curvature and the vibrating play of the atmosphere.’",
+ "prov": [],
+ "ins": [
+  "inscription: ‘Effet de matin. Etang pres de Loosdrecht (Hollande)’",
+  "signature: ‘W: Roelofs '87’"
+ ],
+ "exh": [],
+ "dyk": "",
+ "credit": "C.D. Reich Bequest",
+ "creators": [
+  {
+   "description": "Willem Roelofs (I) (1822–1897)",
+   "role": "painter",
+   "attr": "painter: Willem Roelofs (I) (mentioned on object)",
+   "birth_year": "1822",
+   "death_year": "1897",
+   "rid": "2101320"
+  }
+ ],
+ "img": "https://iiif.micr.io/xQTZV/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": [
+  "canvas",
+  "panel",
+  "oil paint (paint)"
+ ]
+}
