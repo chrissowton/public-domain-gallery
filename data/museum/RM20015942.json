@@ -1,0 +1,46 @@
+{
+ "id": "RM20015942",
+ "src": "rijks",
+ "museum": "Rijksmuseum",
+ "acc": "SK-A-1047",
+ "url": "https://www.rijksmuseum.nl/en/collection/object/SK-A-1047--0056c193194fe95f2cfe91bf90c6cf32",
+ "title": "Self-portrait",
+ "date": "c. 1825–c. 1830",
+ "y0": 1825,
+ "y1": 1830,
+ "culture": [
+  "Dutch"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "height 72 cm x width 60 cm",
+ "dims": {
+  "unframed": {
+   "height": 0.72,
+   "width": 0.6
+  }
+ },
+ "desc": "The English painter Charles Howard Hodges settled in the Netherlands in 1792. He became a successful portraitist and received important commissions, such as the state portrait of Louis Napoleon in this gallery. In this self-portrait, he chose not to depict himself as a painter with easel and palette, but as a well-to-do citizen. The work was presented to the Rijksmuseum by Hodges’ daughter Emma, whose portrait hangs nearby.",
+ "prov": [],
+ "ins": [],
+ "exh": [],
+ "dyk": "",
+ "credit": "E.J. Hodges Bequest, Amsterdam",
+ "creators": [
+  {
+   "description": "Charles Howard Hodges (1764–1837)",
+   "role": "painter",
+   "attr": "painter: Charles Howard Hodges",
+   "birth_year": "1764",
+   "death_year": "1837",
+   "rid": "2101969"
+  }
+ ],
+ "img": "https://iiif.micr.io/OOtfD/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": [
+  "canvas",
+  "oil paint (paint)"
+ ]
+}

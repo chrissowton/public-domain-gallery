@@ -1,0 +1,49 @@
+{
+ "id": "RM20015910",
+ "src": "rijks",
+ "museum": "Rijksmuseum",
+ "acc": "SK-A-1064",
+ "url": "https://www.rijksmuseum.nl/en/collection/object/SK-A-1064--2d23a996aa16e5db0f1222b54564bad8",
+ "title": "The Love Letter",
+ "date": "1808",
+ "y0": 1808,
+ "y1": 1808,
+ "culture": [
+  "Dutch"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "height 131 cm x width 108 cm",
+ "dims": {
+  "unframed": {
+   "height": 1.31,
+   "width": 1.08
+  }
+ },
+ "desc": "Dutch artists of the 19th century drew inspiration from the 17th century, the Golden Age of Dutch art. In this picture, Van der Kooi reprised a typically 17th-century theme, the delivery of a love letter. The tension between the lady and the young messenger is almost palpable. Yet The Love Letter is also highly contemporary, for the interior, hairstyles and clothing are entirely in keeping with the fashions of 1808.",
+ "prov": [],
+ "ins": [
+  "motto: ‘Tu veteres Caesar Revocas Artes, Horatius’",
+  "signature, date and inscription: ‘W.B. van der Kooy pinxit 1808’"
+ ],
+ "exh": [],
+ "dyk": "",
+ "credit": "Gift of H. van der Kooi, Leeuwarden",
+ "creators": [
+  {
+   "description": "Willem Bartel van der Kooi (1768–1836)",
+   "role": "painter",
+   "attr": "painter: Willem Bartel van der Kooi",
+   "birth_year": "1768",
+   "death_year": "1836",
+   "rid": "2101906"
+  }
+ ],
+ "img": "https://iiif.micr.io/CfFko/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": [
+  "canvas",
+  "oil paint (paint)"
+ ]
+}

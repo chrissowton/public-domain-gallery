@@ -1,0 +1,48 @@
+{
+ "id": "RM20015940",
+ "src": "rijks",
+ "museum": "Rijksmuseum",
+ "acc": "SK-A-156",
+ "url": "https://www.rijksmuseum.nl/en/collection/object/SK-A-156--3721f2c6ae5b0149b91d8001f1b47574",
+ "title": "A Watermill",
+ "date": "c. 1664",
+ "y0": 1664,
+ "y1": 1664,
+ "culture": [
+  "Dutch"
+ ],
+ "tech": "oil on panel",
+ "dept": "",
+ "tomb": "",
+ "dim": "height 60.5 cm x width 85 cm",
+ "dims": {
+  "unframed": {
+   "height": 0.605,
+   "width": 0.85
+  }
+ },
+ "desc": "Hobbema learned to paint landscapes from Jacob van Ruisdael. While their works are similar in many respects, Hobbema’s paintings make a friendlier, lighter impression. Young tree tops stretch high up into the air, the foliage gleaming in the sun. A watermill that Hobbema had drawn in the eastern part of the Netherlands provided the subject of this painting.",
+ "prov": [],
+ "ins": [
+  "signature: ‘M. Hobbema’"
+ ],
+ "exh": [],
+ "dyk": "",
+ "credit": "Dupper Wzn. Bequest, Dordrecht",
+ "creators": [
+  {
+   "description": "Meindert Hobbema (1638–1709)",
+   "role": "painter",
+   "attr": "painter: Meindert Hobbema",
+   "birth_year": "1638",
+   "death_year": "1709",
+   "rid": "2102610"
+  }
+ ],
+ "img": "https://iiif.micr.io/bEthz/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": [
+  "panel",
+  "oil paint (paint)"
+ ]
+}
