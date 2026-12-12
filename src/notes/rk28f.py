@@ -1,0 +1,16 @@
+N={}
+def sp(x,y,r,t,d): return dict(x=x,y=y,r=r,t=t,d=d)
+
+N['RM20027538']=dict(src=[["Rijksmuseum: Still Life with Fruit", "https://www.rijksmuseum.nl/en/collection/object/SK-A-2346--29a87c0208cb3993f23734e4e9ba9a44"]],about="Various types of fruit are arranged in a basket on a stone table. These include bunches of red and white grapes, currants, apricots, peaches, chestnuts, cherries and raspberries. Small insects are crawling among the fruit and there is even a snail.\nJacob van Walscapelle employed a marvellously colourful palette and rendered the fruit with a remarkable feeling for texture and surface. The deep dark background makes the glowing colours of the peaches and red currants stand out. The panel is signed with the initials J.W.F.",spots=[
+sp(0.45,0.55,0.12,"The peaches","Ripe peaches and apricots with soft pink skins lie together at the centre of the basket. The artist rendered the fruit with a remarkable feeling for texture."),
+sp(0.62,0.45,0.12,"The white grapes","A bunch of pale green and white grapes hangs at the upper right of the basket. Bunches of red and white grapes are among the fruit."),
+sp(0.3,0.85,0.12,"The red currants","A cluster of bright red currants hangs over the edge of the stone table at the lower left. They are among the berries listed, with the grapes."),
+sp(0.6,0.7,0.12,"The dark plums and cherries","Dark blue plums and red cherries pile up at the right. Chestnuts and raspberries are also found among the fruit in the large basket."),
+sp(0.15,0.72,0.12,"The stone table","The fruit rests on a pale blue-grey stone table at the lower left, in front of the dark background. Insects crawl among the fruit, and a snail too.")])
+
+N['RM20027611']=dict(src=[["Rijksmuseum: The Annunciation to the Virgin", "https://www.rijksmuseum.nl/en/collection/object/SK-A-2688--27371a7892db0b977e0363de43ae7a49"]],about="An angel has come down from heaven with the message for Mary that she will give birth to the son of God. She asks for an explanation: how can she be pregnant when she has never been with a man?\nVan de Velde portrays the moment of initial disbelief with deep psychological insight. He probably painted this picture for a clandestine Catholic church in Amsterdam. Adriaen van de Velde signed it A. v. Velde f. 1667. The angel holds white lilies and wears a blue tunic, while Mary kneels at a table.",spots=[
+sp(0.3,0.15,0.1,"The angel's face","The angel looks down at Mary with a calm face and a dark disc behind the head. He has come down from heaven with a message."),
+sp(0.18,0.15,0.1,"The wings","Large grey-brown wings rise behind the angel's shoulders, and a warm golden light surrounds the heavenly messenger on the left side of the painting."),
+sp(0.25,0.4,0.1,"The white lilies","The angel holds a stem of white lilies across his body, a flower long linked with the Virgin Mary. His tunic is bright blue, with an orange cloth below."),
+sp(0.7,0.35,0.1,"Mary's face","Mary raises her hand in surprise and gazes up at the angel with a questioning look. The painter portrays her moment of initial disbelief."),
+sp(0.78,0.62,0.15,"Mary's robes","Mary wears a blue robe over a rose-pink dress with a yellow veil, and she kneels beside a table. She asks how she can be pregnant.")])
