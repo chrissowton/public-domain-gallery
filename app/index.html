@@ -554,6 +554,51 @@ body.showVisit #visit{display:flex}
 @media(max-width:1100px){#vGrid{grid-template-columns:repeat(2,minmax(0,1fr))}#vHero{grid-template-columns:1fr}.vmos{height:180px}}
 @media(max-width:640px){#vGrid{grid-template-columns:1fr}.gvh,.gvrooms{padding-left:18px;padding-right:18px}}
 </style>
+<style id="uiPhone">
+#fsHead,#fsFoot,#fOpen{display:none}
+@media(max-width:700px){
+ header{padding:6px 12px;row-gap:4px!important}
+ header h1{font-size:17px}
+ #langSel{min-height:34px!important;padding:0 8px;font-size:13px}
+ #tabs{padding:3px;gap:2px}#tabs button{min-height:34px!important;padding:0 2px!important;font-size:12.5px!important;line-height:1.1}
+ #tools{padding:8px 12px 6px;gap:6px}
+ #bar{flex-wrap:nowrap}
+ #qw{flex:1 1 auto;width:auto;min-width:0}
+ body:not(.fsOpen) #bar>:not(#qw):not(#fOpen){display:none}
+ #fOpen{display:inline-flex;align-items:center;gap:6px;min-height:42px;font-size:14px;color:var(--ink);border-color:var(--gilt)}
+ #fOpen i{font-style:normal;min-width:20px;height:20px;border-radius:10px;background:var(--gilt);color:#1a140a;font-size:12px;font-weight:700;display:none;align-items:center;justify-content:center;padding:0 5px}
+ #fOpen i.on{display:inline-flex}
+ #rec,#tl,#countRow>:not(#count){display:none}
+ #countRow{min-height:18px}#count{font-size:12.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0;flex:1}
+ #grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px 10px;padding:4px 12px 24px}
+ .tile .im{height:132px}.tile .lcb{top:100px}.tile .fav{top:98px}.tile b{font-size:13.5px}.tile small{font-size:12px}.tile .inf{bottom:52px}
+ /* the Filters sheet */
+ body.fsOpen #tools{position:fixed;inset:0;z-index:60;background:var(--bg);overflow-y:auto;display:flex;flex-direction:column;gap:12px;padding:0 14px 0;-webkit-overflow-scrolling:touch}
+ body.fsOpen #fsHead{display:flex;position:sticky;top:0;z-index:3;align-items:center;justify-content:space-between;background:var(--bg);padding:12px 0 8px;border-bottom:1px solid var(--line);font-size:17px}
+ #fsX{min-width:44px;min-height:44px;border-radius:50%;border:1px solid var(--line);background:var(--bg2);color:var(--ink);font-size:16px}
+ body.fsOpen #bar{flex-direction:column;align-items:stretch;flex-wrap:nowrap}
+ body.fsOpen #bar>*{display:flex}
+ body.fsOpen #bar>#fOpen,body.fsOpen #bar>#fAll{display:none}
+ body.fsOpen #bar>.fw{display:block}
+ body.fsOpen #bar>#qw{display:block;width:100%}
+ body.fsOpen #bar .msb{width:100%!important;min-height:46px;font-size:15px}
+ body.fsOpen #bar>.chip{justify-content:center;align-items:center;min-height:44px;padding-top:0;padding-bottom:0}
+ body.fsOpen .fx{top:23px}
+ body.fsOpen .msp{position:static;width:100%;margin-top:6px;box-shadow:none;padding:8px}
+ body.fsOpen .msq{min-height:44px;font-size:16px}
+ body.fsOpen .msl{max-height:46vh}
+ body.fsOpen .mso{min-height:46px;font-size:15px;grid-template-columns:26px 1fr auto}
+ body.fsOpen .mso input{width:20px;height:20px}
+ body.fsOpen #tl,body.fsOpen #countRow{display:grid}
+ body.fsOpen #rec:not([hidden]){display:grid}
+ body.fsOpen #countRow{display:flex}body.fsOpen #countRow>:not(#count){display:inline-flex}body.fsOpen #countRow>#fHang[hidden]{display:none}
+ body.fsOpen #countRow #count{display:none}
+ body.fsOpen #tlBox{height:90px}
+ body.fsOpen #fsFoot{display:flex;position:sticky;bottom:0;z-index:3;gap:10px;background:var(--bg);padding:10px 0 calc(10px + env(safe-area-inset-bottom));border-top:1px solid var(--line);margin-top:auto}
+ #fsFoot .btn{flex:1;justify-content:center}#fsFoot #fsApply{flex:2}
+}
+@media(max-width:700px) and (max-height:700px){.tile .im{height:116px}.tile .lcb{top:84px}.tile .fav{top:82px}.tile .inf{bottom:50px}}
+</style>
 <div id="app">
  <header>
   <h1>Gallery <span>Maker</span></h1>
@@ -575,8 +620,10 @@ body.showVisit #visit{display:flex}
   </section>
   <section id="lib" aria-label="Painting library">
    <div id="tools">
+    <div id="fsHead"><b>Filters</b><button type="button" id="fsX" aria-label="Close filters">✕</button></div>
     <div id="bar">
      <div id="qw"><input id="q" type="search" placeholder="Search…" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="sug" aria-label="Search paintings, artists and subjects"><div id="sug" role="listbox"></div><button class="fx" type="button" data-clr="q" aria-label="Clear search">✕</button></div>
+     <button class="chip" id="fOpen" type="button" aria-haspopup="dialog">⚙ Filters <i id="fOpenN"></i></button>
      <button class="chip" id="fAll" aria-pressed="false" disabled title="Clear every filter, the timeline and the search">↺ Reset all</button>
      <span class="fw ms" id="fwMv"><button type="button" class="msb" id="fMv" aria-haspopup="true" aria-expanded="false" aria-label="Movement (you can pick several)">All movements</button><div class="msp" id="pMv" hidden><input class="msq" type="search" placeholder="Find…" aria-label="Find in list"><div class="msl"></div></div><button class="fx" type="button" data-clr="mv" aria-label="Clear movement filter">✕</button></span>
      <span class="fw ms" id="fwAr"><button type="button" class="msb" id="fAr" aria-haspopup="true" aria-expanded="false" aria-label="Artist (you can pick several)">All artists</button><div class="msp" id="pAr" hidden><input class="msq" type="search" placeholder="Find…" aria-label="Find in list"><div class="msl"></div></div><button class="fx" type="button" data-clr="ar" aria-label="Clear artist filter">✕</button></span>
@@ -595,6 +642,7 @@ body.showVisit #visit{display:flex}
      <div id="tlTicks" aria-hidden="true"></div>
     </div>
     <div id="countRow"><div id="count">Loading the library…</div><label class="colw" title="Show everything, or only the paintings you have collected or changed"><span>Show</span><select id="fCol" aria-label="Show"></select></label><button class="chip" id="fHang" title="Hang every painting that matches the filters in one of your galleries">＋ Hang all in a gallery…</button><button class="chip" id="fSc" aria-pressed="false" title="Only statues and other sculptures, which you can walk round in 3D">🗿 Statues only</button><button class="chip" id="fStudio" title="Back up or restore your favourites, notes and uploaded paintings">⚙ Backup &amp; restore</button></div>
+    <div id="fsFoot"><button type="button" class="btn" id="fsReset">Reset all</button><button type="button" class="btn main" id="fsApply">Show paintings</button></div>
    </div>
    <div id="grid"></div>
   </section>
@@ -1142,6 +1190,14 @@ for(const k in MSK){$(MSK[k][0]).onclick=()=>msOpen(k,$(MSK[k][1]).hidden);
  $(MSK[k][1]).addEventListener("change",e=>{const c=e.target;if(!c.matches("input[type=checkbox]"))return;const i=F[k].indexOf(c.value);if(c.checked&&i<0)F[k].push(c.value);else if(!c.checked&&i>=0)F[k].splice(i,1);refresh()})}
 document.addEventListener("pointerdown",e=>{if(!e.target.closest(".ms"))msOpen(null,false)});
 addEventListener("keydown",e=>{if(e.key==="Escape"&&document.querySelector(".msp:not([hidden])")){msOpen(null,false);e.stopPropagation()}},true);
+// phone: filters live in a full-screen sheet
+function fsUpd(){const n=F.mv.length+F.ar.length+F.co.length+F.kw.length+(F.y0!=null||F.y1!=null?1:0)+(F.sc?1:0)+(colOf()?1:0)+(F.rec?1:0),b=$("fOpenN");if(b){b.textContent=n;b.classList.toggle("on",n>0)}
+ const c=gridList.length,a=$("fsApply");if(a)a.textContent=c?`Show ${c} painting${c===1?"":"s"}`:"No paintings match";$("fsReset").disabled=!anyFilter()&&!F.q}
+function fsSet(o){document.body.classList.toggle("fsOpen",o);if(!o)msOpen(null,false);if(o){$("tools").scrollTop=0;requestAnimationFrame(()=>renderTimeline())}}
+$("fOpen").onclick=()=>fsSet(true);$("fsX").onclick=$("fsApply").onclick=()=>fsSet(false);$("fsReset").onclick=()=>$("fAll").onclick();
+for(const k in MSK)$(MSK[k][0]).addEventListener("click",()=>{if(document.body.classList.contains("fsOpen"))setTimeout(()=>{const P=$(MSK[k][1]);if(!P.hidden)$(MSK[k][2]).scrollIntoView({block:"start",behavior:"smooth"})},30)});
+addEventListener("keydown",e=>{if(e.key==="Escape"&&document.body.classList.contains("fsOpen"))fsSet(false)});
+matchMedia("(min-width:701px)").addEventListener("change",e=>{if(e.matches)fsSet(false)});
 $("fHang").onclick=()=>openHang(gridList.map(r=>r.id));
 $("fSc").onclick=()=>{F.sc=!F.sc;refresh()};
 const COLS=[["","All paintings"],["fav","♥ My favourites"],["up","⬆ My uploads"],["notes","✎ With my own notes"],["gal","In the gallery I am designing"]];
@@ -1209,6 +1265,7 @@ function renderGrid(reset){updCol();
  const bits=[];if(F.notes)bits.push("paintings you have written notes for");if(F.mine)bits.push("paintings in your gallery");if(F.my)bits.push("your own paintings");if(F.sc)bits.push("statues and sculptures");if(F.fav)bits.push("your favourites");if(F.rec)bits.unshift(`best matches for “${F.rec.terms.join(", ")}”`);if(F.q)bits.push(`matching “${F.q}”`);if(F.mv.length)bits.push(F.mv.join(" or "));if(F.ar.length)bits.push(F.ar.map(artLabel).join(" or "));if(F.co.length)bits.push(F.co.join(" or "));if(F.kw.length)bits.push(F.kw.join(" or "));if(F.y0!==null||F.y1!==null)bits.push($("tlTxt").textContent);
  $("count").textContent=`${gridList.length} painting${gridList.length===1?"":"s"}`+(bits.length?" · "+bits.join(" · "):"");
  {const h=$("fHang"),n=gridList.length;h.hidden=!n;h.textContent=n>CAP?`＋ Hang the first ${CAP} of these ${n} in a gallery…`:n===1?"＋ Hang this one in a gallery…":`＋ Hang all ${n} in a gallery…`}
+ fsUpd();
  g.innerHTML=gridList.slice(0,gridN).map(tileHTML).join("")||`<div class="empty" style="grid-column:1/-1">No paintings match. Try loosening a filter, or press “All”.</div>`;g.scrollTop=st}
 $("grid").addEventListener("scroll",()=>{const g=$("grid");if(gridN<gridList.length&&g.scrollTop+g.clientHeight>g.scrollHeight-700){const a=gridN;gridN=Math.min(gridList.length,gridN+CHUNK);g.insertAdjacentHTML("beforeend",gridList.slice(a,gridN).map(tileHTML).join(""))}},{passive:true});
 function refresh(keepSlider){renderFilters();renderGrid(true)}
