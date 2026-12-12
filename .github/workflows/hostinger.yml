@@ -5,21 +5,15 @@ name: Deploy to Hostinger
 # Nothing is ever deleted on the server.
 # Repo secrets: HOSTINGER_FTP_HOST, HOSTINGER_FTP_USER, HOSTINGER_FTP_PASSWORD, HOSTINGER_FTP_DIR
 # When it runs:
-#  - hourly at :17 (picks up painting/data/image batches pushed since the last deploy)
-#  - straight away when the app code itself changes (index.html, .htaccess, build script, this file)
-#  - manually from the Actions tab
+#  - 10 minutes after the last push to main (a burst of painting batches becomes ONE deploy)
+#  - hourly at :17 as a backstop (GitHub sometimes skips scheduled runs)
+#  - manually from the Actions tab (a manual run always uploads, with no wait)
 # A run does nothing if the live site already has identical content.
 on:
   schedule:
     - cron: "17 * * * *"
   push:
     branches: [main]
-    paths:
-      - "app/index.html"
-      - "app/.htaccess"
-      - "scripts/build_pages.py"
-      - "scripts/check_site.py"
-      - ".github/workflows/hostinger.yml"
   workflow_dispatch:
 
 concurrency:
@@ -27,11 +21,23 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  debounce:
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    concurrency:
+      group: hostinger-debounce
+      cancel-in-progress: true
+    steps:
+      - run: sleep 600
   deploy:
+    needs: debounce
+    if: always() && (needs.debounce.result == 'success' || needs.debounce.result == 'skipped')
     runs-on: ubuntu-latest
     timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -53,7 +59,7 @@ jobs:
                   h.update(path.encode()); h.update(str(os.path.getsize(path)).encode())
                   if not path.startswith("_site/img/"):
                       h.update(open(path, "rb").read())
-          json.dump({"commit": os.environ["GITHUB_SHA"], "paintings": n, "content": h.hexdigest()}, open("_site/version.json", "w"))
+          json.dump({"commit": os.popen("git rev-parse HEAD").read().strip(), "paintings": n, "content": h.hexdigest()}, open("_site/version.json", "w"))
           PY
           cat _site/version.json; echo
           live=$(curl -fsS -H 'Cache-Control: no-cache' "https://makeyourown.gallery/version.json?cb=$(date +%s)" || echo '{}')
