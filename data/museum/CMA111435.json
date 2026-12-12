@@ -1,0 +1,69 @@
+{
+ "id": "CMA111435",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1929.920",
+ "url": "https://clevelandart.org/art/1929.920",
+ "title": "Coronation of the Virgin",
+ "date": "c. 1410",
+ "y0": 1405,
+ "y1": 1415,
+ "culture": [
+  "Germany"
+ ],
+ "tech": "tempera and gold on wood",
+ "dept": "Medieval Art",
+ "tomb": "Coronation of the Virgin, c. 1410. Master of the Fröndenberg Altarpiece (German). Tempera and gold on wood; framed: 77 x 59.5 x 8 cm (30 5/16 x 23 7/16 x 3 1/8 in.); unframed: 64.8 x 47.5 cm (25 1/2 x 18 11/16 in.). The Cleveland Museum of Art, Gift of the Friends of The Cleveland Museum of Art, 1929.920",
+ "dim": "Framed: 77 x 59.5 x 8 cm (30 5/16 x 23 7/16 x 3 1/8 in.); Unframed: 64.8 x 47.5 cm (25 1/2 x 18 11/16 in.)",
+ "dims": {
+  "framed": {
+   "height": 0.77,
+   "height_inch": 30,
+   "height_inch_fraction": 0.3125,
+   "width": 0.595,
+   "width_inch": 23,
+   "width_inch_fraction": 0.4375,
+   "depth": 0.08,
+   "depth_inch": 3,
+   "depth_inch_fraction": 0.125
+  },
+  "unframed": {
+   "height": 0.648,
+   "height_inch": 25,
+   "height_inch_fraction": 0.5,
+   "width": 0.475,
+   "width_inch": 18,
+   "width_inch_fraction": 0.6875
+  }
+ },
+ "desc": "This panel once formed the left wing of an altarpiece originally located in a Cistercian convent in the German town of Fröndenberg. The Coronation of the Virgin was a common subject; though it is not based on a biblical text it often appeared in medieval books of hours as a focus of contemplation. It represents the culminating event in the life of Mary. Here, Christ and the Virgin are housed in an architectural setting; the Virgin kneels before Christ as he crowns her in the company of a group of angels. The color palette is particularly rich: pink, deep red, blue, and a delicate green as well as large areas of gold leaf. The well-developed, proportional figures, modeled drapery, and detailed architectural throne suggest an artist with a high level of experience and sophistication.",
+ "prov": [
+  "Cistercian Convent, Fröndenberg, Germany",
+  "Haindorf Collection, Münster, Germany",
+  "Loeb, Haus Caldenhof near Hamm, Germany",
+  "(Sale: Rudolph Lepke, Berlin, Germany, June 8, 1929, no. 2)",
+  "(A. S. Drey, Munich, Germany, sold to the Cleveland Museum of Art)",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [],
+ "exh": [
+  "The Twentieth Anniversary Exhibition: The Official Art Exhibit of the Great Lakes Exposition . The Cleveland Museum of Art, Cleveland, OH (organizer) (June 26-October 4, 1936).",
+  "The Silver Jubilee Exhibition . The Cleveland Museum of Art, Cleveland, OH (organizer) (June 23-September 28, 1941).",
+  "Gothic Art 1360-1440 . The Cleveland Museum of Art, Cleveland, OH (organizer) (August 6-September 15, 1963).",
+  "Austellung westfälischer Alterthümer und Kunsterzeutnisse , Collegium Ludgerianum, Münster Germany (June 1879).",
+  "Art of the Middle Ages, 1000-1400 , Museum of Fine Arts Boston, MA (February 17 to March 24, 1940).",
+  "Conrad von Soest und Sein Kreis , Museum fur Kunst und Kulturgeschichte, Dortmund, Germany (July-September, 1950)."
+ ],
+ "dyk": "This is only one panel from what would have been a large altarpiece dedicated to the Virgin.",
+ "credit": "Gift of the Friends of The Cleveland Museum of Art",
+ "creators": [
+  {
+   "description": "Master of the Fröndenberg Altarpiece (German)",
+   "role": "artist",
+   "birth_year": null,
+   "death_year": null
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1929.920/1929.920_print.jpg",
+ "series": null
+}

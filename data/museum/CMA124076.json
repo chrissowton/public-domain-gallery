@@ -1,0 +1,64 @@
+{
+ "id": "CMA124076",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1944.79",
+ "url": "https://clevelandart.org/art/1944.79",
+ "title": "Coronation of the Virgin",
+ "date": "1420s",
+ "y0": 1420,
+ "y1": 1429,
+ "culture": [
+  "Italy, Florence"
+ ],
+ "tech": "tempera and gold on wood panel",
+ "dept": "Medieval Art",
+ "tomb": "Coronation of the Virgin, 1420s. Fra Angelico (Italian, 1400–1455). Tempera and gold on wood panel; framed: 45.5 x 51.5 x 8.5 cm (17 15/16 x 20 1/4 x 3 3/8 in.); unframed: 27 x 37.2 cm (10 5/8 x 14 5/8 in.). The Cleveland Museum of Art, The Elisabeth Severance Prentiss Collection, 1944.79",
+ "dim": "Framed: 45.5 x 51.5 x 8.5 cm (17 15/16 x 20 1/4 x 3 3/8 in.); Unframed: 27 x 37.2 cm (10 5/8 x 14 5/8 in.)",
+ "dims": {
+  "framed": {
+   "height": 0.455,
+   "height_inch": 17,
+   "height_inch_fraction": 0.9375,
+   "width": 0.515,
+   "width_inch": 20,
+   "width_inch_fraction": 0.25,
+   "depth": 0.085,
+   "depth_inch": 3,
+   "depth_inch_fraction": 0.375
+  },
+  "unframed": {
+   "height": 0.27,
+   "height_inch": 10,
+   "height_inch_fraction": 0.625,
+   "width": 0.372,
+   "width_inch": 14,
+   "width_inch_fraction": 0.625
+  }
+ },
+ "desc": "This picture’s original use is uncertain. Its size and shape are appropriate for a predella (the pedestal portion of an altarpiece), which often consists of several small panels. However, the Coronation of the Virgin almost never appears on predellas. The panel’s minute detail and rich finish suggest it may have been an object for private devotion. This is believed to be an early work by Fra Angelico, whose real name was Guido di Pietro, a Dominican monk in Florence. Here, an angel holds the Virgin’s train while she kneels to receive the crown offered by Christ. The scene glimmers with gold; the thrones are draped with starry tapestries, the walls are hung with gold cloth, and Christ himself radiates light.",
+ "prov": [
+  "Count Alessandro Contini-Bonacossi (1878-1955), Rome, Italy",
+  "Mrs. Francis F. Prentiss (1865–1944), Cleveland, OH, gifted to the Cleveland Museum of Art",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [],
+ "exh": [
+  "Exhibition of the Month: The Rise of the Landscape in Art . The Cleveland Museum of Art, Cleveland, OH (organizer) (June 9-September 26, 1948).",
+  "Gothic Art 1360-1440 . The Cleveland Museum of Art, Cleveland, OH (organizer) (August 6-September 15, 1963).",
+  "Fra Angelico . The Metropolitan Museum of Art, New York, NY (organizer) (October 24, 2005-January 30, 2006).",
+  "Twentieth Anniversary Exhibition. The Cleveland Museum of Art, Cleveland, OH (1936)."
+ ],
+ "dyk": "Since its acquisition in 1944 the authorship of this painting has been updated from the workshop of Fra Angelico to the master himself.",
+ "credit": "The Elisabeth Severance Prentiss Collection",
+ "creators": [
+  {
+   "description": "Fra Angelico (Italian, 1400–1455)",
+   "role": "artist",
+   "birth_year": "1400",
+   "death_year": "1455"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1944.79/1944.79_print.jpg",
+ "series": null
+}
