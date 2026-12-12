@@ -9,4 +9,4 @@ for i in sys.argv[1:]:
     if r.get('dyk'): print('Note:', r['dyk'])
     if r['ins']: print('Inscriptions:', ' | '.join(r['ins'])[:700])
     if r['prov']: print('Provenance:', ' | '.join(r['prov'])[:900])
-    if r['exh']: print('Exhibitions:', ' | '.join(r['exh'])[:500])
+    if r['exh']: print('Exhibitions:', ' | '.join(r['exh'])[:220])
