@@ -4,13 +4,19 @@ name: Deploy to Hostinger
 # Images: only files whose size differs are uploaded. Other files are re-sent (small).
 # Nothing is ever deleted on the server.
 # Repo secrets: HOSTINGER_FTP_HOST, HOSTINGER_FTP_USER, HOSTINGER_FTP_PASSWORD, HOSTINGER_FTP_DIR
+# When it runs:
+#  - hourly at :17 (picks up painting/data/image batches pushed since the last deploy)
+#  - straight away when the app code itself changes (index.html, .htaccess, build script, this file)
+#  - manually from the Actions tab
+# A run does nothing if the live site already has identical content.
 on:
+  schedule:
+    - cron: "17 * * * *"
   push:
     branches: [main]
     paths:
-      - "app/**"
-      - "library/img/**"
-      - "library/sculpt/**"
+      - "app/index.html"
+      - "app/.htaccess"
       - "scripts/build_pages.py"
       - ".github/workflows/hostinger.yml"
   workflow_dispatch:
@@ -29,15 +35,35 @@ jobs:
         with:
           python-version: "3.12"
       - run: python scripts/build_pages.py
-      - name: Write version marker
+      - name: Write version marker and check whether live is already current
+        id: check
         run: |
           python - <<'PY'
-          import json, os
+          import json, os, hashlib
           n = len(json.load(open("_site/library.json"))["paintings"])
-          json.dump({"commit": os.environ["GITHUB_SHA"], "paintings": n}, open("_site/version.json", "w"))
+          h = hashlib.sha256()
+          for root, dirs, files in os.walk("_site"):
+              dirs.sort()
+              for f in sorted(files):
+                  if f == "version.json": continue
+                  path = os.path.join(root, f)
+                  h.update(path.encode()); h.update(str(os.path.getsize(path)).encode())
+                  if not path.startswith("_site/img/"):
+                      h.update(open(path, "rb").read())
+          json.dump({"commit": os.environ["GITHUB_SHA"], "paintings": n, "content": h.hexdigest()}, open("_site/version.json", "w"))
           PY
-      - run: sudo apt-get install -y lftp
+          cat _site/version.json; echo
+          live=$(curl -fsS -H 'Cache-Control: no-cache' "https://makeyourown.gallery/version.json?cb=$(date +%s)" || echo '{}')
+          want=$(python -c 'import json;print(json.load(open("_site/version.json")).get("content"))')
+          have=$(echo "$live" | python -c 'import json,sys;print(json.load(sys.stdin).get("content"))' 2>/dev/null || echo none)
+          if [ "$have" = "$want" ] && [ "${{ github.event_name }}" != "workflow_dispatch" ]; then
+            echo "Live site already has this content; nothing to deploy."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          fi
+      - if: steps.check.outputs.skip != 'true'
+        run: sudo apt-get install -y lftp
       - name: Upload
+        if: steps.check.outputs.skip != 'true'
         timeout-minutes: 45
         env:
           H: ${{ secrets.HOSTINGER_FTP_HOST }}
@@ -59,6 +85,7 @@ jobs:
           bye
           EOF
       - name: Verify the live site matches this build
+        if: steps.check.outputs.skip != 'true'
         run: |
           want=$(cat _site/version.json)
           for i in 1 2 3 4 5 6; do
