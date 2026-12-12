@@ -316,7 +316,7 @@ body:has(#lc.show) #toast{bottom:84px}
 .dl button.on{border-color:var(--gilt);background:#2a2418}
 .dl button.on span{display:block}
 .lcnone{color:var(--mute);font-size:14px}
-@media(max-width:800px){#lc{grid-template-columns:1fr;grid-template-rows:52vh 1fr}#lcSide{border-left:0;border-top:1px solid var(--line);padding:16px}#lcSide h2{font-size:22px}}
+@media(max-width:900px){#lc{grid-template-columns:1fr;grid-template-rows:52vh 1fr}#lcSide{border-left:0;border-top:1px solid var(--line);padding:16px}#lcSide h2{font-size:22px}}
 #toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,30px);opacity:0;background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:999px;font-size:15px;z-index:60;transition:.25s;pointer-events:none}
 #toast.show{opacity:1;transform:translate(-50%,0)}
 .modal{position:fixed;inset:0;background:rgba(8,7,5,.7);display:none;place-items:center;z-index:50;padding:16px}
@@ -422,8 +422,8 @@ body:has(#lc.show) #toast{bottom:84px}
 .lclab.on{background:#2a2418;border-color:var(--gilt)}.lclab.on span{display:block}
 .mk.hl{background:#fff;box-shadow:0 0 0 5px var(--gilt)}
 #lc.nomk #lcLab,#lc.nomk #lcLines,#lc.nomk #lcRing{display:none}
-@media(min-width:801px){#lcInfo h3,#lcInfo .dl{display:none}}
-@media(max-width:800px){#lcLab,#lcLines{display:none}}
+@media(min-width:901px){#lcInfo h3,#lcInfo .dl{display:none}}
+@media(max-width:900px){#lcLab,#lcLines{display:none}}
 </style>
 <style id="ui5">
 #tabs{display:flex;gap:4px;padding:4px;border-radius:999px;background:var(--bg2);border:1px solid var(--line)}
@@ -504,12 +504,12 @@ body.showVisit #lib,body.showVisit #plan,body.showGames #lib,body.showGames #pla
 #gList{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px;max-width:1100px;margin:0 auto;padding:18px;width:100%}
 .gcard{display:grid;gap:6px;text-align:left;background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:20px;color:var(--ink);font:inherit;cursor:pointer}.gcard:hover:not(.soon){border-color:var(--gilt)}.gcard.soon{opacity:.55;cursor:default}.gcard .gi{font-size:34px}.gcard b{font-size:19px}.gcard small{color:var(--mute);font-size:14px;line-height:1.4}
 .jg{max-width:900px;margin:0 auto;padding:18px;display:grid;gap:12px;width:100%}.jg h2{margin:0}.jg h3{margin:10px 0 0;font-size:16px;color:var(--gilt)}.jrow{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.jrow input[type=search]{flex:1;min-width:200px;background:var(--bg2);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font:inherit}.jrow input[type=range]{flex:1;min-width:200px}
-#jRes{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:8px;max-height:340px;overflow-y:auto}.jt{display:grid;gap:4px;background:var(--bg2);border:2px solid transparent;border-radius:10px;padding:4px;color:var(--ink);font:inherit;font-size:12px;cursor:pointer;text-align:left}.jt.on{border-color:var(--gilt)}.jt img{width:100%;height:84px;object-fit:cover;border-radius:6px;background:#111}.jt span{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
-.jpick{display:flex;gap:12px;align-items:center;color:var(--mute)}.jpick img{height:64px;border-radius:6px}.jsv{display:grid;gap:8px;justify-items:start}
-#gPlay:not([hidden]){flex:1;min-height:0;display:flex;overflow-y:auto}#jPlay{display:flex;flex-direction:column;height:100%;min-height:0;width:100%}#jBar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding:8px 12px;border-bottom:1px solid var(--line);background:var(--bg2)}#jBar .btn{padding:6px 12px;font-size:14px;min-height:0}#jBar .btn[aria-pressed=true]{border-color:var(--gilt);color:var(--gilt)}.jgap{flex:1}#jTitle{max-width:28ch;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}#jTime,#jProg{color:var(--mute);font-size:14px;font-variant-numeric:tabular-nums}
-#jStage{position:relative;flex:1;min-height:0}#jCv{position:absolute;inset:0;width:100%;height:100%;cursor:grab}#jRef{position:absolute;right:10px;top:10px;width:200px;background:#000;border:2px solid var(--gilt);border-radius:8px;overflow:hidden;cursor:zoom-in;box-shadow:0 8px 24px rgba(0,0,0,.5)}#jRef.big{width:min(70%,640px);cursor:zoom-out}#jRef img{width:100%;display:block}
-#jMsg{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:16px 22px;text-align:center;color:var(--ink)}#jMsg:empty{display:none}#jMsg.done{border-color:var(--gilt)}
-@media(max-width:600px){#jRef{width:120px}}
+
+
+#gPlay:not([hidden]){flex:1;min-height:0;display:flex;overflow-y:auto}.jgap{flex:1}
+
+
+
 .gg h3{margin:0}.gpick{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}@media(max-width:600px){.gpick{grid-template-columns:repeat(3,1fr)}}
 .gt{position:relative;aspect-ratio:1;padding:0;border:3px solid transparent;border-radius:10px;overflow:hidden;background:#111;cursor:pointer}.gt img{width:100%;height:100%;object-fit:cover;display:block}.gt.sel{border-color:var(--gilt);box-shadow:0 0 0 2px var(--gilt)}.gt.ok{border-color:#58b368}.gt.bad{border-color:#e8607a}.gt.miss{border-color:#e0a030;border-style:dashed}
 .gcap{position:absolute;left:0;right:0;bottom:0;background:rgba(10,8,5,.85);color:#fff;font-size:11px;line-height:1.25;padding:3px 5px;text-align:left}.gcap small{color:#bbb}
@@ -555,9 +555,13 @@ body.showVisit #visit{display:flex}
 @media(max-width:640px){#vGrid{grid-template-columns:1fr}.gvh,.gvrooms{padding-left:18px;padding-right:18px}}
 </style>
 <style id="uiPhone">
-@media(max-width:800px){#lcTools{left:8px;right:8px;gap:4px}#lcTools button{flex:1 1 auto;white-space:nowrap;font-size:13px;padding:0 6px;min-width:40px}#lcTools button:nth-child(-n+2){flex:0 0 42px;font-size:18px}}
-@media(max-width:800px){#lcInfo .dl{position:static;z-index:auto;background:none;color:inherit;font:inherit;padding:0;border-radius:0;line-height:inherit;pointer-events:auto;display:grid}#lcInfo .dl button{font-size:15px}#lcInfo .dl button b{font-size:15px;line-height:1.3}#lcInfo .dl button span{font-size:14.5px}}
-@media(max-width:800px){#lc{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,52vh) minmax(0,1fr)}#lcSide{min-height:0}}
+#lcTog{position:absolute;left:12px;top:12px;z-index:3;min-height:44px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:rgba(20,17,13,.85);color:var(--ink);font-size:14px;font-weight:600}
+#lcTog:hover{border-color:var(--gilt)}
+#lc.min{grid-template-columns:minmax(0,1fr)!important;grid-template-rows:minmax(0,1fr)!important}
+#lc.min #lcSide{display:none}
+@media(max-width:900px){#lcTools{left:8px;right:8px;gap:4px}#lcTools button{flex:1 1 auto;white-space:nowrap;font-size:13px;padding:0 6px;min-width:40px}#lcTools button:nth-child(-n+2){flex:0 0 42px;font-size:18px}}
+@media(max-width:900px){#lcInfo .dl{position:static;z-index:auto;background:none;color:inherit;font:inherit;padding:0;border-radius:0;line-height:inherit;pointer-events:auto;display:grid}#lcInfo .dl button{font-size:15px}#lcInfo .dl button b{font-size:15px;line-height:1.3}#lcInfo .dl button span{font-size:14.5px}}
+@media(max-width:900px){#lc{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,52vh) minmax(0,1fr)}#lcSide{min-height:0}}
 #fsHead,#fsFoot,#fOpen{display:none}
 @media(max-width:700px){
  header{padding:6px 12px;row-gap:4px!important}
@@ -714,7 +718,7 @@ body.showVisit #visit{display:flex}
 
 <div id="lc" role="dialog" aria-modal="true" aria-label="Look closer">
  <div id="lcStage"><div id="lcWrap"><img id="lcImg" alt=""><div id="lcRing" class="ring"></div><div id="lcMk"></div></div>
-  <svg id="lcLines" aria-hidden="true"></svg><div id="lcLab"></div><div id="lcHang"><button id="lcOff" hidden>− Take down</button><button id="lcAdd" hidden></button></div><div id="lcMagG"><button id="lcMagOff" type="button" style="width:auto;border-radius:999px;padding:0 14px;font-size:14px;background:var(--gilt);color:#1a140c;border-color:var(--gilt)">✕ Turn magnifier off</button><span>Size</span><button id="lcMagMinus" aria-label="Smaller magnifier">−</button><input id="lcMagSz" type="range" min="90" max="500" step="5" aria-label="Magnifier size"><button id="lcMagPlus" aria-label="Larger magnifier">+</button><span>Strength</span><button id="lcStrMinus" aria-label="Weaker">−</button><input id="lcMagZ" type="range" min="1.5" max="10" step="0.1" aria-label="Magnifier strength"><button id="lcStrPlus" aria-label="Stronger">+</button></div><div id="lcTools"><button id="lcIn" aria-label="Zoom in">+</button><button id="lcOut" aria-label="Zoom out">−</button><button id="lcReset" aria-label="Back to the default view" title="Back to the default view: whole painting, markers on, magnifier off" style="font-size:14px;padding:0 12px">↺ Reset</button><button id="lcSpots" aria-pressed="true" style="font-size:14px;padding:0 12px">✦ Markers on</button><button id="lcMag" aria-pressed="false" style="font-size:14px;padding:0 12px" title="Magnifying glass: move it over the painting. Scroll to change the strength.">🔍 Magnify</button></div></div>
+  <svg id="lcLines" aria-hidden="true"></svg><div id="lcLab"></div><div id="lcHang"><button id="lcOff" hidden>− Take down</button><button id="lcAdd" hidden></button></div><div id="lcMagG"><button id="lcMagOff" type="button" style="width:auto;border-radius:999px;padding:0 14px;font-size:14px;background:var(--gilt);color:#1a140c;border-color:var(--gilt)">✕ Turn magnifier off</button><span>Size</span><button id="lcMagMinus" aria-label="Smaller magnifier">−</button><input id="lcMagSz" type="range" min="90" max="500" step="5" aria-label="Magnifier size"><button id="lcMagPlus" aria-label="Larger magnifier">+</button><span>Strength</span><button id="lcStrMinus" aria-label="Weaker">−</button><input id="lcMagZ" type="range" min="1.5" max="10" step="0.1" aria-label="Magnifier strength"><button id="lcStrPlus" aria-label="Stronger">+</button></div><button type="button" id="lcTog" aria-pressed="false" aria-controls="lcSide">▾ Hide text</button><div id="lcTools"><button id="lcIn" aria-label="Zoom in">+</button><button id="lcOut" aria-label="Zoom out">−</button><button id="lcReset" aria-label="Back to the default view" title="Back to the default view: whole painting, markers on, magnifier off" style="font-size:14px;padding:0 12px">↺ Reset</button><button id="lcSpots" aria-pressed="true" style="font-size:14px;padding:0 12px">✦ Markers on</button><button id="lcMag" aria-pressed="false" style="font-size:14px;padding:0 12px" title="Magnifying glass: move it over the painting. Scroll to change the strength.">🔍 Magnify</button></div></div>
  <div id="lcLoupe" aria-hidden="true"></div>
  <aside id="lcSide"><button id="lcX" aria-label="Close">×</button><div id="lcInfo"></div></aside>
 </div>
@@ -919,7 +923,7 @@ document.addEventListener("click",e=>{const b=e.target.closest("[data-lcgo]");if
 // ---------- look closer viewer ----------
 const LC={id:null,k:1,X:0,Y:0,bw:0,bh:0,sel:-1},LM={on:false,z:3,size:230};
 const lcLW=()=>Math.round(Math.min(210,Math.max(160,$("lcStage").clientWidth*.19)));
-function lcLayout(){const st=$("lcStage"),SW=st.clientWidth,SH=st.clientHeight-(innerWidth<=800?64:0),r=BY[LC.id],ar=r.ar||1;const res=(NOTES[LC.id]&&innerWidth>800)?2*(lcLW()+26):0;let bw=Math.min(SW*.92,SW-res),bh=bw/ar;if(bh>SH*.9){bh=SH*.9;bw=bh*ar}LC.bw=bw;LC.bh=bh;LC.SW=SW;LC.SH=SH;const w=$("lcWrap");w.style.width=bw+"px";w.style.height=bh+"px"}
+function lcLayout(){const st=$("lcStage"),SW=st.clientWidth,SH=st.clientHeight-(innerWidth<=900?116:0),r=BY[LC.id],ar=r.ar||1;const res=(NOTES[LC.id]&&innerWidth>900)?2*(lcLW()+26):0;let bw=Math.min(SW*.92,SW-res),bh=bw/ar;if(bh>SH*.9){bh=SH*.9;bw=bh*ar}LC.bw=bw;LC.bh=bh;LC.SW=SW;LC.SH=SH;LC.T=innerWidth<=900?52:0;const w=$("lcWrap");w.style.width=bw+"px";w.style.height=bh+"px"}
 function lcHi(){const r=BY[LC.id];if(LC.hi||!r||!r.f||(LC.k<2.2&&!LM.on))return;LC.hi=true;const id=LC.id,im=new Image();im.referrerPolicy="no-referrer";im.onload=()=>{if(LC.id===id&&im.naturalWidth>1900)$("lcImg").src=im.src};im.onerror=()=>{};try{im.src=hiURL(r)}catch(e){}}
 let lcT;
 function lcLabels(){
@@ -942,11 +946,11 @@ function lcLabels(){
  S.innerHTML=h}
 function lcApply(anim){lcHi();const w=$("lcWrap");w.classList.toggle("anim",!!anim);w.style.transform=`translate(${LC.X}px,${LC.Y}px) scale(${LC.k})`;for(const m of $("lcMk").children)m.style.transform=`scale(${1/LC.k})`;$("lcRing").style.borderWidth=(2/LC.k)+"px";
  lcLabels();const S=$("lcLines");clearTimeout(lcT);if(anim){S.style.opacity=0;lcT=setTimeout(()=>{S.style.opacity=1},700)}else S.style.opacity=1}
-function lcFit(anim){LC.k=1;LC.X=(LC.SW-LC.bw)/2;LC.Y=(LC.SH-LC.bh)/2;lcApply(anim)}
+function lcFit(anim){LC.k=1;LC.X=(LC.SW-LC.bw)/2;LC.Y=(LC.SH-LC.bh)/2+LC.T;lcApply(anim)}
 function lcSel(i,anim=true){const n=NOTES[LC.id];LC.sel=i;for(const b of $("lcInfo").querySelectorAll(".dl button"))b.classList.toggle("on",+b.dataset.i===i);for(const m of $("lcMk").children)m.classList.toggle("on",+m.dataset.i===i);for(const b of $("lcLab").children)b.classList.toggle("on",+b.dataset.i===i);
  const ring=$("lcRing");if(i<0||!n){ring.classList.remove("show");lcFit(anim);return}
  const sp=n.spots[i],m=Math.min(LC.bw,LC.bh),rad=sp.r*m;ring.style.left=(sp.x*LC.bw-rad)+"px";ring.style.top=(sp.y*LC.bh-rad)+"px";ring.style.width=ring.style.height=2*rad+"px";ring.classList.add("show");
- const k=Math.max(1.4,Math.min(6,.42*Math.min(LC.SW,LC.SH)/(2*rad)));LC.k=k;LC.X=LC.SW/2-k*sp.x*LC.bw;LC.Y=LC.SH/2-k*sp.y*LC.bh;lcApply(anim);
+ const k=Math.max(1.4,Math.min(6,.42*Math.min(LC.SW,LC.SH)/(2*rad)));LC.k=k;LC.X=LC.SW/2-k*sp.x*LC.bw;LC.Y=LC.SH/2+LC.T-k*sp.y*LC.bh;lcApply(anim);
  const b=$("lcInfo").querySelector(`.dl button[data-i="${i}"]`);if(b)b.scrollIntoView({block:"nearest",behavior:"smooth"})}
 const nxBtn=(i,n)=>n>1?`<em class="nx" role="button" data-nx="${i}">Next<b>›</b></em>`:"";
 // ---------- studio: the visitor's own notes, kept in this browser ----------
@@ -1002,14 +1006,14 @@ function noteFor(id){if(EDIT&&EDIT.id===id)return EDIT.draft;if(SHARED&&SHARED.i
 function syncNote(id){if(BY[id])delete BY[id]._c;const n=noteFor(id);if(n)NOTES[id]=n;else delete NOTES[id]}
 function lcInfoHTML(id){const r=BY[id],n=NOTES[id],life=(r.ab||r.ad)?` (${esc(r.ab||"?")}–${esc(r.ad||"?")})`:"";
  const mine=!!STUDIO[id],shared=SHARED&&SHARED.id===id,showing=n&&n.studio&&!EDIT;
- const head=`<h2>${esc(r.t)}</h2><div class="who">${esc(r.a||"Unknown artist")}${life}</div><div class="meta">${esc([r.d,(r.c||[])[0]].filter(Boolean).join(" · "))}</div><div id="lcAct"><button type="button" id="lcFav" aria-pressed="false">♡ Favourite</button><button type="button" id="lcStudio">✎ ${r.u?"Edit notes":mine?"Edit in studio":"Studio"}</button>${r.u?`<button type="button" id="lcMyEdit">🖼 Details</button>`:""}<button type="button" id="lcJig">🧩 Jigsaw</button><button type="button" id="lcPrint">🖨 Print</button><button type="button" id="lcShare" aria-haspopup="true">↗ Share</button><div id="shMenu" role="menu"></div></div>`;
+ const head=`<h2>${esc(r.t)}</h2><div class="who">${esc(r.a||"Unknown artist")}${life}</div><div class="meta">${esc([r.d,(r.c||[])[0]].filter(Boolean).join(" · "))}</div><div id="lcAct"><button type="button" id="lcFav" aria-pressed="false">♡ Favourite</button><button type="button" id="lcStudio">✎ ${r.u?"Edit notes":mine?"Edit in studio":"Studio"}</button>${r.u?`<button type="button" id="lcMyEdit">🖼 Details</button>`:""}<button type="button" id="lcPrint">🖨 Print</button><button type="button" id="lcShare" aria-haspopup="true">↗ Share</button><div id="shMenu" role="menu"></div></div>`;
  if(EDIT)return head+lcEditorHTML();
  const stud=r.u?"":(mine||shared)?`<div class="stud"><div class="studt">${shared&&!VIEWSTD.has(id)?`Shared studio version${SHARED.note.author?" by "+esc(SHARED.note.author):""}`:mine?"Your studio version":"Standard notes"}</div><p>${shared&&!VIEWSTD.has(id)?"Written by someone else, not the standard notes.":showing?"Written by you. Only you see it unless you share it.":"The standard notes are showing."}</p><div class="seg2"><button type="button" data-view="std" aria-pressed="${!showing}">Standard notes</button><button type="button" data-view="mine" aria-pressed="${!!showing}">${shared&&!mine?"Shared version":"Your version"}</button></div>${shared&&!mine&&showing?`<button type="button" class="stbtn" data-savesh="1">Save a copy to my studio</button>`:""}</div>`:"";
  const scn=r.u?`<p class="scn">🖼 One of your own paintings. The picture is kept only in this browser on this device. It is not uploaded or published.</p>`:r.sc?`<p class="scn">🗿 A sculpture, shown from the front. The markers point to features of the figure as seen from this side; in a gallery room you can walk all the way round it in 3D.</p>`:"";
  return head+scn+stud+(n?(n.about?`<div class="about">${n.about.split("\n").map(p=>`<p>${esc(p)}</p>`).join("")}</div>`:"")+(n.spots.length?`<h3>Details: click one, or a marker on the painting</h3><div class="dl">${n.spots.map((sp,i)=>`<button data-i="${i}"><i>${i+1}</i><div><b>${esc(sp.t||"Hotspot "+(i+1))}</b><span>${esc(sp.d)}${nxBtn(i,n.spots.length)}</span></div></button>`).join("")}</div>`:"")+(n.src&&n.src.length?`<div class="det">${srcBlock(n)}</div>`:""):`<p class="lcnone">Zoom in with the mouse wheel, by pinching, or with the + button, and drag to move around. Press “✎ Studio” to add your own notes and hotspots.</p>`)}
 function lcMarkers(){const n=NOTES[LC.id];
  $("lcMk").innerHTML=n?n.spots.map((sp,i)=>`<button class="mk" data-i="${i}" style="left:${sp.x*100}%;top:${sp.y*100}%" aria-label="${esc(sp.t)}">${i+1}</button>`).join(""):"";
- $("lcLab").innerHTML=(n&&innerWidth>800)?n.spots.map((sp,i)=>`<button class="lclab" data-i="${i}"><i>${i+1}</i><b>${esc(sp.t||"Hotspot "+(i+1))}</b><span>${esc(sp.d)}${nxBtn(i,n.spots.length)}</span></button>`).join(""):"";$("lcLines").innerHTML=""}
+ $("lcLab").innerHTML=(n&&innerWidth>900)?n.spots.map((sp,i)=>`<button class="lclab" data-i="${i}"><i>${i+1}</i><b>${esc(sp.t||"Hotspot "+(i+1))}</b><span>${esc(sp.d)}${nxBtn(i,n.spots.length)}</span></button>`).join(""):"";$("lcLines").innerHTML=""}
 function lcRender(){$("lcInfo").innerHTML=lcInfoHTML(LC.id);lcMarkers();updFavBtn();if($("lc").classList.contains("show")){lcLayout()}}
 function openLC(id,spot){const r=BY[id];if(!r)return;$("lc").classList.add("show");if(LM.on)lcMagSet(false);if(EDIT&&EDIT.id!==id)EDIT=null;PLACE=-1;LC.id=id;LC.hi=false;syncNote(id);hideTip();
  $("lcImg").src=TH[id]||"";const big=new Image();big.onload=()=>{if(LC.id===id)$("lcImg").src=big.src};imgURL(id).then(u=>{if(u)big.src=u});
@@ -1033,9 +1037,8 @@ $("lcInfo").addEventListener("input",e=>{if(!EDIT)return;const t=e.target,sp=t.c
  else if(i>=0&&d.spots[i]){if(t.classList.contains("edt"))d.spots[i].t=t.value;else if(t.classList.contains("edd"))d.spots[i].d=t.value;else if(t.classList.contains("edrg")){d.spots[i].r=+t.value;lcSel(i,false)}}
  if(t.classList.contains("edt")||t.classList.contains("edd"))lcEdRefresh(false)});
 $("lcInfo").addEventListener("click",e=>{const t=e.target;
- if(t.closest("#lcStudio")){if(!EDIT)lcEdit();return}
+ if(t.closest("#lcStudio")){lcMin(false);if(!EDIT)lcEdit();return}
  if(t.closest("#lcMyEdit")){openUM(LC.id);return}
- if(t.closest("#lcJig")){const id=LC.id;closeLC();setTab("games");openGame("jigsaw",id);return}
  const v=t.closest("[data-view]");if(v){const id=LC.id;if(v.dataset.view==="std")VIEWSTD.add(id);else VIEWSTD.delete(id);syncNote(id);lcRender();lcSel(-1);return}
  if(t.closest("[data-savesh]")){const id=LC.id,o=cleanStudio(Object.assign({},SHARED.note,{t:Date.now()}));if(o){STUDIO[id]=o;saveStudio();SHARED=null;VIEWSTD.delete(id);syncNote(id);lcRender();toast("Saved to your studio");renderGrid()}return}
  if(!EDIT)return;const d=EDIT.draft;
@@ -1047,7 +1050,7 @@ $("lcInfo").addEventListener("click",e=>{const t=e.target;
  if(t.closest("#edSave")){const id=EDIT.id,o=cleanStudio(d);try{localStorage.setItem("gm-studio-name",(d.author||"").slice(0,40))}catch(x){}
   if(!o){toast("Add some text or a hotspot first.");return}STUDIO[id]=o;saveStudio();VIEWSTD.delete(id);lcEdEnd();toast("Saved to your studio");renderGrid()}});
 {let dn=null;const st=$("lcStage");st.addEventListener("pointerdown",e=>{dn={x:e.clientX,y:e.clientY}},true);
- st.addEventListener("click",e=>{if(!EDIT||PLACE<0||!dn||Math.hypot(e.clientX-dn.x,e.clientY-dn.y)>6||e.target.closest("#lcTools,#lcHang,#lcMagG,.lclab"))return;
+ st.addEventListener("click",e=>{if(!EDIT||PLACE<0||!dn||Math.hypot(e.clientX-dn.x,e.clientY-dn.y)>6||e.target.closest("#lcTools,#lcHang,#lcMagG,#lcTog,.lclab"))return;
   const r=$("lcImg").getBoundingClientRect(),sp=EDIT.draft.spots[PLACE];if(!sp)return;if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)return;
   sp.x=+((e.clientX-r.left)/r.width).toFixed(4);sp.y=+((e.clientY-r.top)/r.height).toFixed(4);const i=PLACE;PLACE=-1;lcEdRefresh(true);lcSel(i,false)})}
 function closeLC(){EDIT=null;PLACE=-1;$("lc").classList.remove("placing");$("lcRing").classList.remove("show");if(LM.on)lcMagSet(false);$("lc").classList.remove("show");LC.id=null;$("lcLab").innerHTML="";$("lcLines").innerHTML=""}
@@ -1102,19 +1105,21 @@ $("lcMk").addEventListener("pointerover",e=>{const b=e.target.closest(".mk");if(
 $("lcMk").addEventListener("pointerout",hideTip);
 function lcMagUI(){$("lcMagSz").value=LM.size;$("lcMagZ").value=LM.z}
 function lcMagSet(v){LM.on=v;$("lcMagG").classList.toggle("show",v);if(v)lcMagUI();$("lcMag").setAttribute("aria-pressed",v);$("lcStage").classList.toggle("mag",v);if(!v)$("lcLoupe").classList.remove("show");else{LC.hi=false;lcHi()}}
-function lcLoupeAt(x,y){const im=$("lcImg"),r=im.getBoundingClientRect(),L=$("lcLoupe");if(!LM.on||!LC.id||x<r.left||x>r.right||y<r.top||y>r.bottom){L.classList.remove("show");return}
+function lcLoupeAt(x,y,touch){const im=$("lcImg"),r=im.getBoundingClientRect(),L=$("lcLoupe");if(!LM.on||!LC.id||x<r.left||x>r.right||y<r.top||y>r.bottom){L.classList.remove("show");return}
  const S=LM.size,bw=r.width*LM.z,bh=r.height*LM.z,fx=(x-r.left)/r.width,fy=(y-r.top)/r.height;
- L.style.cssText=`width:${S}px;height:${S}px;left:${x-S/2}px;top:${y-S/2}px;background-image:url("${im.currentSrc||im.src}");background-size:${bw}px ${bh}px;background-position:${S/2-fx*bw}px ${S/2-fy*bh}px`;L.classList.add("show")}
-$("lcMag").onclick=()=>lcMagSet(!LM.on);$("lcMagOff").onclick=()=>lcMagSet(false);
+ const ly=touch?Math.max(4,y-S-36):y-S/2;L.style.cssText=`width:${S}px;height:${S}px;left:${Math.max(4,Math.min(innerWidth-S-4,x-S/2))}px;top:${ly}px;background-image:url("${im.currentSrc||im.src}");background-size:${bw}px ${bh}px;background-position:${S/2-fx*bw}px ${S/2-fy*bh}px`;L.classList.add("show")}
+function lcMin(v){const L=$("lc");L.classList.toggle("min",v);const b=$("lcTog");b.setAttribute("aria-pressed",v);b.textContent=v?"▴ Show text":"▾ Hide text";if(L.classList.contains("show"))requestAnimationFrame(()=>{lcLayout();lcFit(false);if(LC.sel>=0)lcSel(LC.sel,false)})}
+$("lcTog").onclick=()=>lcMin(!$("lc").classList.contains("min"));
+$("lcMag").onclick=()=>{lcMagSet(!LM.on);if(LM.on&&matchMedia("(pointer:coarse)").matches)toast("Touch and hold the painting, then slide to magnify.")};$("lcMagOff").onclick=()=>lcMagSet(false);
 $("lcReset").onclick=()=>{if(LM.on)lcMagSet(false);setSpots(true);lcSel(-1)};
 $("lcMagSz").oninput=()=>{LM.size=+$("lcMagSz").value};$("lcMagZ").oninput=()=>{LM.z=+$("lcMagZ").value};
 $("lcMagMinus").onclick=()=>{LM.size=Math.max(90,LM.size-30);lcMagUI()};$("lcMagPlus").onclick=()=>{LM.size=Math.min(500,LM.size+30);lcMagUI()};
 $("lcStrMinus").onclick=()=>{LM.z=Math.max(1.5,+(LM.z-.5).toFixed(1));lcMagUI()};$("lcStrPlus").onclick=()=>{LM.z=Math.min(10,+(LM.z+.5).toFixed(1));lcMagUI()};
 {const st=$("lcStage"),pts=new Map();let last=null,pinch=null;
- st.addEventListener("pointermove",e=>{if(LM.on){if(e.target.closest("#lcMagG,#lcTools,#lcHang"))$("lcLoupe").classList.remove("show");else lcLoupeAt(e.clientX,e.clientY)}});st.addEventListener("pointerdown",e=>{if(LM.on&&!e.target.closest("#lcTools,#lcMagG,#lcHang")&&!e.target.closest(".mk"))lcLoupeAt(e.clientX,e.clientY)});
+ st.addEventListener("pointermove",e=>{if(LM.on){if(e.target.closest("#lcMagG,#lcTools,#lcHang,#lcTog"))$("lcLoupe").classList.remove("show");else lcLoupeAt(e.clientX,e.clientY,e.pointerType!=="mouse")}});st.addEventListener("pointerdown",e=>{if(LM.on&&!e.target.closest("#lcTools,#lcMagG,#lcHang,#lcTog")&&!e.target.closest(".mk"))lcLoupeAt(e.clientX,e.clientY,e.pointerType!=="mouse")});
  st.addEventListener("pointerleave",()=>$("lcLoupe").classList.remove("show"));st.addEventListener("pointerup",e=>{if(LM.on&&e.pointerType!=="mouse")$("lcLoupe").classList.remove("show")});
  st.addEventListener("wheel",e=>{e.preventDefault();if(LM.on){if(e.shiftKey)LM.size=Math.max(110,Math.min(480,LM.size-e.deltaY*.4));else LM.z=Math.max(1.5,Math.min(10,LM.z*Math.exp(-e.deltaY*.0015)));lcLoupeAt(e.clientX,e.clientY);lcMagUI();return}const b=st.getBoundingClientRect();lcZoom(Math.exp(-e.deltaY*.0015),e.clientX-b.left,e.clientY-b.top)},{passive:false});
- st.addEventListener("pointerdown",e=>{if(LM.on||e.target.closest(".mk")||e.target.closest("#lcTools,#lcHang,#lcMagG")||e.target.closest(".lclab"))return;st.setPointerCapture(e.pointerId);pts.set(e.pointerId,{x:e.clientX,y:e.clientY});st.classList.add("drag");$("lcWrap").classList.remove("anim");
+ st.addEventListener("pointerdown",e=>{if(LM.on||e.target.closest(".mk")||e.target.closest("#lcTools,#lcHang,#lcMagG,#lcTog")||e.target.closest(".lclab"))return;st.setPointerCapture(e.pointerId);pts.set(e.pointerId,{x:e.clientX,y:e.clientY});st.classList.add("drag");$("lcWrap").classList.remove("anim");
   if(pts.size===2){const [a,b]=[...pts.values()];pinch={d:Math.hypot(a.x-b.x,a.y-b.y)}}});
  st.addEventListener("pointermove",e=>{if(!pts.has(e.pointerId))return;const p=pts.get(e.pointerId),dx=e.clientX-p.x,dy=e.clientY-p.y;pts.set(e.pointerId,{x:e.clientX,y:e.clientY});
   if(pts.size===2&&pinch){const [a,b]=[...pts.values()],d=Math.hypot(a.x-b.x,a.y-b.y),r=st.getBoundingClientRect();lcZoom(d/pinch.d,(a.x+b.x)/2-r.left,(a.y+b.y)/2-r.top);pinch.d=d}
@@ -2523,133 +2528,11 @@ function floorTex(kind,hex){const key="f"+kind+(hex||"");if(TX[key])return TX[ke
 }
 
 // ---------- start ----------
-// ---------- games area: a menu of games, the jigsaw first ----------
+// ---------- games area: a menu of games ----------
 function renderGames(){if(GACT&&GACT.stop)GACT.stop();GACT=null;$("gHome").hidden=false;$("gPlay").hidden=true;$("gPlay").innerHTML="";
  $("gList").innerHTML=GAMES.map(g=>`<button type="button" class="gcard" data-g="${g.id}"><span class="gi">${g.icon}</span><b>${esc(g.title)}</b><small>${esc(g.blurb)}</small></button>`).join("")+`<div class="gcard soon"><span class="gi">✨</span><b>More games to come</b><small>New games will appear here.</small></div>`}
 function openGame(id,preset){const g=GAMES.find(x=>x.id===id);if(!g)return;if(GACT&&GACT.stop)GACT.stop();$("gHome").hidden=true;$("gPlay").hidden=false;GACT=g.open($("gPlay"),preset)||g}
 $("gList").addEventListener("click",e=>{const b=e.target.closest("[data-g]");if(b)openGame(b.dataset.g)});
-// ----- jigsaw -----
-const JCOUNTS=[12,24,48,100,150,200,300,500,750,1000],JKEY="gm-jig-v1";
-const jigLoad=()=>{try{return JSON.parse(localStorage.getItem(JKEY)||"{}")||{}}catch(e){return{}}};
-function jigSaveAll(o){try{const ks=Object.keys(o).sort((a,b)=>o[b].ts-o[a].ts).slice(0,6),n={};for(const k of ks)n[k]=o[k];localStorage.setItem(JKEY,JSON.stringify(n))}catch(e){}}
-const mulb=a=>()=>{a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
-const fmtT=ms=>{const s=Math.floor(ms/1000),h=Math.floor(s/3600),m=Math.floor(s%3600/60),x=s%60;return(h?h+":"+String(m).padStart(2,"0"):m)+":"+String(x).padStart(2,"0")};
-let JIG=null;
-function jigStop(){if(JIG){JIG.stop();JIG=null}}
-GAMES.push({id:"jigsaw",icon:"🧩",title:"Jigsaw",blurb:"Pick any painting and up to 1000 pieces, then put it back together by dragging.",open:jigSetup});
-function jigSetup(host,preset){
- const S={id:preset&&BY[preset]?preset:null,ni:3,q:"",mine:false},saved=jigLoad();
- host.innerHTML=`<div class="jg"><button type="button" class="btn" id="jBack">← All games</button><h2>🧩 Jigsaw</h2><div id="jSaved"></div>
- <h3>1. Choose a painting</h3>
- <div class="jrow"><input id="jq" type="search" placeholder="Search by title, artist or subject…" aria-label="Search paintings"><label class="umck"><input type="checkbox" id="jMine"> Only my uploads</label><button type="button" class="btn" id="jRand">🎲 Surprise me</button></div>
- <div id="jRes"></div><div id="jPick" class="jpick">No painting chosen yet.</div>
- <h3>2. How many pieces?</h3><div class="jrow"><input type="range" id="jN" min="0" max="${JCOUNTS.length-1}" step="1" value="3" aria-label="Number of pieces"><b id="jNv"></b></div>
- <label class="umck"><input type="checkbox" id="jHelp" checked> Helpful snapping: pieces click into the board when close, and a faint outline shows where the picture goes</label>
- <div class="row" style="justify-content:flex-start"><button type="button" class="btn main" id="jGo" disabled>Start the puzzle</button></div>
- <p class="edhint">Drag a piece to move it. Pieces that fit together join up. Scroll or pinch to zoom and drag the table to pan. Use “Reference” to compare against the original. Your progress is saved in this browser.</p></div>`;
- const resList=()=>{const t=norm(S.q).split(/\s+/).filter(Boolean);let l=LIB.filter(r=>(!S.mine||r.u)&&t.every(w=>norm(r.s).includes(w)));if(!t.length&&!S.mine){const st=Math.max(1,Math.floor(l.length/30));l=l.filter((r,i)=>i%st===0)}return l.slice(0,30)};
- const showRes=()=>{const l=resList();$("jRes").innerHTML=l.length?l.map(r=>`<button type="button" class="jt${S.id===r.id?" on":""}" data-id="${esc(r.id)}" title="${esc(r.t)}"><img src="${th(r.id)}" alt=""><span>${esc(r.t)}</span></button>`).join(""):`<p class="edhint">Nothing matches. Try another word.</p>`};
- const showPick=()=>{const r=BY[S.id];$("jPick").innerHTML=r?`<img src="${th(r.id)}" alt=""><div><b>${esc(r.t)}</b><br><small>${esc(r.a||"")}</small></div>`:"No painting chosen yet.";$("jGo").disabled=!r};
- const showN=()=>{const r=BY[S.id],n=JCOUNTS[S.ni];let t=`${n} pieces`;if(r&&r.ar){const c=Math.max(2,Math.round(Math.sqrt(n*r.ar))),rw=Math.max(2,Math.round(n/c));t=`${c*rw} pieces (${c} × ${rw})`}$("jNv").textContent=t};
- const showSaved=()=>{const ks=Object.keys(saved).filter(k=>BY[saved[k].id]).sort((a,b)=>saved[b].ts-saved[a].ts);$("jSaved").innerHTML=ks.length?`<h3>Continue a puzzle</h3><div class="jsv">${ks.map(k=>{const s=saved[k];return`<button type="button" class="btn" data-cont="${esc(k)}">${esc(BY[s.id].t)} · ${s.pc.length} pieces · ${Math.round(100*(s.best||0)/s.pc.length)}% joined · ${fmtT(s.el)}</button>`}).join("")}</div>`:""};
- host.onclick=e=>{const t=e.target;if(t.closest("#jBack")){renderGames();return}
-  const jt=t.closest(".jt");if(jt){S.id=jt.dataset.id;showRes();showPick();showN();return}
-  if(t.closest("#jRand")){const l=LIB.filter(r=>!S.mine||r.u);if(l.length){S.id=l[Math.floor(Math.random()*l.length)].id;S.q="";$("jq").value="";showRes();showPick();showN()}return}
-  if(t.closest("#jGo")&&S.id){jigStart(S.id,JCOUNTS[S.ni],$("jHelp").checked);return}
-  const c=t.closest("[data-cont]");if(c){const s=saved[c.dataset.cont];if(s)jigStart(s.id,s.pc.length,s.helper,s)}};
- $("jq").oninput=e=>{S.q=e.target.value;showRes()};$("jMine").onchange=e=>{S.mine=e.target.checked;showRes()};$("jN").oninput=e=>{S.ni=+e.target.value;showN()};
- showSaved();showRes();showPick();showN();return{stop(){},pause(){}}}
-async function jigStart(id,n,helper,sv){
- jigStop();const r=BY[id],host=$("gPlay");
- host.innerHTML=`<div id="jPlay"><div id="jBar"><button type="button" class="btn" id="jBack2">← New puzzle</button><b id="jTitle">${esc(r.t)}</b><span id="jTime">0:00</span><span id="jProg"></span><span class="jgap"></span>
- <button type="button" class="btn" id="jRefB" aria-pressed="true">Reference</button><button type="button" class="btn" id="jGhost">Ghost: off</button><button type="button" class="btn" id="jEdge" aria-pressed="false">Edge pieces only</button><button type="button" class="btn" id="jFitB">Zoom to board</button><button type="button" class="btn" id="jFitA">All pieces</button><button type="button" class="btn" id="jSpread">Spread out</button></div>
- <div id="jStage"><canvas id="jCv"></canvas><div id="jRef"><img alt="The original painting" src="${th(id)}"></div><div id="jMsg">Cutting the pieces…</div></div></div>`;
- let img;try{const u=await imgURL(id);if(!u)throw 0;img=await new Promise((ok,no)=>{const i=new Image();i.onload=()=>ok(i);i.onerror=no;i.src=u})}catch(e){$("jMsg").innerHTML=`<p>The picture could not be loaded.</p><button type="button" class="btn" id="jBack2b">Back</button>`;$("jMsg").onclick=()=>jigSetup(host);return}
- await new Promise(r=>setTimeout(r,30));
- const ar=img.naturalWidth/img.naturalHeight,cols=Math.max(2,Math.round(Math.sqrt(n*ar))),rows=Math.max(2,Math.round(n/cols)),N=cols*rows;
- let sc=Math.min(1,2400/Math.max(img.naturalWidth,img.naturalHeight));sc=Math.max(sc,48*cols/img.naturalWidth);
- const bw=Math.round(img.naturalWidth*sc),bh=Math.round(img.naturalHeight*sc),cw=bw/cols,ch=bh/rows,m=Math.ceil(.3*Math.min(cw,ch)),tol=.22*Math.min(cw,ch);
- const seed=sv?sv.seed:Date.now()%2147483647,rnd=mulb(seed),lock=helper?0:-1;
- const ed=()=>({s:rnd()<.5?-1:1,a:(rnd()-.5)*.08,b:(rnd()-.5)*.08,c:(rnd()-.5)*.08,d:(rnd()-.5)*.08,e:(rnd()-.5)*.08});
- const Hh=[],Vv=[];for(let i=0;i<=rows;i++){Hh.push([]);for(let j=0;j<cols;j++)Hh[i].push(i===0||i===rows?null:ed())}
- for(let i=0;i<rows;i++){Vv.push([]);for(let j=0;j<=cols;j++)Vv[i].push(j===0||j===cols?null:ed())}
- const T=.1;
- const epts=(x0,y0,ux,uy,vx,vy,L,e)=>{const l=[0,.2,.5+e.b+e.d,.5-T+e.b,.5-2*T+e.b-e.d,.5+2*T+e.b-e.d,.5+T+e.b,.5+e.b+e.d,.8,1],w=[0,e.a,-T+e.c,T+e.c,3*T+e.c,3*T+e.c,T+e.c,-T+e.c,e.e,0];return l.map((li,k)=>[x0+ux*li*L+vx*w[k]*L*e.s,y0+uy*li*L+vy*w[k]*L*e.s])};
- const add=(path,e,x0,y0,ux,uy,vx,vy,L,rev,x1,y1)=>{if(!e){path.lineTo(x1+m,y1+m);return}let p=epts(x0,y0,ux,uy,vx,vy,L,e);if(rev)p=p.reverse();for(let k=1;k<10;k+=3)path.bezierCurveTo(p[k][0]+m,p[k][1]+m,p[k+1][0]+m,p[k+1][1]+m,p[k+2][0]+m,p[k+2][1]+m)};
- const P=[];
- for(let rr=0;rr<rows;rr++)for(let cc=0;cc<cols;cc++){const path=new Path2D();path.moveTo(m,m);
-  add(path,Hh[rr][cc],0,0,1,0,0,1,cw,false,cw,0);add(path,Vv[rr][cc+1],cw,0,0,1,1,0,ch,false,cw,ch);add(path,Hh[rr+1]&&Hh[rr+1][cc],0,ch,1,0,0,1,cw,true,0,ch);add(path,Vv[rr][cc],0,0,0,1,1,0,ch,true,0,0);path.closePath();
-  const bmp=document.createElement("canvas");bmp.width=Math.ceil(cw+2*m);bmp.height=Math.ceil(ch+2*m);const x=bmp.getContext("2d");x.save();x.clip(path);x.drawImage(img,-cc*cw+m,-rr*ch+m,bw,bh);x.restore();
-  x.lineJoin="round";x.strokeStyle="rgba(0,0,0,.45)";x.lineWidth=1.4;x.stroke(path);x.save();x.clip(path);x.translate(.8,.8);x.strokeStyle="rgba(255,255,255,.28)";x.lineWidth=1;x.stroke(path);x.restore();
-  P.push({r:rr,c:cc,x:0,y:0,g:0,path,bmp,edge:rr===0||cc===0||rr===rows-1||cc===cols-1})}
- // state
- const gm=new Map(),zorder=[];if(helper){gm.set(0,[]);zorder.push(0)}
- const TB={x:-.5*bw,y:-.5*bh,w:2*bw,h:2*bh};
- const place=p=>{let x,y,k=0;do{x=TB.x+rnd()*(TB.w-cw);y=TB.y+rnd()*(TB.h-ch);k++}while(k<40&&x>-cw&&x<bw&&y>-ch&&y<bh);p.x=x;p.y=y};
- P.forEach((p,i)=>{if(sv&&sv.pc[i]){p.x=sv.pc[i][0];p.y=sv.pc[i][1];p.g=sv.pc[i][2]}else{place(p);p.g=helper?i+1:i+1}});
- if(sv&&!helper)P.forEach(p=>{if(p.g===0)p.g=1000000+1});
- P.forEach((p,i)=>{if(!gm.has(p.g)){gm.set(p.g,[]);if(p.g!==lock)zorder.push(p.g)}gm.get(p.g).push(i)});
- const cv=$("jCv"),ctx=cv.getContext("2d"),hc=document.createElement("canvas").getContext("2d"),stage=$("jStage");
- let V={s:1,ox:0,oy:0},dpr=1,dirty=true,ghost=0,edgeOnly=false,done=false,drag=null,pan=null,pinch=null,running=true,tAcc=sv?sv.el:0,t0=performance.now(),lastSave=0;const ptrs=new Map();
- const size=()=>{dpr=Math.min(2,devicePixelRatio||1);cv.width=Math.max(1,Math.round(stage.clientWidth*dpr));cv.height=Math.max(1,Math.round(stage.clientHeight*dpr));req()};
- const fit=(R,pad=.94)=>{const w=stage.clientWidth,h=stage.clientHeight;V.s=Math.min(w/R.w,h/R.h)*pad;V.ox=(w-R.w*V.s)/2-R.x*V.s;V.oy=(h-R.h*V.s)/2-R.y*V.s;req()};
- const toW=(x,y)=>({x:(x-V.ox)/V.s,y:(y-V.oy)/V.s});
- function req(){if(!dirty||1){dirty=true;if(!req.p){req.p=true;requestAnimationFrame(()=>{req.p=false;draw()})}}}
- function draw(){if(!cv.isConnected)return;ctx.setTransform(1,0,0,1,0,0);ctx.fillStyle="#2a251c";ctx.fillRect(0,0,cv.width,cv.height);const k=dpr*V.s;ctx.setTransform(k,0,0,k,V.ox*dpr,V.oy*dpr);
-  ctx.fillStyle="#17140f";ctx.fillRect(0,0,bw,bh);if(ghost>0){ctx.globalAlpha=ghost;ctx.drawImage(img,0,0,bw,bh);ctx.globalAlpha=1}
-  ctx.strokeStyle=helper?"rgba(212,171,85,.8)":"rgba(255,255,255,.15)";ctx.lineWidth=2/V.s;ctx.strokeRect(0,0,bw,bh);
-  const x0=-V.ox/V.s-m,y0=-V.oy/V.s-m,x1=x0+stage.clientWidth/V.s+2*m,y1=y0+stage.clientHeight/V.s+2*m;
-  for(const gid of zorder){const l=gm.get(gid);if(!l)continue;for(const i of l){const p=P[i];if(p.x>x1||p.y>y1||p.x+cw<x0||p.y+ch<y0)continue;const dim=edgeOnly&&!p.edge&&gid!==lock;if(dim)ctx.globalAlpha=.1;ctx.drawImage(p.bmp,p.x-m,p.y-m);if(dim)ctx.globalAlpha=1}}}
- const pick=(wx,wy)=>{for(let zi=zorder.length-1;zi>=0;zi--){const gid=zorder[zi];if(gid===lock)continue;for(const i of gm.get(gid)){const p=P[i],lx=wx-p.x,ly=wy-p.y;if(lx<-m||ly<-m||lx>cw+m||ly>ch+m)continue;if(edgeOnly&&!p.edge)continue;if(hc.isPointInPath(p.path,lx+m,ly+m))return gid}}return -2};
- const shift=(g,dx,dy)=>{for(const i of gm.get(g)){P[i].x+=dx;P[i].y+=dy}};
- const top=g=>{const i=zorder.indexOf(g);if(i>=0&&g!==lock){zorder.splice(i,1);zorder.push(g)}};
- const merge=(a,b)=>{let keep=a,drop=b;if(b===lock||(a!==lock&&gm.get(b).length>gm.get(a).length)){keep=b;drop=a}const ma=gm.get(keep);for(const i of gm.get(drop)){P[i].g=keep;ma.push(i)}gm.delete(drop);zorder.splice(zorder.indexOf(drop),1);if(keep!==lock){zorder.splice(zorder.indexOf(keep),1);zorder.push(keep)}return keep};
- const D4=[[0,1],[0,-1],[1,0],[-1,0]];
- function settle(gid){let cur=gid,first=true,again=true;while(again){again=false;
-   if(helper&&cur!==lock){for(const i of gm.get(cur)){const p=P[i],hx=p.c*cw,hy=p.r*ch;if(Math.hypot(p.x-hx,p.y-hy)<tol){shift(cur,hx-p.x,hy-p.y);cur=merge(cur,lock);again=true;first=false;break}}if(again)continue}
-   scan:for(const i of gm.get(cur)){const p=P[i];for(const [dr,dc] of D4){const rr=p.r+dr,cc=p.c+dc;if(rr<0||cc<0||rr>=rows||cc>=cols)continue;const q=P[rr*cols+cc];if(q.g===cur)continue;const ex=p.x+dc*cw,ey=p.y+dr*ch;
-     if(Math.hypot(q.x-ex,q.y-ey)<tol){const o=q.g;if(o===lock)shift(cur,q.x-ex,q.y-ey);else if(cur===lock)shift(o,ex-q.x,ey-q.y);else if(first)shift(cur,q.x-ex,q.y-ey);else shift(o,ex-q.x,ey-q.y);cur=merge(cur,o);first=false;again=true;break scan}}}}
-  return cur}
- const best=()=>{let b=0;for(const [g,l] of gm)b=Math.max(b,l.length);return b};
- const elapsed=()=>tAcc+(running?performance.now()-t0:0);
- const key=id+"|"+N;
- function save(){if(done)return;const o=jigLoad();o[key]={id,seed,helper,el:Math.round(elapsed()),ts:Date.now(),best:best(),pc:P.map(p=>[Math.round(p.x),Math.round(p.y),p.g])};jigSaveAll(o);lastSave=Date.now()}
- function upd(){const b=best();$("jProg").textContent=`${b} of ${N} pieces joined`;$("jTime").textContent=fmtT(elapsed())}
- function finish(){done=true;const o=jigLoad();delete o[key];jigSaveAll(o);running=false;tAcc=elapsed();upd();fit({x:0,y:0,w:bw,h:bh});ghost=0;edgeOnly=false;req();
-  $("jMsg").innerHTML=`<h3>🎉 Finished!</h3><p>${esc(r.t)} · ${N} pieces · ${fmtT(tAcc)}</p><div class="row" style="justify-content:center"><button type="button" class="btn main" id="jAgain">Play again</button><button type="button" class="btn" id="jLook">Look closer at the painting</button><button type="button" class="btn" id="jOther">Choose another</button></div>`;$("jMsg").className="show done"}
- function onDrop(g){const cur=settle(g);upd();req();if(helper?gm.get(0).length===N:gm.size===1){finish();return}save()}
- // input
- cv.style.touchAction="none";
- const zoomAt=(cx,cy,f)=>{const w=toW(cx,cy);V.s=Math.max(.03,Math.min(8,V.s*f));V.ox=cx-w.x*V.s;V.oy=cy-w.y*V.s;req()};
- cv.addEventListener("pointerdown",e=>{if(done)return;cv.setPointerCapture(e.pointerId);ptrs.set(e.pointerId,{x:e.offsetX,y:e.offsetY});
-  if(ptrs.size===2){if(drag){const g=drag.g;drag=null;onDrop(g)}pan=null;const [a,b]=[...ptrs.values()];pinch={d:Math.hypot(a.x-b.x,a.y-b.y)||1,cx:(a.x+b.x)/2,cy:(a.y+b.y)/2};return}
-  if(ptrs.size>2)return;const w=toW(e.offsetX,e.offsetY),g=pick(w.x,w.y);if(g!==-2){drag={g,x:w.x,y:w.y};top(g);cv.style.cursor="grabbing";req()}else pan={x:e.offsetX,y:e.offsetY,ox:V.ox,oy:V.oy}});
- cv.addEventListener("pointermove",e=>{const pp=ptrs.get(e.pointerId);if(!pp){cv.style.cursor=done?"default":pick(...Object.values(toW(e.offsetX,e.offsetY)))!==-2?"grab":"default";return}pp.x=e.offsetX;pp.y=e.offsetY;
-  if(pinch&&ptrs.size>=2){const [a,b]=[...ptrs.values()],d=Math.hypot(a.x-b.x,a.y-b.y)||1,cx=(a.x+b.x)/2,cy=(a.y+b.y)/2;V.ox+=cx-pinch.cx;V.oy+=cy-pinch.cy;zoomAt(cx,cy,d/pinch.d);pinch.d=d;pinch.cx=cx;pinch.cy=cy;return}
-  if(drag){const w=toW(e.offsetX,e.offsetY);shift(drag.g,w.x-drag.x,w.y-drag.y);drag.x=w.x;drag.y=w.y;req()}else if(pan){V.ox=pan.ox+e.offsetX-pan.x;V.oy=pan.oy+e.offsetY-pan.y;req()}});
- const up=e=>{if(!ptrs.has(e.pointerId))return;ptrs.delete(e.pointerId);if(ptrs.size<2)pinch=null;if(drag&&ptrs.size===0){const g=drag.g;drag=null;cv.style.cursor="grab";onDrop(g)}pan=null;if(ptrs.size===1){const [a]=[...ptrs.values()];pan={x:a.x,y:a.y,ox:V.ox,oy:V.oy}}};
- cv.addEventListener("pointerup",up);cv.addEventListener("pointercancel",up);
- cv.addEventListener("wheel",e=>{e.preventDefault();zoomAt(e.offsetX,e.offsetY,e.deltaY<0?1.15:1/1.15)},{passive:false});
- // controls
- const spread=()=>{for(const [g,l] of gm){if(g===lock)continue;const dx=0;if(l.length===1)place(P[l[0]])}req();save()};
- $("jBar").onclick=e=>{const t=e.target.closest("button");if(!t)return;
-  if(t.id==="jBack2"){jigStop();renderGames();openGame("jigsaw");return}
-  if(t.id==="jRefB"){const on=t.getAttribute("aria-pressed")!=="true";t.setAttribute("aria-pressed",on);$("jRef").style.display=on?"":"none"}
-  if(t.id==="jGhost"){ghost=ghost===0?.25:ghost===.25?.55:0;t.textContent="Ghost: "+(ghost===0?"off":ghost<.4?"light":"strong");req()}
-  if(t.id==="jEdge"){edgeOnly=!edgeOnly;t.setAttribute("aria-pressed",edgeOnly);req()}
-  if(t.id==="jFitB")fit({x:0,y:0,w:bw,h:bh});if(t.id==="jFitA")fit(TB);if(t.id==="jSpread"&&!done)spread()};
- $("jRef").onclick=()=>$("jRef").classList.toggle("big");
- $("jMsg").onclick=e=>{const t=e.target;if(t.id==="jAgain")jigStart(id,n,helper);else if(t.id==="jOther"){jigStop();renderGames();openGame("jigsaw")}else if(t.id==="jLook"){setTab("lib");openLC(id,-1)}};
- const ro=new ResizeObserver(size);ro.observe(stage);
- const vis=()=>{if(document.hidden){if(running){tAcc+=performance.now()-t0;running=false;save()}}else if(!done&&!running){running=true;t0=performance.now()}};
- document.addEventListener("visibilitychange",vis);
- const iv=setInterval(()=>{if(!cv.isConnected)return;if(!done)upd();if(!done&&Date.now()-lastSave>20000)save()},1000);
- JIG={st:()=>({P:P.map(p=>({x:p.x,y:p.y,r:p.r,c:p.c,g:p.g})),V,cw,ch,m,cols,rows,done}),stop(){clearInterval(iv);ro.disconnect();document.removeEventListener("visibilitychange",vis);if(!done)save()},pause(){if(running){tAcc+=performance.now()-t0;running=false}save()}};
- GACT=JIG;
- if(innerWidth<600){$("jRef").style.display="none";$("jRefB").setAttribute("aria-pressed","false")}$("jMsg").innerHTML="";$("jMsg").className="";size();fit(TB);upd();
- if(!sv)toast("Drag the pieces onto the board. Turn on the reference to compare.");
- if(helper&&gm.get(0).length===N)finish();
-}
 // ----- shared helpers for the quiz-style games -----
 const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 const gPool=()=>{const l=LIB.filter(r=>!r.sc&&!r.u&&r.a&&r.a!=="Unknown artist"&&TH[r.id]),n=l.filter(r=>NOTES[r.id]&&!(r.g||[]).includes("botanical illustration"));return n.length>300?n:l};
