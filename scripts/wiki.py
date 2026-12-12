@@ -8,7 +8,10 @@ for qid, title in req.items():
         continue
     if os.path.exists(f"data/wiki/{qid}.txt"):
         continue
-    url = "https://en.wikipedia.org/w/api.php?" + urllib.parse.urlencode({
+    lang = "en"
+    if len(title) > 3 and title[2] == ":" and title[:2] in ("pt", "es", "ca"):
+        lang, title = title[:2], title[3:]
+    url = "https://%s.wikipedia.org/w/api.php?" % lang + urllib.parse.urlencode({
         "action": "query", "prop": "extracts", "explaintext": 1, "redirects": 1,
         "titles": title, "format": "json", "formatversion": 2})
     for attempt in range(5):
