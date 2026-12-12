@@ -5,7 +5,7 @@ sys.path.insert(0,'scripts')
 import tagdata as T
 L=json.load(open('app/library.json'))['paintings']
 N=json.load(open('app/notes.json'))
-ORDER=["Medieval and Gothic","Renaissance","Mannerism","Baroque","Ukiyo-e","Rococo","Neoclassicism","Romanticism","Pre-Raphaelite Brotherhood","Realism","Academic art","Orientalism","Barbizon School","Aesthetic Movement","Arts and Crafts Movement","Impressionism","Symbolism","Neo-Impressionism","Pointillism","Post-Impressionism","Nabis","Art Nouveau","Naïve art","Fauvism","Expressionism","Cubism","Futurism","Vorticism","Suprematism","Constructivism","Dadaism","De Stijl","Neoplasticism","Bauhaus","Art Deco","Modernism","Abstract art","Harlem Renaissance","New Objectivity","Regionalism","Surrealism","Social Realism","Abstract Expressionism","Botanical illustration","Classical antiquity","Non-Western art"]
+ORDER=["Medieval and Gothic","Renaissance","Mannerism","Baroque","Ukiyo-e","Rococo","Neoclassicism","Romanticism","Pre-Raphaelite Brotherhood","Realism","Academic art","Orientalism","Barbizon School","Aesthetic Movement","Arts and Crafts Movement","Impressionism","Symbolism","Neo-Impressionism","Pointillism","Post-Impressionism","Nabis","Art Nouveau","Naïve art","Fauvism","Expressionism","Cubism","Futurism","Vorticism","Suprematism","Constructivism","Dadaism","De Stijl","Neoplasticism","Bauhaus","Art Deco","Modernism","Abstract art","Harlem Renaissance","New Objectivity","Regionalism","Surrealism","Social Realism","Abstract Expressionism","Botanical illustration","Photography","Classical antiquity","Non-Western art"]
 def year(p):
     d=str(p.get('d') or '')
     if 'BC' in d:
@@ -25,6 +25,7 @@ def fallback_year(p):
     except Exception: return 1800
 def movements(p,y):
     a=p['a']
+    if 'Photography' in (p.get('mv') or []): return ['Photography']
     if a in T.SOLO: return T.SOLO[a](y)
     if a in T.PRIMARY: return T.PRIMARY[a]
     for g,l in T.G.items():

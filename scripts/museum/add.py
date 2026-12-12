@@ -42,6 +42,8 @@ for i in sys.argv[1:]:
     hh, ww = size(r)
     o = {'id': i, 't': r['title'], 'a': a, 'ab': ab, 'ad': ad, 'd': r['date'], 'c': [r['museum']], 'md': [r['tech']] if r.get('tech') else None,
          'h': hh, 'w': ww, 'p': period(y), 'ar': round(w / h, 4), 'pd': r['museum'] + ' open access'}
+    if r.get('dept') == 'Photography' and r.get('tech'):  # photographs: medium reads 'Photograph: <process>', movement 'Photography'
+        o['md'] = ['Photograph: ' + r['tech'][0].lower() + r['tech'][1:]]; o['mv'] = ['Photography']
     o.update(OV.get(i, {}))
     lib['paintings'].append({k: v for k, v in o.items() if v not in (None, [], '')}); n += 1
 lib['packs'] = []
