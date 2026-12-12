@@ -10,7 +10,7 @@ I'm building **Gallery Maker**, a 3D gallery builder for public-domain art. You 
 2. Do your work in a copy of `src/`. Leave `app/` alone until publishing.
 
 ## Layout of the repo
-- `app/` is the deployed site: `index.html`, `library.json` (667 paintings), `notes.json` (descriptions and hotspots), `intros.json`, `tp/`.
+- `app/` is the deployed site: `index.html`, `library.json`, `notes.json` (descriptions and hotspots), `intros.json`. Grid thumbnails are built from `library/thumb/` into `img/th/*.webp` by `scripts/build_pages.py`.
 - `library/img/<id>.jpg` holds the full images. `library/thumb/` holds thumbnails.
 - `src/` holds the build sources:
   - `site_index_backup.html` is the base page.

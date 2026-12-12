@@ -18,14 +18,10 @@ for s in json.load(open("data/more_selected.json")):
          "dp": r.get("depicts"), "h": round(r["heightCm"], 1) if r.get("heightCm") else None,
          "w": round(r["widthCm"], 1) if r.get("widthCm") else None, "wk": r.get("enwiki"), "p": period, "ar": round(w / h, 4), "f": r["image"]}
     lib["paintings"].append({k: v for k, v in o.items() if v not in (None, [], "")}); n += 1
-import base64
-pk = {}
-if os.path.exists("app/tp/more.json"): pk = json.load(open("app/tp/more.json"))
-for p in lib["paintings"]:
-    t = f"library/thumb/{p['id']}.jpg"
-    if p["id"] in {s["id"] for s in json.load(open("data/more_selected.json"))} and os.path.exists(t):
-        pk[p["id"]] = base64.b64encode(open(t, "rb").read()).decode()
-json.dump(pk, open("app/tp/more.json", "w"), separators=(",", ":"))
-if "tp/more.json" not in lib["packs"]: lib["packs"].append("tp/more.json")
+# Grid thumbnails are no longer packed into app/tp/*.json: the build (scripts/build_pages.py) makes
+# img/th/<id>.webp from library/thumb/<id>.jpg, which the image bot already commits for every painting.
+nothumb = [p["id"] for p in lib["paintings"] if not os.path.exists(f"library/thumb/{p['id']}.jpg")]
+if nothumb: print("WARNING no library/thumb jpg for", nothumb)
+lib["packs"] = []
 json.dump(lib, open("app/library.json", "w"), ensure_ascii=False, separators=(",", ":"))
 print("added", n, "total", len(lib["paintings"]))

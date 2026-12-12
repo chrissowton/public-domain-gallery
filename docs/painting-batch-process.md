@@ -12,7 +12,7 @@ The container cannot reach `query.wikidata.org`; a GitHub workflow does.
 
 ## 2. Add to the library
 `python3 scripts/add_more.py "<period>" <ids>` (prints "added N total M"). Periods are fixed UI labels: Medieval and early Renaissance, Renaissance, Baroque and Golden Age, Rococo and Enlightenment, Romantic era, Impressionist era and after, Modern art to 1930, Botanical prints, Sculpture.
-Every painting added must get notes before pushing. If you drop one, remove it from `app/library.json` and `app/tp/more.json` (json load, delete, dump compact with `separators=(',',':')`, `ensure_ascii=False`). Notes count must equal library count at push time.
+Every painting added must get notes before pushing. If you drop one, remove it from `app/library.json` (json load, delete, dump compact with `separators=(',',':')`, `ensure_ascii=False`). Grid thumbnails are no longer stored in the app data: the site build makes `img/th/<id>.webp` from `library/thumb/<id>.jpg`, which the image bot already commits, so a new painting needs nothing extra. `app/tp/` is gone from the deploy (leave `app/tp/more.json` as `{}`; never refill it). Notes count must equal library count at push time.
 
 ## 3. Look, then write
 - Contact sheet, at most 4 ids per image: `sys.path.insert(0,'src/tools'); from sheet import *; sheet(ids,'/tmp/x.png')`, then view the PNG. The grid is in tenths; hotspot coordinates are fractions 0-1 of the image (x, y, radius).
@@ -40,9 +40,10 @@ Run `python3 /tmp/nb/<batch>.py && python3 src/tools/merge.py <batch>`. A clean 
 - Check hotspot placement: `python3 scripts/batch/ov.py /tmp/o.png <up to 4 ids>` and view the PNG; move any circle that is off its subject.
 
 ## 5. Push
-`bash scripts/batch/push.sh <batch> "<commit message>" "<attribution lines>"` runs `scripts/tag.py` and `scripts/galleries.py`, runs `strip_sources.py --flag` (must print `0 texts with first-person/process wording`; never use `--write`), prints notes and library counts (must be equal), commits only the specific files (`src/notes/<batch>.py`, `app/notes.json`, `app/library.json`, `app/tp/more.json`, `app/tags.json`, `app/galleries.json`), rebases, pushes, and prints local and remote hashes (must match; if the push is rejected, `git pull --rebase` and push again).
+`bash scripts/batch/push.sh <batch> "<commit message>" "<attribution lines>"` runs `scripts/tag.py` and `scripts/galleries.py`, runs `strip_sources.py --flag` (must print `0 texts with first-person/process wording`; never use `--write`), prints notes and library counts (must be equal), commits only the specific files (`src/notes/<batch>.py`, `app/notes.json`, `app/library.json`, `app/tags.json`, `app/galleries.json`), rebases, pushes, and prints local and remote hashes (must match; if the push is rejected, `git pull --rebase` and push again).
 Then run:
-- `python3 scripts/validate_library.py` (expect "0 problems"; it also catches duplicates)
+- `python3 scripts/validate_library.py` (expect "0 problems"; it also catches duplicates and a missing `library/thumb/<id>.jpg`)
+- Optional full check of the deployed format: `python3 scripts/build_pages.py && python3 scripts/check_site.py _site` (expect "0 problems": every painting has its `img/<id>.jpg` and `img/th/<id>.webp`; CI runs it on every deploy)
 - `python3 scripts/check_collections.py --new`: if it lists a single-use raw collection name that is a person or former owner rather than a museum, add it to "skip" in `app/collections.json`; never guess.
 
 Batches are 25-50 paintings in sub-batches of 5-8 notes. Report one short line per batch (count, skipped items).

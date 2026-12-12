@@ -8,6 +8,9 @@ on:
       - "app/library.json"
       - "app/notes.json"
       - "library/img/**"
+      - "library/thumb/**"
+      - "scripts/build_pages.py"
+      - "scripts/check_site.py"
       - "scripts/validate_library.py"
   workflow_dispatch:
 
@@ -23,3 +26,5 @@ jobs:
         with:
           python-version: "3.12"
       - run: python scripts/validate_library.py
+      - run: pip install pillow
+      - run: python scripts/build_pages.py && python scripts/check_site.py _site

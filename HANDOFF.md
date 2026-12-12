@@ -109,7 +109,7 @@ x, y = fractions of the image, r = radius as a fraction of max(w,h). `src` is op
 4. `git stash -q; git pull -q --rebase; git stash pop -q` after each bot commit.
 5. Per batch of ~11: make contact sheets with `src/tools/sheet.py` (`sheet(ids,out)` gives a tenths grid; `sheet(ids,out,{id:spots})` gives numbered overlays). Write notes with `src/tools/note_hdr.py` (copy it to /tmp, it defines `add(id, about, spots, src)` and `build(name)`; the file for a batch is `add(...)` calls, then `build('b15a')`, which writes src/notes/b15a.py). Each spot is (x, y, r, title, desc) with x,y,r as fractions of the image.
 6. `python3 scripts/add_more.py "<period label>" <ids of the batch>` BEFORE merging, then `python3 src/tools/merge.py <batch>`. Only the total count printed = clean. Rules: intro 85-128 words, exactly 2 paragraphs, 4-12 spots, each spot description 24-48 words (aim 28-38 from the start).
-7. View overlays, adjust positions, then `git add` the specific files (src/notes/<batch>.py, app/notes.json, app/library.json, app/tp/more.json) and `git -c push.negotiate=true push -q origin HEAD:main`. CI "Publish site to GitHub Pages" takes ~2-7 min.
+7. View overlays, adjust positions, then `git add` the specific files (src/notes/<batch>.py, app/notes.json, app/library.json) and `git -c push.negotiate=true push -q origin HEAD:main`. CI "Publish site to GitHub Pages" takes ~2-7 min.
 
 ## Update: UI redesign (Dec 2026)
 - After adding paintings, also run `python3 scripts/tag.py` (rebuilds `app/tags.json`: year, movements, keywords per painting; drives the movement/artist/keyword dropdowns and the timeline) and `python3 scripts/presets.py` (rebuilds `app/presets.json`, the extra ready-made galleries). Movement lists live in `scripts/tagdata.py`.

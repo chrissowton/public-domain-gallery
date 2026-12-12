@@ -3,7 +3,7 @@ python3 scripts/tag.py >/dev/null && python3 scripts/galleries.py >/dev/null
 python3 src/tools/strip_sources.py --flag | tail -1
 python3 -c "
 import json;print(len(json.load(open('app/notes.json'))),len(json.load(open('app/library.json'))['paintings']))"
-git add src/notes/$1.py app/notes.json app/library.json app/tp/more.json app/tags.json app/galleries.json
+git add src/notes/$1.py app/notes.json app/library.json app/tags.json app/galleries.json
 git commit -qm "$2
 
 $3"
