@@ -11,7 +11,7 @@ Gallery Maker is a 3D gallery builder for public-domain art. Users pick painting
 ## Standing rules from the owner
 - Work only on GitHub. One short status line per batch via SendUserMessage. No explanatory notes in chat. Keep going until told to stop.
 - Quality over speed; keep cost low. Look at the images first, write once.
-- Never `git add` `__pycache__` or `_site/`. Add specific files only (`src/notes/<batch>.py`, `app/notes.json`, plus whatever the step changed, e.g. `app/library.json`, `app/tp/more.json`, `app/tags.json`, `app/galleries.json`).
+- Never `git add` `__pycache__` or `_site/`. Add specific files only (`src/notes/<batch>.py`, `app/notes.json`, plus whatever the step changed, e.g. `app/library.json`, `app/tags.json`, `app/galleries.json`).
 - Commit messages end with `Co-Authored-By: Claude <noreply@anthropic.com>`. Push with `git -c push.negotiate=true push -q origin HEAD:main`.
 - Paraphrase sources; at most one quote per source and under 15 words.
 - Only public-domain art. HANDOFF.md says artist died before 1956 (Brâncuși, d. 1957, was skipped on that basis). README.md still says 1926, which is outdated.

@@ -855,7 +855,7 @@ const $=id=>document.getElementById(id);
 const COLORS=[["Oxblood","#6e2024"],["Bottle green","#22463a"],["Prussian blue","#1d3452"],["Plum","#47263f"],["Ochre","#6a5424"],["Slate","#3b434b"],["Stone","#a39a8c"],["Gallery white","#e6e1d8"]];
 const MAXR=8,MAXP=24;
 const BASE_URL=location.protocol.startsWith("http")?location.origin+location.pathname.replace(/[^/]*$/,""):"https://makeyourown.gallery/";
-let LIB=[],BY={},STARTERS=[],TH={},NOTES={},CODATA={};
+const THDIR="img/th/";let LIB=[],BY={},STARTERS=[],TH={},NOTES={},CODATA={};
 // Collection = the museum or gallery where a painting is normally hung. Rules and data live in collections.json (same rules as scripts/check_collections.py); anything it cannot place is "Unknown".
 const COLS_ALL=()=>[...new Set(LIB.map(r=>r.co).filter(c=>c&&c!=="Unknown"))];
 function resolveCollections(){const D=CODATA,A=D.aliases||{},SK=new Set(D.skip||[]),PV=new Set(D.private||[]),UM=new Set((D.umbrella||[]).map(x=>A[x]||x)),BI=D.byId||{},cn=x=>A[x]||x,known=new Set();
@@ -1015,7 +1015,7 @@ function lcMarkers(){const n=NOTES[LC.id];
  $("lcMk").innerHTML=n?n.spots.map((sp,i)=>`<button class="mk" data-i="${i}" style="left:${sp.x*100}%;top:${sp.y*100}%" aria-label="${esc(sp.t)}">${i+1}</button>`).join(""):"";
  $("lcLab").innerHTML=(n&&innerWidth>900)?n.spots.map((sp,i)=>`<button class="lclab" data-i="${i}"><i>${i+1}</i><b>${esc(sp.t||"Hotspot "+(i+1))}</b><span>${esc(sp.d)}${nxBtn(i,n.spots.length)}</span></button>`).join(""):"";$("lcLines").innerHTML=""}
 function lcRender(){$("lcInfo").innerHTML=lcInfoHTML(LC.id);lcMarkers();updFavBtn();if($("lc").classList.contains("show")){lcLayout()}}
-function openLC(id,spot){const r=BY[id];if(!r)return;$("lc").classList.add("show");if(LM.on)lcMagSet(false);if(EDIT&&EDIT.id!==id)EDIT=null;PLACE=-1;LC.id=id;LC.hi=false;syncNote(id);hideTip();
+function openLC(id,spot){const r=BY[id];if(!r)return;if(!NOTESOK){whenNotes().then(()=>openLC(id,spot));return}$("lc").classList.add("show");if(LM.on)lcMagSet(false);if(EDIT&&EDIT.id!==id)EDIT=null;PLACE=-1;LC.id=id;LC.hi=false;syncNote(id);hideTip();
  $("lcImg").src=TH[id]||"";const big=new Image();big.onload=()=>{if(LC.id===id)$("lcImg").src=big.src};imgURL(id).then(u=>{if(u)big.src=u});
  $("lcInfo").innerHTML=lcInfoHTML(id);lcMarkers();
  $("lc").classList.add("show");setSpots(SPOTS);lcLayout();lcFit(false);$("lcRing").classList.remove("show");if(spot>=0)setTimeout(()=>lcSel(spot),60);else LC.sel=-1;$("lcX").focus()}
@@ -1251,7 +1251,7 @@ function tileHTML(r){const k=roomOfItem(r.id);return `<button class="tile${k>=0?
 // ---------- find by words ----------
 const norm=t=>String(t||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
 function corpus(r){if(r._c)return r._c;const n=NOTES[r.id]||{spots:[]};
- return r._c={title:norm(r.t),artist:norm(r.a),tags:norm([...r.m,...r.k].join(" | ")),meta:norm([r.p,...(r.mv||[]),...(r.dp||[]),...(r.g||[]),...(r.c||[]),...(r.md||[]),r.d].join(" | ")),about:norm(n.about),st:norm((n.spots||[]).map(x=>x.t).join(" | ")),sd:norm((n.spots||[]).map(x=>x.d).join(" | "))}}
+ return(NOTESOK?(c=>r._c=c):(c=>c))({title:norm(r.t),artist:norm(r.a),tags:norm([...r.m,...r.k].join(" | ")),meta:norm([r.p,...(r.mv||[]),...(r.dp||[]),...(r.g||[]),...(r.c||[]),...(r.md||[]),r.d].join(" | ")),about:norm(n.about),st:norm((n.spots||[]).map(x=>x.t).join(" | ")),sd:norm((n.spots||[]).map(x=>x.d).join(" | "))})}
 const RECW={title:6,artist:6,tags:3,meta:2,st:3,about:2,sd:1};
 function recTerms(txt){const parts=txt.split(/[,;\n]+/).map(x=>norm(x).replace(/\s+/g," ").trim()).filter(Boolean);return(parts.length===1&&/\s/.test(parts[0])&&!/,/.test(txt)?parts[0].split(" "):parts).filter((x,i,a)=>x.length>1&&a.indexOf(x)===i).slice(0,12)}
 function recRank(list){const terms=F.rec.terms,res=RECINFO=new Map(),res2=[];
@@ -1764,7 +1764,7 @@ function setLang(c){LANG=c;$("langSel").value=c;$("wLangSel").value=c;document.d
  if(!gtLoaded){gtLoaded=true;const d=document.createElement("div");d.id="gt_el";document.body.appendChild(d);window.gtInit=()=>{new google.translate.TranslateElement({pageLanguage:"en",autoDisplay:false},"gt_el");gtApply()};const sc=document.createElement("script");sc.src="https://translate.google.com/translate_a/element.js?cb=gtInit";sc.onerror=()=>toast("Translation could not be loaded");document.head.appendChild(sc)}else gtApply()}
 $("langSel").onchange=()=>setLang($("langSel").value);$("wLangSel").innerHTML=$("langSel").innerHTML;$("wLangSel").value=LANG;$("wLangSel").onchange=()=>setLang($("wLangSel").value);
 
-function openWalk(gal,visitor){
+function openWalk(gal,visitor){if(!NOTESOK){whenNotes().then(()=>openWalk(gal,visitor));return}
  const rooms=gal.rooms.filter(R=>R.items.length);if(!rooms.length)return;WG=gal;WR=rooms;WV=visitor;if(W3)W3.vis(LABV,NOTV);
  $("walk").classList.add("show");$("wIntro").classList.remove("gone");$("wZIn").onclick=()=>W3&&W3.zoom(1.5);$("wZOut").onclick=()=>W3&&W3.zoom(1/1.5);$("wZoomR").onclick=()=>W3&&W3.zoom(-1);
  $("wTitle").textContent=gal.title||"A gallery";
@@ -2531,7 +2531,7 @@ function floorTex(kind,hex){const key="f"+kind+(hex||"");if(TX[key])return TX[ke
 // ---------- games area: a menu of games ----------
 function renderGames(){if(GACT&&GACT.stop)GACT.stop();GACT=null;$("gHome").hidden=false;$("gPlay").hidden=true;$("gPlay").innerHTML="";
  $("gList").innerHTML=GAMES.map(g=>`<button type="button" class="gcard" data-g="${g.id}"><span class="gi">${g.icon}</span><b>${esc(g.title)}</b><small>${esc(g.blurb)}</small></button>`).join("")+`<div class="gcard soon"><span class="gi">✨</span><b>More games to come</b><small>New games will appear here.</small></div>`}
-function openGame(id,preset){const g=GAMES.find(x=>x.id===id);if(!g)return;if(GACT&&GACT.stop)GACT.stop();$("gHome").hidden=true;$("gPlay").hidden=false;GACT=g.open($("gPlay"),preset)||g}
+function openGame(id,preset){if(!NOTESOK){whenNotes().then(()=>openGame(id,preset));return}const g=GAMES.find(x=>x.id===id);if(!g)return;if(GACT&&GACT.stop)GACT.stop();$("gHome").hidden=true;$("gPlay").hidden=false;GACT=g.open($("gPlay"),preset)||g}
 $("gList").addEventListener("click",e=>{const b=e.target.closest("[data-g]");if(b)openGame(b.dataset.g)});
 // ----- shared helpers for the quiz-style games -----
 const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
@@ -2732,14 +2732,22 @@ $("um").addEventListener("click",async e=>{const t=e.target;if(t===$("um")||t.cl
   umClose();myRefresh();openLC(id,-1);lcEdit();toast("Added. Use “Add a hotspot” to point things out.")}
  catch(x){UM.busy=false;sv.textContent="Add painting";sv.disabled=false;$("umBox").querySelector(".hmn")?($("umBox").querySelector(".hmn").textContent=x.message):$("umBox").querySelector(".umnote").insertAdjacentHTML("afterend",`<p class="hmn">${esc(x.message)}</p>`)}});
 $("fAddMy").onclick=()=>openUM();
+/* notes.json (about texts and hotspots, several MB) loads after the first screen of paintings is on screen.
+   Anything that needs the notes waits on whenNotes(). */
+let NOTESP=null,NOTESOK=false;
+function startNotes(){return NOTESP||(NOTESP=fetch("notes.json",{cache:"no-cache"}).then(r=>r.json()).catch(()=>({})).then(n=>{
+ NOTES=Object.assign(n,NOTES);STD=Object.assign({},n);
+ for(const id of Object.keys(STUDIO)){const o=cleanStudio(STUDIO[id]);if(o){STUDIO[id]=o;syncNote(id)}else delete STUDIO[id]}
+ NOTESOK=true;updStN();for(const r of LIB)delete r._c;
+ if(typeof renderGrid==="function"&&gridList.length)renderGrid(false)}))}
+const whenNotes=()=>NOTESOK?Promise.resolve():startNotes();
 fetch("library.json",{cache:"no-cache"}).then(r=>r.json()).then(async data=>{
- try{NOTES=await (await fetch("notes.json",{cache:"no-cache"})).json()}catch(e){NOTES={}}
- STD=Object.assign({},NOTES);for(const id of Object.keys(STUDIO)){const o=cleanStudio(STUDIO[id]);if(o){STUDIO[id]=o;syncNote(id)}else delete STUDIO[id]};updStN()
- try{INTROS=await (await fetch("intros.json",{cache:"no-cache"})).json()}catch(e){}
- try{TAGS=await (await fetch("tags.json",{cache:"no-cache"})).json()}catch(e){TAGS={}}
- try{CODATA=await (await fetch("collections.json",{cache:"no-cache"})).json()}catch(e){CODATA={}}
- LIB=data.paintings;STARTERS=await fetch("galleries.json").then(r=>r.ok?r.json():[]).catch(()=>[]);if(!STARTERS.length)STARTERS=data.starters||[];$("q").placeholder="Search…";
+ const jget=(u,d)=>fetch(u,{cache:"no-cache"}).then(r=>r.json()).catch(()=>d);
+ const [intr,tg,cod,gal]=await Promise.all([jget("intros.json",INTROS),jget("tags.json",{}),jget("collections.json",{}),fetch("galleries.json").then(r=>r.ok?r.json():[]).catch(()=>[])]);
+ INTROS=intr;TAGS=tg;CODATA=cod;
+ LIB=data.paintings;STARTERS=gal;if(!STARTERS.length)STARTERS=data.starters||[];$("q").placeholder="Search…";
  for(const r of LIB){BY[r.id]=r;if(r.a&&!BY_ARTIST[r.a])BY_ARTIST[r.a]={ab:r.ab,ad:r.ad};r.y=(String(r.d||"").match(/\d{3,4}/)||[""])[0];{const t=TAGS[r.id]||{};r.yr=t.y??1800;r.m=t.m||[];r.sc=r.k==="s";r.k=r.sc?["sculpture","statue","3D",...(t.k||[])]:(t.k||[])}r.s=[r.t,r.a,r.p,...r.m,...r.k,...(r.mv||[]),...(r.dp||[]),...(r.g||[]),...(r.c||[]),r.d].join(" ").toLowerCase()}
+ for(const r of LIB)TH[r.id]=THDIR+r.id+".webp";
  resolveCollections();for(const r of LIB)if(r.co&&r.co!=="Unknown")r.s+=" "+r.co.toLowerCase();
  await loadMine();LIB.sort((x,y)=>x.yr-y.yr);updMyChip();
  for(const R of G.rooms)R.items=R.items.filter(id=>BY[id]);
@@ -2747,13 +2755,12 @@ fetch("library.json",{cache:"no-cache"}).then(r=>r.json()).then(async data=>{
   $("starters").onclick=e=>{const b=e.target.closest("[data-s]");if(!b)return;const s=STARTERS[+b.dataset.s];
   useGallery(s)};
  renderFilters();renderGrid(true);renderPlan();
- const packs=(data.packs||[]).map(u=>fetch(u).then(r=>r.json()).then(p=>{for(const [id,b64] of Object.entries(p)){const bin=atob(b64),a=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)a[i]=bin.charCodeAt(i);TH[id]=URL.createObjectURL(new Blob([a],{type:"image/jpeg"}))}
-  for(const im of document.querySelectorAll("#grid .tile")){const id=im.dataset.id,img=im.querySelector("img");if(TH[id]&&!img.src.startsWith("blob:"))img.src=TH[id]}
-  renderPlan();renderChips();renderStarters();renderVisit()}).catch(()=>{}));
+ requestAnimationFrame(()=>setTimeout(startNotes,0));
+
  const h=location.hash.slice(1);
+ {let w=/^[spg]-/.test(h);try{w=w||sessionStorage.getItem("gm-walk")==="1"}catch(e){}if(w)await whenNotes()}
  if(h.startsWith("s-")){try{const d=await decodeCode(h.slice(2));if(BY[d.id]&&d.note){SHARED={id:d.id,note:asNote(d.note)};openLC(d.id,-1)}else toast("That studio link could not be opened")}catch(e){toast("That studio link could not be opened")}}
  if(h.startsWith("p-")){const pid=decodeURIComponent(h.slice(2));if(BY[pid])openLC(pid,-1)}
- if(h.startsWith("g-"))await Promise.race([Promise.all(packs),new Promise(r=>setTimeout(r,6000))]);
  if(h.startsWith("g-")){try{await document.fonts.ready;const gal=await unpack(h);if(gal.rooms.length)openWalk(gal,true)}catch(e){toast("That gallery link could not be opened")}}
  else{try{if(sessionStorage.getItem("gm-walk")==="1"&&G.rooms.some(r=>r.items.length)){openWalk(G,false);$("wIntro").classList.add("gone");W3&&W3.entered()}}catch(e){}}
 }).catch(()=>{$("count").textContent="The library could not be loaded. Try reloading the page."});

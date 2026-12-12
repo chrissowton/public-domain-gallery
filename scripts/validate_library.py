@@ -1,6 +1,6 @@
 """Fail (exit 1) if the library has any painting that is incomplete.
 
-Checks every entry in app/library.json against app/notes.json and library/img:
+Checks every entry in app/library.json against app/notes.json, library/img and library/thumb (the grid thumbnail the site build needs):
   unique id; image file present and readable; notes with an 'about' text;
   at least one hotspot, all inside the image (0..1) with a title and text;
   at least one source; public-domain basis (artist death year before 1956).
@@ -22,6 +22,9 @@ for p in lib:
     img = os.path.join(root, "library/img", f"{i}.jpg")
     if not os.path.exists(img) or os.path.getsize(img) < 2000:
         errs.append(f"{tag}: image missing or too small")
+    th = os.path.join(root, "library/thumb", f"{i}.jpg")
+    if not os.path.exists(th) or os.path.getsize(th) < 500:
+        errs.append(f"{tag}: grid thumbnail library/thumb/{i}.jpg missing (the site build needs it)")
     n = notes.get(i)
     if not n:
         errs.append(f"{tag}: no notes")
