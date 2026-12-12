@@ -1,0 +1,49 @@
+{
+ "id": "RM200109206",
+ "src": "rijks",
+ "museum": "Rijksmuseum",
+ "acc": "SK-A-3989",
+ "url": "https://www.rijksmuseum.nl/en/collection/object/SK-A-3989--d52437a2f52e9b4141c595afe5ad1e7a",
+ "title": "Mary Magdalene",
+ "date": "c. 1480",
+ "y0": 1480,
+ "y1": 1480,
+ "culture": [
+  "Dutch"
+ ],
+ "tech": "tempera on panel",
+ "dept": "",
+ "tomb": "",
+ "dim": "height 152 cm x width 49 cm",
+ "dims": {
+  "unframed": {
+   "height": 1.52,
+   "width": 0.49
+  }
+ },
+ "desc": "With Carlo Crivelli, the so-called ‘International Gothic’ style experienced its final flowering in Italy. This perfectly preserved panel was painted towards the end of his career. It served as the altarpiece of a provincial church dedicated to Mary Magdalene\r\nin the sparsely populated rural area of the Marches where Crivelli lived.",
+ "prov": [
+  "Inv.; collection Kaiser Friedrich-Museum, Berlin, 1912; from whom acquired by the dealer I. Rosenbaum, Amsterdam, 1935; from whom aquired by Dr Fritz Mannheimer (1890-1939), Amsterdam, Paris, 1935; purchased from his estate, en bloc, by the Dienststelle Mühlmann, The Hague, for Adolf Hitler's Führermuseum, Linz, 1940; war recuperation, SNK, 1946; on loan, with xx other objects, from the DRVK to the museum, 1949; (inv. no. SK-C-1404); transferred to the museum, 1960"
+ ],
+ "ins": [
+  "signature: ‘Opus Karoli Crivelli Venet.’"
+ ],
+ "exh": [],
+ "dyk": "",
+ "credit": "",
+ "creators": [
+  {
+   "description": "Carlo Crivelli (1430–1495)",
+   "role": "painter",
+   "attr": "painter: Carlo Crivelli, Ascoli Piceno",
+   "birth_year": "1430",
+   "death_year": "1495",
+   "rid": "2102438"
+  }
+ ],
+ "img": "https://iiif.micr.io/njFUc/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": [
+  "panel"
+ ]
+}

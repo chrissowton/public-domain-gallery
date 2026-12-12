@@ -1,0 +1,48 @@
+{
+ "id": "RM200108375",
+ "src": "rijks",
+ "museum": "Rijksmuseum",
+ "acc": "SK-A-4011",
+ "url": "https://www.rijksmuseum.nl/en/collection/object/SK-A-4011--4bd407faf53ad4403c7fb26fb26becf6",
+ "title": "Portrait of Daniele Barbaro",
+ "date": "1556–1562",
+ "y0": 1556,
+ "y1": 1562,
+ "culture": [
+  "Dutch"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "height 121 cm x width 105.5 cm x height 147 cm x width 121 cm x thickness 9 cm",
+ "dims": {
+  "unframed": {
+   "height": 1.21,
+   "width": 1.055
+  }
+ },
+ "desc": "Daniele Barbaro was a theologian and scientist. He is shown here with his translation of an architectural treatise by the ancient Roman architect Vitruvius. The book was published in 1556 with illustrations by the renowned architect Palladio. The latter regularly collaborated with Veronese, the painter of this portrait, for instance on the Villa Barbaro, the sitter’s large villa at Maser.",
+ "prov": [
+  "…; purchased by Prof. Dr Otto Lanz (1865-1935), Amsterdam, from collection Sarasin, Riehen, near Basel, 1922; his widow Anna Theresia Elisabeth Lanz - Willi (1870 - 1954), Amsterdam, 1935; from whom, CHF 2,000,000 and fl. 350,000, with xx other paintings, to Hans Posse (1879-1942), for Adolf Hitler’s Führermuseum, Linz, through the mediation of the dealer N. Katz, 1941; war recuperation, SNK, 20 November 1945 (inv. no. NK 2360); on loan from the DRVK to the museum, 1952 (inv. no. SK-C-1437); transferred to the museum, 1960"
+ ],
+ "ins": [],
+ "exh": [],
+ "dyk": "",
+ "credit": "",
+ "creators": [
+  {
+   "description": "Paolo Veronese (1528–1588)",
+   "role": "painter",
+   "attr": "painter: Paolo Veronese, Venice",
+   "birth_year": "1528",
+   "death_year": "1588",
+   "rid": "2101782"
+  }
+ ],
+ "img": "https://iiif.micr.io/UQXZO/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": [
+  "canvas",
+  "oil paint (paint)"
+ ]
+}

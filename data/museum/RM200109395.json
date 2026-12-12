@@ -1,0 +1,50 @@
+{
+ "id": "RM200109395",
+ "src": "rijks",
+ "museum": "Rijksmuseum",
+ "acc": "SK-A-1584",
+ "url": "https://www.rijksmuseum.nl/en/collection/object/SK-A-1584--a9a613509471ccc6de1cd242596ce9a1",
+ "title": "Interior of the Oude Kerk in Delft",
+ "date": "1654",
+ "y0": 1654,
+ "y1": 1654,
+ "culture": [
+  "Dutch"
+ ],
+ "tech": "oil on panel",
+ "dept": "",
+ "tomb": "",
+ "dim": "support: height 48.7 cm x width 40.2 cm",
+ "dims": {
+  "unframed": {
+   "height": 0.48700000000000004,
+   "width": 0.402
+  }
+ },
+ "desc": "Gerrit Houckgeest specialized in church interiors and the use of perspective. With great attention to detail, he has here captured how the sunlight, pouring through the stained-glass windows, casts coloured dots on the column in the middle. The painted green curtain is a witty illusionistic device, imitating the 17th-century custom of protecting paintings from light and dust with a curtain.",
+ "prov": [
+  "…; ? sale, Jonkheer Johan Goll van Franckenstein Jr (1756-1821, Amsterdam), Amsterdam (J. de Vries et al.), 1 July 1833 _sqq._, no. 34 (), fl. 210, to Engelberts;…; collection W.P. van Lennep, Amsterdam, 1867; by descent to J.F. van Lennep, Amsterdam 1890; by descent to Margaretha Catharina Messchert van Vollenhoven, née Van Lennep (1815-1891), Amsterdam; her sale, Amsterdam (C.F. Roos), 29 March 1892, no. 4, fl. 7,500, to the Vereniging Rembrandt; from which, fl. 8,000, to the museum, June 1892"
+ ],
+ "ins": [
+  "signature and date, bottom centre: ‘GH•i654’"
+ ],
+ "exh": [],
+ "dyk": "",
+ "credit": "Purchased with the support of the Vereniging Rembrandt",
+ "creators": [
+  {
+   "description": "Gerard Houckgeest (1600–1661)",
+   "role": "painter",
+   "attr": "painter: Gerard Houckgeest (mentioned on object)",
+   "birth_year": "1600",
+   "death_year": "1661",
+   "rid": "21018730"
+  }
+ ],
+ "img": "https://iiif.micr.io/fZvFH/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": [
+  "panel",
+  "oil paint (paint)"
+ ]
+}
