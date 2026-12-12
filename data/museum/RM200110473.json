@@ -1,0 +1,58 @@
+{
+ "id": "RM200110473",
+ "src": "rijks",
+ "museum": "Rijksmuseum",
+ "acc": "SK-A-3885",
+ "url": "https://www.rijksmuseum.nl/en/collection/object/SK-A-3885--8be1694551133171087d185954ad117f",
+ "title": "Jupiter, Disguised as Diana, Seducing the Nymph Callisto",
+ "date": "1727",
+ "y0": 1727,
+ "y1": 1727,
+ "culture": [
+  "Dutch"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "height 240 cm x width 205 cm",
+ "dims": {
+  "unframed": {
+   "height": 2.4,
+   "width": 2.05
+  }
+ },
+ "desc": "Jacob de Wit specialized in decorative paintings for town and country houses. He designed entire ensembles, with large paintings and overdoors set in panels. He decided where the paintings were to be placed and adapted the compositions and the fall of light accordingly. This painting and its pendant (to the left of the mantelpiece) were made for the country house of an Amsterdam citizen situated along the River Vecht.",
+ "prov": [
+  "Inv.;…; Commissioned by Jan Baptist de Surmont, Lord van Vlooswijk en Cromwijk (1688-1745), Loenen aan de Vecht and Amsterdam, for his house in Loenen aan de Vecht; his widow, Margaretha Catharina Cromhout (1688-1755), Loenen aan de Vecht and Amsterdam; her daughter, Elisabeth Louise de Surmont van Vlooswijk (1725-1779), Amsterdam;;…; the house, Loenen aan de Vecht, was demolished before 1837; …; purchased from the dealer John Bell of Aberdeen, Aberdeenshire, by the dealer D.A. Hoogendijk, Amsterdam, 1954; from whom, fl. 7,500, with SK-A-3886, to the museum, 1955"
+ ],
+ "ins": [
+  "signature and date, on the rock below the eagle: ‘JdWit 1727’ JdWit 1727"
+ ],
+ "exh": [],
+ "dyk": "",
+ "credit": "",
+ "creators": [
+  {
+   "description": "Jacob de Wit (1695–1754)",
+   "role": "painter",
+   "attr": "painter: Jacob de Wit (signed by artist)",
+   "birth_year": "1695",
+   "death_year": "1754",
+   "rid": "2102163"
+  },
+  {
+   "description": "Jan Baptist de Surmont van Vlooswijk (1688–1745)",
+   "role": "commissioner (person who orders works)",
+   "attr": "commissioner (person who orders works): Jan Baptist de Surmont van Vlooswijk",
+   "birth_year": "1688",
+   "death_year": "1745",
+   "rid": "210125357"
+  }
+ ],
+ "img": "https://iiif.micr.io/CLaed/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": [
+  "canvas",
+  "oil paint (paint)"
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "id": "RM200109731",
+ "src": "rijks",
+ "museum": "Rijksmuseum",
+ "acc": "SK-A-3148",
+ "url": "https://www.rijksmuseum.nl/en/collection/object/SK-A-3148--54cee9179bc5ea9dec3484debdb6546f",
+ "title": "Portrait of William I, Prince of Orange",
+ "date": "c. 1579",
+ "y0": 1579,
+ "y1": 1579,
+ "culture": [
+  "Dutch"
+ ],
+ "tech": "oil on panel",
+ "dept": "",
+ "tomb": "",
+ "dim": "height 48 cm x width 35 cm",
+ "dims": {
+  "unframed": {
+   "height": 0.48,
+   "width": 0.35
+  }
+ },
+ "desc": "Of the noblemen who rebelled against Phillip II’s Spanish rule of the Netherlands, William of Orange rose to become the great leader of the Dutch Revolt. He defended his own interests, strove for greater independence and advocated freedom of religion. In 1580 Phillip II put a price on his head, and he was assassinated four years later.",
+ "prov": [
+  "Inv.; collection Joseph Henry Gosschalk (1875-1952), The Hague, 1926 (on loan to the Oranje Nassau Huis, The Hague, 1926-32); from whom , fl. 8,000, to the museum, with support from the Commissie voor de Willem de Zwijgertentoonstelling, 1933"
+ ],
+ "ins": [],
+ "exh": [],
+ "dyk": "",
+ "credit": "Purchased with the support of the Commissie voor de Willem de Zwijgertentoonstelling",
+ "creators": [
+  {
+   "description": "Adriaen Thomasz. Key (1544–1589)",
+   "role": "painter",
+   "attr": "painter: Adriaen Thomasz. Key",
+   "birth_year": "1544",
+   "death_year": "1589",
+   "rid": "2106108"
+  }
+ ],
+ "img": "https://iiif.micr.io/HTgKF/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": [
+  "panel",
+  "oil paint (paint)"
+ ]
+}

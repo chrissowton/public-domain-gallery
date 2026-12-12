@@ -1,0 +1,24 @@
+N={}
+def sp(x,y,r,t,d): return dict(x=x,y=y,r=r,t=t,d=d)
+
+N['RM200109478']=dict(src=[["Rijksmuseum: The Old Drinker", "https://www.rijksmuseum.nl/en/collection/object/SK-A-250--ec4ac527d08350f753f2a0be0d173f7d"]],about="This old man holding a beer tankard looks out at us somewhat drowsily. The tally of the drinks he has consumed is chalked up on the slate behind him.\nThe beer barrel at the left bears the mark of Het Rode Hert, The Red Hart, an Amsterdam brewery on the Prinsengracht. Metsu was living next door to it around 1650. The small panel dates from about 1661 to 1663 and measures 22 by 19.5 centimetres. The old man sits leaning on the barrel in a brown coat.",spots=[
+sp(0.5,0.3,0.14,"The old drinker","The old man looks out somewhat drowsily from under a red cap, with a white collar at his neck. He holds a beer tankard."),
+sp(0.55,0.75,0.12,"The tankard","He holds a beer tankard of pewter in his hand. The tally of the drinks he has consumed is chalked up on the slate behind him."),
+sp(0.15,0.7,0.15,"The beer barrel","The beer barrel at the left bears the mark of Het Rode Hert, an Amsterdam brewery on the Prinsengracht. Metsu lived next door around 1650."),
+sp(0.2,0.65,0.07,"The clay pipe","A clay pipe rests in his hand against the barrel at the left. It is part of the scene of the old man at his drink and his smoke."),
+sp(0.28,0.25,0.07,"The slate","The tally of the drinks he has consumed is chalked up on the slate behind him. The panel dates from about 1661 to 1663, and the room is shown in dim light.")])
+
+N['RM200109479']=dict(src=[["Rijksmuseum: Old Woman Meditating", "https://www.rijksmuseum.nl/en/collection/object/SK-A-672--a459c8943f944001370188e78723a02b"]],about="An elderly woman sits with a book on her lap, having removed her pince-nez. Perhaps she is taking a momentary pause, or has she dozed off?\nHer pale, wrinkled face, hands, and the white pages stand out against the darkness. Thus Metsu emphasized the subject: the study of devotional texts, with a focus on the transience of life. The very small panel is signed G. Metsu, dates from about 1661 to 1663, and measures 27.3 by 23.2 centimetres. The woman is dressed in black and sits in a chair.",spots=[
+sp(0.53,0.45,0.08,"The elderly woman","An elderly woman looks down with her pale, wrinkled face, her eyes lowered. Perhaps she is taking a momentary pause, or has she dozed off?"),
+sp(0.55,0.3,0.07,"The white cap","A white cap and a dark veil cover her head and frame her face. The pale cap stands out against the darkness of the room."),
+sp(0.4,0.78,0.14,"The open book","A book lies open on her lap, with white pages that stand out against the dark. Metsu emphasized the study of devotional texts, and the transience of life."),
+sp(0.25,0.77,0.08,"The pince-nez","She has removed her pince-nez, which she holds in her hand at the left. Her hands are pale and wrinkled, like her face, and rest on the open pages."),
+sp(0.8,0.5,0.2,"The darkness","Deep darkness fills the room around her and the chair behind. Metsu focused on the transience of life through the contrast of light and dark.")])
+
+N['RM200109482']=dict(src=[["Rijksmuseum: Louis XIV Crossing into the Netherlands at Lobith", "https://www.rijksmuseum.nl/en/collection/object/SK-A-3753--30dea3dcc217930359c6a162e29c5faf"]],about="Leading a 120,000-strong army, the French king Louis XIV invaded the Netherlands on 12 June 1672. Glorifying Louis XIV, the Flemish painter Van der Meulen recorded the military manoeuvre.\nHowever, the artist took some liberties: at the time, the King, portrayed here on a grey horse, was actually staying at a nearby monastery. The canvas dates from between 1672 and 1690 and measures 103 by 159 centimetres, and it was bought for the museum in 1950. It shows the crossing from a wide, raised point of view.",spots=[
+sp(0.65,0.58,0.12,"Louis XIV on a grey horse","The French king Louis XIV is portrayed on a grey horse at the centre. In reality he was staying at a nearby monastery at the time."),
+sp(0.85,0.6,0.1,"The riders around the king","Riders in wigs and plumed hats gather closely around the king. Van der Meulen glorified Louis XIV by placing him in the middle of the army."),
+sp(0.15,0.65,0.15,"The army at the left","A large army of horsemen and soldiers crowds along the left side. Louis XIV invaded the Netherlands with 120,000 men on 12 June 1672."),
+sp(0.5,0.4,0.12,"The river","A wide river crosses the picture behind the army. Louis XIV crossed it into the Netherlands at Lobith, with his army, in the summer of 1672."),
+sp(0.5,0.1,0.25,"The sky","A broad sky with light clouds fills the top of the canvas. Van der Meulen took some liberties in recording the military manoeuvre, as the king was not there."),
+sp(0.5,0.9,0.12,"The road in the foreground","A dusty road crosses the foreground below the king's horse and the blue-coated rider. The military manoeuvre is shown in a wide, open landscape.")])
