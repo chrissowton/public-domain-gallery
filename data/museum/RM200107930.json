@@ -1,0 +1,50 @@
+{
+ "id": "RM200107930",
+ "src": "rijks",
+ "museum": "Rijksmuseum",
+ "acc": "SK-A-3340",
+ "url": "https://www.rijksmuseum.nl/en/collection/object/SK-A-3340--7aaadc1f26ec652044aa6e1150576fd6",
+ "title": "Man in Oriental Dress",
+ "date": "1635",
+ "y0": 1635,
+ "y1": 1635,
+ "culture": [
+  "Dutch"
+ ],
+ "tech": "oil on panel",
+ "dept": "",
+ "tomb": "",
+ "dim": "height 72 cm x width 54.5 cm",
+ "dims": {
+  "unframed": {
+   "height": 0.72,
+   "width": 0.545
+  }
+ },
+ "desc": "Rembrandt manipulated light in a highly personal way. Here, the man’s turban and the right side of his face are brilliantly illuminated, while the left side is in shadow. Character heads like this – they are not portraits – were extremely popular in the 17th century; early on, they were widely copied and imitated. They were known as ‘Turkish tronies’.",
+ "prov": [
+  "…; collection Ketelaar, Amsterdam [probably Huijbert Ketelaar (1711-73)]; …; first recorded in the collection of the Vane family, Raby Castle, Darlington, 1857; by descent to Christopher William Vane (1888-1964), 1st Baron Barnard, Raby Castle, Darlington; his sale, London (J. & B. Kemp), 30 March 1922, no. 48, 6,200 gns to the dealer De Bruin for Dominicus Antonius Josephus Kessler (1855-1939) and Mrs A.C.M.H. Kessler-Hülsmann (1868-1947), Kapelle op den Bosch, near Mechelen; donated, with 83 other objects, by Mrs A.C.M.H. Kessler-Hülsmann to the museum, 1940"
+ ],
+ "ins": [
+  "signature and date: ‘Rembrandt f 1635’"
+ ],
+ "exh": [],
+ "dyk": "",
+ "credit": "Gift of Mr and Mrs Kessler-Hülsmann, Kapelle op den Bosch",
+ "creators": [
+  {
+   "description": "Rembrandt van Rijn (1606–1669)",
+   "role": "painter",
+   "attr": "painter: Rembrandt van Rijn",
+   "birth_year": "1606",
+   "death_year": "1669",
+   "rid": "2103429"
+  }
+ ],
+ "img": "https://iiif.micr.io/VzuFK/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": [
+  "panel",
+  "oil paint (paint)"
+ ]
+}
