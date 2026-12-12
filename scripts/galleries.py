@@ -91,6 +91,7 @@ G("The Landscape Gallery",T,"Trees, roads, mountains and big skies","Landscape f
 G("The Classical Court",T,"Sculpture from antiquity","Marbles from ancient Greece and Rome, seen in the round.","#9a9a8a","louvre","classic",
  ("Greek and Roman marbles",0,dict(n=10,mv=["Classical antiquity"]))),
 ]
+GAL.append({"title":"Statues in the Corners (preview)","cat":L,"strap":"A photo statue stands in the corner of a room","blurb":"A preview of photo sculptures placed in room corners. Jean d'Aire stands on a plinth, facing the room, among Rodin's other works.","accent":"#6a6a6a","style":"louvre","hang":"centre","rooms":[{"name":"Rodin","c":0,"items":["CMA98103","CMA149563","CMA124873","CMA136514","CMA98102","CMA146868"]}]})
 GAL=[g for g in GAL if sum(len(r['items']) for r in g['rooms'])>=6]
 for i,g in enumerate(GAL): g['id']=i
 json.dump(GAL,open('app/galleries.json','w'),ensure_ascii=False,separators=(',',':'))

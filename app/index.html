@@ -1907,6 +1907,8 @@ const hangY=(dm,ST)=>ST.dado?Math.min(ST.H-.55-OH(dm)/2,Math.max(1.85,OH(dm)/2+1
 const centreY=(dm,ST)=>ST.dado?Math.max(1.9,OH(dm)/2+1.2):Math.max(1.45,OH(dm)/2+.3);
 // Lay out one room. Positions: wall "L"|"R"|"E"; u = metres along the wall from the entrance end (for E: from the left corner); y = centre height.
 function layoutRoom(R,gal,last){
+ const ct=R.items.filter(id=>BY[id]&&BY[id].cut);// photo statues: stand in the far corners of the room, never walked around
+ if(ct.length){const R1=Object.assign({},R,{items:R.items.filter(id=>!ct.includes(id))});if(!R1.items.length&&!R.len)R1.len=8;const L=layoutRoom(R1,gal,last);L.corner=ct.map((id,i)=>({r:BY[id],c:i%2?"R":"L"}));return L}
  const sc=R.items.filter(id=>BY[id]&&BY[id].sc);
  if(!sc.length)return Object.assign(layoutRoom0(R,gal,last),{floor:[]});
  const need=sc.length*2.8+2.4,R2=Object.assign({},R,{items:R.items.filter(id=>!sc.includes(id)),len:Math.max(R.len||(R.items.length>sc.length?D0:8),need)});
@@ -2274,6 +2276,22 @@ function floorTex(kind,hex){const key="f"+kind+(hex||"");if(TX[key])return TX[ke
   sculptGeo(r.id).then(geo=>{const m=new THREE.Mesh(geo,sm);m.position.y=ph-(ph+hgt)/2;m.userData.idx=idx;g.add(m);arts.push(m);prog()}).catch(()=>prog());
   stops[idx]=mkStop(idx,pos,0,Math.max(pw,.9),ph+hgt,Math.max(1.3,ph+hgt*.6));stops[idx].dist=Math.max(stops[idx].dist,2.2);
   {const s=stops[idx];s.base.set(pos.x,EYE,pos.z+Math.max(2.2,hgt*1.25+.6));s.pos.copy(s.base)}}
+
+ // a flat photo cut-out standing on a plinth in a room corner, turned to face the room; it is only ever seen from the front
+ function cutout(r,idx,pos,rotY){
+  const hgt=(r.h||170)/100,small=hgt<1.1,ph=small?Math.max(.9,1.55-hgt*.55):.32,pw=.7;
+  const g=new THREE.Group();g.position.set(pos.x,0,pos.z);scene.add(g);
+  const plm=std({color:ST.wall==="white"?"#f3f1ec":"#d9d3c7",roughness:.6,envMapIntensity:.4});plm.userData.own=1;
+  const pl=new THREE.Mesh(new THREE.BoxGeometry(pw,ph,pw),plm);pl.position.y=ph/2;pl.userData.idx=idx;g.add(pl);arts.push(pl);
+  const sh=new THREE.Mesh(new THREE.PlaneGeometry(pw*2.2,pw*2.2),new THREE.MeshBasicMaterial({map:blobTex(),transparent:true,depthWrite:false,opacity:.9}));sh.material.userData.own=1;sh.rotation.x=-Math.PI/2;sh.position.set(pos.x,.006,pos.z);scene.add(sh);
+  const ar=r.car||.34,fw=Math.min(hgt*ar,.56),fh=Math.min(hgt,fw/ar),fm=new THREE.MeshBasicMaterial({transparent:true,alphaTest:.5,color:"#d8d4cc",toneMapped:false,side:THREE.DoubleSide});fm.userData.own=1;
+  const fig=new THREE.Mesh(new THREE.PlaneGeometry(fw,fh),fm);fig.position.set(0,ph+fh/2,0);fig.rotation.y=rotY;fig.userData.idx=idx;g.add(fig);arts.push(fig);
+  loader.load("cut/"+r.id+".png",t=>{t.colorSpace=THREE.SRGBColorSpace;t.anisotropy=aniso;fm.map=t;fm.needsUpdate=true;const k=t.image.width/t.image.height,w2=Math.min(hgt*k,.56),h2=Math.min(hgt,w2/k);fig.geometry.dispose();fig.geometry=new THREE.PlaneGeometry(w2,h2);fig.position.y=ph+h2/2;prog()},undefined,()=>prog());
+  const n=new THREE.Vector3(Math.sin(rotY),0,Math.cos(rotY)),H=ST.H,sp=new THREE.SpotLight(0xfff1dc,2.4,0,.4,.7,0);sp.position.set(pos.x+n.x*1.6,H-.15,pos.z+n.z*1.6);sp.target.position.set(pos.x,ph+fh*.55,pos.z);scene.add(sp);scene.add(sp.target);
+  const it={r,mat:fm,big:true,w:pw,h:ph+fh,ow:pw,oh:ph+fh,g,lab:false,world:new THREE.Vector3(pos.x,(ph+fh)/2,pos.z),setT(){},sculpt:true};placed.push(it);it.k=roomK;
+  OBST.push({x:pos.x,z:pos.z,r:pw/2+.5});
+  stops[idx]=mkStop(idx,pos,rotY,Math.max(pw,.9),ph+fh,Math.max(1.3,ph+fh*.6));stops[idx].dist=Math.max(stops[idx].dist,2.4);
+  {const s=stops[idx];s.base.set(pos.x+n.x*s.dist,EYE,pos.z+n.z*s.dist);s.pos.copy(s.base)}}
  function mkStop(idx,pos,rotY,w,h,cy){const Y=new THREE.Vector3(0,1,0),n=new THREE.Vector3(0,0,1).applyAxisAngle(Y,rotY),rt=new THREE.Vector3(1,0,0).applyAxisAngle(Y,rotY);
   const dist=Math.min(4.3,Math.max(1.3,Math.max(w,h*.95)*1.2+.5));
   return{idx,n,wp:new THREE.Vector3(pos.x,0,pos.z),ow:w,oh:h,base:new THREE.Vector3(pos.x+n.x*dist,EYE,pos.z+n.z*dist),rt,shift:w*.22+.3,pos:new THREE.Vector3(pos.x+n.x*dist,EYE,pos.z+n.z*dist),yaw:Math.atan2(n.x,n.z),pitch:Math.atan2(cy-EYE,dist),cy,dist}}
@@ -2361,6 +2379,7 @@ function floorTex(kind,hex){const key="f"+kind+(hex||"");if(TX[key])return TX[ke
   for(const x of lay.items){const pos=x.wall==="L"?new THREE.Vector3(-WD/2+.002,0,z0-x.u):x.wall==="R"?new THREE.Vector3(WD/2-.002,0,z0-x.u):x.wall==="F"?new THREE.Vector3(WD/2-x.u,0,z0-.202):new THREE.Vector3(x.u-WD/2,0,z1+.202);
    hang(x.r,idx++,pos,x.wall==="L"?Math.PI/2:x.wall==="R"?-Math.PI/2:x.wall==="F"?Math.PI:0,x.dm,x.y,lay.lab)}
   for(const f of lay.floor||[])sculpt(f.r,idx++,new THREE.Vector3(f.x,0,z0-f.u));
+  (lay.corner||[]).forEach((f,i)=>{const sd=f.c==='R'?1:-1,pn=Math.floor(i/2);cutout(f.r,idx++,new THREE.Vector3(sd*(WD/2-.42),0,z1+.42+pn*0),sd>0?-Math.PI/4:Math.PI/4)});
   // the room introduction panel, on the right as you come in
   const intro=lay.intro&&roomIntro(Rm);
   if(intro){const I=lay.intro,g=new THREE.Group();g.position.set(WD/2-.002,I.y,z0-I.u);g.rotation.y=-Math.PI/2;scene.add(g);

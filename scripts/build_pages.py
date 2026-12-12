@@ -25,5 +25,6 @@ for r in lib["paintings"]:
 if nothumb: raise SystemExit(f"paintings without library/thumb/<id>.jpg: {nothumb}")
 json.dump(lib, open("_site/library.json", "w"), ensure_ascii=False, separators=(",", ":"))
 if os.path.isdir("library/sculpt"): shutil.copytree("library/sculpt", "_site/sculpt")
+if os.path.isdir("library/cut"): shutil.copytree("library/cut", "_site/cut")
 open("_site/.nojekyll", "w").close()
 print("paintings", len(lib["paintings"]), "missing images", missing, "thumbs", len(lib["paintings"]))
