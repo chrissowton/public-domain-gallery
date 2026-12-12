@@ -40,10 +40,12 @@ jobs:
           lftp -u "$U","$P" "$H" <<EOF
           set ftp:ssl-force true
           set ssl:check-hostname no
-          set net:max-retries 5
+          set net:max-retries 15
+          set net:reconnect-interval-base 10
+          set net:persist-retries 5
           set net:timeout 30
           set cmd:fail-exit true
-          mirror -R --ignore-time --parallel=4 --verbose=1 _site/img "$D/img"
-          mirror -R --parallel=4 --exclude-glob .nojekyll --exclude-glob img/ --verbose=1 _site "$D"
+          mirror -R --ignore-time --parallel=2 --verbose=1 _site/img "$D/img"
+          mirror -R --parallel=2 --exclude-glob .nojekyll --exclude-glob img/ --verbose=1 _site "$D"
           bye
           EOF
