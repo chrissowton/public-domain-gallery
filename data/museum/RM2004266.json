@@ -1,0 +1,50 @@
+{
+ "id": "RM2004266",
+ "src": "rijks",
+ "museum": "Rijksmuseum",
+ "acc": "SK-A-3162",
+ "url": "https://www.rijksmuseum.nl/en/collection/object/SK-A-3162--f319320ada452ab34d20dca448c4c045",
+ "title": "Landscape",
+ "date": "c. 1872",
+ "y0": 1872,
+ "y1": 1872,
+ "culture": [
+  "Dutch"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "height 38 cm x width 56.5 cm",
+ "dims": {
+  "unframed": {
+   "height": 0.38,
+   "width": 0.565
+  }
+ },
+ "desc": "Corot belonged to the Barbizon School, which was so widely admired by Hague School artists. Around 1840 several artists settled in the village of Barbizon. They worked en plein air (in the open air) and lived among the peasants. Corot made this painting after a trip to Les Landes, a region south of Bordeaux. It was thus formerly entitled Souvenir de Les Landes.",
+ "prov": [
+  "bequeathed by Anne Elisabeth Reich-Hohwü (1855-1933), Amsterdam, with xx other objects, to the museum, 1933"
+ ],
+ "ins": [
+  "signature: ‘COROT’"
+ ],
+ "exh": [],
+ "dyk": "",
+ "credit": "A.E. Reich-Hohwü Bequest",
+ "creators": [
+  {
+   "description": "Camille Corot (1796–1875)",
+   "role": "painter",
+   "attr": "painter: Camille Corot (mentioned on object)",
+   "birth_year": "1796",
+   "death_year": "1875",
+   "rid": "2102186"
+  }
+ ],
+ "img": "https://iiif.micr.io/TteXt/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": [
+  "canvas",
+  "oil paint (paint)"
+ ]
+}
