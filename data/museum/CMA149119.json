@@ -1,0 +1,71 @@
+{
+ "id": "CMA149119",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1977.5",
+ "url": "https://clevelandart.org/art/1977.5",
+ "title": "Sericulture (The Process of Making Silk)",
+ "date": "early 1200s",
+ "y0": 1200,
+ "y1": 1225,
+ "culture": [
+  "China, Southern Song dynasty (1127-1279)"
+ ],
+ "tech": "Handscroll; ink and color on silk",
+ "dept": "Chinese Art",
+ "tomb": "Sericulture (The Process of Making Silk) (耕織圖), early 1200s. Attributed to Liang Kai (Chinese, mid-1100s–early 1200s). Handscroll; ink and color on silk; first section: 26.7 x 98.6 cm (10 1/2 x 38 13/16 in.); second section: 27.6 x 92.3 cm (10 7/8 x 36 5/16 in.); third section: 27.6 x 92.3 cm (10 7/8 x 36 5/16 in.). The Cleveland Museum of Art, John L. Severance Collection, 1977.5",
+ "dim": "First Section: 26.7 x 98.6 cm (10 1/2 x 38 13/16 in.); Second Section: 27.6 x 92.3 cm (10 7/8 x 36 5/16 in.); Third Section: 27.6 x 92.3 cm (10 7/8 x 36 5/16 in.)",
+ "dims": {
+  "third section": {
+   "height": 0.276,
+   "height_inch": 10,
+   "height_inch_fraction": 0.875,
+   "width": 0.923,
+   "width_inch": 36,
+   "width_inch_fraction": 0.3125
+  },
+  "second section": {
+   "height": 0.276,
+   "height_inch": 10,
+   "height_inch_fraction": 0.875,
+   "width": 0.923,
+   "width_inch": 36,
+   "width_inch_fraction": 0.3125
+  },
+  "first section": {
+   "height": 0.267,
+   "height_inch": 10,
+   "height_inch_fraction": 0.5,
+   "width": 0.986,
+   "width_inch": 38,
+   "width_inch_fraction": 0.8125
+  }
+ },
+ "desc": "By the Southern Song period, the economic center of the silk industry had shifted to the lower Yangzi delta, while the north continued to be troubled by wars. Divided into three sections, the handscroll illustrates 14 steps in the process of making silk, from the raising of silkworms to the weaving of silk cloth. The scroll’s scenes follow the illustrations of Lou Shou’s (1090–1162) Pictures of Tilling and Weaving (gengzhi tu), the first recorded painting of this genre, which was conceived in Hangzhou around 1145. However, in the Cleveland painting the artist groups several scenes of sericulture together under the roof of an open structure.",
+ "prov": [
+  "(Cheng Qi 程琦 [1911–1988], sold to the Cleveland Museum of Art)",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [
+  "3 colophons and 7 seals of Cheng Qi 程琦 (1911–1988)"
+ ],
+ "exh": [
+  "Year in Review: 1977 . The Cleveland Museum of Art, Cleveland, OH (organizer) (December 28, 1977-January 22, 1978).",
+  "Eight Dynasties of Chinese Painting . The Nelson-Atkins Museum of Art (November 7, 1980-January 4, 1981); The Cleveland Museum of Art (February 11-March 29, 1981); Tokyo National Museum (October 4-November 17, 1982).",
+  "The Splendor of Chinese Silk – Chinese Gallery Rotation 240a, 241c . The Cleveland Museum of Art (organizer) (February 5-August 12, 2018).",
+  "China’s Southern Paradise: Treasures from the Lower Yangzi Delta . The Cleveland Museum of Art, Cleveland, OH (organizer) (September 10, 2023-January 7, 2024).",
+  "Main Asian Rotation (Gallery 120) . The Cleveland Museum of Art, Cleveland, OH (October 26, 2003-March 11, 2004)."
+ ],
+ "dyk": "The painting is attributed to Liang Kai, a court artist active from about 1201 to 1204 at the Imperial Painting Academy in the city of Hangzhou, a major silk weaving center from that time to the present day.",
+ "credit": "John L. Severance Collection",
+ "creators": [
+  {
+   "description": "Liang Kai (Chinese, mid-1100s–early 1200s)",
+   "role": "artist",
+   "birth_year": null,
+   "death_year": null
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1977.5/1977.5_print.jpg",
+ "series": null
+}

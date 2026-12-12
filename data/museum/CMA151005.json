@@ -1,0 +1,57 @@
+{
+ "id": "CMA151005",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1982.53",
+ "url": "https://clevelandart.org/art/1982.53",
+ "title": "Willow and Magpie",
+ "date": "mid-1200s",
+ "y0": 1225,
+ "y1": 1275,
+ "culture": [
+  "China, Southern Song dynasty (1127–1279)"
+ ],
+ "tech": "hanging scroll; ink on paper",
+ "dept": "Chinese Art",
+ "tomb": "Willow and Magpie, mid-1200s. Attributed to Fachang Muqi (Chinese, 1220–1280). Hanging scroll; ink on paper; image: 60.4 x 30.9 cm (23 3/4 x 12 3/16 in.); overall: 137.2 x 48.3 cm (54 x 19 in.). The Cleveland Museum of Art, John L. Severance Fund, 1982.53",
+ "dim": "Image: 60.4 x 30.9 cm (23 3/4 x 12 3/16 in.); Overall: 137.2 x 48.3 cm (54 x 19 in.)",
+ "dims": {
+  "image": {
+   "height": 0.604,
+   "height_inch": 23,
+   "height_inch_fraction": 0.75,
+   "width": 0.309,
+   "width_inch": 12,
+   "width_inch_fraction": 0.1875
+  },
+  "overall": {
+   "height": 1.372,
+   "height_inch": 54,
+   "height_inch_fraction": 0.0,
+   "width": 0.483,
+   "width_inch": 19,
+   "width_inch_fraction": 0.0
+  }
+ },
+ "desc": "The Willow and Magpie is the product of a mindset that combines knowledgeable observation of birds in general and magpies in particular with an image-making process using a sophisticated ink technique to suggest the nature of the bird, the general characteristics of willow, and the visual effect of rain and mist. These are not trivial accomplishments but of equal importance with Southern Song period achievements in lyrical poetry or canal building.",
+ "prov": [
+  "(Mayuyama and Company, Tokyo, Japan, sold to the Cleveland Museum of Art)",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [],
+ "exh": [
+  "The Year in Review for 1982 . The Cleveland Museum of Art, Cleveland, OH (organizer) (January 5-February 6, 1983)."
+ ],
+ "dyk": "This precious hanging scroll is stored in an elaborate inner box of lacquer with raised gold lacquer inscription on lid and silver loops on sides with lavish woven orange cords; its outer box has an amber color with woven tie.",
+ "credit": "John L. Severance Fund",
+ "creators": [
+  {
+   "description": "Fachang Muqi (Chinese, 1220–1280)",
+   "role": "artist",
+   "birth_year": "1220",
+   "death_year": "1280"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1982.53/1982.53_print.jpg",
+ "series": null
+}

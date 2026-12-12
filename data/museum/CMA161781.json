@@ -1,0 +1,73 @@
+{
+ "id": "CMA161781",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "2001.120",
+ "url": "https://clevelandart.org/art/2001.120",
+ "title": "Layered Peaks and Splashing Waterfall: Portrait of Hua Yan as a Young Man",
+ "date": "1705",
+ "y0": 1705,
+ "y1": 1705,
+ "culture": [
+  "China, Qing dynasty (1644-1911)"
+ ],
+ "tech": "Hanging scroll; ink and color on silk",
+ "dept": "Chinese Art",
+ "tomb": "Layered Peaks and Splashing Waterfall: Portrait of Hua Yan as a Young Man (層崗飛瀑圖), 1705. Hua Yan (Chinese, 1682–c. 1765), and Wei Shijie (Chinese, 1667–after 1747). Hanging scroll; ink and color on silk; painting: 130 x 47.2 cm (51 3/16 x 18 9/16 in.); overall: 281 x 95 cm (110 5/8 x 37 3/8 in.). The Cleveland Museum of Art, Gift of various donors by exchange, 2001.120",
+ "dim": "Painting: 130 x 47.2 cm (51 3/16 x 18 9/16 in.); Overall: 281 x 95 cm (110 5/8 x 37 3/8 in.)",
+ "dims": {
+  "overall": {
+   "height": 2.81,
+   "height_inch": 110,
+   "height_inch_fraction": 0.625,
+   "width": 0.95,
+   "width_inch": 37,
+   "width_inch_fraction": 0.375
+  },
+  "painting": {
+   "height": 1.3,
+   "height_inch": 51,
+   "height_inch_fraction": 0.1875,
+   "width": 0.472,
+   "width_inch": 18,
+   "width_inch_fraction": 0.5625
+  }
+ },
+ "desc": "This portrait was jointly executed by Wei Shijie and Hua Yan himself who painted the landscape in the background. Hua Yan is shown here at the age of about 23. The sword at his back is a reference to his early desire for a military career, while the scholar’s robe suggests an opposing aspiration. Together these are signs of a complex personality. The painting also reveals Hua Yan’s early talent in painting. While Wei Shijie is little known, Hua Yan would later become a well-known painter. In addition to Wei Shijie and Hua Yan, nine of Hua Yan’s contemporary friends left inscriptions on the painting.",
+ "prov": [
+  "Hua Pinyu 華品玉 (active 1800s)",
+  "(Christie's, New York, Important Classical Chinese Paintings, June 1, 1989 sale, lot 30)",
+  "Private Collection of a Min Chiu Society 敏求精舍 member, Hong Kong",
+  "(Christie's, Hong Kong, Fine Chinese Classical Painting an Calligraphy, April 25, 1999, lot 270)",
+  "(Kaikodo America Inc., New York, NY, sold to the Cleveland Museum of Art)",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [
+  "Poem by Wei Shijie: I am not so skilled in portraiture; You are far superior in composing pictures. By chance we had a piece of silk cut to size. But await [a master] with the skill of three strands. Shrouding the cliff, the panpipe’s sound seems all-penetrating. Well nourished and sincere, you hide the sword in the shield. The sheer cliffs stand against the flying snow. Can we hear the Guanglin tides at all? Portrait painted for Qiuyue (Hua Yan) by Shijie. Seals: Wei Shijie, Ziliang",
+  "Inscription by Hua Yan: Since I became an orphan, I set about to travel widely. Like an uprooted man, I was aimless. In the end, all I have left is but to heave a deep sigh. When compared with Ruan Ji [210–263 CE], I am ashamed to have achieved so little: a full decade I lost for not having studied. Faced with Hou Ba’s [1st century CE] inquisitiveness, I felt inadequate: why didn’t I carry any books with me in my long journeys? Mt. Kuanglu, moreover, is far away; even if I could still see the snow flurries around its peaks in my imagination, what’s the use? But Yanjing is by no means distant; still I am unable to discern a sword that can turn into a dragon. My kind mother has been longing for me. It’s utterly senseless that I should travel so far. Listen to the call of the cuckoo; more than ever it is time to return. Alas, I trod many wrong paths in my life. I have become a lost sheep! To improve myself seems like climbing a pole of a hundred feet. I was uncouth indeed. You may portray me as a wild eccentric!",
+  "Top inscription on the painting by Jiang Hongdao 將弘道, dated yiyou, the forty-fourth year of the Kangxi era (1705)",
+  "Seven additional colophons on the silk mounting"
+ ],
+ "exh": [
+  "Greeting the Spring (Chinese art rotation, galleries 240a, 239, 241c) . The Cleveland Museum of Art (organizer) (February 11-August 13, 2017).",
+  "Facing the Ancestors: Chinese Portraits and Figure Painting – Chinese Gallery Rotation 240a, 241c . The Cleveland Museum of Art (organizer) (August 12, 2019-February 2, 2020)."
+ ],
+ "dyk": "Hua Yan's autobiographical inscription, full of remorse and insecurity, is squeezed into the contour of a hill in the upper left.",
+ "credit": "Gift of various donors by exchange",
+ "creators": [
+  {
+   "description": "Hua Yan (Chinese, 1682–c. 1765)",
+   "role": "artist",
+   "birth_year": "1682",
+   "death_year": "1756"
+  },
+  {
+   "description": "Wei Shijie (Chinese, 1667–after 1747)",
+   "role": "artist",
+   "birth_year": "1667",
+   "death_year": "1747"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/2001.120/2001.120_print.jpg",
+ "series": null
+}
