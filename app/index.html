@@ -1917,7 +1917,7 @@ function layoutRoom(R,gal,last){const L=layoutRoom1(R,gal,last),dr=doorOf(R,gal,
   if(sh){const mx=Math.max(...its.map(x=>x.u+OW(x.dm)/2+LW));L.D=Math.max(L.D,mx+ENDM)}}
  L.D=Math.max(L.D,dr.u+dr.hw+1);return L}
 function layoutRoom1(R,gal,last){
- const ct=R.items.filter(id=>BY[id]&&BY[id].cut);// photo statues: stand in the far corners of the room, never walked around
+ const ct=R.items.filter(id=>BY[id]&&BY[id].cut).slice(0,2);// photo statues: stand in the far corners of the room, never walked around
  if(ct.length){const R1=Object.assign({},R,{items:R.items.filter(id=>!ct.includes(id))});if(!R1.items.length&&!R.len)R1.len=8;const L=layoutRoom1(R1,gal,last);L.corner=ct.map((id,i)=>({r:BY[id],c:i%2?"R":"L"}));return L}
  const sc=R.items.filter(id=>BY[id]&&BY[id].sc);
  if(!sc.length)return Object.assign(layoutRoom0(R,gal,last),{floor:[]});
@@ -2289,21 +2289,29 @@ function floorTex(kind,hex){const key="f"+kind+(hex||"");if(TX[key])return TX[ke
   stops[idx]=mkStop(idx,cwv(pos),CM.phi,Math.max(pw,.9),ph+hgt,Math.max(1.3,ph+hgt*.6));stops[idx].dist=Math.max(stops[idx].dist,2.2);
   {const s=stops[idx];s.base.set(pos.x,EYE,pos.z+Math.max(2.2,hgt*1.25+.6));s.pos.copy(s.base)}}
 
- // a flat photo cut-out standing on a plinth in a room corner, turned to face the room; it is only ever seen from the front
+ // a flat photo cut-out standing in a room corner, turned to face the room; it is only ever seen from the front.
+ // Works under 1.1 m stand in a glass case on a plinth, shown a little larger than life (the plaque gives the real height).
  function cutout(r,idx,pos,rotY){
-  const hgt=(r.h||170)/100,small=hgt<1.1,ph=small?Math.max(.9,1.55-hgt*.55):.32,pw=.7;
+  const real=(r.h||170)/100,small=real<1.1,dh=small?Math.max(.55,Math.min(.8,real*1.6)):real,ph=small?.8:.32,pw=.75,CW=.62;
   const g=new THREE.Group();g.position.set(pos.x,0,pos.z);scene.add(g);
   const plm=std({color:ST.wall==="white"?"#f3f1ec":"#d9d3c7",roughness:.6,envMapIntensity:.4});plm.userData.own=1;
   const pl=new THREE.Mesh(new THREE.BoxGeometry(pw,ph,pw),plm);pl.position.y=ph/2;pl.userData.idx=idx;g.add(pl);arts.push(pl);
   const sh=new THREE.Mesh(new THREE.PlaneGeometry(pw*2.2,pw*2.2),new THREE.MeshBasicMaterial({map:blobTex(),transparent:true,depthWrite:false,opacity:.9}));sh.material.userData.own=1;sh.rotation.x=-Math.PI/2;sh.position.set(pos.x,.006,pos.z);scene.add(sh);
-  const ar=r.car||.34,fw=Math.min(hgt*ar,.56),fh=Math.min(hgt,fw/ar),fm=new THREE.MeshBasicMaterial({transparent:true,alphaTest:.5,color:"#d8d4cc",toneMapped:false,side:THREE.DoubleSide});fm.userData.own=1;
-  const fig=new THREE.Mesh(new THREE.PlaneGeometry(fw,fh),fm);fig.position.set(0,ph+fh/2,0);fig.rotation.y=rotY;fig.userData.idx=idx;g.add(fig);arts.push(fig);
-  loader.load("cut/"+r.id+".png",t=>{t.colorSpace=THREE.SRGBColorSpace;t.anisotropy=aniso;fm.map=t;fm.needsUpdate=true;const k=t.image.width/t.image.height,w2=Math.min(hgt*k,.56),h2=Math.min(hgt,w2/k);fig.geometry.dispose();fig.geometry=new THREE.PlaneGeometry(w2,h2);fig.position.y=ph+h2/2;prog()},undefined,()=>prog());
-  const n=new THREE.Vector3(Math.sin(rotY),0,Math.cos(rotY)),H=ST.H,sp=new THREE.SpotLight(0xfff1dc,2.4,0,.4,.7,0);sp.position.set(pos.x+n.x*1.6,H-.15,pos.z+n.z*1.6);sp.target.position.set(pos.x,ph+fh*.55,pos.z);scene.add(sp);scene.add(sp.target);
-  const it={r,mat:fm,big:true,w:pw,h:ph+fh,ow:pw,oh:ph+fh,g,lab:false,world:new THREE.Vector3(cwx(pos.x,pos.z),(ph+fh)/2,cwz(pos.x,pos.z)),setT(){},sculpt:true};placed.push(it);it.k=roomK;
-  OBST.push({x:cwx(pos.x,pos.z),z:cwz(pos.x,pos.z),r:pw/2+.5});
-  stops[idx]=mkStop(idx,cwv(pos),rotY+CM.phi,Math.max(pw,.9),ph+fh,Math.max(1.3,ph+fh*.6));stops[idx].dist=Math.max(stops[idx].dist,2.4);
-  {const s=stops[idx];s.base.set(s.wp.x+s.n.x*s.dist,EYE,s.wp.z+s.n.z*s.dist);s.pos.copy(s.base)}}
+  if(small){// glass case
+   const cw=pw-.06,ch=.96,gm=std({color:"#dfeeee",transparent:true,opacity:.1,roughness:.05,metalness:0,envMapIntensity:1.6,depthWrite:false});gm.userData.own=1;
+   const gl=new THREE.Mesh(new THREE.BoxGeometry(cw,ch,cw),gm);gl.position.y=ph+ch/2;gl.renderOrder=2;g.add(gl);
+   const em=new THREE.LineBasicMaterial({color:"#c8b27a"});em.userData.own=1;const ed=new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.BoxGeometry(cw,ch,cw)),em);ed.position.y=ph+ch/2;g.add(ed);
+   const cv2=document.createElement("canvas");cv2.width=512;cv2.height=128;const c2=cv2.getContext("2d");c2.fillStyle="#f4efe3";c2.fillRect(0,0,512,128);c2.fillStyle="#2a2620";c2.textAlign="center";
+   let t=String(r.t||"").replace(/\s*\(.*$/,"");if(t.length>34)t=t.slice(0,33)+"…";c2.font="600 30px Georgia,serif";c2.fillText(t,256,52);c2.font="26px Georgia,serif";c2.fillStyle="#6a5f4c";c2.fillText(`${Math.round(real*100)} cm high`+(r.d?` · ${String(r.d).slice(0,16)}`:""),256,98);
+   const pt=new THREE.CanvasTexture(cv2);pt.colorSpace=THREE.SRGBColorSpace;pt.anisotropy=4;const pq=new THREE.Mesh(new THREE.PlaneGeometry(.5,.125),new THREE.MeshBasicMaterial({map:pt,toneMapped:false}));pq.material.userData.own=1;pq.position.set(0,ph-.14,pw/2+.003);g.add(pq)}
+  const ar=r.car||.34,fw=Math.min(dh*ar,CW),fh=Math.min(dh,fw/ar),fm=new THREE.MeshBasicMaterial({transparent:true,alphaTest:.5,color:"#d8d4cc",toneMapped:false,side:THREE.DoubleSide});fm.userData.own=1;
+  const fig=new THREE.Mesh(new THREE.PlaneGeometry(fw,fh),fm);fig.position.set(0,ph+.02+fh/2,0);fig.rotation.y=rotY;fig.userData.idx=idx;g.add(fig);arts.push(fig);
+  loader.load("cut/"+r.id+".png",t=>{t.colorSpace=THREE.SRGBColorSpace;t.anisotropy=aniso;fm.map=t;fm.needsUpdate=true;prog()},undefined,()=>prog());
+  const top=ph+(small?.96:fh),n=new THREE.Vector3(Math.sin(rotY),0,Math.cos(rotY)),H=ST.H,sp=new THREE.SpotLight(0xfff1dc,2.4,0,.4,.7,0);sp.position.set(pos.x+n.x*1.6,H-.15,pos.z+n.z*1.6);sp.target.position.set(pos.x,ph+fh*.55,pos.z);scene.add(sp);scene.add(sp.target);
+  const it={r,mat:fm,big:true,w:pw,h:top,ow:pw,oh:top,g,lab:false,world:new THREE.Vector3(pos.x,top/2,pos.z),setT(){},sculpt:true};placed.push(it);it.k=roomK;
+  OBST.push({x:pos.x,z:pos.z,r:pw/2+.5});
+  stops[idx]=mkStop(idx,pos,rotY,Math.max(pw,.9),top,Math.max(1.3,ph+fh*.6));stops[idx].dist=Math.max(stops[idx].dist,2.4);
+  {const s=stops[idx];s.base.set(pos.x+n.x*s.dist,EYE,pos.z+n.z*s.dist);s.pos.copy(s.base)}}
  function mkStop(idx,pos,rotY,w,h,cy){const Y=new THREE.Vector3(0,1,0),n=new THREE.Vector3(0,0,1).applyAxisAngle(Y,rotY),rt=new THREE.Vector3(1,0,0).applyAxisAngle(Y,rotY);
   const dist=Math.min(3.3,Math.max(1,(Math.max(w,h*.95)*1.2+.5)/1.35));
   return{idx,n,wp:new THREE.Vector3(pos.x,0,pos.z),ow:w,oh:h,base:new THREE.Vector3(pos.x+n.x*dist,EYE,pos.z+n.z*dist),rt,shift:w*.22+.3,pos:new THREE.Vector3(pos.x+n.x*dist,EYE,pos.z+n.z*dist),yaw:Math.atan2(n.x,n.z),pitch:Math.atan2(cy-EYE,dist),cy,dist}}
