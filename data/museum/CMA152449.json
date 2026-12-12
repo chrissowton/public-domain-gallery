@@ -1,0 +1,60 @@
+{
+ "id": "CMA152449",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1985.276",
+ "url": "https://clevelandart.org/art/1985.276",
+ "title": "Portrait of Kinokuniya Bunzaemon",
+ "date": "early 1800s",
+ "y0": 1800,
+ "y1": 1825,
+ "culture": [
+  "Japan, Edo period (1615–1868)"
+ ],
+ "tech": "hanging scroll; ink and color on silk",
+ "dept": "Japanese Art",
+ "tomb": "Portrait of Kinokuniya Bunzaemon, early 1800s. Attributed to Utagawa Toyokuni (Japanese, 1769–1825). Hanging scroll; ink and color on silk; overall: 136.6 x 31.5 cm (53 3/4 x 12 3/8 in.); within painted borders: 89 x 27.3 cm (35 1/16 x 10 3/4 in.). The Cleveland Museum of Art, The Kelvin Smith Collection, given by Mrs. Kelvin Smith, 1985.276",
+ "dim": "Overall: 136.6 x 31.5 cm (53 3/4 x 12 3/8 in.); Within painted borders: 89 x 27.3 cm (35 1/16 x 10 3/4 in.)",
+ "dims": {
+  "overall": {
+   "height": 1.366,
+   "height_inch": 53,
+   "height_inch_fraction": 0.75,
+   "width": 0.315,
+   "width_inch": 12,
+   "width_inch_fraction": 0.375
+  },
+  "within painted borders": {
+   "height": 0.89,
+   "height_inch": 35,
+   "height_inch_fraction": 0.0625,
+   "width": 0.273,
+   "width_inch": 10,
+   "width_inch_fraction": 0.75
+  }
+ },
+ "desc": "Kinokuniya Bunzaemon was one of Edo’s first millionaire merchants. He made his fortune selling lumber, a lucrative and expanding business in Edo that was often ravaged by fire. Well known for his extravagance, he entertained lavishly and was a generous patron of the theater. He was said once to have set gold and lacquer cups afloat on the Sumida River to amuse people downstream. This painting may be an imaginary portrait, as Kinokuniya Bunzaemon died in 1734—35 years before the artist Toyokuni was born. A patron of the entertainment district and a gourmand, Kinokuniya probably enjoys a New Year’s meal including sushi served on blue-and-white porcelain. The square, tiered box was typically used for serving food for the New Year.",
+ "prov": [
+  "Kaburaki Kiyokata 鏑木 清方 [1878–1972]",
+  "(Mathias Komor, New York, NY, sold to Mr. and Mrs. Kelvin Smith)",
+  "The Kelvin Smith Collection, Cleveland, OH, given by Mrs. Kelvin [Eleanor Armstrong] Smith [1899–1998] to the Cleveland Museum of Art",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [],
+ "exh": [
+  "A Private World: Japanese and Chinese Art from the Kelvin Smith Collection . The Cleveland Museum of Art, Cleveland, OH (organizer) (September 14-November 13, 1988).",
+  "Visions of Japan: Prints and Paintings from Cleveland Collections . The Cleveland Museum of Art, Cleveland, OH (organizer) (December 12, 2004-April 10, 2005)."
+ ],
+ "dyk": "",
+ "credit": "The Kelvin Smith Collection, given by Mrs. Kelvin Smith",
+ "creators": [
+  {
+   "description": "Utagawa Toyokuni (Japanese, 1769–1825)",
+   "role": "artist",
+   "birth_year": "1769",
+   "death_year": "1825"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1985.276/1985.276_print.jpg",
+ "series": null
+}
