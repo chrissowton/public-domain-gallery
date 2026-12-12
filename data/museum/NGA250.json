@@ -1,0 +1,48 @@
+{
+ "id": "NGA250",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1939.1.109",
+ "url": "https://www.nga.gov/artworks/250-the-crucifixion-with-saint-jerome-and-saint-francis",
+ "title": "The Crucifixion with Saint Jerome and Saint Francis",
+ "date": "c. 1445/1450",
+ "y0": 1445,
+ "y1": 1450,
+ "culture": [
+  "Italian"
+ ],
+ "tech": "tempera on poplar panel",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 61.5 x 49.1 cm (24 3/16 x 19 5/16 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.615,
+   "width": 0.491
+  }
+ },
+ "desc": "A man wearing a dark ring of thorns around his head hangs from a wooden cross as two kneeling people look on in this vertical painting. All the people have pale skin with a greenish cast, and all three have gold, disk-like halos. On the cross, Jesus’s head tips forward, his gaze downcast. Bright red blood runs down the man’s arms from where his palms are nailed to the cross. Blood also pours from a gash over his right ribs, to our left, and from his feet, which overlap and are nailed to the cross. He is nude except for a transparent white cloth tied across his hips. Behind his shoulder-length blond hair and goatee, a scarlet-red cross is embedded in his halo. A red scroll above the across has the letters, “INRI,” and above the scroll, a long-necked, white bird set within a dark green nest pecks at its own chest, wings outstretched. Both of the men kneeling at the foot of the cross look up at Jesus. Both are barefoot and have bald heads with a fringe of hair. The man to our left wears a deep V-necked, ivory-white tunic that pools on the ground. His arms cross over his torso and he holds a string of beads in his left hand and a rock in the other. There is a red mark on his chest. The man to our right wears a long, brown hooded cloak. Blood trickles from the base of the cross onto the rose-pink, chisel-cut ground, to where a skull and two bones sit between the men. The land steeply rises to a jagged, barren pink mountain to our right, and dips down to a field with rows of dark green plants and a few trees to our left. Buildings cluster behind a mauve-pink city wall in the distance, and one of the buildings has a gold dome. The sky deepens from ice blue along the horizon to teal along a band of clouds that stretch behind Jesus’s torso. Charcoal-gray clouds fill in the space above the cross. Lines flicker off of a flaming, ruby-red orb in the sky to our left and a black orb hangs to our right.",
+ "prov": [
+  "Melzi collection, Milan. (Robert Langton Douglas [1864-1951], London and Dublin); sold to (Count Alessandro Contini Bonacossi, Rome); sold July 1932 to the Samuel H. Kress Foundation, New York; gift 1939 to NGA."
+ ],
+ "ins": [
+  "upper center on scroll: INRI (Jesus of Nazareth, King of the Jews)"
+ ],
+ "exh": [
+  "Exposition de L'Art Italien de Cimabue à Tiepolo, Petit Palais, Paris, 1935, no. 358."
+ ],
+ "dyk": "",
+ "credit": "Samuel H. Kress Collection",
+ "creators": [
+  {
+   "description": "Pesellino (1422–1457)",
+   "role": "painter",
+   "attr": "Pesellino",
+   "birth_year": "1422",
+   "death_year": "1457"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/8dc653bf-8726-4b9f-8a48-5f7ef1f127d6/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}
