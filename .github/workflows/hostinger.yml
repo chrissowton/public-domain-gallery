@@ -38,6 +38,7 @@ jobs:
           PY
       - run: sudo apt-get install -y lftp
       - name: Upload
+        timeout-minutes: 45
         env:
           H: ${{ secrets.HOSTINGER_FTP_HOST }}
           U: ${{ secrets.HOSTINGER_FTP_USER }}
@@ -51,6 +52,8 @@ jobs:
           set net:reconnect-interval-base 10
           set net:persist-retries 5
           set net:timeout 30
+          set xfer:timeout 60
+          set net:idle 30
           set cmd:fail-exit true
           mirror -R --ignore-time --parallel=2 --verbose=1 _site/img "$D/img"
           mirror -R --parallel=2 --exclude-glob .nojekyll --exclude-glob img/ --verbose=1 _site "$D"
