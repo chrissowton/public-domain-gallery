@@ -1141,11 +1141,11 @@ const YMIN=-500,YMAX=1935,BIN=25,YKNEE=1400,PKNEE=.16,YLOG=60;
 const yPos=y=>{y=Math.max(YMIN,Math.min(YMAX,y));return y>=YKNEE?PKNEE+(1-PKNEE)*(y-YKNEE)/(YMAX-YKNEE):PKNEE*(1-Math.log1p((YKNEE-y)/YLOG)/Math.log1p((YKNEE-YMIN)/YLOG))};
 const yFromPos=p=>{if(p>=PKNEE)return Math.round(YKNEE+(p-PKNEE)/(1-PKNEE)*(YMAX-YKNEE));const y=YKNEE-YLOG*Math.expm1((1-p/PKNEE)*Math.log1p((YKNEE-YMIN)/YLOG));return Math.round(y/5)*5};
 // "painting", "photograph" or "work", depending on what is in the list (ids or records), pluralised for n
-function wkN(l,n){const ph=l.map(x=>typeof x==="string"?BY[x]:x).filter(r=>r&&!r.sc),k=ph.length&&ph.every(r=>(r.m||[]).includes("Photography"))?"photograph":ph.some(r=>(r.m||[]).includes("Photography"))?"work":"painting";return k+(n===1?"":"s")}
+function wkN(l,n){const ph=l.map(x=>typeof x==="string"?BY[x]:x).filter(r=>r&&!r.sc),ts=new Set(ph.map(r=>r.ty)),k=ts.size===1?{Photographs:"photograph",Sculpture:"sculpture",Prints:"print"}[[...ts][0]]||"painting":ts.size?(ts.has("Paintings")&&ts.size===1?"painting":"work"):"painting";return k+(n===1?"":"s")}
 const TYORDER=["Paintings","Sculpture","Photographs","Prints"];
 // what kind of object a record is, from its medium, movement and sculpture flag
 const PRINTRX=/engraving|lithograph|aquatint|woodcut|woodblock|etching|mezzotint|\bprint\b|hand-coloured print/i;
-function typeOf(r){if(r.sc)return"Sculpture";if(r.m.includes("Photography")||(r.md||[]).some(x=>/^photograph/i.test(x)))return"Photographs";if((r.g||[]).includes("botanical illustration")||(r.md||[]).some(x=>PRINTRX.test(x)))return"Prints";return"Paintings"}
+function typeOf(r){if(r.sc||r.p==="Sculpture")return"Sculpture";if(r.m.includes("Photography")||(r.md||[]).some(x=>/^photograph/i.test(x)))return"Photographs";if((r.g||[]).includes("botanical illustration")||(r.md||[]).some(x=>PRINTRX.test(x)))return"Prints";return"Paintings"}
 // words people type that mean a type (a typed word matches if it starts one of these, or is one with a plural s)
 const TYWORDS={Sculpture:["sculpture","sculptures","sculptor","statue","statues","statuary","bust","busts","bronze","3d"],Photographs:["photo","photos","photograph","photographs","photography","photographer","daguerreotype","calotype","albumen"],Prints:["print","prints","engraving","engravings","lithograph","lithographs","botanical plate","botanical plates","aquatint","etching"],Paintings:["painting","paintings","oil painting","canvas"]};
 const tyOfQuery=q=>{q=q.trim();if(q.length<3)return[];const o=[];for(const t of TYORDER)if(TYWORDS[t].some(w=>w.startsWith(q)||w+"s"===q))o.push(t);return o};
@@ -2291,7 +2291,7 @@ function floorTex(kind,hex){const key="f"+kind+(hex||"");if(TX[key])return TX[ke
    introAt[k]={g,intro}}
   const c=Rm.items.filter(id=>BY[id]).length;
   const lightW=ST.wl!==undefined?ST.wl>.5:lum(col)>.5,ink=lightW?"#1d1710":"#f2eee6",sub=lightW?"#3b3125":"#e2d9c8",acc=lightW?"#7a5a1c":"#d4ab55";
-  const ns=Rm.items.filter(id=>BY[id]&&BY[id].sc).length,np=c-ns,cnt=[np?`${np} ${wkN(Rm.items.filter(id=>BY[id]&&!BY[id].sc),np)}`:"",ns?`${ns} sculpture${ns>1?"s":""}`:""].filter(Boolean).join(" · ");
+  const isS=id=>BY[id]&&BY[id].ty==="Sculpture",ns=Rm.items.filter(isS).length,np=c-ns,cnt=[np?`${np} ${wkN(Rm.items.filter(id=>!isS(id)),np)}`:"",ns?`${ns} sculpture${ns>1?"s":""}`:""].filter(Boolean).join(" · ");
   const wt2=textPlane([[`Room ${k+1}`,62,"600",acc],[Rm.name||`Room ${k+1}`,118,"600",ink]],2.5,.75,400);wt2.material.userData.own=1;wt2.material.userData.ownMap=1;
   {const eT=lay.items.filter(x=>x.wall==="E").reduce((a,x)=>Math.max(a,x.y+OH(x.dm)/2),0);
    if(!last){wt2.scale.setScalar(.5);wt2.position.set(0,Math.min(H-.22,(ST.doorH+.35+H)/2),z1+.212)}
@@ -2758,7 +2758,7 @@ fetch("library.json",{cache:"no-cache"}).then(r=>r.json()).then(async data=>{
  const [intr,tg,cod,gal]=await Promise.all([jget("intros.json",INTROS),jget("tags.json",{}),jget("collections.json",{}),fetch("galleries.json").then(r=>r.ok?r.json():[]).catch(()=>[])]);
  INTROS=intr;TAGS=tg;CODATA=cod;
  LIB=data.paintings;STARTERS=gal;if(!STARTERS.length)STARTERS=data.starters||[];$("q").placeholder="Search…";
- for(const r of LIB){BY[r.id]=r;if(r.a&&!BY_ARTIST[r.a])BY_ARTIST[r.a]={ab:r.ab,ad:r.ad};r.y=(String(r.d||"").match(/\d{3,4}/)||[""])[0];{const t=TAGS[r.id]||{};r.yr=t.y??1800;r.m=t.m||[];r.sc=r.k==="s";r.k=r.sc?["sculpture","statue","3D",...(t.k||[])]:(t.k||[])}r.ty=typeOf(r);r.s=[r.t,r.a,r.p,...r.m,...r.k,...(r.mv||[]),...(r.dp||[]),...(r.g||[]),...(r.c||[]),r.d].join(" ").toLowerCase()}
+ for(const r of LIB){BY[r.id]=r;if(r.a&&!BY_ARTIST[r.a])BY_ARTIST[r.a]={ab:r.ab,ad:r.ad};r.y=(String(r.d||"").match(/\d{3,4}/)||[""])[0];{const t=TAGS[r.id]||{};r.yr=t.y??1800;r.m=t.m||[];r.sc=r.k==="s";r.k=r.sc?["sculpture","statue","3D",...(t.k||[])]:(t.k||[])}r.ty=typeOf(r);r.s=[r.t,r.a,r.p,...r.m,...(r.md||[]),...r.k,...(r.mv||[]),...(r.dp||[]),...(r.g||[]),...(r.c||[]),r.d].join(" ").toLowerCase()}
  for(const r of LIB)TH[r.id]=THDIR+r.id+".webp";
  resolveCollections();for(const r of LIB)if(r.co&&r.co!=="Unknown")r.s+=" "+r.co.toLowerCase();
  await loadMine();LIB.sort((x,y)=>x.yr-y.yr);updMyChip();
