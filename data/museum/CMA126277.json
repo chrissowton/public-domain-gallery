@@ -1,0 +1,56 @@
+{
+ "id": "CMA126277",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1948.486",
+ "url": "https://clevelandart.org/art/1948.486",
+ "title": "Pomona",
+ "date": "c. 1500",
+ "y0": 1495,
+ "y1": 1505,
+ "culture": [
+  "Italy, early 16th Century"
+ ],
+ "tech": "bronze",
+ "dept": "European Painting and Sculpture",
+ "tomb": "Pomona, c. 1500. Circle of Andrea Riccio (Italian, c. 1470–1532). Bronze; overall: 15.5 cm (6 1/8 in.). The Cleveland Museum of Art, Gift of Mr. and Mrs. Severance A. Millikin, 1948.486",
+ "dim": "Overall: 15.5 cm (6 1/8 in.)",
+ "dims": {
+  "overall": {
+   "height": 0.155,
+   "height_inch": 6,
+   "height_inch_fraction": 0.125
+  }
+ },
+ "desc": "According to Roman mythology, the nymph Pomona cared for the gardens and forests, rejecting the pursuits of her suitors. The god Vertumnus fell in love with her. He disguised himself as an old woman, complimented her orchard and kissed Pomona passionately. As an old woman, Vertumnus explained that there was one person who loved both Pomona and her garden. Vertumnus then revealed himself to her, and from then on the two cared for Pomona's gardens together. Classicizing in style, Pomona stands nude with her weight on her left leg. She holds a bowl of fruit in her left hand while her right hand is clenched, suggesting it may have once held another object. Pomona wears a diadem, or headband, and hair decorated with a beaded garland falls in two locks over her shoulders. A hole has been drilled at the top of the figure's head for removal of the core and casting pins appear in the back of the right shoulder and on the front of the left leg. Other examples of this statuette exist in Oxford, Paris, Berlin and Washington. Only the Washington and Cleveland versions have been attributed to Riccio because of their superior quality of casting and the rich patinas.",
+ "prov": [
+  "Weiler (Berlin, Germany).",
+  "Dr. Ernö Wittmann, died 1963 (Budapest, Hungary).",
+  "R. Stora & Co. (New York, New York), sold to Mr. and Mrs. Severance A. Millikin",
+  "Mr. and Mrs. Severance A. Milliken, by gift to the Cleveland Museum of Art, 1948."
+ ],
+ "ins": [],
+ "exh": [
+  "Art Institute of Chicago, Chicago, IL, (fall, 1943-1944): \"15th and 16th c. Sculpture in Bronze and Wood, lent by Dr. Ernst Wittman,\" (no cat.)"
+ ],
+ "dyk": "",
+ "credit": "Gift of Mr. and Mrs. Severance A. Millikin",
+ "creators": [
+  {
+   "id": 5443,
+   "description": "Andrea Riccio (Italian, c. 1470–1532)",
+   "extent": null,
+   "qualifier": "circle of",
+   "role": "artist",
+   "biography": null,
+   "name_in_original_language": null,
+   "birth_year": "1470",
+   "death_year": "1532",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1948.486/1948.486_print.jpg",
+ "find": ""
+}

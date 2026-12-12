@@ -1,0 +1,64 @@
+{
+ "id": "CMA125337",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1947.29",
+ "url": "https://clevelandart.org/art/1947.29",
+ "title": "Satyress",
+ "date": "c. 1525–28",
+ "y0": 1525,
+ "y1": 1528,
+ "culture": [
+  "Italy"
+ ],
+ "tech": "bronze",
+ "dept": "European Painting and Sculpture",
+ "tomb": "Satyress, c. 1525–28. Giovanni Maria Mosca (Italian, 1495/99–1574). Bronze; overall: 16.5 x 11.5 cm (6 1/2 x 4 1/2 in.). The Cleveland Museum of Art, Gift of Mr. and Mrs. Severance A. Millikin, 1947.29",
+ "dim": "Overall: 16.5 x 11.5 cm (6 1/2 x 4 1/2 in.)",
+ "dims": {
+  "overall": {
+   "height": 0.165,
+   "height_inch": 6,
+   "height_inch_fraction": 0.5,
+   "width": 0.115,
+   "width_inch": 4,
+   "width_inch_fraction": 0.5
+  }
+ },
+ "desc": "In antiquity, satyrs were lustful woodland deities who delighted in wine and revelry. Renaissance artists adopted them as symbols of vice and carnal love; the female satyr, or satyress, on this bronze plaquette, recently reattributed from Riccio to Mosca, was probably derived from a copper engraving of a Roman sarcophagus by Marcantonio Raimondi (c. 1470/82-1527/34). Both the sarcophagus and subsequent engraving depicted a bacchanalia, or scene of orgiastic carousal; the peculiar objects surrounding the satyress have been added by the artist, possibly in an effort to remove the figure from her lewd original composition and give a more refined meaning. The satyress rests her right hoof upon a plumed helmet. A coiled shape, possibly a snake, winds out of the helmet. To her left, a laurel tree stands with only half of its branches in bloom. Two severed animal legs are tied around its trunk and an illegible plaque hangs from one of its branches. A lyre, a pan pipe, an animal jawbone and a bow are gathered at the base of the tree. The highly allegorical nature of the work uses obscure symbols, rather than a distinct narrative, to convey meaning and could possibly be read as an allegory of physical pleasure overcoming virtue.",
+ "prov": [
+  "Dona delle Rose (Venice, Italy), sold to Ernö Wittman, ca. 1932",
+  "Ernö Wittmann (Budapest, Hungary), died 1963, sold through R. Stora & Co. (New York, New York) to the Cleveland Museum of Art, 1947."
+ ],
+ "ins": [],
+ "exh": [
+  "<i>35th Anniversary Exhibition</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 20-September 30, 1951).",
+  "<i>Renaissance Bronzes from Ohio Collections</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (September 24-November 16, 1975).",
+  "<i>Nature and Antiquity in the Italian Renaissance</i>. Städtische Galerie Liebieghaus, Frankfurt am Main, Germany (organizer) (December 4, 1985-March 2, 1986).",
+  "<i>The Persistence of Classicism in Sculpture</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (November 16, 1988-January 15, 1989).",
+  "<i>Conserving the Past for the Future</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (March 4-May 6, 2001).",
+  "Art Institute of Chicago, Chicago, IL, (fall, 1943-1944): \"15th and 16th c. Sculpture in Bronze and Wood, lent by Dr. Ernst Wittman,\" (no cat.)",
+  "\"Survey of Italian Art,\" Seattle Art Museum, November 8 to December 8, 1957.",
+  "Dec 4, 1985-March 2, 1986: \"Nature and Antiquity in the Italian Renaissance,\" Stadtische Galerie-Liebieghaus, Frankfurt, West Germany, cat. no. 158, repr., pp. 456-58"
+ ],
+ "dyk": "",
+ "credit": "Gift of Mr. and Mrs. Severance A. Millikin",
+ "creators": [
+  {
+   "id": 60127,
+   "description": "Giovanni Maria Mosca (Italian, 1495/99–1574)",
+   "extent": null,
+   "qualifier": null,
+   "role": "artist",
+   "biography": null,
+   "name_in_original_language": null,
+   "birth_year": "1495",
+   "death_year": "1574",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1947.29/1947.29_print.jpg",
+ "find": ""
+}

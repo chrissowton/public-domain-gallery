@@ -1,0 +1,76 @@
+{
+ "id": "CMA141169",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1964.421",
+ "url": "https://clevelandart.org/art/1964.421",
+ "title": "Mars",
+ "date": "c. 1584–87",
+ "y0": 1584,
+ "y1": 1587,
+ "culture": [
+  "Italy"
+ ],
+ "tech": "bronze",
+ "dept": "European Painting and Sculpture",
+ "tomb": "Mars, c. 1584–87. Giambologna (Flemish, active Italy, 1529–1608). Bronze; overall: 39 x 18.4 cm (15 3/8 x 7 1/4 in.); with base: 41.6 x 18.5 x 21.4 cm (16 3/8 x 7 5/16 x 8 7/16 in.). The Cleveland Museum of Art, Purchase from the J. H. Wade Fund, 1964.421",
+ "dim": "Overall: 39 x 18.4 cm (15 3/8 x 7 1/4 in.); with base: 41.6 x 18.5 x 21.4 cm (16 3/8 x 7 5/16 x 8 7/16 in.)",
+ "dims": {
+  "overall": {
+   "height": 0.39,
+   "height_inch": 15,
+   "height_inch_fraction": 0.375,
+   "width": 0.184,
+   "width_inch": 7,
+   "width_inch_fraction": 0.25
+  },
+  "with base": {
+   "height": 0.416,
+   "height_inch": 16,
+   "height_inch_fraction": 0.375,
+   "width": 0.185,
+   "width_inch": 7,
+   "width_inch_fraction": 0.3125,
+   "depth": 0.214,
+   "depth_inch": 8,
+   "depth_inch_fraction": 0.4375
+  }
+ },
+ "desc": "Although he is lacking the helmet and armor common to Mars in Roman iconography, this figure is identified as the ancient god of war. Mars pauses mid-stride, swinging his sword arm back to strike an enemy in his gaze; this dynamic composition is typical of Giambologna’s models. Collectors prized small bronzes such as this and often kept them in special rooms along with antiquities, coins, shells, and other curiosities. Easy to hold and arrange due to their small size, they were appreciated through touch as well as sight.",
+ "prov": [
+  "Catalina von Pannwitz [1876-1959, née Roth], Bennebroek, Netherlands",
+  "(Rosenberg & Stiebel, New York, NY, sold to the Cleveland Museum of Art)",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [],
+ "exh": [
+  "<i>Year in Review (1964)</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (December 8, 1964-January 31, 1965).",
+  "<i>The Italian Heritage; an exhibition of works of art lent from American collections for the benefit of the Committee to Rescue Italian Art (CRIA)</i>. Wildenstein & Co., New York, NY (organizer) (May 17-August 29, 1967).",
+  "<i>Florence and the Arts: Five Centuries of Patronage</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (July 13-September 19, 1971).",
+  "<i>Renaissance Bronzes from Ohio Collections</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (September 24-November 16, 1975).",
+  "<i>The Age of Bronze</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (July 13-October 17, 1982).",
+  "<i>Gods and Heroes: Ancient Legends in Renaissance Art</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (August 26-December 31, 2017).",
+  "\"The Italian Heritage (Committee to Rescue Italian Art),\" New York, Wildenstein and Co., May 17- August 29, 1967, no. 51, repr.",
+  "\"Sechs Sammler stellen aus,\" Museum für Kunst und Gewerbe, Hamburg, 7 April- 11 June, 1961, no. 46"
+ ],
+ "dyk": "The active, twisting pose indicates that the statue was designed to be viewed in the round.",
+ "credit": "Purchase from the J. H. Wade Fund",
+ "creators": [
+  {
+   "id": 4663,
+   "description": "Giambologna (Flemish, active Italy, 1529–1608)",
+   "extent": null,
+   "qualifier": null,
+   "role": "artist",
+   "biography": "Giambologna (1529-1608) was a Flemish sculptor based in Italy. His early training was in Antwerp under the architect-sculptor Jacques du Broeucq. In the 1550s, he studied sculptures of classical antiquity in Rome. He reached the height of his career while working as a court sculptor for the Medici Dukes in Florence, where he settled in 1553. celebrated for his Mannerist marble and bronze statuary, Giambologna was influenced by Michelangelo's works but developed his own style, characterized by a fine sense of movement and refined surface finish.",
+   "name_in_original_language": null,
+   "birth_year": "1529",
+   "death_year": "1608",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1964.421/1964.421_print.jpg",
+ "find": ""
+}

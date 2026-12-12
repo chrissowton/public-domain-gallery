@@ -1,0 +1,65 @@
+{
+ "id": "CMA141932",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1965.471",
+ "url": "https://clevelandart.org/art/1965.471",
+ "title": "Baptism of Christ",
+ "date": "designed 1645–46, probably made 1650–55",
+ "y0": 1645,
+ "y1": 1646,
+ "culture": [
+  "Italy"
+ ],
+ "tech": "bronze",
+ "dept": "European Painting and Sculpture",
+ "tomb": "Baptism of Christ, designed 1645–46, probably made 1650–55. Alessandro Algardi (Italian, 1598–1654). Bronze; overall: 62.5 x 46.8 x 33.4 cm (24 5/8 x 18 7/16 x 13 1/8 in.). The Cleveland Museum of Art, Andrew R. and Martha Holden Jennings Fund, 1965.471",
+ "dim": "Overall: 62.5 x 46.8 x 33.4 cm (24 5/8 x 18 7/16 x 13 1/8 in.)",
+ "dims": {
+  "overall": {
+   "height": 0.625,
+   "height_inch": 24,
+   "height_inch_fraction": 0.625,
+   "width": 0.468,
+   "width_inch": 18,
+   "width_inch_fraction": 0.4375,
+   "depth": 0.334,
+   "depth_inch": 13,
+   "depth_inch_fraction": 0.125
+  }
+ },
+ "desc": "When Innocent X (Giovanni Battista Pamphili, ruled 1644–55) became pope, Alessandro Algardi endeavored to obtain his patronage. This bronze Baptism of Christ is a casting from the molds used for an original silver sculpture that Algardi presented to the new pope to gain his support in 1646. The composition depicts an important scene in the life of Christ. On the right is John the Baptist, who pours water onto Jesus's head from a shell. As Christ bows his head to be baptized, a little angel holds the edge of his cloak. Algardi worked carefully to make this piece exciting from a number of points of view. Its dramatic emphasis shifts, depending on the viewer's vantage point.",
+ "prov": [
+  "Franzoni (Fransone, Franzone) Family (Genoa, Italy)",
+  "Charles Butler (Warren Wood, England); by inheritance to his heirs",
+  "C. H. A. Butler, his grandson (Shortgrove, Newport, Essex, England) (sold by Christie's, London, lot no. 66, to P. & D. Colnaghi & Co., Ltd.)",
+  "P. & D. Colnaghi & Co., Ltd., London, sold to the Cleveland Museum of Art."
+ ],
+ "ins": [],
+ "exh": [
+  "<i>Golden Anniversary of Acquisitions</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (September 10-October 16, 1966).",
+  "<i>Vatican Treasures: Early Christian, Renaissance, and Baroque Art from the Papal Collections</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (February 8-April 12, 1998).",
+  "<i>Alessandro Algardi:  Lo scultore e i suoi committenti nella Roma del Seicento (Alessandro Algardi:  The  Sculpture and His Clients in Seventeenth-century Rome)</i>. Palazzo delle Esposizioni, Rome (January 20-April 30, 1999).",
+  "<em>Exhibition of Seventeenth and Eighteenth Century Sculpture</em>. London, United Kingdom, P. &amp; D. Colnaghi Co., Ltd. (1965)."
+ ],
+ "dyk": "Algardi's sculpture plays on its intended recipient's given name: Giovanni Battista (John the Baptist).",
+ "credit": "Andrew R. and Martha Holden Jennings Fund",
+ "creators": [
+  {
+   "id": 5500,
+   "description": "Alessandro Algardi (Italian, 1598–1654)",
+   "extent": null,
+   "qualifier": null,
+   "role": "artist",
+   "biography": null,
+   "name_in_original_language": null,
+   "birth_year": "1598",
+   "death_year": "1654",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1965.471/1965.471_print.jpg",
+ "find": ""
+}

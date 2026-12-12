@@ -1,0 +1,58 @@
+{
+ "id": "CMA151998",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1984.53",
+ "url": "https://clevelandart.org/art/1984.53",
+ "title": "Virgin and Child",
+ "date": "c. 1440",
+ "y0": 1435,
+ "y1": 1445,
+ "culture": [
+  "Italy"
+ ],
+ "tech": "bronze with traces of gilding",
+ "dept": "European Painting and Sculpture",
+ "tomb": "Virgin and Child, c. 1440. Circle of Donatello (Italian, c. 1386–1466). Bronze with traces of gilding; overall: 9.5 x 7.6 cm (3 3/4 x 3 in.). The Cleveland Museum of Art, The Severance and Greta Millikin Purchase Fund, 1984.53",
+ "dim": "Overall: 9.5 x 7.6 cm (3 3/4 x 3 in.)",
+ "dims": {
+  "overall": {
+   "height": 0.095,
+   "height_inch": 3,
+   "height_inch_fraction": 0.75,
+   "width": 0.076,
+   "width_inch": 3,
+   "width_inch_fraction": 0.0
+  }
+ },
+ "desc": "Plaquettes emerged during the Renaissance in connection with the revival of interest in ancient Greek and Roman coins and medallions. This small-scale devotional image provided a personal and private connection between the owner and the religious figures. The two small holes suggest that it may have been hung on a wall, and the child's foreshortened arms and slant of the Virgin's head could imply that it was originally placed above eye level.",
+ "prov": [
+  "Ernö Wittman (Budapest, Hungary), died 1963, by 1924.",
+  "Ellin Mitchell Works of Art (New York, New York), sold to the Cleveland Museum of Art, 1984."
+ ],
+ "ins": [],
+ "exh": [
+  "<i>Year in Review for 1984</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (April 3-May 5, 1985).",
+  "Budapest, 1924."
+ ],
+ "dyk": "",
+ "credit": "The Severance and Greta Millikin Purchase Fund",
+ "creators": [
+  {
+   "id": 5774,
+   "description": "Donatello (Italian, c. 1386–1466)",
+   "extent": null,
+   "qualifier": "circle of",
+   "role": "artist",
+   "biography": null,
+   "name_in_original_language": null,
+   "birth_year": "1386",
+   "death_year": "1466",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1984.53/1984.53_print.jpg",
+ "find": ""
+}

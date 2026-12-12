@@ -1,0 +1,60 @@
+{
+ "id": "CMA140079",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1963.92",
+ "url": "https://clevelandart.org/art/1963.92",
+ "title": "Thetis Running",
+ "date": "c. 1527",
+ "y0": 1522,
+ "y1": 1532,
+ "culture": [
+  "Italy, Ravenna, 16th century"
+ ],
+ "tech": "bronze",
+ "dept": "European Painting and Sculpture",
+ "tomb": "Thetis Running, c. 1527. Workshop of Severo da Ravenna (Italian, c. 1496–c. 1543). Bronze; overall: 18.2 cm (7 3/16 in.). The Cleveland Museum of Art, Norman O. Stone and Ella A. Stone Memorial Fund, 1963.92",
+ "dim": "Overall: 18.2 cm (7 3/16 in.)",
+ "dims": {
+  "overall": {
+   "height": 0.182,
+   "height_inch": 7,
+   "height_inch_fraction": 0.1875
+  }
+ },
+ "desc": "The complex, corkscrew-like twist of the figure’s body around a central axis indicates that this work was meant to be seen and admired in the round. Producing a sculpture of a body in motion posed a challenge for Renaissance artists, and complex compositions like this were often adapted from prints and paintings. The pose of this bronze statuette may have been inspired by a print representing the Greek sea goddess Thetis. Thetis was courted by the gods Zeus (Jupiter) and Poseidon (Neptune), but was eventually married to the mortal Peleus; the Greek hero Achilles was their son. In the print, Thetis pours water from a jug held at her hip and her upraised foot rests on a large shell, both referencing her role as sea goddess. The statuette’s lack of identifying attributes encourages the viewer to focus instead on the figure’s graceful spiraling form, and the sculptor’s skill in creating a convincing sense of movement.",
+ "prov": [
+  "Probably Catalina von Pannwitz, 1876-1959 (Bennebroek, Netherlands), by 1925.",
+  "Rosenberg & Stiebel, Inc. (New York, New York), sold to the Cleveland Museum of Art, 1963"
+ ],
+ "ins": [],
+ "exh": [
+  "<i>Year in Review (1963)</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (November 27, 1963-January 5, 1964).",
+  "<i>Juxtapositions</i>. The Cleveland Museum of Art, Cleveland, OH (September 11-October 10, 1965).",
+  "<i>Italian Renaissance Works of Art</i>. The Frances Lehman Loeb Art Center, Poughkeepsie, NY (organizer) (May 3-June 9, 1968).",
+  "<i>The Triumph of Humanism</i>. Fine Arts Museum of San Francisco, Legion of Honor, San Francisco, CA (organizer) (October 22, 1977-January 9, 1978).",
+  "Cleveland Museum of Art, \"Renaissance Bronzes from Ohio Collections,\" September 24, 1975 to November 16, 1975, cat. no. 81.",
+  "Vassar College Art Gallery, May 3 to June 9, 1968, \"Exhibition in Honor of Leila Cook Barber.\"",
+  "Detroit Institute of Arts, \"Decorative ARts of the Italian Renaissance, 1400-1600, 1958, no. 255 (as Dancer)"
+ ],
+ "dyk": "",
+ "credit": "Norman O. Stone and Ella A. Stone Memorial Fund",
+ "creators": [
+  {
+   "id": 5390,
+   "description": "Severo da Ravenna (Italian, c. 1496–c. 1543)",
+   "extent": null,
+   "qualifier": "workshop of",
+   "role": "artist",
+   "biography": null,
+   "name_in_original_language": null,
+   "birth_year": "1496",
+   "death_year": "1543",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1963.92/1963.92_print.jpg",
+ "find": ""
+}

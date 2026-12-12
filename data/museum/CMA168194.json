@@ -1,0 +1,73 @@
+{
+ "id": "CMA168194",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "2009.81",
+ "url": "https://clevelandart.org/art/2009.81",
+ "title": "Saint Peter of Alcántara",
+ "date": "c. 1663–70",
+ "y0": 1628,
+ "y1": 1675,
+ "culture": [
+  "Spain"
+ ],
+ "tech": "painted wood, with ivory and glass",
+ "dept": "European Painting and Sculpture",
+ "tomb": "Saint Peter of Alcántara, c. 1663–70. Pedro de Mena (Spanish, 1628–1688), and Workshop. Painted wood, with ivory and glass; overall: 72.2 x 32 x 32 cm (28 7/16 x 12 5/8 x 12 5/8 in.). The Cleveland Museum of Art, Leonard C. Hanna Jr. Fund, 2009.81",
+ "dim": "Overall: 72.2 x 32 x 32 cm (28 7/16 x 12 5/8 x 12 5/8 in.)",
+ "dims": {
+  "overall": {
+   "height": 0.722,
+   "height_inch": 28,
+   "height_inch_fraction": 0.4375,
+   "width": 0.32,
+   "width_inch": 12,
+   "width_inch_fraction": 0.625,
+   "depth": 0.32,
+   "depth_inch": 12,
+   "depth_inch_fraction": 0.625
+  }
+ },
+ "desc": "Painted wood sculpture from Spain in the 1600s involved a team of artisans working under a lead sculptor. The sculptor first carved numerous pieces of wood in complex forms. So the paint would stick properly, these fragments were delicately covered in gesso (a combination of white chalk and glue made from animal collagen), preserving the subtle woodcarving underneath. The rough surface of the saint's face—reflecting his age and hardships—came from texturing the gesso with a brush. The glass eyes, probably imported from Venice, were inserted from behind the face before the wood pieces were attached. Finally, the eyelashes were added for a further touch of realism. A painter created the appearance of coarse sackcloth in a distinctive style, with yellow strokes rising off the surface. Smoother brushstrokes form the flesh tones, even revealing the saint's five-o'clock shadow. Unlike other kinds of painting, sculpture from southern Spain at this time was usually not covered in varnish; sculptors prized the unvarnished paint for its realistic effect, although it makes the surface exceptionally delicate and susceptible to dust and dirt, which more easily sticks to the surface.",
+ "prov": [
+  "By repute Alameda de Osuña Palace, Spain",
+  "Bauer Collection, Spain",
+  "Ignacio Zuloaga (1870-1945), Madrid, Spain, sold or gifted to a Private Collector",
+  "Spanish Private Collector, through inheritance passed down generations, sold to the Cleveland Museum of Art",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [],
+ "exh": [],
+ "dyk": "Peter of Alcantara was so dedicated to his work he slept only 90 minutes a night--he's the patron saint of night watchmen!",
+ "credit": "Leonard C. Hanna Jr. Fund",
+ "creators": [
+  {
+   "id": 58428,
+   "description": "Pedro de Mena (Spanish, 1628–1688)",
+   "extent": null,
+   "qualifier": null,
+   "role": "artist",
+   "biography": null,
+   "name_in_original_language": null,
+   "birth_year": "1628",
+   "death_year": "1688",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1
+  },
+  {
+   "id": 34768,
+   "description": "Workshop",
+   "extent": null,
+   "qualifier": "and",
+   "role": "artist",
+   "biography": null,
+   "name_in_original_language": null,
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 2
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/2009.81/2009.81_print.jpg",
+ "find": ""
+}

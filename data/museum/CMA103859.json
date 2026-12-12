@@ -1,0 +1,60 @@
+{
+ "id": "CMA103859",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1921.956",
+ "url": "https://clevelandart.org/art/1921.956",
+ "title": "Bust of Christ",
+ "date": "c. 1470–1500",
+ "y0": 1470,
+ "y1": 1500,
+ "culture": [
+  "Italy, Florence"
+ ],
+ "tech": "painted terracotta and wood",
+ "dept": "European Painting and Sculpture",
+ "tomb": "Bust of Christ, c. 1470–1500. Workshop of Andrea del Verrocchio (Italian, 1435–1488). Painted terracotta and wood; overall: 57.2 x 53.3 x 29.2 cm (22 1/2 x 21 x 11 1/2 in.). The Cleveland Museum of Art, Charles W. Harkness Endowment Fund, 1921.956",
+ "dim": "Overall: 57.2 x 53.3 x 29.2 cm (22 1/2 x 21 x 11 1/2 in.)",
+ "dims": {
+  "overall": {
+   "height": 0.572,
+   "height_inch": 22,
+   "height_inch_fraction": 0.5,
+   "width": 0.533,
+   "width_inch": 21,
+   "width_inch_fraction": 0.0,
+   "depth": 0.292,
+   "depth_inch": 11,
+   "depth_inch_fraction": 0.5
+  }
+ },
+ "desc": "In the late 1400s Andrea del Verrochio set up a large workshop where he and his assistants reproduced copies of his sculpture and other works for a middle-class market. Originality was not the objective; in fact, most people were only interested in purchasing replicas of well-known works. This sculpture was modeled after Verrocchio's Christ figure in the bronze sculpture group Christ and St. Thomas at Orsanmichele in Florence, Italy. The medium of terracotta, which was cheaper than bronze or marble, made it possible to offer copies at a reasonable price. Additionally, workshop practices reduced the cost of the work by reducing labor time. Assistants were usually responsible for the shaping of the torso and garments, while Verrocchio was often in charge of executing the facial features and hair. In this sculpture the torso is out of proportion, and the general discrepancy in quality between the parts of the sculpture is due to the fact that it is a workshop production. Given that the facial features are so well executed and the statue retains a stirring motional quality, a trademark of Verrocchio's style which artists found hard to duplicate, it is probable that this sculpture was made in Verrocchio's studio, possibly even with active involvement by the artist on the head.",
+ "prov": [
+  "Harold Woodbury Parsons, 1882-1967 (New York, New York), sold to the Cleveland Museum of Art, 1921."
+ ],
+ "ins": [],
+ "exh": [
+  "<i>Florence and the Arts: Five Centuries of Patronage</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (July 13-September 19, 1971).",
+  "July 13, 1971- September 19, 1971 \"Florence and the Arts-Five Centuries of Patronage,\" Cleveland Museum of Art, (cat no. 27)"
+ ],
+ "dyk": "",
+ "credit": "Charles W. Harkness Endowment Fund",
+ "creators": [
+  {
+   "id": 9172,
+   "description": "Andrea del Verrocchio (Italian, 1435–1488)",
+   "extent": null,
+   "qualifier": "workshop of",
+   "role": "artist",
+   "biography": null,
+   "name_in_original_language": null,
+   "birth_year": "1435",
+   "death_year": "1488",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1921.956/1921.956_print.jpg",
+ "find": ""
+}

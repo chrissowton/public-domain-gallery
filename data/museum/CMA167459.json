@@ -1,0 +1,76 @@
+{
+ "id": "CMA167459",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "2009.271",
+ "url": "https://clevelandart.org/art/2009.271",
+ "title": "Julius Caesar",
+ "date": "c. 1455–60",
+ "y0": 1455,
+ "y1": 1460,
+ "culture": [
+  "Italy, Florence"
+ ],
+ "tech": "marble with traces of bole (red clay) and limestone with traces of paint",
+ "dept": "European Painting and Sculpture",
+ "tomb": "Julius Caesar, c. 1455–60. Mino da Fiesole (Italian, c. 1430–1484), garland by Mino da Fiesole and Workshop (Italian, c. 1430–1484). Marble with traces of bole (red clay) and limestone with traces of paint; overall: 83 x 84 x 25 cm (32 11/16 x 33 1/16 x 9 13/16 in.). The Cleveland Museum of Art, John L. Severance Fund, 2009.271",
+ "dim": "Overall: 83 x 84 x 25 cm (32 11/16 x 33 1/16 x 9 13/16 in.)",
+ "dims": {
+  "overall": {
+   "height": 0.83,
+   "height_inch": 32,
+   "height_inch_fraction": 0.6875,
+   "width": 0.84,
+   "width_inch": 33,
+   "width_inch_fraction": 0.0625,
+   "depth": 0.25,
+   "depth_inch": 9,
+   "depth_inch_fraction": 0.8125
+  }
+ },
+ "desc": "Renowned Roman general and statesman Julius Caesar (100–44 BCE) appears here as a political rather than military leader, worn by the burdens of office, with carefully described signs of aging. Mino probably used ancient coins from the collection of the Medici, Florence's ruling family, as his starting point for this sculpture. However, the complex carving, the clinging drapery, and the psychological intensity all characterize the inventiveness Renaissance artists brought to classical subject matter. In this case, Caesar offered an important model for leadership, masculinity, and composure. The garland is clearly by a different hand, but passages, such as the ribbons and flowers in low relief, correspond to details found in other decorative carvings from Mino's workshop. Initially, the limestone setting was probably put into a wall, perhaps in a lunette over the door, from which it was later removed. However, the relationship between the garland and the relief has not yet been clarified and is the subject of ongoing research.",
+ "prov": [
+  "Private Collection (Bourges, France), sold to a private dealer and Gertrud Rudigier",
+  "Private dealer and Gertrud Rudigier (Munich, Germany), sold to Gertrud Rudigier, 2008",
+  "Gertrud Rudigier, sold to the Cleveland Museum of Art, 2009"
+ ],
+ "ins": [],
+ "exh": [
+  "<i>The Springtime of the Renaissance. Sculpture and the Arts in Florence, 1400-1460</i>. Fondazione Palazzo Strozzi, Firenze, Italy (March 21-August 18, 2013); Musée du Louvre, Paris, France (organizer) (September 23, 2013-January 6, 2014).",
+  "<em>The Springtime of the Renaissance: Sculpture and the Arts in Florence.</em> Palazzo Strozzi, Florence, Italy (March 21-August 18, 2013); Musée du Louvre, Paris, France (September 23, 2013 - January 8, 2014)."
+ ],
+ "dyk": "Traces of paint on this white marble relief indicated that it was once brightly painted.",
+ "credit": "John L. Severance Fund",
+ "creators": [
+  {
+   "id": 7122,
+   "description": "Mino da Fiesole (Italian, c. 1430–1484)",
+   "extent": null,
+   "qualifier": null,
+   "role": "artist",
+   "biography": null,
+   "name_in_original_language": null,
+   "birth_year": "1430",
+   "death_year": "1484",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1
+  },
+  {
+   "id": 62862,
+   "description": "Mino da Fiesole and Workshop (Italian, c. 1430–1484)",
+   "extent": null,
+   "qualifier": "garland by",
+   "role": "artist",
+   "biography": null,
+   "name_in_original_language": null,
+   "birth_year": "1430",
+   "death_year": "1484",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 2
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/2009.271/2009.271_print.jpg",
+ "find": ""
+}

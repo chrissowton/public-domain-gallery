@@ -1,0 +1,73 @@
+{
+ "id": "CMA687583",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "2025.18",
+ "url": "https://clevelandart.org/art/2025.18",
+ "title": "Fata Morgana",
+ "date": "c. 1572",
+ "y0": 1529,
+ "y1": 1608,
+ "culture": [
+  "Italy"
+ ],
+ "tech": "Marble",
+ "dept": "European Painting and Sculpture",
+ "tomb": "Fata Morgana, c. 1572. Giambologna (Flemish, active Italy, 1529–1608). Marble; overall: 99 x 68 cm (39 x 26 3/4 in.). The Cleveland Museum of Art, Leonard C. Hanna Jr. Fund, 2025.18",
+ "dim": "Overall: 99 x 68 cm (39 x 26 3/4 in.)",
+ "dims": {
+  "overall": {
+   "height": 0.99,
+   "height_inch": 39,
+   "height_inch_fraction": 0.0,
+   "width": 0.68,
+   "width_inch": 26,
+   "width_inch_fraction": 0.75,
+   "length": 0.45,
+   "length_inch": 17,
+   "length_inch_fraction": 0.6875
+  },
+  "No Extent Specified": {}
+ },
+ "desc": "Commissioned by prominent banker Bernardo Vecchietti, whose surname means “old,” <em>Fata Morgana</em> took the name both of the nearby spring that fed the fountain she surmounted, and the legendary fairy who restored King Arthur’s youth. The <em>Fata Morgana</em> is one of only around a dozen sculptures in marble by Giambologna. The artist’s favorite subject was the female nude because of its capacity to showcase his extraordinary ability to model softness in hard stone and to convey dynamic movement. Her twisting pose invites the viewer to appreciate the <em>Fata Morgana</em> from every angle.",
+ "prov": [
+  "Commissioned by Bernardo Vecchietti for the Grotto of the Fata Morgana at Villa Il Riposo, Bagno a Ripoli, Italy",
+  "In the Grotto of the Fata Morgana and Villa of Il Riposo",
+  "Thomas Patch is noted as possessing the sculpture, in Florence",
+  "October 14: Thomas Patch requests permission to export the sculpture to \"an old English gentleman\"",
+  "November 20: Thomas Patch is granted permission to export the sculpture",
+  "Purchased by Mr. Hoda of Hurst House, Essex",
+  "Purchased by Charles Worel, London",
+  "Consigned for sale by Charles Worel in the September 13 Christie's at Wrotham Park, Hertfordshire \"Garden Furniture and Architectural Fittings\" sale, lot 232",
+  "Sept. 13: Patricia Wengraf (then trading as Alex Wengraf Ltd.), purchased at Christie's South Kensington at Wrotham Park, Hertfordshire, lot 232",
+  "Private Collector, acquired from Alex Wengraf Ltd.",
+  "The Cleveland Museum of Art, purchased through Patricia Wengraf Ltd., from the above private collection"
+ ],
+ "ins": [],
+ "exh": [
+  "<em>Magnificenza alla corte dei Medici: Arte a Firenze alla fine del Cinquecento</em>, Palazzo Pitti, Florence, Italy (September 24, 1997–January 6, 1998).",
+  "<em>L'ombra del genio: Michelagelo e l'arte a Firenze, 1537 - 1631,</em> Palazzo Strozzi, Florence (June 6 - September 29, 2002), <em>The Medici, Michelangelo, and the Art of Late Renaissance Florence</em>, Art Institute of Chicago (November 9, 2002–February 2, 2003), &amp; Institute of Arts, Detroit (March 16 - June 8, 2003).",
+  "<em>Giambologna: Triumph des Körpers, </em>Kunsthistorisches Museum, Vienna, Austria (June 27–September 7, 2006).",
+  "<em>The Cinquecento in Florence: Modern Manner and Counter-Reformation</em>, Palazzo Strozzi, Florence, Italy (September 22, 2017–January 21, 2018)."
+ ],
+ "dyk": "The sculpture originally appeared to emerge mysteriously from a cave within a constructed grotto.",
+ "credit": "Leonard C. Hanna Jr. Fund",
+ "creators": [
+  {
+   "id": 4663,
+   "description": "Giambologna (Flemish, active Italy, 1529–1608)",
+   "extent": null,
+   "qualifier": null,
+   "role": "sculptor",
+   "biography": "Giambologna (1529-1608) was a Flemish sculptor based in Italy. His early training was in Antwerp under the architect-sculptor Jacques du Broeucq. In the 1550s, he studied sculptures of classical antiquity in Rome. He reached the height of his career while working as a court sculptor for the Medici Dukes in Florence, where he settled in 1553. celebrated for his Mannerist marble and bronze statuary, Giambologna was influenced by Michelangelo's works but developed his own style, characterized by a fine sense of movement and refined surface finish.",
+   "name_in_original_language": null,
+   "birth_year": "1529",
+   "death_year": "1608",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/2025.18/2025.18_print.jpg",
+ "find": ""
+}

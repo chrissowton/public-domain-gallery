@@ -1,0 +1,62 @@
+{
+ "id": "CMA102549",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1921.1180",
+ "url": "https://clevelandart.org/art/1921.1180",
+ "title": "Virgin and Child Enthroned with Saints Francis and Giovanni Gualberto",
+ "date": "c. 1510–20",
+ "y0": 1505,
+ "y1": 1525,
+ "culture": [
+  "Italy, Florence"
+ ],
+ "tech": "glazed terracotta",
+ "dept": "European Painting and Sculpture",
+ "tomb": "Virgin and Child Enthroned with Saints Francis and Giovanni Gualberto, c. 1510–20. Benedetto Buglioni (Italian, 1461–1521). Glazed terracotta; overall: 174 x 96 x 27 cm (68 1/2 x 37 13/16 x 10 5/8 in.). The Cleveland Museum of Art, Gift of J. H. Wade, 1921.1180",
+ "dim": "Overall: 174 x 96 x 27 cm (68 1/2 x 37 13/16 x 10 5/8 in.)",
+ "dims": {
+  "overall": {
+   "height": 1.74,
+   "height_inch": 68,
+   "height_inch_fraction": 0.5,
+   "width": 0.96,
+   "width_inch": 37,
+   "width_inch_fraction": 0.8125,
+   "depth": 0.27,
+   "depth_inch": 10,
+   "depth_inch_fraction": 0.625
+  }
+ },
+ "desc": "The Madonna sits upon a throne with the Christ child standing on her knee. He is steadied by his mother, turning delicately to grasp her robe for support. On the left is Saint Francis, identified by his stigmata. On the right, Saint Giovanni Gualberto is identified by his monk's robe and distinctive processional cross. The brown robes of the saints, the purple of the Virgin's tunic, and the flesh tones of the figures contrast strongly against the bright blue background. In the semicircular sky behind the figures, three winged cherub heads emerge, representing a host of angels. Glazed terracotta is both durable and decorative and the gleaming white of this piece would have stood out in the darkness of a church. The medium was made popular by Renaissance artist Luca della Robbia and came into fashion as a substitute for expensive carved marble. A rounded arch frame embellished with fruit and flower garlands as well as egg-and-dart and cord moldings accompanied the work when it was acquired, but was later determined not to be original and removed. Buglioni's work bears the influence of the della Robbias, particularly in the simple color scheme. Buglioni likely worked in the studio of Luca's nephew, Andrea, where he would have learned the technique of glazing terracotta.",
+ "prov": [
+  "Raoul Heilbronner, died 1941 (Paris, France), by 1911–1914;",
+  "Confiscated by the French government, 1914;",
+  "Sold, Galerie George Petit, Paris, June 22-23, 1921, lot 144, through Jacques Seligman to P. W. French & Co, New York, to Jeptha Homer Wade;",
+  "Jeptha Homer Wade, 1857-1926, by gift to the Cleveland Museum of Art, 1921."
+ ],
+ "ins": [],
+ "exh": [
+  "\"The World of Ceramics: Masterpieces from the Cleveland Museum of Art.\" Cleveland Museum of Art. June 29 to September 5, 1982."
+ ],
+ "dyk": "The unusual purple hue is particular to the artist.",
+ "credit": "Gift of J. H. Wade",
+ "creators": [
+  {
+   "id": 8012,
+   "description": "Benedetto Buglioni (Italian, 1461–1521)",
+   "extent": null,
+   "qualifier": null,
+   "role": "artist",
+   "biography": null,
+   "name_in_original_language": null,
+   "birth_year": "1461",
+   "death_year": "1521",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1921.1180/1921.1180_print.jpg",
+ "find": ""
+}

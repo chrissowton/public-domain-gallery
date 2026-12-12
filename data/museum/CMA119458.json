@@ -1,0 +1,53 @@
+{
+ "id": "CMA119458",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1940.343",
+ "url": "https://clevelandart.org/art/1940.343",
+ "title": "Dovizia (Plenty)",
+ "date": "c. 1520–29",
+ "y0": 1520,
+ "y1": 1529,
+ "culture": [
+  "Italy, Florence"
+ ],
+ "tech": "glazed terracotta",
+ "dept": "European Painting and Sculpture",
+ "tomb": "Dovizia (Plenty), c. 1520–29. Giovanni della Robbia (Italian, 1469–1529/30). Glazed terracotta; overall: 110.2 cm (43 3/8 in.). The Cleveland Museum of Art, Gift of S. Livingstone Mather, Constance Mather Bishop, Philip R. Mather, Katherine Hoyt Cross, and Katherine Mather McLean in accordance with the wishes of Samuel Mather, 1940.343",
+ "dim": "Overall: 110.2 cm (43 3/8 in.)",
+ "dims": {
+  "overall": {
+   "height": 1.102,
+   "height_inch": 43,
+   "height_inch_fraction": 0.375
+  }
+ },
+ "desc": "Many elite Florentine Renaissance homes had sculptures of idealized young women carrying nature’s bounty, such as this work. The motif stems from a statue by Donatello (about 1386–1466) that towered over Florence’s main public market. At home, however, the sculpture became a talisman for the family’s well-being. The city-state’s low birth rate was a serious political matter, and such a sculpture was believed to stimulate fertility while also promoting motherhood and bolstering financial success.",
+ "prov": [
+  "Samuel Mather, Cleveland, Ohio."
+ ],
+ "ins": [],
+ "exh": [
+  "<i>Florence and the Arts: Five Centuries of Patronage</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (July 13-September 19, 1971)."
+ ],
+ "dyk": "Inspired by an over life-sized, public sculpture by Donatello, Giovanni della Robbia reduced the figure for a domestic setting.",
+ "credit": "Gift of S. Livingstone Mather, Constance Mather Bishop, Philip R. Mather, Katherine Hoyt Cross, and Katherine Mather McLean in accordance with the wishes of Samuel Mather",
+ "creators": [
+  {
+   "id": 8025,
+   "description": "Giovanni della Robbia (Italian, 1469–1529/30)",
+   "extent": null,
+   "qualifier": null,
+   "role": "artist",
+   "biography": null,
+   "name_in_original_language": null,
+   "birth_year": "1469",
+   "death_year": "1530",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1940.343/1940.343_print.jpg",
+ "find": ""
+}

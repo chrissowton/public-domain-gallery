@@ -1,0 +1,64 @@
+{
+ "id": "CMA104042",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1922.210",
+ "url": "https://clevelandart.org/art/1922.210",
+ "title": "Christ and the Samaritan Woman at the Well",
+ "date": "c. 1500–1530",
+ "y0": 1495,
+ "y1": 1535,
+ "culture": [
+  "Italy, Tuscany, Florence, 16th century"
+ ],
+ "tech": "polychromed terracotta",
+ "dept": "European Painting and Sculpture",
+ "tomb": "Christ and the Samaritan Woman at the Well, c. 1500–1530. Workshop of Giovanni della Robbia (Italian, 1469–1529/30). Polychromed terracotta; overall: 221 x 177.8 x 27.9 cm (87 x 70 x 11 in.). The Cleveland Museum of Art, Gift of Samuel Mather, 1922.210",
+ "dim": "Overall: 221 x 177.8 x 27.9 cm (87 x 70 x 11 in.)",
+ "dims": {
+  "overall": {
+   "height": 2.21,
+   "height_inch": 87,
+   "height_inch_fraction": 0.0,
+   "width": 1.778,
+   "width_inch": 70,
+   "width_inch_fraction": 0.0,
+   "depth": 0.279,
+   "depth_inch": 11,
+   "depth_inch_fraction": 0.0
+  }
+ },
+ "desc": "This sculptural relief belongs to a large series made for the Franciscan friary of San Vivaldo (founded 1350) in the Tuscan hills southwest of Florence. The friary was enlarged between 1500 and 1530 when 32 chapels were built, each dedicated to an incident in the life or Passion of Christ. San Vivaldo became a recognized pilgrimage site thematically linked to the holy sites of Jerusalem. Each single chapel at San Vivaldo was embellished with colorful terracotta sculptures produced by the Della Robbia workshop in Florence. This relief representing Christ and the Samaritan Woman was originally installed within the Chapel of the Samaritan Women. Over time the chapel fell into disrepair and eventually became the friar's wash house. The sculpture was sold by the friary in the early 1900s to fund repairs to the various chapels. The fine modeling of the heads of Christ and the Apostles and of the landscape masses gives an indication of the original quality of this badly damaged relief sculpture. The animation of the faces and complexity of the composition suggest that it was made under the supervision of Giovanni rather than by some lesser member of the Della Robbia workshop.",
+ "prov": [
+  "Sacro Monte di San Vivaldo, Tuscany, Italy, sold to Elia Volpi",
+  "(Elia Volpi (1858–1938), Florence, Italy)",
+  "(Maurice (1879-1950) and Raphaël (1887-1963) Stora, Paris, France)",
+  "Samuel Mather [1851-1931] Cleveland, OH, by gift to the Cleveland Museum of Art.",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [],
+ "exh": [
+  "<i>Florence and the Arts: Five Centuries of Patronage</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (July 13-September 19, 1971).",
+  "<i>Stories from Storage</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (February 7-May 16, 2021)."
+ ],
+ "dyk": "The Samaritan woman’s bust was replaced by a reproduction before entering the museum’s collection.",
+ "credit": "Gift of Samuel Mather",
+ "creators": [
+  {
+   "id": 8025,
+   "description": "Giovanni della Robbia (Italian, 1469–1529/30)",
+   "extent": null,
+   "qualifier": "workshop of",
+   "role": "artist",
+   "biography": null,
+   "name_in_original_language": null,
+   "birth_year": "1469",
+   "death_year": "1530",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1922.210/1922.210_print.jpg",
+ "find": ""
+}

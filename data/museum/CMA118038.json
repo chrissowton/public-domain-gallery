@@ -1,0 +1,64 @@
+{
+ "id": "CMA118038",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1939.161",
+ "url": "https://clevelandart.org/art/1939.161",
+ "title": "Madonna and Child",
+ "date": "c. 1450",
+ "y0": 1445,
+ "y1": 1455,
+ "culture": [
+  "Italy, Florence"
+ ],
+ "tech": "polychromed terracotta",
+ "dept": "European Painting and Sculpture",
+ "tomb": "Madonna and Child, c. 1450. Circle of Lorenzo Ghiberti (Italian, 1378–1455). Polychromed terracotta; overall: 81.3 x 59 x 21.6 cm (32 x 23 1/4 x 8 1/2 in.). The Cleveland Museum of Art, Gift of Leonard C. Hanna Jr., for the Coralie Walker Hanna Memorial Collection, 1939.161",
+ "dim": "Overall: 81.3 x 59 x 21.6 cm (32 x 23 1/4 x 8 1/2 in.)",
+ "dims": {
+  "overall": {
+   "height": 0.813,
+   "height_inch": 32,
+   "height_inch_fraction": 0.0,
+   "width": 0.59,
+   "width_inch": 23,
+   "width_inch_fraction": 0.25,
+   "depth": 0.216,
+   "depth_inch": 8,
+   "depth_inch_fraction": 0.5
+  }
+ },
+ "desc": "This half-length Madonna represents one of the finest of about 40 surviving variants, all of which display many characteristics of the Florentine bronze sculptor Lorenzo Ghiberti. These features include serene facial types with narrow eyes and thin eyebrows, the careful arrangement of the Madonna and Child, forehead to cheek, and the infant's twisting pose. The popularity of this devotional relief began around 1420 and continued until around 1500. Ghiberti was the most successful bronze sculptor of the early Renaissance in Florence. His fame rests upon the commissions he received for two sets of bronze doors, completed between 1401 and 1424, for the Baptistry in Florence. The reclining figure of Eve on the base of this Madonna and Child (suggesting Mary as the new Eve) stems from a similar figure on the upper left door of the Porta del Paradiso, the second set of Baptistry doors. Eve's presence on the base clearly substantiates the attribution to Ghiberti and helps date the relief.",
+ "prov": [
+  "Leonard C. Hanna, Jr., by gift to the Cleveland Museum of Art, 1939."
+ ],
+ "ins": [],
+ "exh": [
+  "<i>Florence and the Arts: Five Centuries of Patronage</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (July 13-September 19, 1971).",
+  "<i>The Art of Devotion: Panel Painting in Early Renaissance Italy</i>. Middlebury College Museum of Art, Middlebury, VT (organizer) (September 17-December 13, 2009); Mount Holyoke College Art Museum, South Hadley, MA (February 9-May 31, 2010).",
+  "CMA 1971:  Florence and the Arts - Five Centuries of Patronage,\" repr. cat. no. 19.",
+  "The Detroit Institute of Arts, Detroit, MI, Italian Renaissance Sculpture in the Time of Donatello, October 21, 1985-January 5, 1986",
+  "also to:  Kimbell Museum of Art, Fort Worth, TX, February 24-April 27, 1986.",
+  "Middlebury College Museum of Art, Middlebury, VT (9/17/2009 - 12/13/2009) and Mount Holyoke College Art Museum, South Hadley, MA (2/9/2010 - 5/31/2010):  \"The Art of Devotion: Panel Painting in Early Renaissance Italy\"exh. cat. no. 12, p. 98-99."
+ ],
+ "dyk": "",
+ "credit": "Gift of Leonard C. Hanna Jr., for the Coralie Walker Hanna Memorial Collection",
+ "creators": [
+  {
+   "id": 8238,
+   "description": "Lorenzo Ghiberti (Italian, 1378–1455)",
+   "extent": null,
+   "qualifier": "circle of",
+   "role": "artist",
+   "biography": null,
+   "name_in_original_language": null,
+   "birth_year": "1378",
+   "death_year": "1455",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1939.161/1939.161_print.jpg",
+ "find": ""
+}

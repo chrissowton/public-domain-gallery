@@ -1,0 +1,67 @@
+{
+ "id": "CMA318562",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "2018.257",
+ "url": "https://clevelandart.org/art/2018.257",
+ "title": "Sleeping Christ Child",
+ "date": "c. 1675",
+ "y0": 1670,
+ "y1": 1680,
+ "culture": [
+  "Italy"
+ ],
+ "tech": "marble",
+ "dept": "European Painting and Sculpture",
+ "tomb": "Sleeping Christ Child, c. 1675. Filippo Parodi (Italian, 1630–1702). Marble; 63 x 102 x 42 cm (24 13/16 x 40 3/16 x 16 9/16 in.). The Cleveland Museum of Art, Leonard C. Hanna Jr. Fund, 2018.257",
+ "dim": "63 x 102 x 42 cm (24 13/16 x 40 3/16 x 16 9/16 in.)",
+ "dims": {
+  "No Extent Specified": {
+   "height": 0.63,
+   "height_inch": 24,
+   "height_inch_fraction": 0.8125,
+   "width": 1.02,
+   "width_inch": 40,
+   "width_inch_fraction": 0.1875,
+   "depth": 0.42,
+   "depth_inch": 16,
+   "depth_inch_fraction": 0.5625
+  }
+ },
+ "desc": "Christ—no longer an infant, but a young child—sprawls on a bed of straw, his head thrown back in slumber and his right arm dangling. The simple radiance framing his head indicates his divinity. Representations of the sleeping Christ child were enduringly popular, not only because of the subject’s inherent charm, but sleep, as a metaphor for death, encouraged pious Christians to meditate on Christ’s humanity and his eventual suffering and death. Filippo Parodi’s <em>Sleeping Christ Child</em> beguiles with lifelike detail. Parodi used varying degrees of polish to differentiate surface textures: Christ’s body is burnished to a soft gleam, while his hair and the straw are more roughly carved, absorbing rather than reflecting the light. Parodi exploited the sensuous and tactile possibilities of the marble to enhance the emotional impact of his piece, a tactic learned from the master of Italian Baroque sculpture, Gianlorenzo Bernini.",
+ "prov": [
+  "Likely commissioned by Giovanni Luca Durazzo [1628–1679] around 1675, for the Palazzo Balbi Durazzo (now Palazzo Reale), Genoa.",
+  "By descent to his grandson, Marcello Durazzo [1710–1791], Palazzo Balbi Durazzo, Genoa.",
+  "Marquis Gerolamo Serra [1761–1837], Genoa.",
+  "Purchased by Vicomte Hippolyte Vilain XIIII, December 25, 1844, for 800 “Lira di Francia”.",
+  "Charles Hippolyte Vilain XIIII [1796–1873].",
+  "Private collection, Belgium, and by descent",
+  "Artcurial, Paris. Mobilier et objets d'art. May 16, 2017. Lot 158.",
+  "Danny Katz, Ltd., London, UK, sold to the Cleveland Museum of Art.",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [],
+ "exh": [
+  "<em>Exposition de tableaux et d'objets d'art de haute curiosite ouverte au profit des pauvres, </em>Palace of the Duc de Brabant, Brussels, 1855."
+ ],
+ "dyk": "Tender images of the Christ child sleeping encouraged devout Christians to meditate on Christ’s humanity.",
+ "credit": "Leonard C. Hanna Jr. Fund",
+ "creators": [
+  {
+   "id": 19399,
+   "description": "Filippo Parodi (Italian, 1630–1702)",
+   "extent": null,
+   "qualifier": null,
+   "role": "artist",
+   "biography": null,
+   "name_in_original_language": null,
+   "birth_year": "1630",
+   "death_year": "1702",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/2018.257/2018.257_print.jpg",
+ "find": ""
+}
