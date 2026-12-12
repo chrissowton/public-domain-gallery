@@ -580,6 +580,7 @@ body.showVisit #visit{display:flex}
      <button class="chip" id="fAll" aria-pressed="false" disabled title="Clear every filter, the timeline and the search">↺ Reset all</button>
      <span class="fw ms" id="fwMv"><button type="button" class="msb" id="fMv" aria-haspopup="true" aria-expanded="false" aria-label="Movement (you can pick several)">All movements</button><div class="msp" id="pMv" hidden><input class="msq" type="search" placeholder="Find…" aria-label="Find in list"><div class="msl"></div></div><button class="fx" type="button" data-clr="mv" aria-label="Clear movement filter">✕</button></span>
      <span class="fw ms" id="fwAr"><button type="button" class="msb" id="fAr" aria-haspopup="true" aria-expanded="false" aria-label="Artist (you can pick several)">All artists</button><div class="msp" id="pAr" hidden><input class="msq" type="search" placeholder="Find…" aria-label="Find in list"><div class="msl"></div></div><button class="fx" type="button" data-clr="ar" aria-label="Clear artist filter">✕</button></span>
+     <span class="fw ms" id="fwCo"><button type="button" class="msb" id="fCo" aria-haspopup="true" aria-expanded="false" aria-label="Collection: the museum or gallery where it is normally hung (you can pick several)" title="The museum or gallery where each painting is normally hung">All collections</button><div class="msp" id="pCo" hidden><input class="msq" type="search" placeholder="Find…" aria-label="Find in list"><div class="msl"></div></div><button class="fx" type="button" data-clr="co" aria-label="Clear collection filter">✕</button></span>
      <span class="fw ms" id="fwKw"><button type="button" class="msb" id="fKw" aria-haspopup="true" aria-expanded="false" aria-label="Keyword (you can pick several)">All keywords</button><div class="msp" id="pKw" hidden><input class="msq" type="search" placeholder="Find…" aria-label="Find in list"><div class="msl"></div></div><button class="fx" type="button" data-clr="kw" aria-label="Clear keyword filter">✕</button></span>
      <button class="chip" id="fAddMy" title="Upload a painting of your own, add notes and hotspots. It stays on your device.">⬆ Upload my own painting</button><button class="chip" id="fRec" aria-pressed="false" aria-controls="rec" title="Type some words and get the paintings that match them best">✨ Find by words</button>
     </div>
@@ -799,7 +800,16 @@ const $=id=>document.getElementById(id);
 const COLORS=[["Oxblood","#6e2024"],["Bottle green","#22463a"],["Prussian blue","#1d3452"],["Plum","#47263f"],["Ochre","#6a5424"],["Slate","#3b434b"],["Stone","#a39a8c"],["Gallery white","#e6e1d8"]];
 const MAXR=8,MAXP=24;
 const BASE_URL=location.protocol.startsWith("http")?location.origin+location.pathname.replace(/[^/]*$/,""):"https://makeyourown.gallery/";
-let LIB=[],BY={},STARTERS=[],TH={},NOTES={};
+let LIB=[],BY={},STARTERS=[],TH={},NOTES={},CODATA={};
+// Collection = the museum or gallery where a painting is normally hung. Rules and data live in collections.json (same rules as scripts/check_collections.py); anything it cannot place is "Unknown".
+const COLS_ALL=()=>[...new Set(LIB.map(r=>r.co).filter(c=>c&&c!=="Unknown"))];
+function resolveCollections(){const D=CODATA,A=D.aliases||{},SK=new Set(D.skip||[]),PV=new Set(D.private||[]),UM=new Set((D.umbrella||[]).map(x=>A[x]||x)),BI=D.byId||{},cn=x=>A[x]||x,known=new Set();
+ for(const r of LIB)for(const x of r.c||[])if(!SK.has(x))known.add(cn(x));
+ for(const r of LIB){if(BI[r.id]){r.co=BI[r.id];continue}
+  const l=(r.l||[""])[0]||"",cs=(r.c||[]).filter(x=>!SK.has(x)).map(cn);let o="";
+  for(const z of [cn(l),cn(l.split(",")[0])])if(!o&&!SK.has(z)&&known.has(z))o=z;
+  if(!o)o=cs.length?(cs.find(c=>!UM.has(c))||cs[0]):((r.c||[]).some(x=>PV.has(x))?"Private collection":"Unknown");
+  r.co=o}}
 let SPOTS=true;try{SPOTS=localStorage.getItem("gm-spots")!=="off"}catch(e){}
 const STYLES=[["ng","Classical / Victorian","Damask walls, gilded frames, a skylit cove ceiling and rooms that change from marble to parquet to carpet."],["louvre","Grand gallery","Marble columns, arched doorways and a long vaulted skylight, like a palace gallery."],["frick","Heritage townhouse","Period panelling, rugs, wallpaper and a chandelier: a collector's house with a domestic atmosphere."],["modern","White cube","Minimalist and clinical: white walls, polished concrete and track lighting."],["industrial","Industrial","Exposed brick, steel beams, pipework and pendant lamps in a converted warehouse."],["brutalist","Brutalist","Board-marked concrete, a coffered ceiling and monumental geometry."],["contemporary","Contemporary architectural","A dramatic faceted ceiling with a slot of light, pale stone and sculptural furniture."],["scandinavian","Scandinavian","Light timber, chalk-white walls, slatted ceilings and natural materials."],["eclectic","Eclectic / alternative","Bold wallpaper, patterned tiles, coloured lamps and rugs, informal and playful."]];
 const th=id=>TH[id]||"data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7";
@@ -828,7 +838,7 @@ const hiURL=r=>"https://commons.wikimedia.org/wiki/Special:FilePath/"+encodeURIC
 function size(r){if(!r.h||!r.w)return null;return `${Math.round(r.h)} × ${Math.round(r.w)} cm`}
 function detailsHTML(r,full){
  const life=(r.ab||r.ad)?` <small>(${esc(r.ab||"?")}–${esc(r.ad||"?")})</small>`:"";
- const rows=[["Date",r.d],["Medium",(r.md||[]).join(", ")],["Size",r.sc?(r.h?`${r.h} cm high`:null):size(r)],["3D scan",r.lic],["Collection",(r.c||[])[0]],["Location",(r.l||[])[0]&&(r.l[0]!==(r.c||[])[0])?r.l[0]:null],["Movement",(r.mv||[]).join(", ")],["Genre",(r.g||[]).join(", ")],["Shows",(r.dp||[]).slice(0,full?12:6).join(", ")]].filter(x=>x[1]);
+ const rows=[["Date",r.d],["Medium",(r.md||[]).join(", ")],["Size",r.sc?(r.h?`${r.h} cm high`:null):size(r)],["3D scan",r.lic],["Collection",r.co&&r.co!=="Unknown"?r.co:r.u?null:(r.c||[])[0]],["Location",(r.l||[])[0]&&(r.l[0]!==(r.c||[])[0])?r.l[0]:null],["Movement",(r.mv||[]).join(", ")],["Genre",(r.g||[]).join(", ")],["Shows",(r.dp||[]).slice(0,full?12:6).join(", ")]].filter(x=>x[1]);
  const n=NOTES[r.id];
  let h=`<h3>${esc(r.t)}</h3><div class="who">${esc(r.a||"Unknown artist")}${life}</div>`;
  if(n&&full)h+=`<div class="about">${n.about.split("\n").map(p=>`<p>${esc(p)}</p>`).join("")}</div><button class="lcgo" data-lcgo="${esc(r.id)}">✦ Look closer: ${n.spots.length} details</button>`;
@@ -1068,7 +1078,7 @@ addEventListener("keydown",e=>{if(!LC.id)return;const n=NOTES[LC.id],hmOpen=$("h
 
 // ---------- library ----------
 let TAGS={};
-const F={notes:false,my:false,sc:false,fav:false,rec:null,mv:[],ar:[],kw:[],y0:null,y1:null,det:false,mine:false,q:""};
+const F={notes:false,my:false,sc:false,fav:false,rec:null,mv:[],ar:[],co:[],kw:[],y0:null,y1:null,det:false,mine:false,q:""};
 const YMIN=-500,YMAX=1935,BIN=25,YKNEE=1400,PKNEE=.16,YLOG=60;
 // Timeline scale: 1400 onwards is linear; before 1400 the years are squeezed on a log-style scale so antiquity fits at the left.
 const yPos=y=>{y=Math.max(YMIN,Math.min(YMAX,y));return y>=YKNEE?PKNEE+(1-PKNEE)*(y-YKNEE)/(YMAX-YKNEE):PKNEE*(1-Math.log1p((YKNEE-y)/YLOG)/Math.log1p((YKNEE-YMIN)/YLOG))};
@@ -1080,18 +1090,19 @@ function nameParts(a){if(NAMEFIX[a])return NAMEFIX[a];let t=a.split(" "),suf="";
 const cap1=x=>x.charAt(0).toUpperCase()+x.slice(1);
 const artLabel=a=>{const [sn,gv]=nameParts(a);return cap1(sn)+(gv?", "+gv:"")};
 const yrText=y=>y<0?`${-y} BC`:String(y);
-const pass={notes:r=>!F.notes||!!STUDIO[r.id],my:r=>!F.my||r.u,sc:r=>!F.sc||r.sc,fav:r=>!F.fav||FAVS.has(r.id),mv:r=>!F.mv.length||F.mv.some(m=>r.m.includes(m)),ar:r=>!F.ar.length||F.ar.includes(r.a),kw:r=>!F.kw.length||F.kw.some(k=>r.k.includes(k)),yr:r=>(F.y0===null||r.yr>=F.y0)&&(F.y1===null||r.yr<=F.y1),det:r=>!F.det||!!NOTES[r.id],mine:r=>!F.mine||roomOfItem(r.id)>=0,q:r=>!F.q||r.s.includes(F.q)};
+const pass={notes:r=>!F.notes||!!STUDIO[r.id],my:r=>!F.my||r.u,sc:r=>!F.sc||r.sc,fav:r=>!F.fav||FAVS.has(r.id),mv:r=>!F.mv.length||F.mv.some(m=>r.m.includes(m)),ar:r=>!F.ar.length||F.ar.includes(r.a),co:r=>!F.co.length||F.co.includes(r.co||"Unknown"),kw:r=>!F.kw.length||F.kw.some(k=>r.k.includes(k)),yr:r=>(F.y0===null||r.yr>=F.y0)&&(F.y1===null||r.yr<=F.y1),det:r=>!F.det||!!NOTES[r.id],mine:r=>!F.mine||roomOfItem(r.id)>=0,q:r=>!F.q||r.s.includes(F.q)};
 const PK=Object.keys(pass);
 const matches=r=>PK.every(k=>pass[k](r));
 const listWithout=ex=>LIB.filter(r=>PK.every(k=>k===ex||pass[k](r)));
 function tally(list,f){const c=new Map();for(const r of list)for(const v of f(r))c.set(v,(c.get(v)||0)+1);return c}
-const anyFilter=()=>!!(F.notes||F.my||F.sc||F.fav||F.rec||F.mv.length||F.ar.length||F.kw.length||F.q||F.det||F.mine||F.y0!==null||F.y1!==null);
+const anyFilter=()=>!!(F.notes||F.my||F.sc||F.fav||F.rec||F.mv.length||F.ar.length||F.co.length||F.kw.length||F.q||F.det||F.mine||F.y0!==null||F.y1!==null);
 function renderFilters(){
- const cm=tally(listWithout("mv"),r=>r.m),ca=tally(listWithout("ar"),r=>[r.a]),ck=tally(listWithout("kw"),r=>r.k);
+ const cm=tally(listWithout("mv"),r=>r.m),ca=tally(listWithout("ar"),r=>[r.a]),cc=tally(listWithout("co"),r=>[r.co||"Unknown"]),ck=tally(listWithout("kw"),r=>r.k);
  setMS("mv","All movements",MVORDER.filter(m=>cm.get(m)||F.mv.includes(m)).map(m=>[m,m,cm.get(m)||0]));
  setMS("ar","All artists",[...new Set([...ca.keys(),...F.ar])].filter(Boolean).map(a=>[a,artLabel(a),ca.get(a)||0]).sort((x,y)=>x[1].localeCompare(y[1],"en",{sensitivity:"base"})));
+ setMS("co","All collections",[...new Set([...cc.keys(),...F.co])].map(c=>[c,c,cc.get(c)||0]).sort((x,y)=>(x[0]==="Unknown")-(y[0]==="Unknown")||y[2]-x[2]||x[1].localeCompare(y[1],"en",{sensitivity:"base"})));
  setMS("kw","All keywords",[...new Set([...ck.keys(),...F.kw])].map(k=>[k,k,ck.get(k)||0]).sort((x,y)=>x[0].localeCompare(y[0],"en",{sensitivity:"base"})));
- for(const [k,id] of [["mv","fwMv"],["ar","fwAr"],["kw","fwKw"]])$(id).classList.toggle("set",F[k].length>0);$("qw").classList.toggle("set",!!F.q);
+ for(const [k,id] of [["mv","fwMv"],["ar","fwAr"],["co","fwCo"],["kw","fwKw"]])$(id).classList.toggle("set",F[k].length>0);$("qw").classList.toggle("set",!!F.q);
  $("fSc").setAttribute("aria-pressed",F.sc);updCol();
  $("fAll").disabled=!anyFilter();
  renderTimeline()}
@@ -1119,7 +1130,7 @@ addEventListener("resize",()=>{if($("tlBox").clientWidth)renderTimeline()});
 $("tlReset").onclick=()=>{F.y0=F.y1=null;refresh()};
 // selects, toggles
 // multi-select dropdowns: ticking several values in one list matches any of them; different lists are combined
-const MSK={mv:["fMv","pMv","fwMv"],ar:["fAr","pAr","fwAr"],kw:["fKw","pKw","fwKw"]},MSI={},MSALL={};
+const MSK={mv:["fMv","pMv","fwMv"],ar:["fAr","pAr","fwAr"],co:["fCo","pCo","fwCo"],kw:["fKw","pKw","fwKw"]},MSI={},MSALL={};
 function msLabel(k){const v=F[k];return !v.length?MSALL[k]:(k==="ar"?artLabel(v[0]):v[0])+(v.length>1?` +${v.length-1}`:"")}
 function setMS(k,all,items){MSALL[k]=all;MSI[k]=items;const b=$(MSK[k][0]);b.textContent=msLabel(k);b.classList.toggle("on",F[k].length>0);b.title=F[k].length>1?F[k].map(v=>k==="ar"?artLabel(v):v).join(", "):"";if(!$(MSK[k][1]).hidden)msList(k)}
 function msList(k){const P=$(MSK[k][1]),q=P.querySelector(".msq").value.trim().toLowerCase(),L=P.querySelector(".msl"),st=L.scrollTop;
@@ -1141,7 +1152,7 @@ function updCol(){const sel=$("fCol");if(!sel)return;const n={fav:[...FAVS].filt
 $("fCol").onchange=e=>setCol(e.target.value);
 
 document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-clr]");if(!b)return;const k=b.dataset.clr;F[k]=Array.isArray(F[k])?[]:"";if(k==="q"){$("q").value="";hideSug()}refresh();if(k==="q")$("q").focus()});
-$("fAll").onclick=()=>{F.rec=null;$("rq").value="";Object.assign(F,{notes:false,my:false,sc:false,fav:false,mv:[],ar:[],kw:[],y0:null,y1:null,det:false,mine:false,q:""});$("q").value="";hideSug();refresh()};
+$("fAll").onclick=()=>{F.rec=null;$("rq").value="";Object.assign(F,{notes:false,my:false,sc:false,fav:false,mv:[],ar:[],co:[],kw:[],y0:null,y1:null,det:false,mine:false,q:""});$("q").value="";hideSug();refresh()};
 // search with suggestions
 let SUG=[],sugI=-1;
 function hideSug(){$("sug").classList.remove("show");$("q").setAttribute("aria-expanded","false");sugI=-1}
@@ -1152,6 +1163,7 @@ function buildSug(q){
  const arts=[...new Set(LIB.map(r=>r.a))].filter(Boolean);
  take("ar","Artists",arts.map(a=>({t:artLabel(a),v:a,sc:Math.max(sc(a,q),sc(artLabel(a),q))})),4);
  take("ti","Paintings",LIB.map(r=>({t:r.t,v:r.id,sub:r.a,sc:sc(r.t,q)})),6);
+ take("co","Collections",COLS_ALL().map(c=>({t:c,v:c,sc:sc(c,q)})),3);
  take("mv","Movements",MVORDER.filter(m=>LIB.some(r=>r.m.includes(m))).map(m=>({t:m,v:m,sc:sc(m,q)})),2);
  if(/^fav/.test(q)&&FAVS.size)out.unshift({head:"Your paintings"},{type:"fav",t:`♥ Your favourites (${FAVS.size})`,v:"fav",sc:3});
  const kws=[...new Set(LIB.flatMap(r=>r.k))];take("kw","Keywords",kws.map(k=>({t:k,v:k,sc:sc(k,q)})),3);
@@ -1161,7 +1173,7 @@ function showSug(){const q=$("q").value.trim().toLowerCase();if(!q){hideSug();re
 function pickSug(x){hideSug();$("q").value="";F.q="";
  if(x.type==="fav"){setCol("fav");return}
  if(x.type==="ti"){openLC(x.v,-1);refresh();return}
- const L=x.type==="ar"?F.ar:x.type==="mv"?F.mv:F.kw;if(!L.includes(x.v))L.push(x.v);refresh()}
+ const L=x.type==="ar"?F.ar:x.type==="mv"?F.mv:x.type==="co"?F.co:F.kw;if(!L.includes(x.v))L.push(x.v);refresh()}
 function moveSug(d){const b=[...$("sug").querySelectorAll("button")];if(!b.length)return;sugI=(sugI+d+b.length)%b.length;b.forEach((e,i)=>e.classList.toggle("on",i===sugI));b[sugI].scrollIntoView({block:"nearest"})}
 $("q").oninput=e=>{F.q=e.target.value.trim().toLowerCase();showSug();refresh()};
 $("q").onfocus=()=>{if($("q").value)showSug()};
@@ -1194,7 +1206,7 @@ function renderGrid(reset){updCol();
  $("recMsg").textContent=F.rec?(gridList.length?`Showing the best ${gridList.length} of ${F.rec.found} painting${F.rec.found===1?"":"s"} that mention ${F.rec.terms.map(t=>"“"+t+"”").join(", ")}. Matching more of your words ranks higher.`:"Nothing matches those words with the filters you have set. Try other words or press Reset all."):"";const g=$("grid");
  if(reset){gridN=CHUNK;g.scrollTop=0}else gridN=Math.max(gridN,CHUNK);
  gridN=Math.min(gridN,gridList.length);const st=g.scrollTop;
- const bits=[];if(F.notes)bits.push("paintings you have written notes for");if(F.mine)bits.push("paintings in your gallery");if(F.my)bits.push("your own paintings");if(F.sc)bits.push("statues and sculptures");if(F.fav)bits.push("your favourites");if(F.rec)bits.unshift(`best matches for “${F.rec.terms.join(", ")}”`);if(F.q)bits.push(`matching “${F.q}”`);if(F.mv.length)bits.push(F.mv.join(" or "));if(F.ar.length)bits.push(F.ar.map(artLabel).join(" or "));if(F.kw.length)bits.push(F.kw.join(" or "));if(F.y0!==null||F.y1!==null)bits.push($("tlTxt").textContent);
+ const bits=[];if(F.notes)bits.push("paintings you have written notes for");if(F.mine)bits.push("paintings in your gallery");if(F.my)bits.push("your own paintings");if(F.sc)bits.push("statues and sculptures");if(F.fav)bits.push("your favourites");if(F.rec)bits.unshift(`best matches for “${F.rec.terms.join(", ")}”`);if(F.q)bits.push(`matching “${F.q}”`);if(F.mv.length)bits.push(F.mv.join(" or "));if(F.ar.length)bits.push(F.ar.map(artLabel).join(" or "));if(F.co.length)bits.push(F.co.join(" or "));if(F.kw.length)bits.push(F.kw.join(" or "));if(F.y0!==null||F.y1!==null)bits.push($("tlTxt").textContent);
  $("count").textContent=`${gridList.length} painting${gridList.length===1?"":"s"}`+(bits.length?" · "+bits.join(" · "):"");
  {const h=$("fHang"),n=gridList.length;h.hidden=!n;h.textContent=n>CAP?`＋ Hang the first ${CAP} of these ${n} in a gallery…`:n===1?"＋ Hang this one in a gallery…":`＋ Hang all ${n} in a gallery…`}
  g.innerHTML=gridList.slice(0,gridN).map(tileHTML).join("")||`<div class="empty" style="grid-column:1/-1">No paintings match. Try loosening a filter, or press “All”.</div>`;g.scrollTop=st}
@@ -2782,8 +2794,10 @@ fetch("library.json",{cache:"no-cache"}).then(r=>r.json()).then(async data=>{
  STD=Object.assign({},NOTES);for(const id of Object.keys(STUDIO)){const o=cleanStudio(STUDIO[id]);if(o){STUDIO[id]=o;syncNote(id)}else delete STUDIO[id]};updStN()
  try{INTROS=await (await fetch("intros.json",{cache:"no-cache"})).json()}catch(e){}
  try{TAGS=await (await fetch("tags.json",{cache:"no-cache"})).json()}catch(e){TAGS={}}
+ try{CODATA=await (await fetch("collections.json",{cache:"no-cache"})).json()}catch(e){CODATA={}}
  LIB=data.paintings;STARTERS=await fetch("galleries.json").then(r=>r.ok?r.json():[]).catch(()=>[]);if(!STARTERS.length)STARTERS=data.starters||[];$("q").placeholder="Search…";
  for(const r of LIB){BY[r.id]=r;if(r.a&&!BY_ARTIST[r.a])BY_ARTIST[r.a]={ab:r.ab,ad:r.ad};r.y=(String(r.d||"").match(/\d{3,4}/)||[""])[0];{const t=TAGS[r.id]||{};r.yr=t.y??1800;r.m=t.m||[];r.sc=r.k==="s";r.k=r.sc?["sculpture","statue","3D",...(t.k||[])]:(t.k||[])}r.s=[r.t,r.a,r.p,...r.m,...r.k,...(r.mv||[]),...(r.dp||[]),...(r.g||[]),...(r.c||[]),r.d].join(" ").toLowerCase()}
+ resolveCollections();for(const r of LIB)if(r.co&&r.co!=="Unknown")r.s+=" "+r.co.toLowerCase();
  await loadMine();LIB.sort((x,y)=>x.yr-y.yr);updMyChip();
  for(const R of G.rooms)R.items=R.items.filter(id=>BY[id]);
  renderStarters();renderVisit();
