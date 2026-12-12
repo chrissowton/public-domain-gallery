@@ -1,0 +1,95 @@
+{
+ "id": "CMA163448",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "2004.30",
+ "url": "https://clevelandart.org/art/2004.30",
+ "title": "The Cleveland Apollo: Apollo Sauroktonos (Lizard-Slayer) or Apollo the Python-Slayer",
+ "date": "c. 350–200 BCE",
+ "y0": -360,
+ "y1": -190,
+ "culture": [
+  "Greece, Athens"
+ ],
+ "tech": "bronze, copper, and stone inlay",
+ "dept": "Greek and Roman Art",
+ "tomb": "The Cleveland Apollo: Apollo Sauroktonos (Lizard-Slayer) or Apollo the Python-Slayer, c. 350–200 BCE. Attributed to Praxiteles (Greek, Athenian, c. 400–330 BCE), or Follower. Bronze, copper, and stone inlay; base: 0.5 x 47.3 x 40.7 cm (3/16 x 18 5/8 x 16 in.); overall: 150 x 50.3 x 66.8 cm (59 1/16 x 19 13/16 x 26 5/16 in.). The Cleveland Museum of Art, Severance and Greta Millikin Purchase Fund, 2004.30",
+ "dim": "Base: 0.5 x 47.3 x 40.7 cm (3/16 x 18 5/8 x 16 in.); Overall: 150 x 50.3 x 66.8 cm (59 1/16 x 19 13/16 x 26 5/16 in.)",
+ "dims": {
+  "overall": {
+   "height": 1.5,
+   "height_inch": 59,
+   "height_inch_fraction": 0.0625,
+   "width": 0.503,
+   "width_inch": 19,
+   "width_inch_fraction": 0.8125,
+   "depth": 0.668,
+   "depth_inch": 26,
+   "depth_inch_fraction": 0.3125
+  },
+  "base": {
+   "height": 0.005,
+   "height_inch": 0,
+   "height_inch_fraction": 0.1875,
+   "width": 0.473,
+   "width_inch": 18,
+   "width_inch_fraction": 0.625,
+   "depth": 0.407,
+   "depth_inch": 16,
+   "depth_inch_fraction": 0.0
+  },
+  "installed": {
+   "height": 1.5,
+   "height_inch": 59,
+   "height_inch_fraction": 0.0625,
+   "width": 0.605,
+   "width_inch": 23,
+   "width_inch_fraction": 0.8125,
+   "depth": 0.395,
+   "depth_inch": 15,
+   "depth_inch_fraction": 0.5625
+  }
+ },
+ "desc": "The Cleveland Apollo has been called both Lizard-Slayer (<em>Sauroktonos</em>) and Python-Slayer. The first name comes from the Roman author Pliny the Elder (23–79 CE), who noted in describing bronze works made by the Athenian sculptor Praxiteles (active around 370–330 BCE), “the youthful Apollo [is] known as the Sauroktonos because he is aiming an arrow at a lizard [Greek <em>sauros</em>] which is stealing toward him.”<br><br>Scholars have long connected this description with artworks showing the young Greek god Apollo in a distinctive pose and hairstyle, standing on his right leg and leaning to his left. In more completely preserved versions, Apollo reaches toward a tree with his left arm and seems to take aim at a lizard. The Cleveland Apollo shows the adolescent god similarly posed and coiffed, making it an important addition to the Apollo Sauroktonos group—the only surviving large-scale bronze sculpture of the type. The young Greek god Apollo, identifiable by his distinctive hairstyle and pose, stands on his right leg and leans to his left, probably toward a now-lost tree. Although now separated, the left forearm and hand survive, together with an unusual lizard-like creature, perhaps drawn from the world of myth. A flat bronze base also remains, though it may be a later adaptation. A tree or other support has been lost, probably smaller than in the marble versions. <br><br>Given its material and very high artistic quality—note the lifelike hair, fingernails, and inlaid copper lips and nipples—more than one scholar has suggested that the Cleveland Apollo could be the very sculpture seen by Pliny. Some have called the sculpture “Python-Slayer,” seeing the oddly shaped serpentine creature with asymmetrical legs as the mythical Python killed by Apollo in establishing his sanctuary at Delphi. But technical details may explain some of the asymmetry, and no other specific evidence connects it to Delphi. Most scholars would retain the name Sauroktonos (Lizard-Slayer) for the Cleveland Apollo, even as some debate whether it was made by Praxiteles himself or a later follower.",
+ "prov": [
+  "Ernst-Ulrich Walter, Germany",
+  "[Phoenix Ancient Art, 2004]",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [],
+ "exh": [
+  "<i>Praxiteles: The Cleveland Apollo</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (September 29, 2013-January 5, 2014)."
+ ],
+ "dyk": "The Cleveland Apollo is the only surviving large-scale bronze sculpture of its type, Apollo Sauroktonos (the Lizard-Slayer).",
+ "credit": "Severance and Greta Millikin Purchase Fund",
+ "creators": [
+  {
+   "id": 46829,
+   "description": "Praxiteles (Greek, Athenian, c. 400–330 BCE)",
+   "extent": null,
+   "qualifier": "attributed to",
+   "role": "artist",
+   "biography": "c. 400/390-330/325 BC",
+   "name_in_original_language": null,
+   "birth_year": "-400",
+   "death_year": "-330",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1
+  },
+  {
+   "id": 314119,
+   "description": "Follower",
+   "extent": null,
+   "qualifier": "or",
+   "role": "artist",
+   "biography": null,
+   "name_in_original_language": null,
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 2
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/2004.30/2004.30_print.jpg",
+ "find": ""
+}
