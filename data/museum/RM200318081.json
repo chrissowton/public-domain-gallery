@@ -1,0 +1,50 @@
+{
+ "id": "RM200318081",
+ "src": "rijks",
+ "museum": "Rijksmuseum",
+ "acc": "SK-A-4888",
+ "url": "https://www.rijksmuseum.nl/en/collection/object/SK-A-4888--229813c619b63048db805c652e023bff",
+ "title": "Portrait of Pieter Groenendijk",
+ "date": "1677–1685",
+ "y0": 1677,
+ "y1": 1685,
+ "culture": [
+  "Dutch"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "height 69.2 cm x width 57.8 cm x depth 8.5 cm",
+ "dims": {
+  "unframed": {
+   "height": 0.6920000000000001,
+   "width": 0.578
+  }
+ },
+ "desc": "Pieter Groenendijk was an official in the Leiden city government. When he married Petronella Dunois of Amsterdam, she moved into his home and brought her dolls’ house with her. After the couple’s death, the dolls’ house went to their heirs and subsequently passed down the female line until it was acquired by the Rijksmuseum.",
+ "prov": [
+  "Inv.; sale, Perry Belmont and Mrs Belmont (Washington, DC and Newport, RI), New York (Anderson Galleries), 21 October 1932, no. 320, with pendant, SK-A-1889, no. 321;…; sale, Alder Manor et al. [section 'The property of a private collector'], New York (Christie’s), 12 January 1994, no. 132, fl. 44,735, to the museum"
+ ],
+ "ins": [
+  "signature: ‘Maes’"
+ ],
+ "exh": [],
+ "dyk": "",
+ "credit": "Purchased with the support of the VSBfonds",
+ "creators": [
+  {
+   "description": "Nicolaes Maes (1634–1693)",
+   "role": "painter",
+   "attr": "painter: Nicolaes Maes",
+   "birth_year": "1634",
+   "death_year": "1693",
+   "rid": "2101979"
+  }
+ ],
+ "img": "https://iiif.micr.io/gnqAd/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": [
+  "canvas",
+  "oil paint (paint)"
+ ]
+}

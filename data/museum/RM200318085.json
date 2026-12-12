@@ -1,0 +1,50 @@
+{
+ "id": "RM200318085",
+ "src": "rijks",
+ "museum": "Rijksmuseum",
+ "acc": "SK-A-4889",
+ "url": "https://www.rijksmuseum.nl/en/collection/object/SK-A-4889--d4878ad23ee1f3bb597ad287f02b440e",
+ "title": "Portrait of Petronella Dunois",
+ "date": "1677–1685",
+ "y0": 1677,
+ "y1": 1685,
+ "culture": [
+  "Dutch"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "height 69.2 cm x width 57.8 cm",
+ "dims": {
+  "unframed": {
+   "height": 0.6920000000000001,
+   "width": 0.578
+  }
+ },
+ "desc": "Petronella Dunois meticulously assembled the dolls’ house displayed here at the right. She commissioned various craftsmen to create each component. When she wed Pieter Groenendijk, her dolls’ house was one of the most valuable possessions she brought into the marriage, alongside customary assets such as securities and an impressive amount of linen",
+ "prov": [
+  "See the provenance for SK-A-4888."
+ ],
+ "ins": [
+  "signature: ‘Maes’"
+ ],
+ "exh": [],
+ "dyk": "",
+ "credit": "Purchased with the support of the VSBfonds",
+ "creators": [
+  {
+   "description": "Nicolaes Maes (1634–1693)",
+   "role": "painter",
+   "attr": "painter: Nicolaes Maes",
+   "birth_year": "1634",
+   "death_year": "1693",
+   "rid": "2101979"
+  }
+ ],
+ "img": "https://iiif.micr.io/cBFUO/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": [
+  "canvas",
+  "oil paint (paint)"
+ ]
+}

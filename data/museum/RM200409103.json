@@ -1,0 +1,50 @@
+{
+ "id": "RM200409103",
+ "src": "rijks",
+ "museum": "Rijksmuseum",
+ "acc": "SK-A-4929",
+ "url": "https://www.rijksmuseum.nl/en/collection/object/SK-A-4929--625a6c503e6560bca23f1a1876d4b5ba",
+ "title": "Portrait of Hendrick de Hartog",
+ "date": "1790",
+ "y0": 1790,
+ "y1": 1790,
+ "culture": [
+  "Dutch"
+ ],
+ "tech": "",
+ "dept": "",
+ "tomb": "",
+ "dim": "height 79 cm x width 64 cm",
+ "dims": {
+  "unframed": {
+   "height": 0.79,
+   "width": 0.64
+  }
+ },
+ "desc": "Hendrick de Hartog taught mathematics at the Felix Meritis Society on Monday evenings. He had this portrait made when the Dutch East India Company (VOC) appointed him a navigation examiner. On the table are a telescope and a sextant. De Hartog had devised a new, viable arithmetic method for calculating lunar distance while at sea.",
+ "prov": [
+  "…; the sitter’s estate; by descent through the families De Hartog and Schaefer to Ds Victor Emil Schaefer (1909-2001) and Florentia Schaefer, née De Balbian Vester (1917-2004), Laren; by whom donated to the museum, but kept in usufruct, 1997; transferred to the museum, 2005"
+ ],
+ "ins": [
+  "signature and date: ‘A. de Lelie 1790’"
+ ],
+ "exh": [],
+ "dyk": "",
+ "credit": "Gift of V.E. Schaefer, Laren (Noord-Holland) and F. Schaefer-de Balbian Verster, Laren (Noord-Holland)",
+ "creators": [
+  {
+   "description": "Adriaan de Lelie (1755–1820)",
+   "role": "painter",
+   "attr": "painter: Adriaan de Lelie",
+   "birth_year": "1755",
+   "death_year": "1820",
+   "rid": "2102124"
+  }
+ ],
+ "img": "https://iiif.micr.io/bgQoJ/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": [
+  "canvas",
+  "oil paint (paint)"
+ ]
+}
