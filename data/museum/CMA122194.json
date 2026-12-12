@@ -1,0 +1,63 @@
+{
+ "id": "CMA122194",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1942.51",
+ "url": "https://clevelandart.org/art/1942.51",
+ "title": "Sleeping Endymion",
+ "date": "1716",
+ "y0": 1716,
+ "y1": 1716,
+ "culture": [
+  "Italy"
+ ],
+ "tech": "marble",
+ "dept": "European Painting and Sculpture",
+ "tomb": "Sleeping Endymion, 1716. Agostino Cornacchini (Italian, 1686–1754). Marble; overall: 64.8 x 53.4 x 45.8 cm (25 1/2 x 21 x 18 1/16 in.). The Cleveland Museum of Art, Gift of Grace Rainey Rogers in memory of her father, William J. Rainey, 1942.51",
+ "dim": "Overall: 64.8 x 53.4 x 45.8 cm (25 1/2 x 21 x 18 1/16 in.)",
+ "dims": {
+  "overall": {
+   "height": 0.648,
+   "height_inch": 25,
+   "height_inch_fraction": 0.5,
+   "width": 0.534,
+   "width_inch": 21,
+   "width_inch_fraction": 0.0,
+   "depth": 0.458,
+   "depth_inch": 18,
+   "depth_inch_fraction": 0.0625
+  }
+ },
+ "desc": "Cornacchini moved away from the dramatic movement and light effects characteristic of baroque sculpture toward a calmer, gentler, more graceful style favored by 18th-century taste. This sculpture depicts Endymion, a beautiful young shepherd from Greek mythology. His beauty so entranced Selene, the personification of the moon, that she asked Zeus to grant Endymion immortality. Zeus did so, but only after placing Endymion in an eternal sleep.",
+ "prov": [
+  "Private collection (Rome, Italy), ca. 1920-25 (according to a letter from Roberto Longhi, November 13, 1964);",
+  "Grace Rainey Rogers, 1867-1943 (New York, New York), by gift to the Cleveland Museum of Art, 1942."
+ ],
+ "ins": [],
+ "exh": [
+  "<i>Classic to Baroque: A Style Change in the Arts</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (September 30-November 13, 1949).",
+  "<i>Florence and the Arts: Five Centuries of Patronage</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (July 13-September 19, 1971).",
+  "<em>Settecento europeo e barocco toscano nelle porcellane di Carlo Ginori a Doccia</em>, Galleria Lukacs &amp; Donath, Sesto Fiorentino, Italy (16 novembre–7 dicembre 1996).",
+  "<em>Earth and Fire : Italian Terracotta Sculpture from Donatello to Canova, </em>The Museum of Fine Arts, Houston, Texas (November 18, 2001–February 3, 2002); Victoria and Albert Museum, London, England (March 14–July 7, 2002)."
+ ],
+ "dyk": "",
+ "credit": "Gift of Grace Rainey Rogers in memory of her father, William J. Rainey",
+ "creators": [
+  {
+   "id": 19411,
+   "description": "Agostino Cornacchini (Italian, 1686–1754)",
+   "extent": null,
+   "qualifier": null,
+   "role": "artist",
+   "biography": null,
+   "name_in_original_language": null,
+   "birth_year": "1686",
+   "death_year": "1754",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1942.51/1942.51_print.jpg",
+ "find": ""
+}

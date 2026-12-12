@@ -1,0 +1,61 @@
+{
+ "id": "CMA142361",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1966.18",
+ "url": "https://clevelandart.org/art/1966.18",
+ "title": "Kneeling Angel",
+ "date": "c. 1760",
+ "y0": 1755,
+ "y1": 1765,
+ "culture": [
+  "Germany, Munich, 18th century"
+ ],
+ "tech": "gessoed and painted wood",
+ "dept": "European Painting and Sculpture",
+ "tomb": "Kneeling Angel, c. 1760. Ignaz Günther (German, 1725–1775). Gessoed and painted wood; overall: 83.5 x 39 x 23.5 cm (32 7/8 x 15 3/8 x 9 1/4 in.). The Cleveland Museum of Art, John L. Severance Fund, 1966.18",
+ "dim": "Overall: 83.5 x 39 x 23.5 cm (32 7/8 x 15 3/8 x 9 1/4 in.)",
+ "dims": {
+  "overall": {
+   "height": 0.835,
+   "height_inch": 32,
+   "height_inch_fraction": 0.875,
+   "width": 0.39,
+   "width_inch": 15,
+   "width_inch_fraction": 0.375,
+   "depth": 0.235,
+   "depth_inch": 9,
+   "depth_inch_fraction": 0.25
+  }
+ },
+ "desc": "This angel, and another now in the Philadelphia Museum of Art, were probably originally placed on either side of a tabernacle—a structure designed to hold the consecrated bread and wine of the Eucharist—on an altar in a Christian church or private chapel. The angels would originally have had wings, and the now plain surface of the sculpture would have been painted or gilded. Ignaz Günther was among the most sought-after carvers of religious sculpture in southern Germany. His virtuoso skill is particularly evident here in the angel’s pious expression and elegantly formed hands and feet.",
+ "prov": [
+  "art market, Munich, 1950s",
+  "Kurt Rossacher (Salzburg, Austria), sold to the Cleveland Museum of Art, 1966."
+ ],
+ "ins": [],
+ "exh": [
+  "<i>Golden Anniversary of Acquisitions</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (September 10-October 16, 1966).",
+  "<i>Loan exchange</i>. Philadelphia Museum of Art, Philadelphia, PA (organizer) (September 1, 2010-April 1, 2014)."
+ ],
+ "dyk": "",
+ "credit": "John L. Severance Fund",
+ "creators": [
+  {
+   "id": 12250,
+   "description": "Ignaz Günther (German, 1725–1775)",
+   "extent": null,
+   "qualifier": null,
+   "role": "artist",
+   "biography": null,
+   "name_in_original_language": null,
+   "birth_year": "1725",
+   "death_year": "1775",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1966.18/1966.18_print.jpg",
+ "find": ""
+}

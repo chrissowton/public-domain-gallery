@@ -1,0 +1,66 @@
+{
+ "id": "CMA124873",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1946.352",
+ "url": "https://clevelandart.org/art/1946.352",
+ "title": "Fallen Caryatid Carrying Her Stone",
+ "date": "1880–81?",
+ "y0": 1880,
+ "y1": 1881,
+ "culture": [
+  "France"
+ ],
+ "tech": "bronze",
+ "dept": "Modern European Painting and Sculpture",
+ "tomb": "Fallen Caryatid Carrying Her Stone, 1880–81?. Auguste Rodin (French, 1840–1917). Bronze; overall: 43.5 x 29.2 x 31.8 cm (17 1/8 x 11 1/2 x 12 1/2 in.). The Cleveland Museum of Art, In memory of Ralph King, gift of Mrs. Ralph King; Ralph T. Woods, Charles G. King; and Frances King Schafer, 1946.352",
+ "dim": "Overall: 43.5 x 29.2 x 31.8 cm (17 1/8 x 11 1/2 x 12 1/2 in.)",
+ "dims": {
+  "overall": {
+   "height": 0.435,
+   "height_inch": 17,
+   "height_inch_fraction": 0.125,
+   "width": 0.292,
+   "width_inch": 11,
+   "width_inch_fraction": 0.5,
+   "depth": 0.318,
+   "depth_inch": 12,
+   "depth_inch_fraction": 0.5
+  }
+ },
+ "desc": "A caryatid is a column in classical Greek architecture carved to resemble a female figure. Rodin originally designed <em>Fallen Caryatid Carrying Her Stone </em>to serve as one of the figures on his monumental sculptural doorway <em>The Gates of Hell</em>. While Greek caryatids are typically draped, Rodin stripped the body of clothing and depicted the caryatid crushed under the weight of a stone, symbolically suggesting a state of physical suffering or emotional anguish. He exhibited<em> Fallen Caryatid</em> as an independent sculpture as early as 1883 and produced multiple versions in marble and bronze.",
+ "prov": [
+  "Mrs. Ralph King, Cleveland Heights, Ohio."
+ ],
+ "ins": [
+  "on base, right front:  Alexis Rudier/Fondeur, Paris; left rear, on base:  A. Rodin.  Sticker on inside:  P. Navez Exposition de Pittsburgh Caryatide Musée Rodin No. 764."
+ ],
+ "exh": [
+  "<i>Baron Gros, Painter of Battles: The First Romantic Painter</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (March 8-April 15, 1956).",
+  "<i>Traditions and Revisions: Themes from the History of Sculpture</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (September 24-November 16, 1975).",
+  "<i>Monet to Dalí: Modern Masters from the Cleveland Museum of Art</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (October 21, 2007-January 13, 2008).",
+  "<i>Rodin-100 Years</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (September 1, 2017-May 13, 2018).",
+  "<i>Rodin—100 Years</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (September 1, 2017-May 13, 2018).",
+  "Pittsburgh, PA: 19th International Exhibition, 1920, cat. no. 386."
+ ],
+ "dyk": "",
+ "credit": "In memory of Ralph King, gift of Mrs. Ralph King; Ralph T. Woods, Charles G. King; and Frances King Schafer",
+ "creators": [
+  {
+   "id": 5925,
+   "description": "Auguste Rodin (French, 1840–1917)",
+   "extent": null,
+   "qualifier": null,
+   "role": "artist",
+   "biography": null,
+   "name_in_original_language": null,
+   "birth_year": "1840",
+   "death_year": "1917",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1946.352/1946.352_print.jpg",
+ "find": ""
+}

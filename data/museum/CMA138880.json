@@ -1,0 +1,59 @@
+{
+ "id": "CMA138880",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1963.251",
+ "url": "https://clevelandart.org/art/1963.251",
+ "title": "Satyress and Child",
+ "date": "1803",
+ "y0": 1803,
+ "y1": 1803,
+ "culture": [
+  "France"
+ ],
+ "tech": "terracotta",
+ "dept": "Modern European Painting and Sculpture",
+ "tomb": "Satyress and Child, 1803. Clodion (French, 1738–1814). Terracotta; diameter: 30.7 cm (12 1/16 in.). The Cleveland Museum of Art, Gift of Mr. and Mrs. Ralph King, 1963.251",
+ "dim": "Diameter: 30.7 cm (12 1/16 in.)",
+ "dims": {
+  "diameter": {
+   "height": 0.307,
+   "height_inch": 12,
+   "height_inch_fraction": 0.0625
+  }
+ },
+ "desc": "Born in Nancy to a family of artists, Clodion was one of the leading French sculptors of the ancien régime and Napoleonic era. He went to Paris to study sculpture in 1755 and worked in Rome from 1767 to 1771. Although inspired by the art of classical antiquity, as seen in the mythological subject of this terracotta relief, Clodion continued to model forms with a softness and delicacy reflective of his training during the Rococo period.",
+ "prov": [
+  "Henri B.-Lasquin (sold, Paris, Hôtel Drouot, December 4-6, 1919, lot. 240",
+  "Private collection, (sold, Paris, Galerie Georges Petit, December 5, 1929, lot 25",
+  "Blumka Gallery (New York, New York), by exchange for 1915.387, 1915.72, and 1915.74 (all originally gift of Mr. and Mrs. Ralph E. King) , to the Cleveland Museum of Art."
+ ],
+ "ins": [
+  "inscribed recto lower right:  CLODION; inscribed verso:  A/L'ami Jean/Souvenir offert/ en mai/ 1803."
+ ],
+ "exh": [
+  "<i>Year in Review (1963)</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (November 27, 1963-January 5, 1964).",
+  "<i>Neo-classicism: Style and Motif</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (September 23-October 31, 1964).",
+  "<i>The Persistence of Classicism in Sculpture</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (November 16, 1988-January 15, 1989)."
+ ],
+ "dyk": "An invention of European artists of the post-Roman period, a satyress is the female equivalent of the male satyr in classical antiquity. Part human and part goat or horse, the satyress can be recognized by her animal legs and hoofs.",
+ "credit": "Gift of Mr. and Mrs. Ralph King",
+ "creators": [
+  {
+   "id": 8537,
+   "description": "Clodion (French, 1738–1814)",
+   "extent": null,
+   "qualifier": null,
+   "role": "artist",
+   "biography": null,
+   "name_in_original_language": null,
+   "birth_year": "1738",
+   "death_year": "1814",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1963.251/1963.251_print.jpg",
+ "find": ""
+}

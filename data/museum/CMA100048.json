@@ -1,0 +1,58 @@
+{
+ "id": "CMA100048",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1919.589",
+ "url": "https://clevelandart.org/art/1919.589",
+ "title": "Bacchante and Infant Faun",
+ "date": "1894",
+ "y0": 1894,
+ "y1": 1894,
+ "culture": [
+  "United States"
+ ],
+ "tech": "bronze",
+ "dept": "American Painting and Sculpture",
+ "tomb": "Bacchante and Infant Faun, 1894. Frederick William MacMonnies (American, 1863–1937). Bronze; overall: 86.4 x 25.4 cm (34 x 10 in.). The Cleveland Museum of Art, Anonymous Gift, 1919.589",
+ "dim": "Overall: 86.4 x 25.4 cm (34 x 10 in.)",
+ "dims": {
+  "overall": {
+   "height": 0.864,
+   "height_inch": 34,
+   "height_inch_fraction": 0.0,
+   "width": 0.254,
+   "width_inch": 10,
+   "width_inch_fraction": 0.0
+  }
+ },
+ "desc": "This sculpture is a smaller version of a three-quarter life-size bronze given by the artist to Charles McKim, the architect for the Boston Public Library who placed the statue in the fountain of the library's courtyard. Although the vast majority of Bostonians supported the statue, a small but powerful group denounced it as \"debauched,\" \"vice-ridden,\" and \"treason to purity and sobriety and virtue, and Almighty God.\" The opponents included the Boston Brahmins—a group of Anglo-Saxon, Protestant elite—and various religious, temperance, and antivice organizations. Feeling threatened by the swell of immigrants and by the changing roles of women, these groups hoped that the library would offer an alternative to the saloons frequented by Boston's lower classes. But a statue of a nude woman reveling under the effects of wine from the Roman god Bacchus only devalued this bastion of civilization. Consequently, the Boston Art Commission rejected the statue in 1897. However, in 1992 Boston's Art and Humanities commissioner and the library trustees returned a version of the original to the courtyard without public protest.",
+ "prov": [],
+ "ins": [
+  "Signed on base: F. Macmonnies, 1894."
+ ],
+ "exh": [
+  "<i>Three Centuries of the American Nude</i>. The New York Cultural Center, New York, NY (organizer) (May 9-July 13, 1975); Minneapolis Institute of Art, Minneapolis, MN (August 6-September 21, 1975); University of Houston Fine Art Center, Houston, TX (October 3-November 16, 1975).",
+  "<i>Sculpture in Public Places</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (May 9-September 15, 1985).",
+  "<i>The American Way in Sculpture 1890-1930</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (August 12-October 19, 1986)."
+ ],
+ "dyk": "",
+ "credit": "Anonymous Gift",
+ "creators": [
+  {
+   "id": 3901,
+   "description": "Frederick William MacMonnies (American, 1863–1937)",
+   "extent": null,
+   "qualifier": null,
+   "role": "sculptor",
+   "biography": null,
+   "name_in_original_language": null,
+   "birth_year": "1863",
+   "death_year": "1937",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1919.589/1919.589_print.jpg",
+ "find": ""
+}

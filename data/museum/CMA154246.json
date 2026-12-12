@@ -1,0 +1,74 @@
+{
+ "id": "CMA154246",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1988.59",
+ "url": "https://clevelandart.org/art/1988.59",
+ "title": "Portrait of Christoph Willibald Gluck",
+ "date": "c. 1775",
+ "y0": 1770,
+ "y1": 1780,
+ "culture": [
+  "France"
+ ],
+ "tech": "terracotta",
+ "dept": "European Painting and Sculpture",
+ "tomb": "Portrait of Christoph Willibald Gluck, c. 1775. Jean-Antoine Houdon (French, 1741–1828). Terracotta; overall: 49.5 x 40 x 28.5 cm (19 1/2 x 15 3/4 x 11 1/4 in.); with base: 64 x 39.3 x 28.1 cm (25 3/16 x 15 1/2 x 11 1/16 in.). The Cleveland Museum of Art, Leonard C. Hanna Jr. Fund, 1988.59",
+ "dim": "Overall: 49.5 x 40 x 28.5 cm (19 1/2 x 15 3/4 x 11 1/4 in.); with base: 64 x 39.3 x 28.1 cm (25 3/16 x 15 1/2 x 11 1/16 in.)",
+ "dims": {
+  "overall": {
+   "height": 0.495,
+   "height_inch": 19,
+   "height_inch_fraction": 0.5,
+   "width": 0.4,
+   "width_inch": 15,
+   "width_inch_fraction": 0.75,
+   "depth": 0.285,
+   "depth_inch": 11,
+   "depth_inch_fraction": 0.25
+  },
+  "with base": {
+   "height": 0.64,
+   "height_inch": 25,
+   "height_inch_fraction": 0.1875,
+   "width": 0.393,
+   "width_inch": 15,
+   "width_inch_fraction": 0.5,
+   "depth": 0.281,
+   "depth_inch": 11,
+   "depth_inch_fraction": 0.0625
+  }
+ },
+ "desc": "A well-known composer of the 1700s, Gluck reformed opera by bringing unprecedented simplicity and sincerity to his music and staging, qualities shared by Houdon’s bust. This portrait, by depicting Gluck’s pockmarked face, was perceived as a natural and truthful representation. Yet, he would never have appeared publicly with unkempt hair and an open collar, which constituted the standard for representing an artist.",
+ "prov": [
+  "Possibly René Huyghe, 1906-1997 (Paris, France)",
+  "Michael Hall Fine Arts, Inc. (New York, New York), sold to the Cleveland Museum of Art, 1988."
+ ],
+ "ins": [
+  "inscribed in plaster fill in back at bottom:  Houdon FT 177[4?].  Since this inscription was clearly added after the terracotta was fired, it cannot be considered a signature."
+ ],
+ "exh": [
+  "<i>The Year in Review for 1988</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (March 1-May 14, 1989).",
+  "<i>Rococo, Revolution, Restoration</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (July 11-September 24, 1989)."
+ ],
+ "dyk": "",
+ "credit": "Leonard C. Hanna Jr. Fund",
+ "creators": [
+  {
+   "id": 14397,
+   "description": "Jean-Antoine Houdon (French, 1741–1828)",
+   "extent": null,
+   "qualifier": null,
+   "role": "artist",
+   "biography": null,
+   "name_in_original_language": null,
+   "birth_year": "1741",
+   "death_year": "1828",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1988.59/1988.59_print.jpg",
+ "find": ""
+}

@@ -1,0 +1,86 @@
+{
+ "id": "CMA123705",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1944.237",
+ "url": "https://clevelandart.org/art/1944.237",
+ "title": "The Game of Leap Frog",
+ "date": "1785",
+ "y0": 1785,
+ "y1": 1785,
+ "culture": [
+  "France"
+ ],
+ "tech": "wax on slate",
+ "dept": "European Painting and Sculpture",
+ "tomb": "The Game of Leap Frog, 1785. Jean Guillaume Moitte (French, 1746–1810), Antoine-François Gérard (French, 1760–1843). Wax on slate; framed: 30 x 53.5 x 4 cm (11 13/16 x 21 1/16 x 1 9/16 in.); overall: 40.7 cm (16 in.). The Cleveland Museum of Art, Purchase from the J. H. Wade Fund, 1944.237",
+ "dim": "Framed: 30 x 53.5 x 4 cm (11 13/16 x 21 1/16 x 1 9/16 in.); Overall: 40.7 cm (16 in.)",
+ "dims": {
+  "framed": {
+   "height": 0.3,
+   "height_inch": 11,
+   "height_inch_fraction": 0.8125,
+   "width": 0.535,
+   "width_inch": 21,
+   "width_inch_fraction": 0.0625,
+   "depth": 0.04,
+   "depth_inch": 1,
+   "depth_inch_fraction": 0.5625
+  },
+  "overall": {
+   "length": 0.407,
+   "length_inch": 16,
+   "length_inch_fraction": 0.0
+  }
+ },
+ "desc": "This decorative frieze follows the design of Moitte, an artist known for reliefs, especially in the beginning stages of his career. Some of Moitte's favorite subjects in this period were Bacchic scenes of antiquity. These images of revelry and sensuousness are based on classical narratives; however, there is no evidence that the ancients played games of leapfrog, and so the subject is Moitte's invention, with a contemporary game of leapfrog performed by the mythical cohorts of Bacchus. The design of the drapery is typical of Moitte, especially the keenly animated dress. Moitte's early technique emulated painting in bas-relief. The sculptor, Gérard, follows Moitte's design, using the unusual mediums of slate and wax. His technique is not entirely understood, however, it is thought to be a combination of modeling and carving.",
+ "prov": [
+  "Cambacérès, Duc de Parma, Arch Chancellor of the Empire (1753-1824)",
+  "Prince Paul Demidoff, Palais de San Donato",
+  "J. Pierpont Morgan (sold, Parke-Bernet, New York, March 25, 1944, lot 679)",
+  "Arnold Seligmann, Rey & Company, Inc. (New York, New York), sold to the Cleveland Museum of Art, 1944.",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [],
+ "exh": [
+  "<i>Islamic Art</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (November 3, 1944-February 2, 1945).",
+  "<i>Neo-classicism: Style and Motif</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (September 23-October 31, 1964).",
+  "<i>Rococo, Revolution, Restoration</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (July 11-September 24, 1989).",
+  "<i>Elegance and Intrigue: French Society in 18th-century Prints and Drawings</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (July 16-November 6, 2016).",
+  "Metropolitan Museum of Art, New York, NY (1944)."
+ ],
+ "dyk": "",
+ "credit": "Purchase from the J. H. Wade Fund",
+ "creators": [
+  {
+   "id": 8601,
+   "description": "Jean Guillaume Moitte (French, 1746–1810)",
+   "extent": null,
+   "qualifier": null,
+   "role": "designed by",
+   "biography": null,
+   "name_in_original_language": null,
+   "birth_year": "1746",
+   "death_year": "1810",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1
+  },
+  {
+   "id": 8604,
+   "description": "Antoine-François Gérard (French, 1760–1843)",
+   "extent": null,
+   "qualifier": null,
+   "role": "executed by",
+   "biography": null,
+   "name_in_original_language": null,
+   "birth_year": "1760",
+   "death_year": "1843",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 2
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1944.237/1944.237_print.jpg",
+ "find": ""
+}

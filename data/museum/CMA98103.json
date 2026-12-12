@@ -1,0 +1,64 @@
+{
+ "id": "CMA98103",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1917.723",
+ "url": "https://clevelandart.org/art/1917.723",
+ "title": "Jean d'Aire",
+ "date": "1884",
+ "y0": 1884,
+ "y1": 1884,
+ "culture": [
+  "France"
+ ],
+ "tech": "bronze",
+ "dept": "Modern European Painting and Sculpture",
+ "tomb": "Jean d'Aire, 1884. Auguste Rodin (French, 1840–1917). Bronze; overall: 47 x 16.5 x 12.1 cm (18 1/2 x 6 1/2 x 4 3/4 in.). The Cleveland Museum of Art, Gift of Loïe Fuller, 1917.723",
+ "dim": "Overall: 47 x 16.5 x 12.1 cm (18 1/2 x 6 1/2 x 4 3/4 in.)",
+ "dims": {
+  "overall": {
+   "height": 0.47,
+   "height_inch": 18,
+   "height_inch_fraction": 0.5,
+   "width": 0.165,
+   "width_inch": 6,
+   "width_inch_fraction": 0.5,
+   "depth": 0.121,
+   "depth_inch": 4,
+   "depth_inch_fraction": 0.75
+  }
+ },
+ "desc": "In 1884 Rodin received a commission to create a large public monument honoring six French men who volunteered to be taken prisoner by an English army in exchange for the English releasing the town of Calais from a brutal 11-month siege. This reduced cast depicts one of the volunteers from the monument. Rather than idealized heroes, Rodin portrays the prominent citizens known as burghers as ordinary men experiencing personal confrontations with death. Jean d’Aire faces his fate with stoic resolve. The thick folds of his tunic weigh heavily on his body, as if symbolic of an internal struggle between his willingness to sacrifice his life and a desire to live. His intense glare into space seems to betray the dread and anxiety raging within his mind. Immensely popular as an independent sculpture, Rodin made numerous versions in various sizes.",
+ "prov": [
+  "Loïe Fuller, Paris, France."
+ ],
+ "ins": [
+  "signed front of base: \"A. Rodin.\"  Inscribed back of base: \"Alexis Rudier/Fondeur, Paris.\""
+ ],
+ "exh": [
+  "<i>Baron Gros, Painter of Battles: The First Romantic Painter</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (March 8-April 15, 1956).",
+  "<i>Monet to Dalí: Modern Masters from the Cleveland Museum of Art</i>. Beijing World Art Museum (May 26-August 27, 2006); Mori Art Center (September 16-November 26, 2006); Seoul Art Center, South Korea (December 22, 2006-March 28, 2007); Seoul Olympic Museum of Art, South Korea (April 7-May 20, 2007); Vancouver Art Gallery, Vancouver, Canada (June 9-September 16, 2007); The Cleveland Museum of Art, Cleveland, OH (organizer) (October 21, 2007-January 13, 2008); Frist Art Museum, Nashville, TN (February 15-June 1, 2008); Utah Museum of Fine Arts, Salt Lake City, UT (June 22-September 21, 2008); The Detroit Institute of Arts, Detroit, MI (October 12, 2008-January 18, 2009).",
+  "<i>Rodin-100 Years</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (September 1, 2017-May 13, 2018).",
+  "<i>Rodin—100 Years</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (September 1, 2017-May 13, 2018)."
+ ],
+ "dyk": "",
+ "credit": "Gift of Loïe Fuller",
+ "creators": [
+  {
+   "id": 5925,
+   "description": "Auguste Rodin (French, 1840–1917)",
+   "extent": null,
+   "qualifier": null,
+   "role": "artist",
+   "biography": null,
+   "name_in_original_language": null,
+   "birth_year": "1840",
+   "death_year": "1917",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1917.723/1917.723_print.jpg",
+ "find": ""
+}
