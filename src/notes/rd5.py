@@ -1,0 +1,9 @@
+N={}
+def sp(x,y,r,t,d): return dict(x=x,y=y,r=r,t=t,d=d)
+
+N['Q20167269']=dict(src=[["Wikipedia: The Bathing Pool", "https://en.wikipedia.org/wiki/The_Bathing_Pool"]],about="The Bathing Pool is an oil painting made between 1777 and 1780 by the French painter Hubert Robert. It is one of six pictures of mostly Italian locations commissioned in 1777 by Charles Philippe, comte d'Artois, for the bathing room at the Ch\u00e2teau de Bagatelle, and it was made as a pendant to A Corner of the Courtyard of the Capitol.\nThe six canvases stayed at Bagatelle until Napoleon's administration sold them at auction in 1808. J. P. Morgan bought them in 1910 to 1911, lent them to the Metropolitan Museum of Art from 1912, and his estate gave them to the museum in 1917.",spots=[
+sp(0.4,0.55,0.18,"An imagined temple","The ruined woodland temple is likely inspired by the Temple of Vesta at Tivoli, the Macellum of Pozzuoli and perhaps Bramante's Tempietto. It is an imaginary place visited by modern people."),
+sp(0.43,0.72,0.08,"The central Venus","A statue of Venus, based on an ancient model, stands at the centre of the temple. A woman at the top of the stairs points at a statue like a tourist."),
+sp(0.86,0.77,0.08,"Mercury fastening his sandals","The fountain statues at the sides are based on sculptures by Jean-Baptiste Pigalle. Mercury fastens his sandals at the right and a seated Venus appears at the left."),
+sp(0.33,0.85,0.09,"The woman drying her feet","A seated woman dries her feet in front of a maid, a motif that follows a painting by Fran\u00e7ois Boucher. The group sits next to the Venus statue."),
+sp(0.65,0.92,0.1,"Nude bathers","Two nude women play in the shallow water, an idea inspired by Claude Joseph Vernet's Italian marine views with nude women. Nudity in a modern setting was atypical in 18th-century painting.")])
