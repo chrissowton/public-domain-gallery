@@ -13,7 +13,7 @@ tag = lambda s: re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', s or '')).strip()
 def cma(path):
     out = []
     for a in json.load(open(path)):
-        if a.get('share_license_status') != 'CC0' or a.get('type') != 'Painting': continue
+        if a.get('share_license_status') != 'CC0' or a.get('type') not in ('Painting', 'Manuscript'): continue
         im = a.get('images') or {}
         if not (im.get('web') or {}).get('url'): continue
         if not any(NW.search(c) for c in a.get('culture') or []): continue
