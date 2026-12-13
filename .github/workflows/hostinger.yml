@@ -80,7 +80,7 @@ jobs:
           # A dropped connection is retried; each attempt resumes (only missing/changed files are sent).
           for attempt in 1 2 3 4 5; do
             echo "Upload attempt $attempt"
-            if lftp -u "$U","$P" "$H" -f /tmp/upload.lftp; then exit 0; fi
+            if lftp -u "$U","$P" -e "source /tmp/upload.lftp" "$H"; then exit 0; fi
             echo "Attempt $attempt failed; retrying in 30s"; sleep 30
           done
           echo "::error::Upload failed after 5 attempts"
