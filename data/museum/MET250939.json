@@ -1,0 +1,36 @@
+{
+ "id": "MET250939",
+ "src": "met",
+ "museum": "Metropolitan Museum of Art",
+ "acc": "20.192.10",
+ "url": "https://www.metmuseum.org/art/collection/search/250939",
+ "title": "Wall painting on black ground: landscape, from the imperial villa at Boscotrecase",
+ "date": "last decade of the 1st century BCE",
+ "y0": -10,
+ "y1": -1,
+ "culture": [
+  "Roman, Pompeian"
+ ],
+ "tech": "Fresco",
+ "dept": "Greek and Roman Art",
+ "creators": [
+  {
+   "description": "Unknown artist",
+   "birth_year": null,
+   "death_year": null
+  }
+ ],
+ "dims": {
+  "overall": {
+   "height": 0.3048,
+   "width": 0.3175
+  }
+ },
+ "dim": "Overall: 12 x 12 1/2in. (30.5 x 31.8cm)",
+ "credit": "Rogers Fund, 1920",
+ "img": "https://images.metmuseum.org/CRDImages/gr/original/DP146610.jpg",
+ "desc": "",
+ "prov": [],
+ "ins": [],
+ "exh": []
+}
