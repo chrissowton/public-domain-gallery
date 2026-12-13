@@ -104,3 +104,5 @@ In-gallery rearranging, rehanging and the new-tab button were removed; arranging
 
 ## Walk-through round 3 (2026-12-13)
 Hotspots, Look closer and double-click now walk to the painting and zoom in inside the gallery (`look()` in the engine); the tour glides for 2 s; height steps 0.1 m. Room-name and title signs pick a spot that never overlaps a painting (`placeSign`). Toggle buttons turn gold when on; the magnifier is on the picture card only and toggles. Favourite painting and gallery buttons (`gm-favs`, `gm-favgal`); the Visit page has a Favourites filter. The entrance shows only the title, a summary (`gal.about`, then `gal.blurb`, then generated) and Enter; the tools stay hidden until entering, which plays footsteps, a door squeak and the reveal in about 3 seconds.
+
+Left panel order (2026-12-13): zoom and full screen, language, labels and notes, music and volume, details, favourite painting and gallery, room blueprint, leave gallery and next room. The compass is 108 px high to match the height control. Tour glides last 3 s. The door creak is a low, slow stick-slip sound with a 2-second fade into the gallery.
