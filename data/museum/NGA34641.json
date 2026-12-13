@@ -1,0 +1,46 @@
+{
+ "id": "NGA34641",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1948.10.1",
+ "url": "https://www.nga.gov/artworks/34641-interior-of-a-church",
+ "title": "Interior of a Church",
+ "date": "c. 1625/1630",
+ "y0": 1625,
+ "y1": 1630,
+ "culture": [
+  "Flemish"
+ ],
+ "tech": "oil on copper",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 46.5 x 58.8 cm (18 5/16 x 23 1/8 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.465,
+   "width": 0.588
+  }
+ },
+ "desc": "This is a painting of a dark cathedral interior with grand architecture: high vaulted ceilings, arches, columns, and a checkered floor leading to a distant altar near the center of the painting. Light comes in through some arched windows on the left, illuminating patches of the wall, floor, and ceiling. Several people are in the cathedral, walking, sitting, or kneeling by smaller altars. They wear a variety of clothing, some colorful and intricate, others plain and dark.",
+ "prov": [
+  "Senator Theodore Francis Green [1867-1966], Providence, Rhode Island; gift 1948 to NGA."
+ ],
+ "ins": [],
+ "exh": [
+  "A Collector's Cabinet, National Gallery of Art, Washington, D.C., 1998, no. 41."
+ ],
+ "dyk": "",
+ "credit": "Gift of Theodore Francis Green",
+ "creators": [
+  {
+   "description": "Peeter Neeffs the Elder (1578–1661)",
+   "role": "painter",
+   "attr": "Peeter Neeffs the Elder",
+   "birth_year": "1578",
+   "death_year": "1661"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/bd9294b2-c0b3-4f4e-94eb-a173de69692e/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

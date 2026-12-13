@@ -1,0 +1,53 @@
+{
+ "id": "NGA123386",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "2001.130.1",
+ "url": "https://www.nga.gov/artworks/123386-two-pears-on-a-tabletop",
+ "title": "Two Pears on a Tabletop",
+ "date": "c. 1866",
+ "y0": 1866,
+ "y1": 1866,
+ "culture": [
+  "American"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 28.6 x 29.9 cm (11 1/4 x 11 3/4 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.28600000000000003,
+   "width": 0.299
+  }
+ },
+ "desc": "This painting shows two large pears on a white tablecloth. The pear on the left is a pinkish color and sits directly on the cloth. The pear on the right is yellow, and it rests on a white plate next to a small knife. Behind the pears are two clear glasses filled with a yellowish liquid, and behind those are a dark wine bottle. There is a letter on the table in the lower left corner with two stamps on it. The background is dark brown.",
+ "prov": [
+  "Acquired 1867 by John T. Wilson, New York. (Vose Galleries, Boston); purchased 27 April 1964 by William H. Gerdts [1929-2020], New York; gift (partial and promised) 2001 to NGA."
+ ],
+ "ins": [
+  "lower left on envelope: Gifford / 15 10th St / N.Y."
+ ],
+ "exh": [
+  "[Exhibition at the Gifford Memorial Meeting], Century Club, New York, 1880, no. 17, as Fruit.",
+  "[Still lifes of edible subjects from the collection of William H. Gerdts, on occasion of publication of cookbook by William and Lois Katzenbach], Board Room, American Federation of the Arts, New York, c. 1965, no catalogue, label no. 25.",
+  "Mid-Nineteenth Century American Painting from the Collections of Henry M. Fuller and William H. Gerdts, Cummer Gallery of Art, Jacksonville, 1966, no. 24, repro.",
+  "150 Years of American Still-Life Painting. An Exhibition for the Benefit of The Kips Bay Boys' Club, Coe Kerr Gallery, Inc., New York, 1970, no. 19, repro.",
+  "American Cornucopia: 19th Century Still Lifes and Studies, The Hunt Institute for Botanical Documentation, Carnegie-Mellon University, Pittsburgh, 1976, no. 21.",
+  "Painters of the Humble Truth: Masterpieces of American Still Life, 1801 – 1939, Philbrook Art Center, Tulsa; Oakland Art Museum; Baltimore Museum of Art; National Academy of Design, New York, 1981-82, no. 5.19."
+ ],
+ "dyk": "",
+ "credit": "Gift of William and Abigail Gerdts",
+ "creators": [
+  {
+   "description": "Sanford Robinson Gifford (1823–1880)",
+   "role": "painter",
+   "attr": "Sanford Robinson Gifford",
+   "birth_year": "1823",
+   "death_year": "1880"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/a7e62d78-ad31-42bd-ad65-0c694a1333e2/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

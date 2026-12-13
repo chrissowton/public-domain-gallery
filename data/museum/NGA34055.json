@@ -1,0 +1,53 @@
+{
+ "id": "NGA34055",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1947.17.7",
+ "url": "https://www.nga.gov/artworks/34055-henry-theodore-tuckerman",
+ "title": "Henry Theodore Tuckerman",
+ "date": "1866",
+ "y0": 1866,
+ "y1": 1866,
+ "culture": [
+  "American"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 68.2 x 56.2 cm (26 7/8 x 22 1/8 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.682,
+   "width": 0.562
+  }
+ },
+ "desc": "The image is a portrait of a man shown from the shoulders upward. He is in a side profile facing to his right. The man has a full beard and mustache, brown, slightly curly hair, a broad forehead, and deep-set eyes. He wears a dark jacket, white shirt, and a black bow tie. The background is a blend of brown and grey tones.",
+ "prov": [
+  "The artist, New York; his estate, in 1908. George D. Smith. (sale, Anderson Galleries, New York, 26 November 1920, no. 84); Thomas B. Clarke [1848-1931], New York; his estate; sold as part of the Clarke collection 29 January 1936, through (M. Knoedler & Co., New York), to The A.W. Mellon Educational and Charitable Trust, Pittsburgh; gift 1947 to NGA."
+ ],
+ "ins": [
+  "lower left: D. Huntington / 1866; possibly in a different hand, on back of stretcher: Henry J (sic). Tuckerman by D. Huntington 1866."
+ ],
+ "exh": [
+  "Utica Art Association Annual, New York, 1867, no. 54.",
+  "Oil Paintings on Exhibition at Providence Horse Guards Armory (late Westminster Hall), under the Auspices of the Rhode Island Society for the Encouragement of Domestic Industry, 1867, no. 114.",
+  "Annual Exhibition, National Academy of Design, New York, 1867, no. 347.",
+  "First Chronological Exhibition of American Art, Brooklyn Art Association, New York, 1872, no. 68.",
+  "Brooklyn Art Association Annual, 1877, no. 436, as Portrait.",
+  "Memorial Exhibition of Works by the Late Daniel Huntington, N.A., Century Association, New York, 1908, no. 51."
+ ],
+ "dyk": "",
+ "credit": "Andrew W. Mellon Collection",
+ "creators": [
+  {
+   "description": "Daniel Huntington (1816–1906)",
+   "role": "painter",
+   "attr": "Daniel Huntington",
+   "birth_year": "1816",
+   "death_year": "1906"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/9a17a98d-5e76-4631-b4fa-003b99cc1af3/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

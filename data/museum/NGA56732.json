@@ -1,0 +1,48 @@
+{
+ "id": "NGA56732",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1978.80.5",
+ "url": "https://www.nga.gov/artworks/56732-leverett-pond",
+ "title": "Leverett Pond",
+ "date": "c. 1860/1880",
+ "y0": 1860,
+ "y1": 1880,
+ "culture": [
+  "American"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 55.8 x 69.1 cm (21 15/16 x 27 3/16 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.5579999999999999,
+   "width": 0.691
+  }
+ },
+ "desc": "This painting shows a landscape with a pale-blue body of water in the center. Gentle waves are visible on its surface. In the background, pale purple mountains are faintly visible on the horizon, with a sky of pastel blue and lavender hues above scattered with wispy white clouds. Closer to us, trees and hills in shades of gold, green, and brown lead down towards the water.",
+ "prov": [
+  "Descended in the artist's family to Mrs. Adin Field, North Amherst, Massachusetts, from whom acquired in 1942 by her cousin, Mrs. Victor H. (Eleanor) Wesson. (Robert Schuyler Tomkins, Sheffield, Massachusetts), by whom sold in 1949 to Edgar William and Bernice Chrysler Garbisch; gift to NGA, 1978."
+ ],
+ "ins": [],
+ "exh": [
+  "Somebody's Ancestors, Museum of Fine Arts, Springfield, Massachusetts, 1942, no. 10.",
+  "Exhibition of Paintings by Erastus Salisbury Field, Amherst Historical Society, Massachusetts, with the Department of Fine Arts, Amherst College, 1947, no. 16.",
+  "Erastus Salisbury Field: 1805-1900, traveling exhibition, 1984-1985, no. 75, fig. 36, (cat. by Mary C. Black). First venue: Museum of Fine Arts, Springfield, Massachusetts."
+ ],
+ "dyk": "",
+ "credit": "Gift of Edgar William and Bernice Chrysler Garbisch",
+ "creators": [
+  {
+   "description": "Erastus Salisbury Field (1805–1900)",
+   "role": "painter",
+   "attr": "Erastus Salisbury Field",
+   "birth_year": "1805",
+   "death_year": "1900"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/cd5f264c-449c-41d5-a77b-7c20b2b38173/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

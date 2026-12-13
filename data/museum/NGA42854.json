@@ -1,0 +1,50 @@
+{
+ "id": "NGA42854",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1953.11.1",
+ "url": "https://www.nga.gov/artworks/42854-andrew-w-mellon",
+ "title": "Andrew W. Mellon",
+ "date": "1930",
+ "y0": 1930,
+ "y1": 1930,
+ "culture": [
+  "American"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 140.3 x 104.5 cm (55 1/4 x 41 1/8 in.)",
+ "dims": {
+  "unframed": {
+   "height": 1.403,
+   "width": 1.045
+  }
+ },
+ "desc": "The artwork is a portrait of a man depicted from the knees up, standing in a formal pose. He is positioned slightly sideways, with one hand resting on the back of a wooden chair and the other hand tucked into his jacket pocket. The man has gray hair and a large mustache. He is dressed in a black three-piece suit, a white shirt, and a blue tie. The background is a plain, muted color. The painting has a signature and date in the top left corner.",
+ "prov": [
+  "The sitter, Andrew W. Mellon [1855-1937], Pittsburgh and Washington, D.C.; gift to his attorney, Donald D. Shepard [1893-1966], Washington, D.C.; gift 1953 to NGA."
+ ],
+ "ins": [
+  "upper left: Gari Melchers / Washington. 1930"
+ ],
+ "exh": [
+  "Loan Exhibition of American Portraits by Contemporary American Artists, American Art Association, Anderson Galleries, Inc., 1932, no. 48, repro.",
+  "Memorial Exhibition of Paintings, Drawings and Etchings by Gari Melchers, Corcoran Gallery of Art, Washington, D.C., 1933, no. 52.",
+  "A Memorial Exhibition of the Work of Gari Melchers, Carnegie Institute, Pittsburgh, 1934, no. 15."
+ ],
+ "dyk": "",
+ "credit": "Gift of Donald D. Shepard",
+ "creators": [
+  {
+   "description": "Gari Melchers (1860–1932)",
+   "role": "painter",
+   "attr": "Gari Melchers",
+   "birth_year": "1860",
+   "death_year": "1932"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/eb0b6604-4c01-4429-ad74-8811d178b37e/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

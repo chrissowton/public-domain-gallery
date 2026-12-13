@@ -1,0 +1,48 @@
+{
+ "id": "NGA30344",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1944.3.1",
+ "url": "https://www.nga.gov/artworks/30344-horace-binney",
+ "title": "Horace Binney",
+ "date": "1800",
+ "y0": 1800,
+ "y1": 1800,
+ "culture": [
+  "American"
+ ],
+ "tech": "oil on wood",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 73.5 x 60.5 cm (28 15/16 x 23 13/16 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.735,
+   "width": 0.605
+  }
+ },
+ "desc": "The man in the image is seated and wearing a dark brown coat with brass buttons over a white shirt and ruffled cravat. He has light brown curly hair and is holding a book with a golden cover in his left hand. The background is plain green and the chair he is sitting on is upholstered in red fabric.",
+ "prov": [
+  "Commissioned by the sitter for his sister, Susan [Mrs. John Bradford Wallace, 1778-1849], Philadelphia; her son, John William Wallace [1815-1884], Philadelphia, who returned the painting to his uncle, the sitter, Horace Binney; his daughter, Susan Binney [1822-1887], Philadelphia; her nephew, the Reverend John Binney [1844-1913], Middletown, Connecticut; his son, Dr. Horace Binney [1874-1956] Milton, Massachusetts; gift 1944 to NGA."
+ ],
+ "ins": [],
+ "exh": [
+  "Gilbert Stuart Memorial Exhibition, Museum of Fine Arts, Boston, 1928, no. 9",
+  "[exhibition of portraits of outstanding early jurists and lawyers], Columbia Museum of Art, South Carolina, 1964.",
+  "Barratt, Carrie Rebora, and Ellen G. Miles. Gilbert Stuart. Exh. cat. The Metropolitan Museum of Art, New York; National Gallery of Art, Washington, D.C. (for the Natl. Port. Gal.). New York, New Haven, and London, 2004: 5, 130, 131, 217, 262, fig. 77."
+ ],
+ "dyk": "",
+ "credit": "Gift of Horace Binney",
+ "creators": [
+  {
+   "description": "Gilbert Stuart (1755–1828)",
+   "role": "painter",
+   "attr": "Gilbert Stuart",
+   "birth_year": "1755",
+   "death_year": "1828"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/98e476f3-8940-4bd6-b2ce-1a335f4f04eb/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

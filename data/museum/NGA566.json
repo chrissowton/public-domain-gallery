@@ -1,0 +1,49 @@
+{
+ "id": "NGA566",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1940.1.7",
+ "url": "https://www.nga.gov/artworks/566-john-randolph",
+ "title": "John Randolph",
+ "date": "1829",
+ "y0": 1829,
+ "y1": 1829,
+ "culture": [
+  "American"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 76.2 x 63.5 cm (30 x 25 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.762,
+   "width": 0.635
+  }
+ },
+ "desc": "The image shows an elderly man seated, looking directly at the viewer. He has a gentle expression with deep-set eyes and gray hair combed back over his ears. He is wearing formal dark clothing with a white shirt and a blue cravat. There are no visible accessories. The background is a simple dark color.",
+ "prov": [
+  "The sitter [1773-1833], Roanoke, Virginia; presented to William Leigh, Halifax, Virginia; his son, J.R. Leigh, Halifax, Virginia; his son, Judge William Leigh, Danville, Virginia; his son, John Randolph Leigh [1895-1961], Danville, Virginia, by 1928; consigned by January 1937 to (M. Knoedler & Co., New York); sold 21 January 1937 to The A.W. Mellon Educational and Charitable Trust, Pittsburgh; gift 1940 to NGA."
+ ],
+ "ins": [],
+ "exh": [
+  "Makers of History in Washington 1800-1950 [An Exhibition Celebrating the Sesquicentennial of the Establishment of the Federal Government in Washington], National Gallery of Art, Washington, D.C., 1950, no. 16, repro.",
+  "[Opening exhibition of new art gallery], Randolph-Macon Woman's College, Lynchburg, Virginia, 1952-1953, no cat.",
+  "American Paintings from the Collection of the National Gallery of Art, Washington, D.C., 1953.",
+  "American Paintings from the Collection of the National Gallery of Art, Washington, D.C., 1955."
+ ],
+ "dyk": "",
+ "credit": "Andrew W. Mellon Collection",
+ "creators": [
+  {
+   "description": "Chester Harding (1792–1866)",
+   "role": "painter",
+   "attr": "Chester Harding",
+   "birth_year": "1792",
+   "death_year": "1866"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/4115380f-497d-41f7-b208-8d802944e9a6/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

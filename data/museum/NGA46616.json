@@ -1,0 +1,51 @@
+{
+ "id": "NGA46616",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1963.10.141",
+ "url": "https://www.nga.gov/artworks/46616-still-life",
+ "title": "Still Life",
+ "date": "1927/1928",
+ "y0": 1927,
+ "y1": 1928,
+ "culture": [
+  "French"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 81.6 x 100.3 cm (32 1/8 x 39 1/2 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.816,
+   "width": 1.003
+  }
+ },
+ "desc": "The artwork depicts a still life arrangement featuring a vase of flowers and bowls of fruit. The vase, positioned centrally, holds a variety of flowers with pinks, yellows, and greens. To the right, there is a bowl containing fruits in shades of orange, green, and yellow. Another bowl sits to the left with similar fruits. The color palette includes browns, greens, reds, and pastels, creating a textured composition. The background blends with the objects.",
+ "prov": [
+  "Henry Kapferer, Paris; (sold, Hôtel Drouot, Paris, 14 June 1930); purchased by Chester Dale [1883-1962], New York; bequest 1963 to NGA."
+ ],
+ "ins": [
+  "lower right: dufresne"
+ ],
+ "exh": [
+  "A Group of Twentieth Century Paintings from the Chester Dale Collection, Department of Fine Arts, Carnegie Institute, Pittsburgh, 1931, no. 7",
+  "Twentieth Century French Paintings from the Chester Dale Collection, Art Institute of Chicago, 1943-1952 (extended loan), unnumbered catalogue, repro. p. 24",
+  "Twentieth Century French Paintings from the Chester Dale Collection, National Gallery of Art, Washington, 1952, no. 27, repro.",
+  "The Chester Dale Bequest, National Gallery of Art, Washington, D.C., 1965, unnumbered checklist."
+ ],
+ "dyk": "",
+ "credit": "Chester Dale Collection",
+ "creators": [
+  {
+   "description": "Charles Georges Dufresne (1876–1938)",
+   "role": "painter",
+   "attr": "Charles Georges Dufresne",
+   "birth_year": "1876",
+   "death_year": "1938"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/825c06c0-af47-4b2c-b66d-5b3f4668f524/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

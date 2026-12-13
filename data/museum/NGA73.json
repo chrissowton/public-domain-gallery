@@ -1,0 +1,46 @@
+{
+ "id": "NGA73",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1937.1.66",
+ "url": "https://www.nga.gov/artworks/73-portrait-of-a-man",
+ "title": "Portrait of a Man",
+ "date": "c. 1507",
+ "y0": 1507,
+ "y1": 1507,
+ "culture": [
+  "German"
+ ],
+ "tech": "oil on panel",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 39.8 x 32.3 cm (15 11/16 x 12 11/16 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.39799999999999996,
+   "width": 0.32299999999999995
+  }
+ },
+ "desc": "This painting is a portrait of a man from the chest upwards, his body and head turned slightly to the left. The man has pale skin, blue eyes, high cheekbones, slightly furrowed brows, a straight nose, and pink lips in a neutral expression. He has shoulder-length wavy brown hair and wears a dark green jacket with a white-and-yellow fur collar and a floppy black hat with a brim that curves around his forehead. The background is plain black. A monogram is visible in the top left corner, and the date \"1507\" is inscribed in the top right corner.",
+ "prov": [
+  "Supposedly purchased in Germany, c. 1750, by Pehr von Lagerbring [d. 1799], Sweden; sold to David Henric Hildebrand [d. 1791], Castle Ericsberg, Katrineholm, by 1770 or 1771; by descent to his son, David Gotthard Henric Hildebrand [d. 1808]; his grandson, Carl Carlsson Bonde, Castle Ericsberg, as part of the \"Fideikommiss;\" by descent to Carl Gotthard Carlsson Bonde, Castle Ericsberg. (Galerie Matthiesen, Berlin, 1927). (P. & D. Colnaghi and Co., London and New York, 1927); (M. Knoedler & Co., New York, 1928, owned jointly with Galerie Matthiesen and P. & D. Colnaghi and Co.); purchased 1928 by Andrew W. Mellon, Pittsburgh and Washington, D.C.; deeded 30 March 1932 to The A.W. Mellon Educational and Charitable Trust, Pittsburgh; gift 19937 to NGA."
+ ],
+ "ins": [
+  "probably by later hand, upper left in monogram: AD; probably by later hand, upper right: 1507"
+ ],
+ "exh": [],
+ "dyk": "",
+ "credit": "Andrew W. Mellon Collection",
+ "creators": [
+  {
+   "description": "Hans Leonard Schäufelein (1480–1540)",
+   "role": "painter",
+   "attr": "Hans Leonard Schäufelein",
+   "birth_year": "1480",
+   "death_year": "1540"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/f1f31fa5-b457-4859-8fff-3da617967212/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

@@ -1,0 +1,49 @@
+{
+ "id": "NGA52221",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1970.17.77",
+ "url": "https://www.nga.gov/artworks/52221-maison-de-la-poste-cagnes",
+ "title": "Maison de la Poste, Cagnes",
+ "date": "1906/1907",
+ "y0": 1906,
+ "y1": 1907,
+ "culture": [
+  "French"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall (including taped edges): 13 x 22.5 cm (5 1/8 x 8 7/8 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.13,
+   "width": 0.225
+  }
+ },
+ "desc": "This painting depicts a while villa partially hidden by greenery. The villa has several buildings on different levels with small windows and reddish-brown roofs. The brushstrokes are loose and broad, giving the image a blurred effect. The trees are dark green, with some streaks of brown and yellow. The sky is a mix of blues with hints of lavender and peach.",
+ "prov": [
+  "Purchased 22 October 1912 from the artist by (Durand-Ruel, Paris, stock no. 10150); sold 3 January 1913 to (Durand-Ruel, New York, stock no. 3626); sold 4 May 1936 to Howard Pretzel. Capt. Edward H. Molyneux [1891-1974], Paris, by 1952; sold 15 August 1955 to Ailsa Mellon Bruce [1901-1969], New York; bequest 1970 to NGA."
+ ],
+ "ins": [
+  "lower left: Renoir."
+ ],
+ "exh": [
+  "French Paintings from the Molyneux Collection, National Gallery of Art, Washington, D.C.; Museum of Modern Art, New York, 1952, unnumbered checklist, as White Houses at Cagnes.",
+  "French Paintings of the Nineteenth Century from the Collection of Mrs. Mellon Bruce, California Palace of the Legion of Honor, San Francisco, 1961, no. 54, repro"
+ ],
+ "dyk": "",
+ "credit": "Ailsa Mellon Bruce Collection",
+ "creators": [
+  {
+   "description": "Auguste Renoir (1841–1919)",
+   "role": "painter",
+   "attr": "Auguste Renoir",
+   "birth_year": "1841",
+   "death_year": "1919"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/a09fb093-8aa6-460e-971d-e22dd3425ac8/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}
