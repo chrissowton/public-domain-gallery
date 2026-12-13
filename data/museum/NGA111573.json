@@ -1,0 +1,48 @@
+{
+ "id": "NGA111573",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "2000.37.1",
+ "url": "https://www.nga.gov/artworks/111573-the-edge-of-the-forest-at-les-monts-girard-fontainebleau",
+ "title": "The Edge of the Forest at Les Monts-Girard, Fontainebleau",
+ "date": "1868",
+ "y0": 1868,
+ "y1": 1868,
+ "culture": [
+  "French"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 97.8 x 125.5 cm (38 1/2 x 49 7/16 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.978,
+   "width": 1.255
+  }
+ },
+ "desc": "This painting shows a woodland scene with dense trees on the right side, their white and brown trunks twisting upwards and their leaves in shades of dark green, yellow ochre, and rusty orange. In the bottom left corner, a small reflective body of water is visible behind dark stones nearby. Behind the water is a low green meadow with tall grass, and in the distance there are more tall trees and some white buildings with red roofs. The horizon is visible on the left, separating the ground from the blue sky. There are bright white clouds near the horizon, but in the upper left corner are dark gray clouds.",
+ "prov": [
+  "James Staats Forbes [1823-1904], London. Private collection, England; (Richard L. Feigen and Co., New York); purchased 24 April 2000 by NGA."
+ ],
+ "ins": [
+  "lower left: N. DIAZ. 1868"
+ ],
+ "exh": [
+  "In the Forest of Fontainebleau: Painters and Photographers from Corot to Monet, National Gallery of Art, Washington; The Museum of Fine Arts, Houston, Houston, 2008, no. 94."
+ ],
+ "dyk": "",
+ "credit": "Chester Dale Fund",
+ "creators": [
+  {
+   "description": "Narcisse Diaz de la Peña (1807–1876)",
+   "role": "painter",
+   "attr": "Narcisse Diaz de la Peña",
+   "birth_year": "1807",
+   "death_year": "1876"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/d5be76c8-e3f6-41a9-8977-888849e1b20f/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

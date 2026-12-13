@@ -1,0 +1,52 @@
+{
+ "id": "NGA46587",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1963.10.112",
+ "url": "https://www.nga.gov/artworks/46587-portrait-of-a-young-girl",
+ "title": "Portrait of a Young Girl",
+ "date": "1857",
+ "y0": 1857,
+ "y1": 1857,
+ "culture": [
+  "French"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 60.4 x 52.5 cm (23 3/4 x 20 11/16 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.604,
+   "width": 0.525
+  }
+ },
+ "desc": "This painting depicts the upper half of a person's body. Their body is facing us, but their head is turned to the right in a three-quarters view, looking away from us. They have pale skin, ruddy cheeks, dark eyes, short, wavy brown hair, and pink lips in a neutral expression. They are wearing a broad-brimmed brown hat with a brown bow or flower on the right and a ribbon hanging down on the left, and they are dressed in a red-brown cloak with a large white collar over dark black and brown garments. The background consists of shades of light gray, with soft, visible brushstrokes.",
+ "prov": [
+  "Gustave Cahen [b. 1825], Paris; (his sale, Galerie Georges Petit, Paris, 24 May 1929, no. 59, as _Portrait de jeune femme_); acquired, possibly through (Etienne Bignou) by Chester Dale [1883-1962], New York; bequest 1963 to NGA."
+ ],
+ "ins": [
+  "lower left: .57 G. Courbet."
+ ],
+ "exh": [
+  "Possibly Exposition Gustave Courbet, Musée du Petit Palais, Paris, 1929",
+  "Renoir and his Tradition, Museum of French Art, New York, 1931, no.9",
+  "Portraits of Women Loan Exhibition: Romanticism to Surrealism, Museum of French Art, New York, 1931, no. 5",
+  "The Chester Dale Bequest, National Gallery of Art, Washington, D.C., 1965, unnumbered checklist.",
+  "French Romanticism, National Gallery of Art, Washington, D.C., 1979, unnumbered checklist."
+ ],
+ "dyk": "",
+ "credit": "Chester Dale Collection",
+ "creators": [
+  {
+   "description": "Gustave Courbet (1819–1877)",
+   "role": "painter",
+   "attr": "Gustave Courbet",
+   "birth_year": "1819",
+   "death_year": "1877"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/612bcf29-8edd-4046-9e20-e1d5db3ce619/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

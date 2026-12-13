@@ -1,0 +1,49 @@
+{
+ "id": "NGA109",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1937.1.102",
+ "url": "https://www.nga.gov/artworks/109-colonel-francis-james-scott",
+ "title": "Colonel Francis James Scott",
+ "date": "1796/1811",
+ "y0": 1796,
+ "y1": 1811,
+ "culture": [
+  "Scottish"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 128 x 102 cm (50 3/8 x 40 3/16 in.)",
+ "dims": {
+  "unframed": {
+   "height": 1.28,
+   "width": 1.02
+  }
+ },
+ "desc": "The artwork is a portrait showing the upper half of a man standing with his right arm resting on a surface and his left hand on his hip. He has short, dark hair and is looking slightly to his left. The man is wearing a red military uniform with gold buttons and epaulettes on the shoulders. A black collar is around his neck, and he is wearing gloves. The background is dark, with hints of a cloudy sky.",
+ "prov": [
+  "Presented by the sitter to James Pillans, 1815. Bequeathed to William Soltan Pillans, London. (Anon. [=Miss Pillans] sale, Christie, Manson & Woods, London, 1 July 1899, no. 100), bought by (Thos. Agnew & Sons), London, who sold it 1899 to Marcus Trevelyan Martin, London. Mrs. Marcus Trevelyan Martin, who sold it October 1921 to (M. Knoedler & Co.), London, from whose New York branch it was purchased May 1922 by Andrew W. Mellon, Pittsburgh and Washington, by whom deeded December 1934 to The A.W. Mellon Educational and Charitable Trust, Pittsburgh; gift to NGA, 1937."
+ ],
+ "ins": [],
+ "exh": [
+  "Twenty Masterpieces of the English School, Thos. Agnew & Sons, Ltd., 1899, no. 10.",
+  "Works by the Old Masters and Deceased Masters of the British School. Winter Exhibition, Royal Academy of Arts, London, 1906, no. 57.",
+  "Franco-British Exhibition, Fine Art Palace, London, 1908, no. 58A.",
+  "Pictures by Raeburn, M. Knoedler & Co., Inc., New York, 1925, no. 3."
+ ],
+ "dyk": "",
+ "credit": "Andrew W. Mellon Collection",
+ "creators": [
+  {
+   "description": "Sir Henry Raeburn (1756–1823)",
+   "role": "painter",
+   "attr": "Sir Henry Raeburn",
+   "birth_year": "1756",
+   "death_year": "1823"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/62941dc4-52bf-4d9e-8e0e-6d507a4ebd23/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

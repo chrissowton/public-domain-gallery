@@ -1,0 +1,48 @@
+{
+ "id": "NGA195142",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "2014.136.28",
+ "url": "https://www.nga.gov/artworks/195142-sunset-on-the-river",
+ "title": "Sunset on the River",
+ "date": "1874",
+ "y0": 1874,
+ "y1": 1874,
+ "culture": [
+  "French"
+ ],
+ "tech": "oil on wood",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 38.74 × 66.68 cm (15 1/4 × 26 1/4 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.3874,
+   "width": 0.6668000000000001
+  }
+ },
+ "desc": "The painting depicts a landscape scene with a body of water, trees, reflections, and a house in the distance. The composition shows a low horizon line with trees arching across the scene and soft reflections on the water's surface. The brushstrokes are delicate and textured, creating an impressionistic style with a blend of hues. The color palette features earthy tones with soft greens and browns on the land, and faintly warm tints in the sky. Ducks swim in the water, and there are a few figures near the water's edge.",
+ "prov": [
+  "(William Schaus, New York). David C. Lyall [d. 1892], New York; (his estate sale, American Art Association, New York, 10 February 1903, no. 60); purchased through (J. Carter) by William A. Clark [1839-1925]; bequest April 1926 to the Corcoran Gallery of Art, Washington; acquired 2014 by the National Gallery of Art."
+ ],
+ "ins": [
+  "lower right: Daubigny, 1874"
+ ],
+ "exh": [
+  "The William A. Clark Collection, Corcoran Gallery of Art, Washington, 26 April-16 July 1978, unnumbered cat."
+ ],
+ "dyk": "",
+ "credit": "Corcoran Collection (William A. Clark Collection, 1926)",
+ "creators": [
+  {
+   "description": "Charles-François Daubigny (1817–1878)",
+   "role": "painter",
+   "attr": "Charles-François Daubigny",
+   "birth_year": "1817",
+   "death_year": "1878"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/6cee81b7-71a6-4cc4-9446-2ada168eebc2/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

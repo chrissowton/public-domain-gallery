@@ -1,0 +1,52 @@
+{
+ "id": "NGA34105",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1947.17.57",
+ "url": "https://www.nga.gov/artworks/34105-dr-john-edwards-holbrook",
+ "title": "Dr. John Edwards Holbrook",
+ "date": "1857",
+ "y0": 1857,
+ "y1": 1857,
+ "culture": [
+  "American"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 72 x 58.9 cm (28 3/8 x 23 3/16 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.72,
+   "width": 0.589
+  }
+ },
+ "desc": "The image shows a portrait of an older man, visible from the chest upward, in a seated position, facing left in profile. His facial features include a strong, prominent nose, a firm chin, and a subtle expression with closed lips. His hair is gray, short, and brushed neatly backward. He is wearing a formal dark suit with a white shirt and a black bow tie. The background is a simple, warm-toned brown, free from any additional objects or details. There is no jewelry visible, and he does not appear to be holding anything.",
+ "prov": [
+  "The artist, New York; his estate, in 1908. (sale, Anderson Galleries, New York, 26 November 1920, no. 90); Thomas B. Clarke [1848-1931], New York; his estate; sold as part of the Clarke collection 29 January 1936, through (M. Knoedler & Co., New York), to The A.W. Mellon Educational and Charitable Trust, Pittsburgh; gift 1947 to NGA."
+ ],
+ "ins": [
+  "on reverse, hidden by lining: Dr. Holbrook of / S.Carolina / 1856 or 7"
+ ],
+ "exh": [
+  "Memorial Exhibition of Works by the Late Daniel Huntington, N.A., Century Association, New York, 1908, no. 28.",
+  "Exhibition of Portraits by Early American Portrait Painters, The Union League Club, New York, 1923, no. 14.",
+  "Portraits by Early American Artists of the Seventeenth, Eighteenth and Nineteenth Centuries, Collected by Thomas B. Clarke, Philadelphia Museum of Art, 1928-1931, unnumbered and unpaginated catalogue, as John Edwards Holbrook.",
+  "A Loan Exhibition of Paintings by Early American Portrait Painters, The Century Association, New York, 1928, no. 9.",
+  "Loan for display with permanent collection, National Portrait Gallery, Washington, D.C., 1967-1981."
+ ],
+ "dyk": "",
+ "credit": "Andrew W. Mellon Collection",
+ "creators": [
+  {
+   "description": "Daniel Huntington (1816–1906)",
+   "role": "painter",
+   "attr": "Daniel Huntington",
+   "birth_year": "1816",
+   "death_year": "1906"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/82c4f800-4a50-468a-b596-419a86a280b1/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

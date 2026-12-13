@@ -1,0 +1,51 @@
+{
+ "id": "NGA1116",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1942.8.22",
+ "url": "https://www.nga.gov/artworks/1116-ann-calvert-stuart-robinson-mrs-william-robinson",
+ "title": "Ann Calvert Stuart Robinson (Mrs. William Robinson)",
+ "date": "c. 1804",
+ "y0": 1804,
+ "y1": 1804,
+ "culture": [
+  "American"
+ ],
+ "tech": "oil on wood",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 71.8 x 57.5 cm (28 1/4 x 22 5/8 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.718,
+   "width": 0.575
+  }
+ },
+ "desc": "This painting depicts the upper half of a woman's body. She is turned slightly to the left and faces us, with pale skin, soft, rosy cheeks, dark brown eyes, and a neutral expression. She has curly brown hair that is in an updo, with small curls framing her forehead. She is wearing a short-sleeved black dress with a square, lace-trimmed neckline, and has a bright red shawl draped over her shoulders. The background is a solid dark brown color.",
+ "prov": [
+  "Gift of the sitter's sister, Eleanor Custis Stuart [b. 1796], Alexandria, Virginia, to her great-niece, Rebecca Lynn Webster [b. 1861], Rochester, New York; (Jonce I. McGurk, New York); sold 5 August 1919 to (M. Knoedler & Co., New York); purchased 3 March 1923 by Thomas B. Clarke [1848-1931], New York; his estate; sold as part of the Clarke collection on 29 January 1936, through (M. Knoedler & Co., New York), to The A. W. Mellon Educational and Charitable Trust, Pittsburgh; gift 1942 to NGA."
+ ],
+ "ins": [],
+ "exh": [
+  "Said to have been exhibited in 1789, according to Knoedler 1923 invoice and Park 1926, citing a label (no longer extant) on the back of the painting",
+  "Early American Portraits, M. Knoedler & Co., New York, 1921, no. 6",
+  "Exhibition of Portraits by Early American Portrait Painters, The Union League Club, New York, February 1924, no. 11.",
+  "Portraits by Early American Artists of the Seventeenth, Eighteenth and Nineteenth Centuries, Collected by Thomas B. Clarke, Philadelphia Museum of Art, 1928-1931, unnumbered and unpaginated catalogue.",
+  "American Paintings from the Collection of the National Gallery of Art, Washington, D.C., 1947.",
+  "American Paintings from the Collection of the National Gallery of Art, Washington, D.C., 1948."
+ ],
+ "dyk": "",
+ "credit": "Andrew W. Mellon Collection",
+ "creators": [
+  {
+   "description": "Gilbert Stuart (1755–1828)",
+   "role": "painter",
+   "attr": "Gilbert Stuart",
+   "birth_year": "1755",
+   "death_year": "1828"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/cfa0016f-41bd-4e16-a94e-a7e349652ff0/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

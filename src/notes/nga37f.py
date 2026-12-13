@@ -1,0 +1,40 @@
+N={}
+def sp(x,y,r,t,d): return dict(x=x,y=y,r=r,t=t,d=d)
+
+N['NGA166433']=dict(src=[["National Gallery of Art: The Longshoremen's Noon", "https://www.nga.gov/artworks/166433"]],about="John George Brown painted this dockside scene in 1879, in oil on canvas. A group of laborers takes a break, gathering around goods and supplies near docked ships, with a horse-drawn cart, baskets and crates scattered around.\nThe men wear simple trousers, shirts and jackets in shades of brown, red, white and light blue. Some wear hats and smoke pipes. Most have pale skin, although one man on the left appears to have dark brown skin. In the background are sailing vessels and a steamboat with smoke rising from a chimney against a pale-blue sky.",spots=[
+sp(0.5,0.62,0.2,"Workers at rest","A group of laborers takes a break at the center of the dock, sitting and talking together in shirts and jackets in shades of brown, red and white."),
+sp(0.35,0.33,0.07,"Man with a pipe","Among the laborers who gather around the goods, a man in a hat smokes a pipe as he rests, dressed in a light blue shirt."),
+sp(0.23,0.4,0.06,"Man at the left","One man on the left appears to have dark brown skin, and he wears a hat with a simple jacket and trousers beside the cargo and the cart."),
+sp(0.64,0.58,0.07,"Red neckerchief","A man in a white shirt with a red neckerchief sits at the right of the central group, among the resting laborers, in simple work clothes."),
+sp(0.09,0.33,0.1,"Horse and cart","A horse-drawn cart stands at the left edge, with a brown horse near the laborers and the goods that have been brought to the dock."),
+sp(0.4,0.3,0.14,"Cargo and bales","Goods and supplies such as bales, baskets and crates are scattered around the dock, and the laborers gather around them during their midday break from work."),
+sp(0.82,0.2,0.15,"Steamboat","In the background a steamboat with a pale deck and railings rises at the right, with smoke rising from a chimney against the pale-blue sky."),
+sp(0.15,0.1,0.15,"Sailing vessels","Sailing vessels are docked in the background at the left, their masts and rigging rising above the laborers and the large bales of cargo stacked on the dock."),
+sp(0.05,0.95,0.05,"Signature","The artist's signature appears in the lower left corner of the canvas, written on the wooden boards of the dock beneath the laborers and their scattered belongings.")])
+
+N['NGA109']=dict(src=[["National Gallery of Art: Colonel Francis James Scott", "https://www.nga.gov/artworks/109"]],about="Sir Henry Raeburn painted this portrait of Colonel Francis James Scott between 1796 and 1811, in oil on canvas. It shows the upper half of a man standing with his right arm resting on a surface and his left hand on his hip.\nHe has short, dark hair and looks slightly to his left. He wears a red military uniform with gold buttons and epaulettes on the shoulders, a black collar around his neck and gloves. The background is dark, with hints of a cloudy sky.",spots=[
+sp(0.53,0.27,0.1,"Colonel Scott's face","He has short, dark hair and looks slightly to his left, with a firm, direct expression painted in warm tones against the dark background."),
+sp(0.77,0.42,0.1,"Gold epaulette","A gold epaulette sits on the shoulder of the red uniform, painted with bright, thick touches that stand out against the red and the dark ground."),
+sp(0.5,0.58,0.2,"Red uniform","He wears a red military uniform with gold buttons down the front, a vivid mass of color that fills the center of the portrait and contrasts with the dark ground."),
+sp(0.57,0.4,0.07,"Black collar","A black collar is around his neck, a dark band that sets off the face above and the red uniform below, with a hint of white at the throat."),
+sp(0.74,0.73,0.1,"Hand on hip","His left hand rests on his hip, the arm angled outward in a firm pose, and the hand wears a glove that matches the dark tones nearby."),
+sp(0.12,0.86,0.1,"Gloved hand at left","His right arm rests on a surface at the lower left, with the hand gloved, forming a diagonal line from the shoulder toward the edge of the canvas."),
+sp(0.2,0.35,0.2,"Cloudy background","The background is dark, with hints of a cloudy sky showing in brownish and gray patches behind the figure on both sides of the head.")])
+
+N['NGA43707']=dict(src=[["National Gallery of Art: Captain Isaac Foster", "https://www.nga.gov/artworks/43707"]],about="Joseph Badger painted this portrait of Captain Isaac Foster in 1755, in oil on bed ticking. It shows an upper-body view of a man standing in slight profile, facing the viewer's left.\nHe has a serious expression, a clean-shaven face, strong facial features and white hair styled to the sides. He wears a dark coat with large buttons over a white shirt with ruffled cuffs and a dark waistcoat. His left hand rests on an ornate piece of furniture with intricate carvings. The background is a plain, textured wall, and the date 1755 is inscribed in the lower right corner.",spots=[
+sp(0.52,0.18,0.1,"Captain Foster's face","He has a serious expression, a clean-shaven face and strong facial features, turned in slight profile toward the viewer's left against the textured wall."),
+sp(0.45,0.12,0.1,"White hair","His white hair is styled to the sides in rolled curls, a pale shape that frames the face and stands out against the dark, textured wall behind."),
+sp(0.5,0.33,0.07,"White cravat","A white cloth sits at his neck above the dark waistcoat, a small bright detail beneath the chin, with the coat opening below it."),
+sp(0.3,0.6,0.2,"Dark coat","He wears a dark coat with large buttons over a white shirt, and its sleeve folds are painted in gray and brown tones across the left side."),
+sp(0.46,0.55,0.12,"Row of buttons","Large buttons run down the front of the coat, over the white shirt and the dark waistcoat beneath, each one picked out with a small highlight."),
+sp(0.3,0.8,0.1,"Ruffled cuff and hand","His left hand rests on the furniture, emerging from a white shirt with ruffled cuffs, painted with fine pale strokes that stand out from the dark coat."),
+sp(0.1,0.92,0.1,"Ornate furniture","His hand rests on an ornate piece of furniture, which displays intricate carvings painted in blue-gray tones at the lower left corner of the portrait."),
+sp(0.95,0.96,0.04,"Date 1755","The date 1755 is inscribed in the lower right corner of the painting, a small mark in the dark paint at the edge of the canvas.")])
+
+N['NGA34076']=dict(src=[["National Gallery of Art: Thomas Dawson, Viscount Cremorne", "https://www.nga.gov/artworks/34076"]],about="Mather Brown painted this portrait of Thomas Dawson, Viscount Cremorne, around 1788, in oil on canvas. It shows a man in a dark suit with a white cravat, sitting and facing slightly to his right.\nHe has light brown curly hair, fair skin, light blue eyes, a straight nose and a subtle smile. The background is a red drapery with books stacked horizontally partially hidden behind it, and the man is illuminated against this backdrop. Dark clothing and a white cravat keep the dress simple, so the pale face and light curls draw the eye first.",spots=[
+sp(0.5,0.3,0.1,"Viscount Cremorne's face","He has fair skin, light blue eyes, a straight nose and a subtle smile, and his face is illuminated against the dark background and the drapery."),
+sp(0.5,0.2,0.1,"Curly hair","His light brown curly hair is painted with loose, warm strokes that catch the light above the forehead and frame the face at the top of the portrait."),
+sp(0.47,0.45,0.07,"White cravat","A white cravat sits at his neck above the dark suit, a small, bright shape that draws the eye to the lower part of the face."),
+sp(0.5,0.8,0.2,"Dark suit","He wears a dark suit, painted in deep blue and black tones that fill the lower half of the canvas and merge with the shadows around him."),
+sp(0.13,0.2,0.15,"Red drapery","The background is a red drapery that falls at the upper left, a warm, rich color that contrasts with the dark suit and the pale face."),
+sp(0.9,0.58,0.1,"Stacked books","Books are stacked horizontally at the right edge, partially hidden behind the red drapery, which gives a hint of study and reading to the setting of the portrait.")])

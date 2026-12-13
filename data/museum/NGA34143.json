@@ -1,0 +1,49 @@
+{
+ "id": "NGA34143",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1947.17.95",
+ "url": "https://www.nga.gov/artworks/34143-portrait-of-a-lady",
+ "title": "Portrait of a Lady",
+ "date": "c. 1715/1730, perhaps close to 1725",
+ "y0": 1715,
+ "y1": 1730,
+ "culture": [
+  "English"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 91.4 x 71.1 cm (36 x 28 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.914,
+   "width": 0.711
+  }
+ },
+ "desc": "The image shows a woman seated, angled slightly to the left, with her right arm resting on a surface and her left hand on her lap. She has a composed expression with light-colored eyes and fair skin. Her hair is light brown, styled smoothly. She wears a deep blue gown with billowing sleeves trimmed with white lace. The neckline is slightly open, revealing a white chemise. The background is dark, contrasting with the subject. The woman appears dignified, without any visible jewelry.",
+ "prov": [
+  "(Rose M. [Mrs. Augustus] de Forest, New York); sold 2 July 1924 to Thomas B. Clarke [1848-1931], New York, as a portrait of Susannah de Lancey, Lady Warren, by John Smibert; sold by Clarke's executors to (M. Knoedler & Co.), New York, from whom it was purchased 29 January 1936, as part of the Clarke collection, by The A.W. Mellon Educational and Charitable Trust; gift to NGA, 1947."
+ ],
+ "ins": [
+  "falsely signed and dated, lower left on ledge: Jn.Smibert.fecit.1746"
+ ],
+ "exh": [
+  "A Loan Exhibition of the Earliest Known Portraits of Americans Painted in This Country by Painters of the Seventeenth and Eighteenth Centuries, The Century Association, New York, 1925, no. 4, as Susannah DeLancey Warren by John Smibert.",
+  "Portraits by Early American Artists of the Seventeenth, Eighteenth and Nineteenth Centuries, Collected by Thomas B. Clarke, Philadelphia Museum of Art, 1928-1931, unnumbered and unpaginated catalogue, as Susannah De Lancey Warren by John Smibert."
+ ],
+ "dyk": "",
+ "credit": "Andrew W. Mellon Collection",
+ "creators": [
+  {
+   "description": "Adriana Verelst (1682–1769)",
+   "role": "painter",
+   "attr": "Maria Verelst",
+   "birth_year": "1682",
+   "death_year": "1769"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/37619c15-3bf8-40ab-b11c-d218445bda62/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

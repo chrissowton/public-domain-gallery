@@ -1,0 +1,47 @@
+{
+ "id": "NGA128004",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "2003.153.1",
+ "url": "https://www.nga.gov/artworks/128004-self-portrait-in-the-studio",
+ "title": "Self-Portrait in the Studio",
+ "date": "c. 1645",
+ "y0": 1645,
+ "y1": 1645,
+ "culture": [
+  "Flemish"
+ ],
+ "tech": "oil on panel",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 10.8 x 8.9 cm (4 1/4 x 3 1/2 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.10800000000000001,
+   "width": 0.08900000000000001
+  }
+ },
+ "desc": "This painting shows the upper body of a person seated at an easel. The individual is looking towards us, with their body facing the easel on the right. They have medium-length brown hair, a round, pale face, and dark eyes. The person is wearing a brown garment over a white shirt, holding a wooden palette in one hand with paint and paintbrushes. Their other hand is lifting a brush to the easel. In the dark gray background, there are indistinct objects on a shelf and a sketch pinned on the wall depicting another person in a profile view, turned to the left.",
+ "prov": [
+  "(Hartveld Gallery, New York), in 1946. Mrs. Mary van Berg, New York, in 1947. (sale, Christie, Manson & Woods, New York, 15 January 1985, no. 238, as Attributed to Aries de Vois); Otto Naumann and Heidi Shafranek, New York; gift 2003 to NGA."
+ ],
+ "ins": [],
+ "exh": [
+  "Portrait de l'Artiste: images des peintres 1600-1890, Haboldt & Co., Paris, 1991-1992, no. 16, as Dutch 17th Century, Portrait présumé d'Isaak van Ostade.",
+  "Small Treasures: Rembrandt, Vermeer, Hals, and Their Contemporaries, North Carolina Museum of Art, Raleigh; Birmingham Museum of Art, 2014-2015, no. 41, repro."
+ ],
+ "dyk": "",
+ "credit": "Gift of Otto Naumann and Heidi Shafranek",
+ "creators": [
+  {
+   "description": "Gillis van Tilborgh the Younger (1625–1678)",
+   "role": "painter",
+   "attr": "Gillis van Tilborgh the Younger",
+   "birth_year": "1625",
+   "death_year": "1678"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/fac6fde2-18ab-413a-ad65-4c48ad5cf8d9/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

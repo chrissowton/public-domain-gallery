@@ -1,0 +1,53 @@
+{
+ "id": "NGA126137",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "2025.89.5",
+ "url": "https://www.nga.gov/artworks/126137-mount-tom",
+ "title": "Mount Tom",
+ "date": "1865",
+ "y0": 1865,
+ "y1": 1865,
+ "culture": [
+  "British"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 40.6 x 61.6 cm (16 x 24 1/4 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.406,
+   "width": 0.616
+  }
+ },
+ "desc": "The artwork depicts a landscape view of Mount Tom with the horizon positioned midway up the canvas. The mountain, covered in greenery, is reflected in the waters of a lake that stretches across the image. A figure sits on a sandy shore, fishing under the shade of trees that frame the right side of the scene. The brushstrokes are precise, capturing the details of the foliage and the texture of the water. The color palette consists of greens and browns for the landscape, contrasted with the blues and whites of the sky.",
+ "prov": [
+  "William C. Gilman, by 1867. Henry J. Messinger. (sale, Christie's, New York, 24 November 1979, no. 37); (Berry-Hill Galleries, New York); acquired 1979 by Judith and Wilbur Ross Jr., New York); (Hirschl & Adler Galleries, New York); sold May 2002 to John Wilmerding, New York [1938-2024]; bequest 2025 to NGA."
+ ],
+ "ins": [
+  "lower right in monogram: TCF"
+ ],
+ "exh": [
+  "Exhibited at the study of Dr. Eddy, third floor of S.C. Parson's block on Shop Row, Northampton Massachussets, 1865.",
+  "Exhibition, The Brooklyn Art Association, March 1867, no. 1.",
+  "A Mirror of Creation: 150 Years of American Nature Painting, The Vatican Museum, Vatican City, 1980, no. 21, repro.",
+  "Arcadian Vales: View of the Connecticut River Valley, 1981, no. 12, repro.",
+  "The New Path: Ruskin and the American Pre-Raphaelites, The Brooklyn Museum, New York, and the Museum of Fine Arts, Boston, 1985, no.11, pl. 2.",
+  "American Masters from Bingham to Eakins. The John Wilmerding Collection, National Gallery of Art, Washington, D.C., 2004-2005, no. 10, repro."
+ ],
+ "dyk": "",
+ "credit": "John Wilmerding Collection",
+ "creators": [
+  {
+   "description": "Thomas Charles Farrer (1839–1891)",
+   "role": "painter",
+   "attr": "Thomas Charles Farrer",
+   "birth_year": "1839",
+   "death_year": "1891"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/3dc19ed5-07d0-4881-9ea6-aa145d2581ae/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

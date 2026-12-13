@@ -1,0 +1,51 @@
+{
+ "id": "NGA1111",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1942.8.17",
+ "url": "https://www.nga.gov/artworks/1111-commodore-thomas-macdonough",
+ "title": "Commodore Thomas Macdonough",
+ "date": "c. 1815/1818",
+ "y0": 1815,
+ "y1": 1818,
+ "culture": [
+  "American"
+ ],
+ "tech": "oil on wood",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall (original fabric): 72.5 x 57.1 cm (28 9/16 x 22 1/2 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.725,
+   "width": 0.5710000000000001
+  }
+ },
+ "desc": "This artwork is a portrait showing the upper body of a man seated, facing the viewer. He has short, curly hair and sideburns. He has light-colored eyes. He is dressed in a formal naval uniform with dark fabric and prominent gold detailing, including epaulettes on the shoulders and gold buttons. The collar is high and white, with a cravat underneath. The background is a blend of muted, swirling colors, primarily in gray and brown tones.",
+ "prov": [
+  "The sitter's son, James Edward Fisher MacDonough [1825-1849], Montclair, New Jersey; his brother, Charles Shaler MacDonough [1818-1871], Middletown, Connecticut; his brother, Augustus Rodney MacDonough [1820-1907], Middletown, Connecticut; his nephew, Rodney MacDonough [1863-1935], Brookline, Massachusetts; his son, Charles Vance MacDonough [b. 1907], Wellesley, Massachusetts; (M. Knoedler & Co. New York); sold 21 January 1937 to The A.W. Mellon Educational and Charitable Trust, Pittsburgh; gift 1942 to NGA."
+ ],
+ "ins": [],
+ "exh": [
+  "The Washington Exhibition in aid of the New-York Gallery of the Fine Arts, at the American Art-Union Gallery, New York, 1853, no. 160",
+  "Century Club, New York, 1879-1907",
+  "Masterpieces of American Historical Portraiture, M. Knoedler and Co., New York, 1936, no. 13",
+  "Loan Exhibition: Naval Personages and Traditions, Naval Academy Museum, United States Naval Academy, Annapolis, Maryland, 1940, no. 44",
+  "American Paintings, National Gallery of Art, Washington, D.C., 1943.",
+  "1812: A Nation Emerges, National Portrait Gallery, Washington, 2012-2013, no. 53, repro."
+ ],
+ "dyk": "",
+ "credit": "Andrew W. Mellon Collection",
+ "creators": [
+  {
+   "description": "Gilbert Stuart (1755–1828)",
+   "role": "painter",
+   "attr": "Gilbert Stuart",
+   "birth_year": "1755",
+   "death_year": "1828"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/c5e7655f-5714-4f90-8d93-cdc7c5776f2d/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}
