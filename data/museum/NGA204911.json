@@ -1,0 +1,53 @@
+{
+ "id": "NGA204911",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "2021.11.1",
+ "url": "https://www.nga.gov/artworks/204911-palmer-river",
+ "title": "Palmer River",
+ "date": "1885",
+ "y0": 1885,
+ "y1": 1885,
+ "culture": [
+  "American"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 61.6 × 86.6 cm (24 1/4 × 34 1/8 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.616,
+   "width": 0.866
+  }
+ },
+ "desc": "The painting is a landscape featuring a riverbank with tall, dark-green trees on the left side and distant blue hills in the background. The shore on the left is covered is tall yellow and green grass and dotted with pink and white flowers below the dark green trees. The water on the right is light blue, reflecting the blue sky and the thick white clouds.",
+ "prov": [
+  "Scott A. Smith, by 1901; by descent in his family. acquired c. 1960s by Joseph K. and Anne Ott, Providence; acquired 1985 by Daniel R. Mechnig, Providence; (sale, Sotheby's, New York, 19 May 2021, no. 46); purchased 2021 by NGA."
+ ],
+ "ins": [
+  "lower left: E M Bannister 85"
+ ],
+ "exh": [
+  "Bannister Memorial Exhibition, Providence Art Club, Rhode Island, January 1901.",
+  "Hidden Heritage: The Art of Black America 1800-1950, The Art Museum Association of America in California, San Francisco, (tour?) 1985-1990, no. 16.",
+  "Edward M. Bannister Exhibition, Providence Art Club, Rhode Island; Newport Art Museum, Rhode Island, 1990-1991.",
+  "Edward Mitchell Bannister 1828-1901, Kenkeleba House, New York; Stamford, Connecticut; Whitney Museum of American Art at Champion, 1992-1993, p. 13.",
+  "Edward Mitchell Bannister, Providence Art Club, Rhode Island, May-June 1997.",
+  "Edward M. Bannister: A Centennial Retrospective, Roger King Gallery of Fine art, Newport, Rhode Island; Kenkeleba House, New York, 2001-2002, p. 14."
+ ],
+ "dyk": "",
+ "credit": "Purchased as the Gift of Gerald Spears",
+ "creators": [
+  {
+   "description": "Edward Mitchell Bannister (1828–1901)",
+   "role": "painter",
+   "attr": "Edward Mitchell Bannister",
+   "birth_year": "1828",
+   "death_year": "1901"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/4213b1a0-1c20-48e6-add3-63973d82c62f/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

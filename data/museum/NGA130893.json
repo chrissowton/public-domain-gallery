@@ -1,0 +1,48 @@
+{
+ "id": "NGA130893",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "2004.166.27",
+ "url": "https://www.nga.gov/artworks/130893-view-of-la-cava",
+ "title": "View of La Cava",
+ "date": "c. 1840",
+ "y0": 1840,
+ "y1": 1840,
+ "culture": [
+  "French"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 41 x 34 cm (16 1/8 x 13 3/8 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.41,
+   "width": 0.34
+  }
+ },
+ "desc": "The painting depicts a landscape with rocky outcrops, trees, and distant mountains. A rocky brown hill that takes up the lower third of the image, and at the top there are white buildings with brown roofs. These buildings are surrounded by green trees, and on the other side of the hill we can see more dense trees and other structures. Above the distant mountains is a blue sky filled with a few white clouds.",
+ "prov": [
+  "(James Mackinnon, London); purchased May 2002 by Frank Anderson Trapp [1922-2005], Amherst and Pittsburgh; gift 2004 to NGA."
+ ],
+ "ins": [
+  "lower left: H. LANOÜE"
+ ],
+ "exh": [
+  "Paintings and Sketches 1780-1860, James Mackinnon (London) at W.M. Brady & Co., Inc., New York, 2002, no. 26, repro., as _View of La Cava, near Naples_."
+ ],
+ "dyk": "",
+ "credit": "Gift of Frank Anderson Trapp",
+ "creators": [
+  {
+   "description": "Félix-Hippolyte Lanoüe (1812–1872)",
+   "role": "painter",
+   "attr": "Félix-Hippolyte Lanoüe",
+   "birth_year": "1812",
+   "death_year": "1872"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/04751f53-a02d-4d32-9c12-503eee9cf96b/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

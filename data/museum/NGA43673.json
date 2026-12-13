@@ -1,0 +1,50 @@
+{
+ "id": "NGA43673",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1957.2.1",
+ "url": "https://www.nga.gov/artworks/43673-louis-husson",
+ "title": "Louis Husson",
+ "date": "1899",
+ "y0": 1899,
+ "y1": 1899,
+ "culture": [
+  "American"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 61 x 50.9 cm (24 x 20 1/16 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.61,
+   "width": 0.509
+  }
+ },
+ "desc": "This painting shows a man from the chest up, positioned facing the right, gazing into the distance. The male has pale skin, a long nose, and deep-set eyes. He has dark, wavy hair, a pointed beard, and a mustache that hides his mouth. He is dressed in a dark green jacket with notched lapels, a white shirt, and a dark bow tie. The background is uniformly painted in a muted, warm brown tone.",
+ "prov": [
+  "The sitter [1844-1923], Philadelphia, from 1899. His daughter, Katharine Husson Horstick [Mrs. Simon M. Horstick, d. 1956], Hatboro, Pennsylvania, by 1917; bequest 1957 to NGA."
+ ],
+ "ins": [
+  "upper right: To his friend / Louis Husson / Thomas Eakins / 1899.; on reverse: To Katy Husson from her friend Thomas Eakins."
+ ],
+ "exh": [
+  "Fifteenth Annual Exhibition, Carnegie Institute, Pittsburgh, 1911, no. 74.",
+  "Memorial Exhibition of the Works of the Late Thomas Eakins, Pennsylvania Academy of the Fine Arts, Philadelphia, 1917, no. 104, as Portrait: Louis Husson.",
+  "Extended loan for use by Ambassador Walter Curley, U.S. Embassy residence, Paris, France, 1989-1992."
+ ],
+ "dyk": "",
+ "credit": "Gift of Katharine Husson Horstick",
+ "creators": [
+  {
+   "description": "Thomas Eakins (1844–1916)",
+   "role": "painter",
+   "attr": "Thomas Eakins",
+   "birth_year": "1844",
+   "death_year": "1916"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/c2dca112-8970-4ad5-a96c-e15152e19291/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

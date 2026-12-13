@@ -1,0 +1,48 @@
+{
+ "id": "NGA150903",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "2012.92.112",
+ "url": "https://www.nga.gov/artworks/150903-old-factory",
+ "title": "Old Factory",
+ "date": "1900",
+ "y0": 1900,
+ "y1": 1900,
+ "culture": [
+  "German"
+ ],
+ "tech": "oil on paperboard",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 38.74 × 53.66 × 0.95 cm (15 1/4 × 21 1/8 × 3/8 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.3874,
+   "width": 0.5366
+  }
+ },
+ "desc": "This painting shows a large brown building from the side. The building is on the left, with a tall chimney and several layers of windows. On the right, the horizon is dotted with dark trees. Closer to us is a green field with small bushes on it. The sky at the top of the painting is pale blue with gray clouds. The brushstrokes in the painting are thick and textured, creating a sense of movement in the sky and landscape.",
+ "prov": [
+  "Ruth Cole Kainen [1922-2009, Mrs. Jacob Kainen], Chevy Chase, Maryland; her estate; bequest 2012 to NGA."
+ ],
+ "ins": [
+  "lower left: 1900"
+ ],
+ "exh": [
+  "The Expressionist Legacy, Galerie St. Etienne, New York, 2019 - 2020, no. 31."
+ ],
+ "dyk": "",
+ "credit": "Gift of Ruth Cole Kainen",
+ "creators": [
+  {
+   "description": "Paula Modersohn-Becker (1876–1907)",
+   "role": "painter",
+   "attr": "Paula Modersohn-Becker",
+   "birth_year": "1876",
+   "death_year": "1907"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/9a2be20f-86b5-45d7-8095-8cbc43015767/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

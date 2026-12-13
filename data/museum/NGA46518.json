@@ -1,0 +1,49 @@
+{
+ "id": "NGA46518",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1963.10.43",
+ "url": "https://www.nga.gov/artworks/46518-portrait-of-a-man",
+ "title": "Portrait of a Man",
+ "date": "c. 1845",
+ "y0": 1845,
+ "y1": 1845,
+ "culture": [
+  "French"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 40.6 x 32.3 cm (16 x 12 11/16 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.406,
+   "width": 0.32299999999999995
+  }
+ },
+ "desc": "The artwork is a portrait of a man shown from the waist up, positioned slightly to the side with his head turned toward the viewer. He has dark hair that is combed to the side and a beard framing his face. The man is wearing a dark, double-breasted coat with a high collar and a black cravat. His left hand is tucked into his coat. The background is a muted, earthy tone.",
+ "prov": [
+  "(Sale, Hôtel Drouot, Paris, 23 February 1925, no. 111). (Sale, Hôtel Drouot, Paris, 3 December 1925, no. 101). A. Devilder. (Galerie Joseph Allard, Paris); sold 16 June 1926 to Chester Dale [1883-1962], New York; bequest 1963 to NGA."
+ ],
+ "ins": [
+  "lower left, scratched into the paint with the handle of a brush: F. Millet"
+ ],
+ "exh": [
+  "100 Years of French Portraits from the Chester Dale Collection, Museum of French Art, New York, 1928, no. 6",
+  "The Chester Dale Bequest, National Gallery of Art, Washington, D.C., 1965, unnumbered checklist."
+ ],
+ "dyk": "",
+ "credit": "Chester Dale Collection",
+ "creators": [
+  {
+   "description": "Jean-François Millet (1814–1875)",
+   "role": "painter",
+   "attr": "Jean-François Millet",
+   "birth_year": "1814",
+   "death_year": "1875"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/b9dfb7cf-204d-45d6-9f8f-ecc088ab2686/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

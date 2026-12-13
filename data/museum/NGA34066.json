@@ -1,0 +1,50 @@
+{
+ "id": "NGA34066",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1947.17.18",
+ "url": "https://www.nga.gov/artworks/34066-sarah-blake-sturgis",
+ "title": "Sarah Blake Sturgis",
+ "date": "1835",
+ "y0": 1835,
+ "y1": 1835,
+ "culture": [
+  "American"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 61.3 x 46 cm (24 1/8 x 18 1/8 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.613,
+   "width": 0.46
+  }
+ },
+ "desc": "The image depicts a woman facing forward, slightly angled to her left. She has fair skin, rosy cheeks, dark eyes, red lips, and brown curly hair. She wears a teal dress with a lace scarf, and a teal headband. The background is a dark solid color.",
+ "prov": [
+  "Samuel Parkman Sturgis [1803-1877], brother of the sitter, Canton, China; his brother, James Sturgis [1822-1888], Boston; his son, Charles Wilkins Sturgis [1849-1913], Boston. (Rose M. de Forest [Mrs. Augustus F. de Forest], New York); purchased 10 October 1921 by Thomas B. Clarke [1848 1931], New York; his estate; sold as part of the Clarke collection on 29 January 1936, through (M. Knoedler & Co., New York), to The A.W. Mellon Educational and Charitable Trust, Pittsburgh; gift 1947 to NGA."
+ ],
+ "ins": [
+  "lower center reverse: Fr. Alexander Pinxet 1835"
+ ],
+ "exh": [
+  "Exhibition of Paintings by Early American Portrait Painters, The Union League Club, New York, November 1921, no. 13.",
+  "A Loan Exhibition of Paintings by Early American Portrait Painters, The Century Association, New York, 1926, no. 7.",
+  "Portraits by Early American Artists of the Seventeenth, Eighteenth and Nineteenth Centuries, Collected by Thomas B. Clarke, Philadelphia Museum of Art, 1928-1931, unnumbered and unpaginated catalogue, as Sarah Blake Sturgis."
+ ],
+ "dyk": "",
+ "credit": "Andrew W. Mellon Collection",
+ "creators": [
+  {
+   "description": "Francis Alexander (1800–1880)",
+   "role": "painter",
+   "attr": "Francis Alexander",
+   "birth_year": "1800",
+   "death_year": "1880"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/cb038ed7-90e6-44f9-8fdf-fd37a518eba9/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

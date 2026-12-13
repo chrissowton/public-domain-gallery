@@ -1,0 +1,44 @@
+{
+ "id": "NGA1195",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1942.9.56",
+ "url": "https://www.nga.gov/artworks/1195-david-anderson",
+ "title": "David Anderson",
+ "date": "1790",
+ "y0": 1790,
+ "y1": 1790,
+ "culture": [
+  "Scottish"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 152.5 x 107.5 cm (60 1/16 x 42 5/16 in.)",
+ "dims": {
+  "unframed": {
+   "height": 1.525,
+   "width": 1.075
+  }
+ },
+ "desc": "The artwork is a portrait showing a man from the waist up. He stands with his body turned slightly to the side, his left hand holding a hat at his side, and his right hand tucked into his waistcoat. He has light-colored hair, styled smoothly back, and his facial features are serene and composed. He is dressed in a dark, double-breasted coat over a white shirt with a high collar. The background features a warm, earthy palette with subtle hints of foliage. The lighting focuses on the man's face, creating a contrast with the darker surroundings.",
+ "prov": [
+  "Painted for Warren Hastings [1732-1818], Daylesford House, Gloucestershire, probably upon whose death it was returned to the sitter; by descent to Captain David Anderson [1867-1944], Bourhouse, Dunbar, East Lothian [Scotland]. (Dott & Co., Edinburgh); sold 1900 to (P. & D. Colnaghi & Co., London); purchased October 1903 by Dr. Eissler [probably one of the brothers, Dr. Gottfried Eissler, 1862-1924, or Dr. Hermann Eissler, 1860-1953, both Vienna]. purchased c. 1924 by Joseph E. Widener, Elkins Park, Pennsylvania; inheritance from Estate of Peter A.B. Widener by gift through power of appointment of Joseph E. Widener, after purchase by funds of the Estate; gift 1942 to NGA."
+ ],
+ "ins": [],
+ "exh": [],
+ "dyk": "",
+ "credit": "Widener Collection",
+ "creators": [
+  {
+   "description": "Sir Henry Raeburn (1756–1823)",
+   "role": "painter",
+   "attr": "Sir Henry Raeburn",
+   "birth_year": "1756",
+   "death_year": "1823"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/4a266eb3-3e68-4903-b5a3-6513110d3d0b/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

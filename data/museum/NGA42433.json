@@ -1,0 +1,46 @@
+{
+ "id": "NGA42433",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1953.5.30",
+ "url": "https://www.nga.gov/artworks/42433-henry-teller",
+ "title": "Henry Teller",
+ "date": "c. 1835",
+ "y0": 1835,
+ "y1": 1835,
+ "culture": [
+  "American"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 84.7 x 68.5 cm (33 3/8 x 26 15/16 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.847,
+   "width": 0.685
+  }
+ },
+ "desc": "The image depicts the upper half of a seated man with fair complexion, blue eyes, light brown hair styled neatly, and a composed expression. He is dressed in a dark suit with a high-collared white shirt and a black cravat. The man's right arm rests on the chair's arm, while his left hand holds a quill pen. In the background, there is a stack of papers.",
+ "prov": [
+  "Recorded as from Fishkill, New York. Purchased from a collateral member of the sitter's family by (Thurston Thacher, Hyde Park, New York), by whom sold in 1949 to Edgar William and Bernice Chrysler Garbisch; gift to NGA, 1953."
+ ],
+ "ins": [],
+ "exh": [
+  "Extended loan for use by Ambassador Strauz-Hupe, U.S. Embassy residence, Brussels, Belgium, 1972-1977."
+ ],
+ "dyk": "",
+ "credit": "Gift of Edgar William and Bernice Chrysler Garbisch",
+ "creators": [
+  {
+   "description": "Ammi Phillips (1788–1865)",
+   "role": "painter",
+   "attr": "Ammi Phillips",
+   "birth_year": "1788",
+   "death_year": "1865"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/4278f612-1aae-4c93-983c-9e3b282a847e/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

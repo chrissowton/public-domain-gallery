@@ -1,0 +1,49 @@
+{
+ "id": "NGA30217",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1943.11.7",
+ "url": "https://www.nga.gov/artworks/30217-alexander-arnold-hannay",
+ "title": "Alexander Arnold Hannay",
+ "date": "c. 1896",
+ "y0": 1896,
+ "y1": 1896,
+ "culture": [
+  "American"
+ ],
+ "tech": "oil on wood",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 22.3 x 13.3 cm (8 3/4 x 5 1/4 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.223,
+   "width": 0.133
+  }
+ },
+ "desc": "The image shows a person standing upright, facing slightly to the right. The person has indistinct facial features with a mustache and medium-length dark hair, wearing a dark overcoat and trousers with a white collar. The hands are clasped together in front. The background has a textured beige wall and dark floor, with a reddish-brown object partially visible on the right side.",
+ "prov": [
+  "The sitter, Alexander Arnold Hannay, London, until at least 1912. (Chester H. Johnson Gallery, Chicago); sold May 1929 to Lessing Julius Rosenwald, Jenkintown, Pennsylvania; gift 1943 to NGA."
+ ],
+ "ins": [
+  "center left with the artist's butterfly mark"
+ ],
+ "exh": [
+  "Loan Collection of the Works by James McNeill Whistler, National Gallery of British Art (now Tate Gallery), London, 1912, no. 13, as Portrait.",
+  "Etchings, lithographs, original drawings, and autograph letters by James A. McNeill Whistler, 1834-1903: lent by Lessing J. Rosenwald, Esq, Free Library of Philadelphia, 1931, unnumbered and unillustrated leaflet."
+ ],
+ "dyk": "",
+ "credit": "Rosenwald Collection",
+ "creators": [
+  {
+   "description": "James McNeill Whistler (1834–1903)",
+   "role": "painter",
+   "attr": "James McNeill Whistler",
+   "birth_year": "1834",
+   "death_year": "1903"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/c421aaf0-d32b-48ea-a871-9b42afc920b2/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

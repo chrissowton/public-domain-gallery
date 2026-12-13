@@ -1,0 +1,51 @@
+{
+ "id": "NGA3158",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1942.13.1",
+ "url": "https://www.nga.gov/artworks/3158-henry-pratt",
+ "title": "Henry Pratt",
+ "date": "1815",
+ "y0": 1815,
+ "y1": 1815,
+ "culture": [
+  "American"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 91.8 x 73.5 cm (36 1/8 x 28 15/16 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.9179999999999999,
+   "width": 0.735
+  }
+ },
+ "desc": "The artwork is a portrait depicting a man shown from the waist up. He is seated and positioned slightly to the right, with his right arm resting on a surface. He has light skin, short hair, and a receding hairline. He is wearing a dark coat over a white shirt with a high collar. The background is dark, with a hint of a column on the right side.",
+ "prov": [
+  "The sitter's granddaughter, Maria Fennell [c. 1800-1880], Philadelphia; her niece, Rosalie Vallance Tiers Jackson [Mrs. Charles P. Jackson, 1852-1944], Jupiter, Florida; given 1915 to her nephew, Clarence Van Dyke Tiers [1869-1959], Oakmont, Pennsylvania, and Daytona Beach, Florida; gift 1942 to NGA."
+ ],
+ "ins": [],
+ "exh": [
+  "Loan Exhibition of Historical Portraits, Pennsylvania Academy of the Fine Arts, Philadelphia, no. 350.",
+  "American Paintings, National Gallery of Art, Washington, D.C., 1943.",
+  "[Exhibition], Ohio University, Athens, Ohio, 1954.",
+  "Famous Americans, Washington County Museum of Fine Arts, Hagerstown, Maryland, 1955, no cat.",
+  "Thomas Sully 1783-1872, Bedford Gallery, Longwood College, Farmville, Virginia, 1973, no. 6.",
+  "Extended loan for use by the Ambassador, U.S. Embassy residence, East Berlin, East Germany, 1974-1977."
+ ],
+ "dyk": "",
+ "credit": "Gift of Clarence Van Dyke Tiers",
+ "creators": [
+  {
+   "description": "Thomas Sully (1783–1872)",
+   "role": "painter",
+   "attr": "Thomas Sully",
+   "birth_year": "1783",
+   "death_year": "1872"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/4b3603f3-e765-4a26-93bc-4af1c26cf103/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}
