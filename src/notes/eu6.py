@@ -1,0 +1,46 @@
+N={}
+def sp(x,y,r,t,d): return dict(x=x,y=y,r=r,t=t,d=d)
+J=["Wikipedia: Jan Matsys","https://en.wikipedia.org/wiki/Jan_Matsys"]
+def W(q,*extra): return [["Wikidata: "+q,"https://www.wikidata.org/wiki/"+q]]+list(extra)
+
+N['Q97070203']=dict(src=W('Q97070203',["Wikipedia: Flora (Jan Massys)","https://en.wikipedia.org/wiki/Flora_(Jan_Massys)"],J),about="""Flora, the Roman goddess of flowers and plenty, reclines at ease in a garden, lifting a little bunch of red and white carnations. Behind her spreads a wide view of the river Scheldt and the port of Antwerp.
+The calm picture reads as an allegory of a peaceful and prosperous city that the goddess seems to bless. Jan Massys, son of the leading Antwerp painter Quentin Massys, was admired for nudes with the elegance of the French school of Fontainebleau. The panel of 1559 is in the Hamburger Kunsthalle; his brother Cornelis may have painted the view.""",spots=[
+sp(.2,.1,.08,"Carnations","The flowers are held up so that they float against the landscape. Carnations carried meanings of love and good fortune, wishes that extend from the goddess to the city below."),
+sp(.22,.42,.17,"Antwerp on the Scheldt","The distant skyline is a portrait of the great trading port. Cornelis Massys, a specialist in landscape, is a possible author of this part of the picture."),
+sp(.76,.18,.12,"Pale idealised face","The smooth skin, high forehead and elaborate hair follow a courtly ideal of beauty. This refined manner links Massys with artists working for the French court."),
+sp(.54,.72,.17,"Red drapery","The broad sweep of red cloth is the strongest colour in the composition. It anchors the pale figure and leads the eye along the length of the bench.")])
+
+N['Q18600846']=dict(src=W('Q18600846',["Wikipédia: Vénus de Cythère","https://fr.wikipedia.org/wiki/V%C3%A9nus_de_Cyth%C3%A8re"],J),about="""Venus, goddess of love, reclines on a terrace beside a vase of flowers, decked in jewels and a veil so fine that it hides nothing. Beyond the balustrade lie a garden, a coastal city and the sea.
+Jan Massys painted the picture in 1561. He had been banished from Antwerp in 1544 for his religious beliefs, spent time in Genoa, and returned before the end of 1555. The city in the distance has been identified as Genoa, while the elongated elegance recalls the Fontainebleau school. It now belongs to the Nationalmuseum in Stockholm.""",spots=[
+sp(.75,.28,.2,"City by the sea","The harbour city and mountains have been identified as Genoa, a memory of the painter's years abroad. Its buildings are rendered in fine, cool detail."),
+sp(.24,.77,.11,"Vase of flowers","Roses and other blooms were attributes of Venus. The still life also shows the precise observation that Flemish painters brought to mythological subjects. Roses in particular had long been linked with love."),
+sp(.23,.14,.1,"Jewelled coiffure","The braided hair, pearls and gold bands present the goddess as a lady of fashion. Such ornaments stress refinement as much as myth. Pearls were also traditionally associated with Venus herself."),
+sp(.68,.6,.14,"Terrace and fountain","The stone balustrade and garden architecture separate the foreground from the landscape. They frame an ordered, courtly world fit for the goddess of the island of Cythera.")])
+
+N['Q50322531']=dict(src=W('Q50322531',["Wikipedia (Dutch): Bij de belastingontvanger","https://nl.wikipedia.org/wiki/Bij_de_belastingontvanger"],J),about="""A country family has come to pay its dues. Behind a table heaped with ledgers and coins sits the tax farmer with a young woman, while the peasants offer a basket of eggs and a hen in place of money.
+The argument is plain in the gestures, and a child holds up an egg towards the viewer. A payment in the open book is dated 6 August 1539, which is probably when Jan Massys painted the scene. Its satire of money and dealing follows the genre pictures of his father's workshop. It is in Dresden.""",spots=[
+sp(.19,.68,.13,"The ledger","The open account book records payments, and its date of 1539 helps to place the picture. Columns of figures are the collector's weapon against the family."),
+sp(.82,.42,.12,"Old peasant woman","Her weathered face, browned by work in the fields, contrasts with the pale young woman across the table. She appears to be arguing her case."),
+sp(.73,.82,.12,"Eggs and hen","Lacking cash, the family tries to settle in kind. The boy showing an egg invites the viewer to judge whether the offer is fair. The quarrel over its value is left unresolved."),
+sp(.22,.34,.13,"Tax farmer","Tax collection was often leased to private individuals who profited from what they gathered, a practice that made such officials targets for satire. Their faces are painted with a pointed, comic sharpness.")])
+
+N['Q29648835']=dict(src=W('Q29648835',J),about="""Judith stands against a dark background, calm and elaborately dressed only in drapery and jewels, a sword hand below and the severed head of Holofernes beside her. Her face shows no triumph.
+The story comes from the Book of Judith, in which a widow saves her besieged town by charming the enemy general and killing him. Sixteenth-century painters often made her both a model of courage and a warning about the power of beauty. Jan Massys, known for his polished nudes, painted this panel around 1543. It is in the Louvre.""",spots=[
+sp(.82,.6,.13,"Head of Holofernes","The dark, bearded head is set in shadow and held almost quietly. Its stillness contrasts with the violence of the story, which is never shown."),
+sp(.46,.2,.13,"Serene face","The smooth oval features and lowered eyes are idealised. This cool refinement is close to the manner associated with the French court at Fontainebleau. Nothing in her expression betrays the deed just done."),
+sp(.45,.82,.17,"Red and white drapery","The folds of cloth give the only strong colour against the pale skin and black ground, concentrating attention on the figure in the centre. Pale skin and dark ground intensify one another."),
+sp(.5,.07,.12,"Dark background","Removing all setting turns a narrative into an image for contemplation. It also lets the painter show off his soft modelling of light. The result feels closer to a portrait than to drama.")])
+
+N['Q27982660']=dict(src=W('Q27982660',J),about="""Peasants crowd round a table with a jug, a fish and a bagpipe player, grinning, pointing and leaning on one another. Their faces are pushed close to the surface, so that the viewer seems to share the bench.
+Merry companies like this were popular in sixteenth-century Antwerp, where comic scenes of drinking and music often carried a moral about folly. Jan Massys painted this one in 1564, after returning from a long exile, developing the satirical types that his father Quentin had helped to introduce. It is in the Kunsthistorisches Museum in Vienna.""",spots=[
+sp(.12,.55,.14,"Bagpiper","The bagpipe was the instrument of village feasts and in art often carried a bawdy or foolish meaning. The player in red adds noise to the scene."),
+sp(.6,.75,.11,"Jug","The large earthenware jug stands at the centre of the table, the source of the good humour and a reminder of the dangers of drink. Such hints of excess would not have been missed."),
+sp(.46,.25,.13,"Grinning old man","Exaggerated expressions are the real subject. Such studies of age and merriment descend from the grotesque heads that fascinated painters of the period. Laughter here shades easily into caricature."),
+sp(.82,.87,.1,"Fish on the table","The plain food is painted with care. A fish and an onion suggest a simple meal, far from the refined banquets of mythological painting. Nothing about the table suggests wealth or ceremony.")])
+
+N['Q2892964']=dict(src=W('Q2892964',["Wikipedia: The Money Changer and His Wife","https://en.wikipedia.org/wiki/The_Moneylender_and_His_Wife"],["Wikipedia: Quentin Matsys","https://en.wikipedia.org/wiki/Quentin_Matsys"]),about="""A man weighs coins and jewels with close attention. Beside him his wife turns the page of a devotional book, but her eyes have strayed to the gold. Shelves behind them hold papers, fruit and vessels.
+The couple are prosperous burghers of Antwerp in 1514, when the city was becoming a centre of international trade that needed money changers. The picture invites the viewer to weigh worldly wealth against piety. It inspired followers such as Marinus van Reymerswaele to take up the theme. Quentin Massys's panel is in the Louvre.""",spots=[
+sp(.53,.88,.09,"Convex mirror","The small round mirror reflects a window and a figure outside the picture, extending the room towards the viewer. It is a favourite device of Netherlandish painting."),
+sp(.72,.8,.13,"Prayer book","The open page shows the Virgin and Child. The wife's hand is still on the leaf while her attention drifts to the money. The sacred image competes directly with the coins."),
+sp(.3,.55,.11,"Balance scales","The delicate weighing of coins was part of the trade, since gold pieces of many countries varied. It also recalls the weighing of souls. Fine balances were essential tools in a trading port."),
+sp(.45,.12,.2,"Shelves","The objects behind the couple are painted as a still life in their own right and may carry hints about mortality and temptation. Such details invite slow and careful looking.")])
