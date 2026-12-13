@@ -57,7 +57,7 @@ sp(.5,.75,.18,"Plan in the snow","White snow covers the ground, and the ground p
 sp(.52,.13,.13,"Virgin above","A half figure in an oval of cloud looks down from the top. She is the source of the wonder and the person to whom the new church is dedicated.")])
 
 A('Q3428042','en:Corciano Altarpiece',"""The Virgin rises in a double oval of light among seraphim and angels, above the twelve apostles gathered in a golden valley.
-Perugino painted this Assumption in 1513 for the high altar of the parish church at Corciano, near Perugia, where it remains. Mary stands with her weight on one leg inside the glory, flanked in perfect symmetry. Below, only Thomas kneels apart from the others. The painter reused many drawings from earlier works, including angels from a Baptism in another altarpiece.""",[
+Perugino painted this Assumption in 1513 for the high altar of the parish church at Corciano, near Perugia, where it remains. Mary stands with her weight on one leg inside the glory, flanked in perfect symmetry. Below, only Thomas kneels apart from the others. The painter reused many drawings from earlier works, including angels from a Baptism in another altarpiece. The colouring is clear and gentle.""",[
 sp(.5,.23,.16,"Mary in glory","She stands lightly in a mandorla edged with red seraph heads, hands joined and eyes raised. Her blue mantle makes a clear, strong shape against the pale light."),
 sp(.18,.38,.14,"Angels","Angels pray and play instruments on small clouds at either side. Their slender, dancing poses are repeated from one side to the other to give an easy rhythm."),
 sp(.45,.83,.14,"Kneeling Thomas","One apostle drops to his knees among those who stand. Tradition told that Thomas received the Virgin's girdle as proof that she had been taken up bodily."),
@@ -78,14 +78,14 @@ sp(.18,.67,.1,"Saint Sebastian","The young martyr, bound and pierced, stands in 
 sp(.5,.93,.2,"Predella scenes","A band of small narratives runs along the base, from the Annunciation and Nativity onwards. They could be read at close range by worshippers near the altar.")])
 
 A('Q3698237','en:Crucifixion with Saint Mary Magdalene (Signorelli)',"""Christ hangs on a high cross while Mary Magdalene, in red, kneels at its foot, with mourners and soldiers in a landscape by the sea behind.
-This canvas by Luca Signorelli is usually dated around 1502 to 1505 and held to be a late work of his own. It came to the Florentine collections from a suppressed religious house and was first given to Andrea del Castagno; scholars have since argued both for Signorelli and for an assistant. It now belongs to the Uffizi.""",[
+This canvas by Luca Signorelli is usually dated around 1502 to 1505 and held to be a late work of his own. It came to the Florentine collections from a suppressed religious house and was first given to Andrea del Castagno; scholars have since argued both for Signorelli and for an assistant. It now belongs to the Uffizi. The sea and sky are calm.""",[
 sp(.5,.3,.18,"The crucified","The body is firmly modelled, its muscles clearly drawn, and stands out dark against the pale sky. The painter was famed for his study of human anatomy."),
 sp(.22,.75,.18,"Mary Magdalene","Kneeling with long hair and a red robe, she turns her face up to Christ. Her large figure in the foreground leads the viewer into the scene."),
 sp(.57,.92,.1,"Skull","A skull lies at the foot of the cross. It refers to Golgotha, the place of the skull, and by tradition to the burial of Adam there."),
 sp(.82,.45,.15,"Small figures","Behind the cross, tiny groups tell of what happens around the death, including mourners bearing the body, set among rocks above the water. They give the scene great depth.")])
 
 A('Q3842435','en:Madonna and Child with the Holy Trinity and Two Saints',"""The Virgin sits enthroned with the Child between two archangels, with the Holy Trinity above and two learned bishops seated below.
-Luca Signorelli painted this in 1510 for a confraternity of the Trinity in Cortona, his native town, which cared for pilgrims. The archangels are Michael and Gabriel, and the doctors of the church below are Augustine and Athanasius, both known for writing on the Trinity. Small scenes from its base are kept separately. The altarpiece is now in the Uffizi.""",[
+Luca Signorelli painted this in 1510 for a confraternity of the Trinity in Cortona, his native town, which cared for pilgrims. The archangels are Michael and Gabriel, and the doctors of the church below are Augustine and Athanasius, both known for writing on the Trinity. Small scenes from its base are kept separately. The altarpiece is now in the Uffizi. The crowded design is carefully balanced.""",[
 sp(.5,.14,.14,"The Trinity","God the Father holds the cross with the crucified Son, and the dove of the Spirit completes the three. This is the doctrine to which the brotherhood was devoted."),
 sp(.5,.45,.16,"Virgin and Child","Mary holds the lively infant at the centre of the crowded design. Her red dress and blue mantle anchor the composition. He holds a staff and watches calmly."),
 sp(.18,.33,.16,"Archangel Michael","In armour, with wings behind, he stands at one side of the throne. Opposite him Gabriel bears the lily of the Annunciation. Their vestments are painted in rich colour."),
@@ -99,7 +99,7 @@ sp(.67,.47,.13,"Youths behind","Unclothed figures sit among the rocks. Such stud
 sp(.5,.93,.18,"Original frame","The thick wreath of gilded foliage is part of the work as first made. It shows how Florentine round pictures were presented as precious objects in the home.")])
 
 A('Q3873242','en:Birth of John the Baptist (Signorelli)',"""In a dim room, women tend the newborn and his mother while an old man at the side writes, lit sharply from one direction.
-Luca Signorelli painted this small wide panel around 1485 to 1490 as part of the base of an altarpiece, which has been linked with the one he made for Sant'Onofrio in Perugia. Its handling is unusually rapid for him, and it is noted as an experiment in dramatic lighting. The Louvre bought it on the art market in 1824.""",[
+Luca Signorelli painted this small wide panel around 1485 to 1490 as part of the base of an altarpiece, which has been linked with the one he made for Sant'Onofrio in Perugia. Its handling is unusually rapid for him, and it is noted as an experiment in dramatic lighting. The Louvre bought it on the art market in 1824. The figures are small but solid.""",[
 sp(.88,.62,.13,"Zacharias writing","The child's father, struck dumb until then, bends over a tablet to write that the boy is to be called John, as the Gospel of Luke relates."),
 sp(.34,.55,.14,"Woman in red","A figure in a red dress stoops in the middle of the room, busy with the care that follows a birth. Her broad form catches the strongest light."),
 sp(.62,.4,.12,"Standing attendant","A slender woman in pale dress stands upright among the bending figures, her outline sharp against the shadowed wall. Her pale dress catches the eye at once."),
@@ -120,7 +120,7 @@ sp(.78,.25,.18,"Joseph","The old man leans in, in a warm golden cloak, with a ge
 sp(.5,.88,.16,"Books on the floor","More volumes lie open in the foreground, painted in sharp perspective. They seem to project towards the viewer and add to the theme of learning.")])
 
 A('Q3618185','en:Annunciation (Signorelli)',"""The angel strides in with raised hand towards the Virgin, who stands in a richly decorated portico, while God the Father appears in the sky.
-Luca Signorelli signed and dated this panel in 1491. It was painted for Volterra, where it remains in the civic picture gallery. Gabriel's wings are set with peacock feathers, a mark of his rank among angels, and Mary bows her head in acceptance. From above, among a ring of child angels, God sends the dove of the Holy Spirit.""",[
+Luca Signorelli signed and dated this panel in 1491. It was painted for Volterra, where it remains in the civic picture gallery. Gabriel's wings are set with peacock feathers, a mark of his rank among angels, and Mary bows her head in acceptance. From above, among a ring of child angels, God sends the dove of the Holy Spirit. The setting is splendid.""",[
 sp(.24,.66,.18,"Gabriel","The angel arrives with swirling ribbons and drapery, caught in full movement. His energy contrasts sharply with the restraint of the woman he addresses."),
 sp(.78,.62,.17,"The Virgin","Standing back within her porch, Mary lowers her eyes and draws in her hand. The pose expresses modest surprise giving way to consent. Her blue mantle falls in long folds."),
 sp(.22,.17,.17,"God the Father","A burst of gold and small figures opens in the upper corner. From it the message and the dove travel diagonally down towards Mary."),
@@ -134,7 +134,7 @@ sp(.5,.14,.2,"Painted reliefs","Above the circle, figures in grisaille imitate c
 sp(.5,.9,.22,"Flowering ground","Small plants are scattered across the grass in careful detail. Such flowers often carry meanings linked with the Virgin and her son. The meadow seems fresh and springlike.")])
 
 A('Q19947784','fr:La Vierge de miséricorde avec les saints Sébastien et Bernardin de Sienne',"""The Virgin spreads her cloak over kneeling men and women, flanked by Saint Sebastian and Saint Bernardino, with angels above.
-Luca Signorelli painted this around 1490, in a panel with an arched top and a dark starry ground. The image of the Virgin of Mercy, whose open mantle shelters the faithful, was often used by brotherhoods and towns seeking protection, especially from plague. Sebastian was a chief defender against that disease. The work is shown in the diocesan museum of Pienza.""",[
+Luca Signorelli painted this around 1490, in a panel with an arched top and a dark starry ground. The image of the Virgin of Mercy, whose open mantle shelters the faithful, was often used by brotherhoods and towns seeking protection, especially from plague. Sebastian was a chief defender against that disease. The work is shown in the diocesan museum of Pienza. The message is one of shelter.""",[
 sp(.5,.3,.14,"Virgin of Mercy","Tall and frontal, Mary looks down with hands joined while her cloak is held open. Her size compared with the worshippers expresses her power to protect."),
 sp(.25,.5,.15,"Saint Sebastian","Nearly naked and pierced by arrows, the young martyr stands beside her. Those who feared plague turned to him, since its stroke was likened to an arrow."),
 sp(.75,.45,.15,"Saint Bernardino","The gaunt friar in grey holds a tablet with the monogram of the name of Jesus, which he urged the faithful to honour in his sermons."),
@@ -148,7 +148,7 @@ sp(.5,.62,.14,"Dark tomb","The open grave forms a shadowed centre among the apos
 sp(.3,.82,.2,"Apostles","Large figures in red, green and gold kneel and stand, some gazing up and others into the tomb. Their warm colours glow out of deep shade.")])
 
 A('Q3627381','en:Panciatichi Assumption',"""The Virgin sits on clouds held up by child angels, while below the apostles gather in astonishment around the stone tomb.
-Andrea del Sarto painted this around 1522 to 1523 for Bartolomeo Panciatichi, who meant it for an altar in a French church at Lyon, but the finished work stayed in Italy. The painter used the same composition again in 1526 for another patron. It later passed through the Salviati family and the grand ducal collections, and hangs in the Palazzo Pitti.""",[
+Andrea del Sarto painted this around 1522 to 1523 for Bartolomeo Panciatichi, who meant it for an altar in a French church at Lyon, but the finished work stayed in Italy. The painter used the same composition again in 1526 for another patron. It later passed through the Salviati family and the grand ducal collections, and hangs in the Palazzo Pitti. The scene is warm in colour.""",[
 sp(.5,.2,.16,"Virgin among clouds","Wrapped in red and dark blue, she raises her hands in prayer as she ascends. A warm glow surrounds her against the gathering dark. Her gaze is lifted upwards."),
 sp(.82,.22,.14,"Angels with tablets","At the sides young angels hold panels and bear up the clouds. The blank tablets were perhaps meant to carry a signature, the donor's name and a date."),
 sp(.5,.72,.15,"Tomb slab","The apostles look into and across the empty sarcophagus. Its hard, plain stone contrasts with the soft vapour above it. Their gestures express surprise and devotion."),
@@ -176,7 +176,7 @@ sp(.63,.55,.11,"The king","James the Third kneels in ermine and red, with a sain
 sp(.87,.55,.11,"The queen","Margaret kneels at her prayer desk, attended by an armoured saint with a banner. Her richly jewelled dress is painted with Flemish precision. Her crown marks her royal rank.")])
 
 A('Q17036232','en:Triptych with Scenes from the Life of the Virgin',"""Four scenes under painted stone arches show the Annunciation, the Visitation, the Adoration of the Angels and the Adoration of the Magi.
-Dieric Bouts painted this around 1445. It was in the Spanish royal collection by the reign of Philip the Second, recorded at the Escorial in 1584, and moved to the Prado in 1839. The two outer panels once worked as hinged wings, though all are now set together in one fixed frame. The carved looking arches carry further small scenes.""",[
+Dieric Bouts painted this around 1445. It was in the Spanish royal collection by the reign of Philip the Second, recorded at the Escorial in 1584, and moved to the Prado in 1839. The two outer panels once worked as hinged wings, though all are now set together in one fixed frame. The carved looking arches carry further small scenes. The colours are clear and bright.""",[
 sp(.14,.62,.11,"Annunciation","The angel greets Mary in a vaulted chapel. Her deep blue dress marks her out, and she will appear in it again in each following scene."),
 sp(.37,.62,.11,"Visitation","Out of doors, Elizabeth greets her kinswoman before a winding road and a castle. The open landscape contrasts with the enclosed room beside it."),
 sp(.63,.65,.11,"Adoration","Mary kneels before her newborn son with small angels, under a ruined shelter. The quiet act of worship turns the birth into a devotion."),
@@ -190,14 +190,14 @@ sp(.45,.12,.17,"Flying demons","Winged creatures swoop through a dark sky carryi
 sp(.18,.33,.17,"Burning rocks","Jagged cliffs and glowing openings form the landscape of punishment, a barren contrast to the garden on the other wing. Smoke and fire fill the hollows.")])
 
 A('Q18384768','en:The Ascension of the Elect (Bouts)',"""An angel leads the saved, newly risen and unclothed, through a flowering garden towards a tall fountain, while others rise into a bright cloud.
-Dieric Bouts painted this around 1470 as the wing opposite his Fall of the Damned, in a Last Judgment for the town hall of Louvain. Its imagery draws on Genesis, the Book of Revelation and a medieval tale of a journey through Purgatory and the earthly paradise. The central panel is lost. The painting is in Lille.""",[
+Dieric Bouts painted this around 1470 as the wing opposite his Fall of the Damned, in a Last Judgment for the town hall of Louvain. Its imagery draws on Genesis, the Book of Revelation and a medieval tale of a journey through Purgatory and the earthly paradise. The central panel is lost. The painting is in Lille. The mood is calm and hopeful.""",[
 sp(.33,.68,.15,"Angel guide","A winged figure in a heavy brocade cope, seen from behind, gathers the company and shows them the way with calm authority. His dark wings frame the scene."),
 sp(.67,.6,.16,"The elect","Slender figures walk quietly with hands joined, their faces serene. Their order and stillness answer the chaos of the other wing. Some turn to look upward."),
 sp(.37,.27,.12,"Fountain","A tall gothic fountain rises in the garden. It recalls the water of life and the river said to spring in paradise. Birds and water surround its base."),
 sp(.55,.08,.14,"Opening sky","At the top a radiant break in the clouds receives small figures borne upward, the final stage of the journey from earth to heaven.")])
 
 A('Q22262029','en:Martyrdom of Saint Erasmus (Bouts)',"""Saint Erasmus lies bound while men turn a windlass that draws out his entrails, as an emperor and courtiers watch in a quiet landscape.
-Dieric Bouts painted this triptych before 1464 for the collegiate church of Saint Peter in Louvain. Erasmus was a bishop martyred in the fourth century. Saint Jerome and Saint Bernard stand in the wings within the same continuous countryside. All nine figures keep a remarkable calm, which turns a brutal subject into an object for steady meditation.""",[
+Dieric Bouts painted this triptych before 1464 for the collegiate church of Saint Peter in Louvain. Erasmus was a bishop martyred in the fourth century. Saint Jerome and Saint Bernard stand in the wings within the same continuous countryside. All nine figures keep a remarkable calm, which turns a brutal subject into an object for steady meditation. The colours are clear and bright.""",[
 sp(.5,.78,.16,"The martyr","Stretched on a board with only a cloth at his hips, the saint shows no struggle. His composure presents suffering accepted through faith. The windlass stands directly above him."),
 sp(.58,.33,.13,"Emperor and court","Richly dressed observers, the emperor Diocletian among them, stand behind the frame of the windlass and look on without emotion. Their splendid clothes catch the light."),
 sp(.1,.45,.11,"Saint Jerome","In a cardinal's red robes, with a lion at his feet, the great scholar stands in one wing as a witness from a later age."),
@@ -211,14 +211,14 @@ sp(.1,.35,.11,"Frightened woman","At one edge an old woman in a white head cloth
 sp(.9,.35,.11,"Grinning onlooker","A man in a plumed hat, holding a violin, smiles at us as though enjoying the quarrel, a note of bitter comedy. He seems to know we are watching.")])
 
 A('Q3210847','en:Death of the Virgin (Christus)',"""The Virgin lies on a red bed surrounded by the apostles, while an angel flies outside and an open door looks onto a landscape.
-Petrus Christus, the leading painter of Bruges after Jan van Eyck, made this around 1460 to 1465. It is his largest surviving work. Above the bed, angels carry the soul upward beneath a red canopy. It was once lent to the National Gallery of Art in Washington and now belongs to the Timken Museum of Art in San Diego.""",[
+Petrus Christus, the leading painter of Bruges after Jan van Eyck, made this around 1460 to 1465. It is his largest surviving work. Above the bed, angels carry the soul upward beneath a red canopy. It was once lent to the National Gallery of Art in Washington and now belongs to the Timken Museum of Art in San Diego. The mood is grave and hushed.""",[
 sp(.13,.55,.14,"The dying Virgin","Pale in her white head cloth, Mary rests against the pillow. Those closest to her lean in, giving the scene an intimate hush. Her hands lie quietly on the coverlet."),
 sp(.67,.7,.17,"Dark robed apostle","A tall barefoot figure stands before the bed and turns in quiet speech. His long dark garment is a strong upright accent. He stands out sharply against the red."),
 sp(.38,.13,.16,"Angels and canopy","Red hangings are knotted above the bed while angels rise among them, taking the soul towards heaven as the body remains below. Their wings are dark against the light."),
 sp(.82,.35,.16,"Open doorway","Beyond the room a road and countryside appear in clear daylight, with a flying angel. The view connects the solemn chamber with the everyday world.")])
 
 A('Q17039684','en:Nødhavn Ved Norskekysten',"""A storm drives heavy seas into a rocky Norwegian harbour, where ships ride at anchor and people gather on the shore to watch.
-Hans Gude completed this large canvas in 1873. It won a gold medal at the World Exhibition in Vienna that year and was later shown in Berlin and Dresden. The Bremen art society bought it, and it passed to the city's art museum before being sold, partly for its great size. Gude reused several of its motifs in later pictures.""",[
+Hans Gude completed this large canvas in 1873. It won a gold medal at the World Exhibition in Vienna that year and was later shown in Berlin and Dresden. The Bremen art society bought it, and it passed to the city's art museum before being sold, partly for its great size. Gude reused several of its motifs in later pictures. The sea dominates the scene.""",[
 sp(.43,.57,.14,"Anchored ships","Tall masts sway in the swell within the shelter of the rocks. Their dark lines stand out sharply against the pale water and sky. Their sails are furled against the wind."),
 sp(.68,.87,.13,"Watchers ashore","Women, children and others stand on the landing and follow the rescue with anxious attention, giving human scale to the weather. Their red clothes catch the eye."),
 sp(.12,.87,.13,"Rowing boat","A small boat labours through the breaking waves near the shore. Its crew must pull hard against the force of the sea. Foam breaks around its bow."),
