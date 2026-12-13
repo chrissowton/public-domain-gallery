@@ -1,0 +1,51 @@
+{
+ "id": "NGA95",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1937.1.88",
+ "url": "https://www.nga.gov/artworks/95-se-ora-sabasa-garcia",
+ "title": "Señora Sabasa Garcia",
+ "date": "c. 1806/1811",
+ "y0": 1806,
+ "y1": 1811,
+ "culture": [
+  "Spanish"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 71 x 58 cm (27 15/16 x 22 13/16 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.71,
+   "width": 0.58
+  }
+ },
+ "desc": "Shown from the waist up in front of a black background, a young woman with pale white skin and curly brown hair looks directly out at us over her shoulder with her body angled to our left in this vertical portrait. She has dark brown eyes, a straight nose, smooth skin, and her pink lips are closed. Curls fall across her forehead but the rest of her hair is pulled up under a white lace scarf, called a mantilla. The mantilla is tucked under the wide orange and black shawl wrapped around her shoulders. She clasps her hands at her waist, and her hands and forearms are covered with long white gloves that disappear under the shawl.",
+ "prov": [
+  "The sitter [b. 1790] until her death; by inheritance to her goddaughter, Mariana García Soler, Madrid; after her death, sold by her husband Dr. Sota to Don José Joaquin Herrero, Madrid; Dr. James Simon [1851-1932], Berlin, by 1908; Count Paalen, Berlin; Heinrich Sklarz, Berlin, by 1923; (Duveen Brothers, Inc., London, New York, and Paris); purchased 21 February 1930 by Andrew W. Mellon, Pittsburgh and Washington; deeded 28 December 1934 to The A.W. Mellon Educational and Charitable Trust, Pittsburgh; gift 1937 to NGA."
+ ],
+ "ins": [],
+ "exh": [
+  "Porträtaustellung, Kaiser Friedrich Museens Verein, Berlin, 1908-09, no. 91, as Junge Madchen.",
+  "Loan Exhibition of Paintings by Goya, M. Knoedler & Co., Inc., New York, 1934, no. 8, repro.",
+  "A Century of Progress Exhibition of Paintings and Sculpture, The Art Institute of Chicago, 1934, no. 8.",
+  "Bilder von Menschen in der Kunst des Abendlandes, Staatliche Museen Preussischer Kulturbesitz, Berlin, 1980, no. 42, repro.",
+  "Goya: The Condesa de Chinchon and Other Paintings, Drawings, and Prints from Spanish and American Private Collections and the National Gallery of Art, National Gallery of Art, Washington, 1986-87 unpaginated brochure.",
+  "Goya 1746-1828, Museo del Prado, Madrid, 1996, no. 129, repro."
+ ],
+ "dyk": "",
+ "credit": "Andrew W. Mellon Collection",
+ "creators": [
+  {
+   "description": "Francisco Goya (1746–1828)",
+   "role": "painter",
+   "attr": "Francisco Goya",
+   "birth_year": "1746",
+   "death_year": "1828"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/f3ce4ceb-a752-4880-8615-0e6a87f34679/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

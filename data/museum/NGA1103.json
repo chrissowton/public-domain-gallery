@@ -1,0 +1,53 @@
+{
+ "id": "NGA1103",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1942.8.9",
+ "url": "https://www.nga.gov/artworks/1103-john-philip-de-haas",
+ "title": "John Philip de Haas",
+ "date": "1772",
+ "y0": 1772,
+ "y1": 1772,
+ "culture": [
+  "American"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 127 x 101.6 cm (50 x 40 in.)",
+ "dims": {
+  "unframed": {
+   "height": 1.27,
+   "width": 1.016
+  }
+ },
+ "desc": "The artwork depicts a seated man shown from the knees up. He is positioned slightly turned to his left, looking towards the viewer. His facial features include a fair complexion and dark, styled hair. He is dressed in 18th-century attire, wearing a brown coat with matching waistcoat and breeches, complemented by a white shirt with lace cuffs and a cravat. The man holds a sword with a decorative handle in his right hand. Beside him, there is a table covered with a green cloth, on which some books are placed. The background features a dark wall with a framed painting, and a red curtain partially visible on the left.",
+ "prov": [
+  "Sold in or before 1858 by the artist's niece Margaretta Angelica Peale [1795-1882] to the artist's granddaughter Mary Jane Peale [1827-1902]; bequeathed to her sister-in-law Louise Harriet Hubley Peale [Mrs. Edward Burd Peale, b. 1839]; her daughter, Anna Frances Peale Carrier [Mrs. Frederick Carrier, 1860-1924]; sold on 5 December 1922 to Thomas B. Clarke [1848-1931], New York; his estate; sold as part of the Clarke collection 29 January 1936, through (M. Knoedler & Co., New York), to The A. W. Mellon Educational and Charitable Trust, Pittsburgh; gift 1942 to NGA."
+ ],
+ "ins": [
+  "lower right: C. W. Peale pinxt:1772; on reverse: I.P.deHAAS AE 37 / Chas W. Peale PINX--1772"
+ ],
+ "exh": [
+  "Exhibition of Portraits by Early American Portrait Painters, The Union League Club, New York, 1923, no. 18.",
+  "A Loan Exhibition of the Earliest Known Portraits of Americans Painted in This Country by Painters of the Seventeenth and Eighteenth Centuries, Century Association, New York, 1925, no. 16.",
+  "A Loan Exhibition of Paintings by Early American Portrait Painters, The Century Association, New York, 1926, no. 16.",
+  "Portraits by Early American Artists of the Seventeenth, Eighteenth and Nineteenth Centuries, Collected by Thomas B. Clarke, Philadelphia Museum of Art, 1928-1931, unnumbered and unpaginated catalogue.",
+  "American Paintings, National Gallery of Art, Washington, D.C., 1943.",
+  "American Paintings from the Collection of the National Gallery of Art, Washington, D.C., 1948."
+ ],
+ "dyk": "",
+ "credit": "Andrew W. Mellon Collection",
+ "creators": [
+  {
+   "description": "Charles Willson Peale (1741–1827)",
+   "role": "painter",
+   "attr": "Charles Willson Peale",
+   "birth_year": "1741",
+   "death_year": "1827"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/e65af52e-e493-49b8-802e-8a061c959437/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}
