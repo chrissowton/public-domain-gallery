@@ -1,0 +1,49 @@
+{
+ "id": "NGA46484",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1963.10.9",
+ "url": "https://www.nga.gov/artworks/46484-portrait-of-a-young-girl",
+ "title": "Portrait of a Young Girl",
+ "date": "1850 or 1859",
+ "y0": 1850,
+ "y1": 1859,
+ "culture": [
+  "French"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 25.2 x 21 cm (9 15/16 x 8 1/4 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.252,
+   "width": 0.21
+  }
+ },
+ "desc": "This painting depicts a young woman from the chest upwards, seated in a slightly turned position to the left. She has pale skin, reddish-brown hair styled back in a low bun, green eyes, and small pink lips that are slightly turned up at the ends. She is wearing a patterned garment with a plaid design in pink, light blue, and brown, featuring white trim around the neckline, along with some small black buttons. The background is a mottled gray with shades of light yellow and pale blue. The painting is signed \"Corot\" and dated \"1859\" in the bottom left corner.",
+ "prov": [
+  "(Sale, Hôtel Drouot, Paris, 25 March 1922, no. 57); purchased by Frederick Manaud, Paris; (Dr. Alfred Gold [1874-1958], Berlin); sold 1926 to (Alex Reid & Lefèvre, Ltd., London); sold 1927 through (Hodebert, Paris) to Dr. Albert C. Barnes [1873-1951], Merion, Pennsylvania; sold to (Etienne Bignou, Paris); sold 8 May 1930 to Chester Dale [1883-1962], New York; bequest 1963 to NGA."
+ ],
+ "ins": [
+  "lower left: COROT / [1850 or 1859]"
+ ],
+ "exh": [
+  "Corot-Daumier, Museum of Modern Art, New York, 1930, no. 24, repro.",
+  "The Chester Dale Bequest, National Gallery of Art, Washington, D.C., 1965, unnumbered checklist."
+ ],
+ "dyk": "",
+ "credit": "Chester Dale Collection",
+ "creators": [
+  {
+   "description": "Jean-Baptiste-Camille Corot (1796–1875)",
+   "role": "painter",
+   "attr": "Jean-Baptiste-Camille Corot",
+   "birth_year": "1796",
+   "death_year": "1875"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/fc3a3540-c11f-4281-9baf-d357fa780f13/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

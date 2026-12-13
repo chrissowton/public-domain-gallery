@@ -1,0 +1,51 @@
+{
+ "id": "NGA1124",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1942.8.30",
+ "url": "https://www.nga.gov/artworks/1124-john-quincy-adams",
+ "title": "John Quincy Adams",
+ "date": "1824",
+ "y0": 1824,
+ "y1": 1824,
+ "culture": [
+  "American"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 61 x 51 cm (24 x 20 1/16 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.61,
+   "width": 0.51
+  }
+ },
+ "desc": "Shown from the chest up, a light-skinned man sits angled to our right and looking off in that direction against a golden brown background in this vertical portrait painting. The man has a high forehead under a receding hairline of gray-brushed light brown hair. His right eyebrow, to our left, is slightly cocked over hazel-brown eyes. His short nose is pointed and his pink lips closed over a set jaw. Snow-white folds of his cravat tuck into his high-collared ink-black coat. The rounded lower edge of the portrait fades against the background.",
+ "prov": [
+  "Henry Clay [1777-1852], Lexington, Kentucky; his son, James B. Clay [1817-1864], Lexington, Kentucky; his son, George H. Clay, Lexington, Kentucky; purchased March 1920 by Thomas B. Clarke [1848-1931], New York; his estate; sold as part of the Clarke collection 29 January 1936, through (M. Knoedler & Co., New York), to The A.W. Mellon Educational and Charitable Trust, Pittsburgh; gift 1942 to NGA."
+ ],
+ "ins": [],
+ "exh": [
+  "Exhibition of Portraits by Early American Portrait Painters, The Union League Club, New York, February 1924, no. 4.",
+  "Portraits by Early American Artists of the Seventeenth, Eighteenth and Nineteenth Centuries, Collected by Thomas B. Clarke, Philadelphia Museum of Art, 1928-1931, unnumbered and unpaginated catalogue.",
+  "American Paintings, National Gallery of Art, Washington, D.C., 1943.",
+  "American Paintings from the Collection of the National Gallery of Art, Washington, D.C., 1950.",
+  "American Paintings from the Collection of the National Gallery of Art, Washington, D.C., 1951.",
+  "American Paintings from the Collection of the National Gallery of Art, Washington, D.C., 1953."
+ ],
+ "dyk": "",
+ "credit": "Andrew W. Mellon Collection",
+ "creators": [
+  {
+   "description": "Thomas Sully (1783–1872)",
+   "role": "painter",
+   "attr": "Thomas Sully",
+   "birth_year": "1783",
+   "death_year": "1872"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/878db0d1-6589-4b2a-b442-133f3d854983/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

@@ -1,0 +1,51 @@
+{
+ "id": "NGA1130",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1942.8.36",
+ "url": "https://www.nga.gov/artworks/1130-zachariah-schoonmaker",
+ "title": "Zachariah Schoonmaker",
+ "date": "1815/1818",
+ "y0": 1815,
+ "y1": 1818,
+ "culture": [
+  "American"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 66.4 x 57 cm (26 1/8 x 22 7/16 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.664,
+   "width": 0.57
+  }
+ },
+ "desc": "The image shows a man depicted from the waist up, positioned slightly turned to the side yet facing the viewer directly. He has a composed expression with defined facial features, including a high forehead, strong eyebrows, prominent cheekbones, and a clean-shaven face. His hair is dark and curly, styled away from his forehead. He is dressed in a dark coat featuring a double-breasted design with gold buttons, complemented by a high-collared, white cravat intricately tied at his neck. In the background, there is a subtle, dark, greenish hue.",
+ "prov": [
+  "The sitter's son, Marius Schoonmaker [1811-1894]; his daughter, Ella Schoonmaker [Mrs. Henry D.] Darrow, St. Louis, Missouri; purchased 10 January 1923 by Thomas B. Clarke [1848-1931], New York; his estate; sold as part of the Clarke collection 29 January 1936, through (M. Knoedler & Co., New York), to The A. W. Mellon Educational and Charitable Trust, Pittsburgh; gift 1942 to NGA."
+ ],
+ "ins": [],
+ "exh": [
+  "Exhibition of the Earliest Known Portraits of Americans by Painters of the Seventeenth, Eighteenth and Nineteenth Centuries, The Union League Club, New York, March 1924, no. 18.",
+  "Portraits by Early American Artists of the Seventeenth, Eighteenth and Nineteenth Centuries, Collected by Thomas B. Clarke, Philadelphia Museum of Art, 1928-1931, unnumbered and unpaginated catalogue.",
+  "American Paintings, National Gallery of Art, Washington, D.C., 1943.",
+  "American Paintings from the Collection of the National Gallery of Art, Washington, D.C., 1947.",
+  "American Paintings from the Collection of the National Gallery of Art, Washington, D.C., 1948.",
+  "American Paintings from the Collection of the National Gallery of Art, Washington, D.C., 1949."
+ ],
+ "dyk": "",
+ "credit": "Andrew W. Mellon Collection",
+ "creators": [
+  {
+   "description": "John Vanderlyn (1775–1852)",
+   "role": "painter",
+   "attr": "John Vanderlyn",
+   "birth_year": "1775",
+   "death_year": "1852"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/c8629b33-8fe2-4bcf-8018-9755b236bdad/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

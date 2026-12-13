@@ -1,0 +1,50 @@
+{
+ "id": "NGA46509",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1963.10.34",
+ "url": "https://www.nga.gov/artworks/46509-ulysses",
+ "title": "Ulysses",
+ "date": "1827",
+ "y0": 1827,
+ "y1": 1827,
+ "culture": [
+  "French"
+ ],
+ "tech": "oil on canvas on wood",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 25.1 x 19.2 cm (9 7/8 x 7 9/16 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.251,
+   "width": 0.192
+  }
+ },
+ "desc": "This painting shows a man's upper body and his face, seen from below. The man is positioned in profile, facing the right side of the painting. He has light brown skin, a long, straight nose, a thick, dark beard, and curly dark hair extending from under a yellow helmet that is tipped upward on top of his head. The man is wearing a warm reddish-orange garment, and his left hand is in shadow, clenched against his chest. The background is a muted blend of yellows and greens, and the signature \"Ingres\" is visible in the lower right corner of the artwork.",
+ "prov": [
+  "Sold by Ingres to Etienne François Haro [1827-1897] on 13 October 1866; (Ingres sale, Hôtel Drouot, 6 May 1867, no. 32, bought in by Haro). Etienne François Haro [1827-1897] and his sons, Jules [1855-1892] and Henri Haro [1855-1911], Paris; (their sale, Galerie Sedelmeyer, Paris, 30-31 May 1892, no. 113). (Galerie Georges Bernheim, Paris); sold 1 June 1925 to Chester Dale [1883-1962], New York; bequest to NGA."
+ ],
+ "ins": [
+  "probably falsely inscribed lower right, in black paint: Ingres"
+ ],
+ "exh": [
+  "Tableaux, études peintes, dessins et croquis de J.-A.-D. Ingres, Ecole des Beaux-Arts, Paris, 1867, no 74",
+  "100 Years of French Portraits from the Chester Dale Collection, Museum of French Art, New York, 1928, no. 2",
+  "The Chester Dale Bequest, National Gallery of Art, Washington, D.C., 1965, unnumbered checklist."
+ ],
+ "dyk": "",
+ "credit": "Chester Dale Collection",
+ "creators": [
+  {
+   "description": "Jean-Auguste-Dominique Ingres (1780–1867)",
+   "role": "painter",
+   "attr": "Jean-Auguste-Dominique Ingres",
+   "birth_year": "1780",
+   "death_year": "1867"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/f58ba808-75c4-4508-ac30-4ecbc8b28f84/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

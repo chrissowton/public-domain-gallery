@@ -1,0 +1,50 @@
+{
+ "id": "NGA46482",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1963.10.7",
+ "url": "https://www.nga.gov/artworks/46482-portrait-of-a-lady",
+ "title": "Portrait of a Lady",
+ "date": "c. 1887",
+ "y0": 1887,
+ "y1": 1887,
+ "culture": [
+  "American"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 72.9 x 60.3 cm (28 11/16 x 23 3/4 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.7290000000000001,
+   "width": 0.603
+  }
+ },
+ "desc": "Shown from the lap up, an older woman with pale, slightly sagging skin and frosty gray hair sits facing us in this loosely painted vertical portrait. Her body is angled very slightly to our right, and she rests one elbow across the back of the chair in which she sits. She has a round face with large, dark blue eyes, and she smiles. Her gray hair is pulled back under a black hat, which is topped with pale pink flowers. She wears a black coat over a high-necked, hunter-green garment and nickel-gray gloves. The chair is painted loosely with a red and green floral pattern against a white background, and the space behind the woman is parchment white.",
+ "prov": [
+  "(Sale, Hôtel Drouot, Paris, \"Vente-Collection Mlle. X,\" 30 March 1927, no. 63, as _Etude de femme âgée: chapeau à fleur rose_); purchased by Chester Dale [1883-1962], New York; bequest 1963 to NGA."
+ ],
+ "ins": [],
+ "exh": [
+  "100 Years of French Portraits from the Chester Dale Collection, Museum of French Art, New York, 1928, no. 16",
+  "Twenty-Second Annual Exhibition of Selected Paintings by American Artists, The Buffalo Fine Arts Academy, Albright Art Gallery, 1928, no. 24, repro.",
+  "Exhibition of Paintings by American Impressionist and Other Artists of the Period \"1880-1900\", Brooklyn Museum, 1932, no.14",
+  "Exhibition of Oils and Pastels by Mary Cassatt, City Art Museum of St. Louis, 1933-1934, no. 6",
+  "The Chester Dale Bequest, National Gallery of Art, Washington, D.C., 1965, unnumbered checklist."
+ ],
+ "dyk": "",
+ "credit": "Chester Dale Collection",
+ "creators": [
+  {
+   "description": "Mary Cassatt (1844–1926)",
+   "role": "painter",
+   "attr": "Mary Cassatt",
+   "birth_year": "1844",
+   "death_year": "1926"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/2af9c50c-0aab-41ef-999a-1ab213713b39/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

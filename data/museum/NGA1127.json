@@ -1,0 +1,53 @@
+{
+ "id": "NGA1127",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1942.8.33",
+ "url": "https://www.nga.gov/artworks/1127-francis-hopkinson",
+ "title": "Francis Hopkinson",
+ "date": "1834",
+ "y0": 1834,
+ "y1": 1834,
+ "culture": [
+  "American"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 51 x 43.5 cm (20 1/16 x 17 1/8 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.51,
+   "width": 0.435
+  }
+ },
+ "desc": "This painting is a portrait showing the upper torso and head of a man turned slightly to the right. The man is looking at us with a neutral expression. His facial features include pale skin, a high forehead, dark eyebrows, and dark hair styled with waves and curls around his temples. He is wearing a black coat over a white shirt. The shirt is adorned with a white cravat wrapped around his neck, visible above the coat's collar. The background is a brown shade, and the painting is marked with the initials \"TS\" and \"1834\" at the bottom left corner.",
+ "prov": [
+  "The sitter's daughter, Emily Hopkinson Scovel [1839-1883]; her daughter, Florence Scovel Shinn [b. 1871], New York; purchased 11 April 1918 by Thomas B. Clarke [1848-1931], New York; his estate; sold as part of the Clarke collection 29 January 1936, through (M. Knoedler & Co., New York), to The A.W. Mellon Educational and Charitable Trust, Pittsburgh; gift 1942 to NGA."
+ ],
+ "ins": [
+  "lower left: TS. (in monogram) 1834."
+ ],
+ "exh": [
+  "Exhibition of Paintings by Early American Portrait Painters, The Union League Club, New York, December 1921, no. 3.",
+  "Memorial Exhibition of Portraits by Thomas Sully, Pennsylvania Academy of the Fine Arts, Philadelphia, 1922, no. 201.",
+  "Portraits by Early American Artists of the Seventeenth, Eighteenth and Nineteenth Centuries, Collected by Thomas B. Clarke, Philadelphia Museum of Art, 1928-1931, unnumbered and unpaginated catalogue.",
+  "American Paintings, National Gallery of Art, Washington, D.C., 1943.",
+  "American Paintings from the Collection of the National Gallery of Art, Washington, D.C., 1947.",
+  "American Paintings from the Collection of the National Gallery of Art, Washington, D.C., 1948."
+ ],
+ "dyk": "",
+ "credit": "Andrew W. Mellon Collection",
+ "creators": [
+  {
+   "description": "Thomas Sully (1783–1872)",
+   "role": "painter",
+   "attr": "Thomas Sully",
+   "birth_year": "1783",
+   "death_year": "1872"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/8c0d9508-e9a1-4283-abc8-059665442de6/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

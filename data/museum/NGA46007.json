@@ -1,0 +1,51 @@
+{
+ "id": "NGA46007",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1960.3.1",
+ "url": "https://www.nga.gov/artworks/46007-george-washington",
+ "title": "George Washington",
+ "date": "c. 1796",
+ "y0": 1796,
+ "y1": 1796,
+ "culture": [
+  "American"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 76.1 x 63.3 cm (29 15/16 x 24 15/16 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.7609999999999999,
+   "width": 0.633
+  }
+ },
+ "desc": "This painting is a portrait a man seen from the waist up, looking off to the right. He has light skin and light gray hair styled in curls above his ears. The man has a soft jawline, a wrinkled brow, a long, straight nose, and deep-set eyes. He is wearing a black coat with a high collar and a white ruffled shirt or cravat at the neck. The background is a gradient of muted brown tones, with lighter ones at the center and darker ones at the edges.",
+ "prov": [
+  "Sophia Dwight Foster Burnside [Mrs. Samuel MacGregor Burnside, b. 1787], Worcester, Massachusetts; her daughter, Harriet Pamela Foster Burnside [1827-1903], Worcester, Massachusetts; bequeathed to Roger Sherman Baldwin Foster [1857-1924], New York; his widow, Laura Pugh Moxley Foster Fitch; (Fridenberg Galleries, New York, 1929); (Russell W. Thorpe, Flushing, New York); acquired 1929 by Francis Patrick Garvan [1875-1937], New York; his estate; (M. Knoedler & Co., New York); sold 24 January 1947 to Henry Prather Fletcher [1873-1959], Newport, Rhode Island; bequest 1960 to NGA."
+ ],
+ "ins": [],
+ "exh": [
+  "Loan Exhibition of Eighteenth and Early Nineteenth Century Furniture and Glass...Portraits by Stuart, Peale, and Others. For the benefit of the National Council of Girl Scouts, Inc., American Art Galleries, New York, 1929, no. 839",
+  "Washington Bicentennial Exhibition, Grolier Club, December 1931-January 1932",
+  "Homewood, The Johns Hopkins University, Baltimore, 1932-1946",
+  "Washington Bicentennial Exhibition, Yale University Art Gallery, New Haven, 1932, no cat.",
+  "Loan Exhibition of Portraits of Washington, Scott & Fowles, Inc., New York, 1947, unnumbered",
+  "Extended loan for use by Vice Presidents Gerald Ford and Nelson Rockefeller, Executive Office Building, Washington, D.C., 1974-1977."
+ ],
+ "dyk": "",
+ "credit": "Gift of Henry Prather Fletcher",
+ "creators": [
+  {
+   "description": "Edward Savage (1761–1817)",
+   "role": "painter",
+   "attr": "Edward Savage",
+   "birth_year": "1761",
+   "death_year": "1817"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/2dd444f1-f924-4ae3-8935-f13e0cd4a945/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

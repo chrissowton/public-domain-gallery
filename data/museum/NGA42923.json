@@ -1,0 +1,53 @@
+{
+ "id": "NGA42923",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1954.1.10",
+ "url": "https://www.nga.gov/artworks/42923-sir-john-dick",
+ "title": "Sir John Dick",
+ "date": "1783",
+ "y0": 1783,
+ "y1": 1783,
+ "culture": [
+  "American"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 91.8 x 71.4 cm (36 1/8 x 28 1/8 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.9179999999999999,
+   "width": 0.7140000000000001
+  }
+ },
+ "desc": "The image depicts a man sitting, facing slightly to the right. He has fair skin, a straight nose, and white, slightly curly hair styled in an 18th-century manner. He wears a navy blue coat with gold embellishments, a white shirt with a ruffled collar, a red sash, and a star-shaped badge. A medallion hangs around his neck. The man is seated at a table with a document in front of him, holding a quill pen. The background is neutral.",
+ "prov": [
+  "Painted for Sir Alexander Dick, 3rd Baronet [1703-1785], Prestonfield, Scotland; by descent to his great-grandson, Sir Robert Keith Alexander Dick-Cunyngham, 9th Baronet [1836-1897], Prestonfield, Scotland; his son, William Stewart Dick-Cunyngham, 10th Baronet [1871-1922], Prestonfield, Scotland; (T. H. Robinson, London, 1921); (M. Knoedler & Co., New York); purchased 14 October 1921 by Thomas B. Clarke [1848-1931], New York; his estate; sold as part of the Clarke collection on 29 January 1936, through (M. Knoedler & Co., New York), to The A. W. Mellon Educational and Charitable Trust, Pittsburgh; gift 1954 to NGA."
+ ],
+ "ins": [
+  "in a later hand, upper right: Sir John Dick of Braid, Bart / Knight of St. Anne of Russia. / Born 1719-Died 1804. / by Gilbert Stuart 1782."
+ ],
+ "exh": [
+  "Scottish National Portraits, Edinburgh, 1884, no. 456",
+  "Portraits Painted in Europe by Early American Artists, The Union League Club, New York, January 1922, no. 4.",
+  "Portraits by Early American Artists of the Seventeenth, Eighteenth and Nineteenth Centuries, Collected by Thomas B. Clarke, Philadelphia Museum of Art, 1928-1931, unnumbered and unpaginated catalogue.",
+  "American Painting, Art Resources Traveler (Artmobile), Illinois, 1967-1968.",
+  "Extended loan for use by the Ambassador, U.S. Embassy residence, Ottawa, Ontario, Canada, 1970-1974.",
+  "Selected American Paintings from the National Gallery of Art, University Center Gallery, University of Tennessee, Chattanooga, 1974, no cat."
+ ],
+ "dyk": "",
+ "credit": "Andrew W. Mellon Collection",
+ "creators": [
+  {
+   "description": "Gilbert Stuart (1755–1828)",
+   "role": "painter",
+   "attr": "Gilbert Stuart",
+   "birth_year": "1755",
+   "death_year": "1828"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/9eccee7a-cc2b-4e54-b538-72685c4f4ae7/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

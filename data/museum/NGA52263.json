@@ -1,0 +1,47 @@
+{
+ "id": "NGA52263",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1970.17.119",
+ "url": "https://www.nga.gov/artworks/52263-georgiana-duchess-of-devonshire",
+ "title": "Georgiana, Duchess of Devonshire",
+ "date": "c. 1787/1796",
+ "y0": 1787,
+ "y1": 1796,
+ "culture": [
+  "British"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 59.1 x 39.9 cm (23 1/4 x 15 11/16 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.591,
+   "width": 0.39899999999999997
+  }
+ },
+ "desc": "This painting is a full-length portrait of a woman with her body facing the right and her head turned toward us. She has light skin, curly gray hair, arched eyebrows, and a small mouth in a neutral expression. She wears an elegant light-colored dress with a large bow on the back and a large, dark, feathered hat, and she has a flower tucked in her arms, which also gather up some of her skirts. The background shows tall trees, with the edge of a wall visible in the upper-right corner. The color scheme of the painting is mostly olive-green, and everything has a green tint.",
+ "prov": [
+  "George Agar-Ellis, 1st Baron Dover [1797-1833]; by descent to his granddaughter, the Hon. Lilah Agar-Ellis, later Lady Annaly [1862-1944], until c. 1922. (M. Knoedler & Co., London and New York); sold January 1922 to Andrew W. Mellon, Pittsburgh and Washington, D.C.; gift to his daughter, Ailsa Mellon Bruce [1901-1969], New York, by 1937; bequest 1970 to NGA."
+ ],
+ "ins": [],
+ "exh": [
+  "National Portraits, South Kensington Museum, London, 1867, no. 470.",
+  "The Works of Thomas Gainsborough, R.A., Grosvenor Gallery, London, 1885, no. 40."
+ ],
+ "dyk": "",
+ "credit": "Ailsa Mellon Bruce Collection",
+ "creators": [
+  {
+   "description": "Gainsborough Dupont (1754–1797)",
+   "role": "painter",
+   "attr": "Gainsborough Dupont",
+   "birth_year": "1754",
+   "death_year": "1797"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/5101996f-eaff-4f6e-80a9-f839f3e503d0/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

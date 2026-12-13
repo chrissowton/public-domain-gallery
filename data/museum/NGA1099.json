@@ -1,0 +1,53 @@
+{
+ "id": "NGA1099",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1942.8.5",
+ "url": "https://www.nga.gov/artworks/1099-portrait-of-a-lady",
+ "title": "Portrait of a Lady",
+ "date": "c. 1730/1735",
+ "y0": 1730,
+ "y1": 1735,
+ "culture": [
+  "British"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 91.6 x 71 cm (36 1/16 x 27 15/16 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.9159999999999999,
+   "width": 0.71
+  }
+ },
+ "desc": "The artwork depicts a portrait of a lady shown from the waist up. She is seated and facing slightly to her right. Her facial features include a composed expression with neatly styled dark hair adorned with a lace cap featuring pink flowers. She is wearing a light-colored gown with a deep neckline and sheer sleeves, embellished with pink bows on the elbows. The lady holds a small bouquet of flowers in her right hand, resting on her lap. The background includes a dark blue drapery on the left and a hint of a landscape with trees and a cloudy sky on the right.",
+ "prov": [
+  "(Rose M. [Mrs. Augustus] de Forest, New York); sold 12 October 1926 to Thomas B. Clarke [1848- 1931], New York, as a portrait of Williamina Moore by Robert Feke; sold 29 January 1936 by Clarke's executors through (M. Knoedler & Co., New York), as part of the Clarke collection, to The A.W. Mellon Educational and Charitable Trust, Pittsburgh; gift to NGA, 1942."
+ ],
+ "ins": [
+  "falsely signed and dated, lower left on ledge: R F Pinx / 1746; on reverse of old stretcher (now replaced): PORTRAIT OF WILLIAMINA MOORE, WIFE OF DR. PHINEAS BOND AT THE AGE OF NINETEEN YEARS, 1746"
+ ],
+ "exh": [
+  "A Loan Exhibition of Paintings by Early American Portrait Painters, The Century Association, New York, 1928, no. 11, as Williamina Moore by Robert Feke.",
+  "Portraits by Early American Artists of the Seventeenth, Eighteenth and Nineteenth Centuries, Collected by Thomas B. Clarke, Philadelphia Museum of Art, 1928-1931, unnumbered and unpaginated catalogue, as Williamina Moore by Robert Feke.",
+  "American Historical Paintings, Golden Gate International Exposition, San Francisco, 1939, no. 10, as Williamina Moore by Robert Feke.",
+  "American Paintings, National Gallery of Art, Washington, D.C., 1943.",
+  "American Paintings from the Collection of the National Gallery of Art, Washington, D.C., 1947.",
+  "American Paintings from the Collection of the National Gallery of Art, Washington, D.C., 1948."
+ ],
+ "dyk": "",
+ "credit": "Andrew W. Mellon Collection",
+ "creators": [
+  {
+   "description": "Joseph Highmore (1692–1780)",
+   "role": "painter",
+   "attr": "Joseph Highmore",
+   "birth_year": "1692",
+   "death_year": "1780"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/a7b56a81-f208-4595-a50e-35344112d795/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}
