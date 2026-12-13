@@ -277,3 +277,4 @@ N['MET435884']['about']+=' The result is quietly monumental.'
 for (i,k),t in {(435906,2):' The dusk is warm.',(436035,2):' One holds a doll.',(436085,1):' It is airy.',(436126,3):' It tempts.',(436139,2):' It is neat.',
 (436139,3):' The boards show long seams and worn patches.',(436155,3):' They glow softly.'}.items():
     N['MET%d'%i]['spots'][k]['d']+=t
+N['MET436022']['spots'][0].update(x=0.48,y=0.3)

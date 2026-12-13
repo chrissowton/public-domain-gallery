@@ -343,3 +343,7 @@ for line in X.split('\n'):
     N['MET'+i]['spots'][int(k)]['d']+=' '+t
 N['MET436875']['about']+=' The painting is warmly lit.'
 N['MET436934']['spots'][0]['d']+=' It is quiet.'
+N['MET436836']['spots'][0].update(x=0.4,y=0.2)
+N['MET436836']['spots'][1].update(x=0.73,y=0.21)
+N['MET436836']['spots'][2].update(x=0.16,y=0.36)
+N['MET436836']['spots'][3].update(x=0.88,y=0.74)

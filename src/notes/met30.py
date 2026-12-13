@@ -324,3 +324,6 @@ A='''437157|The result is deeply meditative.
 437436|The mood is relaxed and full of summer warmth throughout the whole view.'''
 for line in A.split('\n'):
     i,t=line.split('|'); N['MET'+i]['about']+=' '+t
+N['MET437163']['spots'][2].update(x=0.45,y=0.87,r=0.2)
+N['MET437163']['spots'][3].update(x=0.36,y=0.65,r=0.09)
+N['MET437340']['spots'][3].update(x=0.94,y=0.11)
