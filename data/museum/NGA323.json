@@ -1,0 +1,51 @@
+{
+ "id": "NGA323",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1939.1.182",
+ "url": "https://www.nga.gov/artworks/323-portrait-of-a-young-man",
+ "title": "Portrait of a Young Man",
+ "date": "c. 1490",
+ "y0": 1490,
+ "y1": 1490,
+ "culture": [
+  "Italian"
+ ],
+ "tech": "oil on poplar panel",
+ "dept": "",
+ "tomb": "",
+ "dim": "painted surface: 30 x 23 cm (11 13/16 x 9 1/16 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.3,
+   "width": 0.23
+  }
+ },
+ "desc": "The head and shoulders of a pale-skinned, clean-shaven man fills this vertical portrait painting. The man’s shoulders are angled to our left, and he looks off in that direction with light green eyes. He has a straight nose, a long philtrum over pale pink lips, a cleft chin, and the suggestion of a five o’clock shadow. He has brown hair and bangs under a brimless, square-crowned cap. His hair curls under along the bottom to create a diagonal sweep from his bangs, over his ears, and to the back of his shoulders. The edge of a white undergarment is visible above the high neck of his black coat, which is pleated vertically down the front. The man is shown behind a ledge painted to look like red, brown, and black marble and the background is clear blue sky. The artist signed the front center of the ledge, “Joannes.bellinus.”",
+ "prov": [
+  "Probably purchased 1816/1823 in Italy by Barthold Georg Niebuhr [1776-1831], Bonn; by inheritance to Marcus Niebuhr, London; probably by inheritance to Mrs. J.M. Tod, London; sold 17 February 1931 to (J. Leger and Son, London). Frank Oldham, London; (his sale, Sotheby's, London, 21 May 1935, no. 103); C. Huggins. (Count Alessandro Contini Bonacossi, Florence); sold July 1935 to the Samuel H. Kress Foundation, New York; gift 1939 to NGA."
+ ],
+ "ins": [
+  "lower center on parapet: .Joannes.bellinus."
+ ],
+ "exh": [
+  "Exhibition of Old Masters in Aid of the National Collections Fund, J. Leger and Son, London, 1931, no. 11, as Portrait of a Young Man in a black coat.",
+  "Seven Centuries of Painting, California Palace of the Legion of Honor and M.H. de Young Memorial Museum, San Francisco, 1939-1940, no. L-2, repro.",
+  "Il Rinascimento a Venezia e la pittura del Nord ai tempi di Bellini Bürer Tiziano [Renaissance Venice and the North: Crosscurrents in the Time of Bellini, Dürer, and Titian], Palazzo Grassi, Venice, 1999-2000, no. 8, repro.",
+  "Giovanni Bellini, Scuderie del Quirinale, Rome, 2008-2009, no. 35, repro."
+ ],
+ "dyk": "",
+ "credit": "Samuel H. Kress Collection",
+ "creators": [
+  {
+   "description": "Giovanni Bellini (1430–1516)",
+   "role": "painter",
+   "attr": "Giovanni Bellini",
+   "birth_year": "1430",
+   "death_year": "1516"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/cf1d1ebf-4149-4d9b-ab3c-bcbcc604893b/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

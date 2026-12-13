@@ -1,0 +1,42 @@
+N={}
+def sp(x,y,r,t,d): return dict(x=x,y=y,r=r,t=t,d=d)
+
+N['NGA41671']=dict(src=[["National Gallery of Art: Giuliano de' Medici", "https://www.nga.gov/artworks/41671"]],about="Sandro Botticelli painted this vertical portrait in tempera on panel around 1478 to 1480. Shown from the chest up, Giuliano de' Medici is angled to our right with downcast eyes, cleanshaven, with chin-length black hair and a deep vertical crease between his dark brows.\nHe wears a high-necked red tunic with deep pleats and sits behind a narrow ledge, where a small brown bird rests on a twig in the lower left corner. A window opening behind him has two wooden shutters, one pushed open to show a sliver of pale sky. The portrait is part of the Samuel H. Kress Collection.",spots=[
+sp(0.45,0.15,0.13,"Black hair","He has chin-length black hair that frames his face in smooth, heavy masses, and he is cleanshaven, with pale, yellow-tinged skin against the dark hair."),
+sp(0.57,0.18,0.06,"Crease in the brow","There is a deep vertical crease in the center of his forehead between dark brows, which lends the downcast gaze of the young man a solemn, thoughtful look."),
+sp(0.57,0.26,0.05,"Downcast eyes","His eyes are hazel brown and cast downward, so that he does not meet the viewer's gaze, as his head is angled to our right in profile."),
+sp(0.67,0.36,0.07,"Hooked nose and lips","He has a long, hooked nose over slightly parted, pale pink lips, shown in nearly full profile facing the right edge of the vertical panel."),
+sp(0.55,0.75,0.17,"Red tunic","He wears a high-necked, red tunic with deep pleats down his chest, and the saturated red fills much of the lower half of the vertical portrait."),
+sp(0.11,0.65,0.1,"Fawn-brown sleeve","The arm closer to us has a fawn-brown sleeve, seen at the left edge of the panel beside the red tunic, behind the narrow ledge in front."),
+sp(0.12,0.82,0.08,"Bird on a twig","A brown, dove-sized bird with an ivory-white belly sits on a twig on the narrow ledge in the lower left corner, in front of the man."),
+sp(0.9,0.3,0.14,"Window shutters","A window opening behind the man has two wooden shutters; the one to the right is closed, and the one to the left is pushed open so a sliver of pale sky shows.")])
+
+N['NGA175339']=dict(src=[["National Gallery of Art: A Longshoreman", "https://www.nga.gov/artworks/175339"]],about="John George Brown painted this small oil on canvas, now in the Corcoran Collection at the National Gallery. A man sits on the ground facing left, one leg bent and one stretched out in front of him, before what looks like a stack of cotton bales.\nHe has a short brown beard and a tan hat with a black ribbon, a light blue shirt and trousers, and dark brown boots. A white-and-silver pipe is in his mouth, and a wooden mallet or hammer is tucked into his belt. The floor is brown and scattered with white tufts.",spots=[
+sp(0.75,0.15,0.1,"Tan hat","His hair is obscured by a tan hat with a black ribbon, set on his head above a short brown beard and his peach-colored skin."),
+sp(0.6,0.3,0.06,"White-and-silver pipe","He has a white-and-silver pipe in his mouth as he sits facing left, and a short brown beard frames his peach-colored face below the brim of his tan hat."),
+sp(0.8,0.5,0.15,"Light blue shirt","He wears a long-sleeved light blue shirt and light blue trousers, painted in soft gray-blue strokes that stand out against the brown bales and wall behind him."),
+sp(0.6,0.55,0.06,"Red patch on his chest","A patch of red shows on his chest, perhaps a handkerchief in a breast pocket, a small accent of color against his light blue clothing."),
+sp(0.48,0.52,0.1,"Arms on his legs","His arms rest on his legs, one leg bent and one stretched in front of him as he sits on the ground facing the left."),
+sp(0.72,0.86,0.06,"Mallet at his belt","A wooden mallet or hammer is tucked into his belt, a tool carried by the man as he rests beside the stack of bales."),
+sp(0.12,0.8,0.09,"Brown boots","He has on dark brown boots, and one leg is stretched in front of him across the brown floor, which is scattered with white tufts."),
+sp(0.25,0.3,0.17,"Cotton bales","He sits in front of what looks like a stack of cotton bales, with fluffy white material peeking out of brown fabric against a brownish-gray wall.")])
+
+N['NGA42935']=dict(src=[["National Gallery of Art: The Mussel Harvest", "https://www.nga.gov/artworks/42935"]],about="Auguste Renoir painted this oil on canvas in 1879. The view looks from above down a light pink path on the left, where several indistinct people walk away from us toward a small house in the distance, surrounded by lush green vegetation.\nLong green grasses and tall pink and yellow flowers fill most of the landscape. Rolling green hills lie under a soft blue sky with light clouds, and the small swirls and dashes of the brushwork give the painting a soft, hazy quality. Margaret Seligman Lewisohn gave it to the National Gallery in memory of her husband.",spots=[
+sp(0.3,0.72,0.12,"People on the path","The people are indistinct, but they appear to carry large bundles or baskets on their backs as they walk away from us along the path."),
+sp(0.3,0.88,0.1,"Light pink path","The path is a light pink color and cuts through the long green grasses and tall pink and yellow flowers that fill most of the landscape."),
+sp(0.15,0.42,0.1,"Yellow-walled house","The small building they head toward has yellow walls and a pointed roof painted in shades of brown, pink, and blue, surrounded by lush green vegetation."),
+sp(0.52,0.43,0.08,"Red chimney and blue roof","A similar structure with a red chimney and blue roof is visible to the right, next to a larger building, among the green trees beside the path."),
+sp(0.93,0.3,0.09,"Pointed steeple","A larger building with a pointed steeple is mostly in shadow, surrounded by tall, green trees, on the right side of the painting, beside the smaller structure."),
+sp(0.7,0.2,0.15,"Tall green trees","Tall, green trees surround the larger building on the right, painted in small swirls and dashes of color that give the foliage a hazy quality."),
+sp(0.65,0.78,0.15,"Flowers and grasses","Long green grasses and tall pink and yellow flowers fill most of the landscape, painted with small swirls and dashes of color that give it a soft, hazy quality."),
+sp(0.3,0.06,0.15,"Hills and sky","In the background behind the buildings are rolling green hills under a soft blue sky with light clouds, in the upper part of the painting.")])
+
+N['NGA41579']=dict(src=[["National Gallery of Art: Alexander Hamilton", "https://www.nga.gov/artworks/41579"]],about="John Trumbull painted this vertical portrait of Alexander Hamilton in oil on canvas around 1792. Shown from the chest up, a pale-skinned man in a coat and cravat looks off to our left with his chin tipped slightly up, while his shoulders and chest face us.\nHe has blue eyes, a straight nose, rosy cheeks, full bow-shaped lips, and wavy gray hair brushed back from a high forehead. He is warmly lit from the front against a dark brown background. The Avalon Foundation gave the painting to the National Gallery.",spots=[
+sp(0.52,0.2,0.12,"Wavy gray hair","His wavy gray hair is brushed back from his high forehead and falls to his ears, lit warmly against the dark brown background that surrounds his head."),
+sp(0.47,0.37,0.05,"Blue eyes","He turns to the left to look off in that direction with blue eyes under straight brows that angle up toward the center of the forehead."),
+sp(0.52,0.43,0.05,"Nose and lips","He has a straight nose, rosy cheeks, and full, bow-shaped lips, and his chin is tipped slightly up as he gazes toward the left."),
+sp(0.53,0.5,0.04,"Double chin","He has a double chin below his full lips, and his chin is tipped slightly up as he looks off toward our left, with his shoulders facing us."),
+sp(0.52,0.63,0.07,"Lacy ascot","His ivory-white ascot has a lacy border and is tied snugly around his neck with a bow in front, tucked into the high collar of his jacket."),
+sp(0.4,0.82,0.15,"Camel-brown jacket","His high-collared camel-brown jacket covers his shoulders and chest, which face us, while his head turns to the left, and the jacket is warmly lit from the front."),
+sp(0.15,0.78,0.12,"Arm angled away","His right arm, on our left, angles away from his body while the other arm is close to his side, in the lower part of the portrait."),
+sp(0.1,0.1,0.15,"Dark brown background","He is warmly lit from the front against a dark brown background that fills the upper part of the canvas around his head and shoulders.")])
