@@ -125,7 +125,7 @@ sp(.45,.28,.13,"Oedipus","Seen in profile with intent eyes, he points towards hi
 sp(.1,.22,.13,"The Sphinx","With a woman's head and breast, wings and a lion's body, she sits in the gloom. Her dim form contrasts with the clear light on her challenger."),
 sp(.17,.92,.14,"Remains of victims","A foot and bones show among the rocks below. They are a silent warning of what happened to those who answered wrongly. Her face is half lit."),
 sp(.82,.75,.12,"Fleeing man","A small figure in the distance recoils in terror and runs away. His panic sets off the calm concentration of the hero. The bones look bleached."),
-sp(.62,.25,.12,"Spears","Two long shafts rest against the young traveller's shoulder, point downward. He does not use them, for this contest is one of wits. His red cloak flies out.")])
+sp(.62,.25,.12,"Spears","Two long shafts rest against the young traveller's shoulder. He makes no move to use them, for this contest is one of wits. His red cloak flies out.")])
 
 A('Q203259','en:The Fall of the Damned (Rubens)',"""A torrent of naked bodies pours downward through smoke and fire, twisting and clinging to one another as they are seized by monsters.
 Peter Paul Rubens painted this around 1620. At the Last Judgement the damned are cast out of heaven by the archangel Michael and his angels and tumble into the abyss. The great cascade of figures, seen from every angle, shows the painter's command of the human body in motion. In 1959 the picture was damaged with acid and later restored. It is in the Bavarian state collections in Munich.""",[
@@ -148,7 +148,7 @@ Rembrandt painted this small panel around 1630. In Ovid's telling, Andromeda was
 sp(.3,.17,.11,"Chained wrists","The raised arms are held by a heavy iron fetter fixed to the rock. This single detail tells us that she cannot flee or protect herself."),
 sp(.42,.32,.11,"Frightened face","Her head turns and her eyes look sideways, towards something we do not see. The threat is felt entirely through her reaction. Her mouth is slightly open."),
 sp(.42,.5,.16,"Pale body","Strongly lit against the gloom, the figure is shown with natural softness rather than classical perfection. It gives her a vulnerable, living presence. She has nowhere to hide."),
-sp(.42,.75,.16,"Slipping drapery","White cloth falls about her hips and legs and brightens the lower part. Its folds are brushed with thick, lively touches. It is loosely knotted."),
+sp(.42,.75,.16,"Slipping drapery","White cloth falls about her hips and legs and brightens the lower part. Its folds are brushed with thick, lively touches. It gathers around her legs."),
 sp(.75,.3,.22,"Rock and leaves","A dark cliff with hanging foliage fills much of the panel. It was painted broadly so that all the light and attention fall upon her.")])
 
 A('Q1772871','en:The Battle of Trafalgar (Turner)',"""A great warship with torn sails looms in the middle of a crowded sea of smoke, wreckage and struggling sailors.
@@ -179,7 +179,7 @@ A('Q3202169','en:The Apotheosis of Homer',"""An old poet sits enthroned before a
 Jean-Auguste-Dominique Ingres painted this in 1827 for a ceiling in the Louvre. Forty four further figures, ancient and modern, pay homage to Homer as the source of the arts, so that the picture is a statement of the classical faith the painter held against the Romantics. The strict symmetry recalls Raphael. It is in the Louvre. The colours are clear and even.""",[
 sp(.48,.4,.1,"Homer","Bare chested and grave, holding a staff, the poet sits at the summit of the design. Everything in the composition is arranged to lead to him."),
 sp(.56,.17,.11,"Winged crowner","A figure with great white wings leans down to place the wreath. It is the gesture that turns the man into an object of lasting honour."),
-sp(.45,.7,.14,"Figures on the steps","Two seated women, one in red with a sword and one in green with an oar, stand for the Iliad and the Odyssey. Both face the viewer's side."),
+sp(.45,.7,.14,"Figures on the steps","Two seated women, one in red with a sword and one in green with an oar, stand for the Iliad and the Odyssey. Both sit below his feet."),
 sp(.18,.55,.15,"Poets and artists","Painters, writers and philosophers from several centuries crowd together. Some turn outward as though inviting the viewer to join the tribute. Several hold books or tools of their art."),
 sp(.5,.13,.22,"Temple front","A columned building with a sculpted gable rises behind the throne. It gives the gathering the dignity of a sacred ceremony. Its frieze is finely drawn.")])
 
@@ -196,16 +196,16 @@ Jacques-Louis David presented this to the Royal Academy in Paris in 1783, and it
 sp(.73,.5,.15,"Andromache","Her eyes are raised and reddened with weeping, and her arm points back to the dead man. She appeals to heaven rather than looking at him."),
 sp(.3,.48,.17,"Hector","Laid out on the bed with his head wreathed, the hero is as still as a carved figure on a tomb. The wounds are barely shown."),
 sp(.53,.67,.12,"Astyanax","Their young son reaches up to his mother and tries to comfort her. He knows too little to understand the full loss. His mouth is closed."),
-sp(.18,.85,.15,"Helmet and arms","The dead warrior's armour rests below the bed. It stands for his deeds and for the defence that Troy has now lost. His hand rests on her breast or arm."),
+sp(.18,.85,.15,"Helmet and arms","The dead warrior's armour rests below the bed. It stands for his deeds and for the defence that Troy has now lost. His face is lifted towards hers."),
 sp(.82,.2,.2,"Tall candelabrum","A carved stand rises in the gloom against dark drapery. Its antique design shows the care taken over an authentic ancient setting. They are painted with a cool gleam.")])
 
 A('Q3210841','en:The Death of Seneca (David)',"""In a columned hall an old man sinks back on a couch with his feet over a basin, while a woman faints and soldiers and servants crowd around.
 Jacques-Louis David painted this in 1773 for the Rome Prize, which he did not win that year. It shows the Roman philosopher Seneca, ordered by the emperor Nero to take his own life, with his wife Pompeia Paulina wishing to die with him. The restless gestures and soft colour are far from the severity of his later work. It is in the Petit Palais in Paris.""",[
-sp(.25,.52,.14,"Seneca","Weakened and pale, the philosopher lies back and gestures towards his wife. He meets death with the composure that his writings recommended. His wife's grief is in his view."),
+sp(.25,.52,.14,"Seneca","Weakened and pale, the philosopher lies back and gestures towards his wife. He meets death with the composure that his writings recommended. His eyes turn towards her."),
 sp(.66,.52,.14,"Pompeia Paulina","Swooning in white with arms flung out, she is supported by attendants. Her figure is the brightest and most theatrical in the picture. Her face is turned upward."),
 sp(.28,.72,.12,"The basin","Attendants tend his feet over a vessel, for according to the historian Tacitus his veins were opened and death came slowly. A servant bends to the task."),
 sp(.12,.4,.13,"Soldiers","Armed men press in behind the couch, reminding us that this death has been commanded and is being witnessed. Their helmets catch the light."),
-sp(.7,.18,.2,"Columns and urn","Pale architecture and a great vase rise behind the group. The airy setting and lively light reflect the taste of the period. The clouds of smoke add movement.")])
+sp(.7,.18,.2,"Columns and urn","Pale architecture and a great vase rise behind the group. The airy setting and lively light reflect the taste of the period. The columns rise out of view.")])
 
 A('Q3543882','en:Atropos (Goya)',"""Four strange figures float in the air above a darkening river landscape.
 Francisco Goya painted this between about 1820 and 1823 on a wall of his country house, as one of the Black Paintings. It shows the Fates of classical myth, who spin, measure and cut the thread of each life, together with a fourth figure who seems to be a bound captive. The sombre ochres, greys and blacks are typical of the series. The works were later moved to canvas, and this one is in the Prado.""",[
@@ -220,7 +220,7 @@ Dante Gabriel Rossetti painted this in 1859. The model was Fanny Cornforth. The 
 sp(.47,.28,.16,"Face and lips","Her full red mouth and distant gaze are the focus, as the title suggests. She looks past the viewer, absorbed and unhurried. Her chin is slightly lowered."),
 sp(.3,.2,.18,"Auburn hair","The heavy, waving hair is painted strand by strand in glowing reds. It became one of the most recognisable features of his women. It falls past her shoulders."),
 sp(.74,.25,.09,"White rose","A pale bloom tucked beside her head stands out against the dark and orange background. It adds a note of freshness. Its petals are thickly painted."),
-sp(.35,.83,.13,"Hands and flower","Resting on the ledge, her fingers hold a small stem. The quiet gesture brings the figure close to the front of the panel. A ring adorns one finger."),
+sp(.35,.83,.13,"Hands and flower","Resting on the ledge, her fingers hold a small stem. The quiet gesture brings the figure close to the front of the panel. Her fingers are loosely laid together."),
 sp(.9,.89,.09,"Apple","A round fruit lies on the ledge at the corner. It has often been linked with temptation and the story of Eve. Its skin glows orange and red.")])
 
 A('Q6046671','en:Interior (Degas)',"""By lamplight in a small bedroom, a woman in a white shift sits turned away, while a man in dark clothes stands against the door.
