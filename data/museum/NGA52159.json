@@ -1,0 +1,53 @@
+{
+ "id": "NGA52159",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1970.17.15",
+ "url": "https://www.nga.gov/artworks/52159-women-on-the-beach-at-berck",
+ "title": "Women on the Beach at Berck",
+ "date": "1881",
+ "y0": 1881,
+ "y1": 1881,
+ "culture": [
+  "French"
+ ],
+ "tech": "oil on wood",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 24.8 x 36.2 cm (9 3/4 x 14 1/4 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.248,
+   "width": 0.36200000000000004
+  }
+ },
+ "desc": "This painting depicts a sandy beach under a vast, light blue sky. The horizon is in the center of the painting where the blue sky blends into the blue water. In the center of the painting, a group of women are on the beach, some standing and some seated. The women have light skin and wear clothing in shades of brown, dark blue, and red. They all wear headscarves covering their hair, mostly white except for one that is dark blue. Some of the women carry baskets, while others set them on the sandy ground. In the background, there are faint shapes near the shoreline created by small daubs of paint that suggest other people. The brushstrokes in the painting are thick and visible, especially those that create the shapes of the women. Small details are suggested with dashes and dots of paint instead of being shown clearly.",
+ "prov": [
+  "Adolphe A. Tavernier, Paris; (his sale, by Bernheim-Jeune, experts, Paris, 23 March 1903, no. 14). Albert Pontremoli, London; (Pontremoli sale, Christie's, London, 23 June 1906, no. 44); purchased by (Bernheim-Jeune, Paris). (Jacques Lindon, New York); sold 4 February 1947 to Ailsa Mellon Bruce [1901-1969], New York; gift 1970 to NGA."
+ ],
+ "ins": [
+  "lower left: E. Boudin.81 / Berck"
+ ],
+ "exh": [
+  "Small French Paintings from the Bequest of Ailsa Mellon Bruce, National Gallery of Art, Washington, 1978, unnumbered catalogue.",
+  "Paintings by Eugène Boudin from the National Gallery of Art, National Gallery of Art, Washington, D.C., 1989, no cat.",
+  "Eugène Boudin, Virginia Museum of Fine Arts, Richmond, 2007-2008, no cat.",
+  "Eugène Boudin at the National Gallery of Art, National Gallery of Art, Washington, D.C., 2007, no cat..",
+  "Loan to display with permanent collection, Academy Art Museum, Easton, Maryland, 2009-2010, no catalogue.",
+  "Eugène Boudin, Musée Jacquemart-André, Paris, 2013, no. 38, repro."
+ ],
+ "dyk": "",
+ "credit": "Ailsa Mellon Bruce Collection",
+ "creators": [
+  {
+   "description": "Eugène Boudin (1824–1898)",
+   "role": "painter",
+   "attr": "Eugène Boudin",
+   "birth_year": "1824",
+   "death_year": "1898"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/02c8ff0d-dc16-4120-b611-90a2ed8de407/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

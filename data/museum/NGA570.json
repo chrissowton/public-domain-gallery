@@ -1,0 +1,47 @@
+{
+ "id": "NGA570",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1940.1.11",
+ "url": "https://www.nga.gov/artworks/570-portrait-of-a-gentleman",
+ "title": "Portrait of a Gentleman",
+ "date": "c. 1770-1773",
+ "y0": 1770,
+ "y1": 1773,
+ "culture": [
+  "British"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 128 x 102 cm (50 3/8 x 40 3/16 in.)",
+ "dims": {
+  "unframed": {
+   "height": 1.28,
+   "width": 1.02
+  }
+ },
+ "desc": "The painting depicts a man shown from the knees up, standing with his arms crossed over his chest and his head turned to the right. He has light skin, ruddy cheeks with a brown mole, a long nose, and small red lips in a neutral expression. His gray hair is styled into curls above his ears that peek out from under a black hat. His clothing is rich in detail, consisting of a dark blue-and-red coat with gold embroidery and gold buttons, and an off-white scarf or cravat wrapped around his neck. His right hand wears a black glove and holds a cane, as well as the other glove. The background features large, moss-covered rock formations, with a few green vines trailing across them. The pale-yellow sky behind it is filled with clouds, with some hints of blue at the top.",
+ "prov": [
+  "William Curzon [1836-1916], Lockington Hall, Derbyshire; purchased 1916, at the dispersal of the Curzon estate, by Mrs. Claire Marion Cox, London, as _Richard, Earl Howe_, by John Singleton Copley; consigned 1932 by Mrs. Cox to (The Hackett Galleries, New York); returned to Mrs. Cox and later consigned to (Mrs. Chambers Wood, New York), who sold it 1932 to (M. Knoedler & Co., New York); purchased May 1936 by The A.W. Mellon Educational and Charitable Trust, Pittsburgh; gift 1940 to NGA."
+ ],
+ "ins": [],
+ "exh": [
+  "Inaugural exhibition, Museum of the City of New York, 1932, no catalogue, as by Copley.",
+  "The Opening Exhibition, Museum of Fine Arts, Springfield, Massachusetts, 1933, no. 1, as by Copley."
+ ],
+ "dyk": "",
+ "credit": "Andrew W. Mellon Collection",
+ "creators": [
+  {
+   "description": "Joseph Wright (1734–1797)",
+   "role": "painter",
+   "attr": "Joseph Wright",
+   "birth_year": "1734",
+   "death_year": "1797"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/da63faa0-8a73-40cb-99ca-adc47ee0df82/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

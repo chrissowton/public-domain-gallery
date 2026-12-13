@@ -1,0 +1,53 @@
+{
+ "id": "NGA46584",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1963.10.109",
+ "url": "https://www.nga.gov/artworks/46584-forest-of-fontainebleau",
+ "title": "Forest of Fontainebleau",
+ "date": "1834",
+ "y0": 1834,
+ "y1": 1834,
+ "culture": [
+  "French"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 175.6 x 242.6 cm (69 1/8 x 95 1/2 in.)",
+ "dims": {
+  "unframed": {
+   "height": 1.756,
+   "width": 2.426
+  }
+ },
+ "desc": "A young woman reclines and reads a book near a stream that winds through a wooded landscape in this horizontal painting. Painted with rich pine green, trees tower along the riverbanks and fill most of the painting. The olive-colored water seems to have cut straight down over time, creating high banks painted with tones of caramel and honey brown. Steel and slate-gray boulders are scattered in intervals near the river. Deep in the hazy blue distance, mountains line the horizon, which comes halfway up the composition. In the lower left corner of the painting, close to the river, the woman lies on her stomach as she props herself up on her elbows to read. She has pale white skin and her long, dark hair falls over her shoulders. Her white shirt hangs low over her shoulders, and her rose-pink skirt falls just short of her bare feet.",
+ "prov": [
+  "Louis-Alfred Binant [1823-1904], Paris, by 1855; (his sale, Hôtel Drouot, Paris, 20 April 1904, no. 18); purchased by (Bernheim-Jeune, Paris). Léon Orosdi, Paris, sometime after 1913. (Galerie André Weil, Paris); (Etienne Bignou, Paris); sold 25 June 1934 to Chester Dale [1883-1962], New York; bequest 1963 to NGA."
+ ],
+ "ins": [
+  "lower left: COROT"
+ ],
+ "exh": [
+  "Salon of 1834, Paris, no. 371, as Une fôret",
+  "Exposition de l'oeuvre de Corot, Ecole des Beaux-Arts, Paris, 1875, no. 138, as Jeune femme lisant pres d'un cours d'eau entouré de rochers",
+  "Exposition des deux tableaux importants par Corot et Gustave Courbet, M.A. Binant, Paris, 1876, no. 1, repro.",
+  "Exposition centennale de l'art français, Exposition universelle, Paris, 1889, no. 173",
+  "Exposition de centenaire de Corot, Palais Galliéra, Paris, 1895, no. 18",
+  "Grafton Galleries, London, 1908"
+ ],
+ "dyk": "",
+ "credit": "Chester Dale Collection",
+ "creators": [
+  {
+   "description": "Jean-Baptiste-Camille Corot (1796–1875)",
+   "role": "painter",
+   "attr": "Jean-Baptiste-Camille Corot",
+   "birth_year": "1796",
+   "death_year": "1875"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/5c1e9c2f-31e2-4234-801b-033610d0102c/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

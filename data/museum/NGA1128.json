@@ -1,0 +1,51 @@
+{
+ "id": "NGA1128",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1942.8.34",
+ "url": "https://www.nga.gov/artworks/1128-andrew-jackson",
+ "title": "Andrew Jackson",
+ "date": "1845",
+ "y0": 1845,
+ "y1": 1845,
+ "culture": [
+  "American"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 51.8 x 43.8 cm (20 3/8 x 17 1/4 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.518,
+   "width": 0.43799999999999994
+  }
+ },
+ "desc": "The head and shoulders of a man with light skin and gray hair nearly fills this vertical portrait painting. Shown against a peanut-brown background, the man’s shoulders are angled to our left, and he looks off to our right with blue eyes. His gray hair curls around his forehead and over his ears. His bushy gray eyebrows gather over a furrowed brow, and sideburns grow down past his earlobes. His long, straight, slightly hooked nose and high cheekbones are set into his long, oval-shaped face. His pink lips are closed over a rounded chin, which is framed by vertical wrinkles. The white edge of a collar peeks above the high neck of a velvety black garment with wide lapels. The area beneath the man’s shoulders is a dark ivory color, perhaps indicating that this painting is unfinished.",
+ "prov": [
+  "Francis Preston Blair [1791-1876], Silver Spring, Maryland; his son-in-law, Rear Admiral Samuel Phillips Lee [1812-1897], Silver Spring, Maryland; his wife, Elizabeth Blair Lee [1818-1906], Silver Spring, Maryland; her son, Blair Lee [1857-1944], Silver Spring, Maryland; sold 1932 or 1933 to (M. Knoedler & Co., New York); sold 29 June 1934 to The A.W. Mellon Educational and Charitable Trust, Pittsburgh; gift 1942 to NGA."
+ ],
+ "ins": [],
+ "exh": [
+  "American Paintings, National Gallery of Art, Washington, D.C., 1943.",
+  "American Paintings from the Collection of the National Gallery of Art, Washington, D.C., 1950.",
+  "Extended loan for use by Blair House, Washington, D.C., 1950.",
+  "[Opening exhibition], Birmingham Museum of Art, Alabama, 1951.",
+  "American Paintings from the Collection of the National Gallery of Art, Washington, D.C., 1953.",
+  "Famous Americans, Washington County Museum of Fine Arts, Hagerstown, Maryland, 1955, no cat."
+ ],
+ "dyk": "",
+ "credit": "Andrew W. Mellon Collection",
+ "creators": [
+  {
+   "description": "Thomas Sully (1783–1872)",
+   "role": "painter",
+   "attr": "Thomas Sully",
+   "birth_year": "1783",
+   "death_year": "1872"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/423e5d74-2669-479a-af3d-8bf7a5b29974/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}
