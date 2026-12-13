@@ -1,0 +1,63 @@
+{
+ "id": "CMA380326",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "2020.241",
+ "url": "https://clevelandart.org/art/2020.241",
+ "title": "An African Woman, after Eva Gonzalès",
+ "date": "c. 1888",
+ "y0": 1883,
+ "y1": 1893,
+ "culture": [
+  "France"
+ ],
+ "tech": "zinc etching and aquatint",
+ "dept": "Prints",
+ "tomb": "An African Woman, after Eva Gonzalès, c. 1888. Henri Charles Guérard (French, 1846–1897), after Eva Gonzalès (French, 1849–1883). Zinc etching and aquatint; platemark: 26.8 x 28.6 cm (10 9/16 x 11 1/4 in.); sheet: 46.7 x 34.3 cm (18 3/8 x 13 1/2 in.). The Cleveland Museum of Art, Gift of Bernard Derroitte in honor of Margaret and Peter Dobbins, 2020.241",
+ "dim": "Platemark: 26.8 x 28.6 cm (10 9/16 x 11 1/4 in.); Sheet: 46.7 x 34.3 cm (18 3/8 x 13 1/2 in.)",
+ "dims": {
+  "platemark": {
+   "height": 0.268,
+   "height_inch": 10,
+   "height_inch_fraction": 0.5625,
+   "width": 0.286,
+   "width_inch": 11,
+   "width_inch_fraction": 0.25
+  },
+  "sheet": {
+   "height": 0.467,
+   "height_inch": 18,
+   "height_inch_fraction": 0.375,
+   "width": 0.343,
+   "width_inch": 13,
+   "width_inch_fraction": 0.5
+  }
+ },
+ "desc": "Henri Guérard was well-known during his lifetime for his close association with the Impressionist circle and for working as a master printer for artists such as Edouard Manet. This print reinterprets a painting by Eva Gonzalès, Manet’s only formal pupil and Guérard’s spouse until her untimely death in 1883. Featuring a bust portrait of an African woman wearing a scarf and headwrap, the original painting, now lost, was probably made as a tribute to Manet, who had depicted the same subject around 1862.",
+ "prov": [
+  "(Armstrong Fine Art, Chicago, IL, given to the Cleveland Museum of Art)",
+  "Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [
+  "signed, at lower left, in plate: H. Guerard; initialed, at lower left, in plate: G; stamped, at lower right, in plate: Vieille Montagne (mark of manufacturer); inscribed at lower left, below platemark, in pencil: état avec la boucle d’oreille; stamped, at lower left, in red ink: mark of Henri Guérard (L. 3481)."
+ ],
+ "exh": [],
+ "dyk": "Guérard often used recycled metal for his printing plates. At lower right, this print features the embossed mark of a zinc manufacturer, which was included on a hammered-out watering can that the artist used for printing.",
+ "credit": "Gift of Bernard Derroitte in honor of Margaret and Peter Dobbins",
+ "creators": [
+  {
+   "description": "Henri Charles Guérard (French, 1846–1897)",
+   "role": "artist",
+   "birth_year": "1846",
+   "death_year": "1897"
+  },
+  {
+   "description": "Eva Gonzalès (French, 1849–1883)",
+   "role": "artist",
+   "birth_year": "1849",
+   "death_year": "1883"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/2020.241/2020.241_print.jpg",
+ "series": null
+}

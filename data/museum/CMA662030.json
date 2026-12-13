@@ -1,0 +1,71 @@
+{
+ "id": "CMA662030",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "2023.123",
+ "url": "https://clevelandart.org/art/2023.123",
+ "title": "A Young Black Woman Fetching Water",
+ "date": "1832",
+ "y0": 1832,
+ "y1": 1832,
+ "culture": [
+  "France"
+ ],
+ "tech": "Watercolor and graphite, heightened with gouache on paper",
+ "dept": "Drawings",
+ "tomb": "A Young Black Woman Fetching Water, 1832. Eugène Delacroix (French, 1798–1863). Watercolor and graphite, heightened with gouache on paper; support: 32.4 x 25.9 cm (12 3/4 x 10 3/16 in.); matted: 34.9 x 27.9 cm (13 3/4 x 11 in.); sheet: 23.5 x 16.4 cm (9 1/4 x 6 7/16 in.). The Cleveland Museum of Art, Purchase from the J. H. Wade Fund, 2023.123",
+ "dim": "Support: 32.4 x 25.9 cm (12 3/4 x 10 3/16 in.); Matted: 34.9 x 27.9 cm (13 3/4 x 11 in.); Sheet: 23.5 x 16.4 cm (9 1/4 x 6 7/16 in.)",
+ "dims": {
+  "sheet": {
+   "height": 0.235,
+   "height_inch": 9,
+   "height_inch_fraction": 0.25,
+   "width": 0.164,
+   "width_inch": 6,
+   "width_inch_fraction": 0.4375
+  },
+  "support": {
+   "height": 0.324,
+   "height_inch": 12,
+   "height_inch_fraction": 0.75,
+   "width": 0.259,
+   "width_inch": 10,
+   "width_inch_fraction": 0.1875
+  },
+  "matted": {
+   "height": 0.349,
+   "height_inch": 13,
+   "height_inch_fraction": 0.75,
+   "width": 0.279,
+   "width_inch": 11,
+   "width_inch_fraction": 0.0
+  }
+ },
+ "desc": "In 1832, the French Romantic artist Eugène Delacroix was invited to accompany the Count de Mornay, ambassador to the Sultan of Morocco, on a journey to Spain, Morocco, and Algeria. While there, he created this watercolor depicting a young woman—likely an enslaved African—as she engaged in domestic work. The drawing was one of 18 that Delacroix included in an album given to the count as a souvenir of their travels.",
+ "prov": [
+  "Given by the artist [1798-1863] to Charles Edgar de Mornay, Count de Mornay [1803-1878], Paris, 1832",
+  "Armand-Alexandre-Joseph-Adrien de Caulaincourt, Marquis de Caulaincourt, Duc de Vicence [1815-1896], Paris, by descent, 1877-1896",
+  "Caulaincourt family, Paris",
+  "Galerie André Watteau, Paris, sold to private collection",
+  "Private collection, London, by descent",
+  "Sale, Christie’s, London, November 25, 2009, no. 4 (bought in), 2009",
+  "Private collection, London (returned from sale), sold to Cleveland Museum of Art",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [
+  "Watermark: JWH / TMAN"
+ ],
+ "exh": [],
+ "dyk": "Delacroix replicated and slightly changed the image in this watercolor as a wood engraving published in the popular journal L’Illustration in 1844.",
+ "credit": "Purchase from the J. H. Wade Fund",
+ "creators": [
+  {
+   "description": "Eugène Delacroix (French, 1798–1863)",
+   "role": "artist",
+   "birth_year": "1798",
+   "death_year": "1863"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/2023.123/2023.123_print.jpg",
+ "series": null
+}

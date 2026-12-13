@@ -1,0 +1,60 @@
+{
+ "id": "CMA153393",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1986.78",
+ "url": "https://clevelandart.org/art/1986.78",
+ "title": "Study for Mehmet Ali Pasha",
+ "date": "c. 1844",
+ "y0": 1839,
+ "y1": 1849,
+ "culture": [
+  "England, 19th century"
+ ],
+ "tech": "watercolor, gouache, black chalk, and graphite",
+ "dept": "Drawings",
+ "tomb": "Study for Mehmet Ali Pasha, c. 1844. John Frederick Lewis (British, 1805–1876). Watercolor, gouache, black chalk, and graphite; sheet: 36.2 x 24.6 cm (14 1/4 x 9 11/16 in.); secondary support: 44.3 x 33 cm (17 7/16 x 13 in.). The Cleveland Museum of Art, Mr. and Mrs. William H. Marlatt Fund, 1986.78",
+ "dim": "Sheet: 36.2 x 24.6 cm (14 1/4 x 9 11/16 in.); Secondary Support: 44.3 x 33 cm (17 7/16 x 13 in.)",
+ "dims": {
+  "sheet": {
+   "height": 0.362,
+   "height_inch": 14,
+   "height_inch_fraction": 0.25,
+   "width": 0.246,
+   "width_inch": 9,
+   "width_inch_fraction": 0.6875
+  },
+  "secondary support": {
+   "height": 0.443,
+   "height_inch": 17,
+   "height_inch_fraction": 0.4375,
+   "width": 0.33,
+   "width_inch": 13,
+   "width_inch_fraction": 0.0
+  }
+ },
+ "desc": "This drawing was a study for a larger watercolor (now at the Victoria and Albert Museum) of Mehmet Ali Pasha, considered by many as the \"Father of Modern Egypt.\" While European travel to the Middle East burgeoned during the mid 19th century, John Frederick Lewis was more intrepid than most, living and painting in Cairo for a decade. Upon his return to England in 1851, he astonished London audiences with more than 600 watercolors that conjured an exotic world of sumptuous colors and textures articulated in painstaking detail.",
+ "prov": [
+  "(sale, Bill Thomson, London, May/June 1986, no. 37)",
+  "(Henry Strachey, London, sold to the Cleveland Museum of Art, Cleveland OH)",
+  "Cleveland Museum of Art, Cleveland OH"
+ ],
+ "ins": [],
+ "exh": [
+  "Year in Review for 1986 . The Cleveland Museum of Art, Cleveland, OH (organizer) (February 4-March 15, 1987).",
+  "The Birth and Flowering of British Romantic Art . The Cleveland Museum of Art, Cleveland, OH (organizer) (May 1-July 22, 1990).",
+  "British Drawings from the Cleveland Museum of Art . The Cleveland Museum of Art, Cleveland, OH (organizer) (February 10-May 26, 2013)."
+ ],
+ "dyk": "Lord Elphinstone, governor of Madras, described this drawing in an 1845 letter as \"the best, and in fact, the only good likeness [of Mehmet Ali Pasha] I have seen, and I saw it within a quarter of an hour of leaving the original.\"",
+ "credit": "Mr. and Mrs. William H. Marlatt Fund",
+ "creators": [
+  {
+   "description": "John Frederick Lewis (British, 1805–1876)",
+   "role": "artist",
+   "birth_year": "1805",
+   "death_year": "1876"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1986.78/1986.78_print.jpg",
+ "series": null
+}
