@@ -1,0 +1,48 @@
+{
+ "id": "NGA258",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1939.1.117",
+ "url": "https://www.nga.gov/artworks/258-saint-catherine",
+ "title": "Saint Catherine",
+ "date": "1522",
+ "y0": 1522,
+ "y1": 1522,
+ "culture": [
+  "Italian"
+ ],
+ "tech": "oil on panel",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 57.2 x 50.2 cm (22 1/2 x 19 3/4 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.5720000000000001,
+   "width": 0.502
+  }
+ },
+ "desc": "Shown from the waist up and nearly filling the picture, a young woman with pale skin, dressed in a jewel-toned gown and cape, looks out at us in this vertical painting. Her shoulders are angled slightly to our right, and she tilts her head in that direction. Her pale cheeks are tinged with pink, and she gazes at us from the corners of large brown eyes under thin brows. A slender gold crown is looped with gleaming strands of pearls hung with red and dark green gems. It rests on her upswept auburn-brown hair, and a thin halo frames her head. She wears a bright, flame-red gown with voluminous sleeves and a pleated bodice. Sheer, white fabric covers her chest to create a V that reaches the squared neckline. An emerald-green cloak is loosely draped across the back of her shoulders and over the top of a spiked, wooden wheel on which she rests her hands. She wears a gold ring on the third finger of her left hand and holds a yellow palm frond in the other. Behind her, a burgundy-red cloth patterned with stylized, brighter red plants and flowers hangs in bunches and folds.",
+ "prov": [
+  "Leuchtenberg Collection, Munich and Leningrad, by 1843; sold 1933 through (Heinemann Galerie, Munich) to (Count Alessandro Contini Bonacossi, Florence and Rome); sold 1933 to the Samuel H. Kress Foundation, New York; gift 1939 to NGA."
+ ],
+ "ins": [
+  "lower right on wheel: Laurentius Lotus / 1522"
+ ],
+ "exh": [
+  "Lorenzo Lotto: Rediscovered Master of the Renaissance, National Gallery of Art, Washington, D.C.; Accademia Carrara di Belle Arti, Bergamo; Galeries nationales du Grand Palais, Paris, 1997-1999, no. 19, repro., as Saint Catherine of Alexandria."
+ ],
+ "dyk": "",
+ "credit": "Samuel H. Kress Collection",
+ "creators": [
+  {
+   "description": "Lorenzo Lotto (1480–1557)",
+   "role": "painter",
+   "attr": "Lorenzo Lotto",
+   "birth_year": "1480",
+   "death_year": "1557"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/96c30b07-4c63-4cd8-84b3-92566494fe34/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

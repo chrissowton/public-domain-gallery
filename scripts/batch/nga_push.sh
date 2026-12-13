@@ -17,7 +17,7 @@ git add src/notes/nga*.py app/notes.json app/library.json app/tags.json app/gall
 git commit -qm "$1
 
 $2"
-git fetch -q origin main
+git checkout -- $(git ls-files -m | grep __pycache__) 2>/dev/null; git fetch -q origin main
 if ! git rebase origin/main >/dev/null 2>&1; then
   for f in app/library.json app/notes.json app/tags.json app/galleries.json; do git checkout --ours -- $f 2>/dev/null; done   # during a rebase 'ours' is upstream
   git status --short | grep -E '^(UU|AA)' | grep -v -E 'app/(library|notes|tags|galleries)\.json'   # any other conflict: stop and look
