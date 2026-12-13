@@ -1,0 +1,46 @@
+{
+ "id": "NGA50251",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1964.19.9",
+ "url": "https://www.nga.gov/artworks/50251-portrait-of-a-young-woman",
+ "title": "Portrait of a Young Woman",
+ "date": "1849",
+ "y0": 1849,
+ "y1": 1849,
+ "culture": [
+  "French (?)"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 32.5 x 24.6 cm (12 13/16 x 9 11/16 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.325,
+   "width": 0.24600000000000002
+  }
+ },
+ "desc": "The image depicts a woman sitting upright with fair skin and dark hair styled in a bun. She is wearing a dark striped dress with a lace collar and a pink bow. The woman is holding a wooden artist's palette with paint and a paintbrush. Her expression is subtle and focused.",
+ "prov": [
+  "(Galerie Pierre Colle, Paris); sold 1 July 1931 to Chester Dale [1883-1962], New York; his estate; bequest 1964 to NGA."
+ ],
+ "ins": [
+  "lower left: L. de Vuillemin / 1849"
+ ],
+ "exh": [],
+ "dyk": "",
+ "credit": "Chester Dale Collection",
+ "creators": [
+  {
+   "description": "L. de Vuillemin (1780–1899)",
+   "role": "painter",
+   "attr": "L. de Vuillemin",
+   "birth_year": "1780",
+   "death_year": "1899"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/cffd53af-eb4d-40a4-a90b-fb6ee850d1ee/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}
