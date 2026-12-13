@@ -1,0 +1,50 @@
+{
+ "id": "NGA126161",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "2016.141.1",
+ "url": "https://www.nga.gov/artworks/126161-mount-desert-island-maine",
+ "title": "Mount Desert Island, Maine",
+ "date": "1864",
+ "y0": 1864,
+ "y1": 1864,
+ "culture": [
+  "American"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 27.1 × 40.4 cm (10 11/16 × 15 7/8 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.271,
+   "width": 0.40399999999999997
+  }
+ },
+ "desc": "This painting shows a person sitting on a rocky outcrop, looking out over a vast landscape. The horizon is placed in the upper third of the composition, and the sky transitions from pale blue at the top of the painting to light yellow and then to pale pink. In the distance, rolling hills and valleys extend towards the horizon, painted in shades of cream, light blue, and pale green. Closest to us, there are large, rounded rocks scattered around in shades of pale yellow, pale pink, and light, reddish-brown. On the right, the rocky ground slants upward into a hill.  A person in a white shirt, gray pants, and a brown hat sits on the rocks, facing away from us and looking towards the view below. On the left, more hills fade into the distance, their reddish-brown stones covered with green plant life.",
+ "prov": [
+  "The artist [1828-1891]; (his estate sale, Fifth Avenue Art Galleries, New York, 29-30 March 1892, 2nd day, no. 89, as _On Mt. Desert_). Private collection. (Berry-Hill Galleries, Inc., New York); acquired 1999 by John Wilmerding; gift 2016 to NGA."
+ ],
+ "ins": [
+  "lower center: Mt. Desert / July 17. ' 64."
+ ],
+ "exh": [
+  "McEntee & Company, Beacon Hill Fine Art, New York, 1997-1998, fig. 8.",
+  "Inventing Acadia: Artists and Tourists at Mount Desert, The Farnsworth Art Museum, Rockland, 1999, repro.",
+  "American Masters from Bingham to Eakins. The John Wilmerding Collection, National Gallery of Art, Washington, D.C., 2004-2005, no. 23, repro."
+ ],
+ "dyk": "",
+ "credit": "Gift of John Wilmerding in honor of Jo Ann and Julian Ganz",
+ "creators": [
+  {
+   "description": "Jervis McEntee (1828–1891)",
+   "role": "painter",
+   "attr": "Jervis McEntee",
+   "birth_year": "1828",
+   "death_year": "1891"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/2e1b19eb-2e77-42c3-84f9-3bd10cdf8c9c/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

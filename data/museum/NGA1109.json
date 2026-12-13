@@ -1,0 +1,51 @@
+{
+ "id": "NGA1109",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1942.8.15",
+ "url": "https://www.nga.gov/artworks/1109-mrs-william-hartigan",
+ "title": "Mrs. William Hartigan",
+ "date": "1787/1796",
+ "y0": 1787,
+ "y1": 1796,
+ "culture": [
+  "Swedish"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 77 x 64 cm (30 5/16 x 25 3/16 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.77,
+   "width": 0.64
+  }
+ },
+ "desc": "This painting shows an upper body portrait of a woman with her body slightly turned to the right and her head facing us. She has light-colored skin, rosy cheeks, green eyes, and pink lips set in a neutral expression. Her curly gray hair is tied with a light pink ribbon. She wears a dark dress with a low neckline lined with lace and a pink bow at the center, and a light orange-pink sash around her waist. Behind her is a dark red curtain on the left, and a blue sky on the right, covered in brown and gray clouds. The portrait is enclosed in an oval which is set against a dark brown background.",
+ "prov": [
+  "Carlile Pollock [1749-1806], New Orleans and New York, the sitter's brother; by descent, through his daughter and grandson, to his grandniece, Mrs. Emma G. Terry Lull; sold by 1896 to George H. Story, New York; by whom sold to (Ehrich Bros., New York); from whom purchased 1913 by Jesse A. Wasserman, New York. (Ehrich Bros., New York); sold to (Doll and Richards); from whom it was purchased 1916 by Mrs. David P. Kimball, Boston; sold 17 December 1918 to Thomas B. Clarke [1848-1931], New York; sold by Clarke's executors 29 January 1936 through (M. Knoedler & Co., New York), as part of the Clarke collection, to The A.W. Mellon Educational and Charitable Trust, Pittsburgh; gift 1942 to NGA."
+ ],
+ "ins": [],
+ "exh": [
+  "Portraits Painted by Gilbert Stuart, Museum of Fine Arts, Boston, 1880, no. 291.",
+  "Museum of Fine Arts, Boston, 1884-1886.",
+  "The Metropolitan Museum of Art, New York, 1896-1897.",
+  "One Hundred Early American Paintings, Ehrich Galleries, New York, 1918, repro. 112.",
+  "Portraits Painted in Europe by Early American Artists, The Union League Club, New York, January 1922, no. 17, as Betsey Hartigan by Gilbert Stuart.",
+  "Portraits by Early American Artists of the Seventeenth, Eighteenth and Nineteenth Centuries, Collected by Thomas B. Clarke, Philadelphia Museum of Art, 1928-1931, unnumbered and unpaginated catalogue, as Betsey Hartigan by Gilbert Stuart."
+ ],
+ "dyk": "",
+ "credit": "Andrew W. Mellon Collection",
+ "creators": [
+  {
+   "description": "Carl Fredrik von Breda (1759–1818)",
+   "role": "painter",
+   "attr": "Carl Fredrik von Breda",
+   "birth_year": "1759",
+   "death_year": "1818"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/34c285a0-7759-4b5b-abe6-a616cf19313b/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

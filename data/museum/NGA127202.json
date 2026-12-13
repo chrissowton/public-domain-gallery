@@ -1,0 +1,48 @@
+{
+ "id": "NGA127202",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "2025.89.14",
+ "url": "https://www.nga.gov/artworks/127202-brace-s-rock-eastern-point-gloucester",
+ "title": "Brace's Rock, Eastern Point, Gloucester",
+ "date": "c. 1864",
+ "y0": 1864,
+ "y1": 1864,
+ "culture": [
+  "American"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 25.4 x 38.1 cm (10 x 15 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.254,
+   "width": 0.381
+  }
+ },
+ "desc": "The artwork presents a coastal scene viewed from a slightly elevated perspective. Closest to us, there are rocks and flowering plants with red and yellow hues. Just beyond, a body of water reflects the sky and surrounding landscape. On the left, a small boat with two mast stumps rests on the water, casting a reflection. The horizon sits low in the composition, dividing the water from the pale, clouded sky. In the distance, Brace's Rock is in warm light, its reddish tones contrasting with the pastels of the sky. To the right, a green grassy area extends towards the horizon. The brushwork is smooth and delicate, while the color palette is composed of soft blues, warm earth tones, and gentle pastels.",
+ "prov": [
+  "Michael Lemon, Boston. (Harvey F. Additon [1871-1955], Boston, 1944); (Robert B. Campbell [1909-1974], Boston, 1944); (Childs Gallery, Boston, 1944); (Victor Spark [1898-1991], New York, 1944); acquired 1944 by Maxim [1893-1963] and Martha Codman [1858-1948] Karolik, Newport; gift 1948 to the Museum of Fine Arts, Boston; deaccessioned 1966; purchased 1966 by John Wilmerding, New York [1938-2024]; bequest 2025 to NGA."
+ ],
+ "ins": [],
+ "exh": [
+  "American Paintings 1815-1865, exhibition circulated to twelve venues by the Museum of Fine Arts, Boston, 1957-1959, no. 113.",
+  "The Natural Paradise: Painting in America 1800-1950, Museum of Modern Art, New York, 1976, unnumbered catalogue, frontispiece.",
+  "American Masters from Bingham to Eakins. The John Wilmerding Collection, National Gallery of Art, Washington, D.C., 2004-2005, no. 22, repro."
+ ],
+ "dyk": "",
+ "credit": "John Wilmerding Collection",
+ "creators": [
+  {
+   "description": "Fitz Henry Lane (1804–1865)",
+   "role": "painter",
+   "attr": "Fitz Henry Lane",
+   "birth_year": "1804",
+   "death_year": "1865"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/fef1b526-c5c8-4055-8e30-da1a06d895fc/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

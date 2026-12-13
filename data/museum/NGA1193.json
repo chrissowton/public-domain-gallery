@@ -1,0 +1,53 @@
+{
+ "id": "NGA1193",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1942.9.54",
+ "url": "https://www.nga.gov/artworks/1193-rest",
+ "title": "Rest",
+ "date": "c. 1863",
+ "y0": 1863,
+ "y1": 1863,
+ "culture": [
+  "French"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 108.5 x 148 cm (42 11/16 x 58 1/4 in.)",
+ "dims": {
+  "unframed": {
+   "height": 1.085,
+   "width": 1.48
+  }
+ },
+ "desc": "This is a painting of various people gathered in a pastoral setting. The scene features a group of nude and partially-clothed people of different ages, including an elderly man who is seated on the left, gesturing to the others around him. The people all have pale skin and hair in shades of blond, brown, and orange, and some of them wear wide-brimmed yellow hats. Some have cloth draped around their waists in shades of blue, white, and yellow. The setting includes lush greenery with a tree in the background and distant mountains or hills under a pale-gray sky. Objects such as scythes, an anvil, and other tools are scattered around the group. The border surrounding the painting is dark blue and decorated with a pattern of leaves and fruits.",
+ "prov": [
+  "Sold by the artist c. 1872 to (Durand-Ruel, New York and Paris). Hiltbrunner Collection, by 1887. (Durand-Ruel, New York and Paris). John G. Johnson [1841-1917], Philadelphia, by 1888; sold 1899 to Peter A. B. Widener [1834-1915], Elkins Park, Pennsylvania; Inheritance from the Estate of Peter A. B. Widener by gift through power of appointment of Joseph E. Widener, Elkins Park; gift 1942 to NGA."
+ ],
+ "ins": [
+  "lower left: P.PUVIS DE CHAVANNES; lower center in border of fruits, flowers, and musical instruments: LE REPOS"
+ ],
+ "exh": [
+  "Exposition universelle, Paris, 1867, no. 526.",
+  "Sixth Exhibition of the Society of French Artists, Durand-Ruel, London, 1873, no. 119.",
+  "Exposition de tableaux, pastels, dessins par M. Puvis de Chavannes, Galeries Durand Ruel, Paris, 1887, no. 14.",
+  "Celebrated Paintings by Great French Masters, National Academy of Design, New York, 1887, no. 58.",
+  "Puvis de Chavannes, Palais du Louvre, Paris; National Gallery of Canada, Ottawa, 1976-1977, no. 40.",
+  "Pierre Puvis de Chavannes, Rijksmuseum Vincent van Gogh, Amsterdam, 1994, no. 29, repro."
+ ],
+ "dyk": "",
+ "credit": "Widener Collection",
+ "creators": [
+  {
+   "description": "Pierre Puvis de Chavannes (1824–1898)",
+   "role": "painter",
+   "attr": "Pierre Puvis de Chavannes",
+   "birth_year": "1824",
+   "death_year": "1898"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/540136ab-88fa-429e-9996-26902dd06662/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

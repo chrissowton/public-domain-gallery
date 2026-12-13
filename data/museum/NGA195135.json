@@ -1,0 +1,48 @@
+{
+ "id": "NGA195135",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "2014.136.58",
+ "url": "https://www.nga.gov/artworks/195135-the-duke-of-devonshire-and-lady-louisa-egerton",
+ "title": "The Duke of Devonshire and Lady Louisa Egerton",
+ "date": "c. 1853",
+ "y0": 1853,
+ "y1": 1853,
+ "culture": [
+  "British"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 70.8 × 91.12 cm (27 7/8 × 35 7/8 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.708,
+   "width": 0.9112
+  }
+ },
+ "desc": "The artwork depicts two main figures standing in an outdoor setting. On the right, a man is shown in full view, standing upright and wearing a long, dark coat with a white shirt underneath. He has grayish hair and is looking slightly to the side. Next to him is a woman, also standing upright, wearing a long, light gray dress with a white collar and cuffs. She has brown hair, styled and covered with a hat, and is looking downward. She holds a white object in her hands. In the background, there is a man seated on a ledge wearing a red coat, with a horse standing beside him. The setting is an architectural structure with arches and steps, painted in earthy tones. A dog or similar animal lies on the ground in front of the seated man.",
+ "prov": [
+  "The artist; (his estate sale, Christie, Manson & Woods, London, 8-15 May 1874, no. 329, as _The Duke of Devonshire and a Lady at the Door of a Mansion_). (Henry Graves & Co., London). Edward C. [d. 1915] and Mary Griffin [1855-1937] Walker, Willistead Manor, Walkerville, Ontario, and Washington; bequest 4 May 1937 to the Corcoran Gallery of Art, Washington; acquired 2014 by the National Gallery of Art."
+ ],
+ "ins": [],
+ "exh": [
+  "French Gallery, London (according to the catalogue for the 1958 exhibition of the Walker collection).",
+  "Wm. Scott & Sons, Montreal (according to the catalogue for the 1958 exhibition of the Walker collection).",
+  "A Selection of Paintings from the Edward C. Walker and Mary Walker Collection, Willistead Art Gallery, Windsor, Ontario, 8-29 October 1958, no. 9."
+ ],
+ "dyk": "",
+ "credit": "Corcoran Collection (Edward C. and Mary Walker Collection, 1937)",
+ "creators": [
+  {
+   "description": "Sir Edwin Landseer (1802–1873)",
+   "role": "painter",
+   "attr": "Sir Edwin Landseer",
+   "birth_year": "1802",
+   "death_year": "1873"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/2309019b-4fb0-4f88-be87-a6ff291f700b/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}
