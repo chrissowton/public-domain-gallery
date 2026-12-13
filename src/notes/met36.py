@@ -176,3 +176,7 @@ X='''466202 3|The red headings help the eye.
 for line in X.split('\n'):
     a,t=line.split('|'); i,k=a.split()
     N['MET'+i]['spots'][int(k)]['d']+=' '+t
+N['MET466202']['spots'][0].update({'x': 0.43})
+N['MET544518']['spots'][0].update({'x': 0.74, 'y': 0.3})
+N['MET469047']['spots'][0].update({'y': 0.51})
+N['MET469047']['spots'][3].update({'y': 0.74})

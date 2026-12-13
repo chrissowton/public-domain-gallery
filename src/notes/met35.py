@@ -456,3 +456,4 @@ N['MET451321']['spots'][0]['d']+=' Gold adds splendour.'
 N['MET451723']['spots'][1]['d']+=' It is quietly told.'
 N['MET451726']['about']+=' Few scenes were more loved.'
 N['MET453166']['spots'][0]['d']+=' Each curve is controlled.'
+N['MET451418']['spots'][0].update({'x': 0.65, 'y': 0.37})
