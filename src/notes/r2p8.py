@@ -57,7 +57,7 @@ sp(.45,.82,.22,"Fur collar","The thick brown pelt fills the lower part with a wa
 sp(.2,.07,.12,"Inscription","Lettering in the upper corner records the name, the year and his age, preserving his identity alongside his likeness. The same corner bears the painter's monogram.")])
 
 A('Q4528214','en:Study of a Nude',"""An unclothed woman sits on the edge of an unmade bed, bent over her sewing, with a mandolin hanging on the wall behind.
-Paul Gauguin painted this in Paris around 1880, when he still worked in a bank and painted in his spare time, exhibiting with the Impressionists. The unflattering honesty of the body, with no story to excuse it, impressed the critic Huysmans, who praised its truth. It is in the Ny Carlsberg Glyptotek in Copenhagen. The handling is bold for its time.""",[
+Paul Gauguin painted this in Paris around 1880, when he still worked in a bank and painted in his spare time, exhibiting with the Impressionists. The unflattering honesty of the body, with no story to excuse it, impressed the critic Huysmans, who praised its truth. It is in the Ny Carlsberg Glyptotek in Copenhagen. The handling is bold for its time. The room is plain.""",[
 sp(.38,.22,.14,"Bent head","With dark cropped hair and eyes on her needle, she is completely absorbed. She shows no awareness of being looked at and makes no attempt to pose."),
 sp(.2,.42,.12,"Sewing hands","Her fingers work a piece of white cloth, an ordinary household task that had rarely been joined with the nude in painting. The white fabric falls across her lap and the bed."),
 sp(.8,.3,.12,"Mandolin","The rounded instrument hangs on the wall beside a patterned textile. These objects add shapes and colour to the plain interior. It hangs beside her as a quiet note of music."),
@@ -113,7 +113,7 @@ sp(.78,.45,.15,"Vice","Seen partly from behind in thin, light clothing, she gest
 sp(.1,.88,.14,"The poet","A crowned old man reclines at the corner with a book, ready to sing the hero's deeds if he chooses the path of effort.")])
 
 A('Q617629','en:Doña María de Aragón Altarpiece',"""A slender, radiant Christ rises with a white banner above a tumult of soldiers who reel, fall and throw up their arms.
-El Greco painted this around 1597 to 1600. It is generally linked with the altarpiece he made for the college of Doña María de Aragón in Madrid, which was later taken apart. The tomb and landscape are left out, so that bodies and light fill the tall narrow canvas. It is in the Prado. The effect is one of violent upward movement.""",[
+El Greco painted this around 1597 to 1600. It is generally linked with the altarpiece he made for the college of Doña María de Aragón in Madrid, which was later taken apart. The tomb and landscape are left out, so that bodies and light fill the tall narrow canvas. It is in the Prado. The effect is one of violent upward movement. Colour is vivid.""",[
 sp(.5,.14,.12,"The risen Christ","Calm and weightless, with a red cloak streaming behind, he ascends as though lifted by his own light, in contrast with the chaos below."),
 sp(.7,.1,.1,"White banner","The flag on its long staff is the traditional sign of victory over death, catching the same brilliance as the body. It flutters upward with him."),
 sp(.5,.78,.18,"Fallen soldier","A man in yellow tumbles backwards with legs in the air at the very front, seeming about to fall out of the picture. Other guards sprawl and twist beside him."),
@@ -201,7 +201,7 @@ Vincent van Gogh painted this in August 1882, near the start of his life as a pa
 sp(.39,.3,.1,"The girl","Her pale dress and touch of red make the one bright accent. She rests a hand near a trunk, very small among the trees."),
 sp(.72,.35,.18,"Old trunks","Massive beeches or oaks with spreading roots are built up in vigorous strokes, their bark catching a dim light. Their trunks rise out of sight."),
 sp(.3,.8,.25,"Forest floor","Reddish brown leaves and dark soil are laid on thickly, often with marks that follow the slope of the ground. A few green plants push through the leaves."),
-sp(.12,.2,.15,"Shadowed wood","Behind the foreground the trees merge into deep browns and greens, giving an enclosed and autumnal feeling. Little sky can be seen above.")])
+sp(.12,.2,.15,"Shadowed wood","Behind the foreground the trees merge into deep browns and greens, giving an enclosed and autumnal feeling. Little sky can be seen above. It is very still.")])
 
 A('Q3947309','en:Saint Jerome in the Wilderness (Dürer)',"""A half naked old man kneels in a rocky landscape, holding a book and a stone, with a lion lying behind him.
 Albrecht Dürer painted this very small panel around 1496, after his first visit to Italy. Saint Jerome withdrew to the desert to do penance, striking his breast with a stone; the lion became his companion after he drew a thorn from its paw. The back of the panel shows a fiery heavenly body. It is in the National Gallery, London. It is painted with the delicacy of a miniature.""",[

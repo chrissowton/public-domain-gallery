@@ -116,7 +116,7 @@ A('Q20128133','en:The World Before the Flood',"""A band of richly coloured dance
 William Etty exhibited this in 1828. It takes its subject from Milton's Paradise Lost, in which Adam is shown visions of the future, among them the carefree pleasures of humanity just before God sends the Flood. The gathering clouds warn of what the revellers do not heed. It is in the Southampton City Art Gallery. The colour is brilliant and the movement lively.""",[
 sp(.45,.65,.18,"The dance","Women and men link and leap in a rush of flying drapery. Their abandon is painted with obvious enjoyment, even though the story condemns it."),
 sp(.72,.2,.18,"Gathering storm","Deep blue and black clouds mass over the far horizon. They are the first sign of the deluge that is about to end this world."),
-sp(.1,.7,.14,"Onlookers","Figures seated and standing at the side watch or drink, forming a frame around the moving centre of the composition. Some turn away."),
+sp(.1,.7,.14,"Onlookers","Figures seated and standing at the side watch or drink, forming a frame around the moving centre of the composition. Some turn away. Others lie down."),
 sp(.55,.18,.15,"Slender tree","A tall tree with sparse autumn leaves rises behind the dancers. It breaks the line of the sky and lends height to the low frieze of figures.")])
 
 A('Q20668651','en:A Meat Stall with the Holy Family Giving Alms',"""A butcher's stall heaped with joints, sausages, fish and poultry fills the foreground, while small figures pass through the countryside behind.
@@ -143,7 +143,7 @@ sp(.62,.12,.18,"White veil","The pale fabric falls from the head over the should
 A('Q19574577','en:The Conversion of Mary Magdalene (Veronese)',"""A richly dressed woman sinks to her knees before Christ on a crowded temple porch, while onlookers lean in from both sides.
 Paolo Veronese painted this around 1545 to 1548, when he was still in his teens. It was probably commissioned by a nobleman for a chapel. The precise subject has been debated, but it is generally seen as the moment when Mary Magdalene turns from her former life. The painting is in the National Gallery, London. The colours are bright and the gestures dramatic and expressive.""",[
 sp(.48,.55,.13,"Mary Magdalene","Swooning forward with her hand at her breast, she is supported by a woman behind. Her pose expresses the force of a sudden change of heart."),
-sp(.36,.3,.13,"Christ","In rose and blue he stands slightly above her and looks down calmly, the still point to which the whole crowd's movement responds."),
+sp(.36,.3,.13,"Christ","In rose and blue he stands slightly above her and looks down calmly, the still point to which the whole crowd's movement responds. He gestures gently."),
 sp(.82,.35,.18,"Onlookers","Bearded men and attendants bend, whisper and point. Their reactions range from surprise to doubt and fill one side with motion. Their robes are richly coloured."),
 sp(.1,.2,.18,"Columns","Pale pillars rise behind the figures, giving a grand architectural setting of the kind the painter would later make his speciality. Their pale shafts contrast with the bright clothes.")])
 
@@ -172,7 +172,7 @@ A('Q941416','en:Jupiter and Thetis',"""A huge enthroned god faces the viewer wit
 Jean-Auguste-Dominique Ingres painted this in 1811. The subject comes from Homer's Iliad: the sea nymph Thetis begs Jupiter to favour the Trojans so that her son Achilles may be honoured. The painter contrasts massive male power with flowing female grace. It is in the Musée Granet in Aix-en-Provence. The smooth paint and clear outlines give the scene a strange stillness.""",[
 sp(.55,.25,.15,"Jupiter","Broad chested and impassive, he stares straight ahead like an ancient cult statue. Nothing shows whether he will grant the plea made to him."),
 sp(.3,.65,.18,"Thetis","Her long neck, arched back and curving arm bend in ways that depart from strict anatomy, in order to make one continuous pleading line."),
-sp(.38,.38,.09,"Hand at his chin","The fingers touching the beard are the ancient gesture of supplication described by the poet, small but placed where the eye must go."),
+sp(.38,.38,.09,"Hand at his chin","The fingers touching the beard are the ancient gesture of supplication described by the poet, small but placed where the eye must go. Her arm is raised."),
 sp(.82,.55,.12,"Eagle","The god's bird perches at the side of the throne among the clouds, his attribute and a silent witness to the request. Its dark plumage stands out.")])
 
 A('Q949323','en:Portrait of Fray Hortensio Félix Paravicino',"""A friar in a white habit and black cloak sits in a chair and looks keenly out, holding books on his knee.
@@ -199,7 +199,7 @@ sp(.5,.2,.14,"Triumphal architecture","An arch, a column with a statue and carve
 A('Q1232131','en:The Beaneater',"""A labourer in a straw hat pauses with a spoonful of beans halfway to his mouth and looks up, as if interrupted at his meal.
 Annibale Carracci painted this in the 1580s, probably around 1583 to 1584, in Bologna. At a time when elegant and artificial styles were in favour, he painted an ordinary man eating, with direct observation and vigorous brushwork. It is one of the landmarks of Italian genre painting. It hangs in the Palazzo Colonna in Rome. The homely subject is treated with complete seriousness.""",[
 sp(.45,.27,.17,"Startled look","His eyes turn to the viewer and his mouth is open for the spoon. The instant is caught so sharply that we seem to have walked in on him."),
-sp(.45,.68,.13,"Bowl of beans","A plain dish of pale beans sits in the middle of the table. The humble food is painted thickly and with real appetite."),
+sp(.45,.68,.13,"Bowl of beans","A plain dish of pale beans sits in the middle of the table. The humble food is painted thickly and with real appetite. A spoon rises from it."),
 sp(.85,.75,.16,"Jug and glass","A ceramic pitcher and a glass partly filled with wine catch the light, a small still life of great freshness. The glass is thin and clear."),
 sp(.2,.85,.18,"Bread and onions","Rolls, spring onions and a pie lie within reach on the white cloth. The other hand keeps a firm hold on a piece of bread.")])
 

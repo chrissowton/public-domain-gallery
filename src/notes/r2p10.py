@@ -179,7 +179,7 @@ A('Q7715196','en:The Babylonian Marriage Market',"""Young women sit in a row wai
 Edwin Long painted this large canvas in 1875. It illustrates an account by the Greek historian Herodotus of an annual auction in Babylon at which women were sold as brides. The careful archaeological detail drew on objects in the British Museum, and viewers saw in it a comment on marriage in their own day. It is at Royal Holloway, University of London. The colours are pale and clear.""",[
 sp(.62,.25,.12,"On the block","A figure in white drapery is unveiled before the buyers with her back to us. We are placed behind the platform and do not see the face that they see."),
 sp(.45,.7,.24,"The waiting row","Each woman is given a different expression and posture, from vanity to fear and resignation. Together they turn a distant custom into a series of personal feelings."),
-sp(.23,.3,.14,"Auctioneer","A man stands with arm outstretched, directing the sale. His business like gesture treats the matter as ordinary trade. He wears long robes."),
+sp(.23,.3,.14,"Auctioneer","A man stands with arm outstretched, directing the sale. His business like gesture treats the matter as ordinary trade. He wears long robes. He faces the crowd."),
 sp(.8,.2,.2,"Decorated wall","Painted and carved ornament with Assyrian motifs covers the background, the result of the painter's study of ancient reliefs and tiles. Blue tiles run across it.")])
 
 A('Q7763918','en:The Shop Girl',"""Inside a Paris shop a young woman in black holds the door open and looks at us, with a parcel in her hand, as ribbons and fabric spill over the counter.

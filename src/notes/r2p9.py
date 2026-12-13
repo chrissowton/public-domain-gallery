@@ -78,7 +78,7 @@ sp(.22,.84,.16,"Slate and diagram","With a pointer he touches a figure drawn ins
 sp(.82,.3,.16,"Young man","Richly dressed and looking straight out, the companion has been identified in various ways. His elegance contrasts with the plain habit of the scholar.")])
 
 A('Q931407','en:The Fairy Feller\'s Master-Stroke',"""Seen through a screen of grasses, a crowd of tiny fairy folk watches a woodman who raises his axe to split a nut.
-Richard Dadd worked on this from 1855 to 1864 while confined in Bethlem hospital, where he had been sent after killing his father during a period of severe mental illness. It was made for an official of the hospital who admired his work. The detail is extraordinarily dense. It is in the Tate. The scene rewards very long and patient looking.""",[
+Richard Dadd worked on this from 1855 to 1864 while confined in Bethlem hospital, where he had been sent after killing his father during a period of severe mental illness. It was made for an official of the hospital who admired his work. The detail is extraordinarily dense. It is in the Tate. The scene rewards very long and patient looking. It is a small picture.""",[
 sp(.45,.62,.12,"The feller","Seen from behind with axe lifted, he is about to strike the hazelnut. Every figure seems to hold its breath and wait for the blow that never falls."),
 sp(.62,.45,.13,"Patriarch","A bearded figure in a tall crowned hat sits near the centre and raises a hand, apparently giving the signal or forbidding it. His crown rises in tiers like a tower."),
 sp(.5,.15,.25,"Upper company","Across the top runs a band of courtiers, dancers and odd characters, each painted with a miniaturist's care though only a few inches high."),
@@ -131,7 +131,7 @@ Hieronymus Bosch painted this around 1489, probably as the companion to a pictur
 sp(.65,.62,.14,"The saint","Resting his head on his hand with half closed eyes, he seems lost in thought, neither preaching nor acting but contemplating. His bare feet stick out from the robe."),
 sp(.83,.88,.11,"The lamb","The small white animal lies in the lower corner. John's finger points to it, for he called Christ the Lamb of God. Its wool is painted in soft white."),
 sp(.35,.5,.14,"Fantastic plant","A bulbous fruit on thorny stems, with a bird pecking at its seeds, rises before him as an image of sensual allure. Its shape is like a swollen pod."),
-sp(.5,.18,.25,"Distant rocks","Peculiar stone towers and blue hills close the horizon, mixing observation of nature with the painter's invention. Small animals wander in the meadows.")])
+sp(.5,.18,.25,"Distant rocks","Peculiar stone towers and blue hills close the horizon, mixing observation of nature with the painter's invention. Small animals wander in the meadows. Trees dot the hills.")])
 
 A('Q2566840','en:Saint Jerome at Prayer (Bosch)',"""An old man lies face down over a rock, clasping a crucifix, among decaying objects in a marshy place with a calm green landscape beyond.
 Hieronymus Bosch painted this late in the fifteenth century, and its exact date has long been disputed. Saint Jerome is shown not as a scholar but as a penitent who struggles against temptation. His red cardinal's robe and hat are thrown aside. It is in the Museum of Fine Arts in Ghent. The painting is small, dense and intensely imagined.""",[
@@ -141,7 +141,7 @@ sp(.15,.3,.14,"Dead tree and owl","A broken trunk and twisted growth rise on one
 sp(.55,.2,.25,"Peaceful distance","Fields, water and woods stretch away under a quiet sky, in sharp contrast with the troubled ground in front. A village lies far off among trees.")])
 
 A('Q2868852','en:Studio in the Rue de Furstenberg',"""A modest studio with red and ochre tones holds a stove, chairs, a table and many paintings hung on the walls, with no one present.
-Frédéric Bazille painted this around 1865 to 1866, showing the Paris studio that he shared with his friend Claude Monet, in a building where Eugène Delacroix had also worked. Some of the canvases on the wall can be recognised as studies by the young painters. It is in the Musée Fabre in Montpellier. The mood is quiet and intimate.""",[
+Frédéric Bazille painted this around 1865 to 1866, showing the Paris studio that he shared with his friend Claude Monet, in a building where Eugène Delacroix had also worked. Some of the canvases on the wall can be recognised as studies by the young painters. It is in the Musée Fabre in Montpellier. The mood is quiet and intimate. The light is soft.""",[
 sp(.45,.25,.22,"Wall of pictures","Small landscapes and figure studies hang close together, a record of what was being made there and of the painter's circle of friends. Some are hung in gilt frames."),
 sp(.13,.78,.12,"Stove","The round iron stove with its pipe is the source of warmth, an essential and unglamorous fixture of a painter's working life. Its pipe rises up the wall."),
 sp(.62,.83,.13,"Paint box","An open box of colours lies on the floor with brushes, as though someone had just stepped away from work. Its lid stands open."),
@@ -155,16 +155,16 @@ sp(.2,.87,.16,"Armour","A glint of polished metal on the shoulder recalls the yo
 sp(.45,.62,.14,"Turned shoulder","The body faces one way and the head another, a twist that gives the small picture movement and a sense of sudden attention. The head is lit strongly from one side.")])
 
 A('Q2873059','en:Around the Piano',"""A man plays at a piano while others stand and sit close around him, all in dark coats, attending to the music.
-Henri Fantin-Latour painted this in 1885 and showed it at the Salon that year. The sitters were friends who shared a passion for music, especially that of Richard Wagner, and the composer Emmanuel Chabrier is at the keyboard. Such group portraits were a speciality of the painter. It is in the Musée d'Orsay. The mood is grave, attentive and hushed throughout.""",[
+Henri Fantin-Latour painted this in 1885 and showed it at the Salon that year. The sitters were friends who shared a passion for music, especially that of Richard Wagner, and the composer Emmanuel Chabrier is at the keyboard. Such group portraits were a speciality of the painter. It is in the Musée d'Orsay. The mood is grave, attentive and hushed throughout. Colour is sparing.""",[
 sp(.57,.75,.14,"The pianist","Seated at the keys with eyes on the score, he is the centre of the gathering, though painted as quietly as everyone else. His hands rest on the keys with ease."),
 sp(.45,.6,.11,"Sheet music","The white pages open on the stand make the brightest patch in the picture and draw together the glances of the company. Light falls straight upon it."),
-sp(.75,.22,.2,"Standing listeners","Bearded men lean in behind the instrument, each given a separate, thoughtful likeness without much interaction. Their faces are calm and attentive."),
+sp(.75,.22,.2,"Standing listeners","Bearded men lean in behind the instrument, each given a separate, thoughtful likeness without much interaction. Their faces are calm and attentive. All wear black."),
 sp(.12,.25,.16,"Onlookers at the side","Further figures, one in a tall hat, stand at the edge, completing a sober frieze of dark clothes against a pale wall. Their collars make small flashes of white.")])
 
 A('Q3212566','en:The Potato Harvest (Millet)',"""Under a heavy sky with a break of light, a man and woman work together to pour potatoes into a sack, while others dig in the brown field.
 Jean-François Millet painted this in 1855. He had grown up doing hard farm work in Normandy, and he shows the peasants' labour with gravity and without sentiment. The solid figures against the wide earth give an everyday task a sense of dignity and endurance. It is in the Walters Art Museum in Baltimore. The colours are earthy and warm against the cool clouds.""",[
 sp(.57,.45,.17,"The couple","Bent together over the sack, they move as one. Their faces are shadowed and hardly individual, so that they stand for all who work the land."),
-sp(.18,.5,.14,"Diggers","Farther off, stooping figures turn the soil with forks, repeating the rhythm of toil across the field. Their backs are bowed low."),
+sp(.18,.5,.14,"Diggers","Farther off, stooping figures turn the soil with forks, repeating the rhythm of toil across the field. Their backs are bowed low. They are small."),
 sp(.4,.18,.28,"Stormy sky","Dark cloud and a shower move over the plain while a yellow light opens behind, a sign that the work must be finished quickly."),
 sp(.87,.75,.13,"Filled sacks","Pale bulging sacks stand on the ground beside a cart, the measure of the day's effort and the food for the winter. They stand upright in a row.")])
 
@@ -180,10 +180,10 @@ Fra Angelico painted this around 1425 to 1431 for a Camaldolese monastery in Flo
 sp(.45,.18,.1,"Christ the judge","Enthroned in a circle of angels, he lifts one hand and lowers the other, sending souls to one side or the other. Mary and the saints sit at his sides."),
 sp(.48,.75,.09,"Empty tombs","A long line of open sepulchres recedes down the middle in bold perspective, showing that the dead have risen. Their lids lie scattered beside them."),
 sp(.12,.7,.11,"The blessed","Angels in bright robes lead the saved in a dance through a flowering meadow towards a shining gate. Their wings are painted in bright colours."),
-sp(.86,.65,.11,"The damned","Across the other side devils push the condemned into caverns of punishment, painted in dark and crowded compartments. Flames and serpents torment them.")])
+sp(.86,.65,.11,"The damned","Across the other side devils push the condemned into caverns of punishment, painted in dark and crowded compartments. Flames and serpents torment them. Some cover their faces.")])
 
 A('Q3428040','en:Trivulzio Madonna',"""The Virgin and Child appear in an almond shaped glory of cherub heads, with four saints below and three singing angels at their feet.
-Andrea Mantegna painted this in 1497 for the monastery of Santa Maria in Organo in Verona. Fruit trees frame the scene like a living arch, and the low viewpoint shows that it was meant to stand high above an altar. It is in the Castello Sforzesco in Milan. The colours are sombre and the forms strongly modelled.""",[
+Andrea Mantegna painted this in 1497 for the monastery of Santa Maria in Organo in Verona. Fruit trees frame the scene like a living arch, and the low viewpoint shows that it was meant to stand high above an altar. It is in the Castello Sforzesco in Milan. The colours are sombre and the forms strongly modelled. Fruit and leaves frame the top.""",[
 sp(.5,.4,.13,"Virgin in glory","Seated on clouds among countless small winged heads, she holds the standing Child and looks down towards the worshipper. Her red dress and dark mantle stand out."),
 sp(.14,.58,.13,"John the Baptist","Seen from below in a rose cloak, he turns and points upward, linking the earthly viewer with the vision. He holds a slender cross."),
 sp(.83,.58,.13,"Saint Jerome","The old scholar with a long white beard holds a model of a church and stands as firm as a statue. His red robe falls in deep folds."),
@@ -194,7 +194,7 @@ Piero di Cosimo painted this around 1510. The story comes from Ovid: Andromeda h
 sp(.47,.45,.16,"The monster","With curling tail, tusks and scaly body, the creature is one of the most inventive beasts of the age, half comical and half terrible."),
 sp(.8,.15,.12,"Perseus in flight","High in the sky the hero approaches through the air, the first moment of the tale shown before the fight itself. A red cloak flutters behind him."),
 sp(.22,.4,.1,"Andromeda","Bound to a tree trunk, she shrinks away from the beast, her fate still undecided in this part of the scene. Her pale figure stands out against the rocks."),
-sp(.85,.75,.16,"Celebration","On the near shore people raise their arms and make music with fanciful instruments, as fear turns to joy. Bright robes crowd together.")])
+sp(.85,.75,.16,"Celebration","On the near shore people raise their arms and make music with fanciful instruments, as fear turns to joy. Bright robes crowd together. Flags wave.")])
 
 A('Q3656034','en:Portrait of a Young Man (Giorgione, Budapest)',"""A young man with smooth shoulder length hair lays one hand on his breast and looks past us with a pensive, distant air, behind a stone ledge.
 The portrait dates from about 1508 to 1510 and is attributed to Giorgione, though some have given it to Giovanni Cariani, who worked with him. Small emblems and objects on the parapet seem to carry a private meaning that has never been fully explained. It is in Budapest. The colours are restrained and the light is very soft.""",[
