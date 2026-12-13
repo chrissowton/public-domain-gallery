@@ -1,0 +1,50 @@
+{
+ "id": "NGA126134",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "2020.162.1",
+ "url": "https://www.nga.gov/artworks/126134-still-life-with-crab-apples-and-grapes",
+ "title": "Still Life with Crab Apples and Grapes",
+ "date": "1888",
+ "y0": 1888,
+ "y1": 1888,
+ "culture": [
+  "American"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 21 x 35.6 cm (8 1/4 x 14 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.21,
+   "width": 0.35600000000000004
+  }
+ },
+ "desc": "This painting displays an arrangement of green grapes and yellow-red apples, with a few apples showing dark blemishes and one apple sliced open to reveal its off-white inside. The fruits are centrally placed, with grapes clustered in the background and the apples spread around the center and the lower part of the composition, and they sit on a dark surface that reflects some of the fruit. The color palette predominantly features deep reds, yellows, and muted greens against the black background.",
+ "prov": [
+  "Dr. James Piccolo [1917-1986], New Haven, Connecticut; purchased 1972 by Yale University Art Gallery; (sale, Christie, Manson & Woods, New York, 30 May 1986, no. 57, bought in); (Richard York Gallery, New York); purchased November 1987 by John Wilmerding; gift 2020 to NGA."
+ ],
+ "ins": [
+  "lower right: J. Decker, 88"
+ ],
+ "exh": [
+  "Variations on a Theme: Still Life Painting in America, Hirschl & Adler Galleries, New York, 1988, no. 10",
+  "Counterpoint: Two Centuriesof American Masters, HirschlSc Adler Galleries, New York, 1990, no. 16",
+  "American Masters from Bingham to Eakins. The John Wilmerding Collection, National Gallery of Art, Washington, D.C., 2004-2005, no. 5, repro."
+ ],
+ "dyk": "",
+ "credit": "John Wilmerding Collection",
+ "creators": [
+  {
+   "description": "Joseph Decker (1853–1924)",
+   "role": "painter",
+   "attr": "Joseph Decker",
+   "birth_year": "1853",
+   "death_year": "1924"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/3185398b-fe88-4cbd-9952-e40375c86986/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

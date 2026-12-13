@@ -1,0 +1,51 @@
+{
+ "id": "NGA34110",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1947.17.62",
+ "url": "https://www.nga.gov/artworks/34110-edwin-forrest",
+ "title": "Edwin Forrest",
+ "date": "1871",
+ "y0": 1871,
+ "y1": 1871,
+ "culture": [
+  "American"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 61.3 x 51.1 cm (24 1/8 x 20 1/8 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.613,
+   "width": 0.511
+  }
+ },
+ "desc": "The image is a portrait of a man showing the upper half of his body, positioned slightly turned to one side. He has a serious expression with a prominent mustache and slightly disheveled dark hair that appears to be thinning at the crown. He is dressed in formal attire, wearing a black coat over a white shirt with a high collar and a black bow tie. A gold hoop in the buttonhole of his coat adds a small note of detail. The background is a simple, softly shaded neutral color.",
+ "prov": [
+  "Marie Louise Johnson, wife of the artist, Walden, New York; sold 20 May 1919 to Thomas B. Clarke [1848-1931], New York; his estate; sold as part of the Clarke collection 29 January 1936, through (M. Knoedler & Co., New York), to The A.W. Mellon Educational and Charitable Trust, Pittsburgh; gift 1947 to NGA."
+ ],
+ "ins": [
+  "lower left: David Johnson. / 1871; reverse: David Johnson / 1871."
+ ],
+ "exh": [
+  "Exhibition of Portraits by Early American Portrait Painters, The Union League Club, New York, February 1924, no. 5.",
+  "Portraits by Early American Artists of the Seventeenth, Eighteenth and Nineteenth Centuries, Collected by Thomas B. Clarke, Philadelphia Museum of Art, 1928-1931, unnumbered and unpaginated catalogue.",
+  "Loan for display with permanent collection, National Portrait Gallery, Washington, D.C., 1967-1980.",
+  "This New Man: A Discourse in Portraits, National Portrait Gallery, Washington, D.C., 1968, p. 201."
+ ],
+ "dyk": "",
+ "credit": "Andrew W. Mellon Collection",
+ "creators": [
+  {
+   "description": "David Johnson (1827–1908)",
+   "role": "painter",
+   "attr": "David Johnson",
+   "birth_year": "1827",
+   "death_year": "1908"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/441d8a7b-c340-4ebe-a5fc-27d529af82ce/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

@@ -1,0 +1,51 @@
+{
+ "id": "NGA38935",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1950.15.1",
+ "url": "https://www.nga.gov/artworks/38935-thomas-paine",
+ "title": "Thomas Paine",
+ "date": "c. 1806/1807",
+ "y0": 1806,
+ "y1": 1807,
+ "culture": [
+  "American"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 65.4 x 52.1 cm (25 3/4 x 20 1/2 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.654,
+   "width": 0.521
+  }
+ },
+ "desc": "This painting is a portrait of a man. We see him from the chest up in a slightly angled pose, with his body turned slightly to the left and his head facing us. He has light skin, a large nose, thick gray eyebrows, and thin lips turned slightly upwards. His hair is gray and swept back. He is dressed in a dark jacket with a high collar over a white shirt with a cravat. The background is a plain dark brown color.",
+ "prov": [
+  "Christopher C. Yates [d. 1848], New York and Albany, by 1836. James Ferguson [d. 1867], Albany and Washington, D.C., by 1860. His wife, Amelia Ferguson, Washington, D.C. Horatio Bridge [d. 1893], Washington, D.C., and Athens, Pennsylvania, probably by 1868; his wife, Charlotte M. Bridge [d. 1904], Athens, Pennsylvania; her grandniece, Marian Bridge Maurice, Athens, Pennsylvania; gift 1950 to NGA."
+ ],
+ "ins": [],
+ "exh": [
+  "Washington Art Association Annual, Washington, D.C., 1860, no. 11, as by G.[sic] W. Jarvis.",
+  "American Processional, 1492-1900, Corcoran Gallery of Art, Washington, D.C., 1950, no. 93.",
+  "American Portraits from the National Gallery of Art, High Museum of Art, Atlanta, 1951, no. 19 (organized by the Atlanta Art Association).",
+  "They Gave us Freedom, Colonial Williamsburg, Virginia, 1951, no. 16.",
+  "[Opening exhibition], Mint Museum of Art, Charlotte, North Carolina, 1952, no. cat.",
+  "Opening Exhibition of The George Thomas Hunter Gallery of Art, Chattanooga Art Association, Tennessee, 1952, unnumbered."
+ ],
+ "dyk": "",
+ "credit": "Gift of Marian B. Maurice",
+ "creators": [
+  {
+   "description": "John Wesley Jarvis (1780–1840)",
+   "role": "painter",
+   "attr": "John Wesley Jarvis",
+   "birth_year": "1780",
+   "death_year": "1840"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/3bce5798-6a21-4b3c-b8d7-bd883928df1d/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

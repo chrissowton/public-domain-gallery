@@ -1,0 +1,51 @@
+{
+ "id": "NGA57542",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1980.11.2",
+ "url": "https://www.nga.gov/artworks/57542-samuel-alleyne-otis",
+ "title": "Samuel Alleyne Otis",
+ "date": "1811/1813",
+ "y0": 1811,
+ "y1": 1813,
+ "culture": [
+  "American"
+ ],
+ "tech": "oil on wood",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 71.6 x 57.8 cm (28 3/16 x 22 3/4 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.716,
+   "width": 0.578
+  }
+ },
+ "desc": "The artwork is a portrait showing the upper body of a man turned slightly to his right. He has a smile, with a smooth complexion and a blush on his cheeks. His hair is white and thinning, styled back. He is wearing a dark coat over a white shirt with a high collar and a white cravat. The background is a blend of dark brown and reddish hues. There are no visible jewelry or objects held by the person in the portrait.",
+ "prov": [
+  "The sitter's son, Harrison Gray Otis [1765-1848], Boston; his son, James William Otis [1800-1869], New York; his widow, Martha Church Otis [d. 1888], New York; their grandson, Harrison Gray Otis [1856-1915], Nahant and Needham, Massachusetts; his son, William Alleyne Otis [b. 1895], Boston; purchased by Virginia Pratt Thayer [Mrs. Robert Helyer Thayer, d. 1979], Washington, D.C.; bequest 1980 to NGA."
+ ],
+ "ins": [],
+ "exh": [
+  "Exhibition of Portraits painted by the late Gilbert Stuart, Esq., Boston Athenaeum, 1828, no. 36",
+  "Second Exhibition of Paintings, Boston Athenaeum, 1828, no. 214",
+  "The Washington Exhibition in aid of the New-York Gallery of the Fine Arts, at the American Art-Union Gallery, New York, 1853, no. 10",
+  "Old State-House, Boston, 1892",
+  "Museum of Fine Arts, Boston, 1914-1949",
+  "Gilbert Stuart Memorial Exhibition, Museum of Fine Arts, Boston, 1928, no. 49"
+ ],
+ "dyk": "",
+ "credit": "Gift of the Honorable and Mrs. Robert H. Thayer",
+ "creators": [
+  {
+   "description": "Gilbert Stuart (1755–1828)",
+   "role": "painter",
+   "attr": "Gilbert Stuart",
+   "birth_year": "1755",
+   "death_year": "1828"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/b4646e54-40f2-4bc2-a3a1-9181d9bfa502/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

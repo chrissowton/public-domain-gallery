@@ -1,0 +1,50 @@
+{
+ "id": "NGA46677",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1963.10.202",
+ "url": "https://www.nga.gov/artworks/46677-spring-woods",
+ "title": "Spring Woods",
+ "date": "c. 1910",
+ "y0": 1910,
+ "y1": 1910,
+ "culture": [
+  "American"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 71.2 x 91.7 cm (28 1/16 x 36 1/8 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.7120000000000001,
+   "width": 0.917
+  }
+ },
+ "desc": "This painting depicts a sunlit forest with densely packed trees. Sunlight filters through the leaves, casting a warm glow and illuminating shades of green with hints of yellow and gold. The forest floor is covered in dark green vegetation and gray rocks, with small visible people in the distance. One of the people is wearing a red shirt or jacket. In the background, the trees become less defined and merge into a misty blur of light and dark greens. The paint has been applied with thick, visible brushstrokes.",
+ "prov": [
+  "Purchased from the artist by George S. Palmer, New London, Connecticut; consigned by (Milch Galleries, New York) to (sale, American Art Galleries, New York, 23 January 1926, no. 74); Chester Dale [1883-1962], New York; bequest 1963 to NGA."
+ ],
+ "ins": [
+  "lower left in rectangle, superimposed on triangle: RANGER; in points of triangle: N A D"
+ ],
+ "exh": [
+  "Exhibition of Paintings by American Impressionists and Other Artists of the Period 1880-1900, Brooklyn Museum of Art, 1932, no. 68.",
+  "An Exhibition of American Paintings from the Chester Dale Collection, The Union League Club, New York, 1937, no. 38.",
+  "Paintings from the Chester Dale Collection, Philadelphia Museum of Art, 1943-1951, unnumbered cat., repro."
+ ],
+ "dyk": "",
+ "credit": "Chester Dale Collection",
+ "creators": [
+  {
+   "description": "Henry Ward Ranger (1858–1916)",
+   "role": "painter",
+   "attr": "Henry Ward Ranger",
+   "birth_year": "1858",
+   "death_year": "1916"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/79cb3eba-4af9-4197-87a3-d61ca03ed227/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

@@ -1,0 +1,48 @@
+{
+ "id": "NGA89677",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1994.59.16",
+ "url": "https://www.nga.gov/artworks/89677-rue-terre-neuve-meudon",
+ "title": "Rue Terre Neuve, Meudon",
+ "date": "c.1920",
+ "y0": 1920,
+ "y1": 1920,
+ "culture": [
+  "British"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 22 x 27.4 cm (8 11/16 x 10 13/16 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.22,
+   "width": 0.27399999999999997
+  }
+ },
+ "desc": "The artwork \"Rue Terre Neuve, Meudon\" presents a view of a rural path extending into the distance, flanked by greenery. The horizon is placed high, with the sky occupying a small portion of the composition. A house with a red roof is visible in the distance, partially obscured by trees. The brushstrokes are loose and impressionistic. The color palette is dominated by muted greens and earth tones, with touches of red and blue. Two figures can be seen walking along the path.",
+ "prov": [
+  "Estate of the artist; acquired 1966 by (Davis Galleries, New York) through (Faerber and Maison Ltd., London); sold 1966 to private collection, New York; acquired 1975 by (Davis & Long Company, New York); purchased 1975 by Mr. and Mrs. Paul Mellon, Upperville, Virginia; gift 1994 to NGA."
+ ],
+ "ins": [],
+ "exh": [
+  "Gwen John Exhibition, The Matthiesen Gallery, London, 1961, no. 29.",
+  "Gwen John: A Retrospective Exhibition, Davis & Long Company, New York, 1975, no. 25, repro.",
+  "A Lineage of American Perceptual Painters, The Mitchell Gallery, St. John's College, Annapolis, 2015, no catalogue."
+ ],
+ "dyk": "",
+ "credit": "Paul Mellon Collection",
+ "creators": [
+  {
+   "description": "Gwen John (1876–1939)",
+   "role": "painter",
+   "attr": "Gwen John",
+   "birth_year": "1876",
+   "death_year": "1939"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/719a2b8f-5b98-4c0b-9319-5d3908e720bf/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

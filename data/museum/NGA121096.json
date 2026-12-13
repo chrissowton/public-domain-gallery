@@ -1,0 +1,50 @@
+{
+ "id": "NGA121096",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "2020.112.2",
+ "url": "https://www.nga.gov/artworks/121096-weasels-at-play",
+ "title": "Weasels at Play",
+ "date": "1911",
+ "y0": 1911,
+ "y1": 1911,
+ "culture": [
+  "German"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 101 x 68 cm (39 3/4 x 26 3/4 in.)",
+ "dims": {
+  "unframed": {
+   "height": 1.01,
+   "width": 0.68
+  }
+ },
+ "desc": "This painting presents a series of curved and bending lines intersecting with each other in an abstract pattern. The lines create a design resembling tree branches and leafy canopies. The background displays a mix of blue, yellow, and pink colors. At the base of the trees there are two red shapes that could be compared to small animals or creatures amidst the abstract landscape; one of them perches in a tree, while the other is on the ground, looking up.",
+ "prov": [
+  "Bernhard Koehler [1882–1964], Berlin and Munich, by 1936 until at least 1955. Berthold von Bohlen and Halbach [1913-1987], Essen. (Leonard Hutten Galleries, New York), in 1968. Julian J. Aberbach, New York, by 1979. (Thomas Gibson Fine Art Ltd., London). Arnold A. [1916-2014] and Joan R. [1919-2019] Saltzman, Sands Point, New York; gift 2020 to NGA."
+ ],
+ "ins": [],
+ "exh": [
+  "Franz Marc, Auguste Macke, Paul A. Seehaus, Aus der Sammlung Bernhard Koehler, Galerie Walter Schuler, Berlin, 1947, no. 1, repro. ",
+  "Franz Marc, Stedeijk Museum, Amsterdam, 1955, no. 9.",
+  "Franz Marc: Pioneer of Spiritual Abstraction, University Art Museum, Berkeley, 1979-1980, no. 14.",
+  "German Expressionist Paintings from the Saltzman Family Collection, National Gallery of Art, Washington, 2001-2002.",
+  "Franz Marc and August Macke, 1909-1914, Neue Galerie New York; Musée de l'Orangerie, Paris, 2018-2019, no. 23, repro. (shown only in New York)."
+ ],
+ "dyk": "",
+ "credit": "Collection of Arnold and Joan Saltzman",
+ "creators": [
+  {
+   "description": "Franz Marc (1880–1916)",
+   "role": "painter",
+   "attr": "Franz Marc",
+   "birth_year": "1880",
+   "death_year": "1916"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/726ce5a3-7af2-455e-a82b-21ab9cfddd31/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

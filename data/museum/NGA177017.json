@@ -1,0 +1,46 @@
+{
+ "id": "NGA177017",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "2014.136.125",
+ "url": "https://www.nga.gov/artworks/177017-portrait-of-a-lady",
+ "title": "Portrait of a Lady",
+ "date": "1812/1819",
+ "y0": 1812,
+ "y1": 1819,
+ "culture": [
+  "American"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 76.2 × 63.5 cm (30 × 25 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.762,
+   "width": 0.635
+  }
+ },
+ "desc": "The image shows a portrait of a woman depicted from the chest up, seated and facing slightly to the left. Her facial features are defined with pronounced cheekbones, a firm jawline, and light-colored eyes set under well-defined eyebrows. Her hair is not visible as it is covered by a white cap adorned with lace and a bow on top. The woman wears a brown garment with a high collar and ruffled shirt underneath. Around her neck, she wears a string of yellow beads or pearls, and small earrings can be seen. The background is plain and neutral.",
+ "prov": [
+  "Elizabeth Connell Luessenhop, McLean, Virginia; gift 1 December 1969 to the Corcoran Gallery of Art, Washington; acquired 2014 by the National Gallery of Art."
+ ],
+ "ins": [],
+ "exh": [
+  "Conservation in the Museum, Corcoran Gallery of Art, Washington, 15 September - 22 October 1972, unpublished checklist."
+ ],
+ "dyk": "",
+ "credit": "Corcoran Collection (Gift of Elizabeth Luessenhop, 1969)",
+ "creators": [
+  {
+   "description": "Ammi Phillips (1788–1865)",
+   "role": "painter",
+   "attr": "Ammi Phillips",
+   "birth_year": "1788",
+   "death_year": "1865"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/47771d56-27ce-476b-bf66-0969ff4e3887/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}
