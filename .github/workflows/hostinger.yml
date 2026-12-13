@@ -17,7 +17,7 @@ concurrency:
 jobs:
   deploy:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 180
     steps:
       - uses: actions/checkout@v4
         with:
@@ -57,7 +57,7 @@ jobs:
         run: sudo apt-get install -y lftp
       - name: Upload
         if: steps.check.outputs.skip != 'true'
-        timeout-minutes: 45
+        timeout-minutes: 150
         env:
           H: ${{ secrets.HOSTINGER_FTP_HOST }}
           U: ${{ secrets.HOSTINGER_FTP_USER }}
