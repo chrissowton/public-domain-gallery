@@ -95,6 +95,19 @@ G("The Landscape Gallery",T,"Trees, roads, mountains and big skies","Landscape f
 G("The Classical Court",T,"Sculpture from antiquity","Marbles from ancient Greece and Rome, seen in the round.","#9a9a8a","louvre","classic",
  ("Greek and Roman marbles",0,dict(n=10,mv=["Classical antiquity"]))),
 ]
+# place the remaining photo statues in the room whose paintings are closest in date (at most two statues per room)
+def _med(r):
+    ys=sorted(tags[i]['y'] for i in r['items'] if i in tags and not lib[i].get('cut'))
+    return ys[len(ys)//2] if ys else 1800
+_rooms=[r for x in GAL for r in x['rooms']]
+for r in _rooms: r['_m']=_med(r)
+for i in sorted([i for i,p in lib.items() if p.get('cut') and i not in CUTUSED],key=lambda i:tags.get(i,{}).get('y',1800)):
+    y=tags.get(i,{}).get('y',1800)
+    c=[r for r in _rooms if sum(1 for j in r['items'] if lib[j].get('cut'))<2]
+    if not c: continue
+    r=min(c,key=lambda r:(sum(1 for j in r['items'] if lib[j].get('cut')),abs(r['_m']-y)))
+    r['items'].append(i);CUTUSED.add(i)
+for r in _rooms: r.pop('_m',None)
 GAL=[g for g in GAL if sum(len(r['items']) for r in g['rooms'])>=6]
 for i,g in enumerate(GAL): g['id']=i
 json.dump(GAL,open('app/galleries.json','w'),ensure_ascii=False,separators=(',',':'))

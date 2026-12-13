@@ -1,0 +1,84 @@
+{
+ "id": "CMA134949",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1957.496",
+ "url": "https://clevelandart.org/art/1957.496",
+ "title": "Portrait of Pope Innocent X Pamphili",
+ "date": "designed 1647–48; cast 1650–1700",
+ "y0": 1647,
+ "y1": 1648,
+ "culture": [
+  "Italy"
+ ],
+ "tech": "bronze",
+ "dept": "European Painting and Sculpture",
+ "tomb": "Portrait of Pope Innocent X Pamphili, designed 1647–48; cast 1650–1700. Alessandro Algardi (Italian, 1598–1654). Bronze; overall: 97 x 81 x 29 cm (38 3/16 x 31 7/8 x 11 7/16 in.); base: 23.5 x 27.1 cm (9 1/4 x 10 11/16 in.); without base: 78.1 x 81.6 cm (30 3/4 x 32 1/8 in.). The Cleveland Museum of Art, Gift of Rosenberg and Stiebel, Inc., in honor of William Mathewson Milliken, Director 1930-1958, 1957.496",
+ "dim": "Overall: 97 x 81 x 29 cm (38 3/16 x 31 7/8 x 11 7/16 in.); Base: 23.5 x 27.1 cm (9 1/4 x 10 11/16 in.); without base: 78.1 x 81.6 cm (30 3/4 x 32 1/8 in.)",
+ "dims": {
+  "overall": {
+   "height": 0.97,
+   "height_inch": 38,
+   "height_inch_fraction": 0.1875,
+   "width": 0.81,
+   "width_inch": 31,
+   "width_inch_fraction": 0.875,
+   "depth": 0.29,
+   "depth_inch": 11,
+   "depth_inch_fraction": 0.4375
+  },
+  "base": {
+   "height": 0.235,
+   "height_inch": 9,
+   "height_inch_fraction": 0.25,
+   "width": 0.271,
+   "width_inch": 10,
+   "width_inch_fraction": 0.6875
+  },
+  "without base": {
+   "height": 0.781,
+   "height_inch": 30,
+   "height_inch_fraction": 0.75,
+   "width": 0.816,
+   "width_inch": 32,
+   "width_inch_fraction": 0.125
+  }
+ },
+ "desc": "Innocent X (Giovanni Battista Pamphili) was pope from 1644 until his death in 1655. Although he was not very interested in the visual arts, he followed tradition and gave several papal commissions for artistic projects. Algardi was the sculptor most frequently called upon by Innocent X. This sensitive portrait captures many details of the pope's costume as well as his intelligent, quiet face.",
+ "prov": [
+  "Baron Gustave de Rothschild, Paris, France.",
+  "Lambert Palais, Brussels, Belgium",
+  "(Rosenberg & Stiebel, Inc., New York, NY, gifted to the Cleveland Museum of Art).",
+  "The Cleveland Museum of Art, Cleveland, Ohio."
+ ],
+ "ins": [],
+ "exh": [
+  "<i>Style, Truth and the Portrait</i>. The Cleveland Museum of Art, Cleveland, OH (October 1-November 19, 1963).",
+  "<i>Art in Italy, 1600-1700</i>. The Detroit Institute of Arts, Detroit, MI (organizer) (April 6-May 9, 1965).",
+  "<i>Portraiture: The Image of the Individual</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (November 22, 1983-January 22, 1984).",
+  "<i>Vatican Treasures: Early Christian, Renaissance, and Baroque Art from the Papal Collections</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (February 8-April 12, 1998).",
+  "<i>Bernini and the Birth of Baroque Portrait Sculpture</i>. J. Paul Getty Museum, Los Angeles, CA (organizer) (August 5-October 26, 2008); National Gallery of Canada, Ottawa, Ont.,, Canada (November 28, 2008-March 8, 2009).",
+  "<em>Art of the Seaway Nations</em>. East Ohio Gas Company, Cleveland, Ohio (Week of April 20, 1959).",
+  "<em>Art in Italy, 1600-1700</em>. Detroit Institute of Arts, Detroit, Michigan (April 6–May 9, 1965)."
+ ],
+ "dyk": "The pope's stole features Pamphili family emblems: fleur-de-lis and doves encircled by olive leaves.",
+ "credit": "Gift of Rosenberg and Stiebel, Inc., in honor of William Mathewson Milliken, Director 1930-1958",
+ "creators": [
+  {
+   "id": 5500,
+   "description": "Alessandro Algardi (Italian, 1598–1654)",
+   "extent": null,
+   "qualifier": null,
+   "role": "artist",
+   "biography": null,
+   "name_in_original_language": null,
+   "birth_year": "1598",
+   "death_year": "1654",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1957.496/1957.496_print.jpg",
+ "find": ""
+}

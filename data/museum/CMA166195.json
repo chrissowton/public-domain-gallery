@@ -1,0 +1,56 @@
+{
+ "id": "CMA166195",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "2008.145",
+ "url": "https://clevelandart.org/art/2008.145",
+ "title": "Enthroned Virgin and Child",
+ "date": "c. 1480",
+ "y0": 1475,
+ "y1": 1485,
+ "culture": [
+  "Spain, Burgos, 15th century"
+ ],
+ "tech": "alabaster with traces of gilding and polychromy",
+ "dept": "Medieval Art",
+ "tomb": "Enthroned Virgin and Child, c. 1480. Gil de Siloé (Spanish, active c. 1475–1505). Alabaster with traces of gilding and polychromy; overall: 31.5 x 22.5 x 16 cm (12 3/8 x 8 7/8 x 6 5/16 in.). The Cleveland Museum of Art, John L. Severance Fund, 2008.145",
+ "dim": "Overall: 31.5 x 22.5 x 16 cm (12 3/8 x 8 7/8 x 6 5/16 in.)",
+ "dims": {
+  "overall": {
+   "height": 0.315,
+   "height_inch": 12,
+   "height_inch_fraction": 0.375,
+   "width": 0.225,
+   "width_inch": 8,
+   "width_inch_fraction": 0.875,
+   "depth": 0.16,
+   "depth_inch": 6,
+   "depth_inch_fraction": 0.3125
+  }
+ },
+ "desc": "The seated Virgin Mary with Christ is one of the most popular themes in Christian art of the Middle Ages. Alabaster was an ideal material to depict the fleshiness of Jesus, the lush folds of Mary’s cloak, and the fine details of the throne and gown. Christ is reaching for something in his mother’s hand that is now unrecognizable because alabaster tends to break or wear away quickly. It may have been a book or a piece of fruit. Given its small size, it is likely that this sculpture was intended for private use.",
+ "prov": [],
+ "ins": [],
+ "exh": [
+  "<i>Riemenschneider and Late Medieval Alabaster</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (March 26-July 23, 2023)."
+ ],
+ "dyk": "This sculpture was possibly made for Queen Isabella, the Spanish ruler who sponsored Christopher Columbus.",
+ "credit": "John L. Severance Fund",
+ "creators": [
+  {
+   "id": 57847,
+   "description": "Gil de Siloé (Spanish, active c. 1475–1505)",
+   "extent": null,
+   "qualifier": null,
+   "role": "artist",
+   "biography": null,
+   "name_in_original_language": null,
+   "death_year": "1501",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/2008.145/2008.145_print.jpg",
+ "find": ""
+}

@@ -1,0 +1,78 @@
+{
+ "id": "CMA135538",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1958.66",
+ "url": "https://clevelandart.org/art/1958.66",
+ "title": "Mourner from the Tomb of Philip the Bold, Duke of Burgundy (1364–1404)",
+ "date": "1404–10",
+ "y0": 1404,
+ "y1": 1410,
+ "culture": [
+  "Netherlands, active Dijon, 15th century"
+ ],
+ "tech": "vizille alabaster",
+ "dept": "Medieval Art",
+ "tomb": "Mourner from the Tomb of Philip the Bold, Duke of Burgundy (1364–1404), 1404–10. Claus de Werve (Netherlandish, 1380–1439). Vizille alabaster; overall: 41 x 12.7 x 15 cm (16 1/8 x 5 x 5 7/8 in.). The Cleveland Museum of Art, Bequest of Leonard C. Hanna Jr., 1958.66",
+ "dim": "Overall: 41 x 12.7 x 15 cm (16 1/8 x 5 x 5 7/8 in.)",
+ "dims": {
+  "overall": {
+   "height": 0.41,
+   "height_inch": 16,
+   "height_inch_fraction": 0.125,
+   "width": 0.127,
+   "width_inch": 5,
+   "width_inch_fraction": 0.0,
+   "depth": 0.15,
+   "depth_inch": 5,
+   "depth_inch_fraction": 0.875
+  }
+ },
+ "desc": "This figure comes from the tomb of Duke Philip the Bold from the church of Champmol near Dijon (Burgundy, France). Philip, who founded the monastery and designated it as his burial place, hired the best artists, many of whom came from the Netherlands. While the commission was given in 1381, the work was not completed until 1410, six years after the duke’s death.<br><br>This mourner is unusual for the time because it is not carved as a static low relief on the pedestal of the tomb but interacts with the viewers and their fellow procession members. The lifelike quality of the figure is due in large part to the alabaster. Its softness allowed artists to carve details into the material, and the transparent, milky white stone could also be polished to a high gloss.",
+ "prov": [
+  "M. M. Hocquart, Dijon, France",
+  "Vicomte Edouard de Broissia & son, Georges, (d. 1875) Dijon, France",
+  "(M. Legley, Nancy, sold to Charles Stein)",
+  "(Charles Stein, Paris, France)",
+  "Baron Arthur de Schickler, Paris, France",
+  "Count de Pourtales, Paris, France",
+  "(Duveen Bros., Paris, France)",
+  "Clarence Mackay (d. 1939), New York, NY",
+  "(Jacques Seligmann, New York, sold to Leonard C. Hanna)",
+  "Leonard C. Hanna, Cleveland, OH, bequest to the Cleveland Museum of Art",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [],
+ "exh": [
+  "<i>Gothic Art 1360-1440</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (August 6-September 15, 1963).",
+  "<i>Treasures of Medieval France</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (November 16, 1966-January 29, 1967).",
+  "<i>Traditions and Revisions: Themes from the History of Sculpture</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (September 24-November 16, 1975).",
+  "<i>Object Lessons: Cleveland Creates an Art Museum</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 7-September 8, 1991).",
+  "<i>Dukes and Angels: Art from the Court of Burgundy (1364-1419)</i>. Musée des Beaux-Arts, Dijon, Dijon, France (May 27-September 15, 2004); The Cleveland Museum of Art, Cleveland, OH (organizer) (October 24, 2004-January 9, 2005).",
+  "<i>Sacred Gifts and Worldly Treasures: Medieval Masterworks from the Cleveland Museum of Art</i>. National Museum of Bavaria, Munich, Germany (May 10-September 16, 2007); J. Paul Getty Museum, Los Angeles, CA (October 30, 2007-January 20, 2008); Frist Art Museum, Nashville, TN (February 13-June 7, 2009).",
+  "<i>The Mourners: Medieval Tomb Sculptures from the Court of Burgundy</i>. The Metropolitan Museum of Art, New York, NY (organizer) (March 1-May 23, 2010).",
+  "<i>Johan Maelwael from Guelders</i>. Rijksmuseum, Amsterdam, Netherlands (organizer) (October 6, 2017-January 7, 2018).",
+  "<i>Riemenschneider and Late Medieval Alabaster</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (March 26-July 23, 2023).",
+  "<em>Deux Pleurants de Jaume Cascalle Provenant des Sepultures Royales de Poblet,</em> Musées de France, Paris, France (May 1949)."
+ ],
+ "dyk": "A plaster cast of this mourner decorates the empty niche in the Tomb of Philip the Bold in Dijon, France.",
+ "credit": "Bequest of Leonard C. Hanna Jr.",
+ "creators": [
+  {
+   "id": 9759,
+   "description": "Claus de Werve (Netherlandish, 1380–1439)",
+   "extent": null,
+   "qualifier": null,
+   "role": "artist",
+   "biography": "active in Burgundy (mostly Dijon) from 1396 until his death.",
+   "name_in_original_language": null,
+   "birth_year": "1380",
+   "death_year": "1439",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1958.66/1958.66_print.jpg",
+ "find": ""
+}

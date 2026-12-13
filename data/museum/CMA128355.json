@@ -1,0 +1,70 @@
+{
+ "id": "CMA128355",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1951.316",
+ "url": "https://clevelandart.org/art/1951.316",
+ "title": "Virgin and Child",
+ "date": "early 1530s",
+ "y0": 1530,
+ "y1": 1535,
+ "culture": [
+  "Italy"
+ ],
+ "tech": "bronze",
+ "dept": "European Painting and Sculpture",
+ "tomb": "Virgin and Child, early 1530s. Jacopo Sansovino (Italian, 1486–1570). Bronze; overall: 47.6 x 17.2 x 11.5 cm (18 3/4 x 6 3/4 x 4 1/2 in.). The Cleveland Museum of Art, John L. Severance Fund, 1951.316",
+ "dim": "Overall: 47.6 x 17.2 x 11.5 cm (18 3/4 x 6 3/4 x 4 1/2 in.)",
+ "dims": {
+  "overall": {
+   "height": 0.476,
+   "height_inch": 18,
+   "height_inch_fraction": 0.75,
+   "width": 0.172,
+   "width_inch": 6,
+   "width_inch_fraction": 0.75,
+   "depth": 0.115,
+   "depth_inch": 4,
+   "depth_inch_fraction": 0.5
+  }
+ },
+ "desc": "This statue is a scaled-down version of a marble figure the sculptor and architect Jacopo Sansovino carved for the funerary monument of a nobleman in Verona, Italy. Balancing the stable mass of the Virgin with the seemingly weightless, elongated child draped gracefully across her torso, the composition illustrates Sansovino’s skill. After training in Florence, he relocated to Rome before eventually settling in Venice in 1527. Sansovino contributed significantly to public and private projects across the region, from important civic buildings and tomb sculpture to intimately scaled bronzes, such as this example from his early Venetian period.",
+ "prov": [
+  "Possibly Otto O'Meara (St. Petersburg, Russia)",
+  "The Hermitage (Leningrad, USSR)",
+  "Baron Heinrich Thyssen-Bornemiza, 1875-1947 (Lugano, Switzerland)",
+  "Adolph Loewi (Los Angeles, California), sold to the Cleveland Museum of Art, 1951."
+ ],
+ "ins": [
+  "inscribed across the front of the base: IACOBVS SANSOV."
+ ],
+ "exh": [
+  "<i>Art: The International Language</i>. The Cleveland Museum of Art (October 2-November 4, 1956).",
+  "<i>The Venetian Tradition</i>. The Cleveland Museum of Art, Cleveland, OH (November 8, 1956-January 1, 1957).",
+  "<i>Art and Humanism in the Renaissance</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (January 23-February 25, 1962).",
+  "<i>The Italian Heritage; an exhibition of works of art lent from American collections for the benefit of the Committee to Rescue Italian Art (CRIA)</i>. Wildenstein & Co., New York, NY (organizer) (May 17-August 29, 1967).",
+  "<i>Florence and the Arts: Five Centuries of Patronage</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (July 13-September 19, 1971).",
+  "<i>Antiquity in the Renaissance</i>. Smith College Museum of Art, Northampton, MA (organizer) (April 6-June 6, 1978).",
+  "<i>In the Light of Apollo - Italian Renaissance and Greece</i>. National Gallery - Alexandros Soutzos Museum, Athens, Greece (organizer) (December 10, 2003-April 19, 2004)."
+ ],
+ "dyk": "Sansovino's signature on the base—uncommon for bronzes of this period—marks this as a work of particular importance.",
+ "credit": "John L. Severance Fund",
+ "creators": [
+  {
+   "id": 7201,
+   "description": "Jacopo Sansovino (Italian, 1486–1570)",
+   "extent": null,
+   "qualifier": null,
+   "role": "artist",
+   "biography": null,
+   "name_in_original_language": null,
+   "birth_year": "1486",
+   "death_year": "1570",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1951.316/1951.316_print.jpg",
+ "find": ""
+}

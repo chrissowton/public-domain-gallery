@@ -20,7 +20,7 @@ for n in sys.argv[1:]:
     cid = f"CMA{x['id']}"
     rec = {"id": cid, "src": "cma", "museum": "Cleveland Museum of Art", "acc": x["accession_number"], "url": x["url"], "title": x["title"],
            "date": x["creation_date"], "y0": x["creation_date_earliest"], "y1": x["creation_date_latest"], "culture": x["culture"],
-           "tech": x["technique"], "dept": x["department"], "tomb": x["tombstone"], "dim": x["measurements"], "dims": x["dimensions"],
+           "tech": x["technique"], "dept": x["department"], "tomb": x.get("tombstone"), "dim": x.get("measurements"), "dims": x.get("dimensions"),
            "desc": x["description"] or "", "prov": [p["description"] if isinstance(p, dict) else p for p in (x.get("provenance") or [])],
            "ins": [i["inscription"] if isinstance(i, dict) else i for i in (x.get("inscriptions") or [])],
            "exh": [e["description"] if isinstance(e, dict) else e for e in ((x.get("exhibitions") or {}).get("current", []) + (x.get("exhibitions") or {}).get("legacy", []))] if isinstance(x.get("exhibitions"), dict) else [],

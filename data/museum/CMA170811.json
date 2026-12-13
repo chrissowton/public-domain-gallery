@@ -1,0 +1,60 @@
+{
+ "id": "CMA170811",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "2013.31",
+ "url": "https://clevelandart.org/art/2013.31",
+ "title": "Bust of a Classical Hero or Emperor",
+ "date": "early to mid-1500s",
+ "y0": 1500,
+ "y1": 1550,
+ "culture": [
+  "Italy"
+ ],
+ "tech": "glazed terracotta",
+ "dept": "European Painting and Sculpture",
+ "tomb": "Bust of a Classical Hero or Emperor, early to mid-1500s. Girolamo della Robbia (Italian, 1488–1566). Glazed terracotta; overall: 37.5 x 37.5 x 21 cm (14 3/4 x 14 3/4 x 8 1/4 in.). The Cleveland Museum of Art, John L. Severance Fund, 2013.31",
+ "dim": "Overall: 37.5 x 37.5 x 21 cm (14 3/4 x 14 3/4 x 8 1/4 in.)",
+ "dims": {
+  "overall": {
+   "height": 0.375,
+   "height_inch": 14,
+   "height_inch_fraction": 0.75,
+   "width": 0.375,
+   "width_inch": 14,
+   "width_inch_fraction": 0.75,
+   "depth": 0.21,
+   "depth_inch": 8,
+   "depth_inch_fraction": 0.25
+  }
+ },
+ "desc": "This bust most likely represents an emperor or condottiere from classical antiquity, and probably formed part of a series of classical heads. Such groups of worthies were featured as decorative schemes in the <em>studioli</em> and architectural projects of Renaissance statesmen. Attesting to the sophistication of their learned patrons, these busts also provided the opportunity for artists to explore the contemporary stylistic relevance of classical portraiture—a source of fascination and inspiration for Florentine sculptors of this period.",
+ "prov": [
+  "Giovanni and Gabriella Barilla, Geneva, from an unknown date. Sold at Sotheby's London 14 March 2012 (lot 6) as \"Workshop of Girolamo della Robbia\"; Andrew Butterfield Fine Art; Cleveland Museum of Art"
+ ],
+ "ins": [],
+ "exh": [
+  "<i>Della Robbia Sculpting with Color in Renaissance Florence</i>. Museum of Fine Arts, Boston, Boston, MA (organizer) (August 9-December 4, 2016); National Gallery of Art, Landover, MD (February 5-June 4, 2017).",
+  "Museum of Fine Arts, Boston, MA (8/9/2016 – 12/4/2016) and National Gallery of Art, Washington, DC (2/5/2017 – 6/4/2017):  \"Della Robbia Sculptures in American Collections\" cat. no. 53, p. 82-83."
+ ],
+ "dyk": "Head-and-shoulders portraits, known as busts, were popular from Roman times.",
+ "credit": "John L. Severance Fund",
+ "creators": [
+  {
+   "id": 63324,
+   "description": "Girolamo della Robbia (Italian, 1488–1566)",
+   "extent": null,
+   "qualifier": null,
+   "role": "artist",
+   "biography": null,
+   "name_in_original_language": null,
+   "birth_year": "1488",
+   "death_year": "1566",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/2013.31/2013.31_print.jpg",
+ "find": ""
+}
