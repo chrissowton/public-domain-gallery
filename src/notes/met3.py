@@ -146,7 +146,7 @@ sp(.35,.88,.14,"Performers","A troupe of female singers and dancers sits with in
 
 add(64893,"""The demon Hiranyaksha strides out of his palace to attack Mother Earth, who lies unprotected while the god Vishnu sleeps. Behind, another demon stays seated in the palace under a golden parasol. The attack ends badly: Vishnu takes the form of a boar, Varaha, kills the demon and lifts Earth out of the cosmic ocean.
 The page illustrates the Bhagavata Purana and was painted around 1740 at Guler in the Punjab hills. The episode explains the hatred for Vishnu that later leads Hiranyakashipu to his own death at the hands of the man-lion Narasimha.""",[
-sp(.25,.5,.14,"Seated demon","Hiranyaksha's brother, the demon king Hiranyakashipu, inherits the quarrel with Vishnu. Parasol, cushions and palace are the usual marks of royal rank in Indian painting."),
+sp(.25,.5,.14,"Seated demon","Parasol, cushions and palace are marks of royal rank. The story also turns on the departing demon's brother, Hiranyakashipu, whose hatred of Vishnu begins with these events."),
 sp(.8,.38,.14,"Hiranyaksha","The painter invents a horned, scaly body with human ornaments. Demons in Pahari painting are often vivid, comic and frightening at once. Green skin sets him apart."),
 sp(.47,.45,.1,"Divided composition","The page splits between the ordered palace and open ground, showing departure as a movement from one world into another. Reading across it follows the story."),
 sp(.7,.82,.12,"Plain landscape","Broad flat bands of colour serve for sky and earth, leaving the action clear. This economy was inherited from earlier hill styles. Figures stand out sharply against it.")])
