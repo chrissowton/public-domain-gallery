@@ -2,11 +2,12 @@
 import json
 lib={p['id']:p for p in json.load(open('app/library.json'))['paintings']}
 tags=json.load(open('app/tags.json'))
-def pick(n,skip,mv=None,kw=None,art=None,y0=-9999,y1=9999):
+def pick(n,skip,mv=None,kw=None,art=None,y0=-9999,y1=9999,cut=False):
     out=[]
     for i,p in lib.items():
         t=tags.get(i)
         if not t or i in skip: continue
+        if cut and not p.get('cut'): continue
         if mv and not set(mv)&set(t['m']): continue
         if kw and not set(kw)&set(t['k']): continue
         if art and not any(a in (p['a'] or '') for a in art): continue
@@ -16,11 +17,14 @@ def pick(n,skip,mv=None,kw=None,art=None,y0=-9999,y1=9999):
     ids=[i for _,i in out[:n]]
     ids.sort(key=lambda i:tags[i]['y'])
     return ids
+CUTUSED=set()
 def G(title,cat,strap,blurb,accent,style,hang,*rooms):
     used=set();R=[]
     for r in rooms:
         name,c=r[0],r[1];k=dict(r[2]);n=k.pop('n',8)
         ids=pick(n,used,**k);used.update(ids)
+        ex=[i for i in pick(2,used|CUTUSED,cut=True,**k)];ids=ids+ex;used.update(ex)  # up to two photo statues for this room's corners
+        CUTUSED.update(i for i in ids if lib[i].get('cut'))
         if ids:R.append({"name":name,"c":c,"items":ids})
     return {"title":title,"cat":cat,"strap":strap,"blurb":blurb,"accent":accent,"style":style,"hang":hang,"rooms":R}
 L="Grand collections";A="Artist rooms";T="Themes";M="Periods and movements"
@@ -92,12 +96,12 @@ G("The Classical Court",T,"Sculpture from antiquity","Marbles from ancient Greec
  ("Greek and Roman marbles",0,dict(n=10,mv=["Classical antiquity"]))),
 ]
 # preview: every library entry flagged "cut" stands in a room corner (two per room), in date order
-_cut=sorted([i for i,p in lib.items() if p.get('cut')],key=lambda i:tags.get(i,{}).get('y',1800))
+_cut=sorted([i for i,p in lib.items() if p.get('cut') and i not in CUTUSED],key=lambda i:tags.get(i,{}).get('y',1800))
 _parts=[("I","Antiquity to the Middle Ages","Ancient and medieval statues, each in the corner of its own room.",[i for i in _cut if tags.get(i,{}).get('y',1800)<1400]),("II","The Renaissance to the Baroque","Statues from the Renaissance to the Baroque, in glass cases and on plinths.",[i for i in _cut if 1400<=tags.get(i,{}).get('y',1800)<1750]),("III","Modern sculpture and the world","Later European sculpture, with works from Asia, Africa and the Americas.",[i for i in _cut if tags.get(i,{}).get('y',1800)>=1750])]
 for _n,_t,_b,_ids in _parts:
     if len(_ids)<2: continue
     _rooms=[{"name":"Corner room %d"%(k+1),"c":k%6,"items":_ids[2*k:2*k+2]} for k in range((len(_ids)+1)//2)]
-    GAL.append({"title":"Statues in the Corners %s (preview)"%_n,"cat":L,"strap":_t,"blurb":_b+" Small works sit in glass cases; larger ones stand on plinths.","accent":"#6a6a6a","style":"louvre","hang":"centre","rooms":_rooms})
+    GAL.append({"title":"More Statues in the Corners %s"%_n,"cat":L,"strap":_t,"blurb":_b+" Small works sit in glass cases; larger ones stand on plinths.","accent":"#6a6a6a","style":"louvre","hang":"centre","rooms":_rooms})
 GAL=[g for g in GAL if sum(len(r['items']) for r in g['rooms'])>=6]
 for i,g in enumerate(GAL): g['id']=i
 json.dump(GAL,open('app/galleries.json','w'),ensure_ascii=False,separators=(',',':'))
