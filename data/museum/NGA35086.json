@@ -1,0 +1,49 @@
+{
+ "id": "NGA35086",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1949.1.2",
+ "url": "https://www.nga.gov/artworks/35086-river-view",
+ "title": "River View",
+ "date": "1868/1872",
+ "y0": 1868,
+ "y1": 1872,
+ "culture": [
+  "French"
+ ],
+ "tech": "oil on wood",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 32.2 x 40.6 x 1 cm (12 11/16 x 16 x 3/8 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.322,
+   "width": 0.406
+  }
+ },
+ "desc": "The painting depicts a rural scene with a wide, cloudy blue sky over a riverbank. On the right there are tall, dark green trees that stretch up to the top of the painting. On the left, we see the river stretching into the distance, with a section of grassy ground closer to us. On the left, a woman with a white cloth over her head and a dark pink skirt stands facing us, next to a dirt path framed with tall grass and pale flowers. The woman is painted with loose, visible brushstrokes. To the left and right of her are two shapes that could be cows with their backs to us, both facing the water. The cow on the left is dark brown, while the one on the right is light brown with patches of white, and appears to stand in or right next to the shallow water. The color palette includes earthy tones such as greens, browns, and soft blues. The brushstrokes are visible, giving the scene a hazy look.",
+ "prov": [
+  "Sir John Charles Frederic Sigismund Day [d. 1908], Falkland Lodge, Newbury, Berkshire, by 1891; (his estate sale, Christie, Manson & Woods, Ltd., London, 13 May 1909, no. 11); purchased by (Arnold & Tripp, Paris). (E.J. van Wisselingh and Co., Amsterdam); sold 1909 to (M. Knoedler & Co., London, New York, and Paris); sold 9 November 1909 to R. Horace Gallatin [1871-1948], New York; bequest 1949 to NGA."
+ ],
+ "ins": [
+  "lower right: COROT"
+ ],
+ "exh": [
+  "Loan for display with permanent collection, Tampa Bay Art Center, University of Tampa, Florida, 1967-1969.",
+  "Loan for display with permanent collection, Museum of Fine Arts, St. Petersburg, Florida, 1969."
+ ],
+ "dyk": "",
+ "credit": "Gift of R. Horace Gallatin",
+ "creators": [
+  {
+   "description": "Jean-Baptiste-Camille Corot (1796–1875)",
+   "role": "painter",
+   "attr": "Jean-Baptiste-Camille Corot",
+   "birth_year": "1796",
+   "death_year": "1875"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/28847b06-0eb8-406e-befc-5867fd9651c2/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

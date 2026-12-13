@@ -1,0 +1,53 @@
+{
+ "id": "NGA1121",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1942.8.27",
+ "url": "https://www.nga.gov/artworks/1121-george-washington-vaughan-portrait",
+ "title": "George Washington (Vaughan portrait)",
+ "date": "1795",
+ "y0": 1795,
+ "y1": 1795,
+ "culture": [
+  "American"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 73 x 60.5 cm (28 3/4 x 23 13/16 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.73,
+   "width": 0.605
+  }
+ },
+ "desc": "Shown from the chest up, an older man with pale, peachy skin, wearing a high-collared black coat and a cream-white, ruffled collar, is shown against a deep wine-red background in this vertical portrait painting. His body is angled to our right and he turns his face to look at us with gray eyes under pale gray eyebrows. He has a hooked nose and jowls along his chin line. His cheeks are flushed and his lips are set in a line. His white hair flares out along the sides of his head and is tied at the nape of his neck with a ribbon loosely painted and outlined with black. His ink-black coat has silvery gray highlights along the high collar and his right shoulder, to our left. The background is painted with light brushstrokes, deepening from scarlet red around his face to black at the upper corners.",
+ "prov": [
+  "Purchased by John Vaughan, Philadelphia, for his father, Samuel Vaughan [1720-1802], London; his son, William Vaughan [1752-1850], London; purchased around 1851 by Joseph Harrison, Jr. [1810-1874], Philadelphia; his widow, Sarah Poulterer Harrison [1817-1906]; sold (M. Thomas and Sons, Philadelphia, 12 March 1912, no. 30) to Thomas B. Clarke [1848-1931], New York; his estate; sold as part of the Clarke collection on 29 January 1936, through (M. Knoedler & Co., New York), to The A. W. Mellon Educational and Charitable Trust, Pittsburgh; gift 1942 to NGA."
+ ],
+ "ins": [
+  "on reverse of the original canvas, in a contemporary or slightly later hand (now covered by the lining canvas): \"General Washington By Mr. Stuart. 1795"
+ ],
+ "exh": [
+  "Exhibition of Portraits Painted by Gilbert Stuart, Museum of Fine Arts, Boston, 1880, no. 262",
+  "Loan Exhibition of Historical Portraits, Pennsylvania Academy of Fine Arts, Philadelphia, 1887-1888, no. 448",
+  "Centennial Celebration of the Inauguration of George Washington; Loan Exhibition of Historical Portraits and Relics, Metropolitan Opera House, New York, 1889, no. 30",
+  "A Loan Exhibition of Paintings by Early American Portrait Painters, The Century Association, New York, 1926, no. 1.",
+  "Portraits by Early American Artists of the Seventeenth, Eighteenth and Nineteenth Centuries, Collected by Thomas B. Clarke, Philadelphia Museum of Art, 1928-1931, unnumbered and unpaginated catalogue.",
+  "Exhibition of Historical Portraits, 1585-1830, Virginia Historical Society, Richmond, 1929, unnumbered"
+ ],
+ "dyk": "",
+ "credit": "Andrew W. Mellon Collection",
+ "creators": [
+  {
+   "description": "Gilbert Stuart (1755–1828)",
+   "role": "painter",
+   "attr": "Gilbert Stuart",
+   "birth_year": "1755",
+   "death_year": "1828"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/26a07dd0-941a-4d1c-8381-d8125547ff24/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

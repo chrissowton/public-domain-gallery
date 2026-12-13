@@ -1,0 +1,52 @@
+{
+ "id": "NGA84783",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1994.100.1",
+ "url": "https://www.nga.gov/artworks/84783-new-york-harbor",
+ "title": "New York Harbor",
+ "date": "1852",
+ "y0": 1852,
+ "y1": 1852,
+ "culture": [
+  "American"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 59.7 x 88.9 cm (23 1/2 x 35 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.597,
+   "width": 0.889
+  }
+ },
+ "desc": "This painting shows a seascape with large sailing ships and smaller vessels. To the right of center is a large ship with several tall masts and many billowing white sails. The body of the ship is black, and a long point extends out from its front. Silhouettes of small people are visible across the large deck. Another large vessel is visible on the far left, while three smaller boats with fewer sails can be seen to the left of center and on the far right. The ships all fly flags, including red flags, blue flags, and red-and-white striped flags with sections of blue in the top left corners. The wavy sea below the boats is gray, with a darker section towards the bottom of the painting and a lighter section towards the horizon. A small wooden barrel floats in the sea towards the bottom of the painting. The sky is light blue, and puffy, pale pink clouds drift across it. Beyond the ships, a distant shore is visible, dotted with more white sails, gray smokestacks, and dark gray buildings.",
+ "prov": [
+  "Lewis Gouverneur Morris [1882-1967], New York; by inheritance to his daughter, Frances Elizabeth Morris Smith [1915-1994], Newport and Palm Beach; her estate; bequest 1994 to NGA."
+ ],
+ "ins": [
+  "lower right: FHLane. / 1852"
+ ],
+ "exh": [
+  "Paintings by Fitz Hugh Lane, National Gallery of Art, Washington, D.C.; Museum of Fine Arts, Boston, 1988, no. 37, color repro.",
+  "American Light: Selections from the National Gallery of Art, Art Museum of Western Virginia, Roanoke, May-August 1998, no cat.",
+  "Treasures of Light: Paintings from the National Gallery of Art, Dixon Gallery and Gardens, Memphis, March-April 1998, no cat.",
+  "The Morris Legacy: Profile of a Newport Collection, Newport Art Museum, 2001, not in cat.",
+  "Perfectly American: The Art-Union and its Artists, Gilcrease Museum, Tulsa, 2011, not in catalogue."
+ ],
+ "dyk": "",
+ "credit": "Gift of Frances Elizabeth Smith",
+ "creators": [
+  {
+   "description": "Fitz Henry Lane (1804–1865)",
+   "role": "painter",
+   "attr": "Fitz Henry Lane",
+   "birth_year": "1804",
+   "death_year": "1865"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/9ac40fdc-8afb-4c10-8283-ceda6ba2e1d7/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

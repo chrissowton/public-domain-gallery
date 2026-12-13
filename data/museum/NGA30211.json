@@ -1,0 +1,50 @@
+{
+ "id": "NGA30211",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1943.11.1",
+ "url": "https://www.nga.gov/artworks/30211-in-church",
+ "title": "In Church",
+ "date": "1855/1857",
+ "y0": 1855,
+ "y1": 1857,
+ "culture": [
+  "French"
+ ],
+ "tech": "oil on wood",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 15.2 x 21.7 x 0.6 cm (6 x 8 9/16 x 1/4 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.152,
+   "width": 0.217
+  }
+ },
+ "desc": "This painting shows three abstract figures closely positioned in a row, their heads and upper bodies visible. The figures appear to be sitting side by side, all facing the right and seen in profile. Their facial features are not distinctly detailed. The person farthest to the left appears elderly, with a thin, frowning mouth, wearing a gray outfit with a white cap on their head. The person next to them on the right appears younger, but only their thin nose and round black eyes are visible. They also wear a gray garment with a white cap, a small strip of black hair visible below the cap. Both of these figures have skin colored in a mix of peach and gray. The third figure is the least distinct, with their skin simply a blur of gray and tan and their hair a smudge of reddish-brown. The background is a blur of earthy tones, with a patch of tan in the upper left corner and mostly browns and grays in the rest of the painting. The brushstrokes in the painting are thick and visible.",
+ "prov": [
+  "Carabin, Paris, by 1901. (Charles Sessler, Philadelphia); sold 30 June 1930 to Lessing J. Rosenwald [1891-1979], Jenkintown, Pennsylvania; gift 1943 to NGA."
+ ],
+ "ins": [
+  "lower left: h.D."
+ ],
+ "exh": [
+  "Exposition Daumier, Ecole des Beaux-Arts, Paris, 1901, no. 28",
+  "Corot-Daumier, Museum of Modern Art, New York, 1930, no. 76",
+  "Daumier ist ungeheuer!, Stiftung Brandenburger Tor der Landesbank Berlin Holding AG, Max Lieberman Haus, Berlin, 2013, no. 4.08, repro."
+ ],
+ "dyk": "",
+ "credit": "Rosenwald Collection",
+ "creators": [
+  {
+   "description": "Honoré Daumier (1808–1879)",
+   "role": "painter",
+   "attr": "Honoré Daumier",
+   "birth_year": "1808",
+   "death_year": "1879"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/a838bd3e-6ae0-4707-af04-4b2dffa0af10/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

@@ -1,0 +1,51 @@
+{
+ "id": "NGA1115",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1942.8.21",
+ "url": "https://www.nga.gov/artworks/1115-sir-joshua-reynolds",
+ "title": "Sir Joshua Reynolds",
+ "date": "1784",
+ "y0": 1784,
+ "y1": 1784,
+ "culture": [
+  "American"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 91.6 x 76.4 cm (36 1/16 x 30 1/16 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.9159999999999999,
+   "width": 0.764
+  }
+ },
+ "desc": "This painting is a portrait of a man shown from the waist up. He is seated, facing slightly to the left but looking directly at us. The man has light gray hair styled back from his face, with curls visible at the sides. His skin is fair with slightly pink cheeks. He is wearing a formal outfit: a dark jacket over a white, high-collared shirt with ruffled edges and dark trousers. He holds a small object, possibly a box, in his hands, which are placed in his lap. There is a red cloth or curtain behind him, with rolls of parchment or cloth on a table nearby on the left. The wall behind him is a muted green color that fades into shadow near the upper-right and lower-right corners.",
+ "prov": [
+  "Commissioned by John Boydell [1719-1804], London; probably inherited by his nephew and business partner, Josiah Boydell [1752-1817], London. Possibly sold by an unidentified consigner at (Greenwood & Co., London, 3 April 1806, no. 49) and (Greenwood & Co., London, 21 May 1807, no. 40), purchaser not recorded. Murrough O'Brien, 5th Earl of Inchiquin and 1st Marquis of Thomond [d. 1808]; by descent to his nephew, James O'Brien, 7th Earl of Inchiquin and 3rd Marquis of Thomond [1769-1855], Bath. (T.H. Robinson, London, and M. Knoedler & Co., New York), October 1919; sold 11 December 1919 to Thomas B. Clarke [1848-1931], New York; his estate; sold as part of the Clarke collection on 29 January 1936, through (M. Knoedler & Co., New York) to The A.W. Mellon Educational and Charitable Trust, Pittsburgh; gift 1942 to NGA."
+ ],
+ "ins": [],
+ "exh": [
+  "John Boydell's Gallery, London, 1786.",
+  "Possibly Boydell's Shakespeare Gallery, London, 1792-1802.",
+  "Portraits Painted in Europe by Early American Artists, The Union League Club, New York, January 1922, no. 1.",
+  "Portraits by Early American Artists of the Seventeenth, Eighteenth and Nineteenth Centuries, Collected by Thomas B. Clarke, Philadelphia Museum of Art, 1928-1931, unnumbered and unpaginated catalogue.",
+  "Gilbert Stuart: Portraits Lent by the National Gallery of Art, Washington, D.C., Virginia Museum of Fine Arts, Richmond, 1944-1945, no. 1.",
+  "Gilbert Stuart, Portraitist of the Young Republic, National Gallery of Art; Museum of Art, Rhode Island School of Design, Providence, 1967, no. 12."
+ ],
+ "dyk": "",
+ "credit": "Andrew W. Mellon Collection",
+ "creators": [
+  {
+   "description": "Gilbert Stuart (1755–1828)",
+   "role": "painter",
+   "attr": "Gilbert Stuart",
+   "birth_year": "1755",
+   "death_year": "1828"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/bdc23620-2e39-44b9-b1d9-eb7e5f2d90ea/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

@@ -1,0 +1,48 @@
+{
+ "id": "NGA106",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1937.1.99",
+ "url": "https://www.nga.gov/artworks/106-miss-catherine-tatton",
+ "title": "Miss Catherine Tatton",
+ "date": "1786",
+ "y0": 1786,
+ "y1": 1786,
+ "culture": [
+  "British"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 76 x 64 cm (29 15/16 x 25 3/16 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.76,
+   "width": 0.64
+  }
+ },
+ "desc": "This painting is a portrait of a woman, her torso facing slightly to the left, her face looking directly at us. The woman has fair skin, rosy cheeks, and red lips in a subtle smile. Her hair is dark brown, voluminous, and curled, extending past her shoulders. The woman is dressed in a white gown with ruffled lace and white buttons. She wears a wide-brimmed hat with a blue-grey underside that matches a blue sash around her waist. Her hand rests on her midsection, holding a part of the sash. The background depicts abstract foliage in muted greens and yellows under a gray sky.",
+ "prov": [
+  "Painted May 1786 for the sitter's family; by inheritance to the sitter's son, the Reverend William Drake-Brockman [1788-1847], Beachborough House, Newington, Hythe, Kent; by inheritance to his brother, the Reverend Tatton Drake-Brockman [1792-1869], Beachborough House; by inheritance to his brother, Frederick Drake-Brockman [1810-1876], Beachborough House; by inheritance to his nephew, Francis Drake-Brockman [1851-1931], Beachborough House; probably sold to (P. & D. Colnaghi & Co., London); sold 1908 to (M. Knoedler and Co., New York, London, and Paris). sold to Herbert, 1st baron Michelham [1851-1919], Hellingly, Sussex, by 1911; (his estate sale, Hampton & Sons, London, on the premises, 20 Arlington Street, London, 23-24 November 1926, 2nd day, no. 290); (Duveen Brothers, Inc., London, New York, and Paris); sold 1927 to Andrew W. Mellon [1865-1937], Pittsburgh and Washington, D.C.; deeded December 1934 to The A.W. Mellon Educational and Charitable Trust, Pittsburgh; gift 1937 to NGA."
+ ],
+ "ins": [],
+ "exh": [
+  "Old Masters, Grafton Galleries, London, 1911, no. 37, pl. 27.",
+  "Exhibition of Paintings and Drawings by Thomas Gainsborough, R.A., Cincinnati Art Museum, 1931, no. 46, pl. 44.",
+  "Thomas Gainsborough, 1727-1788, Tate Britain, London; National Gallery of Art, Washington, D.C.; Museum of Fine Arts, Boston, 2002-2003, no. 67, repro. (shown only in London and Washington)."
+ ],
+ "dyk": "",
+ "credit": "Andrew W. Mellon Collection",
+ "creators": [
+  {
+   "description": "Thomas Gainsborough (1727–1788)",
+   "role": "painter",
+   "attr": "Thomas Gainsborough",
+   "birth_year": "1727",
+   "death_year": "1788"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/fe1ad49e-ff0d-4c54-af72-dc5ecd7e4795/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

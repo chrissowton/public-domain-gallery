@@ -1,0 +1,46 @@
+{
+ "id": "NGA1163",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1942.9.24",
+ "url": "https://www.nga.gov/artworks/1163-the-raising-of-lazarus",
+ "title": "The Raising of Lazarus",
+ "date": "mid 1490s",
+ "y0": 1492,
+ "y1": 1497,
+ "culture": [
+  "Italian"
+ ],
+ "tech": "oil (?) on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 65.5 x 80.2 cm (25 13/16 x 31 9/16 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.655,
+   "width": 0.802
+  }
+ },
+ "desc": "This is a painting of a group of people gathered around a cave-like structure in a hilly landscape. The people have light skin and wear ornate and flowing robes in shades of pink, teal, and gold, and they are gathered closely together, some gesturing towards the cave. At the mouth of the cave, a man wrapped in strips of off-white cloth stands, looking out at the crowd. Two other men stand next to him, appearing to remove his cloth wrappings. To the right, in the center of the image, a man with long golden hair faces the cave and raises one arm. He wears blue and gold robes over a white garment, and his other hand holds a golden book. There is a halo behind his head. Behind him are ten other men of varying ages wearing colorful robes who also have halos. In the background are hills, greenery, and a sprawling city of white buildings with red roofs that extend towards the horizon. Tall palm trees punctuate the landscape, and the sky above is light blue with pink clouds.",
+ "prov": [
+  "Cav. Gualtiero Kennedy Laurie, Florence, by 1859. William Blundell Spence [1814-1900], Florence. (Haskard and Co., Florence) on joint account with (Charles Fairfax Murray, London and Florence), for (Thomas Agnew & Sons, Ltd., London); purchased 15 August 1897 by Peter A.B. Widener, Lynnewood Hall, Elkins Park, Pennsyvlania; inheritance from Estate of Peter A.B. Widener by gift through power of appointment of Joseph E. Widener, Elkins Park, Pennsylvania; gift 1942 to NGA."
+ ],
+ "ins": [],
+ "exh": [
+  "Catalogo della Esposizione di oggetti d'arte del Medio Evo e dell'epoca del Risorgimento dell'arte, fatta in Firenze in Casa Guastalla, Florence, 1861, Room I, no. 18."
+ ],
+ "dyk": "",
+ "credit": "Widener Collection",
+ "creators": [
+  {
+   "description": "Benozzo Gozzoli (1421–1497)",
+   "role": "painter",
+   "attr": "Benozzo Gozzoli",
+   "birth_year": "1421",
+   "death_year": "1497"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/07fbd725-cfa8-484b-b4ff-ca45d60dc2b2/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}
