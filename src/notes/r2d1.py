@@ -32,7 +32,7 @@ A('Q14940736','en:The Hurdy-Gurdy Player',"""An old blind beggar sits singing wi
 La Tour neither signed nor dated this canvas, which belongs to the first part of his career, probably between 1620 and 1625. The hurdy-gurdy, sounded by a wheel turned by hand against its strings, was the instrument of street singers. The painter records the man's worn face and clothes with a realism meant to stir compassion. It is one of the chief works of the museum in Nantes.""",[
 sp(.45,.18,.13,"Singing face","Closed, sightless eyes and an open mouth show the man in mid song. The wrinkled skin and thin hair are described without any softening."),
 sp(.57,.42,.14,"The instrument","Keys, crank and painted wooden case are rendered in close detail. The hand on the handle keeps the wheel and the tune going. Its worn wood gleams softly."),
-sp(.57,.93,.14,"Red hat","Laid on the ground, probably to receive coins, it gives a flash of colour among greys and browns. Its curling ribbon or strap shows up sharply against the dull floor."),
+sp(.57,.93,.14,"Red hat","Laid on the ground, probably to receive coins, it gives a flash of colour among greys and browns. Its ribbon shows up sharply against the dull floor."),
 sp(.35,.72,.15,"Worn clothes","Loose breeches, white stockings and scuffed shoes are painted with care. The crossed legs give a jaunty touch to a hard life. Stones and a plain wall make up his bare surroundings.")])
 
 A('Q18564687','fr:La Madeleine à la flamme filante',"""A young woman sits in profile with her chin on her hand, gazing at the flame of an oil lamp, a skull resting on her knees.
@@ -47,7 +47,7 @@ La Tour painted this double portrait around 1622 to 1625. Their patched clothes 
 sp(.34,.3,.14,"The old woman","She lifts a few peas to her mouth and looks out warily. The white cloth on her head is painted with crisp folds. Her other hand holds the bowl close against her body."),
 sp(.67,.3,.16,"The old man","His head is bent over the bowl and his eyes are lowered. The bald brow and grey beard are lit with great precision. His beard reaches his chest."),
 sp(.38,.68,.12,"Bowls of peas","The small yellow grains are picked out one by one. This humble meal is the whole subject and receives full attention. The hands that hold them are rough and work worn."),
-sp(.8,.45,.16,"Cloak and satchel","A white cloth over the shoulder and a red coat suggest a traveller who carries what he owns with him. A staff or strap adds to the sense of life on the road.")])
+sp(.8,.45,.16,"Cloak and satchel","A white cloth over the shoulder and a red coat suggest a traveller who carries what he owns with him. His stick adds to the sense of a life spent on the road.")])
 
 A('Q5701552','en:Apollo and Marsyas (Ribera)',"""The god Apollo, wrapped in a billowing pink cloak, kneels over the satyr Marsyas, who lies bound on his back and cries out.
 Ribera painted this version in 1637; others are in Naples. In the myth, Marsyas challenged Apollo to a contest of music, lost, and was flayed as punishment. The painter stresses the contrast between the god's calm, smooth beauty and the victim's anguish, using the strong light and shadow that he took from Caravaggio. The canvas belongs to the Royal Museums of Fine Arts in Brussels.""",[
@@ -179,7 +179,7 @@ A('Q15934829','en:Lamentation of Christ (Bouts)',"""Mary supports the rigid body
 Dieric Bouts painted the panel around 1455 to 1460. The subject had arisen in Byzantine art and was meant for quiet contemplation. It was bequeathed to the Louvre in 1871 as a work of Rogier van der Weyden, whose influence is strong in it, before being recognised as by Bouts. The thin figures and restrained tears are characteristic of him. A high horizon sets the figures against the land.""",[
 sp(.45,.75,.2,"Stiff body","Christ's limbs keep the rigidity of death. The angular form cuts diagonally across the mother's dark robe. The wounds are marked plainly but without any excess of blood or gore."),
 sp(.52,.47,.13,"The mother","Mary bends her face close to his, her hands around him. Her grief is intense but silent. Her white headdress frames a pale face beneath the deep blue of her mantle."),
-sp(.22,.42,.14,"Mary Magdalene","Kneeling in a white headdress and red skirt, she presses her hands together in sorrow. A small jar or her red dress helps the viewer to recognise her."),
+sp(.22,.42,.14,"Mary Magdalene","Kneeling in a white headdress and red skirt, she presses her hands together in sorrow. Her red dress marks her out clearly among the mourners."),
 sp(.45,.06,.25,"Empty cross","The beam at the top recalls what has just taken place and frames the landscape beyond. Behind it a calm countryside with trees and buildings stretches to the horizon.")])
 
 A('Q48448404','en:The Victory of Charlemagne over the Avars near Regensburg',"""Thousands of tiny soldiers clash across a plain before a walled city, while an armed angel swoops down from the sky bearing a cross.
