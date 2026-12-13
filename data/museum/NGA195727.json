@@ -1,0 +1,53 @@
+{
+ "id": "NGA195727",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "2014.136.15",
+ "url": "https://www.nga.gov/artworks/195727-self-portrait",
+ "title": "Self-Portrait",
+ "date": "1915",
+ "y0": 1915,
+ "y1": 1915,
+ "culture": [
+  "American"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 63.5 × 51.44 cm (25 × 20 1/4 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.635,
+   "width": 0.5144
+  }
+ },
+ "desc": "This painting depicts a man from the waist up, facing us. He has light skin with a curled white mustache and pointed beard, and gray, wavy hair. Glasses rest on his nose, attached to a long black string that appears to be tucked into his vest. The right half of his face is in shadow. He is wearing a dark suit with a white shirt and a white flower pinned to his lapel. The background is dark, and the edges of his body and clothes blur into it. The painting style is loose, with visible brushstrokes.",
+ "prov": [
+  "Possibly the artist's student, Annie Traquair Lang [1885-1918]. (William Macbeth, Inc., New York); purchased November 1923 by the Corcoran Gallery of Art, Washington; acquired 2014 by the National Gallery of Art."
+ ],
+ "ins": [
+  "lower left: To my friend Annie T. Lang / Wm M. Chase. / 1915."
+ ],
+ "exh": [
+  "Possibly [Paintings by William Merritt Chase owned by Annie Traquair Lang], M. Knoedler and Co., New York, 1917.[1]",
+  "Biennial International Exposition of Art, Venice, 1934.",
+  "National Academy of Design Special Exhibition, American Fine Arts Society Galleries, New York, May-June 1939.",
+  "William M. Chase, 1849-1916, A Selected Retrospective Exhibition of Paintings, American British Art Center, New York, 9 November - 4 December 1948, no. 10.",
+  "William Merritt Chase, 1849-1916, A Retrospective Exhibition, Parrish Art Museum, Southampton, Long Island, 30 June - 27 July 1957, repro.",
+  "[Chase retrospective], Parrish Art Museum, Southampton, Long Island, 29 June - 27 July 1959."
+ ],
+ "dyk": "",
+ "credit": "Corcoran Collection (Museum Purchase, Gallery Fund, 1923)",
+ "creators": [
+  {
+   "description": "William Merritt Chase (1849–1916)",
+   "role": "painter",
+   "attr": "William Merritt Chase",
+   "birth_year": "1849",
+   "death_year": "1916"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/eabc645e-1ee3-49a3-84c9-a9749bad4573/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

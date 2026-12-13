@@ -1,0 +1,51 @@
+{
+ "id": "NGA34061",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1947.17.13",
+ "url": "https://www.nga.gov/artworks/34061-william-rogers",
+ "title": "William Rogers",
+ "date": "1804/1808",
+ "y0": 1804,
+ "y1": 1808,
+ "culture": [
+  "American"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 77.5 x 63.5 cm (30 1/2 x 25 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.775,
+   "width": 0.635
+  }
+ },
+ "desc": "The artwork is a portrait depicting a man shown from the waist up, positioned slightly to the side but facing the viewer. He has short, dark hair and distinct facial features with a fair complexion. He is wearing a dark coat and a high-collared white shirt with a cravat. The background is a warm, muted brown.",
+ "prov": [
+  "The sitter's adopted daughter, Anne Béloste Taylor [Mrs. James Taylor, d. 1832], Albany, New York; her daughter, Maria Taylor Hunt [Mrs. Ward Hunt, d. 1912], Utica, New York; her nephew, Maunsell Van Rensselaer [1859-1952] and his wife, Isabella Mason Van Rensselaer [1861-1955], Albany and Huntington, New York; (D.B. Butler & Co., New York); sold 16 April 1921 to Thomas B. Clarke [1848-1931], New York; his estate; sold as part of the Clarke collection on 29 January 1936, through (M. Knoedler & Co., New York), to The A.W. Mellon Educational and Charitable Trust, Pittsburgh; gift 1947 to NGA."
+ ],
+ "ins": [],
+ "exh": [
+  "Portraits Painted in the United States by Early American Artists, The Union League Club, New York, February 1922, no. 14.",
+  "A Loan Exhibition of Paintings by Early American Portrait Painters, The Century Association, New York, 1926, no. 2.",
+  "Portraits by Early American Artists of the Seventeenth, Eighteenth and Nineteenth Centuries, Collected by Thomas B. Clarke, Philadelphia Museum of Art, 1928-1931, unnumbered and unpaginated catalogue.",
+  "American Paintings from the Collection of the National Gallery of Art, Washington, D.C., 1949.",
+  "Exhibition of Early American Portraits on Loan from the National Gallery of Art, Washington, D.C., Pack Memorial Public Library, Asheville, North Carolina, 1949, no. 7.",
+  "American Paintings from the Collection of the National Gallery of Art, Washington, D.C., 1951."
+ ],
+ "dyk": "",
+ "credit": "Andrew W. Mellon Collection",
+ "creators": [
+  {
+   "description": "John Trumbull (1756–1843)",
+   "role": "painter",
+   "attr": "John Trumbull",
+   "birth_year": "1756",
+   "death_year": "1843"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/968ea81d-95f1-4c38-9e68-962575252b3b/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

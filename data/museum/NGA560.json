@@ -1,0 +1,49 @@
+{
+ "id": "NGA560",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1940.1.1",
+ "url": "https://www.nga.gov/artworks/560-william-vans-murray",
+ "title": "William Vans Murray",
+ "date": "1787",
+ "y0": 1787,
+ "y1": 1787,
+ "culture": [
+  "American"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 76.2 x 63.7 cm (30 x 25 1/16 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.762,
+   "width": 0.637
+  }
+ },
+ "desc": "The image shows a portrait of a person from the upper half of their body. They are facing forward but their head is turned slightly to the side, suggesting a profile view. The person has sharp facial features, light-colored hair styled in a classic manner, and is wearing a black coat with a high collar and a white cravat. The background consists of a red drapery.",
+ "prov": [
+  "The sitter's widow, Charlotte Hughins Murray, London; gift to Richard Rush [1780-1859], Philadelphia; bequeathed to his son, Benjamin Rush [1811-1877], Philadelphia. (Rose M. de Forest [Mrs. Augustus de Forest], New York); purchased 5 November 1921 by Thomas B. Clarke [1848-1931], New York; his estate; sold as part of the Clarke collection 29 January 1936, through (M. Knoedler & Co., New York), to The A.W. Mellon Educational and Charitable Trust, Pittsburgh; gift 1940 to NGA."
+ ],
+ "ins": [
+  "lower right, in red: M. Brown. lower right below signature, faintly in white: London / 1787"
+ ],
+ "exh": [
+  "Portraits Painted in Europe by Early American Artists, The Union League Club, New York, 1922, no. 9.",
+  "Portraits by Early American Artists of the Seventeenth, Eighteenth and Nineteenth Centuries, Collected by Thomas B. Clarke, Philadelphia Museum of Art, 1928-1931, unnumbered and unpaginated catalogue."
+ ],
+ "dyk": "",
+ "credit": "Andrew W. Mellon Collection",
+ "creators": [
+  {
+   "description": "Mather Brown (1761–1831)",
+   "role": "painter",
+   "attr": "Mather Brown",
+   "birth_year": "1761",
+   "death_year": "1831"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/04ae7008-92a9-4320-8aeb-0523e3e6875b/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

@@ -1,0 +1,47 @@
+{
+ "id": "NGA42921",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1954.1.8",
+ "url": "https://www.nga.gov/artworks/42921-captain-robert-calder",
+ "title": "Captain Robert Calder",
+ "date": "c. 1787/1790",
+ "y0": 1787,
+ "y1": 1790,
+ "culture": [
+  "British"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 92.1 x 71.8 cm (36 1/4 x 28 1/4 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.9209999999999999,
+   "width": 0.718
+  }
+ },
+ "desc": "The artwork depicts a half-length portrait of a man standing and looking towards the viewer. He has pale skin and white, wavy hair. He is dressed in a dark naval coat with gold trim and buttons, over a white vest and ruffled shirt. He holds a black hat with gold detailing in his left hand. The background is a muted blend of dark and light shades.",
+ "prov": [
+  "Archibald Ramsden, Regent's Park, London; (sale, Christie, Manson & Woods, London, 1-2 February 1917, 2nd day, no. 239, as by Gilbert Stuart); bought by (Frank T. Sabin), London; from whom it was purchased 1920 by (G.S. Sedgwick) for Thomas B. Clarke [1848-1931], New York; sold by Clarke's executors to (M. Knoedler & Co.), New York, from whom it was purchased 29 January 1936, as part of the Clarke collection, by The A.W. Mellon Educational and Charitable Trust, Pittsburgh; gift to NGA, 1954."
+ ],
+ "ins": [],
+ "exh": [
+  "Portraits Painted in Europe by Early American Artists, The Union League Club, New York, January 1922, no. 15, as Lieutenant Robert Calder by Gilbert Stuart.",
+  "Portraits by Early American Artists of the Seventeenth, Eighteenth and Nineteenth Centuries, Collected by Thomas B. Clarke, Philadelphia Museum of Art, 1928-1931, unnumbered and unpaginated catalogue, as Lieutenant Robert Calder by Gilbert Stuart."
+ ],
+ "dyk": "",
+ "credit": "Andrew W. Mellon Collection",
+ "creators": [
+  {
+   "description": "Lemuel Francis Abbott (1755–1802)",
+   "role": "painter",
+   "attr": "Lemuel Francis Abbott",
+   "birth_year": "1755",
+   "death_year": "1802"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/7b0fb4b9-5960-4344-ad0a-5e5ace4615e7/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

@@ -1,0 +1,46 @@
+{
+ "id": "NGA320",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1939.1.179",
+ "url": "https://www.nga.gov/artworks/320-portrait-of-a-boy",
+ "title": "Portrait of a Boy",
+ "date": "c. 1476/1480",
+ "y0": 1476,
+ "y1": 1480,
+ "culture": [
+  "Italian"
+ ],
+ "tech": "oil and tempera on poplar panel",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 41.9 x 35.9 cm (16 1/2 x 14 1/8 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.419,
+   "width": 0.359
+  }
+ },
+ "desc": "This painting is a portrait of a boy seen from the chest up, facing us with a neutral expression. He has fair skin, light eyebrows, defined, pink lips, and green eyes. His curly hair is brown and falls around his ears. The boy wears a high-collared garment with an olive-green undershirt and a reddish-orange outer vestment. There is a serene landscape in the background with rolling hills, pointed rock formations, scattered trees, bushes, and a blue sky with a few wispy clouds.",
+ "prov": [
+  "(Walter Schnackenberg, Munich), by April 1925. (F. Kleinberger, Paris and New York), by 1927. Private collection, New York. (Count Alessandro Contini Bonacossi, Florence), by 1929; sold 26 June 1935 to the Samuel H. Kress Foundation, New York; gift 1939 to NGA."
+ ],
+ "ins": [],
+ "exh": [
+  "Loan Exhibition of Primitives, Lotus Club, New York, 1927, no. 13, as by Utili."
+ ],
+ "dyk": "",
+ "credit": "Samuel H. Kress Collection",
+ "creators": [
+  {
+   "description": "Biagio d'Antonio (1446–1516)",
+   "role": "painter",
+   "attr": "Biagio d'Antonio",
+   "birth_year": "1446",
+   "death_year": "1516"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/1e63614c-3a9d-4b84-9841-198e08fcef97/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

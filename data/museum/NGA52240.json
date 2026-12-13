@@ -1,0 +1,53 @@
+{
+ "id": "NGA52240",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1970.17.96",
+ "url": "https://www.nga.gov/artworks/52240-woman-sitting-by-the-fireside",
+ "title": "Woman Sitting by the Fireside",
+ "date": "c. 1894",
+ "y0": 1894,
+ "y1": 1894,
+ "culture": [
+  "French"
+ ],
+ "tech": "oil on cardboard",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 21.5 x 26.2 cm (8 7/16 x 10 5/16 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.215,
+   "width": 0.262
+  }
+ },
+ "desc": "This painting shows a person seated in a side profile view, facing the left with their back resting against a brownish-red chair. Their facial features are indistinct, and they have pale skin and dark hair styled in a simple bun. The clothing features a dark blue and yellow plaid pattern. The background comprises a textured wall in shades of cream and beige with thin lines of red. There is a dark vertical structure on the left, perhaps a piece of furniture. The brushstrokes are thick and visible against a textured surface.",
+ "prov": [
+  "Capt. Edward H. Molyneux [1891-1974], Paris, by 1952; sold 15 August 1955 to Ailsa Mellon Bruce [1901-1969], New York; bequest 1970 to NGA."
+ ],
+ "ins": [
+  "lower right: E Vuillard"
+ ],
+ "exh": [
+  "French Paintings from the Molyneux Collection, National Gallery of Art, Washington; Museum of Modern Art, New York, 1952, unnumbered checklist.",
+  "Hampton National Historic Site, Towson, MD, May - October 1956",
+  "French Paintings of the Nineteenth Century from the Collection of Mrs. Mellon Bruce, California Palace of the Legion of Honor, San Francisco, 1961, no. 75, repro",
+  "French Paintings from the Collections of Mr. and Mrs. Paul Mellon and Mrs. Mellon Bruce, National Gallery of Art, Washington, 1966, no. 179, repro",
+  "Around Impressionism: French Paintings from the National Gallery of Art, Los Angeles County Museum of Art, 1999, no cat.",
+  "Masterpieces from the National Gallery of Art, Washington, Kyoto Municipal Museum of Art; Tokyo Metropolitan Art Museum, 1999, no. 64, repro."
+ ],
+ "dyk": "",
+ "credit": "Ailsa Mellon Bruce Collection",
+ "creators": [
+  {
+   "description": "Edouard Vuillard (1868–1940)",
+   "role": "painter",
+   "attr": "Edouard Vuillard",
+   "birth_year": "1868",
+   "death_year": "1940"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/e9e472f9-3319-4b9b-804e-0ed4dcb454d6/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

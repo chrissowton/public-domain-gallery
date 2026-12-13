@@ -1,0 +1,48 @@
+{
+ "id": "NGA164962",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "2014.18.52",
+ "url": "https://www.nga.gov/artworks/164962-a-summer-landscape",
+ "title": "A Summer Landscape",
+ "date": "1883",
+ "y0": 1883,
+ "y1": 1883,
+ "culture": [
+  "French"
+ ],
+ "tech": "oil on wood",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 15.88 × 25.08 cm (6 1/4 × 9 7/8 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.1588,
+   "width": 0.25079999999999997
+  }
+ },
+ "desc": "This painting shows an expansive green and yellow grassland under a textured blue and white sky. The horizon line is high, separating the fields and clouds with a thin line of dark trees and small white buildings. The dark silhouette of a small person is in the grass to the left, and a tall tree is in the background on the far-left side. Small dashes of blue and peach paint decorate the grass, and there are streaks of red and peach in the sky. The brushstrokes are short and feathery, giving the scene a blurred quality.",
+ "prov": [
+  "Paul Mellon [1907-1999], Upperville, Virginia, by 1966; bequest 1999 to NGA, with life interest to his wife, Rachel Lambert Mellon [1910-2014]."
+ ],
+ "ins": [],
+ "exh": [
+  "Georges Seurat (1860-1891): oeuvres peintes et dessinées, La Revue Blanche, Paris, 1900, no. 21.",
+  "Exposition Georges Seurat, 1859-1891, Bernheim-Jeune, Paris, 1908-1909, no. 17.",
+  " French Paintings from the Collections of Mr. and Mrs. Paul Mellon and Mrs. Mellon Bruce, National Gallery of Art, Washington, 1966, no. 142, repro."
+ ],
+ "dyk": "",
+ "credit": "Collection of Mr. and Mrs. Paul Mellon",
+ "creators": [
+  {
+   "description": "Georges Seurat (1859–1891)",
+   "role": "painter",
+   "attr": "Georges Seurat",
+   "birth_year": "1859",
+   "death_year": "1891"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/dfabc057-5627-4b59-98be-68b17ab49087/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

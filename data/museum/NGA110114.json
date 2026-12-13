@@ -1,0 +1,49 @@
+{
+ "id": "NGA110114",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "2021.48.2",
+ "url": "https://www.nga.gov/artworks/110114-the-quarry-of-monsieur-pascal-near-nanterre",
+ "title": "The Quarry of Monsieur Pascal near Nanterre",
+ "date": "c. 1875",
+ "y0": 1875,
+ "y1": 1875,
+ "culture": [
+  "French"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 71.12 × 91.44 cm (28 × 36 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.7112,
+   "width": 0.9144
+  }
+ },
+ "desc": "The image shows a quarry with workers at various levels, with a sloped embankment covered by a fence. There are men working on different tasks, some standing among stone blocks, two horses harnessed to a cart, workers on scaffolding, and rough stone walls. The painting features precise brushstrokes for textures and a sky depicted with blended strokes. The color palette includes earthy tones for the natural elements and muted blues and grays for the sky.",
+ "prov": [
+  "H. Lyon; (sale, Christie, Manson & Woods, London, 25 June 1954, no. 164); Bravington. private collection; (sale, Christie, Manson & Woods, London, 24 June 1988, no. 10); (The Fine Art Society, London); purchased 1992 by Ian M. Cumming [1940-2018], Jackson, Wyoming; his estate; bequest 2021 to NGA."
+ ],
+ "ins": [
+  "lower right: J.C.CAZIN"
+ ],
+ "exh": [
+  "Da Corot a Monet. La sinfonia della natura., Complesso del Vittoriano, Rome, 2010, unnumbered catalogue.",
+  "Impressionist France: Visions of Nation from Le Gray to Monet, The Nelson-Atkins Museum of Art, Kansas City; Saint Louis Art Museum, 2013-2014, no. 10, repro."
+ ],
+ "dyk": "",
+ "credit": "Gift of Ian and Annette Cumming",
+ "creators": [
+  {
+   "description": "Jean-Charles Cazin (1841–1901)",
+   "role": "painter",
+   "attr": "Jean-Charles Cazin",
+   "birth_year": "1841",
+   "death_year": "1901"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/8531ee6c-2c7f-4b50-ac0b-e1e64d4e121d/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

@@ -1,0 +1,51 @@
+{
+ "id": "NGA42930",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1954.4.4",
+ "url": "https://www.nga.gov/artworks/42930-the-laundresses",
+ "title": "The Laundresses",
+ "date": "1899",
+ "y0": 1899,
+ "y1": 1899,
+ "culture": [
+  "Swiss"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 83.2 x 68.2 cm (32 3/4 x 26 7/8 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.8320000000000001,
+   "width": 0.682
+  }
+ },
+ "desc": "This is a painting of a dim street with several people carrying sacks. The people wear long skirts and aprons in dark colors, and their large sacks are filled with white cloth. The people are bent over under the weight of the sacks. They walk across a cobblestone street in front of a building with a lit interior and blue wallpaper. On the right side of the painting is another street with more buildings and a carriage where people appear to pass up their sacks to a person on top.",
+ "prov": [
+  "(S.G. [Sacha Guitry or Gentry] sale, Hôtel Drouot, Paris, 27 April 1929, no. 127); (Galerie Étienne Bignou, Paris and New York); purchased 1929 through (Bignou) by Chester Dale [1883-1962], New York; gift 1954 to NGA."
+ ],
+ "ins": [
+  "lower left: Steinlen; on reverse: 1899"
+ ],
+ "exh": [
+  "Degas and his Tradition, Museum of French Art, New York, 1931, no. 23",
+  "Views of Paris, M. Knoedler and Company, New York, 1939, no. 39.",
+  "French Paintings of the Twentieth Century, Buffalo, Cincinnati, St.Louis, 1945, no. 69, repro.",
+  "The Chester Dale Bequest, National Gallery of Art, Washington, D.C., 1965, unnumbered checklist."
+ ],
+ "dyk": "",
+ "credit": "Chester Dale Collection",
+ "creators": [
+  {
+   "description": "Théophile Alexandre Steinlen (1859–1923)",
+   "role": "painter",
+   "attr": "Théophile Alexandre Steinlen",
+   "birth_year": "1859",
+   "death_year": "1923"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/c33106ab-4bdb-4c02-9dc5-d38eda2ded6f/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

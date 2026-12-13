@@ -1,0 +1,48 @@
+{
+ "id": "NGA46092",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1961.5.1",
+ "url": "https://www.nga.gov/artworks/46092-lieutenant-general-sir-thomas-picton",
+ "title": "Lieutenant-General Sir Thomas Picton",
+ "date": "1815/1817",
+ "y0": 1815,
+ "y1": 1817,
+ "culture": [
+  "British"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 77 x 63.7 cm (30 5/16 x 25 1/16 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.77,
+   "width": 0.637
+  }
+ },
+ "desc": "The artwork is a portrait of a man shown from the waist up, positioned in a three-quarter view facing slightly to his right. He has short, gray hair styled back. His facial expression is serious. He is dressed in a red military uniform adorned with gold embroidery. Across his chest, he wears a sash and several medals and decorations, including star-shaped insignia. The background is dark and muted.",
+ "prov": [
+  "The artist; purchased February 1817 by Mr. Hall(?). Major Campbell. (John Levy Galleries, New York), 1934; purchased by Mrs. Benjamin Franklin Jones, Jr. [1868-1928], Sewickley Heights, Pennsylvania; (sale, Parke-Bernet, New York, 4-5 December 1941, 1st day, no. 22); William R. Coe [1869-1955], Oyster Bay, Long Island, New York; Coe Foundation, New York; gift 1961 to NGA."
+ ],
+ "ins": [],
+ "exh": [
+  "Extended loan for use by Ambassador David K.E. Bruce, U.S. Embassy residence, London, England, 1961-1969.",
+  "Extended loan for use by Caspar Weinberger, Director of the Budget and Secretary of Health, Education and Welfare, Washington, D.C., 1972-1975.",
+  "Extended loan for use by the U.S. Embassy, London, England, 1978-"
+ ],
+ "dyk": "",
+ "credit": "Gift of the Coe Foundation",
+ "creators": [
+  {
+   "description": "Sir William Beechey (1753–1839)",
+   "role": "painter",
+   "attr": "Sir William Beechey",
+   "birth_year": "1753",
+   "death_year": "1839"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/3ee71759-f61f-4835-b43d-5a69ac2b0f6d/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

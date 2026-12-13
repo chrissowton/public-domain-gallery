@@ -1,0 +1,51 @@
+{
+ "id": "NGA34060",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1947.17.12",
+ "url": "https://www.nga.gov/artworks/34060-mr-motte",
+ "title": "Mr. Motte",
+ "date": "c. 1760",
+ "y0": 1760,
+ "y1": 1760,
+ "culture": [
+  "American"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 76.2 x 63.5 cm (30 x 25 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.762,
+   "width": 0.635
+  }
+ },
+ "desc": "The image shows an upper-body portrait of a man facing forward with his body tilted slightly to the left. He wears a brown coat over a teal waistcoat and a white ruffled shirt is visible at the cuffs and neckline. The man has high cheekbones, a straight nose, and a serious expression. His dark hair is styled in large, slightly curled side parts. The man is set against a plain, muted green background, emphasizing the subject of the portrait.",
+ "prov": [
+  "Charles Henry Hart [1847-1918], New York; his widow Mrs. Charles Henry Hart; sold 29 May 1920 to Thomas B. Clarke [1848-1931], New York; his estate; sold as part of the Clarke collection on 29 January 1936, through (M. Knoedler & Co., New York), to The A.W. Mellon Educational and Charitable Trust, Pittsburgh; gift 1947 to NGA."
+ ],
+ "ins": [],
+ "exh": [
+  "Exhibition of Portraits By Early American Portrait Painters, The Union League Club, New York, 1923, no. 6, as Isaac Motte.",
+  "Portraits by Early American Artists of the Seventeenth, Eighteenth and Nineteenth Centuries, Collected by Thomas B. Clarke, Philadelphia Museum of Art, 1928-1931, unnumbered and unpaginated catalogue, as Isaac Motte.",
+  "American Paintings from the Collection of the National Gallery of Art, Washington, D.C., 1948.",
+  "American Paintings from the Collection of the National Gallery of Art, Washington, D.C., 1949.",
+  "American Paintings from the Collection of the National Gallery of Art, Washington, D.C., 1950.",
+  "American Paintings from the Collection of the National Gallery of Art, Washington, D.C., 1951."
+ ],
+ "dyk": "",
+ "credit": "Andrew W. Mellon Collection",
+ "creators": [
+  {
+   "description": "Jeremiah Theus (1716–1774)",
+   "role": "painter",
+   "attr": "Jeremiah Theus",
+   "birth_year": "1716",
+   "death_year": "1774"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/3cc55e7b-d6bd-4b5f-98a3-7a6dc19a450b/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

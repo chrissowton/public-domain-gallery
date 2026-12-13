@@ -1,0 +1,51 @@
+{
+ "id": "NGA178150",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "2015.19.120",
+ "url": "https://www.nga.gov/artworks/178150-william-cullen-bryant",
+ "title": "William Cullen Bryant",
+ "date": "c. 1854",
+ "y0": 1854,
+ "y1": 1854,
+ "culture": [
+  "American"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 61.6 × 51.12 cm (24 1/4 × 20 1/8 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.616,
+   "width": 0.5112
+  }
+ },
+ "desc": "The image shows a portrait of an older man. He has a high forehead with a bald top, framed by thick, wavy gray hair that extends into a full, bushy beard. His facial expression is neutral with a hint of a smile, and he has deep-set eyes. He is wearing a dark garment that appears plush and formal, possibly a robe or cloak, with a light shirt underneath. The background is dark and without detail, ensuring the focus remains on the man's face. He is not wearing any jewelry and is not holding any objects.",
+ "prov": [
+  "Rufus W. Griswold [1815-1857], in 1854. James C. McGuire [1812-1888], Washington; bequest September 1888 to the Corcoran Gallery of Art, Washington; acquired 2015 by the National Gallery of Art."
+ ],
+ "ins": [
+  "lower right: Elliot / 185[4?]"
+ ],
+ "exh": [
+  "National Academy of Design, New York, 1854, no. 299.",
+  "First Annual Exhibition of the Washington Art Association, 1857, no. 79.",
+  "The Realist Tradition in American Painting, South Texas Artmobile, August 1976 - May 1977.",
+  "Romantic America: The Middle Decades of the 19th Century, The Tampa Museum, 15 September - 26 November 1979, no. 46, repro."
+ ],
+ "dyk": "",
+ "credit": "Corcoran Collection (Bequest of James C. McGuire, 1888)",
+ "creators": [
+  {
+   "description": "Charles Loring Elliott (1812–1868)",
+   "role": "painter",
+   "attr": "Charles Loring Elliott",
+   "birth_year": "1812",
+   "death_year": "1868"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/b60aff08-da45-4081-97f0-fa25c1f061a9/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}
