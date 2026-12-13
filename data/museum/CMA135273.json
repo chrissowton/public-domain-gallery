@@ -1,0 +1,59 @@
+{
+ "id": "CMA135273",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1958.289",
+ "url": "https://clevelandart.org/art/1958.289",
+ "title": "The Bird's Nest Patriarch",
+ "date": "early to mid-1600s",
+ "y0": 1600,
+ "y1": 1640,
+ "culture": [
+  "Japan, Edo period (1615–1868)"
+ ],
+ "tech": "hanging scroll; ink on paper",
+ "cls": "Painting",
+ "dept": "Japanese Art",
+ "tomb": "The Bird's Nest Patriarch (鳥窠道林禅師像), early to mid-1600s. Tawaraya Sōtatsu (Japanese, c. 1570–c. 1640). Hanging scroll; ink on paper; image: 95.8 x 38.7 cm (37 11/16 x 15 1/4 in.); overall: 187.3 x 50.8 cm (73 3/4 x 20 in.). The Cleveland Museum of Art, Norman O. Stone and Ella A. Stone Memorial Fund, 1958.289",
+ "dim": "Image: 95.8 x 38.7 cm (37 11/16 x 15 1/4 in.); Overall: 187.3 x 50.8 cm (73 3/4 x 20 in.)",
+ "dims": {
+  "image": {
+   "height": 0.958,
+   "height_inch": 37,
+   "height_inch_fraction": 0.6875,
+   "width": 0.387,
+   "width_inch": 15,
+   "width_inch_fraction": 0.25
+  },
+  "overall": {
+   "height": 1.873,
+   "height_inch": 73,
+   "height_inch_fraction": 0.75,
+   "width": 0.508,
+   "width_inch": 20,
+   "width_inch_fraction": 0.0
+  }
+ },
+ "desc": "Tawaraya Sōtatsu’s painting was inspired by a 1602 Chinese book that featured images of legendary Chinese Buddhist experts and Daoist sages. The monk portrayed here is Niaoge, which literally means “Bird’s Nest.” He was a Zen practitioner who favored the isolation of treetops, from which he offered advice to the perplexed. The posture of the single figure suggests a dialogue with someone below. Sōtatsu was a master of the “boneless” (<em>mokkotsu</em>), or un-outlined, style of ink painting that relies on layered pools of ink wash for effect.",
+ "prov": [
+  "(Mathias Komor [1909–1984], New York, NY, sold to the Cleveland Museum of Art)",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [
+  "signed at the lower left of the scroll and sealed \"Inen\" in red circular form.  "
+ ],
+ "exh": [],
+ "bib": [],
+ "dyk": "This painting is based on the 1602 illustrated publication <em>Marvelous Traces of Immortals and Buddhas</em> (Chinese: <em>Xianfo qizong</em>).",
+ "credit": "Norman O. Stone and Ella A. Stone Memorial Fund",
+ "creators": [
+  {
+   "description": "Tawaraya Sōtatsu (Japanese, c. 1570–c. 1640)",
+   "role": "artist",
+   "birth_year": "1570",
+   "death_year": "1640"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1958.289/1958.289_print.jpg",
+ "state": ""
+}

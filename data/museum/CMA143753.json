@@ -1,0 +1,83 @@
+{
+ "id": "CMA143753",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1968.193.2",
+ "url": "https://clevelandart.org/art/1968.193.2",
+ "title": "Flowers and Grasses",
+ "date": "mid-1600s",
+ "y0": 1640,
+ "y1": 1660,
+ "culture": [
+  "Japan, Edo period (1615–1868)"
+ ],
+ "tech": "pair of six-fold screens, ink and color on paper",
+ "cls": "Painting",
+ "dept": "Japanese Art",
+ "tomb": "Flowers and Grasses (花草図屏風), mid-1600s. Kitagawa Sōsetsu (Japanese, active 1639–50). Pair of six-fold screens, ink and color on paper; image: 153.7 x 329.2 cm (60 1/2 x 129 5/8 in.); including mounting: 170.2 x 348.4 cm (67 x 137 3/16 in.). The Cleveland Museum of Art, Leonard C. Hanna Jr. Fund, 1968.193.2",
+ "dim": "Image: 153.7 x 329.2 cm (60 1/2 x 129 5/8 in.); Including mounting: 170.2 x 348.4 cm (67 x 137 3/16 in.)",
+ "dims": {
+  "image": {
+   "height": 1.537,
+   "height_inch": 60,
+   "height_inch_fraction": 0.5,
+   "width": 3.292,
+   "width_inch": 129,
+   "width_inch_fraction": 0.625
+  },
+  "including mounting": {
+   "height": 1.702,
+   "height_inch": 67,
+   "height_inch_fraction": 0.0,
+   "width": 3.484,
+   "width_inch": 137,
+   "width_inch_fraction": 0.1875
+  },
+  "painting": {
+   "height": 1.541,
+   "height_inch": 60,
+   "height_inch_fraction": 0.6875,
+   "width": 3.3,
+   "width_inch": 129,
+   "width_inch_fraction": 0.9375
+  },
+  "overall framed": {
+   "height": 1.702,
+   "height_inch": 67,
+   "height_inch_fraction": 0.0,
+   "width": 3.462,
+   "width_inch": 136,
+   "width_inch_fraction": 0.3125
+  },
+  "each panel": {
+   "height": 1.666,
+   "height_inch": 65,
+   "height_inch_fraction": 0.5625,
+   "width": 0.571,
+   "width_inch": 22,
+   "width_inch_fraction": 0.5
+  }
+ },
+ "desc": "Kitagawa Sōsetsu painted for the Maeda family, powerful rulers of what is present-day Ishikawa Prefecture on the central northern coast of Honshū, Japan’s main island. Screens served as room dividers and backdrops in Maeda grand residences. This composition is considered one of the artist’s masterpieces. Kitagawa Sōsetsu is thought to have been a student of Tawaraya Sōsetsu, who was in turn the student of Tawaraya Sōtatsu, the Kyoto-based master painter regarded as the creator of the style that came to be known as Rinpa. By selecting a painter of this lineage, the Maeda family consciously connected their aesthetics to those of the imperial capital as a means of proclaiming their elevated status.",
+ "prov": [
+  "(N. V. Hammer, Inc., New York, NY, sold to the Cleveland Museum of Art)",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [
+  "two seals, lower left: \"I-nen; Sosetsu\""
+ ],
+ "exh": [],
+ "bib": [],
+ "dyk": "",
+ "credit": "Leonard C. Hanna Jr. Fund",
+ "creators": [
+  {
+   "description": "Kitagawa Sōsetsu (Japanese, active 1639–50)",
+   "role": "artist",
+   "birth_year": null,
+   "death_year": null
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1968.193.2/1968.193.2_print.jpg",
+ "state": ""
+}

@@ -1,0 +1,73 @@
+{
+ "id": "CMA150165",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1980.81",
+ "url": "https://clevelandart.org/art/1980.81",
+ "title": "Landscape",
+ "date": "c. 1700–1751",
+ "y0": 1700,
+ "y1": 1751,
+ "culture": [
+  "Japan, Edo period (1615–1868)"
+ ],
+ "tech": "hanging scroll; ink and color on paper",
+ "cls": "Painting",
+ "dept": "Japanese Art",
+ "tomb": "Landscape (山水図), c. 1700–1751. Gion Nankai (Japanese, 1677–1751). Hanging scroll; ink and color on paper; painting: 102.2 x 55.2 cm (40 1/4 x 21 3/4 in.); mounted: 189.9 x 67.9 cm (74 3/4 x 26 3/4 in.). The Cleveland Museum of Art, Andrew R. and Martha Holden Jennings Fund, 1980.81",
+ "dim": "Painting: 102.2 x 55.2 cm (40 1/4 x 21 3/4 in.); Mounted: 189.9 x 67.9 cm (74 3/4 x 26 3/4 in.)",
+ "dims": {
+  "painting": {
+   "height": 1.022,
+   "height_inch": 40,
+   "height_inch_fraction": 0.25,
+   "width": 0.552,
+   "width_inch": 21,
+   "width_inch_fraction": 0.75
+  },
+  "mounted": {
+   "height": 1.899,
+   "height_inch": 74,
+   "height_inch_fraction": 0.75,
+   "width": 0.679,
+   "width_inch": 26,
+   "width_inch_fraction": 0.75
+  },
+  "mounted with cord and knobs": {
+   "height": 1.936,
+   "height_inch": 76,
+   "height_inch_fraction": 0.25,
+   "width": 0.744,
+   "width_inch": 29,
+   "width_inch_fraction": 0.3125
+  },
+  "knob diam": {
+   "width": 0.03,
+   "width_inch": 1,
+   "width_inch_fraction": 0.1875
+  }
+ },
+ "desc": "A teacher of Confucian ethics, the Chinese philosophical system focused on social harmony and familial responsibility, Gion Nankai was also a painter. Ike Taiga (池大雅) (1723–1776) was among his students. Nankai inscribed this landscape with one of 24 poems for painting subjects composed by the scholar and painter Tang Yin (唐寅) (Chinese, 1470–1524). It reads as follows: <br><br>The mountain pavilion is desolate, visitors are rare.<br>Mud patches the brushwood gate; leaves patch my clothes.<br>Rising not from the bamboo bed, my head like snow.<br>Already without intent, I abandon questions of Zen.",
+ "prov": [
+  "(Marion Hammer, New York, NY, sold to the Cleveland Museum of Art)",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [
+  "Artist's inscription, signature and two seals at upper right corner.",
+  "The mountain pavilion is desolate, visitors are rare. \nMud patches the brushwood gate; leaves patch my clothes. \nRising not from the bamboo bed, my head like snow. \nAlready without intent, I abandon questions of Zen."
+ ],
+ "exh": [],
+ "bib": [],
+ "dyk": "",
+ "credit": "Andrew R. and Martha Holden Jennings Fund",
+ "creators": [
+  {
+   "description": "Gion Nankai (Japanese, 1677–1751)",
+   "role": "artist",
+   "birth_year": "1677",
+   "death_year": "1751"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1980.81/1980.81_print.jpg",
+ "state": ""
+}

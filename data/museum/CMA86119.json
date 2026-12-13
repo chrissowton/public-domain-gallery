@@ -1,0 +1,77 @@
+{
+ "id": "CMA86119",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "2015.481.2",
+ "url": "https://clevelandart.org/art/2015.481.2",
+ "title": "Summer and Winter Landscapes (one of a pair)",
+ "date": "1600s",
+ "y0": 1607,
+ "y1": 1650,
+ "culture": [
+  "Japan, Edo period (1615–1868)"
+ ],
+ "tech": "six-panel folding screen; ink on gold- and silver-decorated paper",
+ "cls": "Painting",
+ "dept": "Japanese Art",
+ "tomb": "Summer and Winter Landscapes (one of a pair), 1600s. Kano Naonobu (Japanese, 1607–1650). Six-panel folding screen; ink on gold- and silver-decorated paper; framed: 170 x 354 x 58.7 cm (66 15/16 x 139 3/8 x 23 1/8 in.). The Cleveland Museum of Art, Gift from the Collection of George Gund III, 2015.481.2",
+ "dim": "Framed: 170 x 354 x 58.7 cm (66 15/16 x 139 3/8 x 23 1/8 in.)",
+ "dims": {
+  "framed": {
+   "height": 1.7,
+   "height_inch": 66,
+   "height_inch_fraction": 0.9375,
+   "width": 3.54,
+   "width_inch": 139,
+   "width_inch_fraction": 0.375,
+   "depth": 0.587,
+   "depth_inch": 23,
+   "depth_inch_fraction": 0.125
+  },
+  "painting": {
+   "height": 1.547,
+   "height_inch": 60,
+   "height_inch_fraction": 0.875,
+   "width": 3.312,
+   "width_inch": 130,
+   "width_inch_fraction": 0.375
+  },
+  "frame": {
+   "width": 0.016,
+   "width_inch": 0,
+   "width_inch_fraction": 0.625
+  },
+  "outer brocade": {
+   "width": 0.052,
+   "width_inch": 2,
+   "width_inch_fraction": 0.0625
+  },
+  "inner brocade": {
+   "width": 0.007,
+   "width_inch": 0,
+   "width_inch_fraction": 0.25
+  }
+ },
+ "desc": "This sparse composition depicts a summer scene on the right and a winter scene on the left. Careful observation reveals that the pair of screens was once damaged, and a later conservation including new sections of paper and inpainting sought to preserve the original flavor of the paintings so they could continue to be appreciated. Kano Naonobu was born in Kyoto, the younger brother of major painter and authenticator Kano Tan’yū (1602–1674). He relocated to Edo (present-day Tokyo) at the behest of the Tokugawa government in 1630 where he worked with his brother and teacher. In Kyoto, he helped his brother with paintings for Nijō Castle and the major Pure Land Buddhist temple Chion’in.",
+ "prov": [
+  "George Gund III [1937-2013], ?-2015, bequest to the Cleveland Museum of Art",
+  "The Cleveland Museum of Art, Cleveland, OH, 2015-present"
+ ],
+ "ins": [
+  "signed: \"Jitekisai Naonobu\""
+ ],
+ "exh": [],
+ "bib": [],
+ "dyk": "",
+ "credit": "Gift from the Collection of George Gund III",
+ "creators": [
+  {
+   "description": "Kano Naonobu (Japanese, 1607–1650)",
+   "role": "artist",
+   "birth_year": "1607",
+   "death_year": "1650"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/2015.481.2/2015.481.2_print.jpg",
+ "state": ""
+}

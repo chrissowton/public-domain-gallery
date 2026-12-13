@@ -1,0 +1,70 @@
+{
+ "id": "CMA152333",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1985.192",
+ "url": "https://clevelandart.org/art/1985.192",
+ "title": "Monkeys by a Stream",
+ "date": "c. 1796",
+ "y0": 1791,
+ "y1": 1799,
+ "culture": [
+  "Japan, Edo period (1615–1868)"
+ ],
+ "tech": "hanging scroll; ink and color on paper",
+ "cls": "Painting",
+ "dept": "Japanese Art",
+ "tomb": "Monkeys by a Stream (水辺に猿図), c. 1796. Nagasawa Rosetsu (Japanese, 1754–1799). Hanging scroll; ink and color on paper; overall: 164.4 x 95.4 cm (64 3/4 x 37 9/16 in.). The Cleveland Museum of Art, Leonard C. Hanna Jr. Fund, 1985.192",
+ "dim": "Overall: 164.4 x 95.4 cm (64 3/4 x 37 9/16 in.)",
+ "dims": {
+  "overall": {
+   "height": 2.158,
+   "height_inch": 84,
+   "height_inch_fraction": 0.9375,
+   "width": 1.185,
+   "width_inch": 46,
+   "width_inch_fraction": 0.625
+  },
+  "painting": {
+   "height": 1.646,
+   "height_inch": 64,
+   "height_inch_fraction": 0.8125,
+   "width": 0.955,
+   "width_inch": 37,
+   "width_inch_fraction": 0.625
+  },
+  "overall with knobs": {
+   "height": 2.158,
+   "height_inch": 84,
+   "height_inch_fraction": 0.9375,
+   "width": 1.27,
+   "width_inch": 50,
+   "width_inch_fraction": 0.0,
+   "depth": 0.041,
+   "depth_inch": 1,
+   "depth_inch_fraction": 0.625
+  }
+ },
+ "desc": "The two monkeys in this painting are Japanese macaques. The one in front dangles its left leg over a sharply angled rock, surveying the land beyond a fast-moving mountain stream. A smaller monkey sits behind it, looking directly ahead as if it realizes it is being watched. The artist used just a few highly contrasting warm and cool colors, sweeping brushstrokes over ink washes, and loose lines to create a scene that powerfully evokes the mentally engaged state of the two animals.",
+ "prov": [
+  "(James J. Freeman, Kyoto, Japan, sold to the Cleveland Museum of Art)",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [
+  "Inscription: 平安蘆雪寫意; Transliteration: Heian Rosetsu shai; Sealed: 魚"
+ ],
+ "exh": [],
+ "bib": [],
+ "dyk": "Monkeys, which are found throughout the mountainous and wooded areas of Japan, became a favorite subject of many later Japanese artists.",
+ "credit": "Leonard C. Hanna Jr. Fund",
+ "creators": [
+  {
+   "description": "Nagasawa Rosetsu (Japanese, 1754–1799)",
+   "role": "artist",
+   "birth_year": "1754",
+   "death_year": "1799"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1985.192/1985.192_print.jpg",
+ "state": ""
+}

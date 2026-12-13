@@ -1,0 +1,61 @@
+{
+ "id": "CMA145427",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1970.77",
+ "url": "https://clevelandart.org/art/1970.77",
+ "title": "Farmer Returning Home in Autumn",
+ "date": "1781",
+ "y0": 1781,
+ "y1": 1781,
+ "culture": [
+  "Japan, Edo period (1615–1868)"
+ ],
+ "tech": "Hanging scroll; ink and light color on silk",
+ "cls": "Painting",
+ "dept": "Japanese Art",
+ "tomb": "Farmer Returning Home in Autumn (秋景色帰農夫図), 1781. Yosa Buson (Japanese, 1716–1783). Hanging scroll; ink and light color on silk; overall: 203.2 x 59.2 cm (80 x 23 5/16 in.); painting only: 130.8 x 46.2 cm (51 1/2 x 18 3/16 in.). The Cleveland Museum of Art, John L. Severance Fund, 1970.77",
+ "dim": "Overall: 203.2 x 59.2 cm (80 x 23 5/16 in.); Painting only: 130.8 x 46.2 cm (51 1/2 x 18 3/16 in.)",
+ "dims": {
+  "overall": {
+   "height": 2.032,
+   "height_inch": 80,
+   "height_inch_fraction": 0.0,
+   "width": 0.592,
+   "width_inch": 23,
+   "width_inch_fraction": 0.3125
+  },
+  "painting only": {
+   "height": 1.308,
+   "height_inch": 51,
+   "height_inch_fraction": 0.5,
+   "width": 0.462,
+   "width_inch": 18,
+   "width_inch_fraction": 0.1875
+  }
+ },
+ "desc": "Here, Yosa Buson’s farmer playfully chastises a crow who has come to dine on his grain while his water buffalo earnestly negotiates a swift stream. Raised in what is now Osaka, Buson went to Edo (now Tokyo) to study poetry composition. He later traveled around northeastern Japan, following in the footsteps of poet Matsuo Bashō (松尾芭蕉) (1644–1694), and then taught poetry in Kyoto. He painted professionally, a skill he learned by using wood-block–printed Chinese painting manuals.",
+ "prov": [
+  "Shimomura Shotarō, Kyoto, Japan",
+  "(Toda Shoten Co., Osaka, Japan, sold to the Cleveland Museum of Art)",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [
+  "Artist's signature: 六十五翁謝寅寫. \nRomanization: Rokujūgo [no] okina, Sha In [kore wo] utsusu.",
+  "Artist's seals.\nUpper: 謝長庚印.\nLower: 春星."
+ ],
+ "exh": [],
+ "bib": [],
+ "dyk": "The man keeps his feet dry by crossing over the bridge while the water buffalo pulls the cart through the stream.",
+ "credit": "John L. Severance Fund",
+ "creators": [
+  {
+   "description": "Yosa Buson (Japanese, 1716–1783)",
+   "role": "artist",
+   "birth_year": "1716",
+   "death_year": "1783"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1970.77/1970.77_print.jpg",
+ "state": ""
+}

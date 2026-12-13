@@ -1,0 +1,61 @@
+{
+ "id": "CMA152852",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1985.89",
+ "url": "https://clevelandart.org/art/1985.89",
+ "title": "Listening to the Wind in the Pines",
+ "date": "1400s",
+ "y0": 1420,
+ "y1": 1481,
+ "culture": [
+  "Japan, Muromachi period (1392–1573)"
+ ],
+ "tech": "hanging scroll; ink on paper",
+ "cls": "Painting",
+ "dept": "Japanese Art",
+ "tomb": "Listening to the Wind in the Pines, 1400s. Ikkyū Sōjun (Japanese, 1394–1481). Hanging scroll; ink on paper; painting only: 76.8 x 32 cm (30 1/4 x 12 5/8 in.); including mounting: 153.7 x 38.1 cm (60 1/2 x 15 in.). The Cleveland Museum of Art, Mr. and Mrs. William H. Marlatt Fund, 1985.89",
+ "dim": "Painting only: 76.8 x 32 cm (30 1/4 x 12 5/8 in.); Including mounting: 153.7 x 38.1 cm (60 1/2 x 15 in.)",
+ "dims": {
+  "painting only": {
+   "height": 0.768,
+   "height_inch": 30,
+   "height_inch_fraction": 0.25,
+   "width": 0.32,
+   "width_inch": 12,
+   "width_inch_fraction": 0.625
+  },
+  "including mounting": {
+   "height": 1.537,
+   "height_inch": 60,
+   "height_inch_fraction": 0.5,
+   "width": 0.381,
+   "width_inch": 15,
+   "width_inch_fraction": 0.0
+  }
+ },
+ "desc": "A monk sits in contemplation below an overhang covered with pine. The poem, titled \"Monk in the Mountains Listening to the Wind in the Pines,\" refers to two Chinese Chan (Zen) Buddhist monks active in the ninth century. It may be translated as follows:<br> <br>Why must the Zen of Rinzai (Linji Yixuan) and Tokusan (Deshan Xuanjian) reside in a single temple for thirty years? <br>Once he's solved his <em>kōan</em>, (the monk) ends his practice and falls asleep in the quietness of the wind among the tall pines. (translated by Osvaldo Mercuri)<br><br>According to an inscription following the poem, both painting and verse were done by an eminent Japanese Buddhist monk known for revitalizing the Kyoto temple Daitokuji.",
+ "prov": [
+  "(Yabumoto Kōzō, Amagasaki, Hyōgo Prefecture, Japan, sold to the Cleveland Museum of Art)",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [
+  "山居僧聴松風/何須臨済徳山禅一箇住山/三十年公案工夫了畢後/長松風静罷参眠 (transcribed by Trevor Menders with Zheng Xiaoying 2017, revised by Osvaldo Mercuri 2021)",
+  "紫野龍寶門客东海純一休老和尚畫と詩一筆",
+  "落款　一休"
+ ],
+ "exh": [],
+ "bib": [],
+ "dyk": "The word mountain, appearing in the title to the poem on this painting, can also refer to a temple.",
+ "credit": "Mr. and Mrs. William H. Marlatt Fund",
+ "creators": [
+  {
+   "description": "Ikkyū Sōjun (Japanese, 1394–1481)",
+   "role": "artist",
+   "birth_year": "1394",
+   "death_year": "1481"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1985.89/1985.89_print.jpg",
+ "state": ""
+}

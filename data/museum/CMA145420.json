@@ -1,0 +1,59 @@
+{
+ "id": "CMA145420",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1970.71",
+ "url": "https://clevelandart.org/art/1970.71",
+ "title": "Puppies, Sparrows, and Chrysanthemums",
+ "date": "c. 1792–94",
+ "y0": 1788,
+ "y1": 1799,
+ "culture": [
+  "Japan, Edo period (1615–1868)"
+ ],
+ "tech": "Fusuma panels remounted as hanging scrolls; ink and slight color on paper",
+ "cls": "Painting",
+ "dept": "Japanese Art",
+ "tomb": "Puppies, Sparrows, and Chrysanthemums (子犬に雀、菊図), c. 1792–94. Nagasawa Rosetsu (Japanese, 1754–1799). Fusuma panels remounted as hanging scrolls; ink and slight color on paper; each panel: 211.4 x 94 cm (83 1/4 x 37 in.); each painting: 167.6 x 91.5 cm (66 x 36 in.). The Cleveland Museum of Art, John L. Severance Fund, 1970.71",
+ "dim": "Each panel: 211.4 x 94 cm (83 1/4 x 37 in.); Each painting: 167.6 x 91.5 cm (66 x 36 in.)",
+ "dims": {
+  "each panel": {
+   "height": 2.114,
+   "height_inch": 83,
+   "height_inch_fraction": 0.25,
+   "width": 0.94,
+   "width_inch": 37,
+   "width_inch_fraction": 0.0
+  },
+  "each painting": {
+   "height": 1.676,
+   "height_inch": 66,
+   "height_inch_fraction": 0.0,
+   "width": 0.915,
+   "width_inch": 36,
+   "width_inch_fraction": 0.0
+  }
+ },
+ "desc": "These paintings were originally mounted as sliding doors (<em>fusuma</em>) used inside a building. The circular areas on the paintings’ paper surfaces are traces of the former positions of the door pulls (<em>hikite</em>). A flock of sparrows gathers on a trellis supporting flowering chrysanthemum. Below is a litter of puppies, some cavorting, others napping. The tender story created by the curious puppy peering up and tilting its head to listen to the bird’s insistent call in the leftmost part of the composition is characteristic of Nagasawa Rosetsu’s paintings, which often use animals to illustrate the human condition.",
+ "prov": [
+  "(Setsu Gatodo Co., Ltd., Tokyo, Japan, sold to the Cleveland Museum of Art)",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [
+  "Inscription: 平安・芦雪寫意; transliteration: Heian, Rosetsu sha'i; sealed: 魚; seal transliteration: Gyo"
+ ],
+ "exh": [],
+ "bib": [],
+ "dyk": "The round circular areas in the paintings' paper surfaces, each surrounded by a dark halo of embedded dirt and finger oils, indicate the location of the door \"catches.\"",
+ "credit": "John L. Severance Fund",
+ "creators": [
+  {
+   "description": "Nagasawa Rosetsu (Japanese, 1754–1799)",
+   "role": "artist",
+   "birth_year": "1754",
+   "death_year": "1799"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1970.71/1970.71_print.jpg",
+ "state": ""
+}

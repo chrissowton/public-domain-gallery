@@ -1,0 +1,57 @@
+{
+ "id": "CMA149652",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1979.46",
+ "url": "https://clevelandart.org/art/1979.46",
+ "title": "The Four Accomplishments",
+ "date": "late 1500s–early 1600s",
+ "y0": 1573,
+ "y1": 1615,
+ "culture": [
+  "Japan, Momoyama period (1573–1615)"
+ ],
+ "tech": "pair of six-panel folding screens; ink and slight color on paper",
+ "cls": "Painting",
+ "dept": "Japanese Art",
+ "tomb": "The Four Accomplishments (琴棋書画図屏風), late 1500s–early 1600s. Attributed to Kano Shōei (Japanese, 1519–1592). Pair of six-panel folding screens; ink and slight color on paper; painting: 153 x 358.6 cm (60 1/4 x 141 3/16 in.); mounted: 174 x 378.5 cm (68 1/2 x 149 in.). The Cleveland Museum of Art, John L. Severance Fund, 1979.46",
+ "dim": "Painting: 153 x 358.6 cm (60 1/4 x 141 3/16 in.); Mounted: 174 x 378.5 cm (68 1/2 x 149 in.)",
+ "dims": {
+  "mounted": {
+   "width": 1.74,
+   "width_inch": 68,
+   "width_inch_fraction": 0.5,
+   "depth": 3.785,
+   "depth_inch": 149,
+   "depth_inch_fraction": 0.0
+  },
+  "painting": {
+   "height": 1.53,
+   "height_inch": 60,
+   "height_inch_fraction": 0.25,
+   "width": 3.586,
+   "width_inch": 141,
+   "width_inch_fraction": 0.1875
+  }
+ },
+ "desc": "This pair of screens shows a group of elite Chinese gentlemen and their servants in the countryside. One man is considering his painting in progress, while another looks on as two of his companions play a board game called <em>qi</em>, known in Japan as Go. Nearby is a table set with a selection of books ready to be read and a <em>qin</em>, a type of stringed instrument, still wrapped in its cloth case waiting to be played. The mood is one of enjoyment balanced with formality. Historically, playing the qin and qi along with practicing or admiring calligraphy and painting were considered four skills essential for cultured men in China.",
+ "prov": [
+  "(Kochukyo Co., Inc., Tokyo, Japan, sold to the Cleveland Museum of Art)",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [],
+ "exh": [],
+ "bib": [],
+ "dyk": "Another candidate for authorship of these screens is Kano Yukinobu (c. 1513–1575).",
+ "credit": "John L. Severance Fund",
+ "creators": [
+  {
+   "description": "Kano Shōei (Japanese, 1519–1592)",
+   "role": "artist",
+   "birth_year": "1519",
+   "death_year": "1592"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1979.46/1979.46_print.jpg",
+ "state": ""
+}

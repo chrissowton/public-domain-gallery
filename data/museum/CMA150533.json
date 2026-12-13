@@ -1,0 +1,76 @@
+{
+ "id": "CMA150533",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1981.86",
+ "url": "https://clevelandart.org/art/1981.86",
+ "title": "Casually Created on a Spring Day",
+ "date": "c. 1837–81",
+ "y0": 1832,
+ "y1": 1881,
+ "culture": [
+  "Japan, Edo period (1615–1868) to Meiji period (1868–1912)"
+ ],
+ "tech": "hanging scroll; ink on paper",
+ "cls": "Painting",
+ "dept": "Japanese Art",
+ "tomb": "Casually Created on a Spring Day (春日偶作図), c. 1837–81. Murase Taiitsu (Japanese, 1803–1881). Hanging scroll; ink on paper; painting: 135.1 x 31.5 cm (53 3/16 x 12 3/8 in.); mounted: 191.7 x 43.6 cm (75 1/2 x 17 3/16 in.). The Cleveland Museum of Art, Gift of Dr. Kurt A. Gitter, 1981.86",
+ "dim": "Painting: 135.1 x 31.5 cm (53 3/16 x 12 3/8 in.); Mounted: 191.7 x 43.6 cm (75 1/2 x 17 3/16 in.)",
+ "dims": {
+  "painting": {
+   "height": 1.351,
+   "height_inch": 53,
+   "height_inch_fraction": 0.1875,
+   "width": 0.315,
+   "width_inch": 12,
+   "width_inch_fraction": 0.375
+  },
+  "mounted": {
+   "height": 1.917,
+   "height_inch": 75,
+   "height_inch_fraction": 0.5,
+   "width": 0.436,
+   "width_inch": 17,
+   "width_inch_fraction": 0.1875
+  },
+  "mounted with knobs": {
+   "height": 1.917,
+   "height_inch": 75,
+   "height_inch_fraction": 0.5,
+   "width": 0.5,
+   "width_inch": 19,
+   "width_inch_fraction": 0.6875
+  },
+  "knob diam": {
+   "depth": 0.028,
+   "depth_inch": 1,
+   "depth_inch_fraction": 0.125
+  }
+ },
+ "desc": "Murase Taiitsu’s painting is paired with his own poem that reads: <br><br>The world's fortunes rise and fall, and my heart churns without repose.<br>I am almost like a fish in a boiling cauldron.<br>Flowers are red, the willows green; spring is as ever.<br>I wander through the forest to visit a humble tavern. <br><br>The person in the scene gazes up at a tree’s branches, a tavern’s banner waving in the distance. After studying with a Confucian scholar in Kyoto, Taiitsu started his own school. His peers considered him eccentric and many accounts of his unusual behavior survive.",
+ "prov": [
+  "Dr. and Mrs. Jack Dodick",
+  "Dr. Kurt A. Gitter [1937–2026], New Orleans, LA, given to the Cleveland Museum of Art",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [
+  "白雪",
+  "春日偶作/\n世態浮沈心不居洶洶/\n殆是釜中魚/\n花紅柳緑春依舊/\n歩自林間訪酒廬",
+  "太一老人三絶",
+  "太乙老人併題"
+ ],
+ "exh": [],
+ "bib": [],
+ "dyk": "Murase Taiitsu was fond of farting, and even had a seal reading \"Fart Master.\"",
+ "credit": "Gift of Dr. Kurt A. Gitter",
+ "creators": [
+  {
+   "description": "Murase Taiitsu (Japanese, 1803–1881)",
+   "role": "artist",
+   "birth_year": "1803",
+   "death_year": "1881"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1981.86/1981.86_print.jpg",
+ "state": ""
+}

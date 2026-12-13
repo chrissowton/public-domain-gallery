@@ -1,0 +1,67 @@
+{
+ "id": "CMA145418",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1970.69",
+ "url": "https://clevelandart.org/art/1970.69",
+ "title": "West Lake",
+ "date": "mid-1700s",
+ "y0": 1740,
+ "y1": 1776,
+ "culture": [
+  "Japan, Edo period (1615–1868)"
+ ],
+ "tech": "Hanging scroll; ink and light color on paper",
+ "cls": "Painting",
+ "dept": "Japanese Art",
+ "tomb": "West Lake (西湖図), mid-1700s. Ike Taiga (Japanese, 1723–1776). Hanging scroll; ink and light color on paper; painting: 58 x 133 cm (22 13/16 x 52 3/8 in.); mounted: 170.5 x 140.3 cm (67 1/8 x 55 1/4 in.). The Cleveland Museum of Art, John L. Severance Fund, 1970.69",
+ "dim": "Painting: 58 x 133 cm (22 13/16 x 52 3/8 in.); Mounted: 170.5 x 140.3 cm (67 1/8 x 55 1/4 in.)",
+ "dims": {
+  "mounted with knobs": {
+   "height": 1.705,
+   "height_inch": 67,
+   "height_inch_fraction": 0.125,
+   "width": 1.509,
+   "width_inch": 59,
+   "width_inch_fraction": 0.4375
+  },
+  "painting": {
+   "height": 0.58,
+   "height_inch": 22,
+   "height_inch_fraction": 0.8125,
+   "width": 1.33,
+   "width_inch": 52,
+   "width_inch_fraction": 0.375
+  },
+  "mounted": {
+   "height": 1.705,
+   "height_inch": 67,
+   "height_inch_fraction": 0.125,
+   "width": 1.403,
+   "width_inch": 55,
+   "width_inch_fraction": 0.25
+  }
+ },
+ "desc": "West Lake near Hangzhou, China, has been home to revered poets who immortalized it in their poetry. Tang dynasty poet Bai Juyi (772–846) lived in its vicinity, and Song dynasty poet Lin Bu (967–1028) led a reclusive life on Solitary Hill near the lake. Landscape paintings of West Lake gained in popularity in Japan as early as the 1400s. The distinctive, arched bridges connecting small islands in the lake identify the subject. Ike Taiga was among the first generation of Japanese artists to emulate Chinese scholars who painted as amateurs and gifted their work to friends and colleagues.",
+ "prov": [
+  "(Yanagi Fine Art Shop, Kyoto, Japan, sold to the Cleveland Museum of Art)",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [
+  "upper right: inscription and signature, two seals of artist."
+ ],
+ "exh": [],
+ "bib": [],
+ "dyk": "Among Taiga's sources for his paintings were images he studied in Chinese wood-block–printed books.",
+ "credit": "John L. Severance Fund",
+ "creators": [
+  {
+   "description": "Ike Taiga (Japanese, 1723–1776)",
+   "role": "artist",
+   "birth_year": "1723",
+   "death_year": "1776"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1970.69/1970.69_print.jpg",
+ "state": ""
+}

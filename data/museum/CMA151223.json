@@ -1,0 +1,72 @@
+{
+ "id": "CMA151223",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1983.112",
+ "url": "https://clevelandart.org/art/1983.112",
+ "title": "Autumn in a Mountain Valley",
+ "date": "1862",
+ "y0": 1862,
+ "y1": 1862,
+ "culture": [
+  "Japan, Edo period (1615–1868)"
+ ],
+ "tech": "hanging scroll; ink and color on paper",
+ "cls": "Painting",
+ "dept": "Japanese Art",
+ "tomb": "Autumn in a Mountain Valley (渓山秋景図), 1862. Fujimoto Tesseki (Japanese, 1816–1863). Hanging scroll; ink and color on paper; painting: 138.5 x 64.2 cm (54 1/2 x 25 1/4 in.); mounted: 192.2 x 70.7 cm (75 11/16 x 27 13/16 in.). The Cleveland Museum of Art, Gift of Dr. and Mrs. Kurt Gitter, 1983.112",
+ "dim": "Painting: 138.5 x 64.2 cm (54 1/2 x 25 1/4 in.); Mounted: 192.2 x 70.7 cm (75 11/16 x 27 13/16 in.)",
+ "dims": {
+  "painting": {
+   "height": 1.385,
+   "height_inch": 54,
+   "height_inch_fraction": 0.5,
+   "width": 0.642,
+   "width_inch": 25,
+   "width_inch_fraction": 0.25
+  },
+  "mounted": {
+   "height": 1.922,
+   "height_inch": 75,
+   "height_inch_fraction": 0.6875,
+   "width": 0.707,
+   "width_inch": 27,
+   "width_inch_fraction": 0.8125
+  },
+  "mounted with knobs": {
+   "height": 1.922,
+   "height_inch": 75,
+   "height_inch_fraction": 0.6875,
+   "width": 0.785,
+   "width_inch": 30,
+   "width_inch_fraction": 0.875
+  },
+  "knob diam": {
+   "depth": 0.028,
+   "depth_inch": 1,
+   "depth_inch_fraction": 0.125
+  }
+ },
+ "desc": "A pavilion stands at the best spot to view a waterfall rushing forth from steep peaks in this imaginary view of China. Two figures sit facing one another on a nearby bridge. Along the riverbank, a person works in their study, and three boats cross by in the distance. From Okayama in western Japan, Fujimoto Tesseki learned to paint before abandoning his government position to travel the country studying calligraphy, painting, and poetry. He also learned military science. He funded his training with sales of his calligraphies and paintings and later founded a school of Japanese studies and martial arts near Kyoto.",
+ "prov": [
+  "Dr. Kurt A. [1937–2026] and Mrs. Mildred Hyman Gitter [1938–2014], New Orleans, LA, given to the Cleveland Museum of Art",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [
+  "Artist's inscription and two seals in upper right. A third seal in lower left."
+ ],
+ "exh": [],
+ "bib": [],
+ "dyk": "",
+ "credit": "Gift of Dr. and Mrs. Kurt Gitter",
+ "creators": [
+  {
+   "description": "Fujimoto Tesseki (Japanese, 1816–1863)",
+   "role": "artist",
+   "birth_year": "1816",
+   "death_year": "1863"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1983.112/1983.112_print.jpg",
+ "state": ""
+}

@@ -1,0 +1,76 @@
+{
+ "id": "CMA127238",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1949.554",
+ "url": "https://clevelandart.org/art/1949.554",
+ "title": "Crossing at Sano",
+ "date": "c. 1600–1640",
+ "y0": 1600,
+ "y1": 1640,
+ "culture": [
+  "Japan, Edo period (1615–1868)"
+ ],
+ "tech": "Hanging scroll mounted as a single-panel screen; ink, color, and gold on paper",
+ "cls": "Painting",
+ "dept": "Japanese Art",
+ "tomb": "Crossing at Sano (佐野の渡り図衝立), c. 1600–1640. Studio of Tawaraya Sōtatsu (Japanese, c. 1570–c. 1640). Hanging scroll mounted as a single-panel screen; ink, color, and gold on paper; overall: 161.7 x 139.2 x 46.3 cm (63 11/16 x 54 13/16 x 18 1/4 in.); diameter of base: 46.3 cm (18 1/4 in.); painting only: 125.9 x 121.4 cm (49 9/16 x 47 13/16 in.); with frame: 151.9 x 130.1 x 3.2 cm (59 13/16 x 51 1/4 x 1 1/4 in.). The Cleveland Museum of Art, John L. Severance Fund, 1949.554",
+ "dim": "Overall: 161.7 x 139.2 x 46.3 cm (63 11/16 x 54 13/16 x 18 1/4 in.); Diameter of base: 46.3 cm (18 1/4 in.); Painting only: 125.9 x 121.4 cm (49 9/16 x 47 13/16 in.); with frame: 151.9 x 130.1 x 3.2 cm (59 13/16 x 51 1/4 x 1 1/4 in.)",
+ "dims": {
+  "overall": {
+   "height": 1.617,
+   "height_inch": 63,
+   "height_inch_fraction": 0.6875,
+   "width": 1.392,
+   "width_inch": 54,
+   "width_inch_fraction": 0.8125,
+   "depth": 0.463,
+   "depth_inch": 18,
+   "depth_inch_fraction": 0.25
+  },
+  "diameter of base": {
+   "width": 0.463,
+   "width_inch": 18,
+   "width_inch_fraction": 0.25
+  },
+  "painting only": {
+   "height": 1.259,
+   "height_inch": 49,
+   "height_inch_fraction": 0.5625,
+   "width": 1.214,
+   "width_inch": 47,
+   "width_inch_fraction": 0.8125
+  },
+  "with frame": {
+   "height": 1.519,
+   "height_inch": 59,
+   "height_inch_fraction": 0.8125,
+   "width": 1.301,
+   "width_inch": 51,
+   "width_inch_fraction": 0.25,
+   "depth": 0.032,
+   "depth_inch": 1,
+   "depth_inch_fraction": 0.25
+  }
+ },
+ "desc": "Like many paintings from the Sōtatsu studio, a Kyoto-based atelier that ran the shop Tawaraya, this one is done in ink, mineral colors, and gold, and is formally reminiscent of 12th- and 13th-century paintings associated with the Japanese aristocracy. It depicts a man on horseback with two attendants crossing a bridge that once spanned the Kino River in Sano in eastern Wakayama Prefecture. The composition was inspired by a poem by Fujiwara no Teika (1162–1241) that translates as follows: <br><br>I stop my horse, but there is no shelter <br>as I brush off my sleeves <br>at Sano Crossing <br>in the evening snow.",
+ "prov": [
+  "(Hollis & Company, Cleveland, OH, sold to the Cleveland Museum of Art)",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [],
+ "exh": [],
+ "bib": [],
+ "dyk": "",
+ "credit": "John L. Severance Fund",
+ "creators": [
+  {
+   "description": "Tawaraya Sōtatsu (Japanese, c. 1570–c. 1640)",
+   "role": "artist",
+   "birth_year": "1570",
+   "death_year": "1640"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1949.554/1949.554_print.jpg",
+ "state": ""
+}

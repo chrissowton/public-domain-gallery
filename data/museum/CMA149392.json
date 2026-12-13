@@ -1,0 +1,74 @@
+{
+ "id": "CMA149392",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1978.48",
+ "url": "https://clevelandart.org/art/1978.48",
+ "title": "Hotei",
+ "date": "mid-1500s",
+ "y0": 1540,
+ "y1": 1573,
+ "culture": [
+  "Japan, Muromachi period (1392–1573)"
+ ],
+ "tech": "hanging scroll; ink on paper",
+ "cls": "Painting",
+ "dept": "Japanese Art",
+ "tomb": "Hotei (布袋図), mid-1500s. Yamada Dōan I (Juntei) (Japanese, d. 1573), inscribed by Tōkei Jakurin (Japanese, 1675–1735). Hanging scroll; ink on paper; mounted with knobs: 170.5 x 53.7 x 2.5 cm (67 1/8 x 21 1/8 x 1 in.); painting: 85.6 x 35.6 cm (33 11/16 x 14 in.). The Cleveland Museum of Art, Mr. and Mrs. William H. Marlatt Fund, 1978.48",
+ "dim": "Mounted with knobs: 170.5 x 53.7 x 2.5 cm (67 1/8 x 21 1/8 x 1 in.); Painting: 85.6 x 35.6 cm (33 11/16 x 14 in.)",
+ "dims": {
+  "painting": {
+   "height": 0.856,
+   "height_inch": 33,
+   "height_inch_fraction": 0.6875,
+   "width": 0.356,
+   "width_inch": 14,
+   "width_inch_fraction": 0.0
+  },
+  "mounted": {
+   "height": 1.705,
+   "height_inch": 67,
+   "height_inch_fraction": 0.125,
+   "width": 0.491,
+   "width_inch": 19,
+   "width_inch_fraction": 0.3125
+  },
+  "mounted with knobs": {
+   "height": 1.705,
+   "height_inch": 67,
+   "height_inch_fraction": 0.125,
+   "width": 0.537,
+   "width_inch": 21,
+   "width_inch_fraction": 0.125,
+   "depth": 0.025,
+   "depth_inch": 1,
+   "depth_inch_fraction": 0.0
+  },
+  "knob diam": {}
+ },
+ "desc": "Hotei is a semilegendary figure who may have lived from the late 800s to the early 900s. He later became prominent in Chan (Japanese: Zen) Buddhist literature. He symbolizes the freewheeling figure outside the mainstream monastic system—in which people strive for enlightenment through religious training—who nonetheless attains a high level of spiritual awakening. The inscription on the painting against seeking enlightenment by conscious effort: Big stomach, gaping garment, Treasures gathered deep in the bottom of his bag, Passing through the sky is another road, Do not seek that to which his fingertip points.",
+ "prov": [
+  "(Ms. Robin Fox [1935–2016], New York, NY, sold to the Cleveland Museum of Art)",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [
+  "桃渓道人　題",
+  "大肚兮濶襟　寶聚嚢底沵　通霄別有路　勿向指尖尋",
+  "落款　汝岱之印　若霖",
+  "印章　山田氏道安"
+ ],
+ "exh": [],
+ "bib": [],
+ "dyk": "",
+ "credit": "Mr. and Mrs. William H. Marlatt Fund",
+ "creators": [
+  {
+   "description": "Yamada Dōan I (Juntei) (Japanese, d. 1573)",
+   "role": "painter",
+   "birth_year": null,
+   "death_year": "1573"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1978.48/1978.48_print.jpg",
+ "state": ""
+}

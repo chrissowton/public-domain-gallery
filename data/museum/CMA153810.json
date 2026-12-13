@@ -1,0 +1,57 @@
+{
+ "id": "CMA153810",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1988.1",
+ "url": "https://clevelandart.org/art/1988.1",
+ "title": "Chinese Beauty",
+ "date": "late 1700s–early 1800s",
+ "y0": 1780,
+ "y1": 1820,
+ "culture": [
+  "Japan, Edo period (1615–1868)"
+ ],
+ "tech": "Hanging scroll; ink and color on silk",
+ "cls": "Painting",
+ "dept": "Japanese Art",
+ "tomb": "Chinese Beauty (唐美人図), late 1700s–early 1800s. Kubo Shunman (Japanese, 1757–1820). Hanging scroll; ink and color on silk; image: 96 x 37 cm (37 13/16 x 14 9/16 in.); overall: 184.2 x 53.3 cm (72 1/2 x 21 in.). The Cleveland Museum of Art, Kelvin Smith Fund, 1988.1",
+ "dim": "Image: 96 x 37 cm (37 13/16 x 14 9/16 in.); Overall: 184.2 x 53.3 cm (72 1/2 x 21 in.)",
+ "dims": {
+  "image": {
+   "height": 0.96,
+   "height_inch": 37,
+   "height_inch_fraction": 0.8125,
+   "width": 0.37,
+   "width_inch": 14,
+   "width_inch_fraction": 0.5625
+  },
+  "overall": {
+   "height": 1.842,
+   "height_inch": 72,
+   "height_inch_fraction": 0.5,
+   "width": 0.533,
+   "width_inch": 21,
+   "width_inch_fraction": 0.0
+  }
+ },
+ "desc": "Ukiyo-e artists’ exploration of beautiful people extended to figures from other lands. Here, an elegant Chinese palace lady holding a fan stands before a banana plant. The poem at the top is written in a Japanese appropriation of Chinese called <em>kanbun.</em> Based on its imagery of a palanquin (an enclosed couch with poles used for carrying passengers), silk fan, and autumn winds, it may allude to the story of Lady Ban (about 48 BC–about AD 2). A Chinese beauty famous for her scholarly achievements, Ban was once consort to an emperor but later lost his favor. In a poem attributed to her, she compared herself to a used silk fan put away in autumn.",
+ "prov": [
+  "(Eastern Fine Arts, New York, NY, sold to the Cleveland Museum of Art)",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [],
+ "exh": [],
+ "bib": [],
+ "dyk": "",
+ "credit": "Kelvin Smith Fund",
+ "creators": [
+  {
+   "description": "Kubo Shunman (Japanese, 1757–1820)",
+   "role": "artist",
+   "birth_year": "1757",
+   "death_year": "1820"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1988.1/1988.1_print.jpg",
+ "state": ""
+}

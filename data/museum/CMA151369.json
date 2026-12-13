@@ -1,0 +1,67 @@
+{
+ "id": "CMA151369",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1983.21",
+ "url": "https://clevelandart.org/art/1983.21",
+ "title": "Bodhidharma on a Reed",
+ "date": "1500s",
+ "y0": 1500,
+ "y1": 1599,
+ "culture": [
+  "Japan, Muromachi period (1392–1573)"
+ ],
+ "tech": "hanging scroll; ink and light color on paper",
+ "cls": "Painting",
+ "dept": "Japanese Art",
+ "tomb": "Bodhidharma on a Reed (蘆葉達磨図), 1500s. Shingo (Japanese, active 1500s). Hanging scroll; ink and light color on paper; painting: 88.8 x 33.7 cm (34 15/16 x 13 1/4 in.); mounted with knobs: 172.4 x 50.7 cm (67 7/8 x 19 15/16 in.). The Cleveland Museum of Art, Purchase from the J. H. Wade Fund, 1983.21",
+ "dim": "Painting: 88.8 x 33.7 cm (34 15/16 x 13 1/4 in.); Mounted with knobs: 172.4 x 50.7 cm (67 7/8 x 19 15/16 in.)",
+ "dims": {
+  "painting": {
+   "height": 0.888,
+   "height_inch": 34,
+   "height_inch_fraction": 0.9375,
+   "width": 0.337,
+   "width_inch": 13,
+   "width_inch_fraction": 0.25
+  },
+  "mounted with knobs": {
+   "height": 1.724,
+   "height_inch": 67,
+   "height_inch_fraction": 0.875,
+   "width": 0.507,
+   "width_inch": 19,
+   "width_inch_fraction": 0.9375
+  },
+  "mounted": {
+   "height": 1.724,
+   "height_inch": 67,
+   "height_inch_fraction": 0.875,
+   "width": 0.465,
+   "width_inch": 18,
+   "width_inch_fraction": 0.3125
+  }
+ },
+ "desc": "Chan (Japanese: Zen) Buddhism was introduced to China in the early 500s by Indian monk Bodhidharma (Japanese: Bodai Daruma; died before 534). It is said that upon his arrival in China, Bodhidharma was permitted to meet with Emperor Wu (reigned 502–49) of the Liang dynasty. Realizing the emperor did not understand his religious goals, the monk left and crossed the Yangzi River on a reed, settling in Henan Province’s Shaolin Monastery.",
+ "prov": [
+  "(Kinzen Co., Ltd., Tokyo, Japan, sold to the Cleveland Museum of Art)",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [
+  "Artist's seal: Shingo"
+ ],
+ "exh": [],
+ "bib": [],
+ "dyk": "His scowling facial expression not only signifies the determination with which he pursues religious enlightenment, but also discourages followers who are not similarly motivated.",
+ "credit": "Purchase from the J. H. Wade Fund",
+ "creators": [
+  {
+   "description": "Shingo (Japanese, active 1500s)",
+   "role": "artist",
+   "birth_year": null,
+   "death_year": null
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1983.21/1983.21_print.jpg",
+ "state": ""
+}

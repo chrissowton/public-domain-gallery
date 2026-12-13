@@ -1,0 +1,67 @@
+{
+ "id": "CMA149661",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1979.53",
+ "url": "https://clevelandart.org/art/1979.53",
+ "title": "Orchid Pavilion Gathering",
+ "date": "1777",
+ "y0": 1777,
+ "y1": 1777,
+ "culture": [
+  "Japan, Edo period (1615–1868)"
+ ],
+ "tech": "hanging scroll; ink on silk",
+ "cls": "Painting",
+ "dept": "Japanese Art",
+ "tomb": "Orchid Pavilion Gathering, 1777. Soga Shōhaku (Japanese, 1730–1781). Hanging scroll; ink on silk; painting: 122.7 x 55.7 cm (48 5/16 x 21 15/16 in.); mounted: 197.4 x 58.8 cm (77 11/16 x 23 1/8 in.). The Cleveland Museum of Art, Purchase from the J. H. Wade Fund, 1979.53",
+ "dim": "Painting: 122.7 x 55.7 cm (48 5/16 x 21 15/16 in.); Mounted: 197.4 x 58.8 cm (77 11/16 x 23 1/8 in.)",
+ "dims": {
+  "painting": {
+   "height": 1.227,
+   "height_inch": 48,
+   "height_inch_fraction": 0.3125,
+   "width": 0.557,
+   "width_inch": 21,
+   "width_inch_fraction": 0.9375
+  },
+  "mounted": {
+   "height": 1.974,
+   "height_inch": 77,
+   "height_inch_fraction": 0.6875,
+   "width": 0.588,
+   "width_inch": 23,
+   "width_inch_fraction": 0.125
+  },
+  "with knobs": {
+   "height": 1.974,
+   "height_inch": 77,
+   "height_inch_fraction": 0.6875,
+   "width": 0.643,
+   "width_inch": 25,
+   "width_inch_fraction": 0.3125
+  }
+ },
+ "desc": "This painting depicts a famous gathering that took place in China in AD 353 to celebrate the Spring Purification Festival, also known as the Double Third Festival, as it takes place on the third day of the third lunar month. The host invited everyone to the Orchid Pavilion to compose poetry and drink wine. Guests floated wine cups down a nearby creek, and where they landed, people had to drink the wine and compose a poem.",
+ "prov": [
+  "(Toyobi, sold to the Cleveland Museum of Art)",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [
+  "Inscribed upper right: Sixth year of An'ei (1777) mid-winter, Soga Shohaku\r\nSeal: Dasokken Shohaku\r\nSeal: Unread"
+ ],
+ "exh": [],
+ "bib": [],
+ "dyk": "The Buddhist temple Bairinji in Kurume City, Fukuoka prefecture, Japan, and the National Gallery of Victoria in Melbourne, Australia, own compositions by the same artist on the same theme.",
+ "credit": "Purchase from the J. H. Wade Fund",
+ "creators": [
+  {
+   "description": "Soga Shōhaku (Japanese, 1730–1781)",
+   "role": "artist",
+   "birth_year": "1730",
+   "death_year": "1781"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1979.53/1979.53_print.jpg",
+ "state": ""
+}

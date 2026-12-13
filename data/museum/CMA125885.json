@@ -1,0 +1,76 @@
+{
+ "id": "CMA125885",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1948.128.1",
+ "url": "https://clevelandart.org/art/1948.128.1",
+ "title": "Birds and Flowers",
+ "date": "late 1500s",
+ "y0": 1540,
+ "y1": 1592,
+ "culture": [
+  "Japan, Momoyama period (1573–1615)"
+ ],
+ "tech": "One of a pair of six-panel folding screens; ink, color, and gold on paper",
+ "cls": "Painting",
+ "dept": "Japanese Art",
+ "tomb": "Birds and Flowers (花鳥図屏風), late 1500s. Attributed to Kano Shōei (Japanese, 1519–1592). One of a pair of six-panel folding screens; ink, color, and gold on paper; image: 155.9 x 339.4 cm (61 3/8 x 133 5/8 in.); overall: 168.5 x 352.2 cm (66 5/16 x 138 11/16 in.); closed: 172.5 x 61 x 11.3 cm (67 15/16 x 24 x 4 7/16 in.); with frame: 171.7 x 355.4 cm (67 5/8 x 139 15/16 in.). The Cleveland Museum of Art, Gift of William G. Mather, 1948.128.1",
+ "dim": "Image: 155.9 x 339.4 cm (61 3/8 x 133 5/8 in.); Overall: 168.5 x 352.2 cm (66 5/16 x 138 11/16 in.); Closed: 172.5 x 61 x 11.3 cm (67 15/16 x 24 x 4 7/16 in.); with frame: 171.7 x 355.4 cm (67 5/8 x 139 15/16 in.)",
+ "dims": {
+  "image": {
+   "height": 1.559,
+   "height_inch": 61,
+   "height_inch_fraction": 0.375,
+   "width": 3.394,
+   "width_inch": 133,
+   "width_inch_fraction": 0.625
+  },
+  "overall": {
+   "height": 1.685,
+   "height_inch": 66,
+   "height_inch_fraction": 0.3125,
+   "width": 3.522,
+   "width_inch": 138,
+   "width_inch_fraction": 0.6875
+  },
+  "closed": {
+   "height": 1.725,
+   "height_inch": 67,
+   "height_inch_fraction": 0.9375,
+   "width": 0.61,
+   "width_inch": 24,
+   "width_inch_fraction": 0.0,
+   "depth": 0.113,
+   "depth_inch": 4,
+   "depth_inch_fraction": 0.4375
+  },
+  "with frame": {
+   "height": 1.717,
+   "height_inch": 67,
+   "height_inch_fraction": 0.625,
+   "width": 3.554,
+   "width_inch": 139,
+   "width_inch_fraction": 0.9375
+  }
+ },
+ "desc": "The landscape depicted in this pair of screens follows a seasonal progression from right to left, starting with the blossoming plum of early spring and ending with late autumn peonies. A variety of smaller birds are positioned throughout the scene, and a trio of swimming ducks is bracketed by early summer irises and early autumn bellflowers at the center. While some raptors (birds of prey) terrorize a pheasant and an egret (a waterfowl) to the right, a peacock and peahen converse to the left. Hawks are associated with military prowess, while the peafowl suggest cultural prestige.",
+ "prov": [
+  "William G. Mather [1857–1951], Cleveland, OH, given to the Cleveland Museum of Art",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [],
+ "exh": [],
+ "bib": [],
+ "dyk": "Military class patrons frequently requested scenes depicting predation, such as hunting scenes that were inserted as additional subject matter in otherwise tranquil vistas celebrating flora and fauna.",
+ "credit": "Gift of William G. Mather",
+ "creators": [
+  {
+   "description": "Kano Shōei (Japanese, 1519–1592)",
+   "role": "artist",
+   "birth_year": "1519",
+   "death_year": "1592"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1948.128.1/1948.128.1_print.jpg",
+ "state": ""
+}

@@ -1,0 +1,71 @@
+{
+ "id": "CMA152412",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1985.250",
+ "url": "https://clevelandart.org/art/1985.250",
+ "title": "Mountain View and Blue Water",
+ "date": "early 1800s",
+ "y0": 1800,
+ "y1": 1835,
+ "culture": [
+  "Japan, Edo period (1615–1868)"
+ ],
+ "tech": "hanging scroll; ink, color, and gold on paper",
+ "cls": "Painting",
+ "dept": "Japanese Art",
+ "tomb": "Mountain View and Blue Water, early 1800s. Tanomura Chikuden (Japanese, 1777–1835). Hanging scroll; ink, color, and gold on paper; painting: 174.9 x 46.8 cm (68 7/8 x 18 7/16 in.); mounted: 217.5 x 61.5 cm (85 5/8 x 24 3/16 in.). The Cleveland Museum of Art, The Kelvin Smith Collection, given by Mrs. Kelvin Smith, 1985.250",
+ "dim": "Painting: 174.9 x 46.8 cm (68 7/8 x 18 7/16 in.); Mounted: 217.5 x 61.5 cm (85 5/8 x 24 3/16 in.)",
+ "dims": {
+  "painting": {
+   "height": 1.749,
+   "height_inch": 68,
+   "height_inch_fraction": 0.875,
+   "width": 0.468,
+   "width_inch": 18,
+   "width_inch_fraction": 0.4375
+  },
+  "mounted": {
+   "height": 2.175,
+   "height_inch": 85,
+   "height_inch_fraction": 0.625,
+   "width": 0.615,
+   "width_inch": 24,
+   "width_inch_fraction": 0.1875
+  },
+  "mounted with knobs": {
+   "height": 2.175,
+   "height_inch": 85,
+   "height_inch_fraction": 0.625,
+   "width": 0.708,
+   "width_inch": 27,
+   "width_inch_fraction": 0.875
+  },
+  "knob diam": {
+   "depth": 0.031,
+   "depth_inch": 1,
+   "depth_inch_fraction": 0.25
+  }
+ },
+ "desc": "Tanomura Chikuden was an eminent painter whose adopted son, Tanomura Chokunyū (1814–1907), was Seifū Yohei III’s painting teacher. This work was displayed at a gathering commemorating the 10th anniversary of Chokunyū’s death, something we know only because its custom-made box and archival documents have been carefully kept together. The box inscription also confirms that Chikuden was emulating the style of the Mi family of painters, active during China’s Southern Song dynasty (1127–1279). The painting’s Chinese-style silk wrapper is inscribed and sealed on its interior by members of Chokunyū’s community.",
+ "prov": [
+  "(Shogoro Yabumoto, Amagasaki, Hyōgo Prefecture, Japan, sold to Mr. and Mrs. Kelvin Smith)",
+  "The Kelvin Smith Collection, Cleveland, OH, given by Mrs. Kelvin [Eleanor Armstrong] Smith [1899–1998] to the Cleveland Museum of Art",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [],
+ "exh": [],
+ "bib": [],
+ "dyk": "The mountain shapes are built up with multiple small wet strokes.",
+ "credit": "The Kelvin Smith Collection, given by Mrs. Kelvin Smith",
+ "creators": [
+  {
+   "description": "Tanomura Chikuden (Japanese, 1777–1835)",
+   "role": "artist",
+   "birth_year": "1777",
+   "death_year": "1835"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1985.250/1985.250_print.jpg",
+ "state": ""
+}

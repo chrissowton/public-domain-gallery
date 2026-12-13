@@ -1,0 +1,61 @@
+{
+ "id": "CMA149417",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1978.7",
+ "url": "https://clevelandart.org/art/1978.7",
+ "title": "Landscape with Gentle Peaks",
+ "date": "possibly 1800s",
+ "y0": 1800,
+ "y1": 1899,
+ "culture": [
+  "Japan, Edo period (1615–1868)"
+ ],
+ "tech": "hanging scroll; ink and light color on paper",
+ "cls": "Painting",
+ "dept": "Japanese Art",
+ "tomb": "Landscape with Gentle Peaks (浅峰山水図), possibly 1800s. After Kan Tenju (Japanese, 1727–1795). Hanging scroll; ink and light color on paper; painting: 133.2 x 45.2 cm (52 7/16 x 17 13/16 in.); mounted: 216 x 67.7 cm (85 1/16 x 26 5/8 in.). The Cleveland Museum of Art, Andrew R. and Martha Holden Jennings Fund, 1978.7",
+ "dim": "Painting: 133.2 x 45.2 cm (52 7/16 x 17 13/16 in.); Mounted: 216 x 67.7 cm (85 1/16 x 26 5/8 in.)",
+ "dims": {
+  "painting": {
+   "height": 1.332,
+   "height_inch": 52,
+   "height_inch_fraction": 0.4375,
+   "width": 0.452,
+   "width_inch": 17,
+   "width_inch_fraction": 0.8125
+  },
+  "mounted": {
+   "height": 2.16,
+   "height_inch": 85,
+   "height_inch_fraction": 0.0625,
+   "width": 0.677,
+   "width_inch": 26,
+   "width_inch_fraction": 0.625
+  }
+ },
+ "desc": "A figure sits in a retreat tucked into the mountains near a waterfall. Kan Tenju was best known as a calligrapher and seal carver. Of Korean heritage, he was a patron of artist Ike Taiga (池大雅) (1723–1776), and a cousin of Taiga’s student Aoki Shukuya (青木 夙夜) (died 1802). The Chinese-style poem reads as follows: <br><br>Smoky mist in the mountain reflects light after the rain,<br>Sunlight passes through the clouds to cast shadows of the trees, <br>Alone in the sunset, I read a well-worn book.",
+ "prov": [
+  "(Katsuhiro Kobayashi, Tokyo, Japan, sold to the Cleveland Museum of Art)",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [
+  "雨過嵐光煙\n雲陽樹影諫\n夕陽独在左？\n卷讀残書",
+  "丁亥九月　天寿写",
+  "韓氏大李　韓天壽印"
+ ],
+ "exh": [],
+ "bib": [],
+ "dyk": "While the styles of the calligraphy and painting in this work do not align with those in pieces by Kan Tenju, its creation was likely precipitated by the strong interest in the artist during the 19th century.",
+ "credit": "Andrew R. and Martha Holden Jennings Fund",
+ "creators": [
+  {
+   "description": "Kan Tenju (Japanese, 1727–1795)",
+   "role": "artist",
+   "birth_year": "1727",
+   "death_year": "1795"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1978.7/1978.7_print.jpg",
+ "state": ""
+}
