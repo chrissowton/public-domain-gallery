@@ -1,0 +1,51 @@
+{
+ "id": "NGA21",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1937.1.19",
+ "url": "https://www.nga.gov/artworks/21-portrait-of-a-youth",
+ "title": "Portrait of a Youth",
+ "date": "c. 1482/1485",
+ "y0": 1482,
+ "y1": 1485,
+ "culture": [
+  "Italian"
+ ],
+ "tech": "tempera on poplar panel",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 43.5 x 46.2 cm (17 1/8 x 18 3/16 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.435,
+   "width": 0.462
+  }
+ },
+ "desc": "This vertical portrait shows the head, shoulders, and chest of a young man with smooth, pale skin and shoulder-length, dark blond hair positioned behind a narrow gray, stone ledge. Shown against a black background, the man tilts his head to our left and his eyes cut to our right. His left eyebrow, on our right, is slightly arched over brown eyes. He has a long, straight nose, pale pink lips, and his hair falls down the sides of his face from beneath a crimson-red, flat-topped cap. He wears a brown garment with white linen peeking through at the shoulder seams. The neck and seam down the front are lined with white, perhaps fur. He holds his right hand to his chest with his middle finger overlapping his ring finger.",
+ "prov": [
+  "James-Alexandre, comte de Pourtalès-Gorgier [1776-1855], Paris, by 1841; (Pourtalès-Gorgier sale, Paris, 27 March-4 April 1865, 1st day, no. 87, as by Masaccio [sale began February 6; sale of paintings began March 27]); Henri-Joseph-François, baron de Triqueti [1804-1874], Paris; by inheritance to his daughter, Mme Lee-Childe, baronne de Triqueti, Paris; (Triqueti sale, Paris, 4 May 1886, no. 4). (\"a Paris expert's junk shop\"). Baron Arthur de Schickler [1828-1919], Paris, and Martinvast, Normandy (near Cherbourg); by inheritance to his daughter, Marguerite, Comtesse Hubert de Pourtalès [1870-1956], Paris, and Martinvast, Normandy; sold June 1920 to (Duveen Brothers, Inc., London, and New York) in part-share agreement with (Wildenstein & Co., Inc., New York) and (Arnold Seligmann & Co., Paris); on approval to Carl W. Hamilton [1886-1967], New York, by 1920, and returned 1921; Clarence H. Mackay [1874-1938], Roslyn, New York, by 1924 until at least the mid-1930s; (Duveen Brothers, Inc., London and New York); purchased 15 December 1936 by The A.W. Mellon Educational and Charitable Trust, Pittsburgh; gift 1937 to NGA."
+ ],
+ "ins": [],
+ "exh": [
+  "Loan Exhibition of Important Early Italian Paintings in the Possession of Notable American Collectors, Duveen Brothers, New York, 1924, no. 19 (no. 13 in illustrated 1926 version of catalogue).",
+  "Loan Exhibition of Primitives, M. Knoedler & Co., New York, 1929, no. 5.",
+  "Exhibition of Italian Art 1200-1900, Royal Academy of Arts, London, 1930, no. 133a in 4th ed. of catalogue (no. 231 in commemorative catalogue published 1931; not in 1st ed. of catalogue or souvenir catalogue).",
+  "Fifteenth Century Portraits, M. Knoedler & Co., New York, 1935, no. 11, repro.",
+  "The Botticelli Renaissance (Berlin title) / Botticelli Re-Imagined (London title), Staatliche Museen zu Berlin; Victoria and Albert Museum, London, 2015-2016, no. 163, repro. (painting lent to exhibition in Tokyo between Berlin and London venues).",
+  "Botticelli and His Time, Tokyo Metropolitan Art Museum, 2016 (painting withdrawn a month early for loan to exhibition in London)."
+ ],
+ "dyk": "",
+ "credit": "Andrew W. Mellon Collection",
+ "creators": [
+  {
+   "description": "Sandro Botticelli (1446–1510)",
+   "role": "painter",
+   "attr": "Sandro Botticelli",
+   "birth_year": "1446",
+   "death_year": "1510"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/fb441731-b7ea-4972-a1f4-51184adaddc9/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}
