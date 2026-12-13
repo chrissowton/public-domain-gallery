@@ -1,0 +1,46 @@
+{
+ "id": "NGA230998",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "2025.25.1",
+ "url": "https://www.nga.gov/artworks/230998-american-landscape",
+ "title": "American Landscape",
+ "date": "1872",
+ "y0": 1872,
+ "y1": 1872,
+ "culture": [
+  "American"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 76.2 × 127 cm (30 × 50 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.762,
+   "width": 1.27
+  }
+ },
+ "desc": "The painting features a valley with purple and brown mountains in the distance, surrounding a reflective body of water with a small rowboat floating on it. Closer to us, there are gray rocks, brown tree trunks and branches, and lush green vegetation at the edge of the water. The sky above is painted in warm shades of yellow, peach, and orange, which transition to pale greenish-blue at the top. The water below reflects these colors, as well as those of the distant mountain and surrounding trees.",
+ "prov": [
+  "Private collection, Bowling Green/Smiths Grove, Kentucky; (private estate sale); purchased by (Michael Hall Antiques and Fine Art, Nashville); purchased 2024 by (Hawthorne Fine Art, New York); purchased 2025 by NGA."
+ ],
+ "ins": [
+  "Signed and dated, lower right: G. Jerome 1872"
+ ],
+ "exh": [],
+ "dyk": "",
+ "credit": "Gift of Funds from James and Christiane Valone in honor of Franklin Kelly",
+ "creators": [
+  {
+   "description": "Elizabeth Gilbert Jerome (1824–1910)",
+   "role": "painter",
+   "attr": "Elizabeth Gilbert Jerome",
+   "birth_year": "1824",
+   "death_year": "1910"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/697ccdd7-55f1-4f90-8a84-b5594d1b8adf/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

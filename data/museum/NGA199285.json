@@ -1,0 +1,46 @@
+{
+ "id": "NGA199285",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "2015.21.1",
+ "url": "https://www.nga.gov/artworks/199285-view-of-sommerspiret-the-cliffs-of-m-n",
+ "title": "View of Sommerspiret, the Cliffs of Møn",
+ "date": "1846",
+ "y0": 1846,
+ "y1": 1846,
+ "culture": [
+  "Danish"
+ ],
+ "tech": "oil on canvas, mounted on board",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 50 × 68 cm (19 11/16 × 26 3/4 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.5,
+   "width": 0.68
+  }
+ },
+ "desc": "This painting shows a view of tall white cliffs on the left and right descending towards the vibrant blue sea. Small ships dot the water below. Two people towards the bottom of the painting look out across the cliffs with their backs to us. They are surrounded by gray rocks covered with light green grass, and there is a cluster of green trees in front of them. One person wears a dress and a shawl over their head, while the other wears a wide-brimmed yellow hat and appears to be holding a book or piece of paper.",
+ "prov": [
+  "Private collection, Copenhagen; (Derek Johns Ltd., London); purchased 19 June 2015 by NGA."
+ ],
+ "ins": [
+  "lower right: G. Emil Libert Kbhn. 1846"
+ ],
+ "exh": [],
+ "dyk": "",
+ "credit": "Pepita Milmore Memorial Fund",
+ "creators": [
+  {
+   "description": "Georg Emil Libert (1820–1908)",
+   "role": "painter",
+   "attr": "Georg Emil Libert",
+   "birth_year": "1820",
+   "death_year": "1908"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/5ce7eea6-3075-4e79-9af3-c08d6631db07/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

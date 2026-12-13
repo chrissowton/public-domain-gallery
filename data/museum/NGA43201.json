@@ -1,0 +1,44 @@
+{
+ "id": "NGA43201",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1954.14.1",
+ "url": "https://www.nga.gov/artworks/43201-mr-forbes",
+ "title": "Mr. Forbes",
+ "date": "c. 1780/1790",
+ "y0": 1780,
+ "y1": 1790,
+ "culture": [
+  "British"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 76.4 x 63.5 cm (30 1/16 x 25 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.764,
+   "width": 0.635
+  }
+ },
+ "desc": "The image shows a painting of the upper half of a man's body. The man is positioned in a three-quarter view, slightly turned to his right. He has a fair complexion with light, curly hair. His facial features include a smooth complexion, blue eyes, and a straight nose. The man is dressed in an 18th-century military uniform with a high-collared, dark blue coat with red facings and gold trim. He wears a pale yellow waistcoat and a white shirt with a frill. There is no visible jewelry or objects in his hands. The background is a dark canvas.",
+ "prov": [
+  "(M. Knoedler & Co.), 1921, from whom it was purchased by Mr. and Mrs. Charles H. Sabin, Southampton, Long Island, New York. Mrs. Sabin, née Pauline Morton, later became Mrs. Dwight F. Davis, Washington [d. 1955]; gift to NGA, 1954."
+ ],
+ "ins": [],
+ "exh": [],
+ "dyk": "",
+ "credit": "Gift of Pauline Sabin Davis",
+ "creators": [
+  {
+   "description": "George Romney (1734–1802)",
+   "role": "painter",
+   "attr": "George Romney",
+   "birth_year": "1734",
+   "death_year": "1802"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/829e4217-6765-4535-91c3-b55c9e35c89b/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

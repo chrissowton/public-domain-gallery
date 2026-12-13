@@ -1,0 +1,46 @@
+{
+ "id": "NGA102195",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1997.73.1",
+ "url": "https://www.nga.gov/artworks/102195-fallen-tree",
+ "title": "Fallen Tree",
+ "date": "1839/1845",
+ "y0": 1839,
+ "y1": 1845,
+ "culture": [
+  "Swiss"
+ ],
+ "tech": "oil on paper on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 25 x 41 cm (9 13/16 x 16 1/8 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.25,
+   "width": 0.41
+  }
+ },
+ "desc": "This is a detailed painting of a dense forest scene with several fallen trees. The viewpoint is slightly elevated, looking down into the chaotic tangle of fallen tree trunks and branches. The bark of the trees is white and brown, with patches of green moss or lichen. The shredded interior of the wood is a light brown color with hints of reddish-brown in the shadows. The ground beneath the trees is light green.",
+ "prov": [
+  "(David and Constance Yates, New York); Ivan E. Phillips, Bedford, New York; gift 1997 to NGA."
+ ],
+ "ins": [
+  "lower left: A. Calame. [?]; on stretcher: Calame"
+ ],
+ "exh": [],
+ "dyk": "",
+ "credit": "Gift of Ivan E. Phillips in memory of his brother Neil F. Phillips",
+ "creators": [
+  {
+   "description": "Alexandre Calame (1810–1864)",
+   "role": "painter",
+   "attr": "Alexandre Calame",
+   "birth_year": "1810",
+   "death_year": "1864"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/e6e386ba-4857-470c-b4cb-15ab7dacbcdc/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

@@ -1,0 +1,46 @@
+{
+ "id": "NGA177918",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "2015.19.23",
+ "url": "https://www.nga.gov/artworks/177918-the-haystack-and-the-moon",
+ "title": "The Haystack and the Moon",
+ "date": "after 1876",
+ "y0": 1876,
+ "y1": 1876,
+ "culture": [
+  "French"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 41.28 × 33.02 cm (16 1/4 × 13 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.4128,
+   "width": 0.33020000000000005
+  }
+ },
+ "desc": "The painting depicts a sunset or sunrise over a landscape. The sun is partially visible on the horizon, casting a warm glow on the sky. The horizon is slightly above the center with softly painted clouds. Brushstrokes suggest a rustic style, especially in the clouds and haystack. The color palette is dominated by warm tones and muted greens. A dirt path, stone wall, wooden fence, hay stack, and a small red structure in the distance are also visible.",
+ "prov": [
+  "William A. Clark [1839-1925], New York; bequest April 1926 to the Corcoran Gallery of Art, Washington; acquired 2015 by the National Gallery of Art."
+ ],
+ "ins": [
+  "lower left: J. C. Cazin"
+ ],
+ "exh": [],
+ "dyk": "",
+ "credit": "Corcoran Collection (William A. Clark Collection, 1926)",
+ "creators": [
+  {
+   "description": "Jean-Charles Cazin (1841–1901)",
+   "role": "painter",
+   "attr": "Jean-Charles Cazin",
+   "birth_year": "1841",
+   "death_year": "1901"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/5601de2b-3be4-4e04-9303-047adf704f7f/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}
