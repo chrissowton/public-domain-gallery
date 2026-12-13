@@ -1,0 +1,53 @@
+{
+ "id": "NGA61351",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1983.1.1",
+ "url": "https://www.nga.gov/artworks/61351-anne-with-a-japanese-parasol",
+ "title": "Anne with a Japanese Parasol",
+ "date": "1917",
+ "y0": 1917,
+ "y1": 1917,
+ "culture": [
+  "American"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 150.1 x 91.7 cm (59 1/8 x 36 1/8 in.)",
+ "dims": {
+  "unframed": {
+   "height": 1.501,
+   "width": 0.917
+  }
+ },
+ "desc": "This painting shows a young girl standing and facing forward. She is holding an open, dark-colored parasol with one hand and a small, indistinct object with the other hand. She stands on a red carpet, and the open top of the parasol rests on the floor. The girl has pale yellow skin, bright blue eyes, and wavy blonde hair under a black cap. She is wearing a dark green pinafore over a white blouse with lace details, white stockings, and black shoes. In the background, there is a blue wall with a green curtain on the right side. A vase with red flowers is partially visible on the ground to the right.",
+ "prov": [
+  "The artist [1882-1925]; by inheritance to his wife, Emma S. Bellows [1884-1959]; her estate; purchased June 1964 through (H.V. Allison & Co., New York) by Paul Mellon, Upperville, Virginia; gift 1983 to NGA."
+ ],
+ "ins": [
+  "lower right in red: Geo Bellows; upper left in dark blue: Geo Bellows"
+ ],
+ "exh": [
+  "Oakland Art Museum, California, 1917 [according to the artist's Record Book].",
+  "Carson, Pirie and Scott Gallery, Chicago, 1917 [a commercial gallery, according to the artist's Record Book].",
+  "Hill Tollerton, San Francisco, 1917 [a commercial gallery, according to the artist's Record Book].",
+  "Exhibition of Paintings by George Bellows, Gallery of Fine Arts and Art Association of Columbus, Ohio, January-February 1918, no. 4, as Anne.",
+  "Twenty-Fifth Annual Exhibition of American Art, Cincinnati Art Museum, May-July 1918, no. 32, as Anne.",
+  "Thirteenth Annual Exhibition of Selected Paintings by American Artists and a Group of Small Selected Bronzes by American Sculptors, Albright Art Gallery, Buffalo, May-September 1919, no. 2, repro., as Portrait of Anne."
+ ],
+ "dyk": "",
+ "credit": "Collection of Mr. and Mrs. Paul Mellon",
+ "creators": [
+  {
+   "description": "George Bellows (1882–1925)",
+   "role": "painter",
+   "attr": "George Bellows",
+   "birth_year": "1882",
+   "death_year": "1925"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/e738a340-2247-427d-afb4-7fc53ab467f9/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

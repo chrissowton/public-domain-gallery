@@ -1,0 +1,51 @@
+{
+ "id": "NGA212",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1939.1.71",
+ "url": "https://www.nga.gov/artworks/212-a-miracle-of-saint-francis-of-paola",
+ "title": "A Miracle of Saint Francis of Paola",
+ "date": "1733",
+ "y0": 1733,
+ "y1": 1733,
+ "culture": [
+  "Italian"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 84.9 × 35.2 cm (33 7/16 × 13 7/8 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.8490000000000001,
+   "width": 0.35200000000000004
+  }
+ },
+ "desc": "This is a tall, vertical painting. In the center, a woman in a pink-and-yellow gown sits on the ground, holding a limp child in her arms. She faces the left and is looking upward at a man in a brown robe who faces her and extends one arm towards the child, placing his finger on its forehead. Surrounding this group, many other people look at them with expressions of shock or amazement, leaning forward with their mouths open and hands raised. All the people in the painting have pale skin, although the child and another man in the bottom right corner have a greenish sheen to their skin. In the sky above this group, cherubs and angels fly, surrounded by clouds and looking down on the scene below. The sky is blue, with pink clouds and green trees, and a tall gray column on the left side.",
+ "prov": [
+  "Count Grigory Stroganov [1829-1910], Rome. (Count Alessandro Contini Bonacossi, Rome, 1927); purchased 1931 by the Samuel H. Kress Foundation, New York; gift 1939 to NGA."
+ ],
+ "ins": [],
+ "exh": [
+  "Il Settecento italiano, Palazzo delle Biennale, Venice, 1929, no. 19.",
+  "An Exhibition of Italian Paintings Lent by Mr. Samuel H. Kress of New York to Museums, Colleges, and Art Associations, travelling exhibition, 24 venues, 1932-1935, mostly unnumbered catalogues, p. 46 or p. 52, repro.",
+  "Special Exhibition of Venetian Paintings from the Samuel H. Kress Collection, Seattle Art Museum; Portland Art Museum, Oregon; Montgomery Museum of Fine Arts, Alabama, August-October 1938, no catalogue.",
+  "Tiepolo and His Contemporaries, The Metropolitan Museum of Art, New York, 1938, no. 2, repro., as Saint Francis of Paolo Resuscitating a Boy.",
+  "Exhibition of Venetian Painting From the Fifteenth Century through the Eighteenth Century, California Palace of the Legion of Honor, San Francisco, 1938, no. 50, repro., as Saint Francis of Paola Resuscitating a Boy.",
+  "Sebastiano Ricci, Villa Manin di Passariano, Udine, 1989, no. 69 (cat. by Aldo Rizzi)."
+ ],
+ "dyk": "",
+ "credit": "Samuel H. Kress Collection",
+ "creators": [
+  {
+   "description": "Sebastiano Ricci (1659–1734)",
+   "role": "painter",
+   "attr": "Sebastiano Ricci",
+   "birth_year": "1659",
+   "death_year": "1734"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/0370351f-69b6-4949-ae44-5a11b3cbf7d9/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

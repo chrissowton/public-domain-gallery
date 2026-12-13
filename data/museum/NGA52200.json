@@ -1,0 +1,53 @@
+{
+ "id": "NGA52200",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1970.17.56",
+ "url": "https://www.nga.gov/artworks/52200-flowers-in-a-vase",
+ "title": "Flowers in a Vase",
+ "date": "c. 1910",
+ "y0": 1910,
+ "y1": 1910,
+ "culture": [
+  "French"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 55.9 x 39.4 cm (22 x 15 1/2 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.5589999999999999,
+   "width": 0.39399999999999996
+  }
+ },
+ "desc": "The painting shows a large bronze vase filled with a bouquet of wildflowers, including white daisies, light blue cornflowers, and bright red poppies and roses. Between the larger flowers are green leaves and smaller flowers in purple, orange, and pink. Behind the vase is a background that is mostly light gray but has hints of rosy pink and light blue. The paint is applied in thick, textured strokes.",
+ "prov": [
+  "Private collection, Paris, by at least 1959, possibly Jacques Laroche [1904-1976]; by whom sold 1965 to (Wildenstein & Co., New York); sold 20 January 1966 to Ailsa Mellon Bruce [1901-1969], New York; bequest 1970 to NGA."
+ ],
+ "ins": [
+  "lower right: ODILON REDON"
+ ],
+ "exh": [
+  "Odilon Redon 1840-1916, Matthiesen Gallery, London, 1959, no. 69",
+  "Impressionist and Post-Impressionist Masterpieces from the National Gallery of Art, Washington, State Hermitage Museum, Leningrad; State Pushkin Museum of Fine Arts, Moscow, 1986, no. 26, repro.",
+  "Impressionisti della National Gallery of Art di Washington, Ala Napoleonica e Museo Correr, Venice; Palazzo Reale, Milan, 1989, unnumbered catalogue, repro.",
+  "Around Impressionism: French Paintings from the National Gallery of Art, Los Angeles County Museum of Art, 1999, no cat.",
+  "Masterpieces from the National Gallery of Art, Washington, Kyoto Municipal Museum of Art; Tokyo Metropolitan Art Museum, 1999, no. 72, repro.",
+  "Flore d'Odilon Redon, Mitsubishi Ichigokan Museum, Tokyo, 2018, no. 87, repro."
+ ],
+ "dyk": "",
+ "credit": "Ailsa Mellon Bruce Collection",
+ "creators": [
+  {
+   "description": "Odilon Redon (1840–1916)",
+   "role": "painter",
+   "attr": "Odilon Redon",
+   "birth_year": "1840",
+   "death_year": "1916"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/f6d58869-3d3a-480d-bf1b-0eeddee012a3/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

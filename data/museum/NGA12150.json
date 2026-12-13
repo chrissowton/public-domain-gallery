@@ -1,0 +1,46 @@
+{
+ "id": "NGA12150",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1943.4.52",
+ "url": "https://www.nga.gov/artworks/12150-procris-prayer-to-diana",
+ "title": "Procris' Prayer to Diana",
+ "date": "c. 1520/1522",
+ "y0": 1520,
+ "y1": 1522,
+ "culture": [
+  "Italian"
+ ],
+ "tech": "fresco",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 228.6 x 140.3 cm (90 x 55 1/4 in.)",
+ "dims": {
+  "unframed": {
+   "height": 2.286,
+   "width": 1.403
+  }
+ },
+ "desc": "The artwork depicts a woman kneeling with her hands clasped. She is positioned in the center of the image, wearing a flowing orange gown with long sleeves, and her hair is brown, falling around her shoulders. Her gaze is directed upwards. In the background, a smaller figure dressed in red is seen walking, partially obscured by greenery. The surrounding landscape has a variety of plants and a single prominent tree behind the kneeling woman. The scene is set against a backdrop of rocky hills and a clouded sky.",
+ "prov": [
+  "Commissioned c. 1522 by Gerolamo Rabia for either the Casa Rabia, Milan, or his country house, La Pelucca, near Monza. Michele Cavaleri, Milan; sold 1873 to Enrico (Henri) Cernuschi [1821-1896], Paris and Menton, until at least 1895. (Charles Sedelmeyer, Paris), by 1897. Rodolphe Kann [d. 1905], Paris, by 1900; his estate; sold 1907 to (Duveen Brothers, Inc., London, New York, and Paris); sold 1942 to the Samuel H. Kress Foundation, New York; gift 1943 to NGA."
+ ],
+ "ins": [],
+ "exh": [
+  "Recent Additions to the Kress Collection, National Gallery of Art, Washington, D.C., 1946, no. 720."
+ ],
+ "dyk": "",
+ "credit": "Samuel H. Kress Collection",
+ "creators": [
+  {
+   "description": "Bernardino Luini (1480–1532)",
+   "role": "painter",
+   "attr": "Bernardino Luini",
+   "birth_year": "1480",
+   "death_year": "1532"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/5406fd87-58ab-430a-b32a-5138b5b5c8ac/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}
