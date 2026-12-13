@@ -518,6 +518,10 @@ body.showVisit #lib,body.showVisit #plan,body.showGames #lib,body.showGames #pla
 body.showVisit #visit{display:flex}
 #vHero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;align-items:center;padding:34px max(3vw,18px) 26px;max-width:1500px;margin:0 auto;width:100%}
 .vk{font:600 13px/1 system-ui;letter-spacing:.18em;text-transform:uppercase;color:var(--gilt)}
+.vsur{min-height:58px;padding:0 38px;font-size:20px;font-weight:700;margin:0 0 18px;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+#ig{max-width:1500px;margin:0 auto 26px;padding:20px max(3vw,18px);width:100%;box-sizing:border-box}#ig h3{font:400 clamp(24px,3vw,32px)/1.1 Georgia,"Iowan Old Style",serif;margin:0 0 8px}#ig .igp{color:var(--mute);margin:0 0 16px;max-width:70ch;line-height:1.5}
+.igrow{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px}.igrow label{display:grid;gap:5px;font-size:13px;color:var(--mute)}.igrow select{min-height:46px;border-radius:10px;border:1px solid var(--line);background:var(--bg2);color:var(--ink);padding:0 10px;font-size:15px;min-width:0;width:100%}.igrow select.set{border-color:var(--gilt)}
+.igbtn{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}.igmsg{min-height:1.3em;color:var(--gilt);margin:10px 0 0}
 #vHero h2{font:400 clamp(34px,5vw,60px)/1.05 Georgia,"Iowan Old Style",serif;margin:12px 0 14px;letter-spacing:-.01em}
 #vHero p{font-size:17px;line-height:1.55;color:var(--mute);max-width:56ch;margin:0 0 20px}
 .vcats{display:flex;gap:8px;flex-wrap:wrap}
@@ -617,7 +621,10 @@ body.showVisit #visit{display:flex}
  </header>
  <main>
   <section id="visit" aria-label="Visit galleries">
-   <div id="vHero"><div class="vtxt"><span class="vk">Gallery Maker presents</span><h2>Step inside a gallery</h2><p>Thirty imaginary galleries, each hung with real public-domain paintings at their true sizes. Walk through one, or copy it into the designer and make it your own.</p><div class="vcats" id="vCats" role="group" aria-label="Kinds of gallery"></div></div><div class="vmos" id="vMos" aria-hidden="true"></div></div>
+   <div id="vHero"><div class="vtxt"><span class="vk">Gallery Maker presents</span><h2>Step inside a gallery</h2><p>Thirty imaginary galleries, each hung with real public-domain paintings at their true sizes. Walk through one, or copy it into the designer and make it your own.</p><button class="btn main vsur" id="vSurprise" type="button">Surprise Me!</button><div class="vcats" id="vCats" role="group" aria-label="Kinds of gallery"></div></div><div class="vmos" id="vMos" aria-hidden="true"></div></div>
+   <section id="ig" aria-labelledby="igT"><h3 id="igT">Create an instant gallery</h3><p class="igp">Choose from any of the lists, or leave them on Surprise Me! and a gallery is made for you from the whole collection. The lists work as they do in Browse artworks, so each one only offers what still fits your other choices.</p>
+    <div class="igrow" id="igRow"></div>
+    <div class="igbtn"><button class="btn main" type="button" id="igGo">Create and walk through ›</button><button class="btn" type="button" id="igDes">Create and open in my designer</button></div><p class="igmsg" id="igMsg" role="status" aria-live="polite"></p></section>
    <div id="vGrid"></div>
    <p class="vnote">Every gallery here is imaginary. The paintings come from Wikimedia Commons and are in the public domain.</p>
   </section>
@@ -1485,6 +1492,7 @@ function renderVisit(){
  $("vCats").innerHTML=cats.map(c=>`<button type="button" data-vc="${esc(c)}" aria-pressed="${c===VCAT}">${esc(c)}</button>`).join("");
  const seen=new Set(),mos=[0,5,6,14,17,20,24,2,9,4,10,13].map(i=>STARTERS[i]).filter(Boolean).map(g=>g.rooms[g.rooms.length-1].items.find(id=>BY[id]&&!seen.has(id)&&seen.add(id)));
  $("vMos").innerHTML=mos.slice(0,8).map(id=>id?thSp(id):"").join("");
+ renderIG();
  $("vGrid").innerHTML=STARTERS.map((g,i)=>({g,i})).filter(x=>VCAT==="All"||(VCAT==="♥ Favourites"?FAVG.has(x.g.title):x.g.cat===VCAT)).map(({g,i})=>{const ids=g.rooms.flatMap(r=>r.items).filter(id=>BY[id]),n=Math.floor(ids.length/3),pick=[ids[0],ids[n],ids[2*n]];
   return `<button class="gc" type="button" data-g="${i}" style="--ac:${g.accent||"#8a5a2b"}"><div class="gcimg">${pick.map(thSp).join("")}</div><div class="gcb"><span class="gck">${FAVG.has(g.title)?"♥ ":""}${esc(g.cat||"")}</span><h3>${esc(g.title)}</h3><p>${esc(g.strap||"")}</p><div class="gcm"><span>${g.rooms.length} room${g.rooms.length>1?"s":""} · ${ids.length} paintings</span><b>Step inside ›</b></div></div></button>`}).join("")}
 $("vCats").onclick=e=>{const b=e.target.closest("[data-vc]");if(!b)return;VCAT=b.dataset.vc;renderVisit()};
@@ -1495,6 +1503,45 @@ function openGV(i){const g=STARTERS[i];if(!g)return;const ids=g.rooms.flatMap(r=
  $("gvX").onclick=()=>$("gv").classList.remove("show");
  $("gvWalk").onclick=()=>{$("gv").classList.remove("show");const c=JSON.parse(JSON.stringify(g));c.rooms=c.rooms.map(R=>Object.assign(R,{items:R.items.filter(id=>BY[id])}));openWalk(c,"visit");try{sessionStorage.removeItem("gm-walk")}catch(e){}if(MUS.mode!=="off")musStart()};
  $("gvCopy").onclick=()=>{$("gv").classList.remove("show");useGallery(g,true)}}
+
+// ---------- instant gallery: pick from any list, or leave it on Surprise Me! ----------
+const IGF=[["ty","Type","type"],["mv","Movement","movement"],["ar","Artist","artist"],["co","Collection","collection"],["kw","Keyword","keyword"],["yr","Period","period"]];
+const IGERA=[["Before 1400",-1e9,1399],["1400 to 1599",1400,1599],["1600 to 1799",1600,1799],["1800 to 1899",1800,1899],["1900 onwards",1900,1e9]];
+const IGPASS={ty:(r,v)=>r.ty===v,mv:(r,v)=>r.m.includes(v),ar:(r,v)=>r.a===v,co:(r,v)=>(r.co||"Unknown")===v,kw:(r,v)=>r.k.includes(v),yr:(r,v)=>{const e=IGERA[+v];return r.yr>=e[1]&&r.yr<=e[2]}};
+const IGS={ty:"~",mv:"~",ar:"~",co:"~",kw:"~",yr:"~"};   // "~" = Surprise Me!, "" = Any, otherwise a chosen value
+const igList=(sel,ex)=>LIB.filter(r=>IGF.every(([k])=>k===ex||!sel[k]||sel[k]==="~"||IGPASS[k](r,sel[k])));
+function igOptions(k,sel){const L=igList(sel,k),c=new Map(),add=v=>c.set(v,(c.get(v)||0)+1);
+ for(const r of L){if(k==="ty")add(r.ty);else if(k==="mv")r.m.forEach(add);else if(k==="ar"){if(r.a)add(r.a)}else if(k==="co")add(r.co||"Unknown");else if(k==="kw")r.k.forEach(add);else IGERA.forEach((e,i)=>{if(r.yr>=e[1]&&r.yr<=e[2])add(String(i))})}
+ let o;if(k==="ty")o=TYORDER.filter(t=>c.get(t)).map(t=>[t,t]);else if(k==="mv")o=MVORDER.filter(m=>c.get(m)).map(m=>[m,m]);else if(k==="ar")o=[...c.keys()].map(a=>[a,artLabel(a)]).sort((x,y)=>x[1].localeCompare(y[1],"en",{sensitivity:"base"}));else if(k==="co")o=[...c.keys()].map(x=>[x,x]).sort((x,y)=>(x[0]==="Unknown")-(y[0]==="Unknown")||c.get(y[0])-c.get(x[0]));else if(k==="kw")o=[...c.keys()].map(x=>[x,x]).sort((x,y)=>x[0].localeCompare(y[0],"en",{sensitivity:"base"}));else o=IGERA.map((e,i)=>[String(i),e[0]]).filter(x=>c.get(x[0]));
+ return o.map(([v,l])=>[v,l,c.get(v)||0])}
+function renderIG(){const row=$("igRow");if(!row||!LIB.length)return;
+ for(const [k,label,w] of IGF){let sel=$("ig_"+k);if(!sel){const lb=document.createElement("label");lb.innerHTML=`${label}<select id="ig_${k}" data-k="${k}"></select>`;row.appendChild(lb);sel=$("ig_"+k)}
+  const opts=igOptions(k,IGS);if(IGS[k]&&IGS[k]!=="~"&&!opts.some(o=>o[0]===IGS[k]))IGS[k]="~";
+  sel.innerHTML=`<option value="~">Surprise Me!</option><option value="">Any ${w}</option>`+opts.map(([v,l,n])=>`<option value="${esc(v)}">${esc(l)} (${n})</option>`).join("");sel.value=IGS[k];sel.classList.toggle("set",IGS[k]!=="~"&&IGS[k]!=="")}}
+$("igRow").addEventListener("change",e=>{const sl=e.target.closest("select[data-k]");if(!sl)return;IGS[sl.dataset.k]=sl.value;$("igMsg").textContent="";renderIG()});
+const igRand=a=>a[Math.floor(Math.random()*a.length)];
+const igShuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const IGMIN=14;
+// fill in every list left on Surprise Me! with a random choice, while enough works remain
+function igResolve(all){const sel=Object.assign({},IGS);if(all)for(const k in sel)sel[k]="~";const free=igShuffle(IGF.map(f=>f[0]).filter(k=>sel[k]==="~")),fixed=IGF.some(([k])=>sel[k]&&sel[k]!=="~"),maxR=fixed?1:3;let used=0;
+ for(const k of free){sel[k]="";if(used>=maxR)continue;const o=igOptions(k,Object.assign({},sel,{[k]:""})).filter(x=>x[2]>=IGMIN);if(!o.length)continue;const pick=igRand(o);sel[k]=pick[0];used++}
+ for(const k in sel)if(sel[k]==="~")sel[k]="";return sel}
+function igBuild(all){const sel=igResolve(all);let L=igList(sel).filter(r=>!r.sc||sel.ty==="Sculpture");
+ if(L.length<4)return{err:"Too few works match those choices. Try another combination, or set one list back to Surprise Me!."};
+ const n=Math.min(L.length,24),per=n>16?8:n>8?Math.ceil(n/2):n;L=igShuffle(L).slice(0,n).sort((a,b)=>a.yr-b.yr);
+ const nr=Math.ceil(n/per),rooms=[];let at=0;for(let i=0;i<nr;i++){const take=Math.round((n-at)/(nr-i));rooms.push(L.slice(at,at+take));at+=take}
+ const yr=a=>{const y=a.map(r=>Math.round(r.yr));return y[0]===y[y.length-1]?String(y[0]):`${y[0]} to ${y[y.length-1]}`};
+ const top=(a,f)=>{const m={};for(const r of a)for(const v of [].concat(f(r)||[]))if(v)m[v]=(m[v]||0)+1;const e=Object.entries(m).sort((x,y)=>y[1]-x[1])[0];return e&&e[1]>=Math.max(2,a.length*.5)?e[0]:null};
+ const used=new Set(),names=rooms.map(a=>{let nm=top(a,r=>r.a),q=nm?artLabel(nm).split(",")[0]:null;if(!q||used.has(q)){nm=top(a,r=>r.m[0]);q=nm&&!used.has(nm)?nm:yr(a)}used.add(q);return q});
+ const mean=L.reduce((a,r)=>a+r.yr,0)/n,sty=igRand(mean<1750?["ng","louvre","frick"]:mean<1900?["ng","frick","eclectic","louvre"]:["modern","contemporary","scandinavian"]);
+ const bits=[];for(const [k,,] of IGF){if(!sel[k])continue;bits.push(k==="yr"?IGERA[+sel[k]][0]:sel[k])}
+ const title=bits.length?"Instant gallery: "+bits.slice(0,3).join(", "):"Instant gallery: a surprise";
+ return{g:{title,style:STY[sty]?sty:"ng",hang:"classic",cat:"Instant",accent:"#8a5a2b",blurb:`Made for you just now: ${n} works${bits.length?` chosen from ${bits.slice(0,3).join(", ")}`:" drawn at random from the whole collection"}, hung in date order across ${nr} room${nr>1?"s":""}.`,rooms:rooms.map((a,i)=>({name:names[i],c:i%COLORS.length,items:a.map(r=>r.id)}))}}}
+function igRun(mode,all){const b=igBuild(all);if(b.err){$("igMsg").textContent=b.err;return}$("igMsg").textContent="";
+ if(all){for(const k in IGS)IGS[k]="~";renderIG()}
+ if(mode==="des"){useGallery(b.g,true);return}
+ const c=JSON.parse(JSON.stringify(b.g));openWalk(c,"visit");try{sessionStorage.removeItem("gm-walk")}catch(e){}if(MUS.mode!=="off")musStart()}
+$("igGo").onclick=()=>igRun("walk",false);$("igDes").onclick=()=>igRun("des",false);$("vSurprise").onclick=()=>igRun("walk",true);
 $("vGrid").onclick=e=>{const b=e.target.closest("[data-g]");if(b)openGV(+b.dataset.g)};
 $("gv").addEventListener("click",e=>{if(e.target===$("gv"))$("gv").classList.remove("show")});
 function renderStarters(){$("starters").innerHTML=STARTERS.map((s,i)=>{const ids=s.rooms.flatMap(r=>r.items).filter(id=>BY[id]),th=[0,1,2].map(k=>ids[Math.floor(k*ids.length/3)]).filter(Boolean);return `<button data-s="${i}" title="${esc(s.title)}"><span class="st">${th.map(id=>`<span style="background-image:url('${TH[id]||""}')"></span>`).join("")}</span><b>${esc(s.title)}</b><small>${s.rooms.length} rooms · ${ids.length} pictures</small></button>`}).join("")}
