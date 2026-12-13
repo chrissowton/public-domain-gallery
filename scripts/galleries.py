@@ -91,7 +91,13 @@ G("The Landscape Gallery",T,"Trees, roads, mountains and big skies","Landscape f
 G("The Classical Court",T,"Sculpture from antiquity","Marbles from ancient Greece and Rome, seen in the round.","#9a9a8a","louvre","classic",
  ("Greek and Roman marbles",0,dict(n=10,mv=["Classical antiquity"]))),
 ]
-GAL.append({"title":"Statues in the Corners (preview)","cat":L,"strap":"Photo statues in glass cases and on plinths","blurb":"A preview of photo sculptures placed in room corners: small works sit in glass cases, larger ones on plinths, each facing into the room.","accent":"#6a6a6a","style":"louvre","hang":"centre","rooms":[{"name":"Bronze","c":0,"items":["CMA98103","CMA149563"]},{"name":"Gods and Buddhas","c":1,"items":["CMA145407","CMA128067"]},{"name":"Ancient and sacred","c":2,"items":["CMA136319","CMA117905"]},{"name":"Portraits","c":3,"items":["CMA127239","CMA154246"]},{"name":"Figures","c":4,"items":["CMA100048","CMA149641"]},{"name":"Marble groups","c":5,"items":["CMA159838","CMA143748"]}]})
+# preview: every library entry flagged "cut" stands in a room corner (two per room), in date order
+_cut=sorted([i for i,p in lib.items() if p.get('cut')],key=lambda i:tags.get(i,{}).get('y',1800))
+_parts=[("I","Antiquity to the Middle Ages","Ancient and medieval statues, each in the corner of its own room.",[i for i in _cut if tags.get(i,{}).get('y',1800)<1400]),("II","The Renaissance to the Baroque","Statues from the Renaissance to the Baroque, in glass cases and on plinths.",[i for i in _cut if 1400<=tags.get(i,{}).get('y',1800)<1750]),("III","Modern sculpture and the world","Later European sculpture, with works from Asia, Africa and the Americas.",[i for i in _cut if tags.get(i,{}).get('y',1800)>=1750])]
+for _n,_t,_b,_ids in _parts:
+    if len(_ids)<2: continue
+    _rooms=[{"name":"Corner room %d"%(k+1),"c":k%6,"items":_ids[2*k:2*k+2]} for k in range((len(_ids)+1)//2)]
+    GAL.append({"title":"Statues in the Corners %s (preview)"%_n,"cat":L,"strap":_t,"blurb":_b+" Small works sit in glass cases; larger ones stand on plinths.","accent":"#6a6a6a","style":"louvre","hang":"centre","rooms":_rooms})
 GAL=[g for g in GAL if sum(len(r['items']) for r in g['rooms'])>=6]
 for i,g in enumerate(GAL): g['id']=i
 json.dump(GAL,open('app/galleries.json','w'),ensure_ascii=False,separators=(',',':'))
