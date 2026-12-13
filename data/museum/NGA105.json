@@ -1,0 +1,47 @@
+{
+ "id": "NGA105",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1937.1.98",
+ "url": "https://www.nga.gov/artworks/105-george-iv-as-prince-of-wales",
+ "title": "George IV as Prince of Wales",
+ "date": "1781",
+ "y0": 1781,
+ "y1": 1781,
+ "culture": [
+  "British"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall (oval): 76 x 63 cm (29 15/16 x 24 13/16 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.76,
+   "width": 0.63
+  }
+ },
+ "desc": "The artwork is a portrait of a man shown from the waist up. He is positioned slightly to the right, looking off into the distance. His facial features include a light complexion and rosy cheeks. He has light brown hair, styled with curls. He wears a military uniform with a bright red coat adorned with gold embroidery on the shoulders, a black high collar, and a white cravat. On his chest, there is a star-shaped medal. The background is a muted brown, providing contrast to the colors of his clothing. The style is traditional and formal.",
+ "prov": [
+  "Painted for the sitter, who presented it to James, 2nd earl of Courtown [1731-1810], County Wexford [Ireland], Treasurer of the Household and Lord of the Bedchamber to the Prince of Wales; by descent to James, 5th earl of Courtown [1823-1914], County Wexford. (Asher Wertheimer, London); sold September 1916 to (M. Knoedler & Co., London); sold October 196 to (Henry Reinhardt & Son, New York). John N. Willys [1873-1935], Toledo, Ohio. (M. Knoedler & Co., New York); purchased January 1918 by Andrew W. Mellon, Pittsburgh and Washington, D.C.; deeded December 1934 to The A.W. Mellon Educational and Charitable Trust, Pittsburgh; gift 1937 to NGA."
+ ],
+ "ins": [],
+ "exh": [
+  "Arts, Industries, and Manufactures, and Loan Museum of Works of Art, National Portrait Gallery, Dublin, 1872, no. 228.",
+  "Thomas Gainsborough: \"The Harvest Wagon\", Birmingham Museum and Art Gallery; Art Gallery of Ontario, Toronto, 1995, no. 19 (shown only in Toronto)."
+ ],
+ "dyk": "",
+ "credit": "Andrew W. Mellon Collection",
+ "creators": [
+  {
+   "description": "Gainsborough Dupont (1754–1797)",
+   "role": "painter",
+   "attr": "Gainsborough Dupont",
+   "birth_year": "1754",
+   "death_year": "1797"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/9c2046c5-d580-495b-bb72-b0b8e9a507c1/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

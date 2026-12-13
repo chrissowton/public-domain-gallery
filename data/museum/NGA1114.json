@@ -1,0 +1,51 @@
+{
+ "id": "NGA1114",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1942.8.20",
+ "url": "https://www.nga.gov/artworks/1114-stephen-van-rensselaer-iii",
+ "title": "Stephen Van Rensselaer III",
+ "date": "1793/1795",
+ "y0": 1793,
+ "y1": 1795,
+ "culture": [
+  "American"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 91.7 x 71.3 cm (36 1/8 x 28 1/16 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.917,
+   "width": 0.713
+  }
+ },
+ "desc": "This painting is a portrait of a man. He is seated on a red cushioned chair, turned slightly to the left, facing us. He has a pale complexion and a neutral expression, with dark eyebrows, rosy cheeks, and thin lips. His hair is gray, with curls falling to the sides around his ears. He is dressed in formal attire, wearing a dark red, double-breasted coat with large golden button and a white cravat around his neck. The man holds a pair of tan gloves in his left hand, and in front of him is a piece of red furniture covered with a red cloth. The background is a muted brown gradient.",
+ "prov": [
+  "The sitter's son, William Patterson Van Rensselaer [1805-1872], New York; his son, Kiliaen Van Rensselaer [1845-1905]; his son, Kiliaen Van Rensselaer [1879-1949], New York; sold 13 February 1919 to Thomas B. Clarke [1848-1931], New York; his estate; sold as part of the Clarke collection on 29 January 1936, through (M. Knoedler & Co., New York), to The A. W. Mellon Educational and Charitable Trust, Pittsburgh; gift 1942 to NGA."
+ ],
+ "ins": [],
+ "exh": [
+  "American Academy of Fine Arts, New York, 1819, no. 48 (Possibly)",
+  "Loan Exhibition of Colonial Relics, Metropolitan Museum of Art, New York, 1907, no cat.",
+  "Portraits Painted in the United States by Early American Artists, The Union League Club, New York, February 1922, no. 19.",
+  "Portraits by Early American Artists of the Seventeenth, Eighteenth and Nineteenth Centuries, Collected by Thomas B. Clarke, Philadelphia Museum of Art, 1928-1931, unnumbered and unpaginated catalogue.",
+  "American Paintings, National Gallery of Art, Washington, D.C., 1943.",
+  "Gilbert Stuart: Portraits Lent by the National Gallery of Art, Washington, D.C., Virginia Museum of Fine Arts, Richmond, 1944-1945, no. 11"
+ ],
+ "dyk": "",
+ "credit": "Andrew W. Mellon Collection",
+ "creators": [
+  {
+   "description": "Gilbert Stuart (1755–1828)",
+   "role": "painter",
+   "attr": "Gilbert Stuart",
+   "birth_year": "1755",
+   "death_year": "1828"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/075d4a9e-2a3a-4336-bd74-84b7e1c357b1/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

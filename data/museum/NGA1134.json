@@ -1,0 +1,51 @@
+{
+ "id": "NGA1134",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1942.8.40",
+ "url": "https://www.nga.gov/artworks/1134-mary-walton-morris",
+ "title": "Mary Walton Morris",
+ "date": "1749/1752",
+ "y0": 1749,
+ "y1": 1752,
+ "culture": [
+  "American"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 76.3 x 63.5 cm (30 1/16 x 25 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.763,
+   "width": 0.635
+  }
+ },
+ "desc": "The artwork is a portrait showing the upper body of a woman positioned facing forward. She has a composed expression with soft facial features and dark brown hair styled in loose curls. She wears a light-colored bonnet with lace trim and a small black ribbon tied around her neck. Her clothing consists of a blue satin dress with lace details at the neckline and cuffs, revealing a glimpse of a white lace undergarment. There are small yellow and white flowers tucked into the front of her dress. The background is a muted brown, which highlights the subject's face and attire.",
+ "prov": [
+  "Henry Manigault Morris [1817-1892], New York; his widow, Georgia Edwards Morris [d. 1894], New York; her brother-in-law, Charles Manigault Morris [1820-1895], Baltimore; his widow, Clementina Morris, Baltimore; their son, Lewis Morris [b. 1867], Neponsit, New York; (William Macbeth, New York); sold 27 May 1922 to (Art House, Inc., New York); Thomas B. Clarke [1848-1931], New York; his estate; sold as part of the Clarke collection on 29 January 1936, through (M. Knoedler & Co., New York), to The A.W. Mellon Educational and Charitable Trust, Pittsburgh; gift 1942 to NGA."
+ ],
+ "ins": [],
+ "exh": [
+  "Exhibition of Portraits by Early American Portrait Painters, The Union League Club, 1923, no. 21.",
+  "A Loan Exhibition of Paintings by Early American Portrait Painters, The Century Association, New York, 1926, no. 13.",
+  "Portraits by Early American Artists of the Seventeenth, Eighteenth and Nineteenth Centuries, Collected by Thomas B. Clarke, Philadelphia Museum of Art, 1928-1931, unnumbered and unpaginated catalogue.",
+  "Historical American Paintings, Department of Fine Arts, Golden Gate International Exhibition, San Francisco, 1939, no. 26",
+  "American Paintings, National Gallery of Art, Washington, D.C., 1943.",
+  "American Paintings from the Collection of the National Gallery of Art, Washington, D.C., 1947."
+ ],
+ "dyk": "",
+ "credit": "Andrew W. Mellon Collection",
+ "creators": [
+  {
+   "description": "John Wollaston (1742–1775)",
+   "role": "painter",
+   "attr": "John Wollaston",
+   "birth_year": "1742",
+   "death_year": "1775"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/78c3f637-5971-4ce2-a1dd-aedf919e2707/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

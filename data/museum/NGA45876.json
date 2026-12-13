@@ -1,0 +1,48 @@
+{
+ "id": "NGA45876",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1959.1.1",
+ "url": "https://www.nga.gov/artworks/45876-easby-abbey-near-richmond",
+ "title": "Easby Abbey, near Richmond",
+ "date": "c. 1821/1854",
+ "y0": 1821,
+ "y1": 1854,
+ "culture": [
+  "British"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 65.9 x 91.6 cm (25 15/16 x 36 1/16 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.659,
+   "width": 0.9159999999999999
+  }
+ },
+ "desc": "This painting features an elevated view of a pastoral landscape with a white city nestled among rolling hills. The horizon is just above the center of the painting, with the scattered buildings and green hills stretching beneath a vast light blue sky. Lush trees and foliage frame the land closest to us, with leaves in various shades of green and what looks like a small brown path leading from the top of a hill down towards the land in the distance. In the center of the painting, an ornate white building with large windows stands in a sunny patch of land, while distant structures are scattered amidst hills and valleys. The color palette includes muted greens, soft yellows, earthy browns, cool blues, and whites.",
+ "prov": [
+  "By inheritance from her brother to Miss Harriet Patterson Winslow [d. 1964], Washington, D.C., as _Fountains Abbey_ by George Smith of Chichester; gift 1959 to NGA."
+ ],
+ "ins": [],
+ "exh": [
+  "Extended loan for use by The Supreme Court of the United States, Washington, D.C., 1959-1974.",
+  "Extended loan for use in Chief Justice Rehnquist's chambers, 1984-2002.",
+  "Extended loan for use by The Supreme Court of the United States, Washington, D.C., 1984-"
+ ],
+ "dyk": "",
+ "credit": "Gift of Miss Harriet Winslow",
+ "creators": [
+  {
+   "description": "George Cuitt the Younger (1779–1854)",
+   "role": "painter",
+   "attr": "George Cuitt the Younger",
+   "birth_year": "1779",
+   "death_year": "1854"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/9cd59cc1-c024-43ad-9e49-080aed4c801a/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}
