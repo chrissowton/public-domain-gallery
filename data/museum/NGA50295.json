@@ -1,0 +1,53 @@
+{
+ "id": "NGA50295",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1965.10.1",
+ "url": "https://www.nga.gov/artworks/50295-peaceful-valley",
+ "title": "Peaceful Valley",
+ "date": "c. 1872",
+ "y0": 1872,
+ "y1": 1872,
+ "culture": [
+  "American"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 17.7 x 31.1 cm (6 15/16 x 12 1/4 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.177,
+   "width": 0.311
+  }
+ },
+ "desc": "The painting depicts a rural landscape at sunset or sunrise. The horizon is slightly above the center, showing distant pale-pink and purple mountains against the sky. Closest to us is an area with dark green bushes and vegetation, leading to a lighter green field surrounded by green-and-brown trees. The palette is warm and earthy, with greens and browns in the bottom transitioning to purples and pinks in the distance. The sky is a pale-yellow color that fades into light blue towards the top left corner, and faint yellow and gray clouds drift across it.",
+ "prov": [
+  "Private collection, Indianapolis, Indiana, until 1919; acquired 1919 by (M. A. Newhouse and Son, Saint Louis, Missouri); sold 1920 to Harry Stotlar, Benton, Illinois; his son, James C. Stotlar, Bethesda, Maryland; gift 1965 to NGA."
+ ],
+ "ins": [
+  "lower right: A H. Wyant"
+ ],
+ "exh": [
+  "Springfield Art Festival, Drury College, Springfield, Missouri, 1968, no cat.",
+  "19th Century American Topographic Painters, Lowe Art Museum, University of Miami, Florida, 1974-1975, no. 149, repro.",
+  "Extended loan for use by the Ambassador, U.S. Embassy residence, Dublin, Ireland, 1975-1978.",
+  "Extended loan for use by the Ambassador, U.S. Embassy residence, Belgrade, Yugoslavia, 1979-1981.",
+  "Extended loan for use by Ambassador Stuart, U.S. Embassy residence, Oslo, Norway, 1985-1989.",
+  "Extended loan for use by Justice Anthony Scalia, Supreme Court of the United States, Washington, D.C., 1991-1999."
+ ],
+ "dyk": "",
+ "credit": "Gift of James C. Stotlar",
+ "creators": [
+  {
+   "description": "Alexander Helwig Wyant (1836–1892)",
+   "role": "painter",
+   "attr": "Alexander Helwig Wyant",
+   "birth_year": "1836",
+   "death_year": "1892"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/d5d2e9fe-0964-4067-8e2f-23a45fea5f7d/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

@@ -1,0 +1,53 @@
+{
+ "id": "NGA34065",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1947.17.17",
+ "url": "https://www.nga.gov/artworks/34065-abraham-lincoln",
+ "title": "Abraham Lincoln",
+ "date": "1908, reworked 1917",
+ "y0": 1908,
+ "y1": 1917,
+ "culture": [
+  "American"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 51.4 x 41 cm (20 1/4 x 16 1/8 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.514,
+   "width": 0.41
+  }
+ },
+ "desc": "This painting shows a man facing the right. He has pale skin, a prominent nose, deep-set eyes, high cheekbones, a wrinkled brow, dark eyebrows, and a small mole near his mouth, which is set in a neutral expression. There is a hint of purple under his eye. The man has a thick beard and short, dark brown hair. He is dressed in formal attire, with a dark suit over a white collared shirt, and black bow tie. The background is black.",
+ "prov": [
+  "Alfred Seligman [d. 1912], New York; his son, Isaac Seligman [d. 1917], New York; presented by a member of his family to a War Relief Sale; purchased by (an unspecified dealer); the artist, Douglas Volk [1856-1935], New York; purchased 2 February 1918 by Thomas B. Clarke [1848-1931], New York; his estate; sold as part of the Clarke collection 29 January 1936, through (M. Knoedler & Co., New York), to The A. W. Mellon Educational and Charitable Trust, Pittsburgh; gift 1947 to NGA."
+ ],
+ "ins": [
+  "lower left: c 1908 / Douglas Volk"
+ ],
+ "exh": [
+  "[monthly exhibition], The Century Club, New York, 2 February 1918, no cat.",
+  "Extended loan for use by Blair House, Washington, D.C., 1943-(?)1952.",
+  "Extended loan for use by The White House, Washington, D.C., (?)1952-1966.",
+  "Art in Miniature [International Philatelic Exhibition in conjunction with San Diego's 200th Anniversary], San Diego Community Concourse; Fine Arts Gallery of San Diego, 1969, no cat.",
+  "Extended loan for use by Secretary Thomas S. Kleppe, U.S. Department of the Interior, Washington, D.C., 1976-1977.",
+  "Extended loan for use by Secretary Caspar W. Weinberger, U.S. Department of Defense, Washington, D.C., 1981-1987."
+ ],
+ "dyk": "",
+ "credit": "Andrew W. Mellon Collection",
+ "creators": [
+  {
+   "description": "Douglas Volk (1856–1935)",
+   "role": "painter",
+   "attr": "Douglas Volk",
+   "birth_year": "1856",
+   "death_year": "1935"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/09535e10-924c-456f-abc1-ce29e85ea9e9/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

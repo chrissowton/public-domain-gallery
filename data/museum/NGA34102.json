@@ -1,0 +1,48 @@
+{
+ "id": "NGA34102",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1947.17.54",
+ "url": "https://www.nga.gov/artworks/34102-self-portrait",
+ "title": "Self-Portrait",
+ "date": "c. 1825",
+ "y0": 1825,
+ "y1": 1825,
+ "culture": [
+  "American"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 76.3 x 63.6 cm (30 1/16 x 25 1/16 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.763,
+   "width": 0.636
+  }
+ },
+ "desc": "The image is a portrait showing the upper half of a man's body. He is positioned facing slightly to his left while looking directly at the viewer. The man has a fair complexion with soft facial features, including clear eyes and a slight smile. His hair is dark, wavy, and styled with a gentle wave atop his head. He is dressed in a formal black coat over a white shirt, featuring a high collar. The background of the image is a dark, solid color. No jewelry or objects are visible in the painting.",
+ "prov": [
+  "Anne Harding Arnd, granddaughter of the artist, Chicago; sold 27 June 1924 through (Art House, New York) to Thomas B. Clarke [1848-1931], New York; his estate; sold as part of the Clarke collection 29 January 1936, through (M. Knoedler & Co., New York), to The A.W. Mellon Educational and Charitable Trust, Pittsburgh; gift 1947 to NGA."
+ ],
+ "ins": [],
+ "exh": [
+  "A Loan Exhibition of Paintings by Early American Portrait Painters, The Century Association, New York, 1926, no. 14.",
+  "Portraits by Early American Artists of the Seventeenth, Eighteenth and Nineteenth Centuries, Collected by Thomas B. Clarke, Philadelphia Museum of Art, 1928-1931, unnumbered and unpaginated catalogue.",
+  "Loan for display with permanent collection, National Portrait Gallery, Washington, D.C., 1967-2000."
+ ],
+ "dyk": "",
+ "credit": "Andrew W. Mellon Collection",
+ "creators": [
+  {
+   "description": "Chester Harding (1792–1866)",
+   "role": "painter",
+   "attr": "Chester Harding",
+   "birth_year": "1792",
+   "death_year": "1866"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/9a2db3b4-7310-4653-9278-6a22cfbd0bda/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

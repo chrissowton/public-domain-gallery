@@ -1,0 +1,47 @@
+{
+ "id": "NGA164960",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "2014.18.50",
+ "url": "https://www.nga.gov/artworks/164960-the-stone-breaker",
+ "title": "The Stone Breaker",
+ "date": "c. 1882",
+ "y0": 1882,
+ "y1": 1882,
+ "culture": [
+  "French"
+ ],
+ "tech": "oil on wood",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 14.61 × 24.13 cm (5 3/4 × 9 1/2 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.1461,
+   "width": 0.2413
+  }
+ },
+ "desc": "In this painting, short, angular brushstrokes suggest a person in motion. The person is bent over, facing the left, raising a large, thin object over one shoulder. They have pinkish skin and wear a white shirt and blue pants with a black hat. Their facial features are undefined. The person is surrounded by yellow brushstrokes that resemble piles of hay or dry grass, while the background behind the yellow piles is made of dark green tones. The painting is made of thick, overlapping brushstrokes in different shades, giving it a hazy appearance.",
+ "prov": [
+  "The artist [1857-1891] until his death. Jacques and Pierre Puybonnieux, Paris, until 1956. (Wildenstein, Paris). Paul Mellon [1907-1999], Upperville, Virginia; bequest 1999 to NGA, with life interest to his wife, Rachel Lambert Mellon [1910-2014]."
+ ],
+ "ins": [],
+ "exh": [
+  "Seurat et ses amis, Exposition de la Gazette des Beaux-Arts, Paris, 1933, no. 164.",
+  "Possibly Seurat, Paintings and Drawings, The Art Institute of Chicago; The Museum of Modern Art, New York, 1958, no. 28 (title is the same, but dimensions are given as 7 3/4\" x 11 1/4\")."
+ ],
+ "dyk": "",
+ "credit": "Collection of Mr. and Mrs. Paul Mellon",
+ "creators": [
+  {
+   "description": "Georges Seurat (1859–1891)",
+   "role": "painter",
+   "attr": "Georges Seurat",
+   "birth_year": "1859",
+   "death_year": "1891"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/83917675-a070-4626-82ac-860ba13f6fac/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

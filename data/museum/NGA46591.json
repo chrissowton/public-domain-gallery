@@ -1,0 +1,48 @@
+{
+ "id": "NGA46591",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1963.10.116",
+ "url": "https://www.nga.gov/artworks/46591-the-farm",
+ "title": "The Farm",
+ "date": "1855",
+ "y0": 1855,
+ "y1": 1855,
+ "culture": [
+  "French"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 51.4 x 81.3 cm (20 1/4 x 32 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.514,
+   "width": 0.813
+  }
+ },
+ "desc": "This painting depicts buildings under a clear blue sky. The horizon line is low, mostly obscured by the structures. The buildings have pointed brown roofs, and they are a pale yellow color. They are surrounded by a low yellow-gray stone wall. In front of the wall is an area of grass and dirt with a wooden wagon with two large wheels on the left and small black and white birds pecking at the ground on the right. The scene appears to be illuminated by golden light. The brushstrokes in the painting are visible, especially in the sky and buildings.",
+ "prov": [
+  "Gérard, Paris. Possibly Félix Vallotton [1865-1925], Lausanne. Alexandre Bernheim-Jeune [d. 1915], Paris. (Galerie Georges Petit, Paris); sold 9 June 1926 to Chester Dale [1883-1962], New York; bequest 1963 to NGA."
+ ],
+ "ins": [
+  "lower left: Daubigny. 1855"
+ ],
+ "exh": [
+  "The Chester Dale Bequest, National Gallery of Art, Washington, D.C., 1965, unnumbered checklist."
+ ],
+ "dyk": "",
+ "credit": "Chester Dale Collection",
+ "creators": [
+  {
+   "description": "Charles-François Daubigny (1817–1878)",
+   "role": "painter",
+   "attr": "Charles-François Daubigny",
+   "birth_year": "1817",
+   "death_year": "1878"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/d2472011-e463-44c9-bc5c-dff80fc71082/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

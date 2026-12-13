@@ -1,0 +1,49 @@
+{
+ "id": "NGA1161",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1942.9.22",
+ "url": "https://www.nga.gov/artworks/1161-john-4th-earl-of-darnley",
+ "title": "John, 4th Earl of Darnley",
+ "date": "1785",
+ "y0": 1785,
+ "y1": 1785,
+ "culture": [
+  "British"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 76 x 63.5 cm (29 15/16 x 25 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.76,
+   "width": 0.635
+  }
+ },
+ "desc": "The artwork is a portrait showing the upper body of a man positioned slightly to his left. He has a composed expression, with prominent facial features and powdered hair styled in a voluminous manner typical of the 18th century. He is wearing a brown coat with large buttons and a high collar, beneath which is a white, elaborately ruffled cravat. The background is an indistinct, muted brown. The painting has an oval frame within the composition.",
+ "prov": [
+  "Painted for the sitter, John, 4th Earl of Darnley [1767-1831], Cobham Hall, Kent; by descent to Ivo, 8th Earl of Darnley [1859-1927]; sold to (P. & D. Colnaghi & Co., London), by 1909; purchased 1910 by (M. Knoedler & Co., London); sold 21 March 1910 to Peter A.B. Widener, Lynnewood Hall, Elkins Park, Pennsylvania; inheritance from Estate of Peter A.B. Widener by gift through power of appointment of Joseph E. Widener, Elkins Park; gift 1942 to NGA."
+ ],
+ "ins": [],
+ "exh": [
+  "Works by the Old Masters, and by Deceased Masters of the British School. Winter Exhibition, Royal Academy of Arts, London, 1877, no. 252.",
+  "The Works of Thomas Gainsborough, R.A., Grosvenor Gallery, London, 1885, no. 93.",
+  "Eleventh Annual Exhibition on Behalf of the Artists' General Benevolent Institution, Thos. Agnew & Sons, Ltd., London, 1905, no. 11.",
+  "Paintings by Thomas Gainsborough, R.A. and J.M.W. Turner, R.A., M. Knoedler & Co., Inc., New York, 1914, no. 6."
+ ],
+ "dyk": "",
+ "credit": "Widener Collection",
+ "creators": [
+  {
+   "description": "Thomas Gainsborough (1727–1788)",
+   "role": "painter",
+   "attr": "Thomas Gainsborough",
+   "birth_year": "1727",
+   "death_year": "1788"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/ff6db495-6391-4f75-b638-53bc0dfe975e/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

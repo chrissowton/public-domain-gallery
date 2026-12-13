@@ -1,0 +1,53 @@
+{
+ "id": "NGA43319",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1955.2.1",
+ "url": "https://www.nga.gov/artworks/43319-thomas-sully",
+ "title": "Thomas Sully",
+ "date": "1859",
+ "y0": 1859,
+ "y1": 1859,
+ "culture": [
+  "American"
+ ],
+ "tech": "oil on canvas board",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 60.8 x 50.8 cm (23 15/16 x 20 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.608,
+   "width": 0.508
+  }
+ },
+ "desc": "The image is a portrait of an older man, shown from the chest up. He has a fair complexion with prominent cheekbones, a slender nose, and expressive eyes. His light brown and gray hair is wavy with volume, slightly receding. He wears a dark brown coat over a white shirt with a high collar and a black cravat or bow tie. There are no visible accessories. The background is a muted brown. The painting is signed by the artist \"R. Peale\" and dated 1859.",
+ "prov": [
+  "Joseph Harrison, Jr. [1810-1874], Philadelphia; his wife, Sarah Poulterer Harrison [Mrs. Joseph Harrison, Jr., 1817-1906], Philadelphia; (her estate sale, M. Thomas and Sons, Philadelphia, 23-25 February 1910, no. 134). Leland Harrison [1883-1951], Washington, D.C., great-grandson of Joseph Harrison; gift 1955 to NGA of Anne Churchill Coleman Harrison [Mrs. Leland Harrison, d. 1966], Washington, D.C. in her husband's name."
+ ],
+ "ins": [
+  "center right: R. Peale / 1859."
+ ],
+ "exh": [
+  "Thirty-Seventh Annual Exhibition of the Pennsylvania Academy of the Fine Arts, Philadelphia, 1860, no. 79.",
+  "At the home of Joseph Harrison, Jr., Rittenhouse Square, Philadelphia, 1864.",
+  "Loan Exhibition of Historical Portraits, The Pennsylvania Academy of the Fine Arts, Philadelphia, 1887-1888, no. 412.",
+  "Famous Americans, Washington County Museum of Fine Arts, Hagerstown, Maryland, 1955, no cat.",
+  "National Gallery Loan Exhibition, Mint Museum of Art, Charlotte, North Carolina, 1967, no. 4.",
+  "Selected American Paintings from the National Gallery of Art, University Center Gallery, University of Tennessee, Chattanooga, 1974, no cat."
+ ],
+ "dyk": "",
+ "credit": "Gift of Leland Harrison",
+ "creators": [
+  {
+   "description": "Rembrandt Peale (1778–1860)",
+   "role": "painter",
+   "attr": "Rembrandt Peale",
+   "birth_year": "1778",
+   "death_year": "1860"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/851ed550-28f1-472f-be87-f1f16cd95c4b/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

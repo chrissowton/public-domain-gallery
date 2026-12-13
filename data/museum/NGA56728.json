@@ -1,0 +1,53 @@
+{
+ "id": "NGA56728",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1978.80.1",
+ "url": "https://www.nga.gov/artworks/56728-new-york-harbor-with-pilot-boat-george-washington",
+ "title": "New York Harbor with Pilot Boat \"George Washington\"",
+ "date": "mid 19th century",
+ "y0": 1825,
+ "y1": 1874,
+ "culture": [
+  "American"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 56 x 76.3 cm (22 1/16 x 30 1/16 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.56,
+   "width": 0.763
+  }
+ },
+ "desc": "The image shows a maritime scene with multiple sailing ships at sea. The perspective is from slightly above water level, showing the sea, sky, and land meeting at the horizon. The closest ship has billowing sails, giving a sense of motion. The brushstrokes are deliberate and smooth, defining the sails and water. Light and shadow create a warm, colorful sky with pastel hues blending into blues and grays. An American flag flies from a fortification on the right-hand side. Other ships can be seen in the distance, adding depth to the scene. The flag's colors contrast with the background.",
+ "prov": [
+  "Recorded as from Massachusetts. (Kenneth E. Snow, Newburyport, Massachusetts), by whom sold in 1953 to Edgar William and Bernice Chrysler Garbisch; gift to NGA, 1978."
+ ],
+ "ins": [
+  "on pennant: 2; on sail: 2"
+ ],
+ "exh": [
+  "Extended loan for use by Secretary George P. Shultz, U.S. Department of State, Washington, D.C., 1985-1989.",
+  "Extended loan for use by Secretary Robert Mosbacher, U.S. Department of Commerce, Washington, D.C., 1989-1993.",
+  "Extended loan for use by Secretary Ron Brown, U.S. Department of Commerce, Washington, D.C., 1993-1997.",
+  "Extended loan for use by Secretary William M. Daley, U.S. Department of Commerce, Washington, D.C., 1995-1997.",
+  "Extended loan for use by Secretary Norman Y. Mineta, U.S. Department of of Commerce, 2000-2001.",
+  "Extended loan for use by Chief of Staff Andrew Card, White House, Washington, D.C., 2001-2006."
+ ],
+ "dyk": "",
+ "credit": "Gift of Edgar William and Bernice Chrysler Garbisch",
+ "creators": [
+  {
+   "description": "Thomas Chambers (1808–1866)",
+   "role": "painter",
+   "attr": "Thomas Chambers",
+   "birth_year": "1808",
+   "death_year": "1866"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/155aaf3e-9541-4c0a-8943-decebc32b740/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

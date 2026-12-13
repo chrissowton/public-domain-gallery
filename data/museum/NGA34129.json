@@ -1,0 +1,51 @@
+{
+ "id": "NGA34129",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1947.17.81",
+ "url": "https://www.nga.gov/artworks/34129-the-reverend-john-albert-ryan",
+ "title": "The Reverend John Albert Ryan",
+ "date": "1825/1829",
+ "y0": 1825,
+ "y1": 1829,
+ "culture": [
+  "American"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 76.5 x 63.8 cm (30 1/8 x 25 1/8 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.765,
+   "width": 0.638
+  }
+ },
+ "desc": "The image is a portrait painting of a man's upper body. The man is facing the viewer directly, slightly leaning back. He has a round face with prominent cheeks and fair complexion. His hair is short, curly, and gray, framing his face. He is wearing a dark coat over a waistcoat and a high white cravat tied elegantly around his neck. The background is warm, muted brown. There are no visible objects or jewelry. The painting is signed by the artist on the left side with the name \"Noyes\" and the year \"1829\".",
+ "prov": [
+  "(C.K. Johnson, Greenwich, Connecticut); purchased 1 May 1923 by Thomas B. Clarke [1848-1931], New York; his estate; sold as part of the Clarke collection 29 January 1936, through (M. Knoedler & Co., New York), to The A.W. Mellon Educational and Charitable Trust, Pittsburgh; gift 1947 to NGA."
+ ],
+ "ins": [
+  "lower left: J Neagle / 1829"
+ ],
+ "exh": [
+  "Eighteenth Annual Exhibition, The Pennsylvania Academy of the Fine Arts, Philadelphia, 1829, no. 95.",
+  "Exhibition of the Earliest Known Portraits of Americans by Painters of the Seventeenth, Eighteenth and Nineteenth Centuries, The Union League Club, New York, March 1924, no. 11.",
+  "Exhibition of Portraits by John Neagle, The Pennsylvania Academy of the Fine Arts, Philadelphia, 1925, no. 29.",
+  "Portraits by Early American Artists of the Seventeenth, Eighteenth and Nineteenth Centuries, Collected by Thomas B. Clarke, Philadelphia Museum of Art, 1928-1931, unnumbered and unpaginated catalogue, as John Albert Ryan."
+ ],
+ "dyk": "",
+ "credit": "Andrew W. Mellon Collection",
+ "creators": [
+  {
+   "description": "John Neagle (1796–1865)",
+   "role": "painter",
+   "attr": "John Neagle",
+   "birth_year": "1796",
+   "death_year": "1865"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/cd4e1f02-c0c8-41a7-8f1c-1198238d5c72/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

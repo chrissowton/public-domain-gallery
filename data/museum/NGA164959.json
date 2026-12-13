@@ -1,0 +1,48 @@
+{
+ "id": "NGA164959",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "2014.18.49",
+ "url": "https://www.nga.gov/artworks/164959-peasant-with-a-hoe",
+ "title": "Peasant with a Hoe",
+ "date": "c. 1882",
+ "y0": 1882,
+ "y1": 1882,
+ "culture": [
+  "French"
+ ],
+ "tech": "oil on wood",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 14.61 × 24.13 cm (5 3/4 × 9 1/2 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.1461,
+   "width": 0.2413
+  }
+ },
+ "desc": "This painting shows a person in an agricultural setting. The background is made of horizontal bands of browns and greens, painted in short, overlapping strokes. In the center, the person is bent over, facing the right and raising a thin tool above their head. The person is dressed in a blue shirt and brown pants and appears to have pale skin. There is an area of pinkish gray on their head, perhaps suggesting hair or a hat. The person is painted in the same short, overlapping strokes, giving them a blurred appearance with little detail.",
+ "prov": [
+  "The artist [1857-1891], until his death. Jacques and Pierre Puybonnieux, Paris, until 1956. (Wildenstein, Paris). Paul Mellon [1907-1999], Upperville, Virginia, by 1958; bequest 1999 to NGA, with life interest to his wife, Rachel Lambert Mellon [1910-2014]."
+ ],
+ "ins": [],
+ "exh": [
+  "Seurat et ses amis, Exposition de la Gazette des Beaux-Arts, Paris, 1933, no. 163.",
+  "Seurat, Paintings and Drawings, The Art Institute of Chicago; The Museum of Modern Art, New York, 1958, no. 30, as _Peasant at Work_. ",
+  "French Paintings from the Collections of Mr. and Mrs. Paul Mellon and Mrs. Mellon Bruce, National Gallery of Art, Washington,1966, no. 136, repro."
+ ],
+ "dyk": "",
+ "credit": "Collection of Mr. and Mrs. Paul Mellon",
+ "creators": [
+  {
+   "description": "Georges Seurat (1859–1891)",
+   "role": "painter",
+   "attr": "Georges Seurat",
+   "birth_year": "1859",
+   "death_year": "1891"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/52b425a4-1b7f-4f9a-a7c8-3f88611a5243/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}
