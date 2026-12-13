@@ -1,0 +1,51 @@
+{
+ "id": "NGA1108",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1942.8.14",
+ "url": "https://www.nga.gov/artworks/1108-counsellor-john-dunn",
+ "title": "Counsellor John Dunn",
+ "date": "c. 1798",
+ "y0": 1798,
+ "y1": 1798,
+ "culture": [
+  "American"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 74 x 61.5 cm (29 1/8 x 24 3/16 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.74,
+   "width": 0.615
+  }
+ },
+ "desc": "The image shows a portrait of a man's upper body. He is seated or standing, looking slightly to his right. The man has a round face, fair skin, prominent eyes, and light-brown curly hair. He is wearing an elegant red garment with fur trim around the collar. One of his hands is touching his clothing at the chest. The background is a dark, neutral shade, emphasizing the man's features and attire.",
+ "prov": [
+  "Unidentified descendants of the sitter, Norfolk, England; sold 1909 to (James Connell and Sons, London); (Louis Ralston, New York), 1909. James W. Ellsworth [1849-1925], New York; sold March 1923 to (M. Knoedler & Co., New York); sold 26 March 1923 to Thomas B. Clarke [1848-1931], New York; his estate; sold as part of the Clarke collection on 29 January 1936, through (M. Knoedler & Co., New York), to The A.W. Mellon Educational and Charitable Trust, Pittsburgh; gift 1942 to NGA."
+ ],
+ "ins": [],
+ "exh": [
+  "Exhibition of Portraits by Early American Portrait Painters, The Union League Club, New York, February 1924, no. 17.",
+  "Portraits by Early American Artists of the Seventeenth, Eighteenth and Nineteenth Centuries, Collected by Thomas B. Clarke, Philadelphia Museum of Art, 1928-1931, unnumbered and unpaginated catalogue.",
+  "Gilbert Stuart: Portraits Lent by the National Gallery of Art, Washington, D.C., Virginia Museum of Fine Arts, Richmond, 1944-1945, no. 13",
+  "American Paintings from the Collection of the National Gallery of Art, Washington, D.C., 1947.",
+  "American Paintings from the Collection of the National Gallery of Art, Washington, D.C., 1948.",
+  "American Paintings from the Collection of the National Gallery of Art, Washington, D.C., 1949."
+ ],
+ "dyk": "",
+ "credit": "Andrew W. Mellon Collection",
+ "creators": [
+  {
+   "description": "Gilbert Stuart (1755–1828)",
+   "role": "painter",
+   "attr": "Gilbert Stuart",
+   "birth_year": "1755",
+   "death_year": "1828"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/5af4463f-4d6a-4c5e-830e-720ab11d4f0d/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

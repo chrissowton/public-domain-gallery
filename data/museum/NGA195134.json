@@ -1,0 +1,49 @@
+{
+ "id": "NGA195134",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "2015.19.62",
+ "url": "https://www.nga.gov/artworks/195134-arab-encampment",
+ "title": "Arab Encampment",
+ "date": "1873",
+ "y0": 1873,
+ "y1": 1873,
+ "culture": [
+  "French"
+ ],
+ "tech": "oil on wood",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 31.75 × 41.28 cm (12 1/2 × 16 1/4 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.3175,
+   "width": 0.4128
+  }
+ },
+ "desc": "The artwork presents a scene viewed from a low angle, featuring an open landscape under a sky with scattered clouds. The horizon is positioned low in the composition. Close to us, a white horse is lying on the ground, while a man in traditional attire is seated nearby. Beyond, two horses, one chestnut and one black, stand prominently. In the distance, more horses are visible near some shrubbery. The brushstrokes are soft and blended. The color palette is earthy and natural, with tones of brown, green, and blue dominating the scene.",
+ "prov": [
+  "Edward C. [d. 1915] and Mary Griffin [1855-1937] Walker, Willistead Manor, Walkerville, Ontario, and Washington; bequest 4 May 1937 to the Corcoran Gallery of Art, Washington; acquired 2015 by the National Gallery of Art."
+ ],
+ "ins": [
+  "lower right: -.73. Eug - Fromentin"
+ ],
+ "exh": [
+  "Museum of New Mexico, Santa Fe, 1 July - 13 August 1959, no. 13.",
+  "A Passion for Nature: Landscape Painting from 19th Century France, Art Gallery of Alberta, Edmonton, 15 October 2011 - 20 February 2012, no catalogue."
+ ],
+ "dyk": "",
+ "credit": "Corcoran Collection (Edward C. and Mary Walker Collection, 1937)",
+ "creators": [
+  {
+   "description": "Eugène Fromentin (1820–1876)",
+   "role": "painter",
+   "attr": "Eugène Fromentin",
+   "birth_year": "1820",
+   "death_year": "1876"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/c39540c1-e5eb-46ff-9cb1-f7048c9471b3/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

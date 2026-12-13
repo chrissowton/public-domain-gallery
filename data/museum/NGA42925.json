@@ -1,0 +1,53 @@
+{
+ "id": "NGA42925",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1954.2.1",
+ "url": "https://www.nga.gov/artworks/42925-the-fire-boss",
+ "title": "The Fire Boss",
+ "date": "1925",
+ "y0": 1925,
+ "y1": 1925,
+ "culture": [
+  "American"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 153.1 x 128 cm (60 1/4 x 50 3/8 in.)",
+ "dims": {
+  "unframed": {
+   "height": 1.531,
+   "width": 1.28
+  }
+ },
+ "desc": "This painting depicts a man seated on a dark surface with his body facing the left, looking out at us from under the brim of his hat. He has light skin and a white mustache, and he wears dark clothing and white shoes. His gray cap has a golden headlamp on it, and a pipe is clamped in his thin, downturned mouth. His hands are dirty, covered in streaks of black and gray, and he holds a silver pail with a metal container on it. The background is a blend of black, gray, and dark blue.",
+ "prov": [
+  "The artist [1866-1933]; his estate; (his estate sale, Parke-Bernet Galleries, New York, 5 April 1950, no. 80). Hildegarde [née Hildegard Loretta Sell, 1906-2005] and Anna Sosenko [1909-2000], New York; (their sale, Parke-Bernet Galleries, New York, 6 January 1954, no. 42); Chester Dale [1883-1962], New York; gift 1954 to NGA."
+ ],
+ "ins": [
+  "lower right: George Luks / Pottsville. Pa."
+ ],
+ "exh": [
+  "Public Library, Pottsville, Pennsylvania, October 1925.",
+  "Recent Paintings, Water-colors and Drawings Done in the Anthracite Coal Regions of Pennsylvania by George Luks, Frank K.M. Rehn Galleries, New York, November 1925, no. 1.",
+  "Paintings, Sculpture and Prints in the Department of Fine Arts: Sesqui-Centennial International Exposition, Philadelphia Museum of Art, 1926, no. 466.",
+  "Loan to display with permanent collection, Pennsylvania Museum of Art, Philadelphia, 1935-1936.",
+  "Collection of Hildegarde and Anna Sosenko, M.H. de Young Memorial Museum, San Francisco, 1951, no catalogue.",
+  "The Chester Dale Bequest, National Gallery of Art, Washington, D.C., 1965, unnumbered checklist."
+ ],
+ "dyk": "",
+ "credit": "Chester Dale Collection",
+ "creators": [
+  {
+   "description": "George Luks (1866–1933)",
+   "role": "painter",
+   "attr": "George Luks",
+   "birth_year": "1866",
+   "death_year": "1933"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/2bab2cfc-3cb6-45e5-a030-1779aedb5981/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

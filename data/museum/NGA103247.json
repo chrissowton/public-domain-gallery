@@ -1,0 +1,53 @@
+{
+ "id": "NGA103247",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "2007.94.1",
+ "url": "https://www.nga.gov/artworks/103247-roadside-cottage",
+ "title": "Roadside Cottage",
+ "date": "1889",
+ "y0": 1889,
+ "y1": 1889,
+ "culture": [
+  "American"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 63.7 x 76.2 cm (25 1/16 x 30 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.637,
+   "width": 0.762
+  }
+ },
+ "desc": "This painting depicts a white house in a lush green setting. The house has dark windows and a red chimney, partially obscured by trees that cast dappled shadows on the house's facade. The front door appears to be open. A light brown path runs parallel to the house at the bottom of the image, and small gray steps lead up the grass towards the house. The color palette includes vibrant greens for the foliage and a light blue for the sky behind the house. The brushstrokes are loose and impressionistic, creating a soft and textured appearance in the trees, grass, and building.",
+ "prov": [
+  "Perry Rathbone, New York; purchased 1972 by Raymond J. [1916-2005] and Margaret [1915-2005] Horowitz, New York, New York; bequest 2007 to NGA."
+ ],
+ "ins": [
+  "lower right: D.M.BUNKER / 1889."
+ ],
+ "exh": [
+  "American Impressionist and Realist Paintings and Drawings from the Collection of Mr. & Mrs. Raymond J. Horowitz, The Metropolitan Museum of Art, New York, 1973, no. 13, repro.",
+  "Loan to display with permanent collection, The White House, Washington, D.C., 1977.",
+  "Loan to display with permanent collection, National Gallery of Art, Washington, D.C., 1985.",
+  "The Bostonians: Painters of an Elegant Age, 1870-1930, Museum of Fine Arts, Boston; Denver Art Museum; Terra Museum of American Art, Evanston, 1986-1987, no. 26, repro.",
+  "Loan to display with permanent collection, The Metropolitan Museum of Art, New York, 1988-1992.",
+  "Dennis Miller Bunker: American Impressionist, Museum of Fine Arts, Boston; Terra Museum of American Art, Evanston; Denver Art Museum, 1995, no. 37, repro. (shown only in Boston)."
+ ],
+ "dyk": "",
+ "credit": "Gift of Raymond J. and Margaret Horowitz",
+ "creators": [
+  {
+   "description": "Dennis Miller Bunker (1861–1890)",
+   "role": "painter",
+   "attr": "Dennis Miller Bunker",
+   "birth_year": "1861",
+   "death_year": "1890"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/6aaf6ad6-2227-46b2-b0fc-ecba89ca418e/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

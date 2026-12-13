@@ -1,0 +1,51 @@
+{
+ "id": "NGA178128",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "2015.19.64",
+ "url": "https://www.nga.gov/artworks/178128-marine",
+ "title": "Marine",
+ "date": "c. 1830",
+ "y0": 1830,
+ "y1": 1830,
+ "culture": [
+  "French"
+ ],
+ "tech": "oil on wood",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 23.5 × 37.47 cm (9 1/4 × 14 3/4 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.235,
+   "width": 0.3747
+  }
+ },
+ "desc": "The artwork depicts a seascape with movement and atmosphere. The point of view is from a pier extending into the choppy waters, where several figures are walking. The horizon is elevated, with a sky filled with swirling clouds in shades of gray and hints of orange. The brushstrokes are loose and expressive. In the distance, a steamship and a smaller sailing vessel are visible, with their sails and smokestacks blending into the environment. The color palette is composed of muted grays, blues, and browns, with touches of orange and red.",
+ "prov": [
+  "Edward C. [d. 1915] and Mary Griffin [1855-1937] Walker, Walkerville, Ontarior, and Washington; bequest 4 May 1937 to the Corcoran Gallery of Art, Washington; acquired 2015 by the National Gallery of Art."
+ ],
+ "ins": [
+  "reverse: Port of Calais by E. Isabey / 3.901 - 402"
+ ],
+ "exh": [
+  "French Masterworks: A Loan Exhibition from the Corcoran Gallery of Art, Museum of New Mexico, Santa Fe, 1959, no. 14, no catalogue.",
+  "Eugène Isabey: paintings, watercolors, drawings, lithographs, Fogg Art Museum, Cambridge, Massachusetts, 1967, no. 15.",
+  "Jongkind and the Pre-Impressionists: Painters of the Ecole Saint-Siméon, Smith College Museum of Art, Northampton, Massachusetts; Sterling and Francine Clark Art Institute, Williamstown, Massachusetts, 1976-1977, no. 78, repro.",
+  "Patrons of the Arts, Corcoran Gallery of Art, Washington, 15 October 1983 - 29 January 1984, no catalogue."
+ ],
+ "dyk": "",
+ "credit": "Corcoran Collection (Edward C. and Mary Walker Collection, 1937)",
+ "creators": [
+  {
+   "description": "Eugène Isabey (1803–1886)",
+   "role": "painter",
+   "attr": "Eugène Isabey",
+   "birth_year": "1803",
+   "death_year": "1886"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/adbbbdea-e021-4e7b-a1a6-3680de8c184b/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

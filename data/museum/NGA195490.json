@@ -1,0 +1,53 @@
+{
+ "id": "NGA195490",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "2015.19.15",
+ "url": "https://www.nga.gov/artworks/195490-old-house-at-east-hampton",
+ "title": "Old House at East Hampton",
+ "date": "1916",
+ "y0": 1916,
+ "y1": 1916,
+ "culture": [
+  "American"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 81.92 × 100.33 cm (32 1/4 × 39 1/2 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.8192,
+   "width": 1.0033
+  }
+ },
+ "desc": "This painting shows a view of a house, focusing on the facade and entrance. The house is covered with blue shingles, and the front door is open, revealing a staircase. The house is surrounded by green trees, one of which is blooming with pink flowers. The front of the house has several windows, and the windows of the upper story have blue shades on either side of them. The roof is painted in white and light blue, and it has one central chimney in a pale peach color. The paint has been applied with visible brushstrokes in thin lines.",
+ "prov": [
+  "The artist [1859-1935]; purchased 1920 by George M. Oyster, Jr. [1849-1921], Washington; his estate; bequest 21 January 1924 to the Corcoran Gallery of Art, Washington; acquired 2015 by the National Gallery of Art."
+ ],
+ "ins": [
+  "lower left: Childe Hassam 1916"
+ ],
+ "exh": [
+  "Exhibition of Pictures by Childe Hassam, Montross Gallery, New York, 4-20 January 1917, no. 2.",
+  "Seventh Exhibition: Oil Paintings by Contemporary American Artists, Corcoran Gallery of Art, Washington, 21 December 1919 - 25 January 1920, no. 102, repro.",
+  "Exhibition of American Painting, M.H. De Young Memorial Museum, San Francisco, 7 June - 7 July 1935, no. 121, repro.",
+  "American Landscape Painters, 1800-1960, Norfolk Museum of Arts and Sciences, 3 March - 5 April 1961, no. 13.",
+  "The Romantic Century, Corcoran Gallery of Art, Washington, 22 June - 9 September 1963, no catalogue.",
+  "A Century and a Half of American Painting: Selections from the Corcoran Gallery of Art, The Dulin Gallery of Art, Knoxville, 3 April - 13 May 1963, no. 31."
+ ],
+ "dyk": "",
+ "credit": "Corcoran Collection (Bequest of George M. Oyster, Jr., 1924)",
+ "creators": [
+  {
+   "description": "Childe Hassam (1859–1935)",
+   "role": "painter",
+   "attr": "Childe Hassam",
+   "birth_year": "1859",
+   "death_year": "1935"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/feacc066-4ff8-417c-b2be-f38de838e530/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

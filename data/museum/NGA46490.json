@@ -1,0 +1,49 @@
+{
+ "id": "NGA46490",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1963.10.15",
+ "url": "https://www.nga.gov/artworks/46490-portrait-of-a-young-horsewoman",
+ "title": "Portrait of a Young Horsewoman",
+ "date": "1839",
+ "y0": 1839,
+ "y1": 1839,
+ "culture": [
+  "French"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 74.3 x 60.5 cm (29 1/4 x 23 13/16 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.743,
+   "width": 0.605
+  }
+ },
+ "desc": "The image depicts a young person seated in a slightly side-facing position. They have fair skin, brown eyes, and medium-length hair styled in a neat cut. The person is wearing a red garment with black accents and a white collar, holding a slender stick in gloved hands. In the background, there is a pastel sky, rolling hills, and faint buildings. The setting appears to be outdoors, with the person seated on a stone ledge with decorative elements.",
+ "prov": [
+  "Jacques-Victor, comte de la Béraudière [1808-1884], château de Bouzille, near Angers, France; by inheritance to his son, comte de la Béraudière, château de Bouzille; his widow, Marie-Thérèse, comtesse de la Béraudière, Paris; (her sale, American Art Association, New York, 11-13 December 1930, no. 42); purchased by (H.E. Russell) for Chester Dale [1883-1962], New York; bequest 1963 to NGA."
+ ],
+ "ins": [
+  "lower right on parapet: 1839 / CHARLES DAVID"
+ ],
+ "exh": [
+  "Portraits of Women Loan Exhibition: Romanticism to Surrealism, Museum of French Art, New York, 1931, no. 3, as David d'Avignon, Portrait of a Young Girl.",
+  "The Chester Dale Bequest, National Gallery of Art, Washington, D.C., 1965, unnumbered checklist."
+ ],
+ "dyk": "",
+ "credit": "Chester Dale Collection",
+ "creators": [
+  {
+   "description": "Charles David (1797–1869)",
+   "role": "painter",
+   "attr": "Charles David",
+   "birth_year": "1797",
+   "death_year": "1869"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/6f4e162c-363e-4a61-8389-239a3417cc9c/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

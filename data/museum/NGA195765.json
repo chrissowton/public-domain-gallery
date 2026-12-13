@@ -1,0 +1,53 @@
+{
+ "id": "NGA195765",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "2015.19.13",
+ "url": "https://www.nga.gov/artworks/195765-flying-shadows",
+ "title": "Flying Shadows",
+ "date": "1883",
+ "y0": 1883,
+ "y1": 1883,
+ "culture": [
+  "American"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 76.2 × 92.08 cm (30 × 36 1/4 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.762,
+   "width": 0.9208
+  }
+ },
+ "desc": "This painting depicts a landscape with rolling green hills viewed from an elevated perspective. Closest to us, the light green hills on the left are covered with yellowish grass. A dense forest of dark green trees is on the right at the bottom of the slopes. In the distance, towards the high horizon, the hills appear to flatten out, leading to a small white building with a red roof. The sky above is light blue with soft white clouds. The brushstrokes are soft.",
+ "prov": [
+  "Purchased 1892/1893 by Stanford White [1853-1906], New York; (his estate sale, Mendelssohn Hall by the American Art Association, New York, 11-12 April 1907, no. 58); Charles Adams Platt [1861-1933], New York, and Cornish, New Hampshire; purchased December 1922 by the Corcoran Gallery of Art, Washington; acquired 2014 by the National Gallery of Art."
+ ],
+ "ins": [
+  "lower left: Kenyon Cox  1883"
+ ],
+ "exh": [
+  "Twelfth Annual Exhibition, Inter-State Industrial Exposition of Chicago, 3 September - 18 October 1884, no. 338. ",
+  "Seventh Annual Exhibition of the Society of American Artists, National Academy of Design, New York, 26 May - 21 June 1884, no. 30.",
+  "Fifth Annual Exhibition of Contemporary American Art, Museum of Fine Arts, Boston, 5 May - 2 June 1885, no. 35. ",
+  "Exposition universelle internationale de 1889, Palais du Champ de Mars, Paris, 5 May - 5 November 1889, no. 67 (Etats-Unis).",
+  "Sixtieth Annual Exhibition, Pennsylvania Academy of Fine Arts, Philadelphia, 30 January - 6 March 1890, no. 40.",
+  "Retrospective Exhibition of the Society of American Artists, Galleries of the American Fine Arts Society, New York, 5 - 25 December 1892, no. 67N. "
+ ],
+ "dyk": "",
+ "credit": "Corcoran Collection (Museum Purchase, Gallery Fund, 1922)",
+ "creators": [
+  {
+   "description": "Kenyon Cox (1856–1919)",
+   "role": "painter",
+   "attr": "Kenyon Cox",
+   "birth_year": "1856",
+   "death_year": "1919"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/01092c55-0d2e-4e45-a01a-10396c4597fa/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}
