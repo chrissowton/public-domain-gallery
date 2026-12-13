@@ -1,0 +1,46 @@
+{
+ "id": "NGA1150",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1942.9.13",
+ "url": "https://www.nga.gov/artworks/1150-view-near-epernon",
+ "title": "View near Epernon",
+ "date": "1850/1860",
+ "y0": 1850,
+ "y1": 1860,
+ "culture": [
+  "French"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 33.8 x 55.3 cm (13 5/16 x 21 3/4 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.33799999999999997,
+   "width": 0.5529999999999999
+  }
+ },
+ "desc": "A person at the center of this loosely painted horizontal landscape rides a dark horse across a field as a man to the left works the field behind a horse-drawn plow. The field is carpeted with muted and gold-shaded green, and a grove of trees in the right third of the composition are painted in fern, olive, and dark green. A patch of darker green near us and to left of center is dotted with red and yellow to suggest flowers. The men and horses are small in relation to the composition. The people have brown skin and are painted with a few strokes in dark gray and muted green for the man behind the plow to the left and pale yellow and white and a red cap for the person on horseback. A band of houses with tan or light yellow walls and gray or terracotta red roofs line the far side of the field to the left, and an arched bridge crosses what appears to be a shallow, grassy ravine near the center. The horizon comes about a third of the way up this composition and a few smoke-gray clouds line the upper edge of the otherwise milk-white sky. The artist signed the lower left corner, “COROT.”",
+ "prov": [
+  "(Sale, Paris, 3 May 1876, 1,200 francs). (Sale, Hôtel Drouot, Paris, 29 January 1877, no. 11, as _Laboureur et cavalier dans la campagne_, 520 francs). (Marchand sale, Hôtel Drouot, Paris, 31 March 1890, no. 13 as _La Charrue_, 7,000 francs); purchased by Foinard. (Galerie Georges Petit, Paris); sold 1891 to Peter A.B. Widener, Lynnewood Hall, Elkins Park, Pennsylvania; inheritance from Estate of Peter A.B. Widener by gift through power of appointment of Joseph E. Widener, Elkins Park; gift 1942 to NGA."
+ ],
+ "ins": [
+  "lower left: COROT"
+ ],
+ "exh": [],
+ "dyk": "",
+ "credit": "Widener Collection",
+ "creators": [
+  {
+   "description": "Jean-Baptiste-Camille Corot (1796–1875)",
+   "role": "painter",
+   "attr": "Jean-Baptiste-Camille Corot",
+   "birth_year": "1796",
+   "death_year": "1875"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/0410a6f0-36dc-465d-bf8a-2a77fc3d07a5/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

@@ -1,0 +1,53 @@
+{
+ "id": "NGA52179",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1970.17.35",
+ "url": "https://www.nga.gov/artworks/52179-pont-de-la-tournelle-paris",
+ "title": "Pont de la Tournelle, Paris",
+ "date": "1862",
+ "y0": 1862,
+ "y1": 1862,
+ "culture": [
+  "French"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 40.2 x 55.1 cm (15 13/16 x 21 11/16 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.402,
+   "width": 0.551
+  }
+ },
+ "desc": "This painting depicts a riverbank with a large white bridge spanning across the water. On the left bank is a row of cream and tan buildings, their reflections visible on the gray water of the river below. Closer to us, on the right bank, people are engaged in activities on a sandy embankment. Two people in the bottom right corner sit among piles of white material, a small dog asleep on a cushion beside them. Farther away, a man and a dog sit by the water, and three men stand in a circle near a person sitting on the ground. The people are suggested with small, deliberate brushstrokes, and do not have many visible details. The sky above is light blue and filled with soft, white clouds. A few small carts are visible crossing over the bridge in the distance.",
+ "prov": [
+  "Georges Lutz [d. 1901], Paris; (Lutz sale, Paris, 26 May 1902, no. 97). Ernest Cognacq [1839-1928], Paris; by inheritance to his grand-nephew Gabriel Cognacq [1880-1951], Paris; (Cognacq sale, Paris, 14 May 1952, no. 42); acquired by (Alex Reid & Lefevre, London) probably for Capt. Edward H. Molyneux [1891-1974], Paris; sold 15 August 1955 to Ailsa Mellon Bruce [1901-1969], New York; bequest 1970 to NGA."
+ ],
+ "ins": [
+  "lower right: S. Lepine - 62."
+ ],
+ "exh": [
+  "Paysages d'eau douce, Galerie Charpentier, PAris, 1945, no. 84 as Le Pont Marie.",
+  "Hampton National Historic Site, Towson, MD, May - October 1956, as Bridge on the Seine",
+  "Paintings from the Collection of Mrs. Mellon Bruce, Society of the Four Arts, Palm Beach, 1958, no. 29, as Bridge in the Seine",
+  "French Paintings of the Nineteenth Century from the Collection of Mrs. Mellon Bruce, California Palace of the Legion of Honor, San Francisco, 1961, no. 22, repro",
+  "French Paintings from the Collections of Mr. and Mrs. Paul Mellon and Mrs. Mellon Bruce, National Gallery of Art, Washington, 1966, no. 66, repro., as Bridge on the Deine.",
+  "Manet and Modern Paris, National Gallery of Art, 1982-1983, no. 7, repro."
+ ],
+ "dyk": "",
+ "credit": "Ailsa Mellon Bruce Collection",
+ "creators": [
+  {
+   "description": "Stanislas Lépine (1835–1892)",
+   "role": "painter",
+   "attr": "Stanislas Lépine",
+   "birth_year": "1835",
+   "death_year": "1892"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/6f450b5f-4d2d-471a-b74e-24c0a0172707/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

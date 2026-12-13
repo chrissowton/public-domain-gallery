@@ -1,0 +1,51 @@
+{
+ "id": "NGA1135",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1942.8.41",
+ "url": "https://www.nga.gov/artworks/1135-a-gentleman-of-the-morris-family",
+ "title": "A Gentleman of the Morris Family",
+ "date": "1749/1752",
+ "y0": 1749,
+ "y1": 1752,
+ "culture": [
+  "American"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 76.4 x 63.4 cm (30 1/16 x 24 15/16 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.764,
+   "width": 0.634
+  }
+ },
+ "desc": "The image displays a painted portrait of an individual, showing the upper half of the body prominently. The person is positioned facing slightly toward the viewer's left with their gaze directed forward. They have defined facial features with a smooth complexion and medium-length, curly brown hair that frames their face. The attire consists of an elegant coat with distinct buttons and a high-collared shirt underneath. There is a subtle shine and texture to the clothing. There are no visible jewelry pieces, and the person is not holding any objects. The background is a dark, neutral color, contrasting with the lighter tones of the person's skin and clothing.",
+ "prov": [
+  "Henry Manigault Morris [1817-1892], New York; his widow, Georgia Edwards Morris [d. 1894], New York; her brother-in-law, Charles Manigault Morris [1820-1895], Baltimore; his widow, Clementina Morris, Baltimore; their son, Lewis Morris [b. 1867], Neponsit, New York; sold 26 May 1922 to (William Macbeth, New York); sold 4 December 1923 to (Art House, Inc., New York); Thomas B. Clarke [1848-1931], New York; his estate; sold as part of the Clarke collection on 29 January 1936, through (M. Knoedler & Co., New York), to The A.W. Mellon Educational and Charitable Trust, Pittsburgh; gift 1942 to NGA."
+ ],
+ "ins": [],
+ "exh": [
+  "Exhibition of the Earliest Known Portraits of Americans by Painters of the Seventeenth, Eighteenth and Nineteenth Centuries, The Union League Club, New York, March 1924, no. 20, as Lewis Morris.",
+  "Portraits by Early American Artists of the Seventeenth, Eighteenth and Nineteenth Centuries, Collected by Thomas B. Clarke, Philadelphia Museum of Art, 1928-1931, unnumbered and unpaginated catalogue, as Lewis Morris.",
+  "Loan Exhibition of Portraits of the Signers and Deputies to the Convention of 1787 and Signers of the Declaration of Independence, United States Constitution Sesquicentennial Commission, Corcoran Gallery of Art, Washington, 1937-1938, no. 184",
+  "American Paintings, National Gallery of Art, Washington, D.C., 1943.",
+  "American Paintings from the Collection of the National Gallery of Art, Washington, D.C., 1947.",
+  "American Paintings from the Collection of the National Gallery of Art, Washington, D.C., 1948."
+ ],
+ "dyk": "",
+ "credit": "Andrew W. Mellon Collection",
+ "creators": [
+  {
+   "description": "John Wollaston (1742–1775)",
+   "role": "painter",
+   "attr": "John Wollaston",
+   "birth_year": "1742",
+   "death_year": "1775"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/28ded22f-0ade-446c-bed7-8870c91d319c/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}
