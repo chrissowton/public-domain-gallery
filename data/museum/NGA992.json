@@ -1,0 +1,51 @@
+{
+ "id": "NGA992",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1942.4.1",
+ "url": "https://www.nga.gov/artworks/992-baron-graham",
+ "title": "Baron Graham",
+ "date": "1804",
+ "y0": 1804,
+ "y1": 1804,
+ "culture": [
+  "American"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 144.8 x 118.8 cm (57 x 46 3/4 in.)",
+ "dims": {
+  "unframed": {
+   "height": 1.4480000000000002,
+   "width": 1.188
+  }
+ },
+ "desc": "This painting shows a man seated on a decorative red chair, his body turned towards the left and his head turned to look at us. He has a round face, light skin, and gray curly hair that goes down past his shoulders. He wears a red robe with thick white fur trim and rests one arm on a red table or surface on the left. On top of this surface are several sheets of white paper. In the background, there is a stone pillar on the left and draped green curtains on the right.",
+ "prov": [
+  "Robert Graham [1744-1836]; bequeathed to Sir George Henry Smyth [1784-1852], 6th baronet, Berechurch Hall, Colchester, Essex; bequeathed to his grandson and heir, Thomas George Graham White [d.1878], Wethersfield Manor and Berechurch Hall, Colchester, Essex; (his estate sale, Christie, Manson and Woods, London, 23 March 1878, no. 25); bought by \"Graves\". Martha Babcock Greene Amory [Mrs. Charles Amory, 1812-1880], Boston, the artists's granddaughter; her husband, Charles Amory [1808-1898], Boston; their daughter, Susan Greene Amory Dexter [Mrs. Franklin Gordon Dexter, 1840-1924], Boston; her son, Gordon Dexter [1864-1937], Boston; his widow, Isabella Hunnewell Dexter [c. 1871-1968]; gift 1942 to NGA."
+ ],
+ "ins": [
+  "center left, on base of column: JSCopley. R.A. pinx"
+ ],
+ "exh": [
+  "Royal Academy, London, 1804, no. 21.",
+  "John Singleton Copley, 1738-1815, National Gallery of Art, Washington, D.C.; Metropolitan Museum of Art, New York; Musuem of Fine Arts, Boston, 1965-1966, no. 102.",
+  "From El Greco to Pollock: Early and Late Works by European and American Artists, Baltimore Museum of Art, 1968, no. 22.",
+  "John Singleton Copley in England, National Gallery of Art, Washington, D.C.; Museum of Fine Arts, Houston, 1995-1996, no. 40, repro."
+ ],
+ "dyk": "",
+ "credit": "Gift of Mrs. Gordon Dexter",
+ "creators": [
+  {
+   "description": "John Singleton Copley (1738–1815)",
+   "role": "painter",
+   "attr": "John Singleton Copley",
+   "birth_year": "1738",
+   "death_year": "1815"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/d3f3009b-a261-47c7-97ab-96e744f9a2d2/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

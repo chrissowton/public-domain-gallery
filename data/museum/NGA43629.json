@@ -1,0 +1,51 @@
+{
+ "id": "NGA43629",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1956.13.1",
+ "url": "https://www.nga.gov/artworks/43629-father-and-son",
+ "title": "Father and Son",
+ "date": "1800",
+ "y0": 1800,
+ "y1": 1800,
+ "culture": [
+  "American"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 104.1 x 89.8 cm (41 x 35 3/8 in.)",
+ "dims": {
+  "unframed": {
+   "height": 1.041,
+   "width": 0.898
+  }
+ },
+ "desc": "The image displays two people from the waist up. The person on the left is seated in a green chair, facing slightly towards the viewer. They have short, light brown hair neatly combed to the side, a stern expression, noticeable cheeks, and a defined nose. They wear a tan coat with gold buttons over a black waistcoat and a white cravat. The person next to them, potentially a child, is slightly in front, facing the viewer, with hands clasped together or touching the object held by the other person. The child has very short light hair, a similar facial structure with bright eyes, and wears a dark garment with a white ruffled collar. The background features rich red drapery and a hint of a scenic landscape.",
+ "prov": [
+  "Recorded as from the Burr family homestead, Greenfield Hill, Connecticut. (Mary Allis, Southport, Connecticut). (Albert Duveen, New York); sold 1952 to Edgar William and Bernice Chrysler Garbisch; gift 1956 to NGA."
+ ],
+ "ins": [
+  "lower left: J. Budington Pinxt. 1800"
+ ],
+ "exh": [
+  "Little-Known Connecticut Artists, Connecticut Historical Society, Hartford, 1957-1958, no. 1, cat. by Nina Fletcher Little in Connecticut Historical Society Bulletin 22 (October 1957).",
+  "American Primitive Paintings from the Collection of Edgar William and Bernice Chrysler Garbisch, Part II, National Gallery of Art, Washington, 1957, no. 32.",
+  "American Naive Paintings from the National Gallery of Art, Terra Museum of American Art, Evanston, Illinois, 1981-1982, no. 8 (cat. by Ronald McKnight Melvin).",
+  "Extended loan for use by Ambassador Swanee Hunt, U.S. Embassy residence, Vienna, Austria, 1993-1997."
+ ],
+ "dyk": "",
+ "credit": "Gift of Edgar William and Bernice Chrysler Garbisch",
+ "creators": [
+  {
+   "description": "Jonathan Budington (1779–1823)",
+   "role": "painter",
+   "attr": "Jonathan Budington",
+   "birth_year": "1779",
+   "death_year": "1823"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/0b253b19-3f10-4116-8ce6-5b43ba041b65/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

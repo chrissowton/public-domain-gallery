@@ -1,0 +1,52 @@
+{
+ "id": "NGA35089",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1949.1.5",
+ "url": "https://www.nga.gov/artworks/35089-the-old-oak",
+ "title": "The Old Oak",
+ "date": "c. 1870",
+ "y0": 1870,
+ "y1": 1870,
+ "culture": [
+  "French"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 32.1 x 41.5 cm (12 5/8 x 16 5/16 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.321,
+   "width": 0.415
+  }
+ },
+ "desc": "The painting depicts a landscape with a field, trees, and a dramatic cloudy sky. Grass, rocks, and a group of large trees are visible in the center of the composition. Below the trees, there is a small shape that could be a person looking up. Farther back, there are some small triangular structures that might be houses. The brushstrokes are expressive and not much detail is visible in the smaller shapes. The grass and foliage are painted in earthy tones of brown, orange, and green, while the sky is blue with areas of thick gray and white clouds.",
+ "prov": [
+  "(Georges Petit, Paris); purchased 1880 by (M. Knoedler & Co., Inc, London, New York, and Paris); sold 1880 to Thomas A. Howell, Brooklyn; (his sale, Fifth Avenue Art Galleries, New York, 27 February 1889, no. 47); purchased by (M. Knoedler & Co., Inc., London, New York, and Paris); sold to Samuel F. Barger [1832-1914], New York; by inheritance to his daugher Maud Barger-Wallach [1870-1954]; on consignment from 1917 with (M. Knoedler & Co., Inc., London, New York, and Paris); sold 5 February 1918 to R. Horace Gallatin [1871-1948], New York; gift 1949 to NGA."
+ ],
+ "ins": [
+  "lower left: Jules Dupré"
+ ],
+ "exh": [
+  "Extended loan for use by the Attorney General, U.S. Department of Justice, Washington, D.C., 1961-1972.",
+  "Jules Dupré 1811-1889, The Dixon Gallery and Gardens, Memphis, 1979, no. 17.",
+  "Loan for display with permanent collection (in conjunction with the exhibition From Arcadia to Barbizon: A Journey in French Landscape), Dixon Gallery and Gardens, Memphis, 1987-1988.",
+  "Extended loan for use by General Brent Scowcroft, Director, National Security Council, The White House, Washington, D.C., 1989-1993.",
+  "Impressionist and Post-Impressionist Masterpieces from the National Gallery of Art, The Museum of Fine Arts, Houston; The National Art Center, Tokyo; Kyoto Municipal Museum of Art, 2011, not in catalogue (shown only in Tokyo and Kyoto)."
+ ],
+ "dyk": "",
+ "credit": "Gift of R. Horace Gallatin",
+ "creators": [
+  {
+   "description": "Jules Dupré (1811–1889)",
+   "role": "painter",
+   "attr": "Jules Dupré",
+   "birth_year": "1811",
+   "death_year": "1889"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/e9543336-c733-422c-9c41-913f976218b9/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}
