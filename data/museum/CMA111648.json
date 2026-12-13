@@ -1,0 +1,55 @@
+{
+ "id": "CMA111648",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1930.183.a",
+ "url": "https://clevelandart.org/art/1930.183.a",
+ "title": "The Whirlpools of Awa",
+ "date": "1857",
+ "y0": 1857,
+ "y1": 1857,
+ "culture": [
+  "Japan, Edo period (1615–1868)"
+ ],
+ "tech": "One of a triptych of color woodblock prints",
+ "cls": "Print",
+ "dept": "Japanese Art",
+ "tomb": "The Whirlpools of Awa, 1857. Utagawa Hiroshige (Japanese, 1797–1858). One of a triptych of color woodblock prints; sheet: 38.4 x 25.8 cm (15 1/8 x 10 3/16 in.). The Cleveland Museum of Art, Bequest of Edward L. Whittemore, 1930.183.a",
+ "dim": "Sheet: 38.4 x 25.8 cm (15 1/8 x 10 3/16 in.)",
+ "dims": {
+  "sheet": {
+   "height": 0.384,
+   "height_inch": 15,
+   "height_inch_fraction": 0.125,
+   "width": 0.258,
+   "width_inch": 10,
+   "width_inch_fraction": 0.1875
+  }
+ },
+ "desc": "Late in his career, Hiroshige explored the poetic theme of <em>setsugekka</em>, “snow, moon, and flowers,” in a set of three triptychs. The swirling whirlpools at Awa would remind the viewer of flowers.",
+ "prov": [
+  "(Yamanaka & Co.)",
+  "Edward L. Whittemore [1862–1930], Cleveland, OH, bequest to the Cleveland Museum of Art",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [
+  "Signature: Hiroshige hitsu (on left panel)\r\nPublisher: Okazawaya Taheiji (emblem)\r\nCensorship Seal: aratame"
+ ],
+ "exh": [
+  "Monet & Japan. National Gallery of Australia, Canberra ACT 2601, Australia (organizer) (March 10-June 11, 2001).",
+  "Against the Grain: Woodcuts from the Collection. The Cleveland Museum of Art, Cleveland, OH (organizer) (August 17-November 9, 2003)."
+ ],
+ "bib": [],
+ "dyk": "",
+ "credit": "Bequest of Edward L. Whittemore",
+ "creators": [
+  {
+   "description": "Utagawa Hiroshige (Japanese, 1797–1858)",
+   "role": "artist",
+   "birth_year": "1797",
+   "death_year": "1858"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1930.183.a/1930.183.a_print.jpg",
+ "state": ""
+}

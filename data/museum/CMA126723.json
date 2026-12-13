@@ -1,0 +1,52 @@
+{
+ "id": "CMA126723",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1949.153",
+ "url": "https://clevelandart.org/art/1949.153",
+ "title": "Basket with Fan, Chrysanthemums, and Mushrooms",
+ "date": "early 1800s",
+ "y0": 1800,
+ "y1": 1805,
+ "culture": [
+  "Japan, Edo period (1615–1868)"
+ ],
+ "tech": "color woodblock print",
+ "cls": "Print",
+ "dept": "Japanese Art",
+ "tomb": "Basket with Fan, Chrysanthemums, and Mushrooms, early 1800s. Attributed to Katsushika Hokusai (Japanese, 1760–1849). Color woodblock print; sheet: 19.1 x 52.8 cm (7 1/2 x 20 13/16 in.). The Cleveland Museum of Art, Gift of Mrs. Ralph King, 1949.153",
+ "dim": "Sheet: 19.1 x 52.8 cm (7 1/2 x 20 13/16 in.)",
+ "dims": {
+  "sheet": {
+   "height": 0.191,
+   "height_inch": 7,
+   "height_inch_fraction": 0.5,
+   "width": 0.528,
+   "width_inch": 20,
+   "width_inch_fraction": 0.8125
+  }
+ },
+ "desc": "A surimono is a privately commissioned print used to announce or commemorate a special event. Because the chrysanthemum is the premier symbol of autumn, this print may have been made to celebrate the changing of the seasons.",
+ "prov": [
+  "Mrs. Ralph [Fanny Tewksbury] King [1867-1949], Cleveland Heights, OH, given to the Cleveland Museum of Art",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [],
+ "exh": [
+  "Transformations in Japanese Printmaking. The Cleveland Museum of Art, Cleveland, OH (organizer) (September 25-December 30, 1984).",
+  "Painting the Modern Garden: Monet to Matisse. The Cleveland Museum of Art, Cleveland, OH (organizer) (October 6, 2015-January 5, 2016)."
+ ],
+ "bib": [],
+ "dyk": "",
+ "credit": "Gift of Mrs. Ralph King",
+ "creators": [
+  {
+   "description": "Katsushika Hokusai (Japanese, 1760–1849)",
+   "role": "artist",
+   "birth_year": "1760",
+   "death_year": "1849"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1949.153/1949.153_print.jpg",
+ "state": ""
+}

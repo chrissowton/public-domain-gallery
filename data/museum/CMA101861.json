@@ -1,0 +1,53 @@
+{
+ "id": "CMA101861",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1920.523",
+ "url": "https://clevelandart.org/art/1920.523",
+ "title": "Women Beside a Stream Chasing Fireflies",
+ "date": "c. 1796–97",
+ "y0": 1796,
+ "y1": 1797,
+ "culture": [
+  "Japan, Edo period (1615–1868)"
+ ],
+ "tech": "woodblock print; ink and color on paper",
+ "cls": "Print",
+ "dept": "Japanese Art",
+ "tomb": "Women Beside a Stream Chasing Fireflies, c. 1796–97. Chōbunsai Eishi (Japanese, 1756–1829). Woodblock print; ink and color on paper; sheet: 38.8 x 25.4 cm (15 1/4 x 10 in.). The Cleveland Museum of Art, Gift of J. H. Wade, 1920.523",
+ "dim": "Sheet: 38.8 x 25.4 cm (15 1/4 x 10 in.)",
+ "dims": {
+  "sheet": {
+   "height": 0.388,
+   "height_inch": 15,
+   "height_inch_fraction": 0.25,
+   "width": 0.254,
+   "width_inch": 10,
+   "width_inch_fraction": 0.0
+  }
+ },
+ "desc": "A group of women amuse themselves by chasing fireflies next to a stream. A sense of movement is conveyed by their sleeves fluttering in the breeze.",
+ "prov": [
+  "(Yamanaka & Co.)"
+ ],
+ "ins": [
+  "Signature: Eishi zu\r\nSeal: kiwame"
+ ],
+ "exh": [
+  "Transformations in Japanese Printmaking. The Cleveland Museum of Art, Cleveland, OH (organizer) (September 25-December 30, 1984).",
+  "Monet & Japan. National Gallery of Australia, Canberra ACT 2601, Australia (organizer) (March 10-June 11, 2001)."
+ ],
+ "bib": [],
+ "dyk": "This print is the center print from a triptych, but the museum does not have the left and right prints.",
+ "credit": "Gift of J. H. Wade",
+ "creators": [
+  {
+   "description": "Chōbunsai Eishi (Japanese, 1756–1829)",
+   "role": "artist",
+   "birth_year": "1756",
+   "death_year": "1829"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1920.523/1920.523_print.jpg",
+ "state": ""
+}

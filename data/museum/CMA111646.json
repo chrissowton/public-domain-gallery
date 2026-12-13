@@ -1,0 +1,52 @@
+{
+ "id": "CMA111646",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1930.180.c",
+ "url": "https://clevelandart.org/art/1930.180.c",
+ "title": "Mountain and River on the Kiso Road",
+ "date": "1857",
+ "y0": 1857,
+ "y1": 1857,
+ "culture": [
+  "Japan, Edo period (1615–1868)"
+ ],
+ "tech": "One of a triptych of color woodblock prints",
+ "cls": "Print",
+ "dept": "Japanese Art",
+ "tomb": "Mountain and River on the Kiso Road, 1857. Utagawa Hiroshige (Japanese, 1797–1858). One of a triptych of color woodblock prints; overall: 36 x 25.2 cm (14 3/16 x 9 15/16 in.). The Cleveland Museum of Art, Bequest of Edward L. Whittemore, 1930.180.c",
+ "dim": "Overall: 36 x 25.2 cm (14 3/16 x 9 15/16 in.)",
+ "dims": {
+  "overall": {
+   "height": 0.36,
+   "height_inch": 14,
+   "height_inch_fraction": 0.1875,
+   "width": 0.252,
+   "width_inch": 9,
+   "width_inch_fraction": 0.9375
+  }
+ },
+ "desc": "Late in his career, Hiroshige explored the poetic theme of <em>setsugekka</em>, “snow, moon, and flowers,” in a set of three triptychs. This panoramic scene features a river passing snow-covered mountains along the Kiso Road.",
+ "prov": [
+  "(S. H. Mori, Chicago, IL, sold to Edward L. Whittemore)",
+  "Edward L. Whittemore [1862–1930], Cleveland, OH, bequest to the Cleveland Museum of Art",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [
+  "Signature: Hiroshige hitsu\r\nPublisher: Okazawaya Taheiji (emblem)\r\nCensorship Seal: aratame"
+ ],
+ "exh": [],
+ "bib": [],
+ "dyk": "",
+ "credit": "Bequest of Edward L. Whittemore",
+ "creators": [
+  {
+   "description": "Utagawa Hiroshige (Japanese, 1797–1858)",
+   "role": "artist",
+   "birth_year": "1797",
+   "death_year": "1858"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1930.180.c/1930.180.c_print.jpg",
+ "state": ""
+}

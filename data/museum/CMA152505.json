@@ -1,0 +1,55 @@
+{
+ "id": "CMA152505",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1985.326",
+ "url": "https://clevelandart.org/art/1985.326",
+ "title": "Poem by Emperor Sanjo, from the series One Hundred Poems by One Hundred Poets Explained by an Old Nurse",
+ "date": "1835–36",
+ "y0": 1835,
+ "y1": 1836,
+ "culture": [
+  "Japan, Edo period (1615–1868)"
+ ],
+ "tech": "color woodblock print",
+ "cls": "Print",
+ "dept": "Japanese Art",
+ "tomb": " (百人一首乳母が絵解き): Poem by Emperor Sanjo, from the series One Hundred Poems by One Hundred Poets Explained by an Old Nurse (三條院), 1835–36. Katsushika Hokusai (Japanese, 1760–1849). Color woodblock print; overall: 25.6 x 37.3 cm (10 1/16 x 14 11/16 in.). The Cleveland Museum of Art, Gift of J. H. Wade, 1985.326",
+ "dim": "Overall: 25.6 x 37.3 cm (10 1/16 x 14 11/16 in.)",
+ "dims": {
+  "overall": {
+   "height": 0.256,
+   "height_inch": 10,
+   "height_inch_fraction": 0.0625,
+   "width": 0.373,
+   "width_inch": 14,
+   "width_inch_fraction": 0.6875
+  }
+ },
+ "desc": "A priest raises a <em>gohei</em>, a ritual implement with zig-zag strips of white paper attached to a staff, while the surrounding figures reverentially bow in a moonlit ceremony honoring Emperor Sanjo (976–1017, reigned 1012–16).",
+ "prov": [
+  "(R. E. Lewis, Inc., California, sold to Mr. and Mrs. Kelvin Smith)",
+  "The Kelvin Smith Collection, Cleveland, OH,  given by Mrs. Kelvin [Eleanor Armstrong] Smith [1899-1998] to the Cleveland Museum of Art",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [
+  "Kokoro ni mo / arade uki yo ni / nagaraeba / koishikarubeki / yowa no tsuki kana"
+ ],
+ "exh": [
+  "A Private World: Japanese and Chinese Art from the Kelvin Smith Collection. The Cleveland Museum of Art, Cleveland, OH (organizer) (September 14-November 13, 1988).",
+  "Japanese Gallery 235 Rotation. The Cleveland Museum of Art (organizer) (July 11, 2018-January 7, 2019)."
+ ],
+ "bib": [],
+ "dyk": "This series by Hokusai was originally meant to have 100 prints, but only 27 were completed.",
+ "credit": "Gift of J. H. Wade",
+ "creators": [
+  {
+   "description": "Katsushika Hokusai (Japanese, 1760–1849)",
+   "role": "artist",
+   "birth_year": "1760",
+   "death_year": "1849"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1985.326/1985.326_print.jpg",
+ "state": ""
+}
