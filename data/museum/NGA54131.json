@@ -1,0 +1,53 @@
+{
+ "id": "NGA54131",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1973.69.1",
+ "url": "https://www.nga.gov/artworks/54131-murnau",
+ "title": "Murnau",
+ "date": "1910",
+ "y0": 1910,
+ "y1": 1910,
+ "culture": [
+  "Russian"
+ ],
+ "tech": "oil on hardboard",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 32.9 x 42.3 cm (12 15/16 x 16 5/8 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.32899999999999996,
+   "width": 0.423
+  }
+ },
+ "desc": "The painting shows a landscape with a large, dark blue mountain in the background. Below the mountain are blocks of color, suggesting fields and structures. The area is filled with colors including yellows, oranges, reds, purples, and greens. The sky above the mountain is painted in a teal color with light pink clouds. The painting features thick brushstrokes, and the shapes lack specific details.",
+ "prov": [
+  "(Curt Valentin Gallery, New York) from at least 1954; acquired 1955 by Mr. and Mrs. Ralph F. Colin, New York; gift 1973 to NGA."
+ ],
+ "ins": [
+  "lower right: A. Jawlensky"
+ ],
+ "exh": [
+  "Der Blau Reiter, Curt Valentin Gallery, 1954-1955, no. 5.",
+  "Artists of the Blau Reiter, Busch-Reisinger Museum, Harvard University, 1955, no. 6.",
+  "Closing Exhibition: Sculpture, Paintings and Drawings, Curt Valentin Gallery, New York, 1955, no. 48.",
+  "The Colin Collection: Paintings, Watercolors, Drawings and Sculpture, M. Knoedler & Co., New York, 1960, no. 2, repro., as Landscape.",
+  "The Blue Four and German Expressionism, Allentown Art Museum, 1974, no. 16, repro.",
+  "Extended loan for use by Ambassador Arthur Burns, U.S. Embassy residence, Bonn, West Germany, 1981-1985."
+ ],
+ "dyk": "",
+ "credit": "Gift of Mr. and Mrs. Ralph F. Colin",
+ "creators": [
+  {
+   "description": "Alexej von Jawlensky (1864–1941)",
+   "role": "painter",
+   "attr": "Alexej von Jawlensky",
+   "birth_year": "1864",
+   "death_year": "1941"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/25378dc6-d789-4af1-ba58-480bc250f43e/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

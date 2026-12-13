@@ -1,0 +1,49 @@
+{
+ "id": "NGA43445",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1955.11.14",
+ "url": "https://www.nga.gov/artworks/43445-portrait-of-an-old-man",
+ "title": "Portrait of an Old Man",
+ "date": "1848",
+ "y0": 1848,
+ "y1": 1848,
+ "culture": [
+  "American"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 66 x 55.4 cm (26 x 21 13/16 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.66,
+   "width": 0.5539999999999999
+  }
+ },
+ "desc": "The image shows a man from the waist up, facing slightly to the left with a neutral expression. He has a receding hairline with dark hair, prominent eyebrows, and a pointed nose. He is wearing a dark coat with a white collar and a red garment underneath. The background is a muted brown color. One of his hands is partially visible in his lap, near a small slip of paper with writing on it.",
+ "prov": [
+  "Recorded as from Pennsylvania. Purchased in 1950 by Edgar William and Bernice Chrysler Garbisch; gift to NGA, 1955."
+ ],
+ "ins": [
+  "lower center, on cuff: Painted Dec. 9 / 18 48; center left: Ag[e]. 76; on reverse (no longer visible, photograph in object file [1955.11.14] in NGA curatorial records): J.C. Robinson"
+ ],
+ "exh": [
+  "American Primitive Paintings from the Collection of Edgar William and Bernice Chrysler Garbisch, Part I, National Gallery of Art, Washington, 1954, no. 94.",
+  "American Folk Art: Tour in the Arkansas Artmobile Bicentennial Exhibition, traveling exhibition organized by the Arkansas Arts Center, Little Rock, 1975-1976, no cat."
+ ],
+ "dyk": "",
+ "credit": "Gift of Edgar William and Bernice Chrysler Garbisch",
+ "creators": [
+  {
+   "description": "J.C. Robinson (1768–1908)",
+   "role": "painter",
+   "attr": "J.C. Robinson",
+   "birth_year": "1768",
+   "death_year": "1908"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/262acb26-a8e4-47c7-9321-042462f95502/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

@@ -1,0 +1,49 @@
+{
+ "id": "NGA34126",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1947.17.78",
+ "url": "https://www.nga.gov/artworks/34126-thomas-w-dyott",
+ "title": "Thomas W. Dyott",
+ "date": "c. 1836",
+ "y0": 1836,
+ "y1": 1836,
+ "culture": [
+  "American"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 75.5 x 63.5 cm (29 3/4 x 25 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.755,
+   "width": 0.635
+  }
+ },
+ "desc": "The image shows an older man with a composed expression and grey hair wearing circular spectacles, a dark coat, and a cravat tied around his neck. He is facing slightly to the right and looking towards the viewer. The background is dark and unobtrusive.",
+ "prov": [
+  "Ferdinand J. Dreer [1812-1902], Philadelphia; (his estate sale, Stan. V. Henkels, Philadelphia, 6 June 1913, no. 93, as _Dr. F. W. Dyott_ by Nagle [sic]); Thomas B. Clarke [1848-1931], New York; his estate; sold as part of the Clarke collection 29 January 1936, through (M. Knoedler & Co., New York), to The A.W. Mellon Educational and Charitable Trust, Pittsburgh; gift 1947 to NGA."
+ ],
+ "ins": [],
+ "exh": [
+  "Exhibition of Portraits by Early American Artists, The Union League Club, New York, March 1922, no. 23.",
+  "Exhibition of Portraits by John Neagle, The Pennsylvania Academy of the Fine Arts, Philadelphia, 1925, no. 122.",
+  "Portraits by Early American Artists of the Seventeenth, Eighteenth and Nineteenth Centuries, Collected by Thomas B. Clarke, Philadelphia Museum of Art, 1928-1931, unnumbered and unpaginated catalogue.",
+  "Inaugural Exhibition: American Portraits, The Art Museum, Duke University, Durham, North Carolina, 1969, no cat."
+ ],
+ "dyk": "",
+ "credit": "Andrew W. Mellon Collection",
+ "creators": [
+  {
+   "description": "John Neagle (1796–1865)",
+   "role": "painter",
+   "attr": "John Neagle",
+   "birth_year": "1796",
+   "death_year": "1865"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/e051c489-8d9b-4709-b913-ee230e25a71d/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

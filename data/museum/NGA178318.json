@@ -1,0 +1,50 @@
+{
+ "id": "NGA178318",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "2015.19.44",
+ "url": "https://www.nga.gov/artworks/178318-square-in-paris",
+ "title": "Square in Paris",
+ "date": "n.d.",
+ "y0": 1850,
+ "y1": 1924,
+ "culture": [
+  "French"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 59.69 × 80.01 cm (23 1/2 × 31 1/2 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.5969,
+   "width": 0.8001
+  }
+ },
+ "desc": "The image shows a city street with grand old buildings, tree-lined sidewalks, and people going about their day. The architecture is detailed and rises into the sky. The brushstrokes are expressive, capturing movement. The color palette is soft with muted tones and hints of red. People walk and converse close by, while a horse-drawn carriage is seen in the distance.",
+ "prov": [
+  "(Boussod Valadon et Cie, Paris); William A. Clark [1839-1925], New York; bequest April 1926 to the Corcoran Gallery of Art, Washington; acquired 2015 by the National Gallery of Art."
+ ],
+ "ins": [
+  "lower left: J. F. Raffaelli"
+ ],
+ "exh": [
+  "Loan to the Chevy Chase Club, Maryland, 1970.",
+  "The William A. Clark Collection, Corcoran Gallery of Art, Washington, 26 April - 16 July 1978, unnumbered catalogue.",
+  "A Passion for Nature: Landscape Painting from 19th Century France, Art Gallery of Alberta, Edmonton, 15 October 2011 - 20 February 2012, no catalogue."
+ ],
+ "dyk": "",
+ "credit": "Corcoran Collection (William A. Clark Collection, 1926)",
+ "creators": [
+  {
+   "description": "Jean François Raffaëlli (1850–1924)",
+   "role": "painter",
+   "attr": "Jean François Raffaëlli",
+   "birth_year": "1850",
+   "death_year": "1924"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/a555a8ba-5b28-4e35-89db-b43b87264253/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

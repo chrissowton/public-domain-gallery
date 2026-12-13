@@ -1,0 +1,51 @@
+{
+ "id": "NGA1097",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1942.8.3",
+ "url": "https://www.nga.gov/artworks/1097-leslie-pease-barnum",
+ "title": "Leslie Pease Barnum",
+ "date": "1876",
+ "y0": 1876,
+ "y1": 1876,
+ "culture": [
+  "American"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 56 x 46 cm (22 1/16 x 18 1/8 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.56,
+   "width": 0.46
+  }
+ },
+ "desc": "The image shows a man with a full beard and mustache wearing a black garment with a white ruffled collar. He is looking directly at the viewer and positioned to the left, with a dark background behind him.",
+ "prov": [
+  "The sitter [1846-1915]; by inheritance to his sister, Louise Barnum Robbins, Adrian, Michigan; by inheritance 1918 to the sitter's niece, Mrs. Arthur L. Fuller, Chicago; Richard Creifelds; sold 13 February 1919 to Thomas B. Clarke [1848-1931], New York; his estate; sold as part of the Clarke collection 29 January 1936, through (M. Knoedler & Co., New York), to The A. W. Mellon Educational and Charitable Trust, Pittsburgh; gift 1942 to NGA."
+ ],
+ "ins": [],
+ "exh": [
+  "Exhibition of Portraits by Early American Portrait Painters, The Union League Club, New York, February 1924, no. 11.",
+  "Portraits by Early American Artists of the Seventeenth, Eighteenth and Nineteenth Centuries, Collected by Thomas B. Clarke, Philadelphia Museum of Art, 1928-1931, unnumbered and unpaginated catalogue.",
+  "American Paintings, National Gallery of Art, Washington, D.C., 1943.",
+  "American Paintings from the Collection of the National Gallery of Art, Washington, D.C., 1953.",
+  "American Paintings from the Collection of the National Gallery of Art, Washington, D.C., 1955.",
+  "American Painting, Art Resources Traveler (Artmobile), Illinois, 1967."
+ ],
+ "dyk": "",
+ "credit": "Andrew W. Mellon Collection",
+ "creators": [
+  {
+   "description": "Frank Duveneck (1848–1919)",
+   "role": "painter",
+   "attr": "Frank Duveneck",
+   "birth_year": "1848",
+   "death_year": "1919"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/d4a69099-913e-4403-aa45-9008d53e4ff1/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

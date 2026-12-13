@@ -1,0 +1,53 @@
+{
+ "id": "NGA46615",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1963.10.140",
+ "url": "https://www.nga.gov/artworks/46615-judgment-of-paris",
+ "title": "Judgment of Paris",
+ "date": "1925",
+ "y0": 1925,
+ "y1": 1925,
+ "culture": [
+  "French"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 131.2 x 162.6 cm (51 5/8 x 64 in.)",
+ "dims": {
+  "unframed": {
+   "height": 1.3119999999999998,
+   "width": 1.626
+  }
+ },
+ "desc": "This is a painting of a pastoral scene with animals, a watermill, and a bridge. The artwork features a rural landscape with lush greenery and a serene setting. Elements include a watermill, animals such as cows and a dog, and a horse-drawn cart crossing a stone bridge in the background. The painting uses soft, earthy tones and swirling brushstrokes to create a vibrant yet calming atmosphere.",
+ "prov": [
+  "From the artist to (Galerie Étienne Bignou, Paris and New York); sold 20 November 1930 to Chester Dale [1883-1962], New York; bequest 1963 to NGA."
+ ],
+ "ins": [
+  "lower right: dufresne"
+ ],
+ "exh": [
+  "A Century of French Painting,organized by Alex Reid & Lefèvre and held at McLellan Galleries, Glasgow, May 1927, no. 49. [1]",
+  "Paintings by Charles Dufresne, Alex Reid and Lefèvre, London, March-April 1927. [2]",
+  "Cent ans de peintre française, E. J. van Wisselingh & Co, Amsterdam, April-May 1928. ",
+  "30 ans de peinture française, Galerie Le Centaure, Brussels, June 1930.",
+  "Twentieth Century French Paintings from the Chester Dale Collection, Art Institute of Chicago, 1943-1952 (extended loan), unnumbered catalogue, repro. p. 25",
+  "Twentieth Century French Paintings from the Chester Dale Collection, National Gallery of Art, Washington, 1952, no. 26, repro."
+ ],
+ "dyk": "",
+ "credit": "Chester Dale Collection",
+ "creators": [
+  {
+   "description": "Charles Georges Dufresne (1876–1938)",
+   "role": "painter",
+   "attr": "Charles Georges Dufresne",
+   "birth_year": "1876",
+   "death_year": "1938"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/73441ea2-ccac-4947-9728-c7c6624b442f/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

@@ -1,0 +1,53 @@
+{
+ "id": "NGA43440",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1955.11.9",
+ "url": "https://www.nga.gov/artworks/43440-eaton-family-memorial",
+ "title": "Eaton Family Memorial",
+ "date": "1831",
+ "y0": 1831,
+ "y1": 1831,
+ "culture": [
+  "American"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 55.6 x 39.4 cm (21 7/8 x 15 1/2 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.556,
+   "width": 0.39399999999999996
+  }
+ },
+ "desc": "The image shows a scene with a weeping figure near a gravestone under a willow tree, a white horse attached to a cart on a path, and a distant townscape with a church steeple. The setting sun casts warm colors over the sky, with unique cloud formations and birds flying. The color palette consists of warm and cool tones.",
+ "prov": [
+  "Recorded as from New Hampshire. (Edith Gregor Halpert, American Folk Art Gallery, New York); sold 1949 to Edgar William and Bernice Chrysler Garbisch; gift 1955 to NGA."
+ ],
+ "ins": [
+  "on base of memorial: S.J. Sc 1831; on memorial: to the Memory of / Ednah Eaton- / who died December 22nd / 1797, AEt. 3 years- / Samuel Eaton- / [w]ho Died October 6th 1803, / [] 3 years- / [M]ehitable Eaton / [w]ho died April 12th 1819- / 12 Years- / Lucy Eaton- / who died August 14th / 1830- / AEt 40 years- / Sleep on, my Children, sleep; across top reverse (no longer visible, photograph in object file [1955.11.9] in NGA curatorial records): Painted AD 1831 in Plaistow, N, Hampshire / by Samuel Jordan; lower right reverse in pseudo-Greek: Samuel Jordan of Boston / painted AD 1831 / Aged 27 / in God's Name / Adieu.; lower left reverse, below a shooting star and a half-fallen cross, in pseudo-Greek: Christ our Trust"
+ ],
+ "exh": [
+  "American Primitive Paintings from the Collection of Edgar William and Bernice Chrysler Garbisch, Part I, National Gallery of Art, Washington, 1954, no. 66.",
+  "American Primitive Paintings, National Gallery of Art, Washington, D.C., 1955 (temporary replacement for another painting for part of exhibition).",
+  "American Folk Art: Tour in the Arkansas Artmobile Bicentennial Exhibition, traveling exhibition organized by the Arkansas Arts Center, Little Rock, 1975-1976, no cat.",
+  "Scenes of Folk Art, Wurttembergischer Kunstverein, Stuttgart, West Germany, 1981, no cat.",
+  "American Naive Paintings from the National Gallery of Art (NGA National Lending Service exhibition), Telfair Academy of Arts and Sciences, Savannah, Georgia, 1993.",
+  "American Naive Paintings from the National Gallery of Art (NGA National Lending Service exhibition), Art Museum of South Texas, Corpus Christi, 1993-1994."
+ ],
+ "dyk": "",
+ "credit": "Gift of Edgar William and Bernice Chrysler Garbisch",
+ "creators": [
+  {
+   "description": "Samuel Jordan (1803–1836)",
+   "role": "painter",
+   "attr": "Samuel Jordan",
+   "birth_year": "1803",
+   "death_year": "1836"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/05d4d89e-55ca-4a9e-9e0b-fad84db8ce05/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

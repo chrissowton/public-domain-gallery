@@ -1,0 +1,51 @@
+{
+ "id": "NGA41584",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1952.2.5",
+ "url": "https://www.nga.gov/artworks/41584-portrait-of-a-man",
+ "title": "Portrait of a Man",
+ "date": "c. 1470",
+ "y0": 1470,
+ "y1": 1470,
+ "culture": [
+  "Italian"
+ ],
+ "tech": "tempera on hardboard transferred from canvas transferred from panel",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 24.2 x 19.1 cm (9 1/2 x 7 1/2 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.242,
+   "width": 0.191
+  }
+ },
+ "desc": "This painting shows a portrait of a man. His head is turned to the left. He has light skin, a straight nose, a soft jawline, and pale lips in a neutral expression. He has closely cropped brown hair mostly covered by a black cap. He wears a red garment with a high gray-and-white collar. The background is a textured, muted blue.",
+ "prov": [
+  "Gaál, Balaton Földvár, Hungary, before 1906; Dr. Ludwig Keleman, Budapest; sold 1929 by his widow to (Jacques Seligmann & Co., Inc., Paris and New York); sold May 1950 to the Samuel H. Kress Foundation, New York; gift 1952 to NGA."
+ ],
+ "ins": [],
+ "exh": [
+  "Masterpieces of Art. European Paintings and Sculpture from 1300-1800, New York World's Fair, 1939, no. 233, as Portrait of Janus Pannonius (Presumed)",
+  "Twenty-Second Loan Exhibition of Old Masters. Masterpieces of Art from European and American Collections, Detroit Institute of Arts, 1941, no. 39, as Portrait of Janus Pannonius (Presumed).",
+  "Early European Paintings, Society of the Four Arts, Palm Beach, 1949, no. 19, as Assumed Portrait of James Pannonius.",
+  "Paintings of Italian Masters from the Collections of U.S.A. Museums, State Hermitage Museum, Leningrad; Pushkin Museum, Moscow; The Kiev Museum of Western and Eastern Art, 1979 (organized by the Armand Hammer Foundation, Los Angeles).",
+  "Andrea Mantegna, Royal Academy of Arts, London; The Metropolitan Museum of Art, New York, 1992, no. 99, repro. (shown only in New York).",
+  "Mantegna a Mantova, 1460-1506, Fruttiere di Palazzo Te, Mantua, 2006-2007, no. 1, repro."
+ ],
+ "dyk": "",
+ "credit": "Samuel H. Kress Collection",
+ "creators": [
+  {
+   "description": "Andrea Mantegna (1431–1506)",
+   "role": "painter",
+   "attr": "Andrea Mantegna",
+   "birth_year": "1431",
+   "death_year": "1506"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/2540c5bf-5185-4c7e-b3f6-f0244ba1a0ec/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

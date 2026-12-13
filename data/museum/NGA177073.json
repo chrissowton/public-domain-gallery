@@ -1,0 +1,50 @@
+{
+ "id": "NGA177073",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "2015.19.112",
+ "url": "https://www.nga.gov/artworks/177073-self-portrait",
+ "title": "Self-Portrait",
+ "date": "1850",
+ "y0": 1850,
+ "y1": 1850,
+ "culture": [
+  "American"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 76.84 × 63.98 cm (30 1/4 × 25 3/16 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.7684000000000001,
+   "width": 0.6397999999999999
+  }
+ },
+ "desc": "This artwork is a half-length portrait of an older man positioned facing slightly to his left. He has curly gray hair and prominent eyebrows. He is wearing a dark, formal suit with a high-collared shirt and a cravat. The background features dark red and brown tones. The lighting highlights the subject's facial features and the texture of his clothing.",
+ "prov": [
+  "William Wilson Corcoran [1798-1888], Washington; gift 10 May 1869 to the Corcoran Gallery of Art, Washington; acquired 2015 by the National Gallery of Art."
+ ],
+ "ins": [
+  "reverse: Portrait of Thos. Sully, the Artist, Painted by Himself  1850"
+ ],
+ "exh": [
+  "Exhibition of Early American Paintings, Miniatures, and Silver, National Gallery of Art (now Smithsonian American Art Museum), Washington, 1926, no. 76.",
+  "Tribute to W. W. Corcoran, George Washington University, Washington, October 1952.",
+  "Past and Present: 250 Years of American Art, Corcoran Gallery of Art, Washington, 15 April - 30 September 1966, unpublished checklist."
+ ],
+ "dyk": "",
+ "credit": "Corcoran Collection (Gift of William Wilson Corcoran, 1869)",
+ "creators": [
+  {
+   "description": "Thomas Sully (1783–1872)",
+   "role": "painter",
+   "attr": "Thomas Sully",
+   "birth_year": "1783",
+   "death_year": "1872"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/0f52755d-9ee5-4f0e-a165-5356c1829a58/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}
