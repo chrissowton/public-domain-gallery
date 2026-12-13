@@ -679,7 +679,7 @@ body.showVisit #visit{display:flex}
 
     </details>
     <section class="nbs" id="secRooms"><div id="roomTabs" role="tablist" aria-label="Rooms"></div>
-     <div id="roomsWrap"><div id="bpBox"><div class="bph"><h3 class="hand">Floor plan</h3><span class="bphb"><button type="button" class="bpb main" data-addroom>＋ Add room</button><button type="button" class="bpb" data-pan="big" id="panBig" title="Make the plan larger" aria-label="Make the plan larger">⤢</button><button type="button" class="bpb" data-pan="bp" id="panBp" title="Minimise the plan" aria-label="Minimise the plan">—</button></span></div>
+     <div id="roomsWrap"><div id="bpBox"><div class="bph"><h3 class="hand">Room blueprint</h3><span class="bphb"><button type="button" class="bpb main" data-addroom>＋ Add room</button><button type="button" class="bpb" data-pan="big" id="panBig" title="Make the plan larger" aria-label="Make the plan larger">⤢</button><button type="button" class="bpb" data-pan="bp" id="panBp" title="Minimise the plan" aria-label="Minimise the plan">—</button></span></div>
           <p id="bpWarn" class="bpwarn" hidden></p>
      <svg id="bp" role="img" aria-label="Floor plan of your gallery"></svg></div>
      <div id="rp"></div></div>
@@ -1502,7 +1502,7 @@ function renderBP(){
  if(BPX)for(const p of BPX)corners.push(p);
  let x0=Math.min(...corners.map(c=>c[0])),x1=Math.max(...corners.map(c=>c[0])),y0=Math.min(...corners.map(c=>c[1])),y1=Math.max(...corners.map(c=>c[1])),bw=Math.max(1,x1-x0),bh=Math.max(1,y1-y0),m=26;
  if(BPFZ){x0=BPFZ.x0;y0=BPFZ.y0;y1=y0+BPFZ.bh;bw=BPFZ.bw;bh=BPFZ.bh}
- const sc=BPFZ?BPFZ.sc:Math.max(3,Math.min((Wpx-2*m)/bw,(Hav-2*m)/bh,40)),Wv=Math.max(Wpx,Math.round(bw*sc+2*m)),ox=Math.max(0,(Wv-(bw*sc+2*m))/2),oy=Math.max(0,(Hav-(bh*sc+2*m))/2),T=(pt)=>[m+ox+(pt[0]-x0)*sc,m+oy+(pt[1]-y0)*sc];
+ const sc=BPFZ?BPFZ.sc:Math.max(1,Math.min((Wpx-2*m)/bw,(Hav-2*m)/bh,40)),Wv=Wpx,ox=BPFZ?BPFZ.ox:Math.max(0,(Wv-(bw*sc+2*m))/2),oy=BPFZ?BPFZ.oy:Math.max(0,(Hav-(bh*sc+2*m))/2),T=(pt)=>[m+ox+(pt[0]-x0)*sc,m+oy+(pt[1]-y0)*sc];
  const f=v=>v.toFixed(1);let g=`<defs><pattern id="bph" width="7" height="7" patternUnits="userSpaceOnUse"><path d="M0 7L7 0" stroke="#23364f" stroke-width=".5" opacity=".35"/></pattern></defs>`;
  const bad=new Set(),rcs=rc.map(r=>{const c=[r.P(-r.W/2,0),r.P(r.W/2,0),r.P(r.W/2,r.D),r.P(-r.W/2,r.D)],m=[(c[0][0]+c[2][0])/2,(c[0][1]+c[2][1])/2];return c.map(p=>[m[0]+(p[0]-m[0])*.9,m[1]+(p[1]-m[1])*.9])});
  for(let i=0;i<rcs.length;i++)for(let j=i+1;j<rcs.length;j++)if(polysHit(rcs[i],rcs[j])){bad.add(i);bad.add(j)}
@@ -1524,7 +1524,7 @@ function renderBP(){
   g+=`<text x="${f(ctr[0])}" y="${f(ctr[1])}" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="${on?16:14}" fill="${col}" stroke="#fff" stroke-width="5" paint-order="stroke" stroke-linejoin="round" pointer-events="none">${k+1}. ${esc(nm)}</text><g class="inf"><title>${esc(info)}</title><circle cx="${f(ic[0]+(ic[0]<ctr[0]?11:-11))}" cy="${f(ic[1]+11)}" r="8" fill="#fff" stroke="${col}" stroke-width="1.5"/><text x="${f(ic[0]+(ic[0]<ctr[0]?11:-11))}" y="${f(ic[1]+15)}" text-anchor="middle" font-size="12" font-weight="800" fill="${col}" pointer-events="none">i</text></g><title>${esc(info)}</title></g>`}
  const s0=T(rc[0].P(0,0));g+=`<path d="M${f(s0[0])} ${f(s0[1]-18)}v14m-5-5l5 5l5-5" stroke="#c0392b" stroke-width="2" fill="none"/><text x="${f(s0[0]+9)}" y="${f(s0[1]-10)}" font-family="Nunito,sans-serif" font-weight="700" font-size="16" fill="#c0392b">in</text>`;
  BPG={rg,T,sc,x0,y0,m,lays,bw,bh,ox,oy};g+=bpHandles(rg,lays,T,f);
- const Hpx=Math.max(Hav,Math.round((y1-y0)*sc+2*m));svg.setAttribute("viewBox",`0 0 ${Wv} ${Hpx}`);svg.style.height=Hpx+"px";svg.style.width=Wv+"px";svg.innerHTML=g}
+ const Hpx=Hav;svg.setAttribute("viewBox",`0 0 ${Wv} ${Hpx}`);svg.style.height=Hpx+"px";svg.style.width=Wv+"px";svg.innerHTML=g}
 // drag a picture from the room list onto another room on the plan
 $("bp").addEventListener("dragover",e=>{const g=e.target.closest&&e.target.closest(".rm");for(const x of $("bp").querySelectorAll(".rm"))x.classList.toggle("dropon",x===g);if(g)e.preventDefault()});
 $("bp").addEventListener("dragleave",()=>{for(const x of $("bp").querySelectorAll(".rm"))x.classList.remove("dropon")});
@@ -1553,25 +1553,22 @@ const WALL_HINT=(w,first)=>({L:"Standing in the room, the entrance is on your le
 function renderRoom(){
  const k=act,R=G.rooms[k];if(!R){$("rp").innerHTML="";return}
  const last=R.items.length?isLastRoom(R):k===G.rooms.length-1,first=R.items.length?isFirstRoom(R):k===0,lay=layoutRoom(R,G,last);
- const wl=ARRI.wall,len=wallLen(lay,wl),inner=Math.max(240,($("rp").clientWidth||420)-26-26),s=Math.min(120,Math.max(Math.min(inner/len,(innerHeight*.36)/lay.ST.H),14));ARRI.s=s;
+ const wl=ARRI.wall,len=wallLen(lay,wl),inner=Math.max(240,($("rp").clientWidth||420)-26-26),s=Math.min(120,Math.max(Math.min(inner/len,(innerHeight*.52)/lay.ST.H),14));ARRI.s=s;
  const pre=PRESETS(),q=ARRI.q.toLowerCase();
  let setsHTML="";if(ARRI.sets){const groups={};for(const p of pre){const g=p.label.replace(/^.*\((.*)\)$/,"$1");const txt=(p.R.name+" "+g+" "+p.R.items.map(id=>BY[id]?BY[id].a||"":"").join(" ")).toLowerCase();if(q&&!txt.includes(q))continue;(groups[g]=groups[g]||[]).push(p)}
   const gs=Object.keys(groups);setsHTML=`<div class="sets"><input data-setq placeholder="Search sets: artist, subject, gallery…" value="${esc(ARRI.q)}" aria-label="Search ready-made sets"><div class="sl">${gs.length?gs.map(g=>`<div class="sg">${esc(g.replace(/^The /,""))}</div>`+groups[g].map(p=>`<button class="si" data-set="${p.k}"><span class="mi">${p.R.items.filter(id=>BY[id]).slice(0,3).map(id=>`<img src="${th(id)}" alt="">`).join("")}</span><span>${esc(p.R.name)}</span><small>${p.R.items.filter(id=>BY[id]).length}</small></button>`).join("")).join(""):`<div class="none">No sets match “${esc(ARRI.q)}”.</div>`}</div></div>`}
  const mvTitle=ARRI.mv&&BY[ARRI.mv]?BY[ARRI.mv].t:"";
  $("rp").innerHTML=`<div class="top"><input value="${esc(R.name)}" data-name maxlength="40" aria-label="Room name" placeholder="Room ${k+1}">${G.rooms.length>1?`<button class="ic" data-del aria-label="Remove this room" title="Remove this room">🗑</button>`:""}</div>
-  <section class="rwalls"><div class="sech"><h3>✥ Arrange the walls</h3><span class="rst">${R.pos?"Arranged by hand":"Arranged automatically"}</span><button type="button" class="fold" data-pan="walls"></button></div>
-   <div class="wsw" role="group" aria-label="Choose a wall">${["L","R","E","F"].map(w=>`<button type="button" data-wsel="${w}" aria-pressed="${w===wl}">${WALL_NAME[w]}</button>`).join("")}</div><div class="welev">${wallHTML(lay,R,wl,s,last,first)}</div>
-   <p class="bad" hidden>Some paintings overlap each other, the door or a panel (outlined in red).</p>
-   <p class="fnote">Drag a painting to move it along or up the wall. Drag it onto another wall on the plan to move it there. Arrow keys nudge a selected painting by 10 cm.</p>
-   <div class="rwrow">${roomPlanSVG(lay,R,last,first)}<div class="rwside"><b>${WALL_NAME[wl]}</b><small>${WALL_HINT(wl,first)} Click a wall on the plan to see it.</small>
-    <div class="dims"><div><span>Length</span><button data-dim="len:-1" aria-label="Shorter">−</button><b>${lay.D.toFixed(1)} m</b><button data-dim="len:1" aria-label="Longer">+</button></div>
+  <section class="sec struct"><div class="dims inl"><div><span>Length</span><button data-dim="len:-1" aria-label="Shorter">−</button><b>${lay.D.toFixed(1)} m</b><button data-dim="len:1" aria-label="Longer">+</button></div>
      <div><span>Width</span><button data-dim="wd:-0.5" aria-label="Narrower">−</button><b>${lay.W.toFixed(1)} m</b><button data-dim="wd:0.5" aria-label="Wider">+</button></div>
-     <div><span>Height</span><button data-dim="ht:-0.2" aria-label="Lower ceiling">−</button><b>${lay.ST.H.toFixed(1)} m</b><button data-dim="ht:0.2" aria-label="Higher ceiling">+</button></div></div></div></div>
-   <div class="rwbtns"><label class="feat"><input type="checkbox" data-sky ${R.sky?"checked":""}> Skylight in this room</label><label class="feat"><input type="checkbox" data-win ${R.win?"checked":""}> High windows</label><label class="feat">After this room the route <select data-turn><option value="">goes straight on</option><option value="L"${R.turn==="L"?" selected":""}>turns left</option><option value="R"${R.turn==="R"?" selected":""}>turns right</option></select></label></div>
-   <div class="rwbtns">${R.pos?`<button data-auto>↺ Back to automatic</button>`:""}<button data-arr>Hanging style, frames, lighting, introduction · all walls…</button></div></section>
+     <div><span>Height</span><button data-dim="ht:-0.2" aria-label="Lower ceiling">−</button><b>${lay.ST.H.toFixed(1)} m</b><button data-dim="ht:0.2" aria-label="Higher ceiling">+</button></div></div>
+   <div class="rwbtns"><label class="feat"><input type="checkbox" data-sky ${R.sky?"checked":""}> Skylight</label><label class="feat"><input type="checkbox" data-win ${R.win?"checked":""}> High windows</label><label class="feat">After this room the route <select data-turn><option value="">goes straight on</option><option value="L"${R.turn==="L"?" selected":""}>turns left</option><option value="R"${R.turn==="R"?" selected":""}>turns right</option></select></label></div></section>
+  <section class="rwalls"><div class="sech"><h3>✥ Arrange the walls</h3><span class="rst">${R.pos?"Arranged by hand":"Arranged automatically"}</span><span class="rwb">${R.pos?`<button data-auto type="button">↺ Automatic</button>`:""}<button data-arr type="button">Hanging style, frames, lighting…</button></span><button type="button" class="fold" data-pan="walls"></button></div>
+   <div class="rwtop"><div class="wsw" role="group" aria-label="Choose a wall">${["L","R","E","F"].map(w=>`<button type="button" data-wsel="${w}" aria-pressed="${w===wl}">${WALL_NAME[w]}</button>`).join("")}</div>${roomPlanSVG(lay,R,last,first)}</div><div class="welev">${wallHTML(lay,R,wl,s,last,first)}</div>
+   <p class="bad" hidden>Some paintings overlap each other, the door or a panel (outlined in red).</p></section>
   <section class="sec picsec"><div class="sech"><h3>Pictures <small style="font-weight:400;color:var(--mute)">${R.items.length} of ${MAXP}</small></h3><span class="addbtns"><button class="setbtn main" data-addp type="button">＋ Add pictures</button><button class="setbtn" data-sets type="button">Ready-made sets</button><button type="button" class="fold" data-pan="pics"></button></span></div>${setsHTML}
    ${ARRI.mv&&R.items.includes(ARRI.mv)?`<div class="mvmenu"><span>Move “${esc(mvTitle.length>40?mvTitle.slice(0,39)+"…":mvTitle)}” to</span>${G.rooms.map((r,i)=>i===k?"":`<button data-mvto="${i}">${esc(r.name||"Room "+(i+1))}</button>`).join("")}${G.rooms.length<MAXR?`<button data-mvto="new">+ A new room</button>`:""}<button data-mvx>Cancel</button></div>`:""}
-   <div class="thumbs">${R.items.length?R.items.map((id,j)=>{const r=BY[id];if(!r)return"";return `<div class="t" draggable="true" data-tid="${id}" title="${esc(r.t+" — "+(r.a||""))}"><img src="${th(id)}" alt="${esc(r.t)}" draggable="false"><div class="c"><button data-mv="${j}:-1" aria-label="Move earlier">‹</button><button data-mvr="${id}" aria-label="Move to another room" title="Move to another room">⇄</button><button data-rm="${j}" aria-label="Remove">×</button><button data-mv="${j}:1" aria-label="Move later">›</button></div></div>`}).join(""):`<div class="empty">Use + on pictures in the library to hang them here, or fill the room with a ready-made set.</div>`}</div></section>
+   <div class="thumbs">${R.items.length?R.items.map((id,j)=>{const r=BY[id];if(!r)return"";return `<div class="t" draggable="true" data-tid="${id}" title="${esc(r.t+" — "+(r.a||""))}"><img src="${th(id)}" alt="${esc(r.t)}" draggable="false"><div class="c"><button data-mv="${j}:-1" aria-label="Move earlier">‹</button><button data-mvr="${id}" aria-label="Move to another room" title="Move to another room">⇄</button><button data-rm="${j}" aria-label="Remove">×</button><button data-mv="${j}:1" aria-label="Move later">›</button></div></div>`}).join(""):""}</div></section>
   <section class="sec"><div><span class="lbl">How this room is hung</span><select data-hang><option value="">Same as the gallery (${HANG_NAME[G.hang||"classic"].toLowerCase()})</option>${HANG_LIST.map(([v,t])=>`<option value="${v}"${R.hang===v?" selected":""}>${t}</option>`).join("")}</select></div>
   <div><span class="lbl">Wall colour</span><div class="sw" role="group" aria-label="Wall colour">${COLORS.map(([nm,c],i)=>`<button style="background:${c}" aria-pressed="${R.c===i}" data-col="${i}" aria-label="${nm}" title="${nm}"></button>`).join("")}</div></div></section>`;
  const wb=$("rp").querySelector(".welev");if(wb&&markBad(wb))$("rp").querySelector(".rwalls .bad").hidden=false;applyPan()}
@@ -1645,7 +1642,7 @@ function bpCands(k){const out=[];const n=G.rooms.length;if(k<1)return out;
 (function(){const bp=$("bp");
  const q=e=>{const G_=BPG,pt=bp.createSVGPoint();pt.x=e.clientX;pt.y=e.clientY;const l=pt.matrixTransform(bp.getScreenCTM().inverse());return[(l.x-G_.m-G_.ox)/G_.sc+G_.x0,(l.y-G_.m-G_.oy)/G_.sc+G_.y0]};
  bp.addEventListener("pointerdown",e=>{const h=e.target.closest("[data-h]");if(!h||!BPG)return;e.preventDefault();BPD={h:h.dataset.h,k:act};try{bp.setPointerCapture(e.pointerId)}catch(_){}
-  if(BPD.h==="mv"){BPD.cands=bpCands(act);BPX=BPD.cands.flatMap(c=>c.pts);BPD.pick=null}else BPFZ={x0:BPG.x0,y0:BPG.y0,sc:BPG.sc,bw:BPG.bw,bh:BPG.bh};renderBP()});
+  if(BPD.h==="mv"){BPD.cands=bpCands(act);BPX=BPD.cands.flatMap(c=>c.pts);BPD.pick=null}else BPFZ={x0:BPG.x0,y0:BPG.y0,sc:BPG.sc,bw:BPG.bw,bh:BPG.bh,ox:BPG.ox,oy:BPG.oy};renderBP()});
  bp.addEventListener("pointermove",e=>{if(!BPD||!BPG)return;const p=q(e),g=BPG.rg[BPD.k];if(!g)return;const d=[p[0]-g.o[0],p[1]-g.o[1]],ly=d[0]*g.h[0]+d[1]*g.h[1],lx=d[0]*g.perp[0]+d[1]*g.perp[1];
   if(BPD.h==="len"){const want=Math.round(ly*2)/2,cur=BPG.lays[BPD.k].D;if(Math.abs(want-cur)>.01)stepDim(BPD.k,"len",want-cur,true)}
   else if(BPD.h==="wr"||BPD.h==="wl"){const want=Math.round(Math.abs(lx)*4)/2,cur=BPG.lays[BPD.k].W;if(Math.abs(want-cur)>.01)stepDim(BPD.k,"wd",want-cur,true)}
@@ -1666,10 +1663,10 @@ function applyPan(){try{localStorage.setItem("gm-pan",JSON.stringify(PAN))}catch
  const rw=$("roomsWrap");rw.classList.toggle("bp-min",!!PAN.bp);rw.classList.toggle("bp-big",!!PAN.big&&!PAN.bp);
  $("rp").classList.toggle("f-walls",!!PAN.walls);$("rp").classList.toggle("f-pics",!!PAN.pics);$("secStart").classList.toggle("fold",!!PAN.setup);
  for(const b of document.querySelectorAll("[data-pan]")){const k=b.dataset.pan,on=!!PAN[k];b.setAttribute("aria-pressed",on);
-  if(k==="bp"){b.textContent=on?"＋":"—";b.title=on?"Show the floor plan":"Minimise the plan";b.setAttribute("aria-label",b.title)}
-  else if(k==="big"){b.textContent=on?"⤡":"⤢";b.title=on?"Make the plan smaller":"Make the plan larger";b.setAttribute("aria-label",b.title)}
+  if(k==="bp"){b.textContent=on?"▸ Restore":"▾ Smaller";b.title=on?"Restore the blueprint to half width":"Make the blueprint a quarter of the width";b.setAttribute("aria-label",b.title)}
+  else if(k==="big"){b.textContent=on?"⤡ Restore":"⤢ Larger";b.title=on?"Restore the blueprint to half width":"Make the blueprint three quarters of the width";b.setAttribute("aria-label",b.title)}
   else{b.textContent=on?"＋ Show":"— Hide";b.title=on?"Show this part":"Minimise this part"}}}
-document.addEventListener("click",e=>{let t;if(t=e.target.closest("[data-pan]")){const k=t.dataset.pan;PAN[k]=!PAN[k];if(k==="big"&&PAN.big)PAN.bp=false;applyPan();if(k==="bp"||k==="big")renderBP();return}
+document.addEventListener("click",e=>{let t;if(t=e.target.closest("[data-pan]")){const k=t.dataset.pan;PAN[k]=!PAN[k];if(k==="big"&&PAN.big)PAN.bp=false;if(k==="bp"&&PAN.bp)PAN.big=false;applyPan();if(k==="bp"||k==="big")renderBP();return}
  if(t=e.target.closest("[data-addroom]")){openAR()}});
 $("crLink").onclick=()=>$("credits").classList.add("show");$("crX").onclick=()=>$("credits").classList.remove("show");$("credits").addEventListener("click",e=>{if(e.target===$("credits"))$("credits").classList.remove("show")});
 function addRoomQuiet(){G.rooms.push({name:"Room "+["one","two","three","four","five","six","seven","eight"][G.rooms.length],c:G.rooms.length%COLORS.length,items:[]})}
@@ -1689,7 +1686,7 @@ function renderPlan(){
  $("rN").textContent=G.rooms.length+(G.rooms.length>1?" rooms":" room");
  $("rMinus").disabled=G.rooms.length<=1;$("rPlus").disabled=G.rooms.length>=MAXR;
  renderBP();renderRoom();renderTabs()}
-{let lw=0,lh=0;new ResizeObserver(()=>{const b=$("bpBox"),w=b.clientWidth,h=b.clientHeight;if(Math.abs(w-lw)>2||Math.abs(h-lh)>2){lw=w;lh=h;renderBP()}}).observe($("bpBox"));let rw=0;new ResizeObserver(()=>{const w=$("rp").clientWidth;if(Math.abs(w-rw)>8){rw=w;renderRoom()}}).observe($("rp"))}
+{let lw=0,lh=0;new ResizeObserver(()=>{const b=$("bpBox"),w=b.clientWidth,h=b.clientHeight;if(!BPD&&(Math.abs(w-lw)>2||Math.abs(h-lh)>2)){lw=w;lh=h;renderBP()}}).observe($("bpBox"));let rw=0;new ResizeObserver(()=>{const w=$("rp").clientWidth;if(Math.abs(w-rw)>8){rw=w;renderRoom()}}).observe($("rp"))}
 function addRoom(){if(G.rooms.length>=MAXR)return;G.rooms.push({name:"Room "+["one","two","three","four","five","six","seven","eight"][G.rooms.length],c:G.rooms.length%COLORS.length,items:[]});act=G.rooms.length-1;changed()}
 $("rPlus").onclick=openAR;
 $("rMinus").onclick=e=>{if(G.rooms.length<=1)return;const L=G.rooms[G.rooms.length-1];if(L.items.length&&!e.currentTarget.dataset.sure){const b=e.currentTarget;b.dataset.sure=1;toast(`The last room has ${L.items.length} picture${L.items.length>1?"s":""}. Press − again to remove it.`);setTimeout(()=>delete b.dataset.sure,3000);return}delete e.currentTarget.dataset.sure;G.rooms.pop();changed()};
@@ -3176,8 +3173,8 @@ renderPlan();
 .bpb,.fold{font:700 14px Nunito,sans-serif;padding:6px 10px;border:1.5px solid #23364f;border-radius:6px;background:#fff;color:#23364f;cursor:pointer;min-height:34px}.bpb.main{background:#1f5fbf;color:#fff;border-color:#1f5fbf}.fold{border-color:#9db4cc;color:#4f6683;font-size:13px;min-height:30px;margin-left:auto}
 #arForm{display:grid;gap:8px;padding:10px;margin:6px 0;border:1.5px solid #1f5fbf;border-radius:6px;background:#eef5ff}#arForm[hidden]{display:none}.arg{display:grid;grid-template-columns:1fr 1fr;gap:8px}.arg label{display:grid;gap:2px;font-size:13px;font-weight:700;color:#4f6683}.arg input,.arg select{font:16px Nunito,sans-serif;padding:6px;border:1.5px solid #23364f;border-radius:5px;background:#fff;color:#23364f;min-width:0}.arb{display:flex;gap:8px}
 #bp .hnd{touch-action:none}
-#roomsWrap.bp-big{grid-template-columns:1fr}#roomsWrap.bp-big #bpBox{position:static;max-height:72vh}
-#roomsWrap.bp-min{grid-template-columns:1fr}#roomsWrap.bp-min #bpBox{position:static;max-height:none;padding:6px 10px}#roomsWrap.bp-min #bpBox>*:not(.bph){display:none!important}
+#roomsWrap.bp-big{grid-template-columns:3fr 1fr}
+#roomsWrap.bp-min{grid-template-columns:1fr 3fr}
 #rp.f-walls .rwalls>*:not(.sech){display:none}#rp.f-pics .picsec>*:not(.sech){display:none}
 #secStart.fold .pkw,#secStart.fold #startMore,#secStart.fold #startMoreB{display:none}
 #rp .sech{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
@@ -3201,11 +3198,11 @@ renderPlan();
 #startMore,#startMoreB{display:none!important}
 .strip .nm label{font-size:13px!important}
 #roomTabs{margin-bottom:-2px}
-#roomsWrap{grid-template-columns:minmax(0,58%) minmax(340px,1fr)!important;gap:10px!important;padding:8px!important}
-#bpBox{height:calc(100vh - 100px);min-height:460px;max-height:none!important;overflow:auto;padding:6px!important}
+#roomsWrap{grid-template-columns:1fr 1fr;gap:10px!important;padding:8px!important}
+#bpBox{height:calc(100vh - 100px);min-height:460px;max-height:none!important;overflow:hidden!important;padding:6px!important}
 #bp{margin:0 auto}
 #rp{gap:8px!important;align-content:start}
-#rp .top{order:0}#rp .sec:not(.picsec){order:1;display:grid!important;grid-template-columns:1fr 1fr;gap:6px 12px;align-items:start}#rp .rwalls{order:2}#rp .picsec{order:3}
+#rp .top{order:0}#rp .sec:not(.picsec):not(.struct){order:2;display:grid!important;grid-template-columns:1fr 1fr;gap:6px 12px;align-items:start}#rp .struct{order:1}#rp .rwalls{order:3}#rp .picsec{order:4}
 #rp .fnote,#rp .rwalls .bad+.fnote{display:none}
 #rp .rwrow{gap:10px}
 .welev{overflow:hidden!important;padding:8px 6px!important}
@@ -3217,6 +3214,11 @@ renderPlan();
 @media(max-width:1100px){#roomsWrap{grid-template-columns:1fr!important}#bpBox{height:62vh;min-height:300px}}
 @media(max-width:700px){#bpBox{height:56vh}#rp .sec:not(.picsec){grid-template-columns:1fr}.apr select{max-width:48%}}
 @media(max-width:700px){#secAbout summary small{display:none}#secAbout summary{font-size:17px!important}}
+.struct{display:grid;gap:6px}.struct .dims.inl{display:flex;gap:14px;flex-wrap:wrap}.struct .dims.inl>div{display:flex;align-items:center;gap:6px}.struct .rwbtns{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.rwtop{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.rwtop .rplan{max-height:90px;width:auto}.rwb{display:flex;gap:6px;flex-wrap:wrap}.rwb button{font:700 13px Nunito,sans-serif;padding:5px 9px;border:1.5px solid #9db4cc;border-radius:6px;background:#fff;color:#23364f;cursor:pointer}
+#bp{width:100%;height:100%}
+@media(max-width:1100px){#roomsWrap.bp-min,#roomsWrap.bp-big{grid-template-columns:1fr!important}}
+.struct .rwbtns .feat{display:flex!important;gap:6px;align-items:center;font-size:15px;white-space:nowrap}.struct .rwbtns select{width:auto;min-width:0;font-size:15px;padding:4px 6px}.struct .dims.inl span{font-size:13px;color:#4f6683}
 </style>
 </body>
 </html>
