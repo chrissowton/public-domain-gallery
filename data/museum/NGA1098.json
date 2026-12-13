@@ -1,0 +1,51 @@
+{
+ "id": "NGA1098",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1942.8.4",
+ "url": "https://www.nga.gov/artworks/1098-william-gedney-bunce",
+ "title": "William Gedney Bunce",
+ "date": "c. 1877-1878",
+ "y0": 1877,
+ "y1": 1878,
+ "culture": [
+  "American"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 77.5 x 66 cm (30 1/2 x 26 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.775,
+   "width": 0.66
+  }
+ },
+ "desc": "This painting shows a seated man from the waist up who looks directly at us. The man has light skin and a beard and mustache in a reddish-brown shade. His hair is similarly colored. He has a straight nose and round, dark eyes under curved eyebrows. He wears a dark suit with a white collar visible at the neck, covered by a charcoal gray overcoat. In his right hand, resting on his lap, he holds a cigar, and a gold ring is visible on his hand, with a chain across his torso. The background is dark brown and almost black in some areas.",
+ "prov": [
+  "The sitter [1840-1916]; his neighbor, George Meyers, New York; Alfred M. Turner, New York, from c. 1894; sold 20 January 1919 to Thomas B. Clarke [1848-1931], New York; his estate; sold as part of the Clarke collection 29 January 1936, through (M. Knoedler & Co., New York), to The A.W. Mellon Educational and Charitable Trust, Pittsburgh; gift 1942 to NGA."
+ ],
+ "ins": [],
+ "exh": [
+  "A Loan Exhibition of Paintings by Early American Portrait Painters, The Century Association, New York, 1926, no. 9.",
+  "Portraits by Early American Artists of the Seventeenth, Eighteenth and Nineteenth Centuries, Collected by Thomas B. Clarke, Philadelphia Museum of Art, 1928-1931, unnumbered and unpaginated catalogue.",
+  "Paintings by Frank Duveneck, 1848-1919, Whitney Museum of American Art, New York, 1938, no. 34.",
+  "American Paintings, National Gallery of Art, Washington, D.C., 1943.",
+  "American Paintings from the Collection of the National Gallery of Art, Washington, D.C., 1953.",
+  "American Paintings from the Collection of the National Gallery of Art, Washington, D.C., 1955."
+ ],
+ "dyk": "",
+ "credit": "Andrew W. Mellon Collection",
+ "creators": [
+  {
+   "description": "Frank Duveneck (1848–1919)",
+   "role": "painter",
+   "attr": "Frank Duveneck",
+   "birth_year": "1848",
+   "death_year": "1919"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/9dfe8016-b5ae-4f38-adfb-39dbc2ec4eaf/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

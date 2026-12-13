@@ -1,0 +1,50 @@
+{
+ "id": "NGA46094",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1961.5.3",
+ "url": "https://www.nga.gov/artworks/46094-william-yelverton-davenport",
+ "title": "William Yelverton Davenport",
+ "date": "c. 1785/1788",
+ "y0": 1785,
+ "y1": 1788,
+ "culture": [
+  "British"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 127.3 x 101.9 cm (50 1/8 x 40 1/8 in.)",
+ "dims": {
+  "unframed": {
+   "height": 1.273,
+   "width": 1.0190000000000001
+  }
+ },
+ "desc": "The image shows a man in a portrait from the waist up. He has fair skin, curly light-colored hair, and wears a dark navy coat with gold buttons and a vibrant red collar. Under the coat, he wears a pale yellow waistcoat with a high, ruffled white shirt collar. The man's hands are visible, with one on a long rifle held upright and the other on the brim of a black hat at his side. The background features green foliage, distant mountains, and a serene sky.",
+ "prov": [
+  "Painted for the sitter, William Davenport, Davenport House, Worfield, Shropshire; by descent to Mrs. Cuthbert Leicester-Warren, daughter of Edmund Henry Davenport, 1890. A.J. Finberg. (M. Knoedler & Co., New York). (John Levy Galleries, New York). Benjamin Franklin Jones, Jr. [1868-1928], Sewickley Heights, Pennsylvania, by 1925; by inheritance to his wife; (sale, Parke-Bernet, New York, 4-5 December 1941, 2nd day, no. 23); William Robertson Coe [1869-1955], Oyster Bay, Long Island, New York; Coe Foundation, New York; gift 1961 to NGA."
+ ],
+ "ins": [],
+ "exh": [
+  "Works by the Old Masters, and by Deceased Masters of the British School. Winter Exhibition Royal Academy of Arts, London, 1887, no. 29.",
+  "Paintings by Old Masters from Pittsburgh Collections, Carnegie Institute, Pittsburgh, 1925, no. 17, repro.",
+  "Paintings and Drawings by Thomas Gainsborough, R.A., Cincinnati Art Museum, 1931, no. 6, pl. 30.",
+  "Extended loan for use by Ambassador David K.E. Bruce, U.S. Embassy residence, London, England, 1961-1969.",
+  "Extended loan for use by the U.S. Embassy, London, England, 1978-"
+ ],
+ "dyk": "",
+ "credit": "Gift of the Coe Foundation",
+ "creators": [
+  {
+   "description": "Thomas Gainsborough (1727–1788)",
+   "role": "painter",
+   "attr": "Thomas Gainsborough",
+   "birth_year": "1727",
+   "death_year": "1788"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/9e1c5a5e-1ded-4050-b908-7b6b577fbf5a/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

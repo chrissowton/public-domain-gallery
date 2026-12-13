@@ -1,0 +1,48 @@
+{
+ "id": "NGA33752",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1947.6.3",
+ "url": "https://www.nga.gov/artworks/33752-portrait-of-a-nobleman",
+ "title": "Portrait of a Nobleman",
+ "date": "1529",
+ "y0": 1529,
+ "y1": 1529,
+ "culture": [
+  "German"
+ ],
+ "tech": "oil on panel",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 59.7 x 44.1 cm (23 1/2 x 17 3/8 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.597,
+   "width": 0.441
+  }
+ },
+ "desc": "The image depicts a man from the waist up, turned to the side and looking to his right. He has a round face, brown curly hair, and wears a black hat, coat with fur lining, and a white pleated shirt. One hand holds the fur on his coat, while the other rests in front of him. In the background, a green curtain is partially drawn aside, revealing a landscape with a tree, a building, and a faint path or river. The inscription \"1529 N.K.\" is at the top left.",
+ "prov": [
+  "Madame de L. de L., Paris; (her sale, Théodore Fischer, Lucerne [with A. Mak, Amsterdam], 27 July 1926, no. 139, as Nicolas Kirberger). Otto B. Schuster, Amsterdam; (sale, Sotheby's, London, 15 July 1931, no. 109, as Master N.K.); Means. Mrs. Jacob H. Schiff; (her sale, American Art Association-Anderson Galleries, New York, 7-9 December 1933, no. 77, as Hans Kirberger [?], bought in [?]). (Dr. Siegfried F. Aram, New York); sold to Mrs. Ralph Harman Booth [Mary Batterman Booth, d. 1951], Grosse Pointe, Michigan, by 1938; gift 1947 to NGA."
+ ],
+ "ins": [
+  "upper left: 1529 / .NK. (in monogram); reverse, a resinous seal bearing a coat-of-arms"
+ ],
+ "exh": [
+  "Masterpieces of Art. European Paintings and Sculpture from 1300-1800, New York World's Fair, 1939, no. 207."
+ ],
+ "dyk": "",
+ "credit": "Ralph and Mary Booth Collection",
+ "creators": [
+  {
+   "description": "Nicolaus Kremer (1500–1553)",
+   "role": "painter",
+   "attr": "Nicolaus Kremer",
+   "birth_year": "1500",
+   "death_year": "1553"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/3e251ae5-41b0-4528-9acc-ea3178607a63/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

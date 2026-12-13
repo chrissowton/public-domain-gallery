@@ -1,0 +1,51 @@
+{
+ "id": "NGA52212",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1970.17.68",
+ "url": "https://www.nga.gov/artworks/52212-woman-in-a-park",
+ "title": "Woman in a Park",
+ "date": "1866",
+ "y0": 1866,
+ "y1": 1866,
+ "culture": [
+  "French"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 26.1 × 16.1 cm (10 1/4 × 6 5/16 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.261,
+   "width": 0.161
+  }
+ },
+ "desc": "This painting shows a woman standing, facing the right, her head slightly angled downward. She has pale skin and dark hair and is wearing a long, pale, blue-gray dress with wide sleeves adorned with black stripes. She may be wearing a black hat with a gray ruffle at the top and red bracelets, although these details are unclear. One of her hands is raised to her forehead, while the other rests by her waist. She is painted with thick brushstrokes and minimal detail. The background features a green garden or park setting with some dark green plants below a pale blue-gray sky. The background is painted with the same blurred strokes.",
+ "prov": [
+  "(Ambroise Vollard [1866-1939], Paris). Capt. Edward H. Molyneux [1891-1974], Paris, by 1952; sold 15 August 1955 to Ailsa Mellon Bruce [1901-1969], New York; bequest 1970 to NGA."
+ ],
+ "ins": [
+  "lower right: R"
+ ],
+ "exh": [
+  "French Paintings from the Molyneux Collection, National Gallery of Art, Washington, D.C.; Museum of Modern Art, New York, 1952, unnumbered checklist, as Woman in a Landscape.",
+  "French Paintings of the Nineteenth Century from the Collection of Mrs. Mellon Bruce, California Palace of the Legion of Honor, San Francisco, 1961, no. 52, repro",
+  "Small French Paintings from the Bequest of Ailsa Mellon Bruce. Exh. cat. National Gallery of Art, Washington, D.C., 1978: 54, repro. (continuing exhibition beginning in 1978).",
+  "Impressionisti della National Gallery of Art di Washington, Ala Napoleonica e Museo Correr, Venice; Palazzo Reale, Milan, 1989, unnumbered catalogue, repro."
+ ],
+ "dyk": "",
+ "credit": "Ailsa Mellon Bruce Collection",
+ "creators": [
+  {
+   "description": "Auguste Renoir (1841–1919)",
+   "role": "painter",
+   "attr": "Auguste Renoir",
+   "birth_year": "1841",
+   "death_year": "1919"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/aa894c64-0a23-4b6f-9052-e7a97ae230a0/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

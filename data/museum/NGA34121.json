@@ -1,0 +1,50 @@
+{
+ "id": "NGA34121",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1947.17.73",
+ "url": "https://www.nga.gov/artworks/34121-cora-livingston",
+ "title": "Cora Livingston",
+ "date": "c. 1833",
+ "y0": 1833,
+ "y1": 1833,
+ "culture": [
+  "American"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 91.4 x 71.1 cm (36 x 28 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.914,
+   "width": 0.711
+  }
+ },
+ "desc": "The image depicts the upper body of a woman seated in a red chair against a warm brown backdrop. She is holding a guitar across her lap. Her hair is styled in an elaborate updo with curls and waves framing her face. She has a neutral expression and fair skin with a rosy complexion. She wears a burgundy velvet dress with a wide neckline, revealing her shoulders. The dress's fabric gathers slightly near the neckline. Her hands are resting on the guitar's body and neck, suggesting a relaxed posture. There is no visible jewelry, and the background features a textured drapery.",
+ "prov": [
+  "(Rose M. [Mrs. Augustus] de Forest, New York); sold 2 August 1921 to Thomas B. Clarke [1848-1931], New York; his estate; sold as part of the Clarke collection 29 January 1936, through (M. Knoedler & Co., New York), to The A.W. Mellon Educational and Charitable Trust, Pittsburgh; gift 1947 to NGA."
+ ],
+ "ins": [
+  "falsely inscribed, reverse: Miss Coralie Livingston / Saml. F.B. Morse Pinxt"
+ ],
+ "exh": [
+  "Exhibition of Paintings by Early American Portrait Painters, The Union League Club, New York, November 1921, no. 8, as Coralie Livingston Barton by Samuel F. B. Morse.",
+  "Portraits by Early American Artists of the Seventeenth, Eighteenth and Nineteenth Centuries, Collected by Thomas B. Clarke, Philadelphia Museum of Art, 1928-1931, unnumbered and unpaginated cat., as Coralie Livingston Barton by Samuel F.B. Morse.",
+  "Picturing Gentility: Portraits of Women in American Art, The Hyde Collection, Glens Falls, New York, 2000, unnumbered catalogue, fig. 6."
+ ],
+ "dyk": "",
+ "credit": "Andrew W. Mellon Collection",
+ "creators": [
+  {
+   "description": "Charles Cromwell Ingham (1796–1863)",
+   "role": "painter",
+   "attr": "Charles Cromwell Ingham",
+   "birth_year": "1796",
+   "death_year": "1863"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/9ec1c7a5-90cb-42cb-99d3-aa158dd5645c/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

@@ -1,0 +1,53 @@
+{
+ "id": "NGA3160",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1942.14.1",
+ "url": "https://www.nga.gov/artworks/3160-john-bill-ricketts",
+ "title": "John Bill Ricketts",
+ "date": "1795/1799",
+ "y0": 1795,
+ "y1": 1799,
+ "culture": [
+  "American"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 74.6 x 61.5 cm (29 3/8 x 24 3/16 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.746,
+   "width": 0.615
+  }
+ },
+ "desc": "The artwork depicts a portrait of a man from the shoulders up, facing forward. He has curly gray hair and a fair complexion with a slightly flushed face. He is wearing a white high-collared garment. The background is an unfinished canvas, with rough, sketchy outlines in brown suggesting a horse's body and head around him, but only the man's face and upper garment are fully detailed. The canvas has a raw, textured appearance, with visible brushstrokes and sketches on the left side.",
+ "prov": [
+  "The sitter's brother, Francis Ricketts. Purchased at auction around 1853 by Peter Grain, Philadelphia. (Barlow, Washington, D.C.); sold before 1867 to George W. Riggs [1813-1881], Washington; his daughters, Alice Lawrason Riggs [1841-1927] and Jane Agnes Riggs [1853-1930], Washington; bequeathed by Jane Agnes Riggs to her friend, Mary F. McMullan; purchased by Pauline Riggs Noyes [Mrs. Robert B. Noyes], Pomfret, Connecticut, and New York; gift 1942 to NGA."
+ ],
+ "ins": [
+  "in a later hand, lower left: Portrait of / Mr Rickarts / Horse Equestraine [sic] / Friend of the artist / Gilbert Stuart; in a later hand, lower right: Portrait of Rickarts / Horse Equestrian / An Intimate Friend of / Gilbert Stuarts"
+ ],
+ "exh": [
+  "Early American Paintings, Miniatures and Silver Assembled by the Washington Loan Exhibition Committee, National Gallery of Art (now Smithsonian American Art Museum), Washington, D.C., 1925-1926, no. 59, as Circus Rider.",
+  "Gilbert Stuart: Portraits Lent by the Natioanl Gallery of Art, Washington, D.C., Virginia Museum of Fine Arts, Richmond, 1944-1945, no. 19, as William Rickhart",
+  "American Paintings from the Collection of the National Gallery of Art, Washington, D.C., 1947.",
+  "American Paintings from the Collection of the National Gallery of Art, Washington, D.C., 1949.",
+  "The Face of American History, Columbia Museum of Art, South Carolina, 1950, no. 14.",
+  "American Portraits from the National Gallery of Art, High Museum of Art, Atlanta, 1951, no. 14 (organized by the Atlanta Art Association)."
+ ],
+ "dyk": "",
+ "credit": "Gift of Mrs. Robert B. Noyes in memory of Elisha Riggs",
+ "creators": [
+  {
+   "description": "Gilbert Stuart (1755–1828)",
+   "role": "painter",
+   "attr": "Gilbert Stuart",
+   "birth_year": "1755",
+   "death_year": "1828"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/3dc56a71-7908-43fc-bb46-32c575540836/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

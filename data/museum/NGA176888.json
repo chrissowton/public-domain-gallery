@@ -1,0 +1,46 @@
+{
+ "id": "NGA176888",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "2014.136.124",
+ "url": "https://www.nga.gov/artworks/176888-portrait-of-a-gentleman",
+ "title": "Portrait of a Gentleman",
+ "date": "1812/1819",
+ "y0": 1812,
+ "y1": 1819,
+ "culture": [
+  "American"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 76.2 × 63.5 cm (30 × 25 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.762,
+   "width": 0.635
+  }
+ },
+ "desc": "The image shows an upper-body portrait of a man depicted in a three-quarter view. He is seated upright, looking directly at the viewer. The man has a solemn expression with a prominent chin, thin lips, and alert eyes. His hair is short and appears grey, combed to lay flat against his head. He is dressed in formal attire, consisting of a dark colored coat with large lapels, a white shirt, and an intricately tied white cravat. The background of the image is a simple, solid color, which is a soft peachy tone, providing no additional context or detail. The overall composition focuses on the subject with no visible jewelry or other objects present.",
+ "prov": [
+  "Elizabeth Connell Luessenhop, McLean, Virginia; gift 1 December 1969 to the Corcoran Gallery of Art, Washington; acquired 2014 by the National Gallery of Art."
+ ],
+ "ins": [],
+ "exh": [
+  "Conservation in the Museum, Corcoran Gallery of Art, Washington, 15 September - 22 October 1972, unpublished checklist."
+ ],
+ "dyk": "",
+ "credit": "Corcoran Collection (Gift of Elizabeth Luessenhop, 1969)",
+ "creators": [
+  {
+   "description": "Ammi Phillips (1788–1865)",
+   "role": "painter",
+   "attr": "Ammi Phillips",
+   "birth_year": "1788",
+   "death_year": "1865"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/f8932bcc-9ced-432b-9f01-6cf68acba256/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

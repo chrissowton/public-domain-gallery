@@ -1,0 +1,48 @@
+{
+ "id": "NGA110278",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1999.79.28",
+ "url": "https://www.nga.gov/artworks/110278-the-blue-envelope",
+ "title": "The Blue Envelope",
+ "date": "c. 1890s",
+ "y0": 1890,
+ "y1": 1899,
+ "culture": [
+  "American"
+ ],
+ "tech": "oil on wood",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 10.8 x 16.5 cm (4 1/4 x 6 1/2 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.10800000000000001,
+   "width": 0.165
+  }
+ },
+ "desc": "This painting shows a yellow ink pot, a white pen or quill, and an opened blue envelope resting on top of a large green book. The ink pot has a drop of black ink running down its side. The pot and the quill are both on top of the blue envelope, which has one side that has been ripped open and a pink stamp in one corner. The green book at the bottom has stripes of black and red on its spine, surrounded by gold borders. The surface underneath the book is black, and the wall behind the objects is tan, with the left side in shadow.",
+ "prov": [
+  "(Bernard Danenberg Galleries, New York). (Maxwell Galleries, San Francisco). Oscar [1898-1987] and Maria Theresia [née Augenthaler, 1897-1991] Salzer, Los Angeles, by 1965. (Sale, Sotheby's, Los Angeles, 13-17 June 1977, 3rd day, no. 789); purchased by (Davis & Long Co., New York) for Mr. and Mrs. Paul Mellon, Upperville, Virginia; bequest 1999 to NGA."
+ ],
+ "ins": [],
+ "exh": [
+  "The Reminiscent Object, Peale House Galleries, Philadelphia; La Jolla Museum of Art; Santa Barbara Museum of Art, 1965, no. 51.",
+  "American Art Since 1850, Maxwell Galleries Ltd., San Francisco, 1968, no. 259, repro.",
+  "Feast for the Eyes: American Masterworks from the National Gallery of Art, Academy Art Museum, Easton, Maryland, 2008, no cat."
+ ],
+ "dyk": "",
+ "credit": "Collection of Mr. and Mrs. Paul Mellon",
+ "creators": [
+  {
+   "description": "John Frederick Peto (1854–1907)",
+   "role": "painter",
+   "attr": "John Frederick Peto",
+   "birth_year": "1854",
+   "death_year": "1907"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/4efb17f3-cbf0-47dd-9610-f780294305b4/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

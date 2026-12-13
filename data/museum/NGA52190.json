@@ -1,0 +1,53 @@
+{
+ "id": "NGA52190",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1970.17.46",
+ "url": "https://www.nga.gov/artworks/52190-the-island-of-raguenez-brittany",
+ "title": "The Island of Raguenez, Brittany",
+ "date": "1890/1895",
+ "y0": 1890,
+ "y1": 1895,
+ "culture": [
+  "French"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 54 x 64.8 cm (21 1/4 x 25 1/2 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.54,
+   "width": 0.648
+  }
+ },
+ "desc": "The painting shows a coastal landscape from an elevated point of view. A structure resembling a thatched-roof cottage is on the right, partially obscured by the rolling green hills that take up the bottom right area of the painting. On the hills there is a thin dirt path and a line of gray stones leading to the cottage. The land slopes down to the water on the left, where the grassy hills become a reddish-brown color that transitions into light yellow sand. The water is light green by the coast, with darker blue water in the background. The sky is light blue with white clouds. The brushstrokes are visible and textured.",
+ "prov": [
+  "(Ambroise Vollard [1866-1939], Paris), by 1905; Madame de Galéa. (Sam Salz, Inc., New York); sold 9 June 1954 to Ailsa Mellon Bruce [1901-1969], New York; bequest 1970 to NGA."
+ ],
+ "ins": [
+  "lower right: Moret; falsely lower left: P. Go"
+ ],
+ "exh": [
+  "Pictures Collected by Yale Alumni, Yale University Art Gallery, New Haven, 1956, no. 91, repro.",
+  "Paul Gauguin, The Society of the Four Arts, Palm Beach, 1956, no. 8, as Paysage de Bretagne by Gauguin.",
+  "Extended loan for use by Secretary George P. Shultz, U.S. Department of State, Washington, D.C., 1985-1989.",
+  "Extended loan for use by The Supreme Court of the United States, Washington, D.C., 1989-1996.",
+  "Around Impressionism: French Paintings from the National Gallery of Art, Los Angeles County Museum of Art, 1999, no cat.",
+  "Masterpieces from the National Gallery of Art, Washington, Kyoto Municipal Museum of Art; Tokyo Metropolitan Art Museum, 1999, no. 59, repro."
+ ],
+ "dyk": "",
+ "credit": "Ailsa Mellon Bruce Collection",
+ "creators": [
+  {
+   "description": "Henri Moret (1856–1913)",
+   "role": "painter",
+   "attr": "Henri Moret",
+   "birth_year": "1856",
+   "death_year": "1913"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/7a87f86c-c6c7-42e0-a433-28f944de30f1/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}
