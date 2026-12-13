@@ -1,0 +1,49 @@
+{
+ "id": "NGA46655",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1963.10.180",
+ "url": "https://www.nga.gov/artworks/46655-the-seine-at-giverny",
+ "title": "The Seine at Giverny",
+ "date": "1897",
+ "y0": 1897,
+ "y1": 1897,
+ "culture": [
+  "French"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 81.5 x 100.5 cm (32 1/16 x 39 9/16 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.815,
+   "width": 1.005
+  }
+ },
+ "desc": "The rounded, feathery canopies of trees are mirrored in the placid surface of a river in this horizontal landscape painting. The scene is loosely painted with visible dashes and strokes. The largest tree is to our right of center. Touches of cucumber and emerald green, eggplant purple, indigo blue, and smoke gray create the cloud-like canopy. More bushes and trees to either side are created with dashes of cool sky and lapis blue, mint and sage green, and muted rust red. The horizon runs across the middle of the canvas. The sky above and the reflection of it below are painted with longer, curving strokes of parchment white and pale shell pink. The artist signed the painting in the lower left corner, “Claude Monet.”",
+ "prov": [
+  "Sold by the artist to James F. Sutton [d. 1915], New York; by inheritance to his wife; (Sutton sale, American Art Association, New York, 26 October 1933, no. 72); purchased by George Roberts for Chester Dale [1882-1962], New York; bequest 1963 to NGA."
+ ],
+ "ins": [
+  "lower left: Claude Monet"
+ ],
+ "exh": [
+  "Paintings from the Chester Dale Collection, Philadelphia Museum of Art, 1943-1951, unnumbered cat.",
+  "The Chester Dale Bequest, National Gallery of Art, Washington, D.C., 1965, unnumbered checklist."
+ ],
+ "dyk": "",
+ "credit": "Chester Dale Collection",
+ "creators": [
+  {
+   "description": "Claude Monet (1840–1926)",
+   "role": "painter",
+   "attr": "Claude Monet",
+   "birth_year": "1840",
+   "death_year": "1926"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/9b536eb8-6b53-42d5-aa3c-5e8b02f0b37a/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

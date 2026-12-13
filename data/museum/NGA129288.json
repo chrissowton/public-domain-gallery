@@ -1,0 +1,47 @@
+{
+ "id": "NGA129288",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "2006.121.1",
+ "url": "https://www.nga.gov/artworks/129288-pavement-cairo",
+ "title": "Pavement, Cairo",
+ "date": "1891",
+ "y0": 1891,
+ "y1": 1891,
+ "culture": [
+  "American"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 48.3 x 58.4 cm (19 x 23 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.483,
+   "width": 0.584
+  }
+ },
+ "desc": "This nearly square, sketchy painting shows the interior of an empty courtyard, created in milky tones of oatmeal brown, ivory, muted brick red, eucalyptus green, and slate blue. We look across a floor patterned with round and octagonal stones. Across from us, a darkened, arched doorway is set into a larger, lighter arched opening. A niche or a window to our right is covered with a lattice. To our left, another arched opening angles toward us and to our left. It opens onto an indistinct space filled with golden light. Lighter strokes of pale mauve pink and warm parchment yellow on the face of the arch to our left suggests sunlight sifting into the interior space. Brushstrokes are visible throughout.",
+ "prov": [
+  "The artist's sister, Mrs. Francis Ormond [1870-1955, née Violet Sargent], London; gift to Sir Alec Martin [1884-1971], London, after 1926; sold 1966 through (Sutch and Martin, London) to Joseph F. McCrindle [1923-2008], New York; gift 2006 to NGA."
+ ],
+ "ins": [],
+ "exh": [
+  "Opening Exhibition of the Sargent Gallery, National Gallery, London (now Tate Britian), 1926, unnumbered catalogue, as _Pavement, Jerusalem_.",
+  "Exhibition of Works by the Late John S. Sargent, R.A. Winter Exhibition, Royal Academy of Arts, London, 1926, no. 310, as Pavement, Jerusalem."
+ ],
+ "dyk": "",
+ "credit": "Gift of Joseph F. McCrindle",
+ "creators": [
+  {
+   "description": "John Singer Sargent (1856–1925)",
+   "role": "painter",
+   "attr": "John Singer Sargent",
+   "birth_year": "1856",
+   "death_year": "1925"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/174d294f-d2bd-4319-aada-9f217f2541ed/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

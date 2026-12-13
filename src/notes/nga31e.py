@@ -1,0 +1,44 @@
+N={}
+def sp(x,y,r,t,d): return dict(x=x,y=y,r=r,t=t,d=d)
+
+N['NGA166452']=dict(src=[["National Gallery of Art: A North East Headland", "https://www.nga.gov/artworks/166452"]],about="Childe Hassam painted A North East Headland in 1901. In this loosely painted, nearly square landscape, a rocky shoreline juts into a vivid aquamarine-blue body of water.\nThe rocky beach and a few pieces of driftwood fill the bottom half in ivory white, sand brown, gold and mustard yellow. A higher, almost flat-topped promontory reaches into the water beyond, nearly spanning the width of the picture, and the horizon sits four-fifths of the way up. The sky above is a muted turquoise blue. The artist signed and dated the painting in the lower right corner.",spots=[
+sp(0.8,0.3,0.14,"Aquamarine water","A vivid, aquamarine-blue body of water lies beside the shoreline, its blue standing out against the pale rock that juts into it from the left."),
+sp(0.4,0.3,0.15,"Flat-topped promontory","A higher, almost flat-topped promontory reaches into the water beyond the beach, nearly spanning the width of the composition in pale, loosely painted rock."),
+sp(0.5,0.72,0.17,"Rocky beach","The rocky beach stretches in front of us in shades of ivory white, sand brown, gold and mustard yellow, filling the bottom half of the painting."),
+sp(0.2,0.9,0.1,"Driftwood","A few pieces of driftwood lie along the foreground of the beach, painted in the same ivory and sand tones as the rocks around them."),
+sp(0.1,0.47,0.06,"Shamrock green plants","A few touches of shamrock green suggest plants growing in the near distance, small spots of color among the sandy rocks of the shoreline."),
+sp(0.05,0.2,0.07,"Pine green growth","Areas of pine green near the left edge suggest more growth in the distance, along the far end of the headland and the water."),
+sp(0.7,0.16,0.07,"Pale horizon","A line of pale brown reaches across much of the horizon, which comes four-fifths of the way up the painting, above the blue water."),
+sp(0.4,0.04,0.08,"Turquoise sky","The sky above the horizon is a muted turquoise blue, painted loosely like the rest of the landscape and filling the top of the canvas."),
+sp(0.9,0.96,0.07,"Signature","The artist signed and dated the painting in the lower right corner, with the inscription Childe Hassam 1901 among the strokes of the beach.")])
+
+N['NGA195123']=dict(src=[["National Gallery of Art: The Truants", "https://www.nga.gov/artworks/195123"]],about="Eastman Johnson painted The Truants around 1870, in oil on academy board. An enormous tree with a hollowed base shelters two people, potentially young boys, who sit together inside it, one appearing to read a piece of paper. Both wear hats and warm clothing.\nTo the left, a small box sits at the base of the tree and, beyond it, a wooden barrel that appears to be attached to a sled. Snow covers the ground, with small brown patches showing through, and smaller brown trees stand around. Distant blue mountains and small gray and red houses appear near the top right under a pale blue sky and leafless branches.",spots=[
+sp(0.6,0.35,0.2,"Enormous tree","An enormous tree rises at the center of the painting, its trunk widening toward a hollowed base on the ground and its branches leafless above."),
+sp(0.63,0.78,0.05,"Boys in the hollow","Two people, potentially young boys, sit together in the hollow base of the tree. Both have light skin and wear hats and warm clothing."),
+sp(0.67,0.83,0.03,"Paper","One of the boys appears to read a piece of paper while sheltered in the hollow of the tree, away from the snow around them."),
+sp(0.47,0.82,0.05,"Small box","To the left of the tree, a small box sits at the base of the trunk, near the barrel and the sled in the foreground."),
+sp(0.23,0.82,0.1,"Barrel and sled","Beyond the box is a wooden barrel that appears to be attached to a sled, resting on the snow and bare ground near the tree."),
+sp(0.15,0.65,0.14,"Snowy ground","The ground surrounding the tree is covered with snow, with small brown patches peeking out through the white across the cold winter landscape of the painting."),
+sp(0.88,0.2,0.1,"Mountains and houses","In the background near the top right corner are distant blue mountains and small gray and red houses beyond the bare trees of the scene."),
+sp(0.82,0.1,0.12,"Leafless branches","The sky is pale blue behind the leafless branches of the small brown trees that surround the enormous tree in the winter landscape of the painting.")])
+
+N['NGA195347']=dict(src=[["National Gallery of Art: Rebecca Bryan White (Mrs. John White)", "https://www.nga.gov/artworks/195347"]],about="Charles Willson Peale painted this portrait in 1788, in oil on canvas. It shows a woman from the waist up, seated, with her body turned slightly to our left and her head turned to face the viewer.\nHer features are delicate, with a fair complexion, soft pink cheeks and light blue eyes. Her long brown hair falls in voluminous waves, pulled back halfway and adorned with pearls. She wears a pale yellow gown with a low neckline accented by lace, and her sleeves have blue ribbon details and red jewel embellishments at the shoulders. The background is a muted brown.",spots=[
+sp(0.45,0.38,0.12,"Face","Her features are delicate, with a fair complexion, soft pink cheeks and light blue eyes, and her head is turned to face the viewer."),
+sp(0.52,0.08,0.1,"Pearls in her hair","Her long brown hair is pulled back halfway and adorned with pearls, which show as small bright points above her forehead at the top of the hairstyle."),
+sp(0.2,0.65,0.14,"Waves of hair","Her long brown hair is styled in voluminous waves that fall over her shoulders on either side of her face and onto the gown."),
+sp(0.5,0.78,0.13,"Lace neckline","She is wearing a pale yellow gown with a low neckline accented by lace edges and a fabric decoration at the center of the bust."),
+sp(0.5,0.93,0.13,"Yellow gown","The pale yellow gown fills the lower part of the portrait, its soft color set against the muted brown of the background around her."),
+sp(0.15,0.95,0.08,"Blue ribbon","Her sleeves feature blue ribbon details, which are gathered at the shoulders and add a cool accent to the pale yellow of the gown."),
+sp(0.75,0.88,0.05,"Red jewel","Red jewel embellishments adorn her sleeves at the shoulders, small touches of bright color near the blue ribbons on the pale yellow gown of the sitter."),
+sp(0.08,0.2,0.1,"Muted background","The background is a muted brown, which gives no setting to the portrait and keeps the sitter and her pale gown in view without any distraction.")])
+
+N['NGA195615']=dict(src=[["National Gallery of Art: Gerhard van Suchtelen", "https://www.nga.gov/artworks/195615"]],about="Gerard ter Borch the Younger painted this portrait around 1666, in oil on canvas. It depicts the sitter standing indoors, slightly turned to the right, with pale skin, long curly reddish-brown hair, a faint mustache, blue eyes and pink lips in a neutral expression.\nThe sitter's right hand touches the chest while the other hand is hidden under a dark cape, and the legs are slightly crossed. The outfit includes a black doublet, a white shirt with ruffled cuffs, an ornate lacy collar and black stockings. A chair with a pale-pink cushion stands on the left, and a table with a black hat stands on the right, against a plain gray wall.",spots=[
+sp(0.42,0.25,0.07,"Face and hair","The sitter has pale skin, long, curly, reddish-brown hair, a faint mustache, blue eyes and pink lips in a neutral expression, as the head turns slightly."),
+sp(0.42,0.34,0.06,"Lacy collar","The sitter wears an ornate lacy collar, which lies over the dark cape and sets off the face against the black clothing of the standing figure."),
+sp(0.45,0.52,0.05,"Hand on chest","The sitter's right hand is touching the chest, while the other hand is hidden under the cloak, giving a reserved gesture in this standing pose."),
+sp(0.33,0.58,0.07,"Ruffled cuffs","The white shirt has ruffled cuffs that show at the wrist, bright against the black doublet and the dark cape that cover the rest of the arm."),
+sp(0.38,0.72,0.14,"Dark cape","The sitter wears a dark cape over a black doublet, and below it a knee-length black skirt and black stockings, forming a column of dark tones."),
+sp(0.42,0.92,0.06,"Ruffled shoes","The sitter wears black stockings and black shoes with ruffles, and the legs are slightly crossed as the figure stands on the plain floor."),
+sp(0.13,0.65,0.1,"Chair","In the background, there is a chair on the left with a pale-pink cushion, set against the plain gray wall behind the standing figure."),
+sp(0.75,0.58,0.1,"Black hat on table","A table on the right has a pale-pink tablecloth with a black hat on top of it, set against the plain wall behind it."),
+sp(0.7,0.15,0.15,"Plain gray wall","The wall in the background is plain gray, with no other decoration, so the dark figure stands out clearly in this interior setting of the portrait.")])

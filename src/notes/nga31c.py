@@ -1,0 +1,42 @@
+N={}
+def sp(x,y,r,t,d): return dict(x=x,y=y,r=r,t=t,d=d)
+
+N['NGA61216']=dict(src=[["National Gallery of Art: Seapiece: Off the French Coast", "https://www.nga.gov/artworks/61216"]],about="Richard Parkes Bonington painted this seascape around 1823 or 1824, in oil on a small canvas. Large sailboats cross choppy blue-green water, seen from a distance, with tall sails in shades of white, cream and tan.\nThe horizon sits in the bottom third of the picture and divides the sea from a cloudy white-and-blue sky. Closer to the viewer, dark brown shapes rise from the water amid splashes of white wave. The work is part of the Paul Mellon Collection at the National Gallery of Art.",spots=[
+sp(0.5,0.62,0.1,"Large sailboats","Large sailboats appear from a distance on the sea, their tall sails painted in shades of white, cream and tan against the pale sky behind them."),
+sp(0.2,0.66,0.07,"Smaller boats on the left","Further left, more sailing vessels appear at the horizon, rendered as small pale sails that add to the busy scene of boats on the choppy sea."),
+sp(0.55,0.71,0.07,"Figures on the decks","Small dots of color suggest people standing on the decks of the boats, though the details are unclear at this distance from the viewer."),
+sp(0.25,0.7,0.07,"Driftwood shapes","Closer to us, on the left, three dark brown vertical shapes emerge from the water. They look like tree branches or driftwood, with white spray around them."),
+sp(0.73,0.84,0.07,"Floating barrel","On the right, a round dark brown object like a floating barrel emerges from the water, surrounded by splashes of white waves around it."),
+sp(0.56,0.83,0.05,"Bird or fish tail","Between the dark objects in the water is a small V shape that could be a bird or the tail of a fish, painted in white."),
+sp(0.38,0.9,0.1,"Choppy water","The waters are a choppy blue-green, with splashes of white waves breaking around the dark shapes in the foreground of the painting and along the whole lower third."),
+sp(0.5,0.2,0.14,"Cloudy sky","A cloudy white-and-blue sky fills the upper two thirds of the painting, and the horizon divides it from the sea in the bottom third.")])
+
+N['NGA46498']=dict(src=[["National Gallery of Art: Duchess de Fitz-James", "https://www.nga.gov/artworks/46498"]],about="Henri Fantin-Latour painted this detailed portrait in 1867. It shows the upper body of a woman in side profile, facing left, with a fair complexion, high cheekbones, deep-set eyes and thin pink lips held in a neutral expression.\nHer curly dark brown hair is styled behind her head and adorned with a wreath of purple and white flowers. She wears a lilac-purple off-the-shoulder dress with white fringe and a bow, a light shawl and several strands of pearls. A dark red chair shows on the right against a plain, muted brown background. The portrait belongs to the Chester Dale Collection.",spots=[
+sp(0.42,0.4,0.13,"Profile face","The woman faces left in side profile, with a curved nose, pale eyebrows, pink cheeks, high cheekbones, deep-set eyes and thin pink lips in a neutral expression."),
+sp(0.6,0.15,0.13,"Flower wreath","Her hair is adorned with a wreath of purple and white flowers, which sits over the curly dark brown hair styled behind her head."),
+sp(0.85,0.32,0.11,"Curly hair","Her curly, dark brown hair is styled behind her head, and the curls gather at the back of the neck below the flowers of the wreath."),
+sp(0.42,0.63,0.14,"Pearl necklaces","She wears multiple strands of pearl necklaces that lie across her chest, bright against the pale skin and the light shawl around her shoulders."),
+sp(0.55,0.86,0.15,"Lilac dress","She wears a lilac-purple off-the-shoulder dress with white fringe details and a bow in the front, painted in cool tones beneath the shawl and the pearls."),
+sp(0.15,0.75,0.14,"Light shawl","A light-colored shawl or wrap drapes over her shoulders, framing the neckline of the dress and falling away toward the edges of the canvas."),
+sp(0.95,0.6,0.1,"Dark red chair","She appears to sit in a dark red chair that is partially visible at the right edge, a deep color against the muted background."),
+sp(0.15,0.25,0.16,"Muted brown background","The background is plain, muted brown, which keeps attention on the sitter's face, flowers and jewelry without any other detail to compete with them.")])
+
+N['NGA178273']=dict(src=[["National Gallery of Art: Harvest Moon", "https://www.nga.gov/artworks/178273"]],about="George Inness painted Harvest Moon in 1891. A dark green field stretches into the distance, with a line of trees and small, indistinct structures near the center of the canvas.\nA yellow full moon sits only slightly above the horizon and glows warmly. The sky is light blue but partly covered by gray and beige clouds, and the palette is made of earthy tones, with deep greens in the field and trees giving way to softer browns and blues far away. The painting came to the National Gallery of Art in the Corcoran Collection, a bequest of Mabel Stevens Smithers.",spots=[
+sp(0.45,0.4,0.05,"Harvest moon","At the center is a yellow full moon, only slightly above the horizon and glowing warmly against the darker tones of the sky and the field."),
+sp(0.65,0.33,0.12,"Line of trees","A line of trees runs near the center of the painting, their deep greens turning to softer browns and blues as the land recedes."),
+sp(0.18,0.47,0.07,"Structure with chimney","One of the structures on the left shows a plume of smoke coming from a small chimney, a faint sign of life in the evening landscape."),
+sp(0.25,0.56,0.05,"Person in a dress","In front of this structure is an indistinct person who appears to be wearing a dress, a tiny figure set against the dark green field."),
+sp(0.4,0.82,0.15,"Dark green field","A dark green field stretches into the distance across the lower half of the painting, with deep greens in the foreground fading toward the line of trees."),
+sp(0.55,0.5,0.06,"Distant structures","Small, indistinct structures can be seen near the center of the painting, close to the line of trees on the horizon beneath the glowing moon."),
+sp(0.45,0.13,0.12,"Clouded sky","The sky is light blue, but it is partially obscured by gray and beige clouds that stretch across the top of the canvas above the trees."),
+sp(0.9,0.3,0.1,"Trees on the right","Further right, the trees fade into soft browns and blues in the distance, and the earthy palette of the landscape lightens toward the horizon line.")])
+
+N['NGA133023']=dict(src=[["National Gallery of Art: Head of an Old Man", "https://www.nga.gov/artworks/133023"]],about="Abraham Bloemaert painted this head in oil on panel around 1625 to 1628. A pale-skinned man with gray hair and deeply wrinkled skin fills the vertical picture, his shoulders angled slightly to the right as he looks up and off in that direction.\nLight comes from the upper left, so the far side of his craggy face lies in deep shadow. His thin lips, prominent nose and knob-like chin are lined, and tendons stand out on his thick neck. His nickel-gray shirt gapes open under a barn-red garment, against an earth-brown background. The panel is from the Joseph F. McCrindle Collection.",spots=[
+sp(0.62,0.12,0.1,"Unruly gray hair","Unruly locks of ash-gray hair stand up from the man's head, and the hair rises over a pink-edged ear on the left side of the panel."),
+sp(0.62,0.34,0.1,"Deep-set eyes","His brown eyes are deep-set sockets under a furrowed brow, and he looks up and off to our right, away from the viewer, as light strikes his face."),
+sp(0.75,0.42,0.1,"Prominent nose","He has a straight, prominent nose, and a wrinkled upper lip sits between it and his thin lips, which are edged with deep lines at the corners."),
+sp(0.66,0.53,0.08,"Chin and mouth","His thin lips are surrounded by wrinkles at the corners, with more lines on his knob-like chin and between his nose and upper lip."),
+sp(0.35,0.3,0.08,"Ear","A pink-edged ear shows beneath the locks of gray hair, with light falling on this side of the head from the upper left of the panel."),
+sp(0.5,0.6,0.12,"Neck tendons","Tendons and wrinkles stand out on his thick neck, which is lit from the upper left and shows the age of the man in the portrait."),
+sp(0.55,0.8,0.14,"Bare chest","His upper chest is bare within the gaping opening of his nickel-gray shirt, which is worn under a barn-red garment draped around his shoulders."),
+sp(0.08,0.85,0.1,"Red garment","A barn-red garment is draped over the shirt at the left edge of the panel, adding a deep warm color beside the pale skin.")])

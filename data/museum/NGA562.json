@@ -1,0 +1,48 @@
+{
+ "id": "NGA562",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1940.1.3",
+ "url": "https://www.nga.gov/artworks/562-joseph-coolidge",
+ "title": "Joseph Coolidge",
+ "date": "1820",
+ "y0": 1820,
+ "y1": 1820,
+ "culture": [
+  "American"
+ ],
+ "tech": "oil on wood",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 71.3 x 57.5 cm (28 1/16 x 22 5/8 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.713,
+   "width": 0.575
+  }
+ },
+ "desc": "The image depicts the upper half of a man's body in a portrait. He is positioned slightly angled to his right but his face is turned towards the viewer. The man has a fair complexion with rosy cheeks, light-colored eyes, and a straight nose. His hair is white, curly, and close-cropped to his head. He is wearing a dark jacket with a high collar and a white cravat tucked into the jacket. The background is a solid deep red. There are no visible accessories or objects around him.",
+ "prov": [
+  "The sitter's second wife, Katherine Boyer Coolidge [1755-1829], Boston; her step-granddaughter, Catherine Boyer Coolidge Pomeroy [Mrs. Samuel Wyllys Pomeroy, 1808-1861], Cincinnati, Ohio; deposited with her sister, Hetty Coolidge Haight [Mrs. Benjamin Isaacs Haight, 1812-1905], New York, for her daughter, Clarissa Alsop Pomeroy [1847-1924]; to Clarissa A. Pomeroy's niece, Margaret Burnet \"Greta\" Pomeroy Clark [Mrs. Phillips Allen Clark, 1866-1938], New York; sold January 1918 to (M. Knoedler & Co., New York); sold 31 January 1918 to Thomas B. Clarke [1848-1931], New York; his estate; sold as part of the Clarke collection on 29 January 1936, through (M. Knoedler & Co., New York), to The A.W. Mellon Educational and Charitable Trust, Pittsburgh; gift 1940 to NGA."
+ ],
+ "ins": [],
+ "exh": [
+  "Western Art Union, Cincinnati, 1849, no. 77.",
+  "Portraits Painted in the United States by Early American Artists, The Union League Club, New York, February 1922, no. 3.",
+  "Portraits by Early American Artists of the Seventeenth, Eighteenth and Nineteenth Centuries, Collected by Thomas B. Clarke, Philadelphia Museum of Art, 1928-1931, unnumbered and unpaginated catalogue."
+ ],
+ "dyk": "",
+ "credit": "Andrew W. Mellon Collection",
+ "creators": [
+  {
+   "description": "Gilbert Stuart (1755–1828)",
+   "role": "painter",
+   "attr": "Gilbert Stuart",
+   "birth_year": "1755",
+   "death_year": "1828"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/cf1f6b6a-671a-45d2-bb54-bd6eda234f54/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}
