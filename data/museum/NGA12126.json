@@ -1,0 +1,44 @@
+{
+ "id": "NGA12126",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1943.4.28",
+ "url": "https://www.nga.gov/artworks/12126-the-holy-family-with-angels",
+ "title": "The Holy Family with Angels",
+ "date": "c. 1545/1550",
+ "y0": 1545,
+ "y1": 1550,
+ "culture": [
+  "Italian"
+ ],
+ "tech": "oil on panel",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 81.3 x 61.6 cm (32 x 24 1/4 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.813,
+   "width": 0.616
+  }
+ },
+ "desc": "The artwork depicts a group of figures arranged closely together. In the foreground, a seated child with curly hair is depicted nude, looking upwards. Next to the child, a woman with delicate facial features and long hair, partially covered by a pink headdress, gazes downwards. She wears a flowing garment in shades of green and red. To the left, an older man with a bald head and a thick beard looks toward the child. In the background, two angels with curly hair are visible, one directly behind the woman and the other partially obscured. The background is a muted brown, creating depth within the composition.",
+ "prov": [
+  "Enrico Marinucci, Rome; probably sold 1936/1937 to (Count Alessandro Contini Bonacossi, Florence and Rome); sold 1939 to the Samuel H. Kress Foundation, New York; gift 1943 to NGA."
+ ],
+ "ins": [],
+ "exh": [],
+ "dyk": "",
+ "credit": "Samuel H. Kress Collection",
+ "creators": [
+  {
+   "description": "Domenico Beccafumi (1485–1551)",
+   "role": "painter",
+   "attr": "Domenico Beccafumi",
+   "birth_year": "1485",
+   "death_year": "1551"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/3f08d710-5e98-4e40-bd2e-fbdd03303a34/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "NGA1212",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1942.9.73",
+ "url": "https://www.nga.gov/artworks/1212-the-hon-mrs-gray",
+ "title": "The Hon. Mrs. Gray",
+ "date": "c. 1785/1790",
+ "y0": 1785,
+ "y1": 1790,
+ "culture": [
+  "British"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 76 x 63.5 cm (29 15/16 x 25 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.76,
+   "width": 0.635
+  }
+ },
+ "desc": "This is a painting of a woman who is depicted from the waist up. She is positioned sitting or leaning with her head turned to the right. She has pale-yellow skin, and her facial features include red lips and dark eyebrows. Her hair is light brown or perhaps gray, styled in loose waves that frame her face. The woman is wearing a yellow dress with a deep neckline adorned with lace, and a brown belt is cinching her waist. She holds a small bunch of flowers with red petals close to her neck, and there is a red ribbon around her wrist. The background is dark and abstract, with hints of greenery or foliage.",
+ "prov": [
+  "Philip Longmore [1799-1879], Stevenage, Hertfordshire. (Wallis & Son, London); sold 1893 to Peter A.B. Widener, Elkins Park, Pennsylvania; inheritance from Estate of Peter A. B. Widener by gift through power of appointment of Joseph E. Widener, Elkins Park; gift 1942 to NGA."
+ ],
+ "ins": [],
+ "exh": [],
+ "dyk": "",
+ "credit": "Widener Collection",
+ "creators": [
+  {
+   "description": "Daniel Gardner (1750–1805)",
+   "role": "painter",
+   "attr": "Daniel Gardner",
+   "birth_year": "1750",
+   "death_year": "1805"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/4373e800-f8f6-45a6-848f-3d9e6150170f/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

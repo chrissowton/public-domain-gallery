@@ -1,0 +1,44 @@
+{
+ "id": "NGA52264",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1970.17.120",
+ "url": "https://www.nga.gov/artworks/52264-william-pitt",
+ "title": "William Pitt",
+ "date": "1787/1796",
+ "y0": 1787,
+ "y1": 1796,
+ "culture": [
+  "British"
+ ],
+ "tech": "oil on board",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 15.5 x 12.4 cm (6 1/8 x 4 7/8 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.155,
+   "width": 0.124
+  }
+ },
+ "desc": "The image depicts a portrait of an individual with the upper half of their body visible. The person is facing forward with their head slightly turned to the side, looking directly at the viewer. They have a fair complexion, with distinct facial features, including a rounded face and closed lips. The hair is styled in an 18th-century manner, with curls around the ears. They are wearing a dark coat with red lapels and brass buttons, over a white shirt with ruffled details. There are no visible jewelry or objects in their hands. The background is a textured, earth-toned surface.",
+ "prov": [
+  "Perhaps purchased by (A. Betts) at an unidentified sale prior to 14 February 1930. (M. Knoedler & Co.), New York, who sold it 1930 to Andrew W. Mellon, Pittsburgh and Washington, who gave it to his daughter, Ailsa Mellon Bruce, New York, by 1937; by bequest to NGA, 1970."
+ ],
+ "ins": [],
+ "exh": [],
+ "dyk": "",
+ "credit": "Ailsa Mellon Bruce Collection",
+ "creators": [
+  {
+   "description": "Gainsborough Dupont (1754–1797)",
+   "role": "painter",
+   "attr": "Gainsborough Dupont",
+   "birth_year": "1754",
+   "death_year": "1797"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/20eb9317-4237-419b-91e8-3c5a568fc812/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

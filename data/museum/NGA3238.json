@@ -1,0 +1,44 @@
+{
+ "id": "NGA3238",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1943.3.26",
+ "url": "https://www.nga.gov/artworks/3238-sketch-of-a-woman",
+ "title": "Sketch of a Woman",
+ "date": "1885/1890",
+ "y0": 1885,
+ "y1": 1890,
+ "culture": [
+  "French"
+ ],
+ "tech": "pastel on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 61.1 x 49.8 cm (24 1/16 x 19 5/8 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.611,
+   "width": 0.498
+  }
+ },
+ "desc": "This drawing depicts a woman's head and neck in two overlapping sketches, with one that is upside-down, like a reflection. The top sketch of the woman has her face looking towards us. She has pale, white-blue skin and dark brown hair in a bun at the top of her head. Her facial features are outlined in pale gray, making them hard to see against her skin, but she appears to have round eyes, a small nose, and lips set in a neutral expression. The upside-down portrait shows her head turned in profile, with her hair down, cascading over one shoulder. Hints of fingers can be seen near this hair, and it overlaps with the upright face. Surrounding these overlapping portraits are lines of white, green, and gray on the pale-yellow background.",
+ "prov": [
+  "Lessing J. Rosenwald [1891-1979], Jenkintown, PA; gift 1943 to NGA."
+ ],
+ "ins": [],
+ "exh": [],
+ "dyk": "",
+ "credit": "Rosenwald Collection",
+ "creators": [
+  {
+   "description": "Jean-Louis Forain (1852–1931)",
+   "role": "painter",
+   "attr": "Jean-Louis Forain",
+   "birth_year": "1852",
+   "death_year": "1931"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/2ed20848-64ef-47ed-b826-540d3d1d224f/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

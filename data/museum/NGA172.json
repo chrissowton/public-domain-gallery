@@ -1,0 +1,44 @@
+{
+ "id": "NGA172",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1939.1.31",
+ "url": "https://www.nga.gov/artworks/172-portrait-of-a-young-woman",
+ "title": "Portrait of a Young Woman",
+ "date": "c. 1525",
+ "y0": 1525,
+ "y1": 1525,
+ "culture": [
+  "Italian"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 57.8 x 49.6 cm (22 3/4 x 19 1/2 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.578,
+   "width": 0.496
+  }
+ },
+ "desc": "This painting shows the upper half of a woman's body, her torso turned to the left and her head turned slightly back to look towards the right. She has pale skin and brown hair that is parted in the middle and mostly covered by a white headscarf with a decorative golden edge and gold fringe. Her facial features include pale, arched eyebrows, rosy cheeks, brown eyes, and a small pink mouth in a neutral expression. Her clothing consists of a red dress with a low square neckline and a black stripe, with long white sleeves and a white undershirt poking through around the neckline. The woman holds a small piece of paper in her right hand. The background is solid black.",
+ "prov": [
+  "(Charles Fairfax Murray [1849-1919], London and Florence). (Count Alessandro Contini Bonacossi [1878-1955], Rome); sold 1929 to the Samuel H. Kress Foundation, New York; gift 1939 to NGA."
+ ],
+ "ins": [],
+ "exh": [],
+ "dyk": "",
+ "credit": "Samuel H. Kress Collection",
+ "creators": [
+  {
+   "description": "Giuliano Bugiardini (1475–1554)",
+   "role": "painter",
+   "attr": "Giuliano Bugiardini",
+   "birth_year": "1475",
+   "death_year": "1554"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/80d61aba-96d4-4858-b0ff-9a5a7e624b48/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}
