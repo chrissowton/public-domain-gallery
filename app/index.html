@@ -1891,7 +1891,8 @@ const roomColour=R=>typeof R.c==="string"?R.c:(COLORS[R.c]||COLORS[0])[1];
 const lumHx=hex=>{const n=parseInt(hex.slice(1),16);return(.299*(n>>16&255)+.587*(n>>8&255)+.114*(n&255))/255};
 function roomST(R,gal){const B0=STY[gal.style]||STY.ng,V=B0.variants&&B0.variants.length?B0.variants[roomIdx(R,gal)%B0.variants.length]:null,B=Object.assign({},B0,V||{}),S=Object.assign({},B);delete S.variants;S.wl=S.wall==="paint"?lumHx(S.paint):WLUM[S.wall];
  if(R.ht)S.H=Math.max(B.doorH+.9,Math.min(9,R.ht));if(R.fr&&R.fr!=="auto")S.frame=R.fr;S.mount=!!R.mt;S.even=R.lt==="even";S.WD=Math.max(B.door+1.6,Math.min(18,R.wd||WD));return S}
-function dims(r,ST){const ar=r.ar||.75;const SH=r.h||(r.sz&&r.sz[0]),SW=r.w||(r.sz&&r.sz[1]);let h=(SH&&SW)?Math.sqrt(SH*SW/ar)/100:(ar<1?1.2:1.2/ar),w=h*ar;
+function dims(r,ST){if(r.cut)return{w:.95,h:2.4,f:0,m:0};// photo statue: a free-standing plinth against the wall, about a metre wide
+ const ar=r.ar||.75;const SH=r.h||(r.sz&&r.sz[0]),SW=r.w||(r.sz&&r.sz[1]);let h=(SH&&SW)?Math.sqrt(SH*SW/ar)/100:(ar<1?1.2:1.2/ar),w=h*ar;
  const s=Math.max(1,.55/Math.max(w,h));w*=s;h*=s;const maxH=ST.dado?ST.H-1.95:ST.H-1.15;if(h>maxH){w*=maxH/h;h=maxH}if(w>6.2){h*=6.2/w;w=6.2}
  const thin=ST.frame==="black"||ST.frame==="white";
  const f=thin?Math.max(.028,Math.min(.05,Math.max(w,h)*.022)):(ST.frame==="wood"||ST.frame==="oak")?Math.min(.12,Math.max(.05,Math.max(w,h)*.05)):Math.min(.2,Math.max(.08,Math.max(w,h)*.075));
@@ -1917,8 +1918,6 @@ function layoutRoom(R,gal,last){const L=layoutRoom1(R,gal,last),dr=doorOf(R,gal,
   if(sh){const mx=Math.max(...its.map(x=>x.u+OW(x.dm)/2+LW));L.D=Math.max(L.D,mx+ENDM)}}
  L.D=Math.max(L.D,dr.u+dr.hw+1);return L}
 function layoutRoom1(R,gal,last){
- const ct=R.items.filter(id=>BY[id]&&BY[id].cut).slice(0,2);// photo statues: stand in the far corners of the room, never walked around
- if(ct.length){const R1=Object.assign({},R,{items:R.items.filter(id=>!ct.includes(id))});if(!R1.items.length&&!R.len)R1.len=8;const L=layoutRoom1(R1,gal,last);L.corner=ct.map((id,i)=>({r:BY[id],c:i%2?"R":"L"}));return L}
  const sc=R.items.filter(id=>BY[id]&&BY[id].sc);
  if(!sc.length)return Object.assign(layoutRoom0(R,gal,last),{floor:[]});
  const need=sc.length*2.8+2.4,R2=Object.assign({},R,{items:R.items.filter(id=>!sc.includes(id)),len:Math.max(R.len||(R.items.length>sc.length?D0:8),need)});
@@ -2293,7 +2292,7 @@ function floorTex(kind,hex){const key="f"+kind+(hex||"");if(TX[key])return TX[ke
  // Works under 1.1 m stand in a glass case on a plinth, shown a little larger than life (the plaque gives the real height).
  function cutout(r,idx,pos,rotY){
   const real=(r.h||170)/100,small=real<1.1,dh=small?Math.max(.55,Math.min(.8,real*1.6)):real,ph=small?.8:.32,pw=.75,CW=.62;
-  const g=new THREE.Group();g.position.set(pos.x,0,pos.z);scene.add(g);
+  const g=new THREE.Group();g.position.set(pos.x,0,pos.z);g.rotation.y=rotY;scene.add(g);
   const plm=std({color:ST.wall==="white"?"#f3f1ec":"#d9d3c7",roughness:.6,envMapIntensity:.4});plm.userData.own=1;
   const pl=new THREE.Mesh(new THREE.BoxGeometry(pw,ph,pw),plm);pl.position.y=ph/2;pl.userData.idx=idx;g.add(pl);arts.push(pl);
   const sh=new THREE.Mesh(new THREE.PlaneGeometry(pw*2.2,pw*2.2),new THREE.MeshBasicMaterial({map:blobTex(),transparent:true,depthWrite:false,opacity:.9}));sh.material.userData.own=1;sh.rotation.x=-Math.PI/2;sh.position.set(pos.x,.006,pos.z);scene.add(sh);
@@ -2301,11 +2300,12 @@ function floorTex(kind,hex){const key="f"+kind+(hex||"");if(TX[key])return TX[ke
    const cw=pw-.06,ch=.96,gm=std({color:"#dfeeee",transparent:true,opacity:.1,roughness:.05,metalness:0,envMapIntensity:1.6,depthWrite:false});gm.userData.own=1;
    const gl=new THREE.Mesh(new THREE.BoxGeometry(cw,ch,cw),gm);gl.position.y=ph+ch/2;gl.renderOrder=2;g.add(gl);
    const em=new THREE.LineBasicMaterial({color:"#c8b27a"});em.userData.own=1;const ed=new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.BoxGeometry(cw,ch,cw)),em);ed.position.y=ph+ch/2;g.add(ed);
-   const cv2=document.createElement("canvas");cv2.width=512;cv2.height=128;const c2=cv2.getContext("2d");c2.fillStyle="#f4efe3";c2.fillRect(0,0,512,128);c2.fillStyle="#2a2620";c2.textAlign="center";
+  }
+  {  const cv2=document.createElement("canvas");cv2.width=512;cv2.height=128;const c2=cv2.getContext("2d");c2.fillStyle="#f4efe3";c2.fillRect(0,0,512,128);c2.fillStyle="#2a2620";c2.textAlign="center";
    let t=String(r.t||"").replace(/\s*\(.*$/,"");if(t.length>34)t=t.slice(0,33)+"…";c2.font="600 30px Georgia,serif";c2.fillText(t,256,52);c2.font="26px Georgia,serif";c2.fillStyle="#6a5f4c";c2.fillText(`${Math.round(real*100)} cm high`+(r.d?` · ${String(r.d).slice(0,16)}`:""),256,98);
    const pt=new THREE.CanvasTexture(cv2);pt.colorSpace=THREE.SRGBColorSpace;pt.anisotropy=4;const pq=new THREE.Mesh(new THREE.PlaneGeometry(.5,.125),new THREE.MeshBasicMaterial({map:pt,toneMapped:false}));pq.material.userData.own=1;pq.position.set(0,ph-.14,pw/2+.003);g.add(pq)}
   const ar=r.car||.34,fw=Math.min(dh*ar,CW),fh=Math.min(dh,fw/ar),fm=new THREE.MeshBasicMaterial({transparent:true,alphaTest:.5,color:"#d8d4cc",toneMapped:false,side:THREE.DoubleSide});fm.userData.own=1;
-  const fig=new THREE.Mesh(new THREE.PlaneGeometry(fw,fh),fm);fig.position.set(0,ph+.02+fh/2,0);fig.rotation.y=rotY;fig.userData.idx=idx;g.add(fig);arts.push(fig);
+  const fig=new THREE.Mesh(new THREE.PlaneGeometry(fw,fh),fm);fig.position.set(0,ph+.02+fh/2,0);fig.userData.idx=idx;g.add(fig);arts.push(fig);
   loader.load("cut/"+r.id+".webp",t=>{t.colorSpace=THREE.SRGBColorSpace;t.anisotropy=aniso;fm.map=t;fm.needsUpdate=true;prog()},undefined,()=>prog());
   const top=ph+(small?.96:fh),n=new THREE.Vector3(Math.sin(rotY),0,Math.cos(rotY)),H=ST.H,sp=new THREE.SpotLight(0xfff1dc,2.4,0,.4,.7,0);sp.position.set(pos.x+n.x*1.6,H-.15,pos.z+n.z*1.6);sp.target.position.set(pos.x,ph+fh*.55,pos.z);scene.add(sp);scene.add(sp.target);
   const it={r,mat:fm,big:true,w:pw,h:top,ow:pw,oh:top,g,lab:false,world:new THREE.Vector3(pos.x,top/2,pos.z),setT(){},sculpt:true};placed.push(it);it.k=roomK;
@@ -2403,9 +2403,9 @@ function floorTex(kind,hex){const key="f"+kind+(hex||"");if(TX[key])return TX[ke
   // paintings, in walking order
   let idx=placed.length;
   for(const x of lay.items){const pos=x.wall==="L"?new THREE.Vector3(-WD/2+.002,0,z0-x.u):x.wall==="R"?new THREE.Vector3(WD/2-.002,0,z0-x.u):x.wall==="F"?new THREE.Vector3(WD/2-x.u,0,z0-.202):new THREE.Vector3(x.u-WD/2,0,z1+.202);
-   hang(x.r,idx++,pos,x.wall==="L"?Math.PI/2:x.wall==="R"?-Math.PI/2:x.wall==="F"?Math.PI:0,x.dm,x.y,lay.lab)}
+   const ry=x.wall==="L"?Math.PI/2:x.wall==="R"?-Math.PI/2:x.wall==="F"?Math.PI:0;
+   if(x.r.cut){pos.x+=Math.sin(ry)*.45;pos.z+=Math.cos(ry)*.45;cutout(x.r,idx++,pos,ry)}else hang(x.r,idx++,pos,ry,x.dm,x.y,lay.lab)}
   for(const f of lay.floor||[])sculpt(f.r,idx++,new THREE.Vector3(f.x,0,z0-f.u));
-  (lay.corner||[]).forEach((f,i)=>{const sd=f.c==='R'?1:-1,pn=Math.floor(i/2);cutout(f.r,idx++,new THREE.Vector3(sd*(WD/2-.42),0,z1+.42+pn*0),sd>0?-Math.PI/4:Math.PI/4)});
   // the room introduction panel, on the right as you come in
   const intro=lay.intro&&roomIntro(Rm);
   if(intro){const I=lay.intro,g=new THREE.Group();g.position.set(WD/2-.002,I.y,z0-I.u);g.rotation.y=-Math.PI/2;scene.add(g);
