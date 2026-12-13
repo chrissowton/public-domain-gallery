@@ -1,0 +1,51 @@
+{
+ "id": "CMA151015",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1982.6",
+ "url": "https://clevelandart.org/art/1982.6",
+ "title": "Interior",
+ "date": "1915",
+ "y0": 1915,
+ "y1": 1915,
+ "culture": [
+  "England, 20th century"
+ ],
+ "tech": "oil on canvas",
+ "cls": "Painting",
+ "dept": "Modern European Painting and Sculpture",
+ "tomb": "Interior, 1915. Gwen John (British, 1876–1939). Oil on canvas; unframed: 33 x 24.2 cm (13 x 9 1/2 in.). The Cleveland Museum of Art, Mr. and Mrs. William H. Marlatt Fund, 1982.6",
+ "dim": "Unframed: 33 x 24.2 cm (13 x 9 1/2 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.33,
+   "height_inch": 13,
+   "height_inch_fraction": 0.0,
+   "width": 0.242,
+   "width_inch": 9,
+   "width_inch_fraction": 0.5
+  }
+ },
+ "desc": "Gwen John worked slowly and meticulously, producing fewer than 200 paintings during her lifetime. Like this quiet interior with a table, teapot, and cups, her works were invariably small in size, muted in palette, and restrained in mood. About her life and art, she wrote to a friend, “I may never have anything to express, except this desire for a more interior life.” This is one of a series of four paintings of the same subject; the other versions are in the collections of the National Museum of Wales, the Yale Center for British Art, and the Yale University Art Gallery.",
+ "prov": [
+  "sold in 1916 to John Quinn (New York sale 1927).  A. Leven, New York.  (Davis & Langdale, New York)."
+ ],
+ "ins": [],
+ "exh": [
+  "The Year in Review for 1982. The Cleveland Museum of Art, Cleveland, OH (organizer) (January 5-February 6, 1983).",
+  "Conserving the Past for the Future. The Cleveland Museum of Art, Cleveland, OH (organizer) (March 4-May 6, 2001)."
+ ],
+ "bib": [],
+ "dyk": "The teapot depicted in this interior is a brown betty, a traditional, British-made teapot known for its red clay construction, distinctive round shape, and brown Rockingham glaze, which is believed to enhance tea flavor and heat retention.",
+ "credit": "Mr. and Mrs. William H. Marlatt Fund",
+ "creators": [
+  {
+   "description": "Gwen John (British, 1876–1939)",
+   "role": "artist",
+   "birth_year": "1876",
+   "death_year": "1939"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1982.6/1982.6_print.jpg",
+ "state": ""
+}
