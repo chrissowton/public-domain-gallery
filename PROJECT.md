@@ -101,3 +101,6 @@ Classical, Grand, Heritage and Eclectic rooms use wall kind `paint` (`paintTex`,
 
 ## Walk-through tools (2026-12-11)
 In-gallery rearranging, rehanging and the new-tab button were removed; arranging stays in the editor. `Blueprint` (openBlueprint) opens a printable plan in a separate window. Music has an on/off button (bold while playing), a track menu and a volume slider; Language is an inline menu. `Labels` and `Notes` toggles hide wall labels and room boards (remembered in localStorage, `gm-labels` / `gm-notes`). Wall labels are 0.6 m wide with a brass edge. Room board click opens a card with facts and a list of the works.
+
+## Walk-through round 3 (2026-12-13)
+Hotspots, Look closer and double-click now walk to the painting and zoom in inside the gallery (`look()` in the engine); the tour glides for 2 s; height steps 0.1 m. Room-name and title signs pick a spot that never overlaps a painting (`placeSign`). Toggle buttons turn gold when on; the magnifier is on the picture card only and toggles. Favourite painting and gallery buttons (`gm-favs`, `gm-favgal`); the Visit page has a Favourites filter. The entrance shows only the title, a summary (`gal.about`, then `gal.blurb`, then generated) and Enter; the tools stay hidden until entering, which plays footsteps, a door squeak and the reveal in about 3 seconds.

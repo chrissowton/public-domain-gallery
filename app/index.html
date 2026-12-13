@@ -804,14 +804,15 @@ body.showVisit #visit{display:flex}
 #wLeft #wTop{position:static;max-width:none;display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:8px;flex:1 1 auto;min-height:0;overflow:auto;align-content:start;background:rgba(20,17,13,.84);border:1px solid rgba(212,171,85,.4);border-radius:10px;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
 #wLeft #wTop .btn,#wLeft #wTop #wZoomG{min-height:38px;padding:0 8px;font-size:13px;justify-content:center;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;border-radius:8px;background:rgba(255,255,255,.05);border:1px solid rgba(212,171,85,.25)}
 #wLeft #wTop #wZoomG button{min-height:36px;flex:1}
-#wLeft #wTop #wExit,#wLeft #wTop #wMusG,#wLeft #wTop #wLangSel{grid-column:1/-1}
-#wMusG{display:grid;grid-template-columns:auto 1fr;gap:6px;align-items:center;padding:0;background:none;border:0}#wMusG select{min-height:38px;border-radius:8px;background:rgba(255,255,255,.05);border:1px solid rgba(212,171,85,.25);color:var(--ink);font-size:13px;padding:0 6px;min-width:0;width:100%}#wMusG select option,#wLangSel option{background:#1e1b16;color:#f2eee6}#wMusG .wvol{grid-column:1/-1;display:flex;align-items:center;gap:8px;font-size:12px;color:var(--mute)}#wMusG .wvol input{flex:1;min-width:0}#wMus.on{font-weight:800;color:#fff;background:rgba(212,171,85,.35)!important;border-color:var(--gilt)!important}#wLangSel{color:var(--ink);appearance:auto}#wLab[aria-pressed=false],#wNotes[aria-pressed=false]{opacity:.7}
+#wLeft #wTop #wExit,#wLeft #wTop #wMusG,#wLeft #wTop #wLangSel,#wLeft #wTop #wFavP,#wLeft #wTop #wFavG{grid-column:1/-1}
+#wMusG{display:grid;grid-template-columns:auto 1fr;gap:6px;align-items:center;padding:0;background:none;border:0}#wMusG select{min-height:38px;border-radius:8px;background:rgba(255,255,255,.05);border:1px solid rgba(212,171,85,.25);color:var(--ink);font-size:13px;padding:0 6px;min-width:0;width:100%}#wMusG select option,#wLangSel option{background:#1e1b16;color:#f2eee6}#wMusG .wvol{grid-column:1/-1;display:flex;align-items:center;gap:8px;font-size:12px;color:var(--mute)}#wMusG .wvol input{flex:1;min-width:0}#wLangSel{color:var(--ink);appearance:auto}#wTop .btn[aria-pressed=true],#wTop .btn.on{background:#d4ab55!important;color:#1a140c!important;border-color:#d4ab55!important;font-weight:700}#wTop .btn[aria-pressed=false]{opacity:.9}#wMus.on{font-weight:800}
 #wLeft #wMove{display:flex;gap:8px;align-items:flex-end;flex:none}
 #wLeft #wHt{position:static;flex-direction:column-reverse;padding:2px}
 #wLeft #wHt button{width:44px;height:40px}
 #wLeft #wPad{position:static}
 #walk #wCard.left{left:auto;right:14px;transform:translate(calc(100% + 40px),-50%)}#walk #wCard.left.show{transform:translate(0,-50%)}
 }
+#wCard .lcgo.on{background:#d4ab55;color:#1a140c;border-color:#d4ab55;font-weight:700}
 .rfacts{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 8px}.rfacts span{font-size:12px;border:1px solid var(--gilt);border-radius:999px;padding:2px 9px;color:var(--gilt)}.rin{margin:12px 0 4px;font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--gilt)}.rlist{margin:0;padding-left:20px;font-size:14px;line-height:1.35}.rlist li{margin:0 0 6px}.rlist span,.rlist i{color:var(--mute)}.rtip{font-size:12px;color:var(--mute)}
 #wOpts{display:none}#wTop .opt[hidden]{display:none!important}
 @media(max-width:700px){#wOpts{display:inline-flex;align-items:center}#wTop .opt{display:none}#wTop>.btn:not(#wOpts),#wTop>#wZoomG,#wTop>#wMusG{display:none}#wTop.open>.btn:not(#wOpts),#wTop.open>#wZoomG{display:inline-flex}#wTop.open>#wMusG{display:grid}#wTop.open .opt{display:inline-flex;align-items:center}#wTop.open{flex-direction:column;justify-content:flex-start;align-items:stretch;flex-wrap:nowrap;top:134px;width:min(260px,calc(100% - 28px));max-width:none;max-height:calc(100% - 330px);overflow:auto;padding:8px;gap:6px;background:rgba(20,17,13,.94);border:1px solid rgba(212,171,85,.4);border-radius:10px}#wTop.open>*{width:100%;box-sizing:border-box;flex:none}#wTop.open>.btn{display:flex;align-items:center;justify-content:center;min-height:42px;padding:0 10px}#wTop.open>#wLangSel{display:block}#wTop.open>#wMusG{width:100%}#wTop.open>#wZoomG{display:flex}}
@@ -826,11 +827,21 @@ body.showVisit #visit{display:flex}
 #wCard .x{position:absolute;right:6px;top:6px;width:44px;height:44px;border:0;background:none;font-size:22px;color:var(--mute)}
 #wCard .det h3{font-size:24px;padding-right:30px}
 #wIntro{position:absolute;inset:0;display:grid;place-items:center;padding:20px;background:radial-gradient(ellipse at 50% 40%,rgba(60,40,22,.92),rgba(12,9,6,.97) 70%);transition:opacity .6s;text-align:center}
-#wIntro.gone{opacity:0;pointer-events:none}
+#wIntro.gone{opacity:0;pointer-events:none;transition:opacity .5s}
+#wIntro>div{position:relative;z-index:1;transition:opacity .7s,transform 1.2s;max-width:44em}
+#walk.entering #wIntro>div{opacity:0;transform:scale(1.04);pointer-events:none}
+#wIntro::before{content:"";position:absolute;left:50%;top:0;bottom:0;width:0;opacity:0;transform:translateX(-50%);background:linear-gradient(90deg,transparent,rgba(255,238,205,.96) 40%,rgba(255,250,235,1) 50%,rgba(255,238,205,.96) 60%,transparent);filter:blur(3px)}
+#walk.entering #wIntro::before{animation:wcrack 1.2s 1.7s cubic-bezier(.5,0,.9,.6) forwards}
+@keyframes wcrack{0%{width:0;opacity:0}12%{opacity:1}100%{width:160%;opacity:1}}
+#walk.opening #cv{animation:wbam 1.3s ease-out}
+@keyframes wbam{0%{filter:brightness(2.6) saturate(.6)}100%{filter:none}}
+#walk.intro #wLeft,#walk.intro #wRoom,#walk.intro #wBar,#walk.intro #wTop,#walk.intro #wMove,#walk.intro #wHt,#walk.intro #wPad{opacity:0!important;pointer-events:none!important}
+#wLeft,#wRoom,#wBar,#wTop,#wMove{transition:opacity 1s}
 #wIntro .ded{color:var(--gilt);font-size:18px;min-height:1em}
 #wIntro h2{font-size:clamp(38px,7vw,68px);margin:12px 0 10px;letter-spacing:-.02em}
 #wIntro p{color:var(--mute);margin:0 auto;max-width:50ch}
 #wIntro .btn{margin-top:22px;min-height:52px;padding:0 32px;font-size:17px}
+#wIntro .hint,#wDed,#wSub,#wProg{display:none}
 #wIntro .hint{font-size:14px;color:var(--mute);margin:16px auto 0;max-width:46ch}
 #wProg{font-size:13px;color:var(--mute);margin-top:10px}
 @media(max-width:700px){
@@ -846,7 +857,7 @@ body.showVisit #visit{display:flex}
  <div id="wLeft">
  <div id="wRoom" class="panel"><small id="wRoomNo"></small><b id="wRoomName"></b></div>
  <div id="wBar" class="panel"><button id="wPrev" aria-label="Previous painting">‹</button><div id="wNow">Start the tour →</div><button id="wNext" aria-label="Next painting">›</button></div>
- <div id="wTop"><button id="wOpts" class="btn panel" aria-expanded="false">☰ Options</button><button id="wMag" class="btn panel" aria-pressed="false" title="Magnifying glass: move it over a painting to look closely. Scroll to change the strength.">🔍 Magnify</button><div id="wZoomG" class="panel" role="group" aria-label="Zoom"><button id="wZOut" aria-label="Zoom out" title="Zoom out (−)">−</button><button id="wZIn" aria-label="Zoom in" title="Zoom in (+)">+</button></div><button id="wFs" class="btn panel" aria-pressed="false" title="Full screen (F). Esc to leave.">⛶ Full screen</button><div id="wMusG" class="panel" role="group" aria-label="Music"><button id="wMus" class="btn panel" aria-pressed="false" title="Music on or off">♪ Music</button><select id="wMusSel" aria-label="Choose the music"></select><label class="wvol">Volume<input id="wMusVol" type="range" min="0" max="100" step="5" aria-label="Music volume"></label></div><select id="wLangSel" class="btn panel" aria-label="Language" title="Translate the page"></select><button id="wLab" class="btn panel" aria-pressed="true" title="Show or hide the wall labels beside the paintings">🏷 Labels on</button><button id="wNotes" class="btn panel" aria-pressed="true" title="Show or hide the room information boards">ℹ Notes on</button><button id="wSpots" class="btn panel" aria-pressed="true">✦ Details on</button><button id="wBlue" class="btn panel" title="Open the gallery plan in a separate window">▦ Blueprint ↗</button><button id="wExit" class="btn panel">✕ Back to editing</button></div>
+ <div id="wTop"><button id="wOpts" class="btn panel" aria-expanded="false">☰ Options</button><div id="wZoomG" class="panel" role="group" aria-label="Zoom"><button id="wZOut" aria-label="Zoom out" title="Zoom out (−)">−</button><button id="wZIn" aria-label="Zoom in" title="Zoom in (+)">+</button></div><button id="wFs" class="btn panel" aria-pressed="false" title="Full screen (F). Esc to leave.">⛶ Full screen</button><div id="wMusG" class="panel" role="group" aria-label="Music"><button id="wMus" class="btn panel" aria-pressed="false" title="Music on or off">♪ Music</button><select id="wMusSel" aria-label="Choose the music"></select><label class="wvol">Volume<input id="wMusVol" type="range" min="0" max="100" step="5" aria-label="Music volume"></label></div><select id="wLangSel" class="btn panel" aria-label="Language" title="Translate the page"></select><button id="wLab" class="btn panel" aria-pressed="true" title="Show or hide the wall labels beside the paintings">🏷 Labels on</button><button id="wNotes" class="btn panel" aria-pressed="true" title="Show or hide the room information boards">ℹ Notes on</button><button id="wSpots" class="btn panel" aria-pressed="true">✦ Details on</button><button id="wFavP" class="btn panel" aria-pressed="false" title="Add the painting in front of you to your favourites">♡ Favourite this painting</button><button id="wFavG" class="btn panel" aria-pressed="false" title="Add this gallery to your favourites">♡ Favourite this gallery</button><button id="wBlue" class="btn panel" title="Open the gallery plan in a separate window">▦ Blueprint ↗</button><button id="wExit" class="btn panel">✕ Back to editing</button></div>
  <div id="wMove">
  <div id="wHt" class="panel" role="group" aria-label="Eye height"><button id="wHtUp" aria-label="Raise your view" title="Raise your view (↑)">▲</button><span id="wHtV">1.6 m</span><button id="wHtDn" aria-label="Lower your view" title="Lower your view (↓)">▼</button></div>
  <div id="wPad" class="panel" role="group" aria-label="Move around the room"><button data-pd="N" class="n" aria-label="Walk north, towards the far end" title="Walk towards the far end (hold)">N</button><button data-pd="W" class="w" aria-label="Walk west, to the left" title="Walk to the left (hold)">W</button><button id="wCentre" class="c" aria-label="Centre me in this room" title="Stand in the centre of this room">⌖</button><button data-pd="E" class="e" aria-label="Walk east, to the right" title="Walk to the right (hold)">E</button><button data-pd="S" class="s" aria-label="Walk south, back towards the entrance" title="Walk back towards the entrance (hold)">S</button></div>
@@ -857,12 +868,10 @@ body.showVisit #visit{display:flex}
  <div id="wMagHint" class="panel">Move the magnifying glass over a painting. Scroll to change the strength; Shift+scroll or the Size slider changes its size. Press 🔍 again or Esc to stop.</div>
  <aside id="wCard" class="panel" aria-live="polite"><button class="x" id="wCardX" aria-label="Close details">×</button><div class="det" id="wDet"></div></aside>
  <div id="wIntro"><div>
-  <div class="ded" id="wDed"></div><p class="wabout" id="wAbout"></p>
   <h2 id="wTitle"></h2>
-  <p id="wSub"></p>
+  <p class="wabout" id="wAbout"></p>
   <button class="btn main" id="wEnter">Enter the gallery</button>
   <div id="wProg"></div>
-  <div class="hint" id="wHint">Drag to look around · click the floor to walk · click a painting to step up to it, double-click it to study it close up · + and − (or pinch) to zoom · hover the ✦ markers and wall signs for details · arrow keys or WASD to stroll · ‹ › for the tour</div>
  </div></div>
 </div>
 
@@ -894,6 +903,7 @@ let G=load()||blank();
 // All of the visitor's galleries live in this browser. G is the one open in the Design tab.
 let GALS=[G],AI=0;
 // favourites are kept in this browser
+let FAVG=new Set();try{FAVG=new Set(JSON.parse(localStorage.getItem("gm-favgal")||"[]"))}catch(e){}
 let FAVS=new Set();try{FAVS=new Set(JSON.parse(localStorage.getItem("gm-favs")||"[]"))}catch(e){}
 const isFav=id=>FAVS.has(id);
 function saveFavs(){try{localStorage.setItem("gm-favs",JSON.stringify([...FAVS]))}catch(e){}}
@@ -940,7 +950,7 @@ function placeTip(x,y,av,an){const w=tip.offsetWidth,h=tip.offsetHeight,W=innerW
 function showTip(r,x,y,av,an){tip.innerHTML=detailsHTML(r,false);tip.classList.add("show");placeTip(x,y,av,an)}
 function hideTip(){tip.classList.remove("show")}
 function showSpotTip(r,sp,x,y,av){tip.innerHTML=`<h3>${esc(sp.t)}</h3><div class="about"><p>${esc(sp.d)}</p></div><div class="hasd">Click to look closer</div>`;tip.classList.add("show");placeTip(x,y,av&&{left:x-60,right:x+60,top:y-60,bottom:y+60})}
-document.addEventListener("click",e=>{const b=e.target.closest("[data-lcgo]");if(b)openLC(b.dataset.lcgo,b.dataset.spot?+b.dataset.spot:-1)});
+document.addEventListener("click",e=>{const b=e.target.closest("[data-lcgo]");if(!b)return;if($("walk").classList.contains("show")&&W3){W3.look(b.dataset.lcgo,b.dataset.spot?+b.dataset.spot:-1);return}openLC(b.dataset.lcgo,b.dataset.spot?+b.dataset.spot:-1)});
 
 // ---------- look closer viewer ----------
 const LC={id:null,k:1,X:0,Y:0,bw:0,bh:0,sel:-1},LM={on:false,z:3,size:230};
@@ -1459,12 +1469,12 @@ const gcount=g=>g.rooms.reduce((a,r)=>a+r.items.filter(id=>BY[id]).length,0);
 const thSp=id=>`<span style="background-image:url('${TH[id]||""}')"></span>`;
 function renderVisit(){
  if(!STARTERS.length)return;
- const cats=["All",...new Set(STARTERS.map(g=>g.cat).filter(Boolean))];
+ const cats=["All",...(FAVG.size?["♥ Favourites"]:[]),...new Set(STARTERS.map(g=>g.cat).filter(Boolean))];
  $("vCats").innerHTML=cats.map(c=>`<button type="button" data-vc="${esc(c)}" aria-pressed="${c===VCAT}">${esc(c)}</button>`).join("");
  const seen=new Set(),mos=[0,5,6,14,17,20,24,2,9,4,10,13].map(i=>STARTERS[i]).filter(Boolean).map(g=>g.rooms[g.rooms.length-1].items.find(id=>BY[id]&&!seen.has(id)&&seen.add(id)));
  $("vMos").innerHTML=mos.slice(0,8).map(id=>id?thSp(id):"").join("");
- $("vGrid").innerHTML=STARTERS.map((g,i)=>({g,i})).filter(x=>VCAT==="All"||x.g.cat===VCAT).map(({g,i})=>{const ids=g.rooms.flatMap(r=>r.items).filter(id=>BY[id]),n=Math.floor(ids.length/3),pick=[ids[0],ids[n],ids[2*n]];
-  return `<button class="gc" type="button" data-g="${i}" style="--ac:${g.accent||"#8a5a2b"}"><div class="gcimg">${pick.map(thSp).join("")}</div><div class="gcb"><span class="gck">${esc(g.cat||"")}</span><h3>${esc(g.title)}</h3><p>${esc(g.strap||"")}</p><div class="gcm"><span>${g.rooms.length} room${g.rooms.length>1?"s":""} · ${ids.length} paintings</span><b>Step inside ›</b></div></div></button>`}).join("")}
+ $("vGrid").innerHTML=STARTERS.map((g,i)=>({g,i})).filter(x=>VCAT==="All"||(VCAT==="♥ Favourites"?FAVG.has(x.g.title):x.g.cat===VCAT)).map(({g,i})=>{const ids=g.rooms.flatMap(r=>r.items).filter(id=>BY[id]),n=Math.floor(ids.length/3),pick=[ids[0],ids[n],ids[2*n]];
+  return `<button class="gc" type="button" data-g="${i}" style="--ac:${g.accent||"#8a5a2b"}"><div class="gcimg">${pick.map(thSp).join("")}</div><div class="gcb"><span class="gck">${FAVG.has(g.title)?"♥ ":""}${esc(g.cat||"")}</span><h3>${esc(g.title)}</h3><p>${esc(g.strap||"")}</p><div class="gcm"><span>${g.rooms.length} room${g.rooms.length>1?"s":""} · ${ids.length} paintings</span><b>Step inside ›</b></div></div></button>`}).join("")}
 $("vCats").onclick=e=>{const b=e.target.closest("[data-vc]");if(!b)return;VCAT=b.dataset.vc;renderVisit()};
 function openGV(i){const g=STARTERS[i];if(!g)return;const ids=g.rooms.flatMap(r=>r.items).filter(id=>BY[id]);
  $("gvBox").style.setProperty("--ac",g.accent||"#8a5a2b");
@@ -1873,6 +1883,14 @@ function openBlueprint(){if(!WG||!WR)return;const w=window.open("","gm-blueprint
   svg+="</svg>";body+=`<section><h2><small>Room ${ri+1}</small> ${esc(R.name||"")}</h2><div class="sv">${svg}</div><ol class="lg">${leg.filter(l=>l[2]===ri).map(l=>`<li value="${l[0]}"><b>${esc(l[1].t)}</b>${l[1].d?` (${esc(l[1].d)})`:""} <i>${esc(l[1].a||"Unknown artist")}</i></li>`).join("")}</ol></section>`});
  w.document.open();w.document.write(`<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Blueprint: ${esc(WG.title||"Gallery")}</title><meta name="viewport" content="width=device-width,initial-scale=1"><style>body{margin:0;background:#14305f;color:#e9f1ff;font:15px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background-image:linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px);background-size:23px 23px}main{max-width:980px;margin:0 auto;padding:24px 20px 60px}h1{font-size:24px;margin:0 0 4px}p.k{color:#9ec5ff;margin:0 0 22px;font-size:13px}section{margin:0 0 30px;padding:16px;border:1px solid rgba(233,241,255,.35);background:rgba(20,48,95,.6);border-radius:6px}h2{font-size:18px;margin:0 0 10px}h2 small{color:#9ec5ff;font-weight:500;margin-right:6px}.sv{overflow:auto}ol.lg{margin:12px 0 0;padding-left:26px;columns:2;column-gap:28px;font-size:13px}ol.lg li{margin:0 0 6px;break-inside:avoid}ol.lg i{color:#9ec5ff}@media(max-width:700px){ol.lg{columns:1}}@media print{body{background:#fff;color:#000}section{border-color:#000;background:#fff}}</style></head><body><main><h1>${esc(WG.title||"Gallery")}: blueprint</h1><p class="k">Rooms drawn from above, seen as you walk in from the left. Gold marks show where each work hangs; the numbers match the list under each plan. This window stays open while you walk.</p>${body}</main></body></html>`);w.document.close()}
 $("wBlue").onclick=openBlueprint;
+// favourites from inside the gallery
+const galKey=()=>WG&&(WG.title||"");
+function updWalkFav(){if(!$("walk").classList.contains("show"))return;const id=W3&&W3.viewing&&W3.viewing(),on=!!id&&FAVS.has(id),b=$("wFavP");b.setAttribute("aria-pressed",on);b.textContent=on?"♥ Favourite this painting":"♡ Favourite this painting";b.dataset.id=id||"";
+ const g=$("wFavG"),k=galKey(),gon=!!k&&FAVG.has(k);g.setAttribute("aria-pressed",gon);g.textContent=gon?"♥ Favourite this gallery":"♡ Favourite this gallery"}
+setInterval(updWalkFav,500);
+$("wFavP").onclick=()=>{const id=W3&&W3.viewing&&W3.viewing();if(!id){toast("Face a painting first");return}toggleFav(id);updWalkFav()};
+$("wFavG").onclick=()=>{const k=galKey();if(!k)return;if(FAVG.has(k)){FAVG.delete(k);toast("Removed from your favourite galleries")}else{FAVG.add(k);toast("Added to your favourite galleries")}try{localStorage.setItem("gm-favgal",JSON.stringify([...FAVG]))}catch(e){}updWalkFav();renderVisit()};
+
 window.onRoomChange=k=>{};
 function setLabelsUI(){const v=LABV;$("wLab").setAttribute("aria-pressed",v);$("wLab").textContent=v?"🏷 Labels on":"🏷 Labels off"}
 function setNotesUI(){const v=NOTV;$("wNotes").setAttribute("aria-pressed",v);$("wNotes").textContent=v?"ℹ Notes on":"ℹ Notes off"}
@@ -1893,7 +1911,7 @@ window.onEyeChange=v=>{const e=$("wHtV");if(e)e.textContent=v.toFixed(1)+" m"};
  document.addEventListener("fullscreenchange",upd);document.addEventListener("webkitfullscreenchange",upd);
  addEventListener("keydown",e=>{if((e.key==="f"||e.key==="F")&&can&&w.classList.contains("show")&&!e.ctrlKey&&!e.metaKey&&!e.altKey&&!/INPUT|SELECT|TEXTAREA/.test(e.target.tagName)&&!document.querySelector(".modal.show")){e.preventDefault();tog()}});
  $("wExit").addEventListener("click",()=>{if(fs())tog()})}
-$("wHtUp").onclick=()=>{if(W3)W3.eyeBy(.3)};$("wHtDn").onclick=()=>{if(W3)W3.eyeBy(-.3)};
+$("wHtUp").onclick=()=>{if(W3)W3.eyeBy(.1)};$("wHtDn").onclick=()=>{if(W3)W3.eyeBy(-.1)};
 function setArrMode(v){}
 $("wOpts").onclick=()=>{const t=$("wTop"),o=!t.classList.contains("open");t.classList.toggle("open",o);t.scrollTop=0;$("wOpts").setAttribute("aria-expanded",o);$("wOpts").textContent=o?"✕ Close options":"☰ Options"};
 window.onArranged=k=>{if(!WV)save()};
@@ -1950,13 +1968,35 @@ function openWalk(gal,visitor){if(!NOTESOK){whenNotes().then(()=>openWalk(gal,vi
  const rooms=gal.rooms.filter(R=>R.items.length);if(!rooms.length)return;WG=gal;WR=rooms;WV=visitor;if(W3)W3.vis(LABV,NOTV);
  $("walk").classList.add("show");$("wIntro").classList.remove("gone");$("wZIn").onclick=()=>W3&&W3.zoom(1.5);$("wZOut").onclick=()=>W3&&W3.zoom(1/1.5);$("wZoomR").onclick=()=>W3&&W3.zoom(-1);
  $("wTitle").textContent=gal.title||"A gallery";
- $("wDed").textContent=[gal.forN&&gal.fromN?`For ${gal.forN}, from ${gal.fromN}`:gal.forN?`For ${gal.forN}`:gal.fromN?`From ${gal.fromN}`:"",gal.ded||""].filter(Boolean).join(" · ");$("wAbout").textContent=gal.about||"";
- const n=rooms.reduce((a,R)=>a+R.items.length,0);
- $("wSub").textContent=`${n} painting${n>1?"s":""} in ${rooms.length} room${rooms.length>1?"s":""}, hung at their real sizes.`;
+ $("wAbout").textContent=gal.about||gallerySummary(gal,rooms);$("walk").classList.add("intro");$("walk").classList.remove("entering","opening");
  $("wExit").textContent=visitor==="visit"?"✕ Leave the gallery":visitor?"Make your own gallery":"✕ Back to editing";
- if(matchMedia("(pointer:coarse)").matches)$("wHint").textContent="Drag to look around · tap the floor to walk · tap a painting to step up to it, double-tap to study it close up · pinch to zoom · ▲▼ or the ↑ ↓ keys raise or lower your view · ‹ › for the tour";
  if(!W3){W3=engine();window.__W3=W3}setSpots(SPOTS);W3.build(rooms,gal);setEye(EYE_M);setTimeout(()=>$("wEnter").focus(),50);try{sessionStorage.setItem("gm-walk","1")}catch(e){}if(MUS.mode!=="off"&&!MUS.playing)musStart()}
-$("wEnter").onclick=()=>{$("wIntro").classList.add("gone");W3&&W3.entered()};
+function gallerySummary(gal,rooms){const its=rooms.flatMap(R=>R.items).map(id=>BY[id]).filter(Boolean);if(gal.blurb)return gal.blurb.replace(/\s+$/,"")+" Step inside, take your time, and stand in front of each one.";
+ const cnt=(f)=>{const m={};for(const r of its)for(const v of [].concat(f(r)||[]))if(v)m[v]=(m[v]||0)+1;return Object.entries(m).sort((a,b)=>b[1]-a[1]).map(x=>x[0])};
+ const arts=cnt(r=>r.a).slice(0,3),mvs=cnt(r=>r.mv).slice(0,2),ys=its.map(r=>+r.y).filter(Boolean).sort((a,b)=>a-b),names=rooms.map(R=>R.name).filter(Boolean).slice(0,3);
+ const list=a=>a.length<3?a.join(" and "):a.slice(0,-1).join(", ")+" and "+a[a.length-1];
+ let t="Step inside"+(ys.length>1&&ys[ys.length-1]-ys[0]>20?` for a journey from ${ys[0]} to ${ys[ys.length-1]}`:" and wander at your own pace")+(names.length?`, through ${list(names)}`:"")+".";
+ if(arts.length)t+=` You will meet ${list(arts)}`+(mvs.length?`, and the ideas of ${list(mvs)}`:"")+".";
+ return t+" Every painting hangs at its true size, so you can stand in front of it, move in close, and let each room lead you on."}
+// walking in: footsteps, a door that squeaks open, then the gallery
+let SFX=null;
+function walkInSound(){try{const C=window.AudioContext||window.webkitAudioContext;if(!SFX)SFX=new C();const c=SFX,t0=c.currentTime+.1,out=c.createGain();out.gain.value=.9;out.connect(c.destination);
+ const nb=c.createBuffer(1,c.sampleRate,c.sampleRate),d=nb.getChannelData(0);for(let i=0;i<d.length;i++)d[i]=Math.random()*2-1;
+ const noise=(t,dur,f,q,v,type)=>{const s=c.createBufferSource();s.buffer=nb;const fl=c.createBiquadFilter();fl.type=type||"lowpass";fl.frequency.value=f;fl.Q.value=q||1;const g=c.createGain();g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(v,t+.008);g.gain.exponentialRampToValueAtTime(.0008,t+dur);s.connect(fl);fl.connect(g);g.connect(out);s.start(t,Math.random()*.5);s.stop(t+dur+.05)};
+ const tone=(t,dur,f0,f1,v,type)=>{const o=c.createOscillator();o.type=type||"sine";o.frequency.setValueAtTime(f0,t);o.frequency.exponentialRampToValueAtTime(f1,t+dur);const g=c.createGain();g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(v,t+.01);g.gain.exponentialRampToValueAtTime(.0008,t+dur);o.connect(g);g.connect(out);o.start(t);o.stop(t+dur+.05)};
+ // six footsteps on a wooden floor
+ for(let i=0;i<6;i++){const t=t0+.1+i*.42+(i%2?.03:0),v=.55+(i%2)*.1;noise(t,.1,900+(i%2)*200,1,v);noise(t+.012,.05,2600,3,v*.5,"bandpass");tone(t,.14,110,55,v*.6)}
+ // the door squeaks open
+ {const t=t0+1.65,o=c.createOscillator(),o2=c.createOscillator(),fl=c.createBiquadFilter(),g=c.createGain();o.type="sawtooth";o2.type="square";fl.type="bandpass";fl.Q.value=9;fl.frequency.setValueAtTime(700,t);fl.frequency.linearRampToValueAtTime(1500,t+.5);fl.frequency.linearRampToValueAtTime(950,t+1);
+  o.frequency.setValueAtTime(330,t);o.frequency.linearRampToValueAtTime(560,t+.45);o.frequency.linearRampToValueAtTime(400,t+1);o2.frequency.value=3.5;const lf=c.createGain();lf.gain.value=18;o2.connect(lf);lf.connect(o.frequency);
+  g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.16,t+.12);g.gain.setValueAtTime(.16,t+.8);g.gain.exponentialRampToValueAtTime(.001,t+1.05);o.connect(fl);fl.connect(g);g.connect(out);o.start(t);o2.start(t);o.stop(t+1.1);o2.stop(t+1.1)}
+ // the latch, then the room opening up
+ tone(t0+2.55,.25,160,70,.5);noise(t0+2.55,.08,3000,2,.3,"bandpass");
+ {const t=t0+2.55,s=c.createBufferSource();s.buffer=nb;s.loop=true;const fl=c.createBiquadFilter();fl.type="lowpass";fl.frequency.setValueAtTime(300,t);fl.frequency.exponentialRampToValueAtTime(5000,t+.35);const g=c.createGain();g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.28,t+.3);g.gain.exponentialRampToValueAtTime(.001,t+1.4);s.connect(fl);fl.connect(g);g.connect(out);s.start(t);s.stop(t+1.5);
+  for(const [f,d] of [[262,0],[392,.05],[523,.1],[659,.15]])tone(t+d,1.6,f,f,.05)}
+}catch(e){}}
+$("wEnter").onclick=()=>{const w=$("walk");if(w.classList.contains("entering"))return;w.classList.add("entering");const rm=matchMedia("(prefers-reduced-motion:reduce)").matches;if(!rm)walkInSound();
+ setTimeout(()=>{w.classList.remove("intro");$("wIntro").classList.add("gone");w.classList.add("opening");W3&&W3.entered(true);setTimeout(()=>w.classList.remove("entering","opening"),1500)},rm?500:2800)};
 
 // ---------- room layout (shared by the 3D gallery and the wall editor) ----------
 const STY={
@@ -2522,14 +2562,18 @@ function floorTex(kind,hex){const key="f"+kind+(hex||"");if(TX[key])return TX[ke
   const lightW=ST.wl!==undefined?ST.wl>.5:lum(col)>.5,ink=lightW?"#1d1710":"#f2eee6",sub=lightW?"#3b3125":"#e2d9c8",acc=lightW?"#7a5a1c":"#d4ab55";
   const isS=id=>BY[id]&&BY[id].ty==="Sculpture",ns=Rm.items.filter(isS).length,np=c-ns,cnt=[np?`${np} ${wkN(Rm.items.filter(id=>!isS(id)),np)}`:"",ns?`${ns} sculpture${ns>1?"s":""}`:""].filter(Boolean).join(" · ");
   const wt2=textPlane([[`Room ${k+1}`,62,"600",acc],[Rm.name||`Room ${k+1}`,118,"600",ink]],2.5,.75,400);wt2.material.userData.own=1;wt2.material.userData.ownMap=1;
-  {const eT=lay.items.filter(x=>x.wall==="E").reduce((a,x)=>Math.max(a,x.y+OH(x.dm)/2),0);
-   if(!last&&!turn){wt2.scale.setScalar(.5);wt2.position.set(0,Math.min(H-.22,(ST.doorH+.35+H)/2),z1+.212)}
-   else if(!eT){wt2.scale.setScalar(.7);wt2.position.set(0,2.2,z1+.212)}
-   else if(eT+.65<H-.1){wt2.scale.setScalar(.5);wt2.position.set(0,Math.min(H-.35,eT+.4),z1+.212)}
-   else{wt2.scale.setScalar(.5);wt2.position.set(WD/2-1.1,2.2,z1+.212)}}
+  // a sign never overlaps a painting: try the preferred spot, then other heights, sizes and positions along the wall
+  const placeSign=(pl,bw,bh,wallK,xOf,rects,pref)=>{const hit=(cx,cy,w,h)=>rects.some(r=>cx+w/2>r.x0&&cx-w/2<r.x1&&cy+h/2>r.y0&&cy-h/2<r.y1),okc=(cx,cy,sc)=>{const w=bw*sc,h=bh*sc;return Math.abs(cx)+w/2<WD/2-.12&&cy+h/2<H-.06&&cy-h/2>.2&&!hit(cx,cy,w,h)};
+   const cands=[pref];for(const sc of [pref[2],.45,.4,.35,.3])for(const y of [pref[1],2.2,H-.4,H-.75,1.1])for(let x=0;x<=WD/2-.5;x+=.2)for(const sg of(x?[1,-1]:[1]))cands.push([sg*x,y,sc]);
+   const c=cands.find(q=>okc(q[0],q[1],q[2]))||pref;pl.scale.setScalar(c[2]);pl.position.x=c[0];pl.position.y=c[1]};
+  {const eT=lay.items.filter(x=>x.wall==="E").reduce((a,x)=>Math.max(a,x.y+OH(x.dm)/2),0),rE=lay.items.filter(x=>x.wall==="E").map(x=>({x0:x.u-WD/2-OW(x.dm)/2-.15,x1:x.u-WD/2+OW(x.dm)/2+.15,y0:x.y-OH(x.dm)/2-.15,y1:x.y+OH(x.dm)/2+.15}));
+   if(!last&&!turn)rE.push({x0:-ST.door/2-.25,x1:ST.door/2+.25,y0:0,y1:ST.doorH+.15});
+   wt2.position.z=z1+.212;
+   const pref=(!last&&!turn)?[0,Math.min(H-.22,(ST.doorH+.35+H)/2),.5]:!eT?[0,2.2,.7]:(eT+.65<H-.1)?[0,Math.min(H-.35,eT+.4),.5]:[WD/2-1.1,2.2,.5];
+   placeSign(wt2,2.5,.75,"E",null,rE,pref)}
   scene.add(wt2);
   if(first){const ded=[gal.title||"A gallery",gal.forN?`For ${gal.forN}`:"",gal.fromN?`From ${gal.fromN}`:"",gal.ded||""].filter(Boolean);
-   const dt=textPlane([[ded[0],96,"600",ink],...ded.slice(1).map(t=>[t,60,"400",acc])],3.2,1.6,400);dt.material.userData.own=1;dt.material.userData.ownMap=1;dt.scale.setScalar(.7);dt.position.set(0,Math.min(H-.7,2.3),z0-.212);dt.rotation.y=Math.PI;scene.add(dt)}
+   const dt=textPlane([[ded[0],96,"600",ink],...ded.slice(1).map(t=>[t,60,"400",acc])],3.2,1.6,400);dt.material.userData.own=1;dt.material.userData.ownMap=1;dt.position.z=z0-.212;dt.rotation.y=Math.PI;placeSign(dt,3.2,1.6,"F",null,lay.items.filter(x=>x.wall==="F").map(x=>({x0:WD/2-x.u-OW(x.dm)/2-.15,x1:WD/2-x.u+OW(x.dm)/2+.15,y0:x.y-OH(x.dm)/2-.15,y1:x.y+OH(x.dm)/2+.15})),[0,Math.min(H-.7,2.3),.7]);scene.add(dt)}
  }
  function hgradTex(){if(TX.hg)return TX.hg;const c=cnv(128,4),g=c.getContext("2d"),r=g.createLinearGradient(0,0,128,0);r.addColorStop(0,"#fff");r.addColorStop(1,"#000");g.fillStyle=r;g.fillRect(0,0,128,4);return TX.hg=new THREE.CanvasTexture(c)}
 
@@ -2659,8 +2703,15 @@ function floorTex(kind,hex){const key="f"+kind+(hex||"");if(TX[key])return TX[ke
   if(fwd){const z=bounds[k]-Math.min(3,(bounds[k]-bounds[k+1])/2),[X,Z]=toW(k,0,z);travel(new THREE.Vector3(X,EYE,Z),{yaw:phiOf(k),noCard:true})}
   else{const g=GEO[k-1];let lx=0,lz,yw;if(g.t){const sd=g.t==="L"?-1:1;lx=sd*(g.W/2-2);lz=bounds[k-1]-g.ex;const [dx,dz]=[g.a*-sd,g.c*-sd];yw=yawOf(dx,dz)}else{lz=bounds[k]+Math.min(3,(bounds[k-1]-bounds[k])/2);yw=Math.PI+phiOf(k-1)}
    const [X,Z]=toW(k-1,lx,lz);travel(new THREE.Vector3(X,EYE,Z),{yaw:yw,noCard:true})}}
- const TOUR_S=1.2;let bob=0;
- function travel(dest,stop){zoomT=1;if(MAG.on)setMag(false);const raw=[],a=roomOfCam(),b=TURNS?roomAtW(dest.x,dest.z):roomOf(dest.z);const pts=raw;
+ const TOUR_S=2;let bob=0,LK=null;
+ // walk up to a painting (or one of its hotspots) and zoom in on it, without leaving the gallery
+ function look(id,spot){const pi=placed.findIndex(x=>x.r.id===id&&!x.sculpt);if(pi<0||!stops[pi])return;hideTip();LK={pi,spot,go:false};
+  if(!path&&cam.position.distanceTo(stops[pi].pos)<.8){cur=pi;setNow();lookStart()}else{stops[pi].lk=1;go(pi,true)}}
+ function lookStart(){if(!LK)return;const it=placed[LK.pi],r=it.r,nt=NOTES[r.id],c=cam.position;let ty=yaw,tp=0,z=1.8;
+  if(LK.spot>=0&&nt&&nt.spots[LK.spot]){const sp=nt.spots[LK.spot],v=new THREE.Vector3((sp.x-.5)*it.w,(.5-sp.y)*it.h,.02);it.g.localToWorld(v);const dx=v.x-c.x,dz=v.z-c.z;ty=yaw+angD(yaw,Math.atan2(-dx,-dz));tp=Math.atan2(v.y-c.y,Math.hypot(dx,dz));z=Math.max(2.4,Math.min(4.2,1.4/Math.max(.08,Math.min(it.w,it.h)*.5)+1.6));showCard(LK.pi,true,LK.spot)}
+  else showSum(LK.pi);
+  LK.y=ty;LK.p=Math.max(-.5,Math.min(.5,tp));LK.go=true;zoomT=z}
+ function travel(dest,stop){const keepLK=stop&&stop.lk;if(stop)stop.lk=0;if(!keepLK)LK=null;zoomT=1;if(MAG.on)setMag(false);const raw=[],a=roomOfCam(),b=TURNS?roomAtW(dest.x,dest.z):roomOf(dest.z);const pts=raw;
   if(a!==b){const s=b>a?1:-1;for(let k=a;k!==b;k+=s){const j=s>0?k:k-1;if(!TURNS||!GEO[j].t){const zb=bounds[s>0?k+1:k];const A=TURNS?toW(j,0,zb+1.3):[0,zb+1.3],B=TURNS?toW(j+1,0,zb-1.3):[0,zb-1.3],P1=new THREE.Vector3(A[0],EYE,A[1]),P2=new THREE.Vector3(B[0],EYE,B[1]);if(s>0)pts.push(P1,P2);else pts.push(P2,P1)}
     else{const g=GEO[j],sd=g.t==='L'?-1:1,A=toW(j,sd*(g.W/2-.9),bounds[j]-g.ex),B=toW(j+1,0,bounds[j+1]-1.2),P1=new THREE.Vector3(A[0],EYE,A[1]),P2=new THREE.Vector3(B[0],EYE,B[1]);if(s>0)pts.push(P1,P2);else pts.push(P2,P1)}}}
   pts.push(dest.clone());const route=[];let prev=cam.position.clone();for(const p of pts){detour(prev,p,route);prev=p}path={pts:route,stop};if(stop&&!stop.noCard&&stop.yaw!==undefined){const P=[cam.position.clone(),...route],cum=[0];for(let i=1;i<P.length;i++)cum.push(cum[i-1]+Math.hypot(P[i].x-P[i-1].x,P[i].z-P[i-1].z));path.tm={t:0,dur:TOUR_S,P,cum,L:cum[cum.length-1]||1e-6,y0:yaw,ye:stop.yaw}}hideCard()}
@@ -2669,7 +2720,7 @@ function floorTex(kind,hex){const key="f"+kind+(hex||"");if(TX[key])return TX[ke
  function go(i,direct){if(!stops.length)return;cur=(i+stops.length)%stops.length;const s=stops[cur],wide=false;closeBase(s);s.pos.copy(s.base);{const it=placed[cur],H=it&&RS[it.k]?RS[it.k].H:ST.H;eyeT=Math.max(1,Math.min(H-.4,s.cy));if(window.onEyeChange)onEyeChange(eyeT)}let k=0;while(!ok(s.pos.x,s.pos.z)&&k++<10)s.pos.addScaledVector(s.rt,-s.shift/10);travel(s.pos,s);setNow()}
  const angD=(a,b)=>{let d=b-a;while(d>Math.PI)d-=2*Math.PI;while(d<-Math.PI)d+=2*Math.PI;return d};
  function setNow(){const el=$("wNow");if(cur<0){el.textContent="Start the tour →";return}el.innerHTML=`${cur+1} / ${stops.length} · <b></b>`;el.querySelector("b").textContent=placed[cur].r.t}
- function showCard(i,open,si=-1){const r=placed[i].r,n=NOTES[r.id];const sr=screenRect(i),c0=$("wCard");c0.classList.toggle("left",!!sr&&innerWidth>700&&(sr.left+sr.right)/2>innerWidth*.55);if(si>=0&&n){$("wDet").innerHTML=`<div class="spotbox"><b>✦ ${esc(n.spots[si].t)}</b>${esc(n.spots[si].d)}</div><div class="sumb"><button class="lcgo" data-lcgo="${esc(r.id)}" data-spot="${si}">✦ Look closer</button><button class="lcgo" id="wSpotFull">Full details</button></div>`;const c=$("wCard");c.classList.remove("min");c.classList.add("show");cardFor=i;syncSigns();$("wSpotFull").onclick=()=>showCard(i,true);return}
+ function showCard(i,open,si=-1){const r=placed[i].r,n=NOTES[r.id];const sr=screenRect(i),c0=$("wCard");c0.classList.toggle("left",!!sr&&innerWidth>700&&(sr.left+sr.right)/2>innerWidth*.55);if(si>=0&&n){$("wDet").innerHTML=`<div class="spotbox"><b>✦ ${esc(n.spots[si].t)}</b>${esc(n.spots[si].d)}</div><div class="sumb"><button class="lcgo" id="wSpotFull">Full details</button></div>`;const c=$("wCard");c.classList.remove("min");c.classList.add("show");cardFor=i;syncSigns();$("wSpotFull").onclick=()=>showCard(i,true);return}
   $("wDet").innerHTML=detailsHTML(r,true)+`<button class="more" id="wMore">Show details</button>`;const c=$("wCard");c.classList.toggle("min",!open&&innerWidth<=700);c.classList.add("show");cardFor=i;syncSigns();$("wMore").onclick=()=>c.classList.remove("min")}
  function showIntroCard(k){const a=introAt[k];if(!a)return;const Rm=roomsC[k],its=(Rm?Rm.items:[]).map(id=>BY[id]).filter(Boolean);
   const ys=its.map(r=>+r.y).filter(Boolean).sort((x,y)=>x-y),arts=[...new Set(its.map(r=>r.a).filter(Boolean))],mvs=[...new Set(its.flatMap(r=>r.mv||[]))].slice(0,4);
@@ -2684,8 +2735,8 @@ function floorTex(kind,hex){const key="f"+kind+(hex||"");if(TX[key])return TX[ke
 
   return bits.join(" ")}
  function showSum(i){const it=placed[i];if(!it)return;const r=it.r,life=(r.ab||r.ad)?` (${esc(r.ab||"?")}–${esc(r.ad||"?")})`:"";const sr=screenRect(i),c=$("wCard");c.classList.toggle("left",!!sr&&innerWidth>700&&(sr.left+sr.right)/2>innerWidth*.55);
-  $("wDet").innerHTML=`<h3>${esc(r.t)}${r.d?` <span class="dt">(${esc(r.d)})</span>`:""}</h3><div class="who">${esc(r.a||"Unknown artist")}${life}</div><div class="about sum"><p>${esc(summaryOf(r))}</p></div><div class="sumb">${it.sculpt?"":`<button class="lcgo" id="wSumMag">🔍 Magnify</button>`}<button class="lcgo" id="wSumFull">Full details</button></div>`;
-  c.classList.remove("min");c.classList.add("show");cardFor=i;syncSigns();$("wSumFull").onclick=()=>showCard(i,true);const mg=$("wSumMag");if(mg)mg.onclick=()=>setMag(true)}
+  $("wDet").innerHTML=`<h3>${esc(r.t)}${r.d?` <span class="dt">(${esc(r.d)})</span>`:""}</h3><div class="who">${esc(r.a||"Unknown artist")}${life}</div><div class="about sum"><p>${esc(summaryOf(r))}</p></div><div class="sumb">${it.sculpt?"":`<button class="lcgo" id="wSumMag">🔍 Magnify</button>`}<button class="lcgo" id="wSumFav">♡ Favourite</button><button class="lcgo" id="wSumFull">Full details</button></div>`;
+  c.classList.remove("min");c.classList.add("show");cardFor=i;syncSigns();$("wSumFull").onclick=()=>showCard(i,true);const mg=$("wSumMag");if(mg){mg.classList.toggle("on",MAG.on);mg.onclick=()=>setMag(!MAG.on)}const fv=$("wSumFav");if(fv){const u=()=>{const on=FAVS.has(r.id);fv.textContent=on?"♥ Favourite":"♡ Favourite";fv.classList.toggle("on",on)};u();fv.onclick=()=>{toggleFav(r.id);u()}}}
  function syncSigns(){placed.forEach((it,i)=>{if(it.sg){const v=i!==cardFor;for(const m of it.sg)m.visible=v}})}
  function hideCard(){$("wCard").classList.remove("show");cardFor=-1;syncSigns()}
  $("wCardX").onclick=hideCard;$("wNext").onclick=()=>go(cur+1);$("wPrev").onclick=()=>go(cur<0?stops.length-1:cur-1);
@@ -2715,7 +2766,7 @@ function floorTex(kind,hex){const key="f"+kind+(hex||"");if(TX[key])return TX[ke
  const pts=new Map();let pinch=null,lastTap={t:0,i:-1};
  const MAG={on:false,z:3,id:null,el:null,img:null,s:(()=>{let v=0;try{v=+localStorage.getItem("gm-magsize")||0}catch(e){}return v||(innerWidth<=700?190:250)})()};
  const magSize=v=>{MAG.s=Math.max(90,Math.min(500,Math.round(v)));try{localStorage.setItem("gm-magsize",MAG.s)}catch(e){}const r=$("wMagSz");if(r)r.value=MAG.s;if(MAG.el){MAG.el.style.width=MAG.el.style.height=MAG.s+"px"}};
- function setMag(v){MAG.on=v;const b=$("wMag");if(b){b.setAttribute("aria-pressed",v);b.classList.toggle("on",v)}cv.classList.toggle("mag",v);if(!MAG.el){MAG.el=document.createElement("div");MAG.el.id="wLoupe";MAG.img=document.createElement("img");MAG.img.alt="";MAG.img.referrerPolicy="no-referrer";MAG.el.appendChild(MAG.img);$("walk").appendChild(MAG.el)}
+ function setMag(v){MAG.on=v;const sb=$("wSumMag");if(sb)sb.classList.toggle("on",v);const b=$("wMag");if(b){b.setAttribute("aria-pressed",v);b.classList.toggle("on",v)}cv.classList.toggle("mag",v);if(!MAG.el){MAG.el=document.createElement("div");MAG.el.id="wLoupe";MAG.img=document.createElement("img");MAG.img.alt="";MAG.img.referrerPolicy="no-referrer";MAG.el.appendChild(MAG.img);$("walk").appendChild(MAG.el)}
   $("wMagG").classList.toggle("show",v);MAG.el.classList.remove("show");if(v){hideTip();const t=$("wMagHint");if(t){t.classList.add("show");clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove("show"),3200)}if(innerWidth<=700)hideCard();const cx=innerWidth/2,cy=innerHeight/2;loupeAt(cx,cy,coarse)}}
  function loupeAt(x,y,touch){const r=cv.getBoundingClientRect();ndc.set((x-r.left)/r.width*2-1,-(y-r.top)/r.height*2+1);ray.setFromCamera(ndc,cam);const h=ray.intersectObjects(arts)[0],L=MAG.el;
   if(!h||!h.uv||!placed[h.object.userData.idx]||placed[h.object.userData.idx].sculpt||h.object.geometry.type!=="PlaneGeometry"){L.classList.remove("show");return}
@@ -2732,7 +2783,7 @@ function floorTex(kind,hex){const key="f"+kind+(hex||"");if(TX[key])return TX[ke
   if(adrag){dragTo(e);return}
   if(pinch&&pts.size===2){const [a,b]=[...pts.values()],d=Math.hypot(a.x-b.x,a.y-b.y);zoomT=Math.max(1,Math.min(6,zoomT*d/pinch.d));zoomK=zoomT;pinch.d=d;return}
   if(down){const dx=e.clientX-down.lx,dy=e.clientY-down.ly;down.lx=e.clientX;down.ly=e.clientY;down.moved+=Math.abs(dx)+Math.abs(dy);
-   if(down.moved>6){cv.classList.add("drag");path=null;const s=e.pointerType==="touch"?.006:.0035;yaw+=dx*s/zoomK;pitch=0}return}
+   if(down.moved>6){cv.classList.add("drag");path=null;LK=null;const s=e.pointerType==="touch"?.006:.0035;yaw+=dx*s/zoomK;pitch=0}return}
   if(e.pointerType!=="mouse")return;const h=pick(e);
   if(arranging){cv.classList.toggle("hot",!!(h&&h.object.userData.idx!==undefined));hideTip();return}
   const sg=h&&(h.object.userData.sign!==undefined||h.object.userData.intro!==undefined),pt=h&&h.object.userData.idx!==undefined,si=pt?spotAt(h):-1;
@@ -2746,7 +2797,7 @@ function floorTex(kind,hex){const key="f"+kind+(hex||"");if(TX[key])return TX[ke
  cv.addEventListener("pointerup",e=>{lift(e);if(adrag){dropDrag();return}cv.classList.remove("drag");if(!down)return;const quick=down.moved<8;down=null;if(!quick)return;if(MAG.on)return;const h=pick(e);if(!h){const dh=doorAt(e);if(dh)goDoor(dh.k);return}
   if(h.object.userData.intro!==undefined){goIntro(h.object.userData.intro);return}
   if(h.object.userData.sign!==undefined){const si=h.object.userData.sign;if(cam.position.distanceTo(stops[si].pos)<.8&&!path){showSum(si);return}go(si,true);return}
-  if(h.object.userData.idx!==undefined){const pi=h.object.userData.idx,now=performance.now();if(lastTap.i===pi&&now-lastTap.t<420){lastTap={t:0,i:-1};path=null;hideCard();openLC(placed[pi].r.id,-1);return}lastTap={t:now,i:pi};const si=spotAt(h);if(si>=0){hideTip();showCard(h.object.userData.idx,true,si);return}if(cur===pi&&!path&&cam.position.distanceTo(stops[pi].pos)<.6){showSum(pi);return}go(pi,true);return}
+  if(h.object.userData.idx!==undefined){const pi=h.object.userData.idx,now=performance.now();if(lastTap.i===pi&&now-lastTap.t<420){lastTap={t:0,i:-1};look(placed[pi].r.id,-1);return}lastTap={t:now,i:pi};const si=spotAt(h);if(si>=0){hideTip();look(placed[pi].r.id,si);return}if(cur===pi&&!path&&cam.position.distanceTo(stops[pi].pos)<.6){showSum(pi);return}go(pi,true);return}
   {const dh=doorAt(e,h.distance);if(dh){goDoor(dh.k);return}}
   if(floors.includes(h.object)&&TURNS){const k=roomAtW(h.point.x,h.point.z),[lx,lz]=toL(k,h.point.x,h.point.z),ww=RW[k]||WD;let x=Math.max(-ww/2+.6,Math.min(ww/2-.6,lx)),z=Math.max(bounds[k+1]+.6,Math.min(bounds[k]-.6,lz));const [X,Z]=toW(k,x,z);travel(new THREE.Vector3(X,EYE,Z),null);return}
   if(floors.includes(h.object)){const ww=RW[roomOf(h.point.z)]||WD;let x=Math.max(-ww/2+.6,Math.min(ww/2-.6,h.point.x)),z=Math.max(bounds[bounds.length-1]+.6,Math.min(-.6,h.point.z));
@@ -2769,19 +2820,21 @@ function floorTex(kind,hex){const key="f"+kind+(hex||"");if(TX[key])return TX[ke
   for(const it of placed){if(it.big)continue;if(p.distanceTo(it.world)<15){it.big=true;imgURL(it.r.id).then(u=>loader.load(u,t=>{const old=it.mat.map;it.setT(t);if(old&&old!==t)old.dispose()}))}}}
  function tick(now){const dt=Math.min(.05,(now-last)/1000);last=now;
   const ev=(keys.arrowup?1:0)-(keys.arrowdown?1:0);if(ev)setEyeT(eyeT+ev*1.1*dt);const f=(keys.w?1:0)-(keys.s?1:0),st=(keys.d?1:0)-(keys.a?1:0),tr=(keys.arrowright?1:0)-(keys.arrowleft?1:0);
-  if(Math.abs(zoomT-zoomK)>.001){zoomK+=(zoomT-zoomK)*Math.min(1,dt*8);if(Math.abs(zoomT-zoomK)<.002)zoomK=zoomT;cam.fov=baseFov/zoomK;cam.updateProjectionMatrix();$("wZoom").classList.toggle("show",zoomK>1.05);$("wZoomV").textContent="×"+zoomK.toFixed(1)}
+  if(Math.abs(zoomT-zoomK)>.001){zoomK+=(zoomT-zoomK)*Math.min(1,dt*(LK&&LK.go?2.6:8));if(Math.abs(zoomT-zoomK)<.002)zoomK=zoomT;cam.fov=baseFov/zoomK;cam.updateProjectionMatrix();$("wZoom").classList.toggle("show",zoomK>1.05);$("wZoomV").textContent="×"+zoomK.toFixed(1)}
   if((f||st||tr||ev||padDir)&&MAG.on)setMag(false);
   if(f||st||tr){path=null;zoomT=1;yaw-=tr*1.8*dt;move(st*3*dt,f*3.2*dt)}
   else if(padDir){const v=PADV[padDir],p=cam.position,dx=v[0]*3.2*dt,dz=v[1]*3.2*dt;path=null;zoomT=1;yaw+=angD(yaw,v[2])*Math.min(1,dt*7);if(ok(p.x+dx,p.z+dz)){p.x+=dx;p.z+=dz}else if(ok(p.x+dx,p.z))p.x+=dx;else if(ok(p.x,p.z+dz))p.z+=dz}
   bob=0;
+  if(LK&&LK.go&&!path){const k=Math.min(1,dt*2.6);yaw+=angD(yaw,LK.y)*k;pitch+=(LK.p-pitch)*k;if(Math.abs(angD(yaw,LK.y))<.004&&Math.abs(LK.p-pitch)<.004&&Math.abs(zoomT-zoomK)<.02)LK=null}
+  if(f||st||tr||padDir)LK=null;
   if(path&&path.tm){const m=path.tm,p=cam.position;m.t=Math.min(1,m.t+dt/m.dur);const e=m.t*m.t*m.t*(m.t*(m.t*6-15)+10),d=e*m.L;let i=1;while(i<m.P.length-1&&m.cum[i]<d)i++;const a=m.P[i-1],b=m.P[i],sl=(m.cum[i]-m.cum[i-1])||1e-6,u=Math.max(0,Math.min(1,(d-m.cum[i-1])/sl));p.x=a.x+(b.x-a.x)*u;p.z=a.z+(b.z-a.z)*u;
    const ey=Math.min(1,m.t*1.25),ee=ey*ey*(3-2*ey);yaw=m.y0+angD(m.y0,m.ye)*ee;pitch+=(0-pitch)*Math.min(1,dt*4);
    bob=Math.sin(m.t*Math.PI*2*Math.max(1,Math.min(5,m.L/1.6)))*.018*Math.sin(m.t*Math.PI);
-   if(m.t>=1){p.x=m.P[m.P.length-1].x;p.z=m.P[m.P.length-1].z;yaw=m.ye;if(path.stop&&!path.stop.noCard)showSum(path.stop.idx);path=null}}
+   if(m.t>=1){p.x=m.P[m.P.length-1].x;p.z=m.P[m.P.length-1].z;yaw=m.ye;if(path.stop&&!path.stop.noCard){if(LK&&LK.pi===path.stop.idx)lookStart();else showSum(path.stop.idx)}path=null}}
   else if(path){const tgt=path.pts[0],p=cam.position,v=new THREE.Vector3(tgt.x-p.x,0,tgt.z-p.z),d=v.length(),fin=path.pts.length===1,sp=Math.min(6,1+d*2.2)*dt;
    let wy=yaw,wp=0;if(fin&&path.stop){wy=path.stop.yaw}else if(d>.3)wy=Math.atan2(-v.x,-v.z);
    yaw+=angD(yaw,wy)*Math.min(1,dt*(fin?3.2:5));pitch+=(wp-pitch)*Math.min(1,dt*3);
-   if(d<=sp){p.x=tgt.x;p.z=tgt.z;if(!fin)path.pts.shift();else if(Math.abs(angD(yaw,wy))<.02){if(path.stop&&!path.stop.noCard)showSum(path.stop.idx);path=null}}else{p.x+=v.x/d*sp;p.z+=v.z/d*sp}
+   if(d<=sp){p.x=tgt.x;p.z=tgt.z;if(!fin)path.pts.shift();else if(Math.abs(angD(yaw,wy))<.02){if(path.stop&&!path.stop.noCard){if(LK&&LK.pi===path.stop.idx)lookStart();else showSum(path.stop.idx)}path=null}}else{p.x+=v.x/d*sp;p.z+=v.z/d*sp}
    for(const o of OBST){const dx=p.x-o.x,dz=p.z-o.z,dd=Math.hypot(dx,dz);if(dd<o.r){const ux=dd>1e-3?dx/dd:(tgt.x>=o.x?1:-1)*(Math.abs(dz)<.05?1:0)+(dd>1e-3?0:0),uz=dd>1e-3?dz/dd:0,n=Math.hypot(ux,uz)||1;p.x=o.x+ux/n*o.r;p.z=o.z+uz/n*o.r;const sx=(p.x>=o.x?1:-1);p.x+=sx*sp*.6}}}
   if(cardFor>=0&&stops[cardFor]&&cam.position.distanceTo(stops[cardFor].pos)>3.2)hideCard();
   if(cardFor>=0&&innerWidth>700&&(chk>.38)){const sr=screenRect(cardFor);if(sr){const c=$("wCard"),lf=(sr.left+sr.right)/2>innerWidth*.55;if(c.classList.contains("left")!==lf)c.classList.toggle("left",lf)}}
@@ -2790,7 +2843,7 @@ function floorTex(kind,hex){const key="f"+kind+(hex||"");if(TX[key])return TX[ke
   ringM.opacity=.75+.25*Math.sin(now/380);
   {const ty=Math.min(eyeT,roomH()-.35);cam.position.y+=(ty+bob-cam.position.y)*Math.min(1,dt*(bob?12:3))}
   cam.rotation.set(pitch,yaw,0);R.render(scene,cam)}
- return{tp(k,x,z,y){const [X,Z]=toW(k,x,z);cam.position.set(X,EYE,Z);yaw=y+phiOf(k);path=null},camInfo(){return[+cam.position.x.toFixed(2),+cam.position.z.toFixed(2),+yaw.toFixed(2),roomOfCam(),TURNS]},build,stop,vis(l,n){VIS.l=l;VIS.n=n;applyVis()},centre:centreMe,pad(d){padDir=d||null},eye(v){setEyeT(v===undefined?EYE:v)},eyeBy(d){setEyeT(eyeT+d)},eyeH(){return eyeT},magOff(){if(MAG.on)setMag(false)},dbg(x,y){const e={clientX:x,clientY:y};const h=pick(e);return{x:cam.position.x,yaw,pts:path&&path.pts.map(p=>[+p.x.toFixed(2),+p.z.toFixed(2)]),intro:h&&h.object.userData.intro,z:cam.position.z,b:bounds.slice(),h:h&&{d:h.distance,o:h.object.type,w:walls.includes(h.object),f:floors.includes(h.object)},door:doorAt(e,h&&h.distance),path:!!path}},arrange(v){if(MAG.on)setMag(false);arranging=v;adrag=null;hideTip();hideCard();path=null},room(){return roomOf(cam.position.z)},zoom(v){if(MAG.on){MAG.z=v<0?3:Math.max(1.5,Math.min(10,MAG.z*v));return}zoomT=v<0?1:Math.max(1,Math.min(6,zoomT*v))},entered(){inside=true;shownRoom=-1},refreshSpots(){upgrade()}}
+ return{look,viewing(){let best=-1,bs=-1e9;const fw=new THREE.Vector3(-Math.sin(yaw),0,-Math.cos(yaw)),v=new THREE.Vector3();placed.forEach((it,i)=>{if(it.sculpt)return;v.copy(it.world).sub(cam.position);v.y=0;const d=v.length();if(d>9||d<.2)return;v.normalize();const sc=v.dot(fw)*3-d*.1;if(v.dot(fw)>.6&&sc>bs){bs=sc;best=i}});return best>=0?placed[best].r.id:(cur>=0&&placed[cur]?placed[cur].r.id:null)},tp(k,x,z,y){const [X,Z]=toW(k,x,z);cam.position.set(X,EYE,Z);yaw=y+phiOf(k);path=null},camInfo(){return[+cam.position.x.toFixed(2),+cam.position.z.toFixed(2),+yaw.toFixed(2),roomOfCam(),TURNS]},build,stop,vis(l,n){VIS.l=l;VIS.n=n;applyVis()},centre:centreMe,pad(d){padDir=d||null},eye(v){setEyeT(v===undefined?EYE:v)},eyeBy(d){setEyeT(eyeT+d)},eyeH(){return eyeT},magOff(){if(MAG.on)setMag(false)},dbg(x,y){const e={clientX:x,clientY:y};const h=pick(e);return{x:cam.position.x,yaw,pts:path&&path.pts.map(p=>[+p.x.toFixed(2),+p.z.toFixed(2)]),intro:h&&h.object.userData.intro,z:cam.position.z,b:bounds.slice(),h:h&&{d:h.distance,o:h.object.type,w:walls.includes(h.object),f:floors.includes(h.object)},door:doorAt(e,h&&h.distance),path:!!path}},arrange(v){if(MAG.on)setMag(false);arranging=v;adrag=null;hideTip();hideCard();path=null},room(){return roomOf(cam.position.z)},zoom(v){if(MAG.on){MAG.z=v<0?3:Math.max(1.5,Math.min(10,MAG.z*v));return}zoomT=v<0?1:Math.max(1,Math.min(6,zoomT*v))},entered(dolly){inside=true;shownRoom=-1;if(dolly&&!TURNS){path=null;cam.position.set(0,EYE,-.32);yaw=0;travel(new THREE.Vector3(0,EYE,-2.1),{yaw:0,noCard:true})}},refreshSpots(){upgrade()}}
 }
 
 // ---------- start ----------
@@ -3028,7 +3081,7 @@ fetch("library.json",{cache:"no-cache"}).then(r=>r.json()).then(async data=>{
  if(h.startsWith("s-")){try{const d=await decodeCode(h.slice(2));if(BY[d.id]&&d.note){SHARED={id:d.id,note:asNote(d.note)};openLC(d.id,-1)}else toast("That studio link could not be opened")}catch(e){toast("That studio link could not be opened")}}
  if(h.startsWith("p-")){const pid=decodeURIComponent(h.slice(2));if(BY[pid])openLC(pid,-1)}
  if(h.startsWith("g-")){try{await document.fonts.ready;const gal=await unpack(h);if(gal.rooms.length)openWalk(gal,true)}catch(e){toast("That gallery link could not be opened")}}
- else{try{if(sessionStorage.getItem("gm-walk")==="1"&&G.rooms.some(r=>r.items.length)){openWalk(G,false);$("wIntro").classList.add("gone");W3&&W3.entered()}}catch(e){}}
+ else{try{if(sessionStorage.getItem("gm-walk")==="1"&&G.rooms.some(r=>r.items.length)){openWalk(G,false);$("walk").classList.remove("intro");$("wIntro").classList.add("gone");W3&&W3.entered()}}catch(e){}}
 }).catch(()=>{$("count").textContent="The library could not be loaded. Try reloading the page."});
 renderPlan();
 }
@@ -3094,7 +3147,7 @@ renderPlan();
 .strip .nm{flex:0 1 26%;min-width:150px}.strip .nm input{font-size:22px;min-height:46px}
 #secAbout{padding:10px 20px}#secAbout summary{cursor:pointer;font-size:20px;font-weight:700;list-style:none;display:flex;align-items:baseline;gap:10px}#secAbout summary::-webkit-details-marker{display:none}#secAbout summary::before{content:"▸";font-size:14px}#secAbout[open] summary::before{content:"▾"}#secAbout summary small{font-size:14px;font-weight:600;color:var(--mute)}#secAbout .two{margin-top:10px}#secAbout textarea{width:100%;font:inherit;font-size:16px;padding:8px;border:1.5px solid var(--ink);border-radius:6px;background:#fff;color:var(--ink);resize:vertical}
 #popPre{width:min(620px,92vw)}
-#wIntro .wabout{max-width:34em;margin:8px auto 0;font-size:15px;line-height:1.45;opacity:.9;white-space:pre-line}#wIntro .wabout:empty{display:none}
+#wIntro .wabout{max-width:36em;margin:6px auto 0;font-size:clamp(16px,2.2vw,20px);line-height:1.55;color:#eadfca;opacity:1;white-space:pre-line}#wIntro .wabout:empty{display:none}
 @media(max-width:700px){.strip .nm{flex:1 1 100%}#secAbout .two{grid-template-columns:1fr}}
 .addbox{background:#fbfdff!important;color:#23364f;width:min(1080px,100%)!important;max-height:calc(100vh - 32px);grid-template-rows:auto auto auto 1fr;font-family:"Nunito",ui-rounded,system-ui,sans-serif;border:2px solid #23364f!important;border-radius:6px!important}
 .addbox h2{margin:0;font-size:24px;color:#23364f}.addbox .arrhead{display:flex;align-items:center;gap:12px}.addbox .arrhead h2{flex:1}#apCount{font-size:14px;color:#4f6683}
