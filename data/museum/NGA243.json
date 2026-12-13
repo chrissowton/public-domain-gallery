@@ -1,0 +1,51 @@
+{
+ "id": "NGA243",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1939.1.102",
+ "url": "https://www.nga.gov/artworks/243-portrait-of-a-young-man",
+ "title": "Portrait of a Young Man",
+ "date": "after 1720",
+ "y0": 1720,
+ "y1": 1720,
+ "culture": [
+  "Italian"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 73 x 56.5 cm (28 3/4 x 22 1/4 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.73,
+   "width": 0.565
+  }
+ },
+ "desc": "The artwork is a portrait showing the upper body of a young man. He is positioned slightly to the side, with his head turned towards the viewer. The man has dark, curly hair styled away from his face. His facial features are soft, with a calm expression. He is wearing a white shirt with a high collar and a brown cloak draped over his shoulders. The background is a rich, dark brown, which complements the warm tones of his clothing and adds depth to the portrait.",
+ "prov": [
+  "Barberini Collection, Rome. (Count Alessandro Contini Bonacossi, Rome), by 1929. purchased 1932 by the Samuel H. Kress Foundation, New York; gift 1939 to NGA."
+ ],
+ "ins": [],
+ "exh": [
+  "Il Settecento Italiano, Palazzo della Biennale, Venice, no. 28.",
+  "An Exhibition of Italian Paintings Lent by Mr. Samuel H. Kress of New York to Museums, Colleges, and Art Associations, travelling exhibition, 24 venues, 1932-1935, mostly unnumbered catalogues, p. 33 and p. 37, repro., as by Vittore Ghislandi.",
+  "Special Exhibition of Venetian Paintings from the Samuel H. Kress Collection. Seattle Art Museum; Portland Art Museum, Oregon; Montgomery Museum of Fine Arts, August-October 1938, no catalogue.",
+  "Tiepolo and His Contemporaries, The Metropolitan Museum of Art, New York, 1938, no. 1, repro.",
+  "Exhibition of Venetian Paintings from the Fifteenth Century through the Eighteenth Century, California Palace of the Legion of Honor, San Francisco, 1938, no. 27, repro.",
+  "Masterpieces of Art. European Paintings and Sculpture from 1300-1800, New York World's Fair, 1939, no. 143."
+ ],
+ "dyk": "",
+ "credit": "Samuel H. Kress Collection",
+ "creators": [
+  {
+   "description": "Giuseppe Ghislandi (1655–1743)",
+   "role": "painter",
+   "attr": "Giuseppe Ghislandi, called Fra Vittore or Fra Galgario",
+   "birth_year": "1655",
+   "death_year": "1743"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/e9ce6316-5a64-4ffb-986d-069e4d5f56a3/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

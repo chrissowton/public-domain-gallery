@@ -1,0 +1,46 @@
+{
+ "id": "NGA129282",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "2004.86.1",
+ "url": "https://www.nga.gov/artworks/129282-portrait-of-a-gentleman",
+ "title": "Portrait of a Gentleman",
+ "date": "c. 1762",
+ "y0": 1762,
+ "y1": 1762,
+ "culture": [
+  "Italian"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 75.3 x 63.5 cm (29 5/8 x 25 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.753,
+   "width": 0.635
+  }
+ },
+ "desc": "The artwork titled \"Portrait of a Gentleman\" depicts a man from the waist up. He is seated with his body slightly turned to the right, gazing directly at the viewer. The gentleman has light, shoulder-length hair styled in soft waves. He wears a dark blue coat adorned with gold embroidery and buttons, and a white lace cuff is visible from his sleeve. His hand rests on a surface, fingers extended. The background is a dark, muted color, which emphasizes the subject's features and attire.",
+ "prov": [
+  "(Spanierman Gallery, New York), in 1965; purchased 15 February 1967 by Joseph F. McCrindle [1923-2008], New York; gift 2004 to NGA."
+ ],
+ "ins": [],
+ "exh": [
+  "Pompeo Batoni (1708-1787). A Loan Exhibition of Paintings, Colnaghi, New York, 1982, no. 18."
+ ],
+ "dyk": "",
+ "credit": "Gift of Joseph F. McCrindle",
+ "creators": [
+  {
+   "description": "Pompeo Batoni (1708–1787)",
+   "role": "painter",
+   "attr": "Pompeo Batoni",
+   "birth_year": "1708",
+   "death_year": "1787"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/b7030fec-6d28-45f7-a4f4-ed4884c7ce36/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

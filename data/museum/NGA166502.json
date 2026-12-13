@@ -1,0 +1,53 @@
+{
+ "id": "NGA166502",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "2014.79.49",
+ "url": "https://www.nga.gov/artworks/166502-trout-brook-in-the-catskills",
+ "title": "Trout Brook in the Catskills",
+ "date": "1875",
+ "y0": 1875,
+ "y1": 1875,
+ "culture": [
+  "American"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 89.7 × 122.1 cm (35 5/16 × 48 1/16 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.897,
+   "width": 1.2209999999999999
+  }
+ },
+ "desc": "This painting shows a serene forest setting with a wide, shallow stream flowing gently towards us. The scene is enclosed by tall trees on either side. The trees have thick brown and green leaves forming a canopy that filters light coming from above into a warm golden glow. The color palette consists of deep greens, browns, and golden yellows, with small patches of light green where the sunlight hits the grass. In the distance, the forest recedes into a soft, brown haze.",
+ "prov": [
+  "Purchased 1875 from the artist by the Corcoran Gallery of Art, Washington; acquired 2014 by the National Gallery of Art."
+ ],
+ "ins": [
+  "lower left: W. Whittredge"
+ ],
+ "exh": [
+  "Fiftieth Annual Exhibition, National Academy of Design, New York, 1875, no. 354.",
+  "Past and Present: 250 Years of American Art, Corcoran Gallery of Art, Washington, 1966, unpublished checklist.",
+  "Worthington Whittredge (1820-1910): A Retrospective Exhibition of an American Artist, Munson-Williams-Proctor Institute, Utica; Brooklyn Museum; Cincinnati Art Museum, 1969-1970, no. 18.",
+  "The Beckoning Land, Nature and the American Artist: A Selection of Nineteenth Century Paintings, High Museum of Art, Atlanta, 1971, no. 34.",
+  "Corcoran [The American Genius], Corcoran Gallery of Art, Washington, 1976, unnumbered catalogue.",
+  "La Pintura de los Estados Unidos de Museos de la Ciudad de Washington [Painting in the United States from Public Collections in Washington], Instituto Nacional de Bellas Artes, Mexico City, 1980-1981, no. 16."
+ ],
+ "dyk": "",
+ "credit": "Corcoran Collection (Museum Purchase, Gallery Fund, 1875)",
+ "creators": [
+  {
+   "description": "Worthington Whittredge (1820–1910)",
+   "role": "painter",
+   "attr": "Worthington Whittredge",
+   "birth_year": "1820",
+   "death_year": "1910"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/d72d916c-74df-4bc4-9b86-97b65b158042/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

@@ -1,0 +1,51 @@
+{
+ "id": "NGA1129",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1942.8.35",
+ "url": "https://www.nga.gov/artworks/1129-abraham-kintzing",
+ "title": "Abraham Kintzing",
+ "date": "1815",
+ "y0": 1815,
+ "y1": 1815,
+ "culture": [
+  "American"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 76.1 x 63.8 cm (29 15/16 x 25 1/8 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.7609999999999999,
+   "width": 0.638
+  }
+ },
+ "desc": "This painting is a portrait of a man from the waist up. He is facing us, with pale skin, thin lips, rosy cheeks, light green eyes, and gray hair styled into curls around his ears. He has a neutral expression. The man is wearing a dark coat with gold buttons on the front, with a pale-yellow shirt underneath and a white cravat around his neck. The background is a dark and indistinct brown color.",
+ "prov": [
+  "(James P. Labey, New York); purchased 21 October 1918 by Thomas B. Clarke [1848-1931], New York; his estate; sold as part of the Clarke collection 29 January 1936, through (M. Knoedler & Co., New York), to The A. W. Mellon Educational and Charitable Trust, Pittsburgh; gift 1942 to NGA."
+ ],
+ "ins": [],
+ "exh": [
+  "Exhibition of Paintings by Early American Portrait Painters, The Union League Club, New York, December 1921, no. 23.",
+  "Portraits by Early American Artists of the Seventeenth, Eighteenth and Nineteenth Centuries, Collected by Thomas B. Clarke, Philadelphia Museum of Art, 1928-1931, unnumbered and unpaginated catalogue.",
+  "American Paintings, National Gallery of Art, Washington, D.C., 1943.",
+  "American Paintings from the Collection of the National Gallery of Art, Washington, D.C., 1947.",
+  "American Paintings from the Collection of the National Gallery of Art, Washington, D.C., 1948.",
+  "American Paintings from the Collection of the National Gallery of Art, Washington, D.C., 1950."
+ ],
+ "dyk": "",
+ "credit": "Andrew W. Mellon Collection",
+ "creators": [
+  {
+   "description": "Thomas Sully (1783–1872)",
+   "role": "painter",
+   "attr": "Thomas Sully",
+   "birth_year": "1783",
+   "death_year": "1872"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/11b8ec3a-24cb-40f3-8602-4e46743001d5/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

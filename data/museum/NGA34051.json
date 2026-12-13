@@ -1,0 +1,53 @@
+{
+ "id": "NGA34051",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1947.17.3",
+ "url": "https://www.nga.gov/artworks/34051-william-clark-frazer",
+ "title": "William Clark Frazer",
+ "date": "c. 1830",
+ "y0": 1830,
+ "y1": 1830,
+ "culture": [
+  "American"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 76.2 x 63.5 cm (30 x 25 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.762,
+   "width": 0.635
+  }
+ },
+ "desc": "The image shows a portrait of a man, facing forward with his head slightly turned to his right. He has a stern expression, fair complexion, and short dark hair with a receding hairline. He is wearing a white high-collared shirt with a cravat, and a dark coat with a noticeable collar and buttons. The background is a simple dark backdrop.",
+ "prov": [
+  "The sitter [1776-1838]; probably his son, Reah Frazer [1804-1856]; the sitter's granddaughter, Susan Carpenter Frazer [d. 1930], Lancaster, Pennsylvania, by 1912; sold March 1923 to Thomas B. Clarke [1848-1931], New York; his estate; sold as part of the Clarke collection 29 January 1936, through (M. Knoedler & Co., New York), to The A. W. Mellon Educational and Charitable Trust, Pittsburgh; gift 1947 to NGA."
+ ],
+ "ins": [
+  "by unknown hand, on reverse, hidden by lining: William Clarke [sic] Frazier [sic] / Counsellor at Law / painted in the year 1835. / AE.T.57 Years 4 mo & 29 days / -Eichholtz- / Ex----"
+ ],
+ "exh": [
+  "Loan Exhibition of Historical and Contemporary Portraits Illustrating the Evolution of Portraiture in Lancaster County, Pennsylvania..., Woolworth Building, Lancaster, 1912, no. 88.",
+  "Exhibition of Portraits by Early American Portrait Painters, The Union League Club, New York, February 1924, no. 2.",
+  "Portraits by Early American Artists of the Seventeenth, Eighteenth and Nineteenth Centuries, Collected by Thomas B. Clarke, Philadelphia Museum of Art, 1928-1931, unnumbered and unpaginated catalogue.",
+  "American Paintings from the Collection of the National Gallery of Art, Washington, D.C., 1948.",
+  "American Paintings from the Collection of the National Gallery of Art, Washington, D.C., 1950.",
+  "American Paintings from the Collection of the National Gallery of Art, Washington, D.C., 1951."
+ ],
+ "dyk": "",
+ "credit": "Andrew W. Mellon Collection",
+ "creators": [
+  {
+   "description": "Jacob Eichholtz (1776–1842)",
+   "role": "painter",
+   "attr": "Jacob Eichholtz",
+   "birth_year": "1776",
+   "death_year": "1842"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/603a5041-262a-409b-ba8e-9964914d522e/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

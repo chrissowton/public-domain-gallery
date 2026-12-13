@@ -1,0 +1,47 @@
+{
+ "id": "NGA34113",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1947.17.65",
+ "url": "https://www.nga.gov/artworks/34113-john-peck",
+ "title": "John Peck",
+ "date": "c. 1795",
+ "y0": 1795,
+ "y1": 1795,
+ "culture": [
+  "American"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 63.5 x 47.9 cm (25 x 18 7/8 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.635,
+   "width": 0.479
+  }
+ },
+ "desc": "The image shows a man with fair skin, blonde curly hair, and facial features including a straight nose and arched eyebrows. He is wearing a dark jacket and a white cravat, against a dark background with a hint of burgundy cloth on the right side. No jewelry or items are visible.",
+ "prov": [
+  "Gift 1836/1838 of the sitter's brother-in-law, Edward Stow [c. 1768-1845], Boston, to his daughter, Caroline Adelaide Stow Hyatt [Mrs. George Hyatt, 1807-1893], Ithaca; her niece, Ann Broadhurst Phillips, Boston; her niece, Adelaide Phillips Walton, Oakland, New Jersey, 1920; (André E. Rueff, Brooklyn); sold 1921 to Thomas B. Clarke [1848-1931], New York; his estate; sold as part of the Clarke collection 29 January 1936, through (M. Knoedler & Co., New York), to The A.W. Mellon Educational and Charitable Trust, Pittsburgh; gift 1947 to NGA."
+ ],
+ "ins": [],
+ "exh": [
+  "Exhibition of Portraits by Early American Artists, The Union League CLub, New York, March 1922, no. 3.",
+  "Portraits by Early American Artists of the Seventeenth, Eighteenth and Nineteenth Centuries, Collected by Thomas B. Clarke, Philadelphia Museum of Art, 1928-1931, unnumbered and unpaginated catalogue."
+ ],
+ "dyk": "",
+ "credit": "Andrew W. Mellon Collection",
+ "creators": [
+  {
+   "description": "John Johnston (1753–1818)",
+   "role": "painter",
+   "attr": "John Johnston",
+   "birth_year": "1753",
+   "death_year": "1818"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/14054092-8624-4abc-a58b-dad4a9d8f768/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

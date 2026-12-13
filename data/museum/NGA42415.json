@@ -1,0 +1,49 @@
+{
+ "id": "NGA42415",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1953.5.12",
+ "url": "https://www.nga.gov/artworks/42415-jacob-leman",
+ "title": "Jacob (?) Leman",
+ "date": "c. 1808",
+ "y0": 1808,
+ "y1": 1808,
+ "culture": [
+  "American"
+ ],
+ "tech": "oil on wood",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 22.9 x 17.5 cm (9 x 6 7/8 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.22899999999999998,
+   "width": 0.175
+  }
+ },
+ "desc": "This portrait depicts a man in profile view with his right side facing the viewer. The man has short, brown hair, a slightly receding hairline, a prominent nose, fair skin, and a clean-shaven face. He is wearing a dark coat with metal buttons, a high-collared white shirt, and a black cravat. The background is a simple, dark, oval-shaped area. There are no visible jewelry or additional objects in the painting.",
+ "prov": [
+  "Leman family, Lancaster, Pennsylvania; by descent to Adelia Leman [1857-1947], Lancaster, grandniece of the artist. Acquired, likely purchased from Adelia Leman's estate, in 1948 by Edgar William and Bernice Chrysler Garbisch, New York, and Cambridge, Maryland; gift 1953 to NGA."
+ ],
+ "ins": [
+  "on reverse: Adelia Leman / 1808; upper right reverse: (5)"
+ ],
+ "exh": [
+  "Jacob Eichholtz, 1776-1842, American Artist, Philadelphia Art Alliance, 1943, no. 24, as George Leman.",
+  "The Worlds of Jacob Eichholtz, Portrait Painter of the Early Republic, shown at one of three simultaneous venues: Lancaster County Historical Society, Pennsylvania, 2003, unnumbered catalogue, repro. and fig. 3.4."
+ ],
+ "dyk": "",
+ "credit": "Gift of Edgar William and Bernice Chrysler Garbisch",
+ "creators": [
+  {
+   "description": "Jacob Eichholtz (1776–1842)",
+   "role": "painter",
+   "attr": "Jacob Eichholtz",
+   "birth_year": "1776",
+   "death_year": "1842"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/54dde991-391e-4cb8-8ba7-2e49992b471a/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

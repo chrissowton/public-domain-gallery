@@ -1,0 +1,53 @@
+{
+ "id": "NGA72164",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1991.33.1",
+ "url": "https://www.nga.gov/artworks/72164-rear-admiral-george-w-melville",
+ "title": "Rear Admiral George W. Melville",
+ "date": "1905",
+ "y0": 1905,
+ "y1": 1905,
+ "culture": [
+  "American"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 101.6 x 68.5 cm (40 x 26 15/16 in.)",
+ "dims": {
+  "unframed": {
+   "height": 1.016,
+   "width": 0.685
+  }
+ },
+ "desc": "The artwork depicts a man shown from the waist up. He is standing with his hands clasped in front of him. He has a bald head with long, flowing gray hair and a full gray beard. He is wearing a dark naval uniform adorned with gold buttons and a prominent star-shaped medal on his chest. The uniform has gold epaulettes on the shoulders and a decorative belt. The background is a dark, muted color.",
+ "prov": [
+  "Susan Macdowell Eakins [Mrs. Thomas Eakins, 1851-1938], Philadelphia; Millicent Rogers [1902-1953], New York; her son, Count Peter A. Salm, New York; sold 29 April 1983 through (Lothar Dohna, New York) to Mr. and Mrs. H. John Heinz III, Pittsburgh, Pennsylvania; gift (partial and promised) 1991 to NGA."
+ ],
+ "ins": [
+  "lower right: EAKINS"
+ ],
+ "exh": [
+  "Tenth Annual Exhibition, Carnegie Institute, Pittsburgh, 1905, no. 67.",
+  "Annual Exhibition of Oil Paintings, American Art Society of Philadlephia, The Haseltine Art Galleries, Philadelphia, 1907, no. 1.",
+  "One hundredth and seventh Annual Exhibition, Pennsylvania Academy of the Fine Arts, Philadelphia, 1912, no. 201.",
+  "Exhibition of Paintings by Thomas Eakins, Kleemann Galleries, New York, 1939, no. 11.",
+  "A Loan Exhibition of the Works of Thomas Eakins, M. Knoedler and Co., New York, 1944, no. 76.",
+  "Art for the Nation: Gifts in Honor of the 50th Anniversary of the National Gallery of Art, National Gallery of Art, Washington, D.C., 1991, 274-275, color repro."
+ ],
+ "dyk": "",
+ "credit": "Gift (Partial and Promised) of Senator and Mrs. H. John Heinz III, in Honor of the 50th Anniversary of the National Gallery of Art",
+ "creators": [
+  {
+   "description": "Thomas Eakins (1844–1916)",
+   "role": "painter",
+   "attr": "Thomas Eakins",
+   "birth_year": "1844",
+   "death_year": "1916"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/16d05854-8396-4363-b93f-850af672801a/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

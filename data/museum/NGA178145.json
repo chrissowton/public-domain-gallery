@@ -1,0 +1,53 @@
+{
+ "id": "NGA178145",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "2014.136.79",
+ "url": "https://www.nga.gov/artworks/178145-hillside-at-tretat",
+ "title": "Hillside at Étretat",
+ "date": "1876",
+ "y0": 1876,
+ "y1": 1876,
+ "culture": [
+  "American"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 65.41 × 97.47 cm (25 3/4 × 38 3/8 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.6541,
+   "width": 0.9747
+  }
+ },
+ "desc": "This painting depicts a rural landscape with a shepherdess tending to a flock of sheep on a tree-lined dirt path. She is facing away from us and wears a blue skirt with a white shirt and a white bonnet covering her hair. A green, grassy hillside with trees and grazing cattle is seen to the right, and the background on the left shows green fields and white cliffs under a cloudy sky.",
+ "prov": [
+  "(Sale, Leavitt Art Galleries, New York, 20 February 1879, as _Etretat, Coast of France_). Edward N. Gibbs, New York; by descent to his daughter-in-law, Mrs. Gibbs Sherrill, Beverly Farms, Massachusetts. (Childs Gallery, Boston); purchased 27 April 1959 by the Corcoran Gallery of Art, Washington; acquired 2014 by the National Gallery of Art."
+ ],
+ "ins": [
+  "lower left: G. Inness 1876"
+ ],
+ "exh": [
+  "Progress of an American Collection, Corcoran Gallery of Art, Washington, 25 October-29 December 1963, unpublished checklist.",
+  "The Paintings of George Inness (1844-1894), University Art Museum, University of Texas, Austin, 1965-1966, no. 64.",
+  "Loan, U. S. Embassy, Rome, 1971-1972.",
+  "Long-term Loan, Office of the Vice President, Washington, 1975-1977.",
+  "George Inness, Los Angeles County Museum of Art, 1985.",
+  "Long-term Loan, United States Department of the Treasury, Washington, 1985-1988."
+ ],
+ "dyk": "",
+ "credit": "Corcoran Collection (Museum Purchase, Gallery Fund and William A. Clark Fund, 1959)",
+ "creators": [
+  {
+   "description": "George Inness (1825–1894)",
+   "role": "painter",
+   "attr": "George Inness",
+   "birth_year": "1825",
+   "death_year": "1894"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/7a6e9543-98a0-481f-a9ef-c5abbb0d3103/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}
