@@ -1,0 +1,52 @@
+{
+ "id": "NGA3211",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1943.1.8",
+ "url": "https://www.nga.gov/artworks/3211-mrs-william-griffin",
+ "title": "Mrs. William Griffin",
+ "date": "1830",
+ "y0": 1830,
+ "y1": 1830,
+ "culture": [
+  "American"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 76.3 x 63.8 cm (30 1/16 x 25 1/8 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.763,
+   "width": 0.638
+  }
+ },
+ "desc": "The portrait shows a woman from the waist up. She is facing the viewer with her body slightly turned to the right. Her right hand is touching her cheek. She has finely arched eyebrows, large eyes, and a small mouth. Her dark hair is styled elegantly with ringlets. She wears a gray dress with a wide neckline, lace cuffs, and a brooch at the center of her chest. The background is a blend of brown and ochre tones.",
+ "prov": [
+  "Dr. Samuel W. Woodhouse, Jr. [1874-1943], Philadelphia; (his sale, Samuel T. Freeman & Co., Philadelphia, 23-24 April 1928, 2nd day, no. 174); Daniel H. Farr, Chestnut Hill, Philadelphia; (his sale, Plaza Art Auction Galleries, Inc., New York, 23 March 1935, no. 73); Chester Dale [1883-1962], New York; gift 1943 to NGA."
+ ],
+ "ins": [
+  "lower left: TS (in monogram) 1830."
+ ],
+ "exh": [
+  "Exhibition of American Painting, M.H. De Young Memorial Museum, California Palace of the Legion of Honor, San Francisco, 1935, no. 210.",
+  "An Exhibition of Paintings from the Chester Dale Collection, The Union League Club, New York, 1937, no. 11.",
+  "American Paintings from the Collection of the National Gallery of Art, Washington, D.C., 1955.",
+  "American Paintings from the Collection of the National Gallery of Art, Washington, D.C., 1956.",
+  "The Chester Dale Bequest, National Gallery of Art, Washington, D.C., 1965, unnumbered checklist."
+ ],
+ "dyk": "",
+ "credit": "Chester Dale Collection",
+ "creators": [
+  {
+   "description": "Thomas Sully (1783–1872)",
+   "role": "painter",
+   "attr": "Thomas Sully",
+   "birth_year": "1783",
+   "death_year": "1872"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/c6fe2e51-2fd2-42ae-91eb-dcc0b9e8bc82/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

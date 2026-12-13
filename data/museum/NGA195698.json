@@ -1,0 +1,48 @@
+{
+ "id": "NGA195698",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "2015.19.169",
+ "url": "https://www.nga.gov/artworks/195698-samuel-mckenney",
+ "title": "Samuel McKenney",
+ "date": "1837",
+ "y0": 1837,
+ "y1": 1837,
+ "culture": [
+  "American"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 91.44 × 71.12 cm (36 × 28 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.9144,
+   "width": 0.7112
+  }
+ },
+ "desc": "The image displays a man's upper body. He is seated at a slight angle to the left, with one arm resting on a surface covered by a green cloth. The man has a composed expression, with defined facial features, including dark arched eyebrows, a high forehead, and short, dark hair with a subtle wave. He is dressed in formal attire, consisting of a black coat, a white shirt, and a cravat. A quill is placed nearby. The background is a plain, muted brown color.",
+ "prov": [
+  "The sitter, Samuel McKenney [b. 1791], Washington; by descent to his great-great-granddaughter, Ann MacCarteney Coulthurst, Three Lakes, Wisconsin; gift 1980 to the Corcoran Gallery of Art, Washington; acquired 2015 by the National Gallery of Art."
+ ],
+ "ins": [
+  "lower right: G.C. / 1837"
+ ],
+ "exh": [
+  "George Cooke, 1793-1849, Georgia Museum of Art, The University of Georgia, Athens, Georgia; Montgomery Museum of Art; Gibbes Art Gallery, Charleston; Bayly Museum of Art at The University of Virginia, Charlottesville, 2 February 1991 - 15 March 1992, no. 9, repro."
+ ],
+ "dyk": "",
+ "credit": "Corcoran Collection (Gift of Ann MacCarteney Coulthurst, great-great-granddaughter of Samuel McKenney, in memory of Richard Seton MacCarteney, 1980)",
+ "creators": [
+  {
+   "description": "George Cooke (1793–1849)",
+   "role": "painter",
+   "attr": "George Cooke",
+   "birth_year": "1793",
+   "death_year": "1849"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/05e9dcc0-e01e-4e29-8f9d-7a644041fc55/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

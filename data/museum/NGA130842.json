@@ -1,0 +1,49 @@
+{
+ "id": "NGA130842",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "2004.140.40",
+ "url": "https://www.nga.gov/artworks/130842-red-path-st-prex",
+ "title": "Red Path, St. Prex",
+ "date": "1915",
+ "y0": 1915,
+ "y1": 1915,
+ "culture": [
+  "Russian"
+ ],
+ "tech": "oil on paper on cardboard",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 27.3 x 36.2 cm (10 3/4 x 14 1/4 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.273,
+   "width": 0.36200000000000004
+  }
+ },
+ "desc": "This painting is an abstract composition of irregular shapes and vibrant colors. The different sections overlap and intersect in shades of green, blue, red, purple, and pink. A blue section in the top left has black dots, and two purple sections towards the bottom have white dots with yellow centers. In the upper center of the painting, there is a section of crossing black lines in a small grid. The paint has been applied unevenly in thick, scribbled lines, and some patches of the white canvas are visible.",
+ "prov": [
+  "The artist's estate. (Kleemann Galleries, New York). Benjamin and Lilian Hertzberg, New York; bequest 2004 to NGA."
+ ],
+ "ins": [
+  "lower left: A.Jawlensky 1915; upper right reverse, the portion of the backing board containing the first line cut off and attached to center of the backing: A. Jawlensky / 1915 / N. 3.; originally upper left reverse, now attached to center of the backing, by Lisa Kümmel: Roter Weg. 1915. St. Prex."
+ ],
+ "exh": [
+  "Alexej v. Jawlensky 1864-1941, Kleemann Galleries, New York, 1956, no. 13.",
+  "The Blue Four, Herbert F. Johnson Museum of Art, Cornell University, Ithaca, 1983."
+ ],
+ "dyk": "",
+ "credit": "Gift of Benjamin and Lillian Hertzberg",
+ "creators": [
+  {
+   "description": "Alexej von Jawlensky (1864–1941)",
+   "role": "painter",
+   "attr": "Alexej von Jawlensky",
+   "birth_year": "1864",
+   "death_year": "1941"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/3049a743-5ad6-4616-9c25-3455ce08dcd2/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

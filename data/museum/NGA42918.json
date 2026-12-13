@@ -1,0 +1,50 @@
+{
+ "id": "NGA42918",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1954.1.5",
+ "url": "https://www.nga.gov/artworks/42918-henry-eichholtz-leman",
+ "title": "Henry Eichholtz Leman",
+ "date": "c. 1835",
+ "y0": 1835,
+ "y1": 1835,
+ "culture": [
+  "American"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 76.5 x 64.2 cm (30 1/8 x 25 1/4 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.765,
+   "width": 0.642
+  }
+ },
+ "desc": "The image depicts a man's upper body in a classic portrait pose. He faces forward, looking at the viewer. The man has facial features like fair complexion, a smooth face, warm brown eyes, and styled hair with a slight wave and a side part. He wears formal attire with a dark jacket, white shirt, black waistcoat, and a black bow tie. The background is a plain, muted color with no visible jewelry or objects.",
+ "prov": [
+  "By descent in the family to Adelia Leman [1857-1947], Lancaster, daughter of the subject; sold 20 March 1917 to Thomas B. Clarke [1848-1931], New York; his estate; sold as part of the Clarke collection 29 January 1936, through (M. Knoedler & Co., New York), to The A.W. Mellon Educational and Charitable Trust, Pittsburgh; gift 1947 to NGA."
+ ],
+ "ins": [],
+ "exh": [
+  "Loan Exhibition of Historical and Contemporary Portraits Illustrating the Evolution of Portraiture in Lancaster County, Pennsylvania..., Lancaster, 1912, no. 156.",
+  "Exhibition of Portraits by Early American Artists, The Union League Club, New York, March 1922, no. 7.",
+  "Portraits by Early American Artists of the Seventeenth, Eighteenth and Nineteenth Centuries, Collected by Thomas B. Clarke, Philadelphia Museum of Art, 1928-1931, unnumbered and unpaginated catalogue.",
+  "Jacob Eichholtz, Historical Society of York County, York, Pennsylvania, 1959, no. 38 (organized by Pennsylvania State Museum, Harrisburg).",
+  "The Worlds of Jacob Eichholtz, Portrait Painter of the Early Republic, shown at one of three simultaneous venues: The Heritage Center of Lancaster County, Pennsylvania, 2003, unnumbered catalogue, repro."
+ ],
+ "dyk": "",
+ "credit": "Andrew W. Mellon Collection",
+ "creators": [
+  {
+   "description": "Jacob Eichholtz (1776–1842)",
+   "role": "painter",
+   "attr": "Jacob Eichholtz",
+   "birth_year": "1776",
+   "death_year": "1842"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/6b86674b-c890-47f4-8782-7c875bba5c21/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

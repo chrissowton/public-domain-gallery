@@ -1,0 +1,51 @@
+{
+ "id": "NGA30215",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1943.11.5",
+ "url": "https://www.nga.gov/artworks/30215-the-stockade",
+ "title": "The Stockade",
+ "date": "probably c. 1908",
+ "y0": 1908,
+ "y1": 1908,
+ "culture": [
+  "French"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 81 x 66 cm (31 7/8 x 26 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.81,
+   "width": 0.66
+  }
+ },
+ "desc": "The image shows a group of people walking together in an urban setting. The individuals are captured in a three-quarter view, mostly showing their upper bodies. Their facial expressions are shadowed and somber. One woman has a scarf wrapped around her head, and their clothing is dark and heavy, typical of cold weather attire, including long coats and scarves. One person is carrying a sack over their shoulder. The background includes industrial structures such as chimneys and large buildings under an overcast sky.",
+ "prov": [
+  "(Charles Sessler, Philadelphia); sold 16 September 1929 to Lessing J. Rosenwald [1891-1979], Jenkintown, PA; gift 1943 to NGA."
+ ],
+ "ins": [
+  "lower right: forain"
+ ],
+ "exh": [
+  "Twenty-Eighth Annual International Exhibitions of Paintings, Carnegie Institue, Pittsburgh, 1929, no. 153, as La Palissade.",
+  "Foreign Section of the Twenth-Eighth Annual International Exhibition of Paintings from Carnegie Institute, Pittsburgh, City Art Museum, St. Louis, March 1930, no. 17, as La Palissade.",
+  "Forain: The Collection of Lessing J. Rosenwald, The Pennsylvania Museum of Art, Philadelphia, 1932, no. 10, as La Palissade",
+  "Loan for display with permanent collection, Oklahoma Museum of Art, Oklahoma City, 1984-1987."
+ ],
+ "dyk": "",
+ "credit": "Rosenwald Collection",
+ "creators": [
+  {
+   "description": "Jean-Louis Forain (1852–1931)",
+   "role": "painter",
+   "attr": "Jean-Louis Forain",
+   "birth_year": "1852",
+   "death_year": "1931"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/db757780-eec9-429f-b475-2cef2a48414f/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

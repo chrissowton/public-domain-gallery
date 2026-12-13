@@ -1,0 +1,49 @@
+{
+ "id": "NGA30241",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1944.1.1",
+ "url": "https://www.nga.gov/artworks/30241-amos-lawrence",
+ "title": "Amos Lawrence",
+ "date": "c. 1845",
+ "y0": 1845,
+ "y1": 1845,
+ "culture": [
+  "American"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 215 x 136 cm (84 5/8 x 53 9/16 in.)",
+ "dims": {
+  "unframed": {
+   "height": 2.15,
+   "width": 1.36
+  }
+ },
+ "desc": "The image shows a man seated on a chair with one arm on the chair's armrest and the other on a table covered with a red cloth. He has fair skin, sideburns, and a smile, and wears a red cap, a patterned robe with a paisley design, dark trousers, white socks, and black slippers with floral embroidery. The background includes red drapery, a column, and a hint of a pale sky.",
+ "prov": [
+  "The sitter [1786-1852], Boston; his wife, Nancy Lawrence [d. 1866], Boston; her son, William R. Lawrence [d. 1885], Brookline, Massachusetts. his son, Francis W. Lawrence [d. 1903], Brookline, Massachusetts; his wife, Lucilla T. Lawrence [d. 1922], Brookline, Massachusetts. her brother-in-law, Robert M. Lawrence, Boston; his cousin, the Rt. Rev. William Lawrence [d. 1941], Boston, by 1923; his children; gift 1944 to NGA."
+ ],
+ "ins": [],
+ "exh": [
+  "Probably Nineteenth Exhibition of Paintings and Statuary, Boston Athenaeum, 1845, no. 24.",
+  "Thirty-Seventh Exhibition of Paintings and Statuary, Boston Athenaeum, 1861, no. 354.",
+  "Thirty-Eighth Exhibition of Paintings and Statuary, Boston Athenaeum, 1862, no. 45.",
+  "A Truthful Likeness: Chester Harding and His Portraits, National Portrait Gallery, Washington, D.C.; J. B. Speed Art Museum, Louisville, Kentucky, 1985, no. 38."
+ ],
+ "dyk": "",
+ "credit": "Given in memory of the Rt. Rev. William Lawrence by his children",
+ "creators": [
+  {
+   "description": "Chester Harding (1792–1866)",
+   "role": "painter",
+   "attr": "Chester Harding",
+   "birth_year": "1792",
+   "death_year": "1866"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/1426be58-985d-499b-b579-d265b58bac56/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

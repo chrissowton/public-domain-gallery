@@ -1,0 +1,46 @@
+{
+ "id": "NGA121104",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "2020.112.5",
+ "url": "https://www.nga.gov/artworks/121104-white-beeches-in-fall",
+ "title": "White Beeches in Fall",
+ "date": "1910",
+ "y0": 1910,
+ "y1": 1910,
+ "culture": [
+  "German"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 65 x 51 cm (25 9/16 x 20 1/16 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.65,
+   "width": 0.51
+  }
+ },
+ "desc": "The painting depicts birch trees and autumn foliage. The composition is filled with white-gray tree trunks and colorful leaves. The largest tree is to the right of center, beginning at the bottom of the painting and appearing to continue beyond the upper edge. The color palette includes deep oranges, reds, and yellows for the leaves, with some dark blues and greens suggesting shadows. The dark-blue sky is partially visible behind a tree on the left. The paint has been applied in thick, swirling strokes.",
+ "prov": [
+  "(sale, Villa Grisebach, Berlin, 24 November 2000, no. 22); Arnold A. [1916-2014] and Joan R. [1919-2019] Saltzman, Sands Point, New York; gift 2020 to NGA."
+ ],
+ "ins": [],
+ "exh": [
+  "German Expressionist Paintings from the Saltzman Family Collection, National Gallery of Art, Washington, 2001-2002."
+ ],
+ "dyk": "",
+ "credit": "Collection of Arnold and Joan Saltzman",
+ "creators": [
+  {
+   "description": "Christian Rohlfs (1849–1938)",
+   "role": "painter",
+   "attr": "Christian Rohlfs",
+   "birth_year": "1849",
+   "death_year": "1938"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/91220230-cdf8-48d1-bee0-aebd25d257bc/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

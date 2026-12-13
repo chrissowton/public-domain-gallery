@@ -1,0 +1,53 @@
+{
+ "id": "NGA35091",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1949.1.7",
+ "url": "https://www.nga.gov/artworks/35091-landscape",
+ "title": "Landscape",
+ "date": "1898",
+ "y0": 1898,
+ "y1": 1898,
+ "culture": [
+  "French"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 50.2 x 61.6 cm (19 3/4 x 24 1/4 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.502,
+   "width": 0.616
+  }
+ },
+ "desc": "This painting depicts a landscape with a view across a grassy, dark green expanse towards distant hills and a pale gray body of water. Soft clouds fill the pale blue sky above. Tall trees frame the right side of the painting with dark green foliage, and there are small gray rocks across the grass closest to us. Beyond the water are green hills fading into the distance. The color palette includes earthy greens and browns, with soft yellows and blues in the sky and water.",
+ "prov": [
+  "Alexander Young, London; (Thomas Agnew & Sons, London): (Scott and Fowles, New York); (M. Knoedler & Co., New York); sold 4 November 1908 to R. Horace Gallatin [1871-1948], New York; bequest 1949 to NGA."
+ ],
+ "ins": [
+  "lower left: hiharpignies. 98"
+ ],
+ "exh": [
+  "Extended loan for use by The White House, Washington, D.C., 1953-1961.",
+  "Extended loan for use by the Diplomatic Reception Rooms, U.S. Department of State, Washington, D.C., 1961-1962.",
+  "Loan for display with permanent collection, Georgia Museum of Art, University of Georgia, Athens, 1967-1971.",
+  "Extended loan for use by Blair House, Washington, D.C., 1971-1985.",
+  "Extended loan for use by Secretary Ann Veneman, U.S. Department of Agriculture, Washington, D.C., 2001-2005.",
+  "Extended loan for use by Secretary Mike Johanns, U.S. Department of Agriculture, Washington, D.C., 2005-2008."
+ ],
+ "dyk": "",
+ "credit": "Gift of R. Horace Gallatin",
+ "creators": [
+  {
+   "description": "Henri-Joseph Harpignies (1819–1916)",
+   "role": "painter",
+   "attr": "Henri-Joseph Harpignies",
+   "birth_year": "1819",
+   "death_year": "1916"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/a9267f56-463f-4446-bb13-122c7eeb053e/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

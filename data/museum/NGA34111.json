@@ -1,0 +1,50 @@
+{
+ "id": "NGA34111",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1947.17.63",
+ "url": "https://www.nga.gov/artworks/34111-joseph-wesley-harper-jr",
+ "title": "Joseph Wesley Harper, Jr.",
+ "date": "c. 1885",
+ "y0": 1885,
+ "y1": 1885,
+ "culture": [
+  "American"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 69.2 x 56.5 cm (27 1/4 x 22 1/4 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.6920000000000001,
+   "width": 0.565
+  }
+ },
+ "desc": "The image shows a portrait of an older man from the shoulders up. He is facing slightly to the right, with his gaze directed off-camera. The man has a large, bushy beard that is a mix of white and reddish tones. He has a receding hairline with short, thinning hair on top. He is dressed in a dark suit jacket, set against a dark background that highlights his face and facial hair. No jewelry or objects are visible.",
+ "prov": [
+  "Elizabeth B. Johnson, the artist's widow, New York; sold 20 June 1909 to Thomas B. Clarke [1848-1931], New York; his estate; sold as part of the Clarke collection 29 January 1936, through (M. Knoedler & Co., New York), to The A.W. Mellon Educational and Charitable Trust, Pittsburgh; gift 1947 to NGA."
+ ],
+ "ins": [
+  "lower left, damaged from fabric being folded over smaller stretcher: E.J."
+ ],
+ "exh": [
+  "Exhibition of Paintings by Early American Portrait Painters, The Union League Club, New York, December 1921, no. 7, as John Wesley Harper.",
+  "Portraits by Early American Artists of the Seventeenth, Eighteenth and Nineteenth Centuries, Collected by Thomas B. Clarke, Philadelphia Museum of Art, 1928-1931, unnumbered and unpaginated catalogue, as John Wesley Harper.",
+  "Loan for display with permanent collection, National Portrait Gallery, Washington, D.C., 1967-1980."
+ ],
+ "dyk": "",
+ "credit": "Andrew W. Mellon Collection",
+ "creators": [
+  {
+   "description": "Eastman Johnson (1824–1906)",
+   "role": "painter",
+   "attr": "Eastman Johnson",
+   "birth_year": "1824",
+   "death_year": "1906"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/678bb167-949b-42a7-941b-fc705fc7471e/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

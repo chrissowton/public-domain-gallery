@@ -1,0 +1,49 @@
+{
+ "id": "NGA50300",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1965.15.1",
+ "url": "https://www.nga.gov/artworks/50300-mr-pease",
+ "title": "Mr. Pease",
+ "date": "c. 1837",
+ "y0": 1837,
+ "y1": 1837,
+ "culture": [
+  "American"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 89.9 x 74 cm (35 3/8 x 29 1/8 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.899,
+   "width": 0.74
+  }
+ },
+ "desc": "The portrait shows the upper half of a man seated with his hands clasped in front. The man has a slightly stern expression with deep-set eyes and light, bushy eyebrows. He has short, white, neatly combed hair. He wears formal clothing including a black coat, buttoned vest, high-collared white shirt, and intricate cravat. The background is a dark, uniformly painted surface. A chair with a bit of red fabric is partially visible, adding contrast to the dark backdrop.",
+ "prov": [
+  "Descended in the Pease family, Torrington, Connecticut. (Thomas D. Williams, Litchfield, Connecticut), by whom sold in 1954 to Edgar William and Bernice Chrysler Garbisch; gift to NGA, 1965."
+ ],
+ "ins": [],
+ "exh": [
+  "American Primitive Painting, South Texas Artmobile, Corpus Christi, traveling exhibition by the International Exhibitions Foundation, Washington, 1972-1973, no cat.",
+  "American Naive Paintings from the National Gallery of Art, Terra Museum of American Art, Evanston, Illinois, 1981-1982, no. 23 (cat. by Ronald McKnight Melvin).",
+  "American Naive Paintings from the National Gallery of Art, traveling exhibition by the International Exhibitions Foundation, Washington, 1985-1987, no. 26, color repro. First venue: Museum of American Folk Art, N.Y.",
+  "La Nascita di Una Nazione: Pittori americani dalla National Gallery of Art di Washington 1730-1880, Palazzo Pepoli Campogrande, Bologna; Galleria Internazionale d'Arte Moderna di Ca'Pesaro, Venice, 1988-1989, no. 26, repro."
+ ],
+ "dyk": "",
+ "credit": "Gift of Edgar William and Bernice Chrysler Garbisch",
+ "creators": [
+  {
+   "description": "Erastus Salisbury Field (1805–1900)",
+   "role": "painter",
+   "attr": "Erastus Salisbury Field",
+   "birth_year": "1805",
+   "death_year": "1900"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/ad1e77c8-a2c0-459f-8fd9-2928d9514642/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

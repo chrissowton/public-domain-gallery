@@ -1,0 +1,49 @@
+{
+ "id": "NGA46629",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1963.10.154",
+ "url": "https://www.nga.gov/artworks/46629-dr-vignardonne",
+ "title": "Dr. Vignardonne",
+ "date": "1827",
+ "y0": 1827,
+ "y1": 1827,
+ "culture": [
+  "French"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 81 x 64.3 cm (31 7/8 x 25 5/16 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.81,
+   "width": 0.643
+  }
+ },
+ "desc": "The image shows a man from the waist up. He is slightly turned to the side, with a serene expression. He has short, swept-back gray hair, sideburns, and visible lines on his face. The man is wearing a dark suit, white high-collared shirt, and a white cravat. A chain, possibly a watch fob, is visible on his suit. There is a red detail, possibly a ribbon or handkerchief, in his breast pocket. The background is plain dark brown.",
+ "prov": [
+  "The sitter [1780-1854]; the Vignardonne family until 1936; Dr. George Viau [1855-1939]; (his estate sale, part II, Hôtel Drouot, Paris, 24 February 1943, no. 121, 15,000 francs). (Julius H. Weitzner [1896-1986], London and New York); sold 1 October 1954 to Chester Dale [1882-1962], New York; bequest 1963 to NGA."
+ ],
+ "ins": [
+  "lower left: Gros"
+ ],
+ "exh": [
+  "Gros, ses amis, ses elèves, Petit Palais, Paris, 1936, no. 97",
+  "The Chester Dale Bequest, National Gallery of Art, Washington, D.C., 1965, unnumbered checklist."
+ ],
+ "dyk": "",
+ "credit": "Chester Dale Collection",
+ "creators": [
+  {
+   "description": "Antoine-Jean Gros (1771–1835)",
+   "role": "painter",
+   "attr": "Antoine-Jean Gros",
+   "birth_year": "1771",
+   "death_year": "1835"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/571b6dc5-1b36-4be5-ad3b-8e08d274cab0/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

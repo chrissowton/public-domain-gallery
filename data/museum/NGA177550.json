@@ -1,0 +1,48 @@
+{
+ "id": "NGA177550",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "2015.19.24",
+ "url": "https://www.nga.gov/artworks/177550-landscape",
+ "title": "Landscape",
+ "date": "after 1876",
+ "y0": 1876,
+ "y1": 1876,
+ "culture": [
+  "French"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 40.64 × 55.88 cm (16 × 22 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.4064,
+   "width": 0.5588000000000001
+  }
+ },
+ "desc": "The artwork depicts a rural landscape viewed from a slightly elevated perspective. The horizon line is low, with a clear blue sky and scattered soft clouds. Closest to the viewer, there is a grassy field with wildflowers and a dirt path leading into the scene. Beyond, several thatched-roof cottages are among trees and shrubs. The brushstrokes are loose and expressive, adding texture to the foliage and sky. The color palette includes soft greens, earthy browns, and gentle blues.",
+ "prov": [
+  "(Boussod et Valadon, Paris); William A. Clark [1839-1925], New York; bequest April 1926 to the Corcoran Gallery of Art, Washington; acquired 2015 by the National Gallery of Art."
+ ],
+ "ins": [
+  "lower right: J. C. Cazin"
+ ],
+ "exh": [
+  "The William A. Clark Collection, Corcoran Gallery of Art, Washington, 26 April - 16 July 1978, unnumbered catalogue."
+ ],
+ "dyk": "",
+ "credit": "Corcoran Collection (William A. Clark Collection, 1926)",
+ "creators": [
+  {
+   "description": "Jean-Charles Cazin (1841–1901)",
+   "role": "painter",
+   "attr": "Jean-Charles Cazin",
+   "birth_year": "1841",
+   "death_year": "1901"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/3776e036-6d79-41d3-8900-bb5bdd1905cc/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}
