@@ -1,0 +1,55 @@
+{
+ "id": "CMA110924",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1929.439",
+ "url": "https://clevelandart.org/art/1929.439",
+ "title": "Togatus Figure",
+ "date": "1–200 CE",
+ "y0": 1,
+ "y1": 200,
+ "culture": [
+  "Italy, Roman"
+ ],
+ "tech": "pentelic marble",
+ "dept": "Greek and Roman Art",
+ "tomb": "Togatus Figure, 1–200 CE. Italy, Roman. Pentelic marble; overall: 167.7 x 63.5 x 40.6 cm (66 x 25 x 16 in.). The Cleveland Museum of Art, Purchase from the J. H. Wade Fund, 1929.439",
+ "dim": "Overall: 167.7 x 63.5 x 40.6 cm (66 x 25 x 16 in.)",
+ "dims": {
+  "overall": {
+   "height": 1.677,
+   "height_inch": 66,
+   "height_inch_fraction": 0.0,
+   "width": 0.635,
+   "width_inch": 25,
+   "width_inch_fraction": 0.0,
+   "depth": 0.406,
+   "depth_inch": 16,
+   "depth_inch_fraction": 0.0
+  },
+  "base": {
+   "width": 0.546,
+   "width_inch": 21,
+   "width_inch_fraction": 0.5,
+   "depth": 0.508,
+   "depth_inch": 20,
+   "depth_inch_fraction": 0.0
+  }
+ },
+ "desc": "From 1929 until 1973, this toga-clad body was displayed with a portrait head of <a href=\"https://www.clevelandart.org/art/1966.20\">Vespasian</a> (recarved from Nero) that did not originally belong to it. Several details indicate a mismatch: the surfaces and proportions differ, and the head projected awkwardly forward even after modern recarving of the neck to fit into the body cavity. Aspects of the toga also suggest that it was sculpted later than the head.",
+ "prov": [
+  "Piero Tozzi Gallery, Florence, Italy, sold to Brummer Gallery",
+  "Brummer Gallery, New York, NY, sold to the Cleveland Museum of Art",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [],
+ "exh": [
+  "<i>The Twain Shall Meet</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (October 30, 1985-January 5, 1986).",
+  "<i>Stories from Storage</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (February 7-May 16, 2021)."
+ ],
+ "dyk": "This body once included a separately made head and arms.",
+ "credit": "Purchase from the J. H. Wade Fund",
+ "creators": [],
+ "img": "https://openaccess-cdn.clevelandart.org/1929.439/1929.439_print.jpg",
+ "find": ""
+}

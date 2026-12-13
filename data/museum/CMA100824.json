@@ -1,0 +1,68 @@
+{
+ "id": "CMA100824",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1920.120",
+ "url": "https://clevelandart.org/art/1920.120",
+ "title": "Heroic Head of Pierre de Wissant, One of the Burghers of Calais",
+ "date": "1886",
+ "y0": 1886,
+ "y1": 1886,
+ "culture": [
+  "France"
+ ],
+ "tech": "bronze",
+ "dept": "Modern European Painting and Sculpture",
+ "tomb": "Heroic Head of Pierre de Wissant, One of the Burghers of Calais, 1886. Auguste Rodin (French, 1840–1917). Bronze; overall: 83.5 x 47 x 55.3 cm (32 7/8 x 18 1/2 x 21 3/4 in.). The Cleveland Museum of Art, The Norweb Collection, 1920.120",
+ "dim": "Overall: 83.5 x 47 x 55.3 cm (32 7/8 x 18 1/2 x 21 3/4 in.)",
+ "dims": {
+  "overall": {
+   "height": 0.835,
+   "height_inch": 32,
+   "height_inch_fraction": 0.875,
+   "width": 0.47,
+   "width_inch": 18,
+   "width_inch_fraction": 0.5,
+   "depth": 0.553,
+   "depth_inch": 21,
+   "depth_inch_fraction": 0.75
+  }
+ },
+ "desc": "This sculpture depicts one of the figures in Rodin’s large public monument <em>The Burghers of Calais</em> (1884–89), featuring six French men who volunteered to be taken prisoner by the English in exchange for lifting the siege of Calais during the Hundred Years' War (1337–1453). Pierre de Wissant’s anguished expression suggests extreme mental suffering as he contemplates his expected execution. Rodin exhibited a life-size version of the figure as an independent work before completing the monument. He later made multiple versions in various sizes and media.",
+ "prov": [
+  "Purchased by Mrs. Emery May Holden Norweb in 1917, but held in Paris and sent to the CMA in 1920."
+ ],
+ "ins": [
+  "inscribed at neck, left:  A.Rodin; inscribed lower back:  Alexis Rudier/Fondeur-Paris."
+ ],
+ "exh": [
+  "<i>Rodin</i>. The Museum of Modern Art, New York, NY (organizer) (April 29-September 8, 1963).",
+  "<i>Loïe Fuller</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (April 10-June 3, 1984).",
+  "<i>Monet to Dalí: Modern Masters from the Cleveland Museum of Art</i>. Beijing World Art Museum (May 26-August 27, 2006); Mori Art Center (September 16-November 26, 2006); Seoul Art Center, South Korea (December 22, 2006-March 28, 2007); Seoul Olympic Museum of Art, South Korea (April 7-May 20, 2007); Vancouver Art Gallery, Vancouver, Canada (June 9-September 16, 2007); The Cleveland Museum of Art, Cleveland, OH (organizer) (October 21, 2007-January 13, 2008); Frist Art Museum, Nashville, TN (February 15-June 1, 2008); Utah Museum of Fine Arts, Salt Lake City, UT (June 22-September 21, 2008); The Detroit Institute of Arts, Detroit, MI (October 12, 2008-January 18, 2009).",
+  "<i>Gallery One 2012</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (December 12, 2012-March 5, 2017).",
+  "<i>Rodin—100 Years</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (September 1, 2017-May 13, 2018).",
+  "<i>Rodin-100 Years</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (September 1, 2017-May 13, 2018).",
+  "<i>Rodin in the United States: Confronting the Modern</i>. Sterling and Francine Clark Art Institute, Williamstown, MA (organizer) (June 18-September 18, 2022) https://www.clarkart.edu/microsites/rodin/; High Museum of Art, Atlanta, GA (October 21, 2022-January 15, 2023).",
+  "Museum of Modern Art, NY, Rodin Sculpture, April 29-September 8, 1963."
+ ],
+ "dyk": "This sculpture depicts the head of a figure from Rodin's large public monument <em>The Burghers of Calais</em> (1884–89). The CMA also owns a plaster version of the head.",
+ "credit": "The Norweb Collection",
+ "creators": [
+  {
+   "id": 5925,
+   "description": "Auguste Rodin (French, 1840–1917)",
+   "extent": null,
+   "qualifier": null,
+   "role": "artist",
+   "biography": null,
+   "name_in_original_language": null,
+   "birth_year": "1840",
+   "death_year": "1917",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1920.120/1920.120_print.jpg",
+ "find": ""
+}

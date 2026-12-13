@@ -1,0 +1,67 @@
+{
+ "id": "CMA153765",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1987.62",
+ "url": "https://clevelandart.org/art/1987.62",
+ "title": "Commemorative figure (lefem)",
+ "date": "mid-1800s–1910",
+ "y0": 1850,
+ "y1": 1910,
+ "culture": [
+  "Africa, Central Africa, Cameroon, Bangwa Kingdom"
+ ],
+ "tech": "wood",
+ "dept": "African Art",
+ "tomb": "Commemorative figure (lefem), mid-1800s–1910. Probably carved by Ateu Atsa (Bangwa, c. 1840–1910). Wood; overall: 92.1 x 20.3 cm (36 1/4 x 8 in.). The Cleveland Museum of Art, Purchase from the J. H. Wade Fund, 1987.62",
+ "dim": "Overall: 92.1 x 20.3 cm (36 1/4 x 8 in.)",
+ "dims": {
+  "overall": {
+   "height": 0.921,
+   "height_inch": 36,
+   "height_inch_fraction": 0.25,
+   "width": 0.203,
+   "width_inch": 8,
+   "width_inch_fraction": 0.0
+  }
+ },
+ "desc": "Carved during their subject's lifetime, such idealized portraits function as their living stand-ins or intermediaries. Adorned with royal attire consisting of a bristled cloth cap, beaded necklace, pleated loincloth, drinking horn, and now-broken pipe, this figure was carved as a commemorative portrait of a historical king or high dignitary. It was kept by a secret association called <em>Lefem</em>, whose members gathered weekly in a sacred space in the forest to discuss matters related to the kingdom's welfare. Placed in a royal shrine, the figure witnessed sacrifices made to the skulls of the chief’s ancestors. Meant to safeguard the kingdom and protect the fecundity of its inhabitants, it was also exhibited during funerals and royal ceremonies.",
+ "prov": [
+  "probably Ateu Atsa, Cameroon",
+  "Charles Ratton, Paris, France",
+  "Henri Kamer",
+  "Pace Primitive and Ancient Art, New York, NY",
+  "Cleveland Museum of Art by purchase 1987"
+ ],
+ "ins": [],
+ "exh": [
+  "<i>The Year in Review for 1987</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (February 24-April 17, 1988).",
+  "<i>Heroic Africans: Legendary Leaders, Iconic Sculptures</i>. The Metropolitan Museum of Art, New York, NY (organizer) (September 21, 2011-January 29, 2012).",
+  "<i>Gallery One 2012</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (December 12, 2012-March 5, 2017).",
+  "<i>African Master Carvers: Known and Famous</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (March 26-July 16, 2017).",
+  "CMA 1988: \"Year in Review 1987,\" Bulletin 75 (February 1988), p. 70, no. 180, repr. p. 60.",
+  "The Metropolitan Museum of Art, NYC (October 4, 2011 - 1/29/2012): \"Heroic Africans: Legendary Leaders, Iconic Sculptures\", figure 118, p. 130.",
+  "The Cleveland Museum of Art (3/26/2017-7/16/2017); “African Master Carvers: Known and Famous”.",
+  "<em>African Art: Recent Acquisitions</em>. Pace Primitive and Ancient Art. New York, NY (October 24–December 6, 1986)."
+ ],
+ "dyk": "Ateu Atsa was both a famous and infamous artist! It is said that he enraged a ruler by portraying him realistically rather than in an idealized way, and was chased out of town after the sculpture was revealed.",
+ "credit": "Purchase from the J. H. Wade Fund",
+ "creators": [
+  {
+   "id": 49917,
+   "description": "Ateu Atsa (Bangwa, c. 1840–1910)",
+   "extent": "carved by",
+   "qualifier": "probably carved by",
+   "role": "carver",
+   "biography": null,
+   "name_in_original_language": null,
+   "birth_year": "1840",
+   "death_year": "1910",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1987.62/1987.62_print.jpg",
+ "find": ""
+}

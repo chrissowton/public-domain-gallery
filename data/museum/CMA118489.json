@@ -1,0 +1,62 @@
+{
+ "id": "CMA118489",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1939.523",
+ "url": "https://clevelandart.org/art/1939.523",
+ "title": "Pan of Rohallion",
+ "date": "1890",
+ "y0": 1890,
+ "y1": 1890,
+ "culture": [
+  "United States"
+ ],
+ "tech": "bronze",
+ "dept": "American Painting and Sculpture",
+ "tomb": "Pan of Rohallion, 1890. Frederick William MacMonnies (American, 1863–1937). Bronze; overall: 76.6 x 26 cm (30 3/16 x 10 1/4 in.); diameter of base: 17.6 cm (6 15/16 in.). The Cleveland Museum of Art, Gift of S. Houghton Cox, J. D. Cox Jr., and Jeannette Cox Morrill in memory of Mr. and Mrs. J. D. Cox Sr., 1939.523",
+ "dim": "Overall: 76.6 x 26 cm (30 3/16 x 10 1/4 in.); Diameter of base: 17.6 cm (6 15/16 in.)",
+ "dims": {
+  "overall": {
+   "height": 0.766,
+   "height_inch": 30,
+   "height_inch_fraction": 0.1875,
+   "width": 0.26,
+   "width_inch": 10,
+   "width_inch_fraction": 0.25
+  },
+  "diameter of base": {
+   "width": 0.176,
+   "width_inch": 6,
+   "width_inch_fraction": 0.9375
+  }
+ },
+ "desc": "Rohallion in the title refers to the name of an estate in New Jersey, whose owner commissioned MacMonnies to create a large fountain of this design for a garden pool. Later, the artist made several smaller versions, such as this example. Here, the ancient Greek god Pan plays his musical pipes while standing on an orb supported by fish.",
+ "prov": [],
+ "ins": [
+  "Signed on globe:  Frederick MacMonnies, Paris 1890. © 1894.  Inscribed around base: TO PAN OF ROHALLION ANNO DOMINI MDCCCLXL"
+ ],
+ "exh": [
+  "<i>The American Way in Sculpture 1890-1930</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (August 12-October 19, 1986).",
+  "NY, NY: Durand-Ruel Galleries, Exhibition of paintings and bronze statuettes by Frederick MacMonnies, January 20-February 2, 1903, no. 19."
+ ],
+ "dyk": "The character of Peter Pan, including his flute playing, references the Greek god Pan.",
+ "credit": "Gift of S. Houghton Cox, J. D. Cox Jr., and Jeannette Cox Morrill in memory of Mr. and Mrs. J. D. Cox Sr.",
+ "creators": [
+  {
+   "id": 3901,
+   "description": "Frederick William MacMonnies (American, 1863–1937)",
+   "extent": null,
+   "qualifier": null,
+   "role": "sculptor",
+   "biography": null,
+   "name_in_original_language": null,
+   "birth_year": "1863",
+   "death_year": "1937",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1939.523/1939.523_print.jpg",
+ "find": ""
+}
