@@ -1,0 +1,50 @@
+{
+ "id": "NGA93000",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1995.47.15",
+ "url": "https://www.nga.gov/artworks/93000-self-portrait-aged-21",
+ "title": "Self-Portrait, Aged 21",
+ "date": "1889",
+ "y0": 1889,
+ "y1": 1889,
+ "culture": [
+  "French"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 22.2 x 17.4 cm (8 3/4 x 6 7/8 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.222,
+   "width": 0.174
+  }
+ },
+ "desc": "The head of a pale-skinned man nearly fills this shadowy, vertical portrait painting. His shoulders angle to our right, and his dark eyes cut back to look at us. Light from the top left corner highlights his light blond hair, and he has a full beard. He has a straight nose, and his high cheekbones and eye sockets are cast in deep shadow. A high white collar peeks over the lapels of a slate-blue jacket. The background is thinly painted, appearing almost scratched on in some areas, with black against a lighter ground. The brushstrokes are loose and visible throughout the painting. The artist signed the work in the lower right corner in rust-red paint, \"E. Vuillard.\"",
+ "prov": [
+  "Estate of the artist [d. 1940]; his relatives, the Salomon family; sold through (Arthur Tooth & Sons, London) 28 November 1969 to Mr. Paul Mellon [1907-1999], Upperville, VA; gift 1995 to NGA."
+ ],
+ "ins": [
+  "lower right: E Vuillard"
+ ],
+ "exh": [
+  "An Enduring Legacy: Masterpieces from the Collection of Mr. and Mrs. Paul Mellon, National Gallery of Art, Washington, D.C., 1999-2000, no cat.",
+  "Edouard Vuillard, National Gallery of Art, Washington, D.C.; Montreal Museum of Fine Arts; Galeries nationales du Grand Palais, Paris; Royal Academy of Arts, London, 2003-2004, not in cat. (shown only in Washington).",
+  "Intimate Impressionism from the National Gallery of Art, Museo dell'Ara Pacis Augustae, Rome (exhibition title in this venue: Impressionist Gems); California Palace of the Legion of Honor, San Francisco; McNay Art Museum, San Antonio; Mitsubishi Ichigokan Museum, Tokyo, Seattle Art Museum, 2013-2016, pl. 29."
+ ],
+ "dyk": "",
+ "credit": "Collection of Mr. and Mrs. Paul Mellon",
+ "creators": [
+  {
+   "description": "Edouard Vuillard (1868–1940)",
+   "role": "painter",
+   "attr": "Edouard Vuillard",
+   "birth_year": "1868",
+   "death_year": "1940"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/f28d0f65-c4cd-4101-8a0e-6690bbbd3996/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

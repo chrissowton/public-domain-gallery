@@ -1,0 +1,50 @@
+{
+ "id": "NGA116570",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "2000.95.1",
+ "url": "https://www.nga.gov/artworks/116570-farmhouse-at-le-pouldu",
+ "title": "Farmhouse at Le Pouldu",
+ "date": "1890",
+ "y0": 1890,
+ "y1": 1890,
+ "culture": [
+  "French"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 72 x 60 cm (28 3/8 x 23 5/8 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.72,
+   "width": 0.6
+  }
+ },
+ "desc": "This painting shows a scene with a light brown path or courtyard leading towards a small stone building on the left with a thatched roof. A person stands on the right, wearing a dark blue dress with a green apron and a white bonnet. The left side of the scene is in shadow, while the right is lit with bright yellow light. Behind the building are a few tall, thin trees with green leaves in front of a wide green field stretching towards the horizon. The sky is bright blue with one small white cloud in the upper left corner.",
+ "prov": [
+  "(Druet, Paris). Hugo Troendle [1882-1955], Munich; purchased 1925 by the Ulm Museum, Germany; (sale, Stuttgarter Kunstkabinett Roman Norbert Ketterer, Stuttgart, 29 November – 1 December 1955); (Hermann & Günther Abels, Cologne). sold January 1956 to Josef [1911-1975] and Hadassah [1912-1997] Rosensaft, Montreux, Switzerland, and New York. Frank Lloyd, New York. (Marlborough-Gerson Gallery Inc., New York); Mr. and Mrs. [1927-2020] Alexander M. Laughlin, New York; gift (partial and promised) 2000 to NGA; gift completed 2024."
+ ],
+ "ins": [
+  "lower right: PSérusier / 90"
+ ],
+ "exh": [
+  "Possibly P. Sérusier, Durand-Ruel Gallery, Paris, 1964, no. 17, as Chaumière au Pouldu.",
+  "Paul Sérusier et la Bretagne, Musée de Pont-Aven, 1991, no. 6, repro.",
+  "Art for the Nation: Collecting for a New Century, National Gallery of Art, Washington, D.C., 2000-2001, unnumbered catalogue, repro."
+ ],
+ "dyk": "",
+ "credit": "Gift of Alexander Mellon Laughlin and Judith Walker Laughlin",
+ "creators": [
+  {
+   "description": "Paul Sérusier (1863–1927)",
+   "role": "painter",
+   "attr": "Paul Sérusier",
+   "birth_year": "1863",
+   "death_year": "1927"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/b51d9c85-e16b-4dd0-8eb0-ec0d13466005/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

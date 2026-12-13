@@ -1,0 +1,48 @@
+{
+ "id": "NGA32678",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1946.6.1",
+ "url": "https://www.nga.gov/artworks/32678-lodovico-widmann",
+ "title": "Lodovico Widmann",
+ "date": "probably 1637",
+ "y0": 1637,
+ "y1": 1637,
+ "culture": [
+  "Italian"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 206.1 x 137.5 cm (81 1/8 x 54 1/8 in.)",
+ "dims": {
+  "unframed": {
+   "height": 2.061,
+   "width": 1.375
+  }
+ },
+ "desc": "The artwork is a portrait showing a man standing in a relaxed pose. He leans against a stone ledge with one arm, with his other hand holding a black hat adorned with a red feather. The man has long, curly brown hair and a mustache. He is dressed in a dark outfit with intricate white lace cuffs and a wide lace collar. A gold sash with a red embellishment crosses his chest. His trousers are knee-length, and he wears white stockings with decorative lace at the knees. The background features a classical ruin with arches and a landscape, including a small figure and a dog in the distance. In the lower left corner, there is a carving and a partially visible sculpture.",
+ "prov": [
+  "Lodovico Widmann [1611-1674], Venice. Private collection, probably in Germany (as by Murillo); discovered 1922 by (August Mayer, Munich) and sold the same year to Samuel L. Fuller [1875-1963], New York (as by Tinelli); gift 1946 to NGA."
+ ],
+ "ins": [
+  "center left at top of bas relief: .TINELLI."
+ ],
+ "exh": [
+  "Baroque Portraiture in Italy: Works from North American Collections, The John and Mable Ringling Museum of Art, Sarasota; Wadsworth Atheneum, Hartford, 1984-1985, no. 73, 188, repro. (cat. by John Spike)."
+ ],
+ "dyk": "",
+ "credit": "Gift of Samuel L. Fuller",
+ "creators": [
+  {
+   "description": "Tiberio Tinelli (1586–1638)",
+   "role": "painter",
+   "attr": "Tiberio Tinelli",
+   "birth_year": "1586",
+   "death_year": "1638"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/8f492ff3-8a7d-455f-bfbc-538684d9128b/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

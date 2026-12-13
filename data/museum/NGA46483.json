@@ -1,0 +1,52 @@
+{
+ "id": "NGA46483",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1963.10.8",
+ "url": "https://www.nga.gov/artworks/46483-italian-peasant-boy",
+ "title": "Italian Peasant Boy",
+ "date": "1825/1827",
+ "y0": 1825,
+ "y1": 1827,
+ "culture": [
+  "French"
+ ],
+ "tech": "oil on paper on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 25.4 x 32.5 cm (10 x 12 13/16 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.254,
+   "width": 0.325
+  }
+ },
+ "desc": "This painting depicts a young boy sitting in a relaxed position, with his right arm leaning on a black surface. He has pale skin, wide eyes, and a small, slightly downturned mouth. He is wearing a dark, wide-brimmed hat, a light-colored jacket over a white shirt, dark trousers, and what appear to be foot coverings made of wrapped cloth. The background shows a simple setting: a pale greenish wall, a framed piece of art or a window, and a block of wood on the floor in the corner of the image. The brushstrokes in the painting are visible, especially those in the floor and the boy's jacket.",
+ "prov": [
+  "Alexandre Blanc, Paris; (his sale, Galerie Georges Petit, Paris, 3 December 1906, no. 39, 2,000 francs). (Moderne Galerie Heinrich Thannhauser, Munich), by 1913 until at least 1916. Private collection, Germany, in 1927. (Etienne Bignou, Paris); sold to (Chester Johnson Gallery, Chicago). (John Levy Galleries, New York); sold 4 February 1929 to Chester Dale [1883-1962], New York; bequest 1963 to NGA."
+ ],
+ "ins": [
+  "lower left: COROT"
+ ],
+ "exh": [
+  "Corot-Daumier, Museum of Modern Art, New York, 1930, no. 5, repro.",
+  "Exposition Corot, Musée des Beaux-Arts, Lyon, 1936, no. 3.",
+  "Corot, Musée de l'Orangerie, Paris, 1936, no. 4.",
+  "Serene World of Corot: An Exhibition in Aid of the Salvation Army War Fund, Wildenstein & Co., New York, 1942, no. 1, repro., as Jeune paysan de la campagne romaine.",
+  "The Chester Dale Bequest, National Gallery of Art, Washington, D.C., 1965, unnumbered checklist."
+ ],
+ "dyk": "",
+ "credit": "Chester Dale Collection",
+ "creators": [
+  {
+   "description": "Jean-Baptiste-Camille Corot (1796–1875)",
+   "role": "painter",
+   "attr": "Jean-Baptiste-Camille Corot",
+   "birth_year": "1796",
+   "death_year": "1875"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/4a30a65e-8568-49d4-8fbb-cb6ff033d27e/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

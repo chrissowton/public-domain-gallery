@@ -1,0 +1,46 @@
+{
+ "id": "NGA52274",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1970.17.130",
+ "url": "https://www.nga.gov/artworks/52274-mrs-george-hill",
+ "title": "Mrs. George Hill",
+ "date": "c. 1790/1800",
+ "y0": 1790,
+ "y1": 1800,
+ "culture": [
+  "Scottish"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 96.9 x 76.6 cm (38 1/8 x 30 3/16 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.9690000000000001,
+   "width": 0.7659999999999999
+  }
+ },
+ "desc": "The image is a portrait painting of a woman. She is seated with her body turned slightly to the right, while her head is facing forward towards the viewer. She has a gentle expression with slightly raised eyebrows. Her light brown hair is styled in loose curls framing her face. The woman is wearing a light-colored dress with a high collar and long sleeves, and a dark shawl over her shoulders. Her hands are resting on her lap, one lightly holding the fabric of her dress. She is wearing earrings. The background is a deep, muted blend of dark hues with hints of leaves or branches.",
+ "prov": [
+  "Painted for the Reverend George Hill [1750-1819], St. Andrews, Scotland; by descent to John Sheriff Hill [d. 1900], Dingwall, Inverness; (sale, Fraser, Inverness, 1900); bought by (Wallis & Son, London); (M. Knoedler & Co., New York), by 1911; purchased by 1925 by Andrew W. Mellon, Pittsburgh and Washington, D.C.; gift by 1937 to his daughter, Ailsa Mellon Bruce [1901-1969], New York; bequest 1970 to NGA."
+ ],
+ "ins": [],
+ "exh": [
+  "Paintings by Old Masters from Pittsburgh Collections, Carnegie Institute, Pittsburgh, 1925, no. 58."
+ ],
+ "dyk": "",
+ "credit": "Ailsa Mellon Bruce Collection",
+ "creators": [
+  {
+   "description": "Sir Henry Raeburn (1756–1823)",
+   "role": "painter",
+   "attr": "Sir Henry Raeburn",
+   "birth_year": "1756",
+   "death_year": "1823"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/f9cb9e95-adf8-4732-a740-62b7885a4f43/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

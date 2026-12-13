@@ -1,0 +1,51 @@
+{
+ "id": "NGA1110",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1942.8.16",
+ "url": "https://www.nga.gov/artworks/1110-dr-william-hartigan",
+ "title": "Dr. William Hartigan (?)",
+ "date": "c. 1793",
+ "y0": 1793,
+ "y1": 1793,
+ "culture": [
+  "American"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 76.2 x 63.5 cm (30 x 25 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.762,
+   "width": 0.635
+  }
+ },
+ "desc": "The image shows a portrait of a man from the chest upwards. He is turned slightly to his right and depicted gazing towards the viewer. The man has a pale complexion, soft facial features, a slightly rounded face, and light voluminous hair styled away from his face. He is dressed formally in a dark jacket with a high collar and a white cravat at his neck. There are no visible jewelry or objects. The background is a plain, textured, brownish canvas.",
+ "prov": [
+  "Acquired by 1846 from descendants of the sitter by Charles Loring Elliott [1812-1868], New York; Abraham M. Cozzens [1811-1868], New York, by 1856; (his estate sale, Clinton Hall Art Galleries, New York, 22 May 1868, no. 23); purchased by Jonathan Sturges [1802-1874], New York and Mill Place, Connecticut; his widow, Mary P. Sturges; their son, Henry C. Sturges [1846-1922], New York and Fairfield, Connecticut; bought 1 April 1921 by Thomas B. Clarke [1848-1931], New York; his estate; sold as part of the Clarke collection on 29 January 1936, through (M. Knoedler & Co., New York), to The A. W. Mellon Educational and Charitable Trust, Pittsburgh; gift 1942 to NGA."
+ ],
+ "ins": [],
+ "exh": [
+  "Portraits Painted in Europe by Early American Artists, Union League Club, New York, January 1922, no. 2, Dr. William Hartigan.",
+  "Portraits by Early American Artists of the Seventeenth, Eighteenth and Nineteenth Centuries, Collected by Thomas B. Clarke, Philadelphia Museum of Art, 1928-1931, unnumbered and unpaginated catalogue, as Dr. William Hartigan.",
+  "American Paintings, National Gallery of Art, Washington, D.C., 1943.",
+  "Gilbert Stuart: Portraits Lent by the National Gallery of Art, Washington, D.C., Virginia Museum of Fine Arts, Richmond, 1944-1945, no. 4.",
+  "American Paintings from the Collection of the National Gallery of Art, Washington, D.C., 1947.",
+  "American Paintings from the Collection of the National Gallery of Art, Washington, D.C., 1948."
+ ],
+ "dyk": "",
+ "credit": "Andrew W. Mellon Collection",
+ "creators": [
+  {
+   "description": "Gilbert Stuart (1755–1828)",
+   "role": "painter",
+   "attr": "Gilbert Stuart",
+   "birth_year": "1755",
+   "death_year": "1828"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/aa7e01d0-e50c-4452-ba6f-6a1c573a6458/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}

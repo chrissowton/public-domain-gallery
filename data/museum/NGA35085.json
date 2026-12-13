@@ -1,0 +1,49 @@
+{
+ "id": "NGA35085",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1949.1.1",
+ "url": "https://www.nga.gov/artworks/35085-the-windmill",
+ "title": "The Windmill",
+ "date": "probably after 1884",
+ "y0": 1884,
+ "y1": 1884,
+ "culture": [
+  "French"
+ ],
+ "tech": "oil on wood",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall: 40.5 x 32 cm (15 15/16 x 12 5/8 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.405,
+   "width": 0.32
+  }
+ },
+ "desc": "This painting shows a tan pathway curving through long green grass, dark green moss, and tall flowers in shades of white, pink, and blue, towards a wooden windmill situated on a hill in the horizon. The blades of the windmill face the left, and behind it is a cloudy sky. Near the pathway, in the bottom left corner of the painting, there is a wooden fence where a woman and child are seated. On the other side of the fence, a brown-and-white cow grazes. The landscape gradually rises towards the windmill, and in the distance the land fades into the horizon. The scene features a warm color palette with soft pinks, browns, greens, and earth tones, and the brushstrokes are soft, giving the scene a hazy quality.",
+ "prov": [
+  "John W. Simpson [1850-1920], New York. Sold 6 January 1909 by (M. Knoedler & Co., New York) to R. Horace Gallatin [1871-1948], New York; bequest 1949 to NGA."
+ ],
+ "ins": [
+  "lower left: J.C.Cazin"
+ ],
+ "exh": [
+  "Extended loan for use by The White House, Washington, D.C., 1954-1955.",
+  "Loan for display with permanent collection, Georgia Museum of Art, University of Georgia, Athens, 1967-1971."
+ ],
+ "dyk": "",
+ "credit": "Gift of R. Horace Gallatin",
+ "creators": [
+  {
+   "description": "Jean-Charles Cazin (1841–1901)",
+   "role": "painter",
+   "attr": "Jean-Charles Cazin",
+   "birth_year": "1841",
+   "death_year": "1901"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/ee686635-b527-4e36-82fc-53f09e10cee4/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}
