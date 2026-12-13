@@ -64,7 +64,7 @@ jobs:
           P: ${{ secrets.HOSTINGER_FTP_PASSWORD }}
           D: "."  # the FTP account home IS the site web root (public_html)
         run: |
-          lftp -u "$U","$P" "$H" <<EOF
+          cat > /tmp/upload.lftp <<EOF
           set ftp:ssl-force true
           set ssl:check-hostname no
           set net:max-retries 15
@@ -77,6 +77,14 @@ jobs:
           mirror -R --parallel=2 --exclude-glob .nojekyll --exclude-glob img/ --verbose=1 _site "$D"
           bye
           EOF
+          # A dropped connection is retried; each attempt resumes (only missing/changed files are sent).
+          for attempt in 1 2 3 4 5; do
+            echo "Upload attempt $attempt"
+            if lftp -u "$U","$P" "$H" -f /tmp/upload.lftp; then exit 0; fi
+            echo "Attempt $attempt failed; retrying in 30s"; sleep 30
+          done
+          echo "::error::Upload failed after 5 attempts"
+          exit 1
       - name: Verify the live site matches this build
         if: steps.check.outputs.skip != 'true'
         run: |
