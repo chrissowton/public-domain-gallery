@@ -1,0 +1,61 @@
+{
+ "id": "CMA130377",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1953.143",
+ "url": "https://clevelandart.org/art/1953.143",
+ "title": "The Baptism of Christ",
+ "date": "1530s",
+ "y0": 1530,
+ "y1": 1539,
+ "culture": [
+  "Germany"
+ ],
+ "tech": "oil on wood",
+ "cls": "Painting",
+ "dept": "European Painting and Sculpture",
+ "tomb": "The Baptism of Christ, 1530s. Lucas Cranach the Elder (German, 1472–1553). Oil on wood; framed: 24.4 x 29.2 x 5.1 cm (9 5/8 x 11 1/2 x 2 in.); unframed: 15 x 20.5 cm (5 7/8 x 8 1/16 in.). The Cleveland Museum of Art, Gift of Mrs. Charles E. Roseman in memory of Charles E. Roseman Jr., 1953.143",
+ "dim": "Framed: 24.4 x 29.2 x 5.1 cm (9 5/8 x 11 1/2 x 2 in.); Unframed: 15 x 20.5 cm (5 7/8 x 8 1/16 in.)",
+ "dims": {
+  "framed": {
+   "height": 0.244,
+   "height_inch": 9,
+   "height_inch_fraction": 0.625,
+   "width": 0.292,
+   "width_inch": 11,
+   "width_inch_fraction": 0.5,
+   "depth": 0.051,
+   "depth_inch": 2,
+   "depth_inch_fraction": 0.0
+  },
+  "unframed": {
+   "height": 0.15,
+   "height_inch": 5,
+   "height_inch_fraction": 0.875,
+   "width": 0.205,
+   "width_inch": 8,
+   "width_inch_fraction": 0.0625
+  }
+ },
+ "desc": "Painted in minute detail, Cranach’s majestic scene includes elements characteristic of landscapes in 16th-century German art: verdant forest, hilltop city, and distant mountains. A close associate of Protestant reformer Martin Luther, Cranach adapted Christian imagery to reflect Luther’s belief that religious art must narrate scripture. The Gospels describe Christ’s baptism with the heavens opening, a dove descending, and a voice saying, “Here is my beloved son, with whom I am well pleased,” which Cranach painted in Latin directly onto the clouds.",
+ "prov": [
+  "Charles E. Roseman, Jr., Cleveland, by gift to the Cleveland Museum of Art, 1953."
+ ],
+ "ins": [
+  "Inscribed at top center: HIC EST FILIVS MEVS DILECTVS IN QVO/MICHI BEN COMPLACITVM EST."
+ ],
+ "exh": [],
+ "bib": [],
+ "dyk": "",
+ "credit": "Gift of Mrs. Charles E. Roseman in memory of Charles E. Roseman Jr.",
+ "creators": [
+  {
+   "description": "Lucas Cranach the Elder (German, 1472–1553)",
+   "role": "artist",
+   "birth_year": "1472",
+   "death_year": "1553"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1953.143/1953.143_print.jpg",
+ "state": ""
+}

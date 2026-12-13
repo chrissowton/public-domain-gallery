@@ -1,0 +1,63 @@
+{
+ "id": "CMA135659",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1959.189",
+ "url": "https://clevelandart.org/art/1959.189",
+ "title": "The Immaculate Conception",
+ "date": "c. 1680",
+ "y0": 1675,
+ "y1": 1685,
+ "culture": [
+  "Spain"
+ ],
+ "tech": "oil on canvas",
+ "cls": "Painting",
+ "dept": "European Painting and Sculpture",
+ "tomb": "The Immaculate Conception, c. 1680. Bartolomé Esteban Murillo (Spanish, 1617–1682). Oil on canvas; framed: 246.3 x 152.7 x 8 cm (96 15/16 x 60 1/8 x 3 1/8 in.); unframed: 220.5 x 127.5 cm (86 13/16 x 50 3/16 in.). The Cleveland Museum of Art, Leonard C. Hanna Jr. Fund, 1959.189",
+ "dim": "Framed: 246.3 x 152.7 x 8 cm (96 15/16 x 60 1/8 x 3 1/8 in.); Unframed: 220.5 x 127.5 cm (86 13/16 x 50 3/16 in.)",
+ "dims": {
+  "framed": {
+   "height": 2.463,
+   "height_inch": 96,
+   "height_inch_fraction": 0.9375,
+   "width": 1.527,
+   "width_inch": 60,
+   "width_inch_fraction": 0.125,
+   "depth": 0.08,
+   "depth_inch": 3,
+   "depth_inch_fraction": 0.125
+  },
+  "unframed": {
+   "height": 2.205,
+   "height_inch": 86,
+   "height_inch_fraction": 0.8125,
+   "width": 1.275,
+   "width_inch": 50,
+   "width_inch_fraction": 0.1875
+  }
+ },
+ "desc": "The doctrine of the Immaculate Conception maintains that the Virgin Mary was conceived free from sin, therefore ready to be the pure vessel for Christ’s birth. The Immaculate Conception enjoyed intense devotion in Spain during the 1600s, although it was only accepted as official doctrine in 1854. The abstract subject required artists to develop appropriate imagery. The crescent moon, for example, comes from the New Testament vision of Saint John the Evangelist (Revelation 12:1) of “a woman clothed with the sun, with the moon under her feet.”",
+ "prov": [
+  "Sir Thomas Sebright, Beechwood near Boxmoor, Hertfordshire; [F. Kleinberger &: Co., New York]. Purchase, Leonard C. Hanna Jr. Bequest, 1959."
+ ],
+ "ins": [],
+ "exh": [
+  "El Greco to Goya, A Loan Exhibition of Spanish Paintings of the Seventeenth and Eighteenth Centuries. Indianapolis Museum of Art at Newfields, Indianapolis, IN (organizer) (February 10-March 24, 1963); Rhode Island School of Design, Providence, RI (February 10-March 24, 1963).",
+  "Bartolomé Esteban Murillo:  Paintings from American Collections. Kimbell Art Museum, Fort Worth, TX (organizer) (March 10-June 16, 2002); Los Angeles County Museum of Art, Los Angeles, CA (July 14-October 6, 2002).",
+  "Dalí and the Spanish Baroque. Salvador Dalí Museum, St. Petersburg, FL (organizer) (February 2-June 24, 2007)."
+ ],
+ "bib": [],
+ "dyk": "",
+ "credit": "Leonard C. Hanna Jr. Fund",
+ "creators": [
+  {
+   "description": "Bartolomé Esteban Murillo (Spanish, 1617–1682)",
+   "role": "artist",
+   "birth_year": "1617",
+   "death_year": "1682"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1959.189/1959.189_print.jpg",
+ "state": ""
+}

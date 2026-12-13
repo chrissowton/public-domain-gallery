@@ -1,0 +1,66 @@
+{
+ "id": "CMA125093",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1946.73",
+ "url": "https://clevelandart.org/art/1946.73",
+ "title": "Italian Landscape",
+ "date": "c. 1630",
+ "y0": 1625,
+ "y1": 1635,
+ "culture": [
+  "France"
+ ],
+ "tech": "oil on canvas",
+ "cls": "Painting",
+ "dept": "European Painting and Sculpture",
+ "tomb": "Italian Landscape, c. 1630. Claude Lorrain (French, 1604–1682). Oil on canvas; framed: 126.5 x 162.5 x 5 cm (49 13/16 x 64 x 1 15/16 in.); unframed: 97.5 x 134.2 cm (38 3/8 x 52 13/16 in.). The Cleveland Museum of Art, Mr. and Mrs. William H. Marlatt Fund, 1946.73",
+ "dim": "Framed: 126.5 x 162.5 x 5 cm (49 13/16 x 64 x 1 15/16 in.); Unframed: 97.5 x 134.2 cm (38 3/8 x 52 13/16 in.)",
+ "dims": {
+  "framed": {
+   "height": 1.265,
+   "height_inch": 49,
+   "height_inch_fraction": 0.8125,
+   "width": 1.625,
+   "width_inch": 64,
+   "width_inch_fraction": 0.0,
+   "depth": 0.05,
+   "depth_inch": 1,
+   "depth_inch_fraction": 0.9375
+  },
+  "unframed": {
+   "height": 0.975,
+   "height_inch": 38,
+   "height_inch_fraction": 0.375,
+   "width": 1.342,
+   "width_inch": 52,
+   "width_inch_fraction": 0.8125
+  }
+ },
+ "desc": "Although French by birth, Claude Lorrain spent his entire working career in Rome. He revolutionized the art of landscape painting by filling his harmoniously ordered scenes (inspired by the campagna, the countryside around Rome) with a golden, hazy light. Painted early in Lorrain's career, <em>Italian Landscape</em> shows a wide, sweeping vista with a wooded hill topped by a structure resembling an ancient Roman temple. The left side of the picture is dark, but the foreground sweeps away in a curve to the right that leads off into an increasingly luminous distance.",
+ "prov": [
+  "Earls of Effingham, England (last owner, H.A. Gordon, fourth Earl of Effingham);",
+  "private collection, England;",
+  "[Thomas Agnew, London];",
+  "[Arnold Seligmann, Rey & Co., New York], sold to the Cleveland Museum of Art, 1946."
+ ],
+ "ins": [
+  "signed lower right:  CLAUDIO I.V. 163..."
+ ],
+ "exh": [
+  "Claude Lorrain and the Ideal Landscape. National Museum of Western Art, Tokyo (organizer) (September 15-December 6, 1998)."
+ ],
+ "bib": [],
+ "dyk": "",
+ "credit": "Mr. and Mrs. William H. Marlatt Fund",
+ "creators": [
+  {
+   "description": "Claude Lorrain (French, 1604–1682)",
+   "role": "artist",
+   "birth_year": "1604",
+   "death_year": "1682"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1946.73/1946.73_print.jpg",
+ "state": ""
+}

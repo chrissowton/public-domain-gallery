@@ -1,0 +1,65 @@
+{
+ "id": "CMA144303",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1969.132",
+ "url": "https://clevelandart.org/art/1969.132",
+ "title": "Adoration of the Magi",
+ "date": "1642",
+ "y0": 1642,
+ "y1": 1642,
+ "culture": [
+  "Italy"
+ ],
+ "tech": "oil on canvas",
+ "cls": "Painting",
+ "dept": "European Painting and Sculpture",
+ "tomb": "Adoration of the Magi, 1642. Guido Reni (Italian, 1575–1642). Oil on canvas; framed: 378 x 280.5 x 10.5 cm (148 13/16 x 110 7/16 x 4 1/8 in.); unframed: 367.3 x 268.6 cm (144 5/8 x 105 3/4 in.). The Cleveland Museum of Art, Leonard C. Hanna Jr. Fund, 1969.132",
+ "dim": "Framed: 378 x 280.5 x 10.5 cm (148 13/16 x 110 7/16 x 4 1/8 in.); Unframed: 367.3 x 268.6 cm (144 5/8 x 105 3/4 in.)",
+ "dims": {
+  "framed": {
+   "height": 3.78,
+   "height_inch": 148,
+   "height_inch_fraction": 0.8125,
+   "width": 2.805,
+   "width_inch": 110,
+   "width_inch_fraction": 0.4375,
+   "depth": 0.105,
+   "depth_inch": 4,
+   "depth_inch_fraction": 0.125
+  },
+  "unframed": {
+   "height": 3.673,
+   "height_inch": 144,
+   "height_inch_fraction": 0.625,
+   "width": 2.686,
+   "width_inch": 105,
+   "width_inch_fraction": 0.75
+  }
+ },
+ "desc": "This large altarpiece was in the artist's studio when he died, and parts of the composition appear incomplete. Some figures lack color, and Reni never finished the wooden structure. The silvery ground layer appears everywhere, as do his changes to the composition, such as the dog's head above the angel's right knee and the adjustment to Christ's right leg, covered in blue. However, Reni's death does not fully explain the unfinished quality. Toward the end of his career, he increasingly painted in a loose and sketchy manner—popular with collectors at the time—an approach implying that concrete forms could never depict the ideal, spiritual world Reni aimed to present.",
+ "prov": [
+  "The Cleveland Museum of Art, Cleveland, Ohio",
+  "(P.&D. Colnaghi & Co., Ltd., London), sold to the Cleveland Museum of Art 1",
+  "Corsini Collection, Florence, to Colnaghi 1",
+  "Barberini-Colonna di Sciarra collection, Rome, by descent to the Corsini collection",
+  "Cardinal Francesco Barberini [1597 –1679] by inheritance within the Barberini family, Barberini Palace, Rome, by descent to the Barberini-Colonna di Sciarra collection 1"
+ ],
+ "ins": [],
+ "exh": [
+  "Year in Review: 1969. The Cleveland Museum of Art, Cleveland, OH (organizer) (January 27-February 22, 1970)."
+ ],
+ "bib": [],
+ "dyk": "If you look closely, you can see the disembodied feet and legs of a never-completed figure at the lower left edge, beneath the angel.",
+ "credit": "Leonard C. Hanna Jr. Fund",
+ "creators": [
+  {
+   "description": "Guido Reni (Italian, 1575–1642)",
+   "role": "artist",
+   "birth_year": "1575",
+   "death_year": "1642"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1969.132/1969.132_print.jpg",
+ "state": ""
+}

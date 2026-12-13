@@ -1,0 +1,74 @@
+{
+ "id": "CMA150389",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1981.18",
+ "url": "https://clevelandart.org/art/1981.18",
+ "title": "The Holy Family on the Steps",
+ "date": "1648",
+ "y0": 1648,
+ "y1": 1648,
+ "culture": [
+  "France"
+ ],
+ "tech": "oil on canvas",
+ "cls": "Painting",
+ "dept": "European Painting and Sculpture",
+ "tomb": "The Holy Family on the Steps, 1648. Nicolas Poussin (French, 1594–1665). Oil on canvas; framed: 103.5 x 135.3 x 13.3 cm (40 3/4 x 53 1/4 x 5 1/4 in.); unframed: 73.3 x 105.8 cm (28 7/8 x 41 5/8 in.); former: 72.3 x 104 cm (28 7/16 x 40 15/16 in.). The Cleveland Museum of Art, Leonard C. Hanna Jr. Fund, 1981.18",
+ "dim": "Framed: 103.5 x 135.3 x 13.3 cm (40 3/4 x 53 1/4 x 5 1/4 in.); Unframed: 73.3 x 105.8 cm (28 7/8 x 41 5/8 in.); Former: 72.3 x 104 cm (28 7/16 x 40 15/16 in.)",
+ "dims": {
+  "framed": {
+   "height": 1.035,
+   "height_inch": 40,
+   "height_inch_fraction": 0.75,
+   "width": 1.353,
+   "width_inch": 53,
+   "width_inch_fraction": 0.25,
+   "depth": 0.133,
+   "depth_inch": 5,
+   "depth_inch_fraction": 0.25
+  },
+  "unframed": {
+   "height": 0.733,
+   "height_inch": 28,
+   "height_inch_fraction": 0.875,
+   "width": 1.058,
+   "width_inch": 41,
+   "width_inch_fraction": 0.625
+  },
+  "former": {
+   "height": 0.723,
+   "height_inch": 28,
+   "height_inch_fraction": 0.4375,
+   "width": 1.04,
+   "width_inch": 40,
+   "width_inch_fraction": 0.9375
+  }
+ },
+ "desc": "This deceptively simple composition represents a complex meditation on the Holy Family’s role in the redemption of humanity. At the center, Mary presents the Christ child to the world. At the left, Saint Elizabeth leans forward to foretell his eventual death, while her son, Saint John the Baptist, offers Jesus an apple, signifying humanity’s fall from grace in the Garden of Eden. At the right, Saint Joseph holds a compass, a sign of his occupation as a carpenter and also symbolic of God the Father. Poussin developed his composition meticulously and deliberately, using clear primary colors, simple forms, and a geometric organization to express the central importance of the Holy Family in Christian belief.",
+ "prov": [
+  "Painted for Pierre Hennequin de Fresne (or version in Washington); [perhaps Reynière coll., Paris sale 1793; London sales 1797, 1801]; Lord Ashburton; J. Hervig-Smith, Devon (London sale 1908); (Quinto, Paris); Henri Lerolle (Paris sale 1944, as attributed); Bertin-Mourot coll."
+ ],
+ "ins": [],
+ "exh": [
+  "The Year in Review for 1981. The Cleveland Museum of Art, Cleveland, OH (organizer) (February 17-March 21, 1982).",
+  "A Painting in Focus: Nicolas Poussin's Holy Family on the Steps. The Cleveland Museum of Art, Cleveland, OH (organizer) (November 14, 1999-January 23, 2000).",
+  "long-term loan. Musée du Louvre (organizer) (February 1, 2000-January 31, 2002).",
+  "Poussin and 17th century French Painting. Harvard University Art Museums/Fogg Art Museum (February 11-April 14, 2002).",
+  "Masterpieces of European Painting from The Cleveland Museum of Art. Frick Collection, New York, NY (organizer) (November 8, 2006-January 28, 2007).",
+  "Masterpieces of European Painting from the Cleveland Museum of Art. Maltz Museum of Jewish Heritage, Beachwood, OH (March 29-July 8, 2007)."
+ ],
+ "bib": [],
+ "dyk": "Poussin placed small wax models in a box pierced with holes to study lighting effects.",
+ "credit": "Leonard C. Hanna Jr. Fund",
+ "creators": [
+  {
+   "description": "Nicolas Poussin (French, 1594–1665)",
+   "role": "artist",
+   "birth_year": "1594",
+   "death_year": "1665"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1981.18/1981.18_print.jpg",
+ "state": ""
+}

@@ -1,0 +1,77 @@
+{
+ "id": "CMA122340",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1942.637",
+ "url": "https://clevelandart.org/art/1942.637",
+ "title": "Travelers in Hilly Countryside",
+ "date": "c. 1650",
+ "y0": 1645,
+ "y1": 1655,
+ "culture": [
+  "Netherlands"
+ ],
+ "tech": "oil on wood",
+ "cls": "Painting",
+ "dept": "European Painting and Sculpture",
+ "tomb": "Travelers in Hilly Countryside, c. 1650. Aelbert Cuyp (Dutch, 1620–1691). Oil on wood; framed: 70.8 x 96.6 x 9 cm (27 7/8 x 38 1/16 x 3 9/16 in.); unframed: 48 x 74.5 cm (18 7/8 x 29 5/16 in.). The Cleveland Museum of Art, Bequest of John L. Severance, 1942.637",
+ "dim": "Framed: 70.8 x 96.6 x 9 cm (27 7/8 x 38 1/16 x 3 9/16 in.); Unframed: 48 x 74.5 cm (18 7/8 x 29 5/16 in.)",
+ "dims": {
+  "framed": {
+   "height": 0.708,
+   "height_inch": 27,
+   "height_inch_fraction": 0.875,
+   "width": 0.966,
+   "width_inch": 38,
+   "width_inch_fraction": 0.0625,
+   "depth": 0.09,
+   "depth_inch": 3,
+   "depth_inch_fraction": 0.5625
+  },
+  "unframed": {
+   "height": 0.48,
+   "height_inch": 18,
+   "height_inch_fraction": 0.875,
+   "width": 0.745,
+   "width_inch": 29,
+   "width_inch_fraction": 0.3125
+  }
+ },
+ "desc": "While many Dutch painters focused on depicting the local countryside, others were inspired by the hilly topography, golden sunlight, and picturesque monuments of Italy. Although Aelbert Cuyp never visited Italy, this serene and beautifully preserved panel demonstrates his skill in evoking the idyllic qualities of a distant land.",
+ "prov": [
+  "Johan van der Linden van Slingeland, Dordrecht (sale:Yver, Dordrecht, August 22, 1785, no. 87);",
+  "Sir Simon Clarke, London (sale: Christie's, London, May 14, 1802);",
+  "George Hibbert, London (sale: Christie's, London, June 13,1829, no. 66);",
+  "Richard Foster, London (sale: Christie's, November 14, 1835);",
+  "Henry Bevan, London, 1842;",
+  "Sir John Dean Paul (grandson of Henry Bevan); [A. Wertheimer, London];",
+  "Alfred de Rothschild, London;",
+  "[Galerie Charles Brunner, Paris, 1912, no. 7];",
+  "John L. Severance, Cleveland, 1923, upon his death, held in trust by the estate",
+  "Estate of John L. Severance, 1936, by bequest to the Cleveland Museum of Art, 1942."
+ ],
+ "ins": [
+  "Signed lower right: \"A cuyp\""
+ ],
+ "exh": [
+  "The Twentieth Anniversary Exhibition: The Official Art Exhibit of the Great Lakes Exposition. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 26-October 4, 1936).",
+  "Exhibition of the John L. Severance Collection. The Cleveland Museum of Art, Cleveland, OH (November 12, 1942-March 14, 1943).",
+  "Exhibition of the Month: The Rise of the Landscape in Art. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 9-September 26, 1948).",
+  "Dutch Painting, The Golden Age. The Cleveland Museum of Art, Cleveland, OH (organizer) (January 5-February 27, 1955).",
+  "Art: The International Language. The Cleveland Museum of Art (October 2-November 4, 1956).",
+  "Italy Through Dutch Eyes. University of Michigan Museum of Art, Ann Arbor, MI (organizer) (April 15-May 24, 1964)."
+ ],
+ "bib": [],
+ "dyk": "Small dabs of white paint suggest the reflective shimmer of the sun on the landscape.",
+ "credit": "Bequest of John L. Severance",
+ "creators": [
+  {
+   "description": "Aelbert Cuyp (Dutch, 1620–1691)",
+   "role": "artist",
+   "birth_year": "1620",
+   "death_year": "1691"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1942.637/1942.637_print.jpg",
+ "state": ""
+}
