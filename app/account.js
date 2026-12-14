@@ -13,6 +13,8 @@
   const LIB = C.lib || "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.0/dist/umd/supabase.js";
   let sb = null, user = null, plan = "free", applying = false, busy = false, again = false, timer = null, status = "", booting = null;
 
+  /* a small door for uploads.js, which shares this sign-in */
+  window.GMAccount = { client: () => sb, user: () => user, plan: () => plan, say: (t) => say(t) };
   const $a = (id) => document.getElementById(id);
   const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const say = (t) => {
@@ -196,11 +198,12 @@
       const n = Object.keys(readLocal().gals).length;
       modal.innerHTML = `<div class="box"><h2>Your account</h2><p>${esc(user.email || "Signed in")}<br><span class="sm">${plan === "supporter" ? "Supporter" : "Free account"}: ${n} of ${LIMITS[plan]} galleries saved</span></p>
 <div class="st" id="acctSt" role="status">${esc(status)}</div>
-<div class="row"><button class="btn main" id="acS" type="button">Sync now</button><button class="btn" id="acD" type="button">Download my data</button>
+<div class="row"><button class="btn main" id="acS" type="button">Sync now</button><button class="btn" id="acU" type="button">My uploads</button><button class="btn" id="acD" type="button">Download my data</button>
 <button class="btn" id="acO" type="button">Sign out</button><button class="btn" id="acC" type="button">Sign out and clear this device</button><button class="btn" id="acDel" type="button">Delete my account</button></div>
 <p class="sm">Sign out keeps your galleries in this browser. Deleting your account removes everything stored on our servers; copies in this browser stay until you clear them.</p>${privacy}<button class="btn" id="acX" type="button">Close</button></div>`;
       $a("acS").onclick = () => syncNow();
       $a("acD").onclick = downloadData;
+      $a("acU").onclick = () => { if (modal) { modal.remove(); modal = null; } if (window.GMUploads) window.GMUploads.open(); else say("Uploads are not available on this page."); };
       $a("acO").onclick = async () => { await signOut(false); };
       $a("acC").onclick = async () => { await signOut(true); };
       $a("acDel").onclick = deleteAccount;
@@ -228,6 +231,7 @@
   async function deleteAccount() {
     if (!confirm("Delete your account and everything saved to it on our servers? This cannot be undone.")) return;
     clearTimeout(timer);
+    try { if (window.GMUploads) await window.GMUploads.purge(); } catch (e) { console.warn("upload cleanup", e); }
     const r = await sb.rpc("delete_my_account");
     if (r.error) { setStatus("Could not delete: " + r.error.message); return; }
     try { await sb.auth.signOut(); } catch (e) {}
