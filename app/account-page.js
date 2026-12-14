@@ -1,0 +1,232 @@
+/* "My account" view: one place to see and manage everything the visitor has saved.
+   It reads the page's own state (galleries, favourites, notes), so it works signed out too.
+   account.js supplies window.GMAcct (sign-in state and actions) when accounts are switched on.
+   Reached from the header "My account" button: setTab("acct") calls renderAcctPage(). */
+(function () {
+  "use strict";
+  const host = document.getElementById("acct");
+  if (!host) return;
+  const P = () => window.GMPage;
+  const A = () => window.GMAcct || null;
+  const ACC = { ren: -1, favAll: false };
+  const FAV_SHOW = 12;
+
+  const css = document.createElement("style");
+  css.textContent = `#acct{display:none;overflow-y:auto;flex-direction:column;background:radial-gradient(1200px 500px at 70% -10%,#2a2114 0,transparent 70%),var(--bg);min-height:0}body.showAcct #acct{display:flex}
+.ap{width:100%;max-width:1100px;margin:0 auto;padding:34px max(3vw,18px) 48px;box-sizing:border-box;display:grid;gap:30px}
+.ap h2{font:400 clamp(32px,4.6vw,52px)/1.05 Georgia,"Iowan Old Style",serif;margin:12px 0 10px;letter-spacing:-.01em}
+.ap .lede{color:var(--mute);font-size:17px;line-height:1.55;max-width:60ch;margin:0}
+.ap h3{font:400 clamp(22px,2.6vw,28px)/1.15 Georgia,"Iowan Old Style",serif;margin:0}
+.ap .sh{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:0 0 6px}.ap .sh p{margin:0;color:var(--mute);font-size:14px}
+.ap .sub{margin:0 0 14px;color:var(--mute);font-size:14.5px;line-height:1.45;max-width:70ch}
+.ap-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.ap-stat{background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:grid;gap:2px;text-align:left;color:var(--ink);font:inherit;cursor:pointer}.ap-stat:hover{border-color:var(--gilt)}
+.ap-stat b{font:400 32px/1 Georgia,serif;color:var(--gilt)}.ap-stat span{color:var(--mute);font-size:13.5px}
+.ap-card{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:18px 20px;display:grid;gap:10px}
+.ap-card.gilt{border-color:var(--gilt);background:linear-gradient(180deg,#2a2418,#1c1813)}
+.ap-card h4{margin:0;font-size:17px}.ap-card p{margin:0;color:var(--mute);font-size:14.5px;line-height:1.5}
+.ap-id{display:flex;gap:14px;align-items:center;flex-wrap:wrap}.ap-av{width:46px;height:46px;border-radius:50%;background:var(--gilt);color:#1a140a;font:700 20px system-ui;display:grid;place-items:center;flex:none}
+.ap-id b{display:block;font-size:16px;overflow-wrap:anywhere}.ap-id small{color:var(--mute);font-size:13.5px}
+.ap-chip{display:inline-block;border:1px solid var(--gilt);color:var(--gilt);border-radius:999px;font-size:12px;font-weight:700;padding:2px 10px;letter-spacing:.04em}
+.ap-btns{display:flex;gap:8px;flex-wrap:wrap}.ap .btn{min-height:42px;padding:0 16px;font-size:14.5px}.ap .btn.sm{min-height:38px;padding:0 13px;font-size:13.5px}
+.ap .btn.warn{border-color:#a8505f;color:#f0a0ae}.ap .btn.warn:hover{background:#a8505f;color:#fff}.ap .btn.warn[data-sure]{background:#a8505f;color:#fff}
+.ap-st{min-height:18px;font-size:13.5px;color:var(--gilt)}
+.ap-gals{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.ap-gal{background:#1a1610;border:1px solid #2f2819;border-radius:6px;overflow:hidden;display:grid;grid-template-rows:auto 1fr;position:relative}
+.ap-gal.cur{border-color:var(--gilt)}
+.ap-gal .gcimg{height:150px}
+.ap-gal .ab{padding:14px 16px 16px;display:grid;gap:6px;align-content:start}
+.ap-gal h4{font:400 21px/1.2 Georgia,"Iowan Old Style",serif;margin:0;overflow-wrap:anywhere}
+.ap-gal small{color:var(--mute);font-size:13px}
+.ap-gal .tag{position:absolute;top:10px;left:10px;z-index:2;font-size:11px;font-weight:700;padding:2px 9px;border-radius:999px;background:rgba(20,18,14,.88);color:var(--gilt);border:1px solid var(--gilt)}
+.ap-gal .tag.loc{color:var(--mute);border-color:var(--line)}
+.ap-gal input.rn{min-height:42px;border-radius:8px;border:1px solid var(--gilt);background:var(--bg);color:var(--ink);padding:0 10px;font:600 16px inherit;width:100%;box-sizing:border-box}
+.ap-empty{border:1px dashed var(--line);border-radius:12px;padding:22px;text-align:center;color:var(--mute);font-size:14.5px;display:grid;gap:10px;justify-items:center}
+.ap-favs{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:16px}
+.ap-fav{position:relative;display:grid;gap:6px;align-content:start}
+.ap-fav .pic{display:block;padding:0;border:2px solid transparent;border-radius:6px;background:var(--bg2);height:150px;overflow:hidden;display:grid;place-items:center;cursor:pointer}.ap-fav .pic:hover{border-color:var(--gilt)}
+.ap-fav img{max-width:100%;max-height:100%;object-fit:contain;display:block}
+.ap-fav b{font-size:13.5px;line-height:1.25;font-weight:600}.ap-fav small{color:var(--mute);font-size:12.5px}
+.ap-fav .heart{position:absolute;top:6px;right:6px;width:40px;height:40px;border-radius:50%;border:0;background:rgba(21,19,15,.88);color:#e8607a;font-size:19px;display:grid;place-items:center}.ap-fav .heart:hover{background:#e8607a;color:#fff}
+.ap-rows{display:grid;gap:8px}.ap-row{display:flex;gap:12px;align-items:center;background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:10px 12px;flex-wrap:wrap}.ap-row>div{flex:1;min-width:160px}.ap-row b{display:block;font-size:15px}.ap-row small{color:var(--mute);font-size:13px}
+.ap-slots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.ap-slot{align-content:start;border:1px dashed var(--line);border-radius:14px;padding:18px 20px;display:grid;gap:8px;background:rgba(30,27,22,.6)}.ap-slot .ap-chip{justify-self:start;color:var(--mute);border-color:var(--line)}
+.ap-slot h4{margin:0;font-size:17px}.ap-slot p{margin:0;color:var(--mute);font-size:14.5px;line-height:1.5}
+@media(max-width:1000px){.ap-gals{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.ap{padding-top:22px;gap:26px}.ap-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.ap-gals{grid-template-columns:1fr}.ap-slots{grid-template-columns:1fr}.ap-favs{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.ap .lede{font-size:16px}.ap-btns .btn{flex:1 1 auto}}`;
+  document.head.appendChild(css);
+
+  const esc = (s) => P().esc(s), th = (id) => P().th(id), thSp = (id) => P().thSp(id);
+  const isEmptyG = (g) => P().isEmptyG(g), gname = (g, i) => P().gname(g, i);
+  const D = () => { const p = P(); return { BY: p.BY(), GALS: p.GALS(), AI: p.AI(), STARTERS: p.STARTERS(), FAVS: p.FAVS(), FAVG: p.FAVG(), STUDIO: p.STUDIO() }; };
+  const plural = (n, w) => n + " " + w + (n === 1 ? "" : "s");
+
+  /* ---------- sections ---------- */
+  function identityHTML() {
+    const a = A();
+    if (!a) return `<div class="ap-card"><h4>Saved in this browser</h4><p>Accounts are not switched on for this copy of the site. Everything below is kept in this browser only.</p></div>`;
+    if (!a.ready) return `<div class="ap-card"><p role="status">Checking your sign-in…</p></div>`;
+    const u = a.user;
+    if (!u) return `<div class="ap-card gilt"><h4>Sign in to keep all of this safe</h4>
+<p>What you see below is saved in this browser only. An account keeps your galleries, favourites and note edits on every device. The site works fully without one.</p>
+<div class="ap-btns"><button class="btn main" type="button" data-ap="signin">Sign in or create an account</button></div></div>`;
+    const prov = (u.app_metadata && u.app_metadata.provider) || "";
+    const how = prov === "google" ? "Signed in with Google" : prov === "email" ? "Signed in with an email link" : "Signed in";
+    const mail = u.email || "Signed in";
+    return `<div class="ap-card"><div class="ap-id"><span class="ap-av" aria-hidden="true">${esc(mail.charAt(0).toUpperCase())}</span><div style="flex:1;min-width:200px"><b>${esc(mail)}</b><small>${how}</small></div><span class="ap-chip">${a.plan === "supporter" ? "SUPPORTER" : "FREE ACCOUNT"}</span></div>
+<div class="ap-st" id="acctSt" role="status">${esc(a.status)}</div>
+<div class="ap-btns"><button class="btn main sm" type="button" data-ap="sync">Sync now</button><button class="btn sm" type="button" data-ap="download">Download my data</button></div></div>`;
+  }
+
+  function galleryCards() {
+    const { BY, GALS, AI } = D();
+    const a = A(), signed = !!(a && a.user), lim = a ? a.limit : 0;
+    const rows = [];
+    GALS.forEach((g, i) => { if (g && !isEmptyG(g)) rows.push([g, i]); });
+    if (!rows.length) return `<div class="ap-empty"><span>You have not made a gallery yet.</span><button class="btn main" type="button" data-ap="new">Design a gallery</button></div>`;
+    return `<div class="ap-gals">` + rows.map(([g, i], n) => {
+      const ids = [...new Set(g.rooms.flatMap((r) => (r && r.items) || []))].filter((id) => BY[id]);
+      const k = Math.floor(ids.length / 3), pick = ids.length >= 3 ? [ids[0], ids[k], ids[2 * k]] : [ids[0], ids[1], ids[2]];
+      const mosaic = pick.map((id) => (id ? thSp(id) : "<span></span>")).join("");
+      const rooms = g.rooms.filter(Boolean).length;
+      const local = signed && lim && n >= lim;
+      const tag = i === AI ? `<span class="tag">Open in designer</span>` : local ? `<span class="tag loc">This browser only</span>` : "";
+      const title = ACC.ren === i
+        ? `<input class="rn" id="apRn" data-i="${i}" value="${esc(g.title || "")}" maxlength="80" aria-label="Gallery name" placeholder="Name this gallery">`
+        : `<h4>${esc(gname(g, i))}</h4>`;
+      const btns = ACC.ren === i
+        ? `<button class="btn main sm" type="button" data-ap="rensave" data-i="${i}">Save name</button><button class="btn sm" type="button" data-ap="rencancel">Cancel</button>`
+        : `<button class="btn main sm" type="button" data-ap="gopen" data-i="${i}">Open</button><button class="btn sm" type="button" data-ap="gwalk" data-i="${i}">Walk through</button><button class="btn sm" type="button" data-ap="ren" data-i="${i}">Rename</button><button class="btn sm warn" type="button" data-ap="gdel" data-i="${i}">Delete</button>`;
+      return `<article class="ap-gal${i === AI ? " cur" : ""}">${tag}<div class="gcimg">${mosaic}</div><div class="ab">${title}<small>${plural(rooms, "room")} · ${plural(ids.length, "painting")}</small><div class="ap-btns" style="margin-top:6px">${btns}</div></div></article>`;
+    }).join("") + `</div>`;
+  }
+
+  function favsHTML(ids) {
+    const { BY } = D();
+    if (!ids.length) return `<div class="ap-empty"><span>No favourite paintings yet. Press the heart on any painting to keep it here.</span><button class="btn" type="button" data-ap="browse">Browse artworks</button></div>`;
+    const show = ACC.favAll ? ids : ids.slice(0, FAV_SHOW);
+    return `<div class="ap-favs">` + show.map((id) => { const r = BY[id];
+      return `<div class="ap-fav"><button class="pic" type="button" data-ap="fopen" data-id="${esc(id)}" aria-label="Open ${esc(r.t)}"><img src="${th(id)}" alt="" loading="lazy" decoding="async"></button><button class="heart" type="button" data-ap="funfav" data-id="${esc(id)}" aria-label="Remove ${esc(r.t)} from favourites" title="Remove from favourites">♥</button><b>${esc(r.t)}</b><small>${esc(r.a || "Unknown artist")}</small></div>`; }).join("") + `</div>`
+      + (ids.length > FAV_SHOW ? `<div class="ap-btns" style="margin-top:14px"><button class="btn" type="button" data-ap="favmore">${ACC.favAll ? "Show fewer" : "Show all " + ids.length}</button></div>` : "");
+  }
+
+  function favGalsHTML() {
+    const { FAVG, STARTERS, GALS } = D();
+    const keys = [...FAVG];
+    if (!keys.length) return `<div class="ap-empty"><span>No favourite galleries yet. Press “♡ Gallery” while you walk through one.</span><button class="btn" type="button" data-ap="visit">Visit galleries</button></div>`;
+    return `<div class="ap-rows">` + keys.map((k) => {
+      const si = STARTERS.findIndex((s) => s.title === k), mi = GALS.findIndex((g) => g && g.title === k);
+      const sub = si >= 0 ? plural(STARTERS[si].rooms.length, "room") + " · " + (STARTERS[si].cat || "Gallery") : mi >= 0 ? "One of your own galleries" : "No longer in the list";
+      const open = si >= 0 ? `<button class="btn sm main" type="button" data-ap="fgopen" data-k="${esc(k)}">Step inside</button>` : mi >= 0 ? `<button class="btn sm main" type="button" data-ap="fgopen" data-k="${esc(k)}">Open</button>` : "";
+      return `<div class="ap-row"><div><b>♥ ${esc(k || "Untitled gallery")}</b><small>${esc(sub)}</small></div>${open}<button class="btn sm" type="button" data-ap="fgun" data-k="${esc(k)}" aria-label="Remove ${esc(k)} from favourite galleries">Remove</button></div>`;
+    }).join("") + `</div>`;
+  }
+
+  function notesHTML(ids) {
+    const { BY, STUDIO } = D();
+    if (!ids.length) return `<div class="ap-empty"><span>No notes yet. Open any painting and press “✎ Studio” to write your own introduction and hotspots.</span><button class="btn" type="button" data-ap="browse">Browse artworks</button></div>`;
+    return `<div class="ap-rows">` + ids.map((id) => `<div class="ap-row"><div><b>${esc(BY[id].t)}</b><small>${esc(BY[id].a || "")} · edited ${esc(new Date(STUDIO[id].t).toLocaleDateString())} · ${plural(STUDIO[id].spots.length, "hotspot")}</small></div><button class="btn sm main" type="button" data-ap="nopen" data-id="${esc(id)}">Open</button><button class="btn sm warn" type="button" data-ap="ndel" data-id="${esc(id)}">Delete</button></div>`).join("") + `</div>`;
+  }
+
+  function dangerHTML() {
+    const a = A(); if (!a || !a.user) return "";
+    return `<section aria-labelledby="apDz"><div class="sh"><h3 id="apDz">Sign out and account</h3></div>
+<div class="ap-card"><p>Signing out keeps your galleries in this browser. Deleting your account removes everything stored on our servers; copies in this browser stay until you clear them.</p>
+<div class="ap-btns"><button class="btn" type="button" data-ap="out">Sign out</button><button class="btn" type="button" data-ap="outclear">Sign out and clear this device</button><button class="btn warn" type="button" data-ap="delacct">Delete my account</button></div></div></section>`;
+  }
+
+  /* places kept clean for membership and uploads; other code can fill them via window.GM_ACCT_SLOTS.membership(el) / .uploads(el) */
+  function slotsHTML() {
+    return `<section aria-labelledby="apSl"><div class="sh"><h3 id="apSl">Membership and uploads</h3></div><div class="ap-slots">
+<div class="ap-slot" id="apSlotMember" data-slot="membership"><span class="ap-chip">COMING SOON</span><h4>Membership</h4><p>Your plan and gallery allowance will be shown here.</p></div>
+<div class="ap-slot" id="apSlotUploads" data-slot="uploads"><span class="ap-chip">COMING SOON</span><h4>Your uploads</h4><p>Pictures you add yourself will appear here once they can be saved to your account.</p></div></div></section>`;
+  }
+
+  /* ---------- render ---------- */
+  window.renderAcctPage = function renderAcctPage() {
+    if (!P()) return;
+    const { BY, GALS, FAVS, FAVG, STUDIO } = D();
+    const keep = host.scrollTop;
+    const favIds = [...FAVS].filter((id) => BY[id]).reverse();
+    const noteIds = Object.keys(STUDIO).filter((id) => BY[id]).sort((x, y) => STUDIO[y].t - STUDIO[x].t);
+    const gals = GALS.filter((g) => g && !isEmptyG(g)).length, fg = [...FAVG].length;
+    const a = A(), lim = a && a.user ? ` of ${a.limit} saved to your account` : "";
+    host.innerHTML = `<div class="ap">
+<div><span class="vk">makeyourown.gallery</span><h2>My account</h2><p class="lede">Your galleries, favourite paintings and notes in one place.</p></div>
+<section aria-label="Sign-in details">${identityHTML()}</section>
+<div class="ap-stats" role="group" aria-label="Summary">
+<button class="ap-stat" type="button" data-jump="apGal"><b>${gals}</b><span>${gals === 1 ? "gallery" : "galleries"}</span></button>
+<button class="ap-stat" type="button" data-jump="apFav"><b>${favIds.length}</b><span>favourite paintings</span></button>
+<button class="ap-stat" type="button" data-jump="apFg"><b>${fg}</b><span>favourite galleries</span></button>
+<button class="ap-stat" type="button" data-jump="apNotes"><b>${noteIds.length}</b><span>${noteIds.length === 1 ? "note" : "notes"}</span></button></div>
+<section id="apGal" aria-labelledby="apGalT"><div class="sh"><h3 id="apGalT">My galleries</h3><p>${gals} ${gals === 1 ? "gallery" : "galleries"}${lim}</p></div>
+<p class="sub">Open one in the designer, walk through it, rename it or delete it.</p>${galleryCards()}
+${gals ? `<div class="ap-btns" style="margin-top:14px"><button class="btn" type="button" data-ap="new">＋ New gallery</button></div>` : ""}</section>
+<section id="apFav" aria-labelledby="apFavT"><div class="sh"><h3 id="apFavT">Favourite paintings</h3><p>${favIds.length}</p></div>${favsHTML(favIds)}</section>
+<section id="apFg" aria-labelledby="apFgT"><div class="sh"><h3 id="apFgT">Favourite galleries</h3><p>${fg}</p></div>${favGalsHTML()}</section>
+<section id="apNotes" aria-labelledby="apNT"><div class="sh"><h3 id="apNT">My notes</h3><p>${noteIds.length}</p></div><p class="sub">Introductions and hotspots you have written or changed.</p>${notesHTML(noteIds)}</section>
+${slotsHTML()}${dangerHTML()}</div>`;
+    host.scrollTop = keep;
+    const S = window.GM_ACCT_SLOTS || {};
+    try { if (S.membership) S.membership(document.getElementById("apSlotMember"), a); if (S.uploads) S.uploads(document.getElementById("apSlotUploads"), a); } catch (e) { console.warn(e); }
+    const rn = document.getElementById("apRn"); if (rn) { rn.focus(); rn.select(); }
+  };
+
+  /* ---------- actions ---------- */
+  const sure = (b, label) => { if (b.dataset.sure) return true; b.dataset.sure = 1; const was = b.textContent; b.textContent = label || "Sure?"; setTimeout(() => { if (b.isConnected) { delete b.dataset.sure; b.textContent = was; } }, 3000); return false; };
+  const saveRename = (i) => {
+    const el = document.getElementById("apRn"), v = el ? el.value.trim() : "";
+    P().renameGallery(i, v); P().toast(v ? "Renamed" : "Name cleared");
+    ACC.ren = -1; renderAcctPage();
+  };
+
+  host.addEventListener("keydown", (e) => {
+    if (e.target.id !== "apRn") return;
+    if (e.key === "Enter") { e.preventDefault(); saveRename(+e.target.dataset.i); }
+    else if (e.key === "Escape") { ACC.ren = -1; renderAcctPage(); }
+  });
+
+  host.addEventListener("click", (e) => {
+    const j = e.target.closest("[data-jump]");
+    if (j) { const t = document.getElementById(j.dataset.jump); if (t) t.scrollIntoView({ behavior: "smooth", block: "start" }); return; }
+    const b = e.target.closest("[data-ap]"); if (!b) return;
+    const a = A(), p = P(), i = +b.dataset.i, id = b.dataset.id, k = b.dataset.k;
+    switch (b.dataset.ap) {
+      case "signin": a && a.openSignIn(); break;
+      case "sync": a.syncNow(); break;
+      case "download": a.downloadData(); break;
+      case "out": a.signOut(false); break;
+      case "outclear": if (sure(b, "Sure? This clears this device")) a.signOut(true); break;
+      case "delacct": if (sure(b, "Sure? This cannot be undone")) a.deleteAccount(true).then(() => renderAcctPage()); break;
+      case "new": p.newGallery(); break;
+      case "gopen": p.openGallery(i); break;
+      case "gwalk": p.walkGallery(i); break;
+      case "ren": ACC.ren = i; renderAcctPage(); break;
+      case "rensave": saveRename(i); break;
+      case "rencancel": ACC.ren = -1; renderAcctPage(); break;
+      case "gdel": if (sure(b)) { p.deleteGallery(i); p.toast("Gallery deleted"); renderAcctPage(); } break;
+      case "fopen": case "nopen": p.openPainting(id); break;
+      case "funfav": p.unfavPainting(id); renderAcctPage(); break;
+      case "favmore": ACC.favAll = !ACC.favAll; renderAcctPage(); break;
+      case "fgopen": {
+        const si = p.STARTERS().findIndex((s) => s.title === k);
+        if (si >= 0) p.openStarter(si); else { const mi = p.GALS().findIndex((g) => g && g.title === k); if (mi >= 0) p.openOwnWalk(mi); }
+        break; }
+      case "fgun": p.unfavGallery(k); renderAcctPage(); break;
+      case "ndel": if (sure(b)) { p.deleteNote(id); renderAcctPage(); } break;
+      case "browse": p.setTab("lib"); break;
+      case "visit": p.setTab("visit"); break;
+    }
+  });
+
+  /* come back here after a sync reload, or from the #account link */
+  let back = false;
+  try { back = sessionStorage.getItem("gm-acct-view") === "1"; sessionStorage.removeItem("gm-acct-view"); } catch (e) {}
+  if (back || location.hash === "#account") {
+    let n = 0;
+    const t = setInterval(() => {
+      if (++n > 130) { clearInterval(t); return; }
+      if (P() && P().ready()) { clearInterval(t); P().setTab("acct"); }
+    }, 150);
+  }
+})();

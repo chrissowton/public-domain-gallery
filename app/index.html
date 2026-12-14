@@ -504,6 +504,7 @@ body.planFull #app{grid-template-rows:1fr}
 .fw select{padding-right:48px!important}.fw.set .msb{padding-right:54px}.fw.set select{border-color:var(--gilt)}
 body:not(.showPlan) #shareBtn,body:not(.showPlan) #walkBtn{display:none}
 body.showVisit #lib,body.showVisit #plan,body.showGames #lib,body.showGames #plan,body.showGames #visit{display:none}
+body.showAcct #lib,body.showAcct #plan,body.showAcct #visit,body.showAcct #games{display:none}
 #games{display:none;overflow-y:auto;flex-direction:column;background:radial-gradient(1200px 500px at 70% -10%,#2a2114 0,transparent 70%),var(--bg);min-height:0}body.showGames #games{display:flex}
 .gh{max-width:900px;margin:0 auto;padding:34px 18px 10px;display:grid;gap:8px}.gh h2{margin:0;font-size:32px}.gh p{margin:0;color:var(--mute)}
 #gList{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px;max-width:1100px;margin:0 auto;padding:18px;width:100%}
@@ -634,6 +635,7 @@ body.showVisit #visit{display:flex}
    <div id="vGrid"></div>
    <p class="vnote">Every gallery here is imaginary. The paintings come from Wikimedia Commons and are in the public domain.</p>
   </section>
+  <section id="acct" aria-label="My account"></section>
   <section id="games" aria-label="Gallery Games">
    <div id="gHome"><div class="gh"><span class="vk">Gallery Games</span><h2>Play with the artworks</h2><p>Games built from the paintings and photographs in the library, and from any you have added yourself.</p></div><div id="gList"></div></div>
    <div id="gPlay" hidden></div>
@@ -1826,7 +1828,7 @@ document.addEventListener("keydown",e=>{if(e.key==="Escape"&&document.body.class
 document.addEventListener("fullscreenchange",()=>{if(!document.fullscreenElement&&document.body.classList.contains("planFull"))setFull(false)});
 
 const GAMES=[];let GACT=null;
-function setTab(t){setFull(false);if(t!=="games"&&GACT&&GACT.pause)GACT.pause();document.body.classList.toggle("showGames",t==="games");$("tGames").setAttribute("aria-pressed",t==="games");if(t==="games"&&!GACT)renderGames();document.body.classList.toggle("showVisit",t==="visit");document.body.classList.toggle("showPlan",t==="plan");$("tVisit").setAttribute("aria-pressed",t==="visit");$("tLib").setAttribute("aria-pressed",t==="lib");if(t==="lib")renderTimeline();$("tPlan").setAttribute("aria-pressed",t==="plan")}
+function setTab(t){setFull(false);if(t!=="games"&&GACT&&GACT.pause)GACT.pause();document.body.classList.toggle("showGames",t==="games");$("tGames").setAttribute("aria-pressed",t==="games");if(t==="games"&&!GACT)renderGames();document.body.classList.toggle("showAcct",t==="acct");if(t==="acct"&&window.renderAcctPage)renderAcctPage();document.body.classList.toggle("showVisit",t==="visit");document.body.classList.toggle("showPlan",t==="plan");$("tVisit").setAttribute("aria-pressed",t==="visit");$("tLib").setAttribute("aria-pressed",t==="lib");if(t==="lib")renderTimeline();$("tPlan").setAttribute("aria-pressed",t==="plan")}
 $("tVisit").onclick=()=>setTab("visit");$("tLib").onclick=()=>setTab("lib");$("tPlan").onclick=()=>setTab("plan");$("tGames").onclick=()=>setTab("games");
 
 // ---------- sharing: gallery packed into the link ----------
@@ -3198,6 +3200,19 @@ fetch("library.json",{cache:"no-cache"}).then(r=>r.json()).then(async data=>{
  if(h.startsWith("g-")){try{await document.fonts.ready;const gal=await unpack(h);if(gal.rooms.length)openWalk(gal,true)}catch(e){toast("That gallery link could not be opened")}}
  else{try{if(sessionStorage.getItem("gm-walk")==="1"&&G.rooms.some(r=>r.items.length)){openWalk(G,false);$("walk").classList.remove("intro");$("wIntro").classList.add("gone");W3&&W3.entered()}}catch(e){}}
 }).catch(()=>{$("count").textContent="The library could not be loaded. Try reloading the page."});
+/* bridge for the "My account" view (account-page.js), which loads as a separate script outside this block */
+window.GMPage={setTab,toast,esc,th,thSp,gname,gcnt,isEmptyG,
+ BY:()=>BY,GALS:()=>GALS,AI:()=>AI,STARTERS:()=>STARTERS,FAVS:()=>FAVS,FAVG:()=>FAVG,STUDIO:()=>STUDIO,
+ ready:()=>LIB.length>0&&!!TH[LIB[0].id],
+ openGallery(i){setActive(i);setTab("plan")},
+ walkGallery(i){setActive(i);if(!gcnt(G)){toast("Hang a painting in this gallery first.");setTab("plan")}else openWalk(G,false)},
+ newGallery(){if(GALS.length>=12){toast("That is the most galleries you can keep. Delete one first.");return}if(!isEmptyG(G)){GALS[AI]=G;GALS.push(blank());setActive(GALS.length-1)}setTab("plan")},
+ renameGallery(i,v){if(!GALS[i])return;GALS[i].title=v;if(i===AI){G.title=v;syncInputs()}GALS[AI]=G;changed()},
+ deleteGallery(i){GALS[AI]=G;GALS.splice(i,1);if(!GALS.length)GALS.push(blank());if(i<AI)AI--;else if(i===AI)AI=Math.min(AI,GALS.length-1);AI=Math.max(0,Math.min(AI,GALS.length-1));G=GALS[AI];act=0;syncInputs();changed()},
+ openPainting(id){openLC(id,-1)},unfavPainting(id){if(FAVS.has(id))toggleFav(id)},
+ openStarter(i){setTab("visit");openGV(i)},openOwnWalk(i){setActive(i);openWalk(G,false)},
+ unfavGallery(k){FAVG.delete(k);try{localStorage.setItem("gm-favgal",JSON.stringify([...FAVG]))}catch(e){}renderVisit();toast("Removed from your favourite galleries")},
+ deleteNote(id){delete STUDIO[id];syncNote(id);saveStudio();renderGrid();updStN()}};
 renderPlan();
 }
 </script>
@@ -3205,6 +3220,7 @@ renderPlan();
 <script src="account-config.js"></script>
 <script src="account-sync.js"></script>
 <script src="account.js"></script>
+<script src="account-page.js"></script>
 <style id="draft">
 @font-face{font-family:"Nunito";font-style:normal;font-weight:400 800;font-display:swap;src:url(fonts/nunito-latin.woff2) format("woff2")}
 @font-face{font-family:"Patrick Hand";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/patrickhand-latin.woff2) format("woff2")}
