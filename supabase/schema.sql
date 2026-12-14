@@ -1,4 +1,4 @@
--- Gallery Maker accounts: run once in the Supabase SQL editor (Project > SQL editor > New query).
+-- makeyourown.gallery accounts: run once in the Supabase SQL editor (Project > SQL editor > New query).
 -- Safe to re-run: every statement is idempotent.
 
 create table if not exists public.profiles (
