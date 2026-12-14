@@ -3,8 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Gallery Maker</title>
-<meta name="claude:search" content="A gallery maker: choose from 400 public-domain paintings, from Botticelli and Vermeer to Van Gogh, arrange them in coloured rooms, add a dedication, then walk through your own 3D gallery and send it to someone. Each wall sign shows the painting's details on hover. Like a virtual museum or pocket gallery you curate yourself.">
+<title>makeyourown.gallery</title>
+<link rel="icon" type="image/svg+xml" href="img/logo/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="img/logo/favicon-32.png">
+<link rel="apple-touch-icon" href="img/logo/apple-touch-icon.png">
+<meta name="claude:search" content="makeyourown.gallery: choose from 400 public-domain paintings, from Botticelli and Vermeer to Van Gogh, arrange them in coloured rooms, add a dedication, then walk through your own 3D gallery and send it to someone. Each wall sign shows the painting's details on hover. Like a virtual museum or pocket gallery you curate yourself.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -31,6 +34,7 @@ a{color:var(--gilt)}
 header{display:flex;align-items:center;gap:14px;padding:12px max(2vw,14px);border-bottom:1px solid var(--line);flex-wrap:wrap}
 header h1{font-size:22px;letter-spacing:-.01em}
 header h1 span{color:var(--gilt)}
+header h1{line-height:0}header h1 .logo{display:block;height:34px;width:auto}
 header .sp{flex:1}
 .btn{min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:var(--bg2)}
 .btn:hover{border-color:var(--gilt)}
@@ -169,6 +173,7 @@ main{display:grid;grid-template-columns:minmax(0,1fr) 400px;min-height:0}
  #app{grid-template-rows:auto 1fr auto}
  header{flex-wrap:nowrap;gap:8px;padding:10px 12px}
  header h1{font-size:18px;white-space:nowrap}
+ header h1 .logo{height:28px}
  header .btn{padding:0 12px;font-size:15px}
  #grid{grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:12px}
  .tile .im{height:130px}
@@ -177,7 +182,7 @@ main{display:grid;grid-template-columns:minmax(0,1fr) 400px;min-height:0}
 
 <div id="app">
  <header>
-  <h1>Gallery <span>Maker</span></h1>
+  <h1><img class="logo" src="img/logo/makeyourown-gallery.svg" alt="makeyourown.gallery"></h1>
   <div class="sp"></div>
   <button class="btn" id="shareBtn" disabled>Share</button>
   <button class="btn main" id="walkBtn" disabled>Walk through ›</button>
