@@ -927,12 +927,15 @@ let FAVS=new Set();try{FAVS=new Set(JSON.parse(localStorage.getItem("gm-favs")||
 const isFav=id=>FAVS.has(id);
 function saveFavs(){try{localStorage.setItem("gm-favs",JSON.stringify([...FAVS]))}catch(e){}}
 try{const gs=JSON.parse(localStorage.getItem("gm-gals")||"null");if(gs&&Array.isArray(gs.list)&&gs.list.length&&gs.ai>=0&&gs.ai<gs.list.length){GALS=gs.list;AI=gs.ai;G=GALS[AI]}}catch(e){}
+if(ensureGids())save(); // gallery ids let an optional account sync each gallery (account.js)
 let act=0;
 
-function blank(){return{title:"",forN:"",fromN:"",about:"",ded:"",style:"ng",hang:"classic",rooms:[{name:"Room one",c:0,items:[]}]}}
+function newGid(){try{return crypto.randomUUID()}catch(e){return"g"+Date.now().toString(36)+Math.random().toString(36).slice(2,10)}}
+function ensureGids(){const s=new Set();let ch=false;GALS.forEach(g=>{if(!g||typeof g!=="object")return;if(!g.gid||s.has(g.gid)){g.gid=newGid();ch=true}s.add(g.gid)});return ch}
+function blank(){return{gid:newGid(),title:"",forN:"",fromN:"",about:"",ded:"",style:"ng",hang:"classic",rooms:[{name:"Room one",c:0,items:[]}]}}
 function load(){try{const s=localStorage.getItem("gm-draft");return s?JSON.parse(s):null}catch(e){return null}}
 function uniH(g){const v=(g.rooms.find(r=>r&&r.ht)||{}).ht;if(v)g.rooms.forEach(r=>{if(r)r.ht=v})}
-function save(){uniH(G);GALS[AI]=G;try{localStorage.setItem("gm-draft",JSON.stringify(G));localStorage.setItem("gm-gals",JSON.stringify({list:GALS,ai:AI}))}catch(e){}}
+function save(){uniH(G);GALS[AI]=G;ensureGids();try{localStorage.setItem("gm-draft",JSON.stringify(G));localStorage.setItem("gm-gals",JSON.stringify({list:GALS,ai:AI}))}catch(e){}}
 function toast(t){const e=$("toast");e.textContent=t;e.classList.add("show");clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove("show"),2200)}
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const total=()=>G.rooms.reduce((n,r)=>n+r.items.length,0);
@@ -3192,6 +3195,10 @@ fetch("library.json",{cache:"no-cache"}).then(r=>r.json()).then(async data=>{
 renderPlan();
 }
 </script>
+<!-- Optional accounts: inert until account-config.js is filled in -->
+<script src="account-config.js"></script>
+<script src="account-sync.js"></script>
+<script src="account.js"></script>
 <style id="draft">
 @font-face{font-family:"Nunito";font-style:normal;font-weight:400 800;font-display:swap;src:url(fonts/nunito-latin.woff2) format("woff2")}
 @font-face{font-family:"Patrick Hand";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/patrickhand-latin.woff2) format("woff2")}
