@@ -3,8 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Gallery Maker</title>
-<meta name="claude:search" content="A gallery maker: choose from 400 public-domain paintings, from Botticelli and Vermeer to Van Gogh, arrange them in coloured rooms, add a dedication, then walk through your own 3D gallery and send it to someone. Each wall sign shows the painting's details on hover. Like a virtual museum or pocket gallery you curate yourself.">
+<title>makeyourown.gallery</title>
+<link rel="icon" type="image/svg+xml" href="img/logo/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="img/logo/favicon-32.png">
+<link rel="apple-touch-icon" href="img/logo/apple-touch-icon.png">
+<meta name="claude:search" content="makeyourown.gallery: choose from 400 public-domain paintings, from Botticelli and Vermeer to Van Gogh, arrange them in coloured rooms, add a dedication, then walk through your own 3D gallery and send it to someone. Each wall sign shows the painting's details on hover. Like a virtual museum or pocket gallery you curate yourself.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -31,6 +34,7 @@ a{color:var(--gilt)}
 header{display:flex;align-items:center;gap:14px;padding:12px max(2vw,14px);border-bottom:1px solid var(--line);flex-wrap:wrap}
 header h1{font-size:22px;letter-spacing:-.01em}
 header h1 span{color:var(--gilt)}
+header h1{line-height:0}header h1 .logo{display:block;height:34px;width:auto}
 header .sp{flex:1}
 .btn{min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:var(--bg2)}
 .btn:hover{border-color:var(--gilt)}
@@ -338,6 +342,7 @@ body:has(#lc.show) #toast{bottom:84px}
  #tabs{order:5;width:100%;justify-content:stretch}#tabs button{flex:1}
  header{flex-wrap:nowrap;gap:8px;padding:10px 12px}
  header h1{font-size:18px;white-space:nowrap}
+ header h1 .logo{height:28px}
  header .btn{padding:0 12px;font-size:15px}
  #grid{grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:12px}
  .tile .im{height:130px}
@@ -570,6 +575,7 @@ body.showVisit #visit{display:flex}
 @media(max-width:700px){
  header{padding:6px 12px;row-gap:4px!important}
  header h1{font-size:17px}
+ header h1 .logo{height:24px}
  #langSel{min-height:34px!important;padding:0 8px;font-size:13px}
  #tabs{padding:3px;gap:2px}#tabs button{min-height:34px!important;padding:0 2px!important;font-size:12.5px!important;line-height:1.1}
  #tools{padding:8px 12px 6px;gap:6px}
@@ -612,7 +618,7 @@ body.showVisit #visit{display:flex}
 </style>
 <div id="app">
  <header>
-  <h1>Gallery <span>Maker</span></h1>
+  <h1><img class="logo" src="img/logo/makeyourown-gallery.svg" alt="makeyourown.gallery"></h1>
   <nav id="tabs" aria-label="Sections"><button id="tLib" aria-pressed="true">Browse artworks</button><button id="tVisit" aria-pressed="false">Visit galleries</button><button id="tPlan" aria-pressed="false">Design a gallery <b id="tCount"></b></button><button id="tGames" aria-pressed="false">Gallery Games</button></nav>
   <div class="sp"></div>
   <select id="langSel" class="btn" aria-label="Language" title="Translate the page"></select>
@@ -621,7 +627,7 @@ body.showVisit #visit{display:flex}
  </header>
  <main>
   <section id="visit" aria-label="Visit galleries">
-   <div id="vHero"><div class="vtxt"><span class="vk">Gallery Maker presents</span><h2>Step inside a gallery</h2><p>Thirty imaginary galleries, each hung with real public-domain paintings at their true sizes. Walk through one, or copy it into the designer and make it your own.</p><button class="btn main vsur" id="vSurprise" type="button">Surprise Me!</button><div class="vcats" id="vCats" role="group" aria-label="Kinds of gallery"></div></div><div class="vmos" id="vMos" aria-hidden="true"></div></div>
+   <div id="vHero"><div class="vtxt"><span class="vk">makeyourown.gallery presents</span><h2>Step inside a gallery</h2><p>Thirty imaginary galleries, each hung with real public-domain paintings at their true sizes. Walk through one, or copy it into the designer and make it your own.</p><button class="btn main vsur" id="vSurprise" type="button">Surprise Me!</button><div class="vcats" id="vCats" role="group" aria-label="Kinds of gallery"></div></div><div class="vmos" id="vMos" aria-hidden="true"></div></div>
    <section id="ig" aria-labelledby="igT"><h3 id="igT">Create an instant gallery</h3><p class="igp">Choose from any of the lists, or leave them on Surprise Me! and a gallery is made for you from the whole collection. The lists work as they do in Browse artworks, so each one only offers what still fits your other choices.</p>
     <div class="igrow" id="igRow"></div>
     <div class="igbtn"><button class="btn main" type="button" id="igGo">Create and walk through ›</button><button class="btn" type="button" id="igDes">Create and open in my designer</button></div><p class="igmsg" id="igMsg" role="status" aria-live="polite"></p></section>
@@ -1123,7 +1129,7 @@ function printSheet(id){const r=BY[id],n=NOTES[id];if(!r)return;let el=$("printS
    <div class="pimg"><img src="${esc(src)}" alt="">${spots.map((x,i)=>`<span class="pk" style="left:${x.x*100}%;top:${x.y*100}%">${i+1}</span>`).join("")}</div>
    ${about?`<div class="pab">${about}</div>`:""}
    ${spots.length?`<ol class="pn">${spots.map((x,i)=>`<li><i>${i+1}</i><div><b>${esc(x.t)}</b> ${esc(x.d)}</div></li>`).join("")}</ol>`:""}
-   <div class="pf">${srcs?`Sources: ${srcs}. `:""}${r.u?"Image: the owner’s own picture.":"Images: Wikimedia Commons (public domain)."} Gallery Maker, ${esc(BASE_URL)}</div>`;
+   <div class="pf">${srcs?`Sources: ${srcs}. `:""}${r.u?"Image: the owner’s own picture.":"Images: Wikimedia Commons (public domain)."} makeyourown.gallery, ${esc(BASE_URL)}</div>`;
   const im=el.querySelector("img"),go=()=>{setTimeout(()=>window.print(),150)};if(im.complete)go();else{im.onload=go;im.onerror=go}})}
 function shMenu(id){const r=BY[id],t=`${r.t}, ${r.a||"unknown artist"}`,u=paintURL(id),eu=encodeURIComponent(u),et=encodeURIComponent(t),m=BASE_URL+"img/"+id+".jpg";
  if(r.u)return `<button type="button" data-sh="studiofile">Download this painting and its notes (file)</button><p class="shn">A link cannot carry your picture, so only the file lets someone else see it. Only share work you have the right to show.</p>`;
