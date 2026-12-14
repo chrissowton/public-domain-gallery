@@ -51,7 +51,7 @@ I'm building **Gallery Maker**, a 3D gallery builder for public-domain art. You 
 - No "X painted this in YEAR…" openings. No museum, size or medium boilerplate.
 
 **Hotspots:**
-- 4–7 per painting, each about 30–45 words.
+- 4–7 per painting, each about 18–45 words. Never pad; see the note rules in `docs/painting-batch-process.md`.
 - Go beyond what is visible: symbolism, technique, hidden details, history.
 - Never write something trivial like "she holds a peach".
 

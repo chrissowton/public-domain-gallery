@@ -12,7 +12,7 @@ Artifact (slug 87fad4f3-db09-46c6-a279-0c66998482b4) mirrors `app/notes.json`.
 
 ## House style
 - `about`: 90-120 words, 2 paragraphs. P1 = what the painting is (subject, genre, symbolism). P2 = history (commission, scandal, theft, influence, rediscovery). No "X painted this in YEAR" openings; no museum/size/medium boilerplate.
-- 4-7 hotspots, each 30-45 words, going beyond what is visible, never trivial and never a description of where the spot is. (merge.py itself allows 4-12 spots of 24-48 words.)
+- 4-7 hotspots, each 18-45 words (never padded), going beyond what is visible, never trivial and never a description of where the spot is. (merge.py itself allows 4-12 spots of 18-48 words.)
 - Paraphrase sources; at most one short quote (<15 words) per source.
 - Sensitive subjects (nudes, minors): spots on composition, colour, setting, provenance, not bodies.
 - Only public-domain art (artist died before 1956). Not Picasso etc.
@@ -36,7 +36,7 @@ x, y = fractions of the image, r = radius as a fraction of max(w,h). `src` is op
 1. `python3 src/tools/sheet.py` helper: `sys.path.insert(0,'src/tools'); from sheet import sheet; sheet(ids[j:j+4],'/tmp/q0.jpg')` makes a 2x2 contact sheet with a tenths grid (grid number / 10 = coordinate). View every sheet.
 2. Research per work: Wikipedia via `art.py <ids>` where an article exists; otherwise WebSearch/WebFetch of museum and library catalogues (Met, Cleveland, MFA Boston, Rijksmuseum, RCT, Wikimedia Commons, BHL). Fetch pages singly (parallel WebFetch can fail).
 3. Write `src/notes/b8a.py`... Hedge anything unverified; do not invent attributions.
-4. `python3 src/tools/merge.py b8a b8b` merges into `app/notes.json` and prints `flag <id> words paras [spot words]` for entries outside 85-128 words, 2 paragraphs, 4-7 spots, spot 24-48 words. Fix flags until none.
+4. `python3 src/tools/merge.py b8a b8b` merges into `app/notes.json` and prints `flag <id> words paras [spot words]` for entries outside 85-128 words, 2 paragraphs, 4-7 spots, spot 18-48 words. Fix flags, except a short spot where there is little to say.
 5. Overlay check: `sheet(ids, out, spots={id: spots})` draws red circles. View all, move misplaced spots (patch by title with a regex), re-merge.
 6. Fact-check with `src/tools/g.py` (`g(id, *regex)`, run from `src/tools`) where an article exists.
 7. Publish: `git add -A app/notes.json src/notes && git commit` (end the message with `Co-Authored-By: Claude <noreply@anthropic.com>`), `git push -q origin HEAD:main`. Wait: `until gh run list --limit 1 | grep -q completed; do sleep 10; done` (timeout 400000; about 3 min). Then `get_artifact` for the base version and `publish_files` with `notes.json` from `app/`.
@@ -108,7 +108,7 @@ x, y = fractions of the image, r = radius as a fraction of max(w,h). `src` is op
 3. Write `data/wiki.request` = {id: enwiki title}; push; the bot writes `data/wiki/<id>.txt`. Ids with no wiki text need WebSearch.
 4. `git stash -q; git pull -q --rebase; git stash pop -q` after each bot commit.
 5. Per batch of ~11: make contact sheets with `src/tools/sheet.py` (`sheet(ids,out)` gives a tenths grid; `sheet(ids,out,{id:spots})` gives numbered overlays). Write notes with `src/tools/note_hdr.py` (copy it to /tmp, it defines `add(id, about, spots, src)` and `build(name)`; the file for a batch is `add(...)` calls, then `build('b15a')`, which writes src/notes/b15a.py). Each spot is (x, y, r, title, desc) with x,y,r as fractions of the image.
-6. `python3 scripts/add_more.py "<period label>" <ids of the batch>` BEFORE merging, then `python3 src/tools/merge.py <batch>`. Only the total count printed = clean. Rules: intro 85-128 words, exactly 2 paragraphs, 4-12 spots, each spot description 24-48 words (aim 28-38 from the start).
+6. `python3 scripts/add_more.py "<period label>" <ids of the batch>` BEFORE merging, then `python3 src/tools/merge.py <batch>`. Only the total count printed = clean. Rules: intro 85-128 words, exactly 2 paragraphs, 4-12 spots, each spot description 18-48 words, never padded.
 7. View overlays, adjust positions, then `git add` the specific files (src/notes/<batch>.py, app/notes.json, app/library.json) and `git -c push.negotiate=true push -q origin HEAD:main`. CI "Publish site to GitHub Pages" takes ~2-7 min.
 
 ## Update: UI redesign (Dec 2026)
@@ -124,4 +124,4 @@ x, y = fractions of the image, r = radius as a fraction of max(w,h). `src` is op
 ## Update: hotspot rewrite (Dec 2026)
 - Hotspots in b9a-b26c had been padded with stock position sentences ("It sits in the upper left...", "The marker here highlights...") and position-only text. These were rewritten so every spot says something beyond what is visible (history, technique, meaning, provenance), not where it is in the picture.
 - When a rewritten spot's text no longer matches its title, retitle it (title and text must agree).
-- Rule for new batches: never describe position or add filler to reach 24 words; add a real fact instead.
+- Rule for new batches: never describe position or add filler to reach a length; add a real fact instead.

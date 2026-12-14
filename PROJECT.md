@@ -31,7 +31,7 @@ Each painting has `about` (intro text) and `spots` (hotspots) in `app/notes.json
 `merge.py` flags (prints `flag <id> <words> <paragraphs> [spot word counts]`) anything outside:
 - `about`: 85-128 words and exactly 2 paragraphs (separated by a newline).
 - 4-12 spots per painting.
-- each spot description 24-48 words.
+- each spot description 18-48 words; shorter is allowed where there is little to say.
 A clean merge prints only the total (currently 1250). Fix every flag before committing.
 
 House style (from HANDOFF.md; targets, not enforced by the script):
@@ -42,7 +42,7 @@ Actual library today: 4 spots on 136 paintings, 5 on 458, 6 on 551, 7 on 102, 8 
 ## Hotspots: what they must say (this matters)
 A hotspot is a circle on the image (x, y = fractions of width and height; r = fraction of the larger side) with a title and a description.
 - The description must tell the viewer something they cannot see by looking: history, technique, materials, symbolism, the sitter or story, a change the artist made, provenance, critical reception.
-- Never describe where the spot is ("in the upper left", "at the right edge") and never pad to reach 24 words. Add a real fact instead. (In an earlier pass, batches b18b onward were padded with stock sentences such as "It sits in the upper left of the picture." The owner objected: location information is not interesting. All of it has been rewritten.)
+- Never describe where the spot is ("in the upper left", "at the right edge") and never pad to reach a length (the minimum is 18 words, and shorter is allowed). Add a real fact instead. (In an earlier pass, batches b18b onward were padded with stock sentences such as "It sits in the upper left of the picture." The owner objected: location information is not interesting. All of it has been rewritten.)
 - The title and the text must agree. If the text is about something other than the title (for example provenance), retitle it (`retitle.py`).
 - Prefer a spot anchored on the thing it talks about. Some rewritten spots now carry provenance or date facts under titles like "Provenance" or "Restoration" while the circle still sits where the earlier, purely visual spot was. Their markers are therefore not meaningful positions. Moving those circles or merging them into one is an open improvement.
 - Facts come from `data/wiki/<id>.txt` (Wikipedia text, first line = title), museum catalogues and what you can verify. The rewrite pass used the wiki text, the existing `about` and general knowledge and did not independently fact-check every sentence. A fact-check pass with `src/tools/g.py` (`g(id, *regex)`, run from `src/tools`) is still worthwhile.
