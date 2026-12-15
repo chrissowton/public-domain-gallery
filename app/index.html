@@ -1540,11 +1540,11 @@ function igOptions(k,sel){const L=igList(sel,k),c=new Map(),add=v=>c.set(v,(c.ge
  let o;if(k==="ty")o=TYORDER.filter(t=>c.get(t)).map(t=>[t,t]);else if(k==="mv")o=MVORDER.filter(m=>c.get(m)).map(m=>[m,m]);else if(k==="ar")o=[...c.keys()].map(a=>[a,artLabel(a)]).sort((x,y)=>x[1].localeCompare(y[1],"en",{sensitivity:"base"}));else if(k==="co")o=[...c.keys()].map(x=>[x,x]).sort((x,y)=>(x[0]==="Unknown")-(y[0]==="Unknown")||c.get(y[0])-c.get(x[0]));else if(k==="kw")o=[...c.keys()].map(x=>[x,x]).sort((x,y)=>x[0].localeCompare(y[0],"en",{sensitivity:"base"}));else o=IGERA.map((e,i)=>[String(i),e[0]]).filter(x=>c.get(x[0]));
  return o.map(([v,l])=>[v,l,c.get(v)||0])}
 function igPanel(k,opts){const v=IGS[k],ch=Array.isArray(v)?v:[],w=IGF.find(f=>f[0]===k)[2];
- return `<label class="igm mode"><input type="checkbox" data-mode="~"${v==="~"?" checked":""}> Surprise Me!</label><label class="igm mode"><input type="checkbox" data-mode=""${v===""?" checked":""}> Any ${w}</label>`+opts.map(([x,l,n])=>`<label class="igm"><input type="checkbox" data-v="${esc(x)}"${ch.includes(x)?" checked":""}> ${esc(l)} <small>${n}</small></label>`).join("")}
+ return `<label class="igm mode"><input type="checkbox" data-mode="~"${v==="~"?" checked":""}> Surprise Me!</label><label class="igm mode"><input type="checkbox" data-mode=""${v===""?" checked":""}> Any ${w}</label><label class="igm mode"><input type="checkbox" data-all${opts.length&&ch.length===opts.length?" checked":""}> Select all <small>${opts.length}</small></label>`+opts.map(([x,l,n])=>`<label class="igm"><input type="checkbox" data-v="${esc(x)}"${ch.includes(x)?" checked":""}> ${esc(l)} <small>${n}</small></label>`).join("")}
 function igSync(k,opts){const d=$("ig_"+k),v=IGS[k],ch=Array.isArray(v)?v:[];
  d.querySelector("summary").textContent=v==="~"?"Surprise Me!":v===""?"Any":ch.length===1?((opts.find(o=>o[0]===ch[0])||[])[1]||ch[0]):ch.length+" chosen";
  d.classList.toggle("set",ch.length>0);
- d.querySelectorAll("input[data-mode]").forEach(i=>{i.checked=i.dataset.mode===v});d.querySelectorAll("input[data-v]").forEach(i=>{i.checked=ch.includes(i.dataset.v)})}
+ d.querySelectorAll("input[data-mode]").forEach(i=>{i.checked=i.dataset.mode===v});d.querySelectorAll("input[data-v]").forEach(i=>{i.checked=ch.includes(i.dataset.v)});const al=d.querySelector("input[data-all]");if(al)al.checked=!!opts.length&&ch.length===opts.length}
 function renderIG(skip){const row=$("igRow");if(!row||!LIB.length)return;
  for(const [k,label] of IGF){let d=$("ig_"+k);if(!d){const f=document.createElement("div");f.className="igf";f.innerHTML=`<span>${label}</span><details class="igms" id="ig_${k}" data-k="${k}"><summary></summary><div class="igpanel"></div></details>`;row.appendChild(f);d=$("ig_"+k)}
   const opts=igOptions(k,IGS);if(Array.isArray(IGS[k])){IGS[k]=IGS[k].filter(v=>opts.some(o=>o[0]===v));if(!IGS[k].length)IGS[k]="~"}
@@ -1553,7 +1553,7 @@ function renderIG(skip){const row=$("igRow");if(!row||!LIB.length)return;
 $("igRow").addEventListener("toggle",e=>{const d=e.target;if(!d.matches||!d.matches("details.igms"))return;if(d.open){document.querySelectorAll("details.igms[open]").forEach(o=>{if(o!==d)o.open=false});d.querySelector(".igpanel").innerHTML=igPanel(d.dataset.k,igOptions(d.dataset.k,IGS))}},true);
 document.addEventListener("click",e=>{if(!e.target.closest("details.igms"))document.querySelectorAll("details.igms[open]").forEach(o=>o.open=false)});
 $("igRow").addEventListener("change",e=>{const i=e.target.closest("input[type=checkbox]"),d=e.target.closest("details.igms");if(!i||!d)return;const k=d.dataset.k;
- if(i.dataset.mode!==undefined)IGS[k]=i.dataset.mode;else{const ch=[...d.querySelectorAll("input[data-v]:checked")].map(x=>x.dataset.v);IGS[k]=ch.length?ch:"~"}
+ if(i.dataset.mode!==undefined)IGS[k]=i.dataset.mode;else if(i.dataset.all!==undefined){IGS[k]=i.checked?igOptions(k,IGS).map(o=>o[0]):"~"}else{const ch=[...d.querySelectorAll("input[data-v]:checked")].map(x=>x.dataset.v);IGS[k]=ch.length?ch:"~"}
  $("igMsg").textContent="";renderIG(k)});
 const igRand=a=>a[Math.floor(Math.random()*a.length)];
 const igShuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
