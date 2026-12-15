@@ -2691,7 +2691,13 @@ function floorTex(kind,hex){const key="f"+kind+(hex||"");if(TX[key])return TX[ke
   const fig=new THREE.Mesh(new THREE.PlaneGeometry(fw,fh),fm);fig.position.set(0,ph+.02+fh/2,0);fig.userData.idx=idx;g.add(fig);arts.push(fig);
   loader.load("cut/"+r.id+".webp",t=>{t.colorSpace=THREE.SRGBColorSpace;t.anisotropy=aniso;fm.map=t;fm.needsUpdate=true;prog()},undefined,()=>prog());
   const top=ph+(small?.96:fh),n=new THREE.Vector3(Math.sin(rotY),0,Math.cos(rotY)),H=ST.H,sp=new THREE.SpotLight(0xfff1dc,2.4,0,.4,.7,0);sp.position.set(pos.x+n.x*1.6,H-.15,pos.z+n.z*1.6);sp.target.position.set(pos.x,ph+fh*.55,pos.z);scene.add(sp);scene.add(sp.target);
-  const it={r,mat:fm,big:true,w:pw,h:top,ow:pw,oh:top,g,lab:false,world:new THREE.Vector3(pos.x,top/2,pos.z),setT(){},sculpt:true};placed.push(it);it.k=roomK;
+  const it={r,mat:fm,big:true,w:pw,h:top,ow:pw,oh:top,g,lab:false,world:new THREE.Vector3(pos.x,top/2,pos.z),setT(){},sculpt:true,cutout:true,fig};placed.push(it);it.k=roomK;
+  {// hotspots: the notes are placed on the whole photograph, so map them onto the cut-out through its crop box (r.cb)
+   const nt=NOTES[r.id],cb=r.cb;if(nt&&cb&&nt.spots&&nt.spots.length){const bw=cb[2]-cb[0],bh=cb[3]-cb[1],fy=ph+.02+fh/2;
+    it.cbm=sp=>({u:(sp.x-cb[0])/bw,v:(sp.y-cb[1])/bh});it.spLocal=sp=>{const q=it.cbm(sp);return new THREE.Vector3((q.u-.5)*fw,fy+(.5-q.v)*fh,.02)};it.spR=sp=>Math.max(.05,sp.r*Math.min(fw/bw,fh/bh));it.fw=fw;it.fh=fh;
+    const rg=new THREE.Group(),sz=Math.max(.04,Math.min(.075,fw*.12));
+    for(const sp of nt.spots){const q=it.cbm(sp);if(q.u<-.03||q.u>1.03||q.v<-.03||q.v>1.03)continue;const m=new THREE.Mesh(new THREE.PlaneGeometry(sz,sz),ringM);m.position.copy(it.spLocal(sp));m.position.z=.03;rg.add(m)}
+    g.add(rg);it.rings=rg;ringGroups.push(it)}}
   OBST.push({x:pos.x,z:pos.z,r:pw/2+.5});
   stops[idx]=mkStop(idx,pos,rotY,Math.max(pw,.9),top,Math.max(1.3,ph+fh*.6));stops[idx].dist=Math.max(stops[idx].dist,2.4);
   {const s=stops[idx];s.base.set(pos.x+n.x*s.dist,EYE,pos.z+n.z*s.dist);s.pos.copy(s.base)}}
@@ -2981,10 +2987,10 @@ function floorTex(kind,hex){const key="f"+kind+(hex||"");if(TX[key])return TX[ke
    const [X,Z]=toW(k-1,lx,lz);travel(new THREE.Vector3(X,EYE,Z),{yaw:yw,noCard:true})}}
  const TOUR_S=3;let bob=0,LK=null;
  // walk up to a painting (or one of its hotspots) and zoom in on it, without leaving the gallery
- function look(id,spot){const pi=placed.findIndex(x=>x.r.id===id&&!x.sculpt);if(pi<0||!stops[pi])return;hideTip();LK={pi,spot,go:false};
+ function look(id,spot){const pi=placed.findIndex(x=>x.r.id===id&&(!x.sculpt||x.cutout));if(pi<0||!stops[pi])return;hideTip();LK={pi,spot,go:false};
   if(!path&&cam.position.distanceTo(stops[pi].pos)<.8){cur=pi;setNow();lookStart()}else{stops[pi].lk=1;go(pi,true)}}
  function lookStart(){if(!LK)return;const it=placed[LK.pi],r=it.r,nt=NOTES[r.id],c=cam.position;let ty=yaw,tp=0,z=1.8;
-  if(LK.spot>=0&&nt&&nt.spots[LK.spot]){const sp=nt.spots[LK.spot],v=new THREE.Vector3((sp.x-.5)*it.w,(.5-sp.y)*it.h,.02);it.g.localToWorld(v);const dx=v.x-c.x,dz=v.z-c.z;ty=yaw+angD(yaw,Math.atan2(-dx,-dz));tp=Math.atan2(v.y-c.y,Math.hypot(dx,dz));z=Math.max(2.4,Math.min(4.2,1.4/Math.max(.08,Math.min(it.w,it.h)*.5)+1.6));showCard(LK.pi,true,LK.spot)}
+  if(LK.spot>=0&&nt&&nt.spots[LK.spot]){const sp=nt.spots[LK.spot],v=it.spLocal?it.spLocal(sp):new THREE.Vector3((sp.x-.5)*it.w,(.5-sp.y)*it.h,.02);it.g.localToWorld(v);const dx=v.x-c.x,dz=v.z-c.z;ty=yaw+angD(yaw,Math.atan2(-dx,-dz));tp=Math.atan2(v.y-c.y,Math.hypot(dx,dz));z=Math.max(2.4,Math.min(4.2,1.4/Math.max(.08,Math.min(it.fw||it.w,it.fh||it.h)*.5)+1.6));showCard(LK.pi,true,LK.spot)}
   else showSum(LK.pi);
   LK.y=ty;LK.p=Math.max(-.5,Math.min(.5,tp));LK.go=true;zoomT=z}
  function travel(dest,stop){const keepLK=stop&&stop.lk;if(stop)stop.lk=0;if(!keepLK)LK=null;zoomT=1;if(MAG.on)setMag(false);const raw=[],a=roomOfCam(),b=TURNS?roomAtW(dest.x,dest.z):roomOf(dest.z);const pts=raw;
@@ -3023,6 +3029,7 @@ function floorTex(kind,hex){const key="f"+kind+(hex||"");if(TX[key])return TX[ke
  $("wCardX").onclick=hideCard;$("wNext").onclick=()=>go(cur+1);$("wPrev").onclick=()=>go(cur<0?stops.length-1:cur-1);
  const ray=new THREE.Raycaster(),ndc=new THREE.Vector2();let down=null;
  function spotAt(h){if(!SPOTS||!h||h.object.userData.idx===undefined||!h.uv||h.distance>7)return -1;const it=placed[h.object.userData.idx],n=NOTES[it.r.id];if(!n)return -1;
+  if(it.cutout){if(h.object!==it.fig||!it.cbm)return -1;const u=h.uv.x*it.fw,v=(1-h.uv.y)*it.fh;let best=-1,bd=1e9;n.spots.forEach((sp,i)=>{const q=it.cbm(sp),d=Math.hypot(u-q.u*it.fw,v-q.v*it.fh);if(d<it.spR(sp)&&d<bd){bd=d;best=i}});return best}
   const u=h.uv.x,v=1-h.uv.y,m=Math.min(it.w,it.h);let best=-1,bd=1e9;n.spots.forEach((sp,i)=>{const d=Math.hypot((u-sp.x)*it.w,(v-sp.y)*it.h);if(d<Math.max(sp.r*m,.06)&&d<bd){bd=d;best=i}});return best}
  function pick(e){const r=cv.getBoundingClientRect();ndc.set((e.clientX-r.left)/r.width*2-1,-(e.clientY-r.top)/r.height*2+1);ray.setFromCamera(ndc,cam);return ray.intersectObjects([...signs.filter(x=>x.visible),...arts,...walls,...floors])[0]}
 
