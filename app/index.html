@@ -3205,7 +3205,10 @@ fetch("library.json",{cache:"no-cache"}).then(r=>r.json()).then(async data=>{
  else{try{if(sessionStorage.getItem("gm-walk")==="1"&&G.rooms.some(r=>r.items.length)){openWalk(G,false);$("walk").classList.remove("intro");$("wIntro").classList.add("gone");W3&&W3.entered()}}catch(e){}}
 }).catch(()=>{$("count").textContent="The library could not be loaded. Try reloading the page."});
 /* bridge for the "My account" view (account-page.js), which loads as a separate script outside this block */
-window.GMPage={setTab,uploads:()=>LIB.filter(r=>r.u).sort((a,b)=>((b.mrec&&b.mrec.added)||0)-((a.mrec&&a.mrec.added)||0)),
+window.GMPage={setTab,
+ copyGallery(i,o){const src=GALS[i];if(!src)return false;if(GALS.length>=12){toast("That is the most galleries you can keep. Delete one first.");return false}
+  const c=JSON.parse(JSON.stringify(src));c.gid=newGid();c.forN=String(o.forN||"").slice(0,80);c.fromN=String(o.fromN||"").slice(0,80);c.ded=String(o.ded||"").slice(0,200);GALS[AI]=G;GALS.push(c);save();renderGalSw();toast("Copied. The title is unchanged.");return true},
+ shareGallery(i){setActive(i);if(!gcnt(G)){toast("Hang a painting in this gallery first.");return}$("shareBtn").onclick()},uploads:()=>LIB.filter(r=>r.u).sort((a,b)=>((b.mrec&&b.mrec.added)||0)-((a.mrec&&a.mrec.added)||0)),
  addUpload(){openUM()},editUpload(id){openUM(id)},removeUpload:async id=>{try{await myDel(id)}catch(x){}if(LC.id===id)closeLC();myForget(id);myRefresh();toast("Removed from this browser")},myMax:MY_MAX,
  sent:sentList,sentRemove(i){const l=sentList();l.splice(i,1);sentSave(l)},sentLink:c=>(BASE_URL.startsWith("http")?BASE_URL:"")+"#"+c,
  async sentOpen(c){try{await document.fonts.ready;const g=await unpack(c);if(g.rooms.length)openWalk(g,true)}catch(e){toast("That gallery link could not be opened")}},toast,esc,th,thSp,gname,gcnt,isEmptyG,

@@ -8,7 +8,7 @@
   if (!host) return;
   const P = () => window.GMPage;
   const A = () => window.GMAcct || null;
-  const ACC = { ren: -1, favAll: false };
+  const ACC = { ren: -1, copy: -1, favAll: false };
   const FAV_SHOW = 12;
 
   const css = document.createElement("style");
@@ -41,6 +41,7 @@
 .ap-gal .tag{position:absolute;top:10px;left:10px;z-index:2;font-size:11px;font-weight:700;padding:2px 9px;border-radius:999px;background:rgba(20,18,14,.88);color:var(--gilt);border:1px solid var(--gilt)}
 .ap-gal .tag.loc{color:var(--mute);border-color:var(--line)}
 .ap-gal input.rn{min-height:42px;border-radius:8px;border:1px solid var(--gilt);background:var(--bg);color:var(--ink);padding:0 10px;font:600 16px inherit;width:100%;box-sizing:border-box}
+.cpf{display:grid;gap:8px;margin-top:6px}.cpf label{display:grid;gap:4px;font-size:13px;color:var(--mute)}.cpf input,.cpf textarea{border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:8px 10px;font:inherit;font-size:15px;width:100%;box-sizing:border-box}.cpf input{min-height:42px}.cpf .sm{margin:0;font-size:13px;color:var(--mute)}
 .ap-empty{border:1px dashed var(--line);border-radius:12px;padding:22px;text-align:center;color:var(--mute);font-size:14.5px;display:grid;gap:10px;justify-items:center}
 .ap-favs{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:16px}
 .ap-fav{position:relative;display:grid;gap:6px;align-content:start}
@@ -97,10 +98,14 @@
       const title = ACC.ren === i
         ? `<input class="rn" id="apRn" data-i="${i}" value="${esc(g.title || "")}" maxlength="80" aria-label="Gallery name" placeholder="Name this gallery">`
         : `<h4>${esc(gname(g, i))}</h4>`;
-      const btns = ACC.ren === i
+      const copyForm = ACC.copy === i ? `<div class="cpf"><p class="sm">A new copy with the same title. Change who it is for and the dedication, then share the copy.</p>
+<label>For<input id="cpFor" maxlength="80" placeholder="Who is it for?"></label><label>From<input id="cpFrom" maxlength="80" value="${esc(g.fromN || "")}"></label>
+<label>Dedication<textarea id="cpDed" maxlength="200" rows="3" placeholder="Your message"></textarea></label>
+<div class="ap-btns"><button class="btn main sm" type="button" data-ap="cpmake" data-i="${i}">Make copy</button><button class="btn sm" type="button" data-ap="cpcancel">Cancel</button></div></div>` : "";
+      const btns = ACC.copy === i ? "" : ACC.ren === i
         ? `<button class="btn main sm" type="button" data-ap="rensave" data-i="${i}">Save name</button><button class="btn sm" type="button" data-ap="rencancel">Cancel</button>`
-        : `<button class="btn main sm" type="button" data-ap="gopen" data-i="${i}">Open</button><button class="btn sm" type="button" data-ap="gwalk" data-i="${i}">Walk through</button><button class="btn sm" type="button" data-ap="ren" data-i="${i}">Rename</button><button class="btn sm warn" type="button" data-ap="gdel" data-i="${i}">Delete</button>`;
-      return `<article class="ap-gal${i === AI ? " cur" : ""}">${tag}<div class="gcimg">${mosaic}</div><div class="ab">${title}<small>${plural(rooms, "room")} · ${plural(ids.length, "painting")}</small><div class="ap-btns" style="margin-top:6px">${btns}</div></div></article>`;
+        : `<button class="btn main sm" type="button" data-ap="gopen" data-i="${i}">Open</button><button class="btn sm" type="button" data-ap="gwalk" data-i="${i}">Walk through</button><button class="btn sm" type="button" data-ap="gshare" data-i="${i}">Share link</button><button class="btn sm" type="button" data-ap="gcopy" data-i="${i}">Copy for someone</button><button class="btn sm" type="button" data-ap="ren" data-i="${i}">Rename</button><button class="btn sm warn" type="button" data-ap="gdel" data-i="${i}">Delete</button>`;
+      return `<article class="ap-gal${i === AI ? " cur" : ""}">${tag}<div class="gcimg">${mosaic}</div><div class="ab">${title}<small>${plural(rooms, "room")} · ${plural(ids.length, "painting")}</small><div class="ap-btns" style="margin-top:6px">${btns}</div>${copyForm}</div></article>`;
     }).join("") + `</div>`;
   }
 
@@ -225,6 +230,10 @@ ${slotsHTML()}${dangerHTML()}</div>`;
       case "new": p.newGallery(); break;
       case "gopen": p.openGallery(i); break;
       case "gwalk": p.walkGallery(i); break;
+      case "gshare": p.shareGallery(i); break;
+      case "gcopy": ACC.copy = i; ACC.ren = -1; renderAcctPage(); { const f = document.getElementById("cpFor"); if (f) f.focus(); } break;
+      case "cpcancel": ACC.copy = -1; renderAcctPage(); break;
+      case "cpmake": { const v = (id) => (document.getElementById(id) || {}).value || ""; if (p.copyGallery(i, { forN: v("cpFor").trim(), fromN: v("cpFrom").trim(), ded: v("cpDed").trim() })) { ACC.copy = -1; renderAcctPage(); } break; }
       case "ren": ACC.ren = i; renderAcctPage(); break;
       case "rensave": saveRename(i); break;
       case "rencancel": ACC.ren = -1; renderAcctPage(); break;
