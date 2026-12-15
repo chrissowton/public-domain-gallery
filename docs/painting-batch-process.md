@@ -30,8 +30,12 @@ build('<batch>')
 Run `python3 /tmp/nb/<batch>.py && python3 src/tools/merge.py <batch>`. A clean merge prints only the library note count. A line `flag Qxxx <about words> <paragraphs> [spot word counts]` means a limit was broken; fix the script text and rerun. For ids without a `wk` title, set `ALT.update({id:[[title,url]]})` before `add`.
 
 ## 4. Note rules
+- Write each note while looking at the full-size image, not a thumbnail or the catalogue text alone. Check every visual claim (which hand, side, colour, count) against the picture, because museum descriptions are sometimes wrong.
+- Before saving, draw every hotspot on the image, look at it, and move any circle that is not on the thing its text names.
+- No padding: no "in the lower left", no tacked-on closing clause, no unrelated biography.
+- A second pass, by someone other than the writer, checks each batch against images and records before it is pushed.
 - `about`: 85-128 words, exactly 2 paragraphs. Provenance/history goes here.
-- 4 to 12 hotspots (5 is typical); each description 24-48 words (aim 28-38). A hotspot must tell something not visible (history, technique, symbolism, provenance). Never describe where it is. Title and text must agree. No padding.
+- 4 to 12 hotspots (5 is typical); each description 18-48 words. Shorter than 18 is fine where there is little to say; `merge.py` only warns. Never add words to reach a length. A hotspot must tell something not visible (history, technique, symbolism, provenance). Never describe where it is. Title and text must agree. No padding.
 - Third person only. Never first person or process language ("I", "could not confirm", "the source says"). Claude is invisible.
 - Paraphrase sources; at most one quote per source, under 15 words. No source names in note text (museum names are fine as locations or owners).
 - Do not invent facts. Audit every claim against the source text; if unsupported, drop it or use neutral wording.
@@ -65,6 +69,6 @@ Photographs come from the Cleveland open-access dataset (CC0), the only photogra
 - `scripts/museum/sel_photo.py <ids>` writes `data/museum/<id>.json` and adds the id to `data/museum_selected.json`, which triggers `library.yml` to fetch the images. Then `scripts/museum/add.py <ids>` adds the library entries. For the Photography department it sets `md` to `Photograph: <process>` and `mv` to `Photography`. `scripts/tag.py` maps that to the Photography movement. Collection is the museum, and `pd` is `Cleveland Museum of Art open access`.
 - Notes follow section 4. The `src` is the museum record. Many records carry generic or boilerplate text (about mammoth plates, Egyptomania, post-mortem portraits, or a different print on the same album page). If the text does not describe this picture, skip the photograph rather than invent facts.
 - Skips: anything explicitly sexual involving minors, weak sources, unclear status, and records that need identification of people from the image alone. Nudes and dark or violent subjects are fine.
-- Hotspots: tenth-grid contact sheets work well. Read y carefully, since the sheet origin is offset by the label row. For photographs on mounts, coordinates are fractions of the whole image, mount included, so a printed caption or seal can be a hotspot. Write each description at 28 to 34 words, since 23 or fewer fails the check.
+- Hotspots: tenth-grid contact sheets work well. Read y carefully, since the sheet origin is offset by the label row. For photographs on mounts, coordinates are fractions of the whole image, mount included, so a printed caption or seal can be a hotspot. Descriptions are normally 18 to 34 words; do not pad short ones.
 - Push one batch of 10 to 12 per push with `scripts/batch/push.sh`, and rebase before pushing. `app/*.json` conflict on every rebase, so regenerate them (`add.py`, `merge.py`, `tag.py`, `galleries.py`) instead of merging by hand.
 - The app lists no Photographs period or movement of its own, so photographs sit under the existing periods by date.
