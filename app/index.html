@@ -536,15 +536,15 @@ body.showVisit #visit{display:flex}
 .vmos span{border-radius:6px;background:#241f17 center/cover;box-shadow:0 8px 22px rgba(0,0,0,.45)}
 .vmos span:nth-child(2n){transform:translateY(18px)}.vmos span:nth-child(2n+1){transform:translateY(-8px)}
 #vGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px;padding:10px max(3vw,18px) 20px;max-width:1500px;margin:0 auto;width:100%}
-.gc{display:grid;grid-template-rows:auto 1fr;border-radius:4px;background:#1a1610;border:1px solid #2f2819;overflow:hidden;cursor:pointer;text-align:left;color:inherit;padding:0;transition:transform .2s,box-shadow .2s;position:relative}
-.gc::before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:var(--ac);z-index:2}
-.gc:hover,.gc:focus-visible{transform:translateY(-4px);box-shadow:0 18px 36px rgba(0,0,0,.55)}
+.vgc{display:grid;grid-template-rows:auto 1fr;border-radius:4px;background:#1a1610;border:1px solid #2f2819;overflow:hidden;cursor:pointer;text-align:left;color:inherit;padding:0;transition:transform .2s,box-shadow .2s;position:relative}
+.vgc::before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:var(--ac);z-index:2}
+.vgc:hover,.vgc:focus-visible{transform:translateY(-4px);box-shadow:0 18px 36px rgba(0,0,0,.55)}
 .gcimg{display:grid;grid-template-columns:1.5fr 1fr;grid-template-rows:1fr 1fr;gap:3px;height:210px;background:#0f0d09}
 .gcimg span{background:#241f17 center/cover;display:block}.gcimg span:first-child{grid-row:1/3}
-.gcb{padding:16px 18px 18px;display:grid;gap:6px;align-content:start}
+.vgcb{padding:16px 18px 18px;display:grid;gap:6px;align-content:start}
 .gck{font:600 11.5px/1 system-ui;letter-spacing:.14em;text-transform:uppercase;color:var(--ac);filter:brightness(1.5)}
-.gcb h3{font:400 24px/1.15 Georgia,"Iowan Old Style",serif;margin:2px 0 0}
-.gcb p{margin:0;color:var(--mute);font-size:14.5px;line-height:1.4}
+.vgcb h3{font:400 24px/1.15 Georgia,"Iowan Old Style",serif;margin:2px 0 0}
+.vgcb p{margin:0;color:var(--mute);font-size:14.5px;line-height:1.4}
 .gcm{display:flex;justify-content:space-between;gap:10px;margin-top:8px;font-size:13px;color:var(--mute)}.gcm b{color:var(--gilt);font-weight:600}
 .vnote{text-align:center;font-size:13px;color:var(--mute);padding:6px 18px 36px;margin:0}
 #gv .gvbox{width:min(1060px,96vw);max-height:92vh;overflow-y:auto;background:var(--bg);border:1px solid #3a3020;border-radius:6px;position:relative}
@@ -1497,15 +1497,16 @@ function useGallery(s,go){const had=!isEmptyG(G);if(had){GALS[AI]=G;GALS.push(nu
 let VCAT="All";
 const gcount=g=>g.rooms.reduce((a,r)=>a+r.items.filter(id=>BY[id]).length,0);
 const thSp=id=>`<span style="background-image:url('${TH[id]||""}')"></span>`;
+const mosOK=id=>{const a=(BY[id]||{}).ar;return !a||(a>.45&&a<2.2)};/* very long scrolls make a blurry sliver when cropped into a square tile */
 function renderVisit(){
  if(!STARTERS.length)return;
  const cats=["All",...(FAVG.size?["♥ Favourites"]:[]),...new Set(STARTERS.map(g=>g.cat).filter(Boolean))];
  $("vCats").innerHTML=cats.map(c=>`<button type="button" data-vc="${esc(c)}" aria-pressed="${c===VCAT}">${esc(c)}</button>`).join("");
- const seen=new Set(),mos=[0,5,6,14,17,20,24,2,9,4,10,13].map(i=>STARTERS[i]).filter(Boolean).map(g=>g.rooms[g.rooms.length-1].items.find(id=>BY[id]&&!seen.has(id)&&seen.add(id)));
+ const seen=new Set(),mos=[0,5,6,14,17,20,24,2,9,4,10,13].map(i=>STARTERS[i]).filter(Boolean).map(g=>g.rooms[g.rooms.length-1].items.find(id=>BY[id]&&mosOK(id)&&!seen.has(id)&&seen.add(id)));
  $("vMos").innerHTML=mos.slice(0,8).map(id=>id?thSp(id):"").join("");
  renderIG();
- $("vGrid").innerHTML=STARTERS.map((g,i)=>({g,i})).filter(x=>VCAT==="All"||(VCAT==="♥ Favourites"?FAVG.has(x.g.title):x.g.cat===VCAT)).map(({g,i})=>{const ids=g.rooms.flatMap(r=>r.items).filter(id=>BY[id]),n=Math.floor(ids.length/3),pick=[ids[0],ids[n],ids[2*n]];
-  return `<button class="gc" type="button" data-g="${i}" style="--ac:${g.accent||"#8a5a2b"}"><div class="gcimg">${pick.map(thSp).join("")}</div><div class="gcb"><span class="gck">${FAVG.has(g.title)?"♥ ":""}${esc(g.cat||"")}</span><h3>${esc(g.title)}</h3><p>${esc(g.strap||"")}</p><div class="gcm"><span>${g.rooms.length} room${g.rooms.length>1?"s":""} · ${ids.length} paintings</span><b>Step inside ›</b></div></div></button>`}).join("")}
+ $("vGrid").innerHTML=STARTERS.map((g,i)=>({g,i})).filter(x=>VCAT==="All"||(VCAT==="♥ Favourites"?FAVG.has(x.g.title):x.g.cat===VCAT)).map(({g,i})=>{const ids=g.rooms.flatMap(r=>r.items).filter(id=>BY[id]),good=ids.filter(mosOK),pool=good.length>=3?good:ids,n=Math.floor(pool.length/3),pick=[pool[0],pool[n],pool[2*n]];
+  return `<button class="vgc" type="button" data-g="${i}" style="--ac:${g.accent||"#8a5a2b"}"><div class="gcimg">${pick.map(thSp).join("")}</div><div class="vgcb"><span class="gck">${FAVG.has(g.title)?"♥ ":""}${esc(g.cat||"")}</span><h3>${esc(g.title)}</h3><p>${esc(g.strap||"")}</p><div class="gcm"><span>${g.rooms.length} room${g.rooms.length>1?"s":""} · ${ids.length} paintings</span><b>Step inside ›</b></div></div></button>`}).join("")}
 $("vCats").onclick=e=>{const b=e.target.closest("[data-vc]");if(!b)return;VCAT=b.dataset.vc;renderVisit()};
 function openGV(i){const g=STARTERS[i];if(!g)return;const ids=g.rooms.flatMap(r=>r.items).filter(id=>BY[id]);
  $("gvBox").style.setProperty("--ac",g.accent||"#8a5a2b");
