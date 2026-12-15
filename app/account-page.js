@@ -19,7 +19,7 @@
 .ap h3{font:400 clamp(22px,2.6vw,28px)/1.15 Georgia,"Iowan Old Style",serif;margin:0}
 .ap .sh{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:0 0 6px}.ap .sh p{margin:0;color:var(--mute);font-size:14px}
 .ap .sub{margin:0 0 14px;color:var(--mute);font-size:14.5px;line-height:1.45;max-width:70ch}
-.ap-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.ap-stats{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}
 .ap-stat{background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:grid;gap:2px;text-align:left;color:var(--ink);font:inherit;cursor:pointer}.ap-stat:hover{border-color:var(--gilt)}
 .ap-stat b{font:400 32px/1 Georgia,serif;color:var(--gilt)}.ap-stat span{color:var(--mute);font-size:13.5px}
 .ap-card{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:18px 20px;display:grid;gap:10px}
@@ -49,11 +49,14 @@
 .ap-fav b{font-size:13.5px;line-height:1.25;font-weight:600}.ap-fav small{color:var(--mute);font-size:12.5px}
 .ap-fav .heart{position:absolute;top:6px;right:6px;width:40px;height:40px;border-radius:50%;border:0;background:rgba(21,19,15,.88);color:#e8607a;font-size:19px;display:grid;place-items:center}.ap-fav .heart:hover{background:#e8607a;color:#fff}
 .ap-rows{display:grid;gap:8px}.ap-row{display:flex;gap:12px;align-items:center;background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:10px 12px;flex-wrap:wrap}.ap-row>div{flex:1;min-width:160px}.ap-row b{display:block;font-size:15px}.ap-row small{color:var(--mute);font-size:13px}
-.ap-slots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.ap-slots{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
+.ap-ups{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:16px}.ap-up{display:grid;gap:6px;align-content:start}.ap-up .pic{height:150px;border-radius:6px;background:var(--bg2);border:2px solid transparent;display:grid;place-items:center;overflow:hidden;padding:0;cursor:pointer}.ap-up .pic:hover{border-color:var(--gilt)}.ap-up img{max-width:100%;max-height:100%;object-fit:contain}.ap-up .ap-btns .btn{flex:1 1 0;padding:0 6px}.ap-up b{font-size:13.5px;line-height:1.25}.ap-up small{color:var(--mute);font-size:12.5px}
+.ap-sent details{flex:1 1 100%;color:var(--mute);font-size:14px}.ap-sent summary{cursor:pointer;color:var(--gilt);font-size:13.5px;min-height:28px}.ap-sent dl{margin:6px 0 0;display:grid;grid-template-columns:auto 1fr;gap:4px 12px}.ap-sent dt{color:var(--mute)}.ap-sent dd{margin:0;color:var(--ink);overflow-wrap:anywhere}
 .ap-slot{align-content:start;border:1px dashed var(--line);border-radius:14px;padding:18px 20px;display:grid;gap:8px;background:rgba(30,27,22,.6)}.ap-slot .ap-chip{justify-self:start;color:var(--mute);border-color:var(--line)}
 .ap-slot h4{margin:0;font-size:17px}.ap-slot p{margin:0;color:var(--mute);font-size:14.5px;line-height:1.5}
 @media(max-width:1000px){.ap-gals{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:700px){.ap{padding-top:22px;gap:26px}.ap-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.ap-gals{grid-template-columns:1fr}.ap-slots{grid-template-columns:1fr}.ap-favs{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.ap .lede{font-size:16px}.ap-btns .btn{flex:1 1 auto}}`;
+@media(max-width:1000px){.ap-stats{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:700px){.ap{padding-top:22px;gap:26px}.ap-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.ap-ups{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.ap-gals{grid-template-columns:1fr}.ap-slots{grid-template-columns:1fr}.ap-favs{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.ap .lede{font-size:16px}.ap-btns .btn{flex:1 1 auto}}`;
   document.head.appendChild(css);
 
   const esc = (s) => P().esc(s), th = (id) => P().th(id), thSp = (id) => P().thSp(id);
@@ -128,6 +131,24 @@
     return `<div class="ap-rows">` + ids.map((id) => `<div class="ap-row"><div><b>${esc(BY[id].t)}</b><small>${esc(BY[id].a || "")} · edited ${esc(new Date(STUDIO[id].t).toLocaleDateString())} · ${plural(STUDIO[id].spots.length, "hotspot")}</small></div><button class="btn sm main" type="button" data-ap="nopen" data-id="${esc(id)}">Open</button><button class="btn sm warn" type="button" data-ap="ndel" data-id="${esc(id)}">Delete</button></div>`).join("") + `</div>`;
   }
 
+  function uploadsHTML() {
+    const ups = P().uploads(), max = P().myMax;
+    const add = `<button class="btn main" type="button" data-ap="upadd">＋ Add my painting</button>`;
+    if (!ups.length) return `<div class="ap-empty"><span>You have not added any pictures yet. Photos and scans of your own work can be hung in your galleries.</span>${add}</div>`;
+    return `<div class="ap-ups">` + ups.map((r) => `<div class="ap-up"><button class="pic" type="button" data-ap="upedit" data-id="${esc(r.id)}" aria-label="Edit details of ${esc(r.t)}"><img src="${th(r.id)}" alt="" loading="lazy" decoding="async"></button><b>${esc(r.t)}</b><small>${esc(r.a || "")}</small><div class="ap-btns"><button class="btn sm" type="button" data-ap="upedit" data-id="${esc(r.id)}">Details</button><button class="btn sm warn" type="button" data-ap="updel" data-id="${esc(r.id)}">Remove</button></div></div>`).join("") + `</div><div class="ap-btns" style="margin-top:14px">${add}<span class="sub" style="margin:0;align-self:center">${ups.length} of ${max}</span></div>`;
+  }
+
+  function sentHTML() {
+    const list = P().sent();
+    if (!list.length) return `<div class="ap-empty"><span>Nothing sent yet. When you press Share on a gallery, a record of who it is for and its dedication appears here.</span><button class="btn" type="button" data-ap="new">Design a gallery</button></div>`;
+    return `<div class="ap-rows ap-sent">` + list.map((x, i) => {
+      const to = x.to ? "To " + x.to : "No recipient named";
+      const rows = [["Gallery", x.title || "Untitled gallery"], ["For", x.to || "Not named"], ["From", x.from || "Not named"], ["Dedication", x.ded || "None"], ["Paintings", String(x.n || 0)], ["Link made", new Date(x.t).toLocaleString()]];
+      return `<div class="ap-row"><div><b>${esc(to)}</b><small>${esc(x.title || "Untitled gallery")} · ${esc(new Date(x.t).toLocaleDateString())}</small></div><button class="btn sm main" type="button" data-ap="sopen" data-i="${i}">Open</button><button class="btn sm" type="button" data-ap="scopy" data-i="${i}">Copy link</button><button class="btn sm warn" type="button" data-ap="sdel" data-i="${i}">Remove</button>
+<details><summary>Details and dedication</summary><dl>${rows.map(([a, b]) => `<dt>${a}</dt><dd>${esc(b)}</dd>`).join("")}</dl></details></div>`;
+    }).join("") + `</div>`;
+  }
+
   function dangerHTML() {
     const a = A(); if (!a || !a.user) return "";
     return `<section aria-labelledby="apDz"><div class="sh"><h3 id="apDz">Sign out and account</h3></div>
@@ -137,9 +158,8 @@
 
   /* places kept clean for membership and uploads; other code can fill them via window.GM_ACCT_SLOTS.membership(el) / .uploads(el) */
   function slotsHTML() {
-    return `<section aria-labelledby="apSl"><div class="sh"><h3 id="apSl">Membership and uploads</h3></div><div class="ap-slots">
-<div class="ap-slot" id="apSlotMember" data-slot="membership"><span class="ap-chip">COMING SOON</span><h4>Membership</h4><p>Your plan and gallery allowance will be shown here.</p></div>
-<div class="ap-slot" id="apSlotUploads" data-slot="uploads"><span class="ap-chip">COMING SOON</span><h4>Your uploads</h4><p>Pictures you add yourself will appear here once they can be saved to your account.</p></div></div></section>`;
+    return `<section aria-labelledby="apSl"><div class="sh"><h3 id="apSl">Membership</h3></div><div class="ap-slots">
+<div class="ap-slot" id="apSlotMember" data-slot="membership"><span class="ap-chip">COMING SOON</span><h4>Your plan</h4><p>Your plan and gallery allowance will be shown here.</p></div></div></section>`;
   }
 
   /* ---------- render ---------- */
@@ -149,7 +169,7 @@
     const keep = host.scrollTop;
     const favIds = [...FAVS].filter((id) => BY[id]).reverse();
     const noteIds = Object.keys(STUDIO).filter((id) => BY[id]).sort((x, y) => STUDIO[y].t - STUDIO[x].t);
-    const gals = GALS.filter((g) => g && !isEmptyG(g)).length, fg = [...FAVG].length;
+    const gals = GALS.filter((g) => g && !isEmptyG(g)).length, fg = [...FAVG].length, upN = P().uploads().length, sentN = P().sent().length;
     const a = A(), lim = a && a.user ? ` of ${a.limit} saved to your account` : "";
     host.innerHTML = `<div class="ap">
 <div><span class="vk">makeyourown.gallery</span><h2>My account</h2><p class="lede">Your galleries, favourite paintings and notes in one place.</p></div>
@@ -158,12 +178,16 @@
 <button class="ap-stat" type="button" data-jump="apGal"><b>${gals}</b><span>${gals === 1 ? "gallery" : "galleries"}</span></button>
 <button class="ap-stat" type="button" data-jump="apFav"><b>${favIds.length}</b><span>favourite paintings</span></button>
 <button class="ap-stat" type="button" data-jump="apFg"><b>${fg}</b><span>favourite galleries</span></button>
+<button class="ap-stat" type="button" data-jump="apUp"><b>${upN}</b><span>${upN === 1 ? "upload" : "uploads"}</span></button>
+<button class="ap-stat" type="button" data-jump="apSent"><b>${sentN}</b><span>sent</span></button>
 <button class="ap-stat" type="button" data-jump="apNotes"><b>${noteIds.length}</b><span>${noteIds.length === 1 ? "note" : "notes"}</span></button></div>
 <section id="apGal" aria-labelledby="apGalT"><div class="sh"><h3 id="apGalT">My galleries</h3><p>${gals} ${gals === 1 ? "gallery" : "galleries"}${lim}</p></div>
 <p class="sub">Open one in the designer, walk through it, rename it or delete it.</p>${galleryCards()}
 ${gals ? `<div class="ap-btns" style="margin-top:14px"><button class="btn" type="button" data-ap="new">＋ New gallery</button></div>` : ""}</section>
 <section id="apFav" aria-labelledby="apFavT"><div class="sh"><h3 id="apFavT">Favourite paintings</h3><p>${favIds.length}</p></div>${favsHTML(favIds)}</section>
+<section id="apSent" aria-labelledby="apSentT"><div class="sh"><h3 id="apSentT">Galleries I have sent</h3><p>${sentN}</p></div><p class="sub">A private record of each gallery you made a share link for: who it was for, who it was from and the dedication. It is kept in this browser only.</p>${sentHTML()}</section>
 <section id="apFg" aria-labelledby="apFgT"><div class="sh"><h3 id="apFgT">Favourite galleries</h3><p>${fg}</p></div>${favGalsHTML()}</section>
+<section id="apUp" aria-labelledby="apUpT"><div class="sh"><h3 id="apUpT">My uploads</h3><p>${upN}</p></div><p class="sub">Your own pictures. They are kept in this browser only and are never added to shared links.</p>${uploadsHTML()}<div id="apSlotUploads" data-slot="uploads"></div></section>
 <section id="apNotes" aria-labelledby="apNT"><div class="sh"><h3 id="apNT">My notes</h3><p>${noteIds.length}</p></div><p class="sub">Introductions and hotspots you have written or changed.</p>${notesHTML(noteIds)}</section>
 ${slotsHTML()}${dangerHTML()}</div>`;
     host.scrollTop = keep;
@@ -214,6 +238,12 @@ ${slotsHTML()}${dangerHTML()}</div>`;
         break; }
       case "fgun": p.unfavGallery(k); renderAcctPage(); break;
       case "ndel": if (sure(b)) { p.deleteNote(id); renderAcctPage(); } break;
+      case "upadd": p.addUpload(); break;
+      case "upedit": p.editUpload(id); break;
+      case "updel": if (sure(b)) p.removeUpload(id); break;
+      case "sopen": p.sentOpen(p.sent()[i].code); break;
+      case "scopy": { const l = p.sentLink(p.sent()[i].code); (navigator.clipboard ? navigator.clipboard.writeText(l) : Promise.reject()).then(() => p.toast("Link copied"), () => p.toast("Could not copy the link")); break; }
+      case "sdel": p.sentRemove(i); renderAcctPage(); break;
       case "browse": p.setTab("lib"); break;
       case "visit": p.setTab("visit"); break;
     }
