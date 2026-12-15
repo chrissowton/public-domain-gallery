@@ -164,7 +164,7 @@
   /* places kept clean for membership and uploads; other code can fill them via window.GM_ACCT_SLOTS.membership(el) / .uploads(el) */
   function slotsHTML() {
     return `<section aria-labelledby="apSl"><div class="sh"><h3 id="apSl">Membership</h3></div><div class="ap-slots">
-<div class="ap-slot" id="apSlotMember" data-slot="membership"><span class="ap-chip">COMING SOON</span><h4>Your plan</h4><p>Your plan and gallery allowance will be shown here.</p></div></div></section>`;
+<div class="ap-slot" id="apSlotMember" data-slot="membership"><span class="ap-chip">COMING SOON</span><h4>Your plan</h4><p>Your plan and gallery allowance will be shown here, along with members-only extras such as a bespoke link for a gallery (for example makeyourown.gallery/your-name).</p></div></div></section>`;
   }
 
   /* ---------- render ---------- */
