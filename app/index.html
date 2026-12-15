@@ -1510,6 +1510,32 @@ function setItems(S,at){const used=new Set(G.rooms.flatMap((r,i)=>i===at?[]:r.it
   const score=(o,r)=>{let v=0;const om=o.m||o.mv||[],rm=r.m||r.mv||[];v+=4*om.filter(x=>rm.includes(x)).length;if(o.a&&o.a===r.a)v+=3;if(o.g&&o.g===r.g)v+=2;if(o.ty===r.ty)v+=2;else v-=6;const dy=Math.abs((+o.yr||0)-(+r.yr||0));if(o.yr&&r.yr)v+=Math.max(0,3-dy/25);return v};
   for(const id of miss){const o=BY[id];if(!o)continue;let best=null,bs=0;for(const r of pool){if(taken.has(r.id))continue;const sc=score(o,r);if(sc>bs){bs=sc;best=r}}if(best){taken.add(best.id);out.push(best.id)}}}
  return out.slice(0,MAXP)}
+// re-hang ONE wall in a chosen style, leaving every other wall exactly as it is
+function wallHang(R,wl,v){
+ const lay=layoutRoom(R,G,isLastRoom(R)),ST=lay.ST,LW=lay.lab?LGAP+LBL:0;
+ if(!R.pos){R.pos={};for(const x of lay.items)R.pos[x.r.id]=posOf(x,ST);R.len=+lay.D.toFixed(2)}
+ const xs=lay.items.filter(x=>x.wall===wl);if(!xs.length){(R.wh=R.wh||{})[wl]=v;return}
+ const side=wl==="L"||wl==="R";let len=wallLen(lay,wl);
+ const start=Math.max(ENDM,...(lay.tbs||[]).filter(b=>b.wall===wl&&b.u-b.w/2<1.2).map(b=>b.u+b.w/2+.45)),cl=(a,b,c)=>Math.max(b,Math.min(c,a));
+ const put=(x,cx,y)=>{const o=R.pos[x.r.id];R.pos[x.r.id]=[wl,+(wl==="R"?cx+LW/2:cx-LW/2).toFixed(3),+y.toFixed(3)].concat(o&&o[3]?[o[3]]:[])};
+ const rowOf=(list,yf)=>{const sum=list.reduce((a,c)=>a+c.w,0),n=list.length;let gap=n>1?cl((len-start-ENDM-sum)/(n-1),.1,1.2):0;let tot=sum+gap*(n-1);
+  if(side&&start+tot+ENDM>len){len=start+tot+ENDM;R.len=+len.toFixed(2)}
+  let u=start+(len-start-ENDM-tot)/2;for(const c of list){put(c.x,u+c.w/2,yf(c));u+=c.w+gap}};
+ const cells=xs.map(x=>({x,w:OW(x.dm)+LW,h:OH(x.dm)}));
+ if(v==="classic")rowOf(cells,c=>hangY(c.x.dm,ST));
+ else if(v==="centre")rowOf(cells,c=>centreY(c.x.dm,ST));
+ else if(v==="symmetric"){const seq=[];cells.slice().sort((a,b)=>b.w*b.h-a.w*a.h).forEach((c,i)=>{if(i===0)seq.push(c);else if(i%2)seq.unshift(c);else seq.push(c)});rowOf(seq,c=>centreY(c.x.dm,ST))}
+ else if(v==="grid"){const ylo=ST.dado?1.3:.6,yhi=ST.H-.55,cw=Math.max(...cells.map(c=>c.w)),chh=Math.max(...cells.map(c=>c.h)),g=Math.max(.08,Math.min(.3,chh*.14)),maxRows=Math.max(1,Math.floor((yhi-ylo+g)/(chh+g))),rows=Math.max(1,Math.min(maxRows,R.gr||Math.min(3,Math.ceil(Math.sqrt(Math.max(1,cells.length/2)/1.6)))));
+  const nc=Math.ceil(cells.length/rows),gw=nc*cw+(nc-1)*g;if(side&&start+gw+ENDM>len){len=start+gw+ENDM;R.len=+len.toFixed(2)}
+  const u0=start+(len-start-ENDM-gw)/2,mid=ST.dado?2.2:Math.max(1.6,ylo+(rows*chh+(rows-1)*g)/2),top=mid+(rows*chh+(rows-1)*g)/2;
+  cells.forEach((c,i)=>{const col=Math.floor(i/rows),row=i%rows;put(c.x,u0+col*(cw+g)+cw/2,top-row*(chh+g)-chh/2)})}
+ else{const clu=v==="cluster",ylo=clu?(ST.dado?1.3:.8):(ST.dado?1.28:.45),yhi=clu?Math.min(ST.H-.5,ylo+2.3):ST.H-.5,maxS=yhi-ylo,g=clu?.08:.12,cg=clu?.1:.16,cols=[];let cur=null;
+  for(const c of cells){let h=c.h;if(h>maxS){const k=maxS/h;c.h=maxS;c.w=(c.w-LW)*k+LW;h=maxS}
+   if(cur&&cur.n<4&&cur.h+g+h<=maxS&&c.w<=cur.w*2.6&&c.w>=cur.w*.35){cur.list.push(c);cur.h+=g+h;cur.w=Math.max(cur.w,c.w);cur.n++}else{cur={list:[c],h,w:c.w,n:1};cols.push(cur)}}
+  const sum=cols.reduce((a,c)=>a+c.w,0),n=cols.length,gap=n>1?cl((len-start-ENDM-sum)/(n-1),cg,.45):0,tot=sum+gap*(n-1);if(side&&start+tot+ENDM>len){len=start+tot+ENDM;R.len=+len.toFixed(2)}
+  let u=start+(len-start-ENDM-tot)/2;for(const c of cols){const mid=clu?(ST.dado?2.15:1.65):Math.max(ylo+c.h/2,Math.min(yhi-c.h/2,ST.dado?2.45:2.2));let top=clu?Math.min(yhi,Math.max(ylo+c.h,mid+c.h/2)):mid+c.h/2;
+   for(const it of c.list){put(it.x,u+c.w/2,top-it.h/2);top-=it.h+g}u+=c.w+gap}}
+ (R.wh=R.wh||{})[wl]=v}
 const PRESETS=()=>{const out=[];(STARTERS||[]).forEach((s,i)=>s.rooms.forEach((R,j)=>out.push({k:i+":"+j,label:R.name+" ("+s.title+")",R})));return out};
 
 function useGallery(s,go){const had=!isEmptyG(G);if(had){GALS[AI]=G;GALS.push(null);AI=GALS.length-1}G={title:s.title,style:s.style||G.style||"ng",hang:s.hang||G.hang||"classic",forN:G.forN,fromN:G.fromN,about:G.about,ded:G.ded,rooms:s.rooms.map(R=>Object.assign({},R,{items:R.items.filter(id=>BY[id])}))};act=0;GALS[AI]=G;syncInputs();changed();setStart("own");if(go){setTab("plan");const pl=$("plan");pl.scrollTop=0;requestAnimationFrame(()=>{pl.scrollTop=0});window.scrollTo(0,0)}toast(had?`“${s.title}” is copied as a new gallery. Your other gallery is kept.`:`“${s.title}” is copied. Change anything you like.`)}
@@ -1679,7 +1705,7 @@ function renderRoom0(){
   </section>
   ${advHTML(R,lay)}
   </div><div class="rcol">
-  <section class="sec look"><div class="grp g-hang"><h4>Hanging <button type="button" class="ib" data-t="${esc(HANG_LIST.map(([v,n,d])=>n+": "+d).join("\n\n"))}" aria-label="What the hanging styles mean">i</button></h4><div class="hchips">${HANG_LIST.map(([v,t])=>`<button type="button" class="chip" data-hangc="${v}" aria-pressed="${hang===v}">${t}</button>`).join("")}</div>
+  <section class="sec look"><div class="grp g-hang"><h4>Hanging <small class="hwl">for the ${WALL_NAME[wl].toLowerCase()}</small> <button type="button" class="ib" data-t="${esc(HANG_LIST.map(([v,n,d])=>n+": "+d).join("\n\n"))}" aria-label="What the hanging styles mean">i</button></h4><div class="hchips">${HANG_LIST.map(([v,t])=>`<button type="button" class="chip" data-hangc="${v}" aria-pressed="${((R.wh&&R.wh[wl])||hang)===v}">${t}</button>`).join("")}<button type="button" class="chip" data-hangall title="Re-hang every wall in the room-wide style">Whole room</button></div>
     <div class="hopts">${hang==="grid"?`<label>Rows <select data-rows aria-label="Number of rows"><option value="">Automatic</option>${[1,2,3,4,5].map(n=>`<option${+R.gr===n?" selected":""}>${n}</option>`).join("")}</select></label><label class="chk"><input type="checkbox" data-uni ${R.uni?"checked":""}> Same-size frames and mounts</label>`:""}<label class="chk"><input type="checkbox" data-lab ${lay.lab?"checked":""}> Wall labels</label></div></div>
    <div class="grp g-dress"><h4>Frames &amp; light</h4><label>Frames <select data-fr aria-label="Frames">${FRAMES.map(([v,t])=>`<option value="${v}"${(R.fr||"auto")===v?" selected":""}>${t}</option>`).join("")}</select></label><label class="chk"><input type="checkbox" data-mt ${R.mt?"checked":""}> White card mounts</label><label>Lighting <select data-lt aria-label="Lighting"><option value="spot"${R.lt==="even"?"":" selected"}>Spotlight on each painting</option><option value="even"${R.lt==="even"?" selected":""}>Even gallery light</option></select></label></div>
    <div class="grp g-text"><h4>Text on the walls <button type="button" class="ib" data-t="Nothing is written for you. Add a text box wherever you like: a few words about the room, a dedication, a quote. Add as many as you want, or none. Drag a box on the wall to move it and pull its corner to resize it. It is saved with the room so you can edit it any time." aria-label="About text on the walls">i</button></h4>
@@ -1896,7 +1922,8 @@ $("rp").addEventListener("click",e=>{
  if(t=e.target.closest("[data-pzx]")){const id=t.dataset.pzx;e.stopPropagation();e.preventDefault();R.off=[...(R.off||[]),id];if(R.pos)delete R.pos[id];changed();toast("Taken down. It is still in this room's list below; click it there to hang it again.");return}
  if(t=e.target.closest("[data-hangt]")){const id=t.dataset.hangt;if(id&&!e.target.closest(".c")){R.off=(R.off||[]).filter(x=>x!==id);if(!R.off.length)delete R.off;changed()}return}
  if(t=e.target.closest("[data-turnc]")){if(t.dataset.turnc)R.turn=t.dataset.turnc;else delete R.turn;changed();return}
- if(t=e.target.closest("[data-hangc]")){const v=t.dataset.hangc;if(v===(G.hang||"classic"))delete R.hang;else R.hang=v;delete R.pos;delete R.len;delete R.lab;changed();return}
+ if(t=e.target.closest("[data-hangall]")){delete R.wh;delete R.pos;delete R.len;delete R.lab;changed();toast("Whole room re-hung in its style");return}
+ if(t=e.target.closest("[data-hangc]")){wallHang(R,ARRI.wall,t.dataset.hangc);changed();toast(`${WALL_NAME[ARRI.wall]} re-hung. The other walls are untouched.`);return}
  if(t=e.target.closest("[data-wpop]")){WPOP=!WPOP;document.body.classList.toggle("wpop",WPOP);renderRoom();return}});
 document.addEventListener("keydown",e=>{if(e.key==="Escape"&&WPOP){WPOP=false;document.body.classList.remove("wpop");renderRoom()}});
 addEventListener("resize",()=>{if(WPOP)renderRoom()});
@@ -2116,7 +2143,7 @@ $("wTakeTx").onclick=()=>{if(!TTXT||!WR)return;const R=WR[TTXT.k];if(!R)return;c
 window.onTbPick=(k,i)=>{TSEL=null;TTXT={k,i};takeUI()};
 window.onTbChange=(k,i,v)=>{const R=WR&&WR[k];if(!R)return;const lay=layoutRoom(R,WG,isLastRoom(R)),ix=tbIdx(R,i),b=R.tb[ix];if(!b)return;const len=wallLen(lay,v.wall),w=Math.min(v.w,len-.1);b.wl=v.wall;b.w=+w.toFixed(2);b.h=+v.h;b.u=+Math.max(w/2+.05,Math.min(len-w/2-.05,v.u)).toFixed(3);b.y=+Math.max(v.h/2+.05,Math.min(lay.ST.H-v.h/2-.05,v.y)).toFixed(3);TSEL=null;TTXT={k,i:ix};if(W3)W3.tbKey(k,ix);save();hPush();if(W3)W3.build(WR,WG,true);takeUI()};
 $("wEdit").onclick=()=>setArrMode(!$("walk").classList.contains("arranging"));
-$("wTakeH").onclick=e=>{const b=e.target.closest("[data-wth]");if(!b||!WR)return;const R=WR[takeIdx()];if(!R)return;const v=b.dataset.wth;if(v===(WG.hang||"classic"))delete R.hang;else R.hang=v;delete R.pos;delete R.len;delete R.lab;save();hPush();if(W3)W3.build(WR,WG,true);takeHangUI()};
+$("wTakeH").onclick=e=>{const b=e.target.closest("[data-wth]");if(!b||!WR)return;const R=WR[takeIdx()];if(!R)return;const v=b.dataset.wth;if(v===(WG.hang||"classic"))delete R.hang;else R.hang=v;delete R.wh;delete R.pos;delete R.len;delete R.lab;save();hPush();if(W3)W3.build(WR,WG,true);takeHangUI()};
 window.onArrPick=(id,k)=>{TSEL={id,k};TTXT=null;takeUI()};
 $("wTakeDn").onclick=()=>{if(!TSEL||!WR)return;const R=WR[TSEL.k];if(!R)return;R.off=(R.off||[]).filter(x=>x!==TSEL.id).concat(TSEL.id);if(R.pos)delete R.pos[TSEL.id];TSEL=null;save();hPush();if(W3)W3.build(WR,WG,true);takeUI();toast("Picture taken down. It waits in the room's picture tray to hang again.")};
 $("wOpts").onclick=()=>{const t=$("wTop"),o=!t.classList.contains("open");t.classList.toggle("open",o);t.scrollTop=0;$("wOpts").setAttribute("aria-expanded",o);$("wOpts").textContent=o?"✕ Close options":"☰ Options"};
@@ -3671,6 +3698,7 @@ body.galHome #secStart,body.galHome #secAbout,body.galHome #secRooms,body.galHom
 .tbnone{margin:4px 0;color:var(--mute);font-size:13.5px}.tbadd{width:100%;justify-content:center}
 .wundo{gap:8px}
 #secStart .pkw{flex:1 1 170px}#secStart .strip .nm{flex:1.4 1 260px}
+.hwl{font-size:12px;font-weight:700;color:#1f5fbf;text-transform:none;letter-spacing:0;margin-left:4px}
 </style>
 </body>
 </html>
