@@ -678,7 +678,7 @@ body.showVisit #visit{display:flex}
    <div id="planBar"><div><h2>Design your gallery</h2><span id="planSub">Everything here is about your own gallery. The paintings are on the other tab.</span></div><div class="sp"></div><button class="btn" id="planFull" type="button" aria-pressed="false"><span id="planFullT">⤢ Full screen</span></button></div>
    <div id="planIn">
     <section class="nbs" id="galBar" aria-label="Your galleries">
-     <div class="gbw"><small>You are working on</small><b id="gbName"></b></div>
+     <div class="gbw"><small>You are working on</small><b id="gbName"></b><span id="gbSaved" class="gbsv" role="status" aria-live="polite"></span></div>
      <label class="gbsel"><span>Switch to another saved gallery</span><select id="gSel" aria-label="Switch to another of your saved galleries"></select></label>
      <div class="gbb"><button class="btn main" id="gNew" type="button">＋ Start a new gallery</button><button class="btn" id="gClose" type="button" title="Saves this gallery and shows all your galleries">✕ Close this gallery</button><button class="btn" id="gDel" type="button" title="Delete this gallery" aria-label="Delete this gallery">🗑</button></div>
     </section>
@@ -943,7 +943,9 @@ function ensureGids(){const s=new Set();let ch=false;GALS.forEach(g=>{if(!g||typ
 function blank(){return{gid:newGid(),title:"",forN:"",fromN:"",about:"",ded:"",style:"ng",hang:"classic",rooms:[{name:"Room one",c:0,items:[]}]}}
 function load(){try{const s=localStorage.getItem("gm-draft");return s?JSON.parse(s):null}catch(e){return null}}
 function uniH(g){const v=(g.rooms.find(r=>r&&r.ht)||{}).ht;if(v)g.rooms.forEach(r=>{if(r)r.ht=v})}
-function save(){uniH(G);GALS[AI]=G;ensureGids();try{localStorage.setItem("gm-last-gid",G.gid);localStorage.setItem("gm-draft",JSON.stringify(G));localStorage.setItem("gm-gals",JSON.stringify({list:GALS,ai:AI}))}catch(e){}}
+function savedNote(ok){const e=document.getElementById("gbSaved");if(!e)return;const u=window.GMAcct&&GMAcct.user;e.className="gbsv"+(ok===false?" bad":"");e.textContent=ok===false?"Not saved: this browser would not store it":u?"✓ Saved to your account":"✓ Saved in this browser. Sign in to keep it safe";e.title=u?"Your galleries are copied to your account automatically.":"Saved automatically on this device only. Sign in under My account to keep your galleries safe and use them on other devices."}
+setInterval(()=>savedNote(),4000);
+function save(){uniH(G);GALS[AI]=G;ensureGids();try{localStorage.setItem("gm-last-gid",G.gid);localStorage.setItem("gm-draft",JSON.stringify(G));localStorage.setItem("gm-gals",JSON.stringify({list:GALS,ai:AI}));savedNote()}catch(e){savedNote(false)}}
 function toast(t){const e=$("toast");e.textContent=t;e.classList.add("show");clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove("show"),2200)}
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const total=()=>G.rooms.reduce((n,r)=>n+r.items.length,0);
@@ -3699,6 +3701,7 @@ body.galHome #secStart,body.galHome #secAbout,body.galHome #secRooms,body.galHom
 .wundo{gap:8px}
 #secStart .pkw{flex:1 1 170px}#secStart .strip .nm{flex:1.4 1 260px}
 .hwl{font-size:12px;font-weight:700;color:#1f5fbf;text-transform:none;letter-spacing:0;margin-left:4px}
+.gbsv{display:block;font-size:12.5px;font-weight:700;color:#1d8a5a;margin-top:2px}.gbsv.bad{color:#b4501f}
 </style>
 </body>
 </html>
