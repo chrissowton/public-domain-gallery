@@ -5,7 +5,7 @@
   "use strict";
   const A = () => window.GMAccount;
   const TERMS_VERSION = "draft-1";
-  const MAX_SIDE = 1600, MAX_SOURCE = 20 * 1048576;
+  const MAX_SIDE = 1800, MAX_SOURCE = 20 * 1048576;
   const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const $ = (id) => document.getElementById(id);
   let modal = null, busy = false;
@@ -23,7 +23,7 @@
 #upM .st{min-height:18px;font-size:13px}`;
   document.head.appendChild(css);
 
-  const label = { screening: "Being checked", pending: "Waiting for review", approved: "Approved", rejected: "Removed: it did not meet the rules" };
+  const label = { screening: "Waiting for review", pending: "Waiting for review", approved: "Approved", rejected: "Removed: it did not meet the rules" };
 
   // shrink + re-encode: drops EXIF/GPS and keeps files small
   async function shrink(file) {
@@ -62,12 +62,13 @@
     modal.innerHTML = '<div class="box"><h2>My uploads</h2><p>Loading…</p></div>';
     let data;
     try { data = await list(); } catch (e) { modal.innerHTML = '<div class="box"><h2>My uploads</h2><p>Could not load your uploads: ' + esc(e.message || "network problem") + '. Uploads may not be switched on yet.</p><button class="btn" id="upX" type="button">Close</button></div>'; $("upX").onclick = close; return; }
-    const limit = a.plan() === "supporter" ? 100 : 10;
+    let limit = a.plan() === "supporter" ? 100 : 10;
+    try { const L = await a.client().from("upload_limits").select("max_images").eq("plan", a.plan()).maybeSingle(); if (L.data) limit = L.data.max_images; } catch (e) {}
     const used = data.rows.filter((r) => r.status !== "rejected").length;
     const cards = data.rows.map((r) => `<div class="card">${data.urls[r.id] ? `<img src="${esc(data.urls[r.id])}" alt="${esc(r.title || "Your upload")}">` : '<div style="height:110px"></div>'}<div><b>${esc(r.title || "Untitled")}</b><br>${esc(label[r.status] || r.status)}<br><button class="btn" data-del="${esc(r.id)}" type="button">Delete</button></div></div>`).join("");
     modal.innerHTML = `<div class="box"><h2>My uploads</h2>
-<p>Add your own paintings and drawings. For now they are <b>private: only you can see them</b>. Each one is checked automatically and then by a person.</p>
-<p class="sm">${used} of ${limit} images used. Pictures are shrunk to 1600 pixels and stripped of hidden data such as location before upload.</p>
+<p>Add your own paintings and drawings. For now they are <b>private: only you can see them</b>. Each one is looked at by a person.</p>
+<p class="sm">${used} of ${limit} images used. Pictures are shrunk to 1800 pixels and stripped of hidden data such as location before upload.</p>
 <div class="row"><input type="file" id="upF" accept="image/jpeg,image/png,image/webp" aria-label="Choose a picture">
 <input type="text" id="upT" maxlength="80" placeholder="Title (optional)" aria-label="Title">
 <label class="chk"><input type="checkbox" id="upC"><span>This is my own work, or I have the right to use it, and I have read the <a href="upload-terms.html" target="_blank" rel="noopener">upload terms</a>.</span></label>
@@ -98,10 +99,7 @@
       if (ins.error) throw ins.error;
       const up = await sb.storage.from("uploads").upload(uid + "/" + id + ".jpg", blob, { contentType: "image/jpeg", upsert: false });
       if (up.error) { await sb.from("uploads").delete().eq("id", id); throw up.error; }
-      status("Checking…");
-      // the check runs on the server; if it cannot be reached the owner can re-run it from the review page
-      sb.functions.invoke("screen-upload", { body: { id } }).catch(() => {});
-      status("Uploaded. It is private to you while it is checked."); busy = false;
+      status("Uploaded. It is private to you and waiting to be reviewed."); busy = false;
       setTimeout(open, 900);
     } catch (e) {
       busy = false; const b = $("upGo"); if (b) b.disabled = false;

@@ -17,7 +17,7 @@ ul{margin:6px 0;padding-left:20px}.sm{font-size:12px;opacity:.7}
 </style></head>
 <body>
 <h1>Review uploads</h1>
-<p class="sm">The AI label is advice only. Nothing is shared in this version: every upload is private to its member.</p>
+<p class="sm">Nothing is shared in this version: every upload is private to its member. Rejecting an image deletes its file.</p>
 <div id="app"><p>Loading…</p></div>
 <script src="account-config.js"></script>
 <script>
@@ -64,14 +64,19 @@ async function load() {
 function item(r, url) {
   const s = r.s, flags = s ? Object.keys(s.flags || {}).filter((k) => s.flags[k]).map((k) => `<span>${esc(NICE[k] || k)}</span>`).join("") : "";
   return `<div class="item"><div>${url ? `<a href="${esc(url)}" target="_blank" rel="noopener"><img src="${esc(url)}" alt="${esc(r.title)}"></a>` : "(no image)"}</div>
-<div><span class="tag ${esc(r.label)}">${esc(({ approve: "Approve", needs_look: "Needs a look", reject: "Reject", none: "Not screened" })[r.label])}</span> <b>${esc(r.title || "Untitled")}</b>
+<div><span class="tag ${esc(r.label)}">${esc(({ approve: "Approve", needs_look: "Needs a look", reject: "Reject", none: "To review" })[r.label])}</span> <b>${esc(r.title || "Untitled")}</b>
 <div class="sm">member ${esc(r.user_id.slice(0, 8))} · ${esc(new Date(r.created_at).toLocaleString())}</div>
-${s ? `<p>${esc(s.description || "")}</p><ul>${(s.reasons || []).map((x) => "<li>" + esc(x) + "</li>").join("")}</ul><div class="flags">${flags}</div>` : "<p>No AI result yet. Try Re-screen.</p>"}
+${s ? `<p>${esc(s.description || "")}</p><ul>${(s.reasons || []).map((x) => "<li>" + esc(x) + "</li>").join("")}</ul><div class="flags">${flags}</div>` : ""}
 <div class="bar">${r.status !== "approved" ? `<button class="main" data-act="approve" data-id="${esc(r.id)}">Approve</button>` : ""}${r.status !== "rejected" ? `<button class="bad" data-act="reject" data-id="${esc(r.id)}">Reject</button>` : ""}
-<button data-act="rescreen" data-id="${esc(r.id)}">Re-screen</button><button class="bad" data-act="ban" data-id="${esc(r.id)}">Reject and ban member</button></div></div></div>`;
+<button class="bad" data-act="ban" data-id="${esc(r.id)}">Reject and ban member</button></div></div></div>`;
 }
 
+async function dropFiles(list) {
+  const paths = list.map((r) => r.user_id + "/" + r.id + ".jpg");
+  for (let i = 0; i < paths.length; i += 100) await sb.storage.from("uploads").remove(paths.slice(i, i + 100));
+}
 async function decide(ids, status) {
+  if (status === "rejected") await dropFiles(rows.filter((r) => ids.includes(r.id)));
   const r = await sb.from("uploads").update({ status, reviewed_at: new Date().toISOString() }).in("id", ids);
   if (r.error) alert("Could not save: " + r.error.message); else load();
 }
@@ -79,15 +84,12 @@ async function act(a, id) {
   const row = rows.find((r) => r.id === id);
   if (a === "approve") return decide([id], "approved");
   if (a === "reject") return decide([id], "rejected");
-  if (a === "rescreen") {
-    const r = await sb.functions.invoke("screen-upload", { body: { id } });
-    if (r.error) alert("Screening failed: " + r.error.message); else load();
-    return;
-  }
   if (a === "ban") {
     if (!confirm("Ban this member and reject all their uploads? They will not be able to upload again.")) return;
     const b = await sb.from("bans").upsert({ user_id: row.user_id, reason: "Rejected upload " + id });
     if (b.error) { alert(b.error.message); return; }
+    const all = await sb.from("uploads").select("id,user_id").eq("user_id", row.user_id);
+    await dropFiles(all.data || []);
     const u = await sb.from("uploads").update({ status: "rejected", reviewed_at: new Date().toISOString() }).eq("user_id", row.user_id);
     if (u.error) alert(u.error.message); else load();
   }
