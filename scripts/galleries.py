@@ -108,6 +108,11 @@ for i in sorted([i for i,p in lib.items() if p.get('cut') and i not in CUTUSED],
     r=min(c,key=lambda r:(sum(1 for j in r['items'] if lib[j].get('cut')),abs(r['_m']-y)))
     r['items'].append(i);CUTUSED.add(i)
 for r in _rooms: r.pop('_m',None)
+# four large (100-work, 8-room) galleries: scripts/galleries_large.py
+import os,sys
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
+import galleries_large
+galleries_large.add(GAL,lib,tags,json.load(open('app/notes.json')))
 GAL=[g for g in GAL if sum(len(r['items']) for r in g['rooms'])>=6]
 for i,g in enumerate(GAL): g['id']=i
 json.dump(GAL,open('app/galleries.json','w'),ensure_ascii=False,separators=(',',':'))
