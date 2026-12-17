@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Review uploads | makeyourown.gallery</title>
+<style>
+body{font:16px/1.5 system-ui,sans-serif;max-width:980px;margin:0 auto;padding:20px;background:#12100d;color:#f3ece0}a{color:#d4af57}
+h1{font-size:22px}button{min-height:40px;padding:0 14px;border-radius:8px;border:1px solid #3a342b;background:#1d1a16;color:inherit;font-size:14px;cursor:pointer}
+button.main{background:#d4af57;color:#12100d;border-color:#d4af57}button.bad{border-color:#b5483a;color:#f0a99f}
+.bar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:12px 0}
+.item{display:grid;grid-template-columns:260px 1fr;gap:16px;border:1px solid #3a342b;border-radius:12px;padding:12px;margin:12px 0;background:#1d1a16}
+.item img{width:100%;max-height:260px;object-fit:contain;background:#000;border-radius:8px}
+.tag{display:inline-block;padding:2px 10px;border-radius:99px;font-size:13px;font-weight:600}
+.approve{background:#2d5a3a}.needs_look{background:#7a5c1a}.reject{background:#7a2b22}.none{background:#444}
+.flags span{display:inline-block;font-size:12px;border:1px solid #6a5a3a;border-radius:6px;padding:1px 6px;margin:2px 4px 2px 0}
+ul{margin:6px 0;padding-left:20px}.sm{font-size:12px;opacity:.7}
+@media(max-width:640px){.item{grid-template-columns:1fr}}
+</style></head>
+<body>
+<h1>Review uploads</h1>
+<p class="sm">Nothing is shared in this version: every upload is private to its member. Rejecting an image deletes its file.</p>
+<div id="app"><p>Loading…</p></div>
+<script src="account-config.js"></script>
+<script>
+"use strict";
+const C = window.GM_ACCOUNT || {}, $ = (id) => document.getElementById(id);
+const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const LIB = C.lib || "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.0/dist/umd/supabase.js";
+const NICE = { famous_artwork: "famous artwork", professional_or_stock_photo: "professional/stock", photo_of_artwork_or_screenshot: "photo of artwork / screenshot", adult_content: "adult content", violence_or_distressing: "violence", child_face_or_identifiable_person: "child / identifiable person", personal_data: "personal data", text_or_watermark: "text / watermark", copyrighted_character_or_brand: "character / brand", low_quality_or_unclear: "unclear" };
+const ORDER = { reject: 0, needs_look: 1, approve: 2, none: 3 };
+let sb, view = "pending", rows = [];
+
+(async function () {
+  if (!C.url || !C.anonKey) { $("app").innerHTML = "<p>Accounts are not configured.</p>"; return; }
+  await new Promise((res, rej) => { const s = document.createElement("script"); s.src = LIB; s.onload = res; s.onerror = rej; document.head.appendChild(s); });
+  sb = window.supabase.createClient(C.url, C.anonKey, { auth: { flowType: "pkce", persistSession: true, autoRefreshToken: true } });
+  const { data } = await sb.auth.getSession();
+  if (!data.session) { $("app").innerHTML = '<p>Please <a href="./">sign in on the main page</a> with your owner account, then come back here.</p>'; return; }
+  const a = await sb.from("admins").select("user_id").maybeSingle();
+  if (!a.data) { $("app").innerHTML = "<p>This page is for the site owner only.</p>"; return; }
+  load();
+})();
+
+async function load() {
+  $("app").innerHTML = "<p>Loading…</p>";
+  const q = await sb.from("uploads").select("id,user_id,title,status,created_at,upload_screening(label,reasons,flags,description)").eq("status", view).order("created_at", { ascending: true }).limit(100);
+  if (q.error) { $("app").innerHTML = "<p>Could not load: " + esc(q.error.message) + "</p>"; return; }
+  rows = (q.data || []).map((r) => { const s = Array.isArray(r.upload_screening) ? r.upload_screening[0] : r.upload_screening; return { ...r, s: s || null, label: s ? s.label : "none" }; });
+  rows.sort((x, y) => ORDER[x.label] - ORDER[y.label] || x.created_at.localeCompare(y.created_at));
+  const urls = {};
+  if (rows.length) {
+    const s = await sb.storage.from("uploads").createSignedUrls(rows.map((r) => r.user_id + "/" + r.id + ".jpg"), 3600);
+    (s.data || []).forEach((x, i) => { if (x.signedUrl) urls[rows[i].id] = x.signedUrl; });
+  }
+  const easy = rows.filter((r) => r.label === "approve");
+  const tabs = ["pending", "approved", "rejected", "screening"].map((v) => `<button ${v === view ? 'class="main"' : ""} data-view="${v}">${v}</button>`).join("");
+  $("app").innerHTML = `<div class="bar">${tabs}<button id="reload">Reload</button>${view === "pending" && easy.length ? `<button class="main" id="bulk">Approve all ${easy.length} the AI recommends approving</button>` : ""}</div>
+<p>${rows.length} ${esc(view)}</p>` + rows.map((r) => item(r, urls[r.id])).join("");
+  document.querySelectorAll("[data-view]").forEach((b) => (b.onclick = () => { view = b.dataset.view; load(); }));
+  $("reload").onclick = load;
+  if ($("bulk")) $("bulk").onclick = () => { if (confirm("Approve " + easy.length + " images the AI recommends approving? Have you looked at them?")) decide(easy.map((r) => r.id), "approved"); };
+  document.querySelectorAll("[data-act]").forEach((b) => (b.onclick = () => act(b.dataset.act, b.dataset.id)));
+}
+
+function item(r, url) {
+  const s = r.s, flags = s ? Object.keys(s.flags || {}).filter((k) => s.flags[k]).map((k) => `<span>${esc(NICE[k] || k)}</span>`).join("") : "";
+  return `<div class="item"><div>${url ? `<a href="${esc(url)}" target="_blank" rel="noopener"><img src="${esc(url)}" alt="${esc(r.title)}"></a>` : "(no image)"}</div>
+<div><span class="tag ${esc(r.label)}">${esc(({ approve: "Approve", needs_look: "Needs a look", reject: "Reject", none: "To review" })[r.label])}</span> <b>${esc(r.title || "Untitled")}</b>
+<div class="sm">member ${esc(r.user_id.slice(0, 8))} · ${esc(new Date(r.created_at).toLocaleString())}</div>
+${s ? `<p>${esc(s.description || "")}</p><ul>${(s.reasons || []).map((x) => "<li>" + esc(x) + "</li>").join("")}</ul><div class="flags">${flags}</div>` : ""}
+<div class="bar">${r.status !== "approved" ? `<button class="main" data-act="approve" data-id="${esc(r.id)}">Approve</button>` : ""}${r.status !== "rejected" ? `<button class="bad" data-act="reject" data-id="${esc(r.id)}">Reject</button>` : ""}
+<button class="bad" data-act="ban" data-id="${esc(r.id)}">Reject and ban member</button></div></div></div>`;
+}
+
+async function dropFiles(list) {
+  const paths = list.map((r) => r.user_id + "/" + r.id + ".jpg");
+  for (let i = 0; i < paths.length; i += 100) await sb.storage.from("uploads").remove(paths.slice(i, i + 100));
+}
+async function decide(ids, status) {
+  if (status === "rejected") await dropFiles(rows.filter((r) => ids.includes(r.id)));
+  const r = await sb.from("uploads").update({ status, reviewed_at: new Date().toISOString() }).in("id", ids);
+  if (r.error) alert("Could not save: " + r.error.message); else load();
+}
+async function act(a, id) {
+  const row = rows.find((r) => r.id === id);
+  if (a === "approve") return decide([id], "approved");
+  if (a === "reject") return decide([id], "rejected");
+  if (a === "ban") {
+    if (!confirm("Ban this member and reject all their uploads? They will not be able to upload again.")) return;
+    const b = await sb.from("bans").upsert({ user_id: row.user_id, reason: "Rejected upload " + id });
+    if (b.error) { alert(b.error.message); return; }
+    const all = await sb.from("uploads").select("id,user_id").eq("user_id", row.user_id);
+    await dropFiles(all.data || []);
+    const u = await sb.from("uploads").update({ status: "rejected", reviewed_at: new Date().toISOString() }).eq("user_id", row.user_id);
+    if (u.error) alert(u.error.message); else load();
+  }
+}
+</script>
+</body></html>
