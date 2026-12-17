@@ -138,8 +138,8 @@
 
   function uploadsHTML() {
     const ups = P().uploads(), max = P().myMax;
-    const add = `<button class="btn main" type="button" data-ap="upadd">＋ Add my painting</button>`;
-    if (!ups.length) return `<div class="ap-empty"><span>You have not added any pictures yet. Photos and scans of your own work can be hung in your galleries.</span>${add}</div>`;
+    const add = `<button class="btn main" type="button" data-ap="upadd">＋ Add to this device only</button>`;
+    if (!ups.length) return `<div class="ap-empty"><span>Nothing kept on this device yet.</span>${add}</div>`;
     return `<div class="ap-ups">` + ups.map((r) => `<div class="ap-up"><button class="pic" type="button" data-ap="upedit" data-id="${esc(r.id)}" aria-label="Edit details of ${esc(r.t)}"><img src="${th(r.id)}" alt="" loading="lazy" decoding="async"></button><b>${esc(r.t)}</b><small>${esc(r.a || "")}</small><div class="ap-btns"><button class="btn sm" type="button" data-ap="upedit" data-id="${esc(r.id)}">Details</button><button class="btn sm warn" type="button" data-ap="updel" data-id="${esc(r.id)}">Remove</button></div></div>`).join("") + `</div><div class="ap-btns" style="margin-top:14px">${add}<span class="sub" style="margin:0;align-self:center">${ups.length} of ${max}</span></div>`;
   }
 
@@ -192,7 +192,7 @@ ${gals ? `<div class="ap-btns" style="margin-top:14px"><button class="btn" type=
 <section id="apFav" aria-labelledby="apFavT"><div class="sh"><h3 id="apFavT">Favourite paintings</h3><p>${favIds.length}</p></div>${favsHTML(favIds)}</section>
 <section id="apSent" aria-labelledby="apSentT"><div class="sh"><h3 id="apSentT">Galleries I have sent</h3><p>${sentN}</p></div><p class="sub">A private record of each gallery you made a share link for: who it was for, who it was from and the dedication. It is kept in this browser only.</p>${sentHTML()}</section>
 <section id="apFg" aria-labelledby="apFgT"><div class="sh"><h3 id="apFgT">Favourite galleries</h3><p>${fg}</p></div>${favGalsHTML()}</section>
-<section id="apUp" aria-labelledby="apUpT"><div class="sh"><h3 id="apUpT">My uploads</h3><p>${upN}</p></div><p class="sub">Your own pictures. They are kept in this browser only and are never added to shared links.</p>${uploadsHTML()}<div id="apSlotUploads" data-slot="uploads"></div></section>
+<section id="apUp" aria-labelledby="apUpT"><div class="sh"><h3 id="apUpT">My uploads</h3><p>${upN}</p></div><div id="apSlotUploads" data-slot="uploads"></div><h4 style="margin:22px 0 4px">Kept on this device only</h4><p class="sub">Pictures stored in this browser only, to hang in your galleries. They are never uploaded and never added to shared links.</p>${uploadsHTML()}</section>
 <section id="apNotes" aria-labelledby="apNT"><div class="sh"><h3 id="apNT">My notes</h3><p>${noteIds.length}</p></div><p class="sub">Introductions and hotspots you have written or changed.</p>${notesHTML(noteIds)}</section>
 ${slotsHTML()}${dangerHTML()}</div>`;
     host.scrollTop = keep;

@@ -81,7 +81,7 @@
     $("upGo").onclick = upload;
     modal.querySelectorAll("[data-del]").forEach((b) => (b.onclick = () => del(b.getAttribute("data-del"))));
   }
-  function close() { if (modal) { modal.remove(); modal = null; } }
+  function close() { if (modal) { modal.remove(); modal = null; } if (typeof window.renderAcctPage === "function") try { window.renderAcctPage(); } catch (e) {} }
   const status = (t) => { const e = $("upSt"); if (e) e.textContent = t; };
 
   async function upload() {
@@ -113,7 +113,7 @@
     await sb.storage.from("uploads").remove([uid + "/" + id + ".jpg"]);
     const r = await sb.from("uploads").delete().eq("id", id);
     if (r.error) { status("Could not delete: " + r.error.message); return; }
-    open();
+    if (modal) open(); else if (typeof window.renderAcctPage === "function") window.renderAcctPage();
   }
 
   // used by "Delete my account": remove every file first (database rows go with the account)
@@ -127,16 +127,22 @@
 
   window.GMUploads = { open, purge };
 
-  /* put a "Share-ready uploads" entry on the My account page (account-page.js calls this slot each time it draws) */
+  /* the account's own uploads, drawn at the top of the My uploads section on the My account page */
   window.GM_ACCT_SLOTS = window.GM_ACCT_SLOTS || {};
   const prev = window.GM_ACCT_SLOTS.uploads;
-  window.GM_ACCT_SLOTS.uploads = function (el, acct) {
+  window.GM_ACCT_SLOTS.uploads = async function (el, acct) {
     if (prev) try { prev(el, acct); } catch (e) {}
-    if (!el || !acct || !acct.user || !A()) return;
-    const d = document.createElement("div");
-    d.className = "ap-card";
-    d.innerHTML = '<h4>Pictures uploaded to your account</h4><p>Upload your own paintings and drawings to your account. They are private to you and are checked before anything could ever be shared.</p><div class="ap-btns"><button class="btn main sm" type="button">Open my account uploads</button></div>';
-    d.querySelector("button").onclick = open;
-    el.appendChild(d);
+    if (!el || !acct || !acct.user || !A()) {
+      if (el) el.innerHTML = '<p class="sub">Sign in to upload pictures to your account. They are private to you and are looked at by a person before anything could be shared.</p>';
+      return;
+    }
+    el.innerHTML = '<h4 style="margin:0 0 4px">In your account</h4><p class="sub">Pictures uploaded to your account are private to you. A person looks at each one; once approved it is marked Approved here.</p><p class="sub" data-load>Loading…</p>';
+    let data;
+    try { data = await list(); } catch (e) { if (el.isConnected) el.querySelector("[data-load]").textContent = "Account uploads are not available yet."; return; }
+    if (!el.isConnected) return;
+    const cards = data.rows.map((r) => `<div class="ap-up">${data.urls[r.id] ? `<img src="${esc(data.urls[r.id])}" alt="${esc(r.title || "Your upload")}" style="width:100%;height:110px;object-fit:cover;border-radius:8px">` : ""}<b>${esc(r.title || "Untitled")}</b><small>${esc(label[r.status] || r.status)}</small><div class="ap-btns"><button class="btn sm warn" type="button" data-up-del="${esc(r.id)}">Delete</button></div></div>`).join("");
+    el.querySelector("[data-load]").outerHTML = (cards ? `<div class="ap-ups">${cards}</div>` : '<p class="sub">Nothing uploaded to your account yet.</p>') + '<div class="ap-btns" style="margin-top:14px"><button class="btn main" type="button" data-up-add>＋ Upload a picture</button></div>';
+    el.querySelector("[data-up-add]").onclick = open;
+    el.querySelectorAll("[data-up-del]").forEach((b) => (b.onclick = () => del(b.getAttribute("data-up-del"))));
   };
 })();
