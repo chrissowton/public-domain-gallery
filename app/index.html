@@ -2275,7 +2275,8 @@ function dims(r,ST){if(r.cut)return{w:.95,h:2.4,f:0,m:0};// photo statue: a free
  const m=ST.mount?Math.max(.05,Math.min(.14,Math.min(w,h)*.17)):0;
  return{w,h,f,m}}
 const scaleDm=(dm,k)=>({w:dm.w*k,h:dm.h*k,f:dm.f*Math.max(.6,Math.min(1,k)),m:(dm.m||0)*k});
-const fitW=(dm,maxW,lab)=>{const extra=lab?LGAP+LBL:0;if(OW(dm)+extra<=maxW)return dm;return scaleDm(dm,Math.max(.2,(maxW-extra)/OW(dm)))};
+const fitW=(dm,maxW,lab)=>{const extra=lab?LGAP+LBL:0;if(OW(dm)+extra<=maxW)return dm;let k=Math.max(.02,(maxW-extra)/OW(dm)),d=scaleDm(dm,k);// the frame shrinks more slowly than the picture, so shrink again until the whole frame and label really fit
+ for(let n=0;n<60&&OW(d)+extra>maxW&&k>.02;n++){k=Math.max(.02,k*Math.max(.5,(maxW-extra)/OW(d))*.995);d=scaleDm(dm,k)}return d};
 const hangY=(dm,ST)=>ST.dado?Math.min(ST.H-.55-OH(dm)/2,Math.max(1.85,OH(dm)/2+1.2)):Math.max(1.6,OH(dm)/2+.45);
 const centreY=(dm,ST)=>ST.dado?Math.max(1.9,OH(dm)/2+1.2):Math.max(1.45,OH(dm)/2+.3);
 // Lay out one room. Positions: wall "L"|"R"|"E"; u = metres along the wall from the entrance end (for E: from the left corner); y = centre height.
@@ -2290,10 +2291,12 @@ function routeGeom(rooms,lays){let h=[0,1],o=[0,0],z0=0;const out=[];
  return out}
 function layoutRoom(R,gal,last){
  const offS=R.off&&R.off.length?new Set(R.off):null;let Rv=offS?Object.assign({},R,{items:R.items.filter(id=>!offS.has(id))}):R,flank=[];
- if(!R.pos){const cand=Rv.items.filter(id=>BY[id]&&!BY[id].sc&&!BY[id].cut);if(cand.length>=4){const ST0=roomST(Rv,gal),area=id=>{const d=dims(BY[id],ST0);return OW(d)*OH(d)};flank=cand.slice().sort((a,b)=>area(a)-area(b)).slice(0,2);Rv=Object.assign({},Rv,{items:Rv.items.filter(id=>!flank.includes(id))})}}
+ if(!R.pos){const cand=Rv.items.filter(id=>BY[id]&&!BY[id].sc&&!BY[id].cut);if(cand.length>=4){const ST0=roomST(Rv,gal),area=id=>{const d=dims(BY[id],ST0);return OW(d)*OH(d)};const ok=cand.filter(id=>{const a=BY[id].ar||.75;return a>=.45&&a<=2.2});// long scrolls and panoramas are too thin to hang beside a door
+   flank=(ok.length>=2?ok:cand).slice().sort((a,b)=>area(a)-area(b)).slice(0,2);Rv=Object.assign({},Rv,{items:Rv.items.filter(id=>!flank.includes(id))})}}
  const L=layoutRoom1(Rv,gal,last);
  if(flank.length===2){const ST=L.ST,W=L.W,first=!!isFirstRoom(R),bw=first?2.24:ST.door+.36,lab=L.lab?LGAP+LBL:0,out=[];
-  flank.forEach((id,i)=>{let dm=dims(BY[id],ST);const room=(W-bw)/2-.3-.15;if(OW(dm)>room)dm=scaleDm(dm,room/OW(dm));const sd=i?1:-1,u=W/2+sd*(bw/2+.15+OW(dm)/2);out.push({r:BY[id],dm,wall:"F",u,y:hangY(dm,ST)})});
+  flank.forEach((id,i)=>{const room=(W-bw)/2-.3-.15,dm=fitW(dims(BY[id],ST),room,L.lab),sd=i?1:-1;// the label sits on the +u side of its picture: for the left picture that is the doorway side, so the whole picture-and-label block is kept clear of the door casing and the side wall
+ const u=sd<0?W/2-(bw/2+.15)-lab-OW(dm)/2:W/2+(bw/2+.15)+OW(dm)/2;out.push({r:BY[id],dm,wall:"F",u,y:hangY(dm,ST)})});
   L.items=out.concat(L.items)}
  const L0=L,dr=doorOf(R,gal,last,L.ST);if(!dr)return L;L.door=dr;
  const lo=dr.u-dr.hw,hi=dr.u+dr.hw,LW=L.lab?LGAP+LBL:0;
@@ -2529,10 +2532,14 @@ function floorTex(kind,hex){const key="f"+kind+(hex||"");if(TX[key])return TX[ke
   if(hole){const p=new THREE.Path(),w=hole.w/2;p.moveTo(-w,0);p.lineTo(w,0);if(hole.arch){p.lineTo(w,hole.h-w);p.absarc(0,hole.h-w,w,0,Math.PI,false)}else{p.lineTo(w,hole.h);p.lineTo(-w,hole.h)}p.lineTo(-w,0);s.holes.push(p)}
   if(extra)for(const [x,y,w,h] of extra){const p=new THREE.Path();p.moveTo(x-w/2,y);p.lineTo(x+w/2,y);p.lineTo(x+w/2,y+h);p.lineTo(x-w/2,y+h);p.lineTo(x-w/2,y);s.holes.push(p)}
   const g=new THREE.ExtrudeGeometry(s,{depth:.2,bevelEnabled:false});const a=g.attributes.uv;for(let i=0;i<a.count;i++)a.setXY(i,a.getX(i)*UVK,a.getY(i)*UVK);return new THREE.Mesh(g,mat)}
- function textPlane(lines,w,h,S,font){const c=cnv(Math.round(w*S),Math.round(h*S)),g=c.getContext("2d");let y=S*.12;
-  for(const [t,sz,wt,col] of lines){g.font=`${wt} ${sz}px ${font||'"Instrument Sans",system-ui,sans-serif'}`;g.fillStyle=col;let line="";
-   for(const wd of String(t).split(" ")){const test=line?line+" "+wd:wd;if(g.measureText(test).width>c.width-S*.24&&line){g.fillText(line,S*.12,y+sz);y+=sz*1.25;line=wd}else line=test}
-   g.fillText(line,S*.12,y+sz);y+=sz*1.25+sz*.4}
+ function textPlane(lines,w,h,S,font,centre){const c=cnv(Math.round(w*S),Math.round(h*S)),g=c.getContext("2d"),F=font||'"Instrument Sans",system-ui,sans-serif',pad=S*.12,lim=c.width-2*pad;
+  // wrap each line to the width; if the wrapped text is too tall (or one word too wide) for the sign, shrink all the type together until it fits, so a long heading is never cut off
+  const lay=k=>{let y=pad,bot=0,ok=true;const out=[];for(const [t,sz0,wt,col] of lines){const sz=sz0*k;g.font=`${wt} ${sz}px ${F}`;let line="";const ls=[];
+    for(const wd of String(t).split(" ")){const test=line?line+" "+wd:wd;if(g.measureText(test).width>lim&&line){ls.push(line);line=wd}else line=test}ls.push(line);
+    for(const l of ls){if(g.measureText(l).width>lim)ok=false;out.push([l,sz,wt,col,y+sz]);y+=sz*1.25}bot=y-sz*.1;y+=sz*.4}
+   if(bot>c.height-pad*.3)ok=false;return{out,ok}};
+  let k=1,L=lay(1);while(!L.ok&&k>.25){k=Math.max(.25,k-.04);L=lay(k)}
+  for(const [l,sz,wt,col,y] of L.out){g.font=`${wt} ${sz}px ${F}`;g.fillStyle=col;g.fillText(l,centre?(c.width-g.measureText(l).width)/2:pad,y)}
   const t=new THREE.CanvasTexture(c);t.encoding=THREE.sRGBEncoding;t.anisotropy=8;
   return new THREE.Mesh(new THREE.PlaneGeometry(w,h),new THREE.MeshBasicMaterial({map:t,transparent:true,toneMapped:false}))}
  // wall label colours: a contrasting card, dark on light walls and light on dark walls
@@ -2807,7 +2814,7 @@ function floorTex(kind,hex){const key="f"+kind+(hex||"");if(TX[key])return TX[ke
   const c=Rm.items.filter(id=>BY[id]).length;
   const lightW=ST.wl!==undefined?ST.wl>.5:lum(col)>.5,ink=lightW?"#1d1710":"#f2eee6",sub=lightW?"#3b3125":"#e2d9c8",acc=lightW?"#7a5a1c":"#d4ab55";
   const isS=id=>BY[id]&&BY[id].ty==="Sculpture",ns=Rm.items.filter(isS).length,np=c-ns,cnt=[np?`${np} ${wkN(Rm.items.filter(id=>!isS(id)),np)}`:"",ns?`${ns} sculpture${ns>1?"s":""}`:""].filter(Boolean).join(" · ");
-  const wt2=textPlane([[`Room ${k+1}`,62,"600",acc],[Rm.name||`Room ${k+1}`,118,"600",ink]],2.5,.75,400);wt2.material.userData.own=1;wt2.material.userData.ownMap=1;
+  const wt2=textPlane([[`Room ${k+1}`,62,"600",acc],[Rm.name||`Room ${k+1}`,118,"600",ink]],3.4,.75,400,undefined,true);wt2.material.userData.own=1;wt2.material.userData.ownMap=1;
   // a sign never overlaps a painting: try the preferred spot, then other heights, sizes and positions along the wall
   const placeSign=(pl,bw,bh,wallK,xOf,rects,pref)=>{const hit=(cx,cy,w,h)=>rects.some(r=>cx+w/2>r.x0&&cx-w/2<r.x1&&cy+h/2>r.y0&&cy-h/2<r.y1),okc=(cx,cy,sc)=>{const w=bw*sc,h=bh*sc;return Math.abs(cx)+w/2<WD/2-.12&&cy+h/2<H-.06&&cy-h/2>.2&&!hit(cx,cy,w,h)};
    const cands=[pref];for(const sc of [pref[2],.45,.4,.35,.3])for(const y of [pref[1],2.2,H-.4,H-.75,1.1])for(let x=0;x<=WD/2-.5;x+=.2)for(const sg of(x?[1,-1]:[1]))cands.push([sg*x,y,sc]);
@@ -2815,8 +2822,8 @@ function floorTex(kind,hex){const key="f"+kind+(hex||"");if(TX[key])return TX[ke
   {const eT=lay.items.filter(x=>x.wall==="E").reduce((a,x)=>Math.max(a,x.y+OH(x.dm)/2),0),rE=lay.items.filter(x=>x.wall==="E").map(x=>({x0:x.u-WD/2-OW(x.dm)/2-.15,x1:x.u-WD/2+OW(x.dm)/2+.15,y0:x.y-OH(x.dm)/2-.15,y1:x.y+OH(x.dm)/2+.15}));
    if(!last&&!turn)rE.push({x0:-ST.door/2-.25,x1:ST.door/2+.25,y0:0,y1:ST.doorH+.15});
    wt2.position.z=z1+.212;
-   const pref=(!last&&!turn)?[0,Math.min(H-.22,(ST.doorH+.35+H)/2),.5]:!eT?[0,2.2,.7]:(eT+.65<H-.1)?[0,Math.min(H-.35,eT+.4),.5]:[WD/2-1.1,2.2,.5];
-   placeSign(wt2,2.5,.75,"E",null,rE,pref)}
+   const gapLo=ST.doorH+.18,gapHi=H-.28,hs=Math.min(String(Rm.name||"").length>20?.6:.5,Math.max(.3,(gapHi-gapLo-.04)/.75)),pref=(!last&&!turn)?[0,(gapLo+gapHi)/2,hs]:!eT?[0,2.2,.7]:(eT+.65<H-.1)?[0,Math.min(H-.35,eT+.4),hs]:[WD/2-1.1,2.2,hs];
+   placeSign(wt2,3.4,.75,"E",null,rE,pref)}
   scene.add(wt2);
   if(first){const ded=[gal.title||"A gallery",gal.forN?`For ${gal.forN}`:"",gal.fromN?`From ${gal.fromN}`:"",gal.ded||""].filter(Boolean);
    const dt=textPlane([[ded[0],96,"600",ink],...ded.slice(1).map(t=>[t,60,"400",acc])],3.2,1.6,400);dt.material.userData.own=1;dt.material.userData.ownMap=1;dt.position.z=z0-.212;dt.rotation.y=Math.PI;placeSign(dt,3.2,1.6,"F",null,lay.items.filter(x=>x.wall==="F").map(x=>({x0:WD/2-x.u-OW(x.dm)/2-.15,x1:WD/2-x.u+OW(x.dm)/2+.15,y0:x.y-OH(x.dm)/2-.15,y1:x.y+OH(x.dm)/2+.15})),[0,Math.min(H-.7,2.3),.7]);scene.add(dt)}
