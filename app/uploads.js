@@ -128,4 +128,17 @@
   }
 
   window.GMUploads = { open, purge };
+
+  /* put a "Share-ready uploads" entry on the My account page (account-page.js calls this slot each time it draws) */
+  window.GM_ACCT_SLOTS = window.GM_ACCT_SLOTS || {};
+  const prev = window.GM_ACCT_SLOTS.uploads;
+  window.GM_ACCT_SLOTS.uploads = function (el, acct) {
+    if (prev) try { prev(el, acct); } catch (e) {}
+    if (!el || !acct || !acct.user || !A()) return;
+    const d = document.createElement("div");
+    d.className = "ap-card";
+    d.innerHTML = '<h4>Pictures uploaded to your account</h4><p>Upload your own paintings and drawings to your account. They are private to you and are checked before anything could ever be shared.</p><div class="ap-btns"><button class="btn main sm" type="button">Open my account uploads</button></div>';
+    d.querySelector("button").onclick = open;
+    el.appendChild(d);
+  };
 })();

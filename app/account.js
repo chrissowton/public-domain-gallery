@@ -23,6 +23,7 @@
     d.style.cssText = "position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:10000;background:#1d1a16;color:#f3ece0;border:1px solid #d4af57;border-radius:10px;padding:10px 16px;font-size:14px";
     document.body.appendChild(d); setTimeout(() => d.remove(), 3000);
   };
+  const notify = () => { try { if (window.renderAcctPage && document.body.classList.contains("showAcct")) window.renderAcctPage(); } catch (e) {} };
   const jget = (k, d) => { try { const v = JSON.parse(LS.getItem(k) || "null"); return v == null ? d : v; } catch (e) { return d; } };
 
   /* ---------- hook: notice when the page saves one of the synced keys ---------- */
@@ -93,7 +94,7 @@
       console.warn("account sync", e);
       setStatus("Could not sync: " + ((e && e.message) || "network problem"));
     } finally {
-      busy = false;
+      busy = false; notify();
       if (again) { again = false; schedule(); }
     }
   }
@@ -117,6 +118,7 @@
     if (!dirty) return false;
     const walk = $a("walk");
     if (walk && walk.classList.contains("show")) { say("Your account data was updated. Reload the page to see it."); return false; }
+    try { if (document.body.classList.contains("showAcct")) sessionStorage.setItem("gm-acct-view", "1"); } catch (e) {}
     say("Loaded your account's saved items");
     setTimeout(() => location.reload(), 900);
     return true;
@@ -139,7 +141,7 @@
         setTimeout(async () => {
           if (user && user.id !== was) { await loadPlan(); syncNow(); }
           if (!user) { plan = "free"; }
-          paintButton(); if (modal) openModal();
+          paintButton(); if (modal) openModal(); notify();
         }, 0);
       });
       const { data } = await sb.auth.getSession();
@@ -150,7 +152,7 @@
         history.replaceState(null, "", u.pathname + (u.search || "") + u.hash);
       }
       if (user) { await loadPlan(); syncNow(); }
-      paintButton();
+      paintButton(); notify();
     });
     booting.catch((e) => { booting = null; say(e.message); });
     return booting;
@@ -175,9 +177,12 @@
   btn.className = "btn"; btn.id = "acctBtn"; btn.type = "button";
   const hdr = $a("langSel");
   if (hdr && hdr.parentNode) hdr.parentNode.insertBefore(btn, hdr); else (document.querySelector("header") || document.body).appendChild(btn);
-  function paintButton() { btn.textContent = user ? "Account" : "Sign in"; btn.title = user ? user.email || "Your account" : "Save favourites and galleries to an account"; }
+  function paintButton() { btn.textContent = "My account"; btn.title = user ? user.email || "Your account" : "Your galleries and favourites, and signing in"; }
   paintButton();
-  btn.onclick = async () => { openModal(); if (!sb) { try { await boot(); } catch (e) {} } };
+  btn.onclick = async () => {
+    if (window.GMPage) { window.GMPage.setTab("acct"); if (!sb) { try { await boot(); } catch (e) {} } return; }
+    openModal(); if (!sb) { try { await boot(); } catch (e) {} }
+  };
 
   function setStatus(t) { status = t; const e = $a("acctSt"); if (e) e.textContent = t; }
 
@@ -216,8 +221,8 @@
     clearTimeout(timer);
     try { await sb.auth.signOut(); } catch (e) {}
     rawSet.call(LS, SNAP, "{}");
-    if (clear) { ["gm-favs", "gm-favgal", "gm-gals", "gm-draft", "gm-studio"].forEach((k) => LS.removeItem(k)); location.reload(); return; }
-    user = null; paintButton(); if (modal) { modal.remove(); modal = null; } say("Signed out");
+    if (clear) { try { if (document.body.classList.contains("showAcct")) sessionStorage.setItem("gm-acct-view", "1"); } catch (e) {} ["gm-favs", "gm-favgal", "gm-gals", "gm-draft", "gm-studio"].forEach((k) => LS.removeItem(k)); location.reload(); return; }
+    user = null; paintButton(); if (modal) { modal.remove(); modal = null; } say("Signed out"); notify();
   }
 
   async function downloadData() {
@@ -228,15 +233,23 @@
     setTimeout(() => URL.revokeObjectURL(a.href), 4000);
   }
 
-  async function deleteAccount() {
-    if (!confirm("Delete your account and everything saved to it on our servers? This cannot be undone.")) return;
+  async function deleteAccount(skipConfirm) {
+    if (!skipConfirm && !confirm("Delete your account and everything saved to it on our servers? This cannot be undone.")) return;
     clearTimeout(timer);
     try { if (window.GMUploads) await window.GMUploads.purge(); } catch (e) { console.warn("upload cleanup", e); }
     const r = await sb.rpc("delete_my_account");
     if (r.error) { setStatus("Could not delete: " + r.error.message); return; }
     try { await sb.auth.signOut(); } catch (e) {}
-    rawSet.call(LS, SNAP, "{}"); user = null; paintButton(); if (modal) { modal.remove(); modal = null; } say("Your account was deleted");
+    rawSet.call(LS, SNAP, "{}"); user = null; paintButton(); if (modal) { modal.remove(); modal = null; } say("Your account was deleted"); notify();
   }
+
+  /* used by account-page.js (the "My account" view) */
+  window.GMAcct = {
+    get user() { return user; }, get plan() { return plan; }, get limit() { return LIMITS[plan] || LIMITS.free; },
+    get status() { return status; }, get ready() { return !!sb || !hasStoredSession(); },
+    openSignIn: () => { openModal(); if (!sb) boot().catch(() => {}); },
+    syncNow, signOut, downloadData, deleteAccount
+  };
 
   if (hasStoredSession() || new URL(location.href).searchParams.has("code")) boot();
 })();
