@@ -113,3 +113,6 @@ Instant gallery (2026-12-13): the Visit page has a Surprise Me! button under the
 
 ## Accounts (branch `accounts`, 2026-12-14, not deployed)
 Optional Supabase accounts (Google and email magic link) that sync favourites, favourite galleries, the visitor's own galleries (3 on the free plan) and studio notes. Inert until `app/account-config.js` is filled in. Files: `app/account.js` (sign-in UI and sync), `app/account-sync.js` (merge rules), `supabase/schema.sql`, `app/privacy.html` (draft), `docs/accounts-setup.md` (steps for the owner). Galleries now carry a `gid` (`ensureGids()` in index.html). Pictures added with "Add my painting" are never synced.
+
+## Floor plans (turns)
+Most galleries are one straight line of rooms. `LAYOUTS` in `scripts/galleries.py` sets `turn: "L"|"R"` on a room so the next room opens off that side wall (L, U, C and stepped plans). Run `python3 scripts/galleries.py` to rebuild `app/galleries.json`. The blueprint window (Gallery blueprint) shows the whole plan first, then each room.

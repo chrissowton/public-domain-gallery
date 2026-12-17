@@ -115,6 +115,25 @@ import galleries_large
 galleries_large.add(GAL,lib,tags,json.load(open('app/notes.json')))
 GAL=[g for g in GAL if sum(len(r['items']) for r in g['rooms'])>=6]
 for i,g in enumerate(GAL): g['id']=i
+# Floor plans. Most galleries run as one straight line of rooms; these turn instead. {gallery title: {room index: 'L' or 'R'}}:
+# the room after that one opens off its left or right side wall, so the route bends (L, U, C and stepped shapes) and the plan
+# has rooms going left and right. The engine and the blueprints already draw turns; check_layouts in the PR notes lists overlap checks.
+LAYOUTS={
+ 'The Meridian Gallery':{3:'L'},                              # L shape: the old masters, then a wing for the modern rooms
+ 'The Northgate Collection':{1:'R'},                          # a bend to the right after the Dutch and Spanish room
+ 'The Seine Pavilion':{0:'L'},
+ 'The Dutch Golden Age Room':{0:'R',1:'L'},                   # stepped: right, then back to forward
+ 'The Portrait Gallery of Europe':{1:'L',2:'L'},              # U shape
+ 'The Landscape Gallery':{0:'L',1:'R'},
+ 'The Atlas Collection':{3:'L',5:'R'},                        # forward, left wing, then forward again
+ 'East and West':{2:'L',4:'L'},                               # U shape: Japan and China, India and Persia, back through the West
+ 'Paint, Ink and Gold':{1:'R',3:'L',5:'R'},                   # a stepped snake
+ 'The Human Comedy':{3:'R',5:'R'},                            # C shape
+}
+for g in GAL:
+    for k,t in LAYOUTS.get(g['title'],{}).items():
+        assert k<len(g['rooms'])-1,(g['title'],k)
+        g['rooms'][k]['turn']=t
 json.dump(GAL,open('app/galleries.json','w'),ensure_ascii=False,separators=(',',':'))
 for g in GAL:print(g['id'],g['title'],[len(r['items']) for r in g['rooms']])
 print(len(GAL))
