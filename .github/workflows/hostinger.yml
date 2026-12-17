@@ -1,7 +1,7 @@
 name: Deploy to Hostinger
 
 # Uploads over FTPS with lftp, so it works on any Hostinger plan (no SSH needed).
-# Images: only files whose size differs are uploaded. Other files are re-sent (small).
+# Images and the generated art/ and artists/ pages: only files whose size differs are uploaded. Other files are re-sent (small).
 # Nothing is ever deleted on the server.
 # Repo secrets: HOSTINGER_FTP_HOST, HOSTINGER_FTP_USER, HOSTINGER_FTP_PASSWORD, HOSTINGER_FTP_DIR
 # When it runs: ONLY when started by hand (Actions tab > Deploy to Hostinger > Run workflow).
@@ -28,6 +28,11 @@ jobs:
       - run: pip install pillow
       - run: python scripts/build_pages.py
       - run: python scripts/check_site.py _site
+      - name: Build search-engine pages (artists, paintings, sitemap, robots)
+        run: |
+          python scripts/build_seo.py
+          python scripts/check_seo.py _site
+          du -sh _site/art _site/artists; find _site/art _site/artists -type f | wc -l
       - name: Write version marker and check whether live is already current
         id: check
         run: |
@@ -74,7 +79,9 @@ jobs:
           set net:idle 30
           set cmd:fail-exit true
           mirror -R --ignore-time --parallel=2 --verbose=1 _site/img "$D/img"
-          mirror -R --parallel=2 --exclude-glob .nojekyll --exclude-glob img/ --verbose=1 _site "$D"
+          mirror -R --ignore-time --parallel=4 --verbose=1 _site/art "$D/art"
+          mirror -R --ignore-time --parallel=4 --verbose=1 _site/artists "$D/artists"
+          mirror -R --parallel=2 --exclude-glob .nojekyll --exclude-glob img/ --exclude-glob art/ --exclude-glob artists/ --verbose=1 _site "$D"
           bye
           EOF
           # A dropped connection is retried; each attempt resumes (only missing/changed files are sent).

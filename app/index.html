@@ -7,6 +7,10 @@
 <link rel="icon" type="image/svg+xml" href="img/logo/favicon.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="img/logo/favicon-32.png">
 <link rel="apple-touch-icon" href="img/logo/apple-touch-icon.png">
+<meta name="description" content="Choose from over 10,000 public-domain paintings, from Botticelli and Vermeer to Van Gogh and Hokusai, hang them in your own rooms, and walk through your gallery in 3D.">
+<link rel="canonical" href="https://makeyourown.gallery/">
+<meta property="og:site_name" content="makeyourown.gallery"><meta property="og:type" content="website"><meta property="og:title" content="makeyourown.gallery: make your own 3D art gallery"><meta property="og:description" content="Choose from over 10,000 public-domain paintings, from Botticelli and Vermeer to Van Gogh and Hokusai, hang them in your own rooms, and walk through your gallery in 3D."><meta property="og:url" content="https://makeyourown.gallery/"><meta property="og:image" content="https://makeyourown.gallery/img/og-home.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="makeyourown.gallery: make your own 3D art gallery"><meta name="twitter:description" content="Choose from over 10,000 public-domain paintings, from Botticelli and Vermeer to Van Gogh and Hokusai, hang them in your own rooms, and walk through your gallery in 3D."><meta name="twitter:image" content="https://makeyourown.gallery/img/og-home.jpg">
 <meta name="claude:search" content="makeyourown.gallery: choose from 400 public-domain paintings, from Botticelli and Vermeer to Van Gogh, arrange them in coloured rooms, add a dedication, then walk through your own 3D gallery and send it to someone. Each wall sign shows the painting's details on hover. Like a virtual museum or pocket gallery you curate yourself.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -718,7 +722,7 @@ body.showVisit #visit{display:flex}
      <div id="rp"></div></div>
     </section>
     <span id="gsum" hidden></span>
-    <p class="foot"><button type="button" id="crLink" class="crl">Sources and credits</button></p>
+    <p class="foot"><button type="button" id="crLink" class="crl">Sources and credits</button> · <a href="artists/" style="color:inherit">Browse artists</a></p>
    </div>
   </section>
  </main>
@@ -747,7 +751,7 @@ body.showVisit #visit{display:flex}
   <input id="shareLink" readonly aria-label="Gallery link">
   <p id="shWarn" hidden>Paintings you added yourself are not included for other people: they are kept only on this device and a link cannot carry them.</p>
   <p>The person you send it to needs to be able to open this page. Share the page from its Share menu first: a public link for people outside your organisation.</p>
-  <div class="row"><button class="btn" id="shClose">Close</button><button class="btn main" id="shCopy">Copy link</button></div>
+  <div class="row"><button class="btn" id="shClose">Close</button><button class="btn" id="shNative" hidden>Share…</button><button class="btn main" id="shCopy">Copy link</button></div>
  </div>
 </div>
 
@@ -2016,6 +2020,7 @@ $("shareBtn").onclick=async()=>{const code=await pack();logSent(code);try{histor
  $("shareLink").value=(BASE_URL.startsWith("http")?BASE_URL:"")+"#"+code;$("shWarn").hidden=!G.rooms.some(R=>R.items.some(id=>BY[id]&&BY[id].u));$("shareM").classList.add("show");$("shCopy").focus()};
 $("shClose").onclick=()=>$("shareM").classList.remove("show");
 $("shareM").onclick=e=>{if(e.target.id==="shareM")$("shareM").classList.remove("show")};
+if(navigator.share)$("shNative").hidden=false;$("shNative").onclick=()=>{navigator.share({title:G.title||"My gallery on makeyourown.gallery",text:"Walk through my 3D gallery of public-domain paintings",url:$("shareLink").value}).catch(()=>{})};
 $("shCopy").onclick=async()=>{const v=$("shareLink").value;try{await navigator.clipboard.writeText(v);toast("Link copied")}catch(e){$("shareLink").select();toast("Select the link and copy it")}};
 
 // ---------- room settings and drag-and-drop wall arranging ----------
