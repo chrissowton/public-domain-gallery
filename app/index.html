@@ -661,7 +661,7 @@ body.showVisit #visit{display:flex}
      <span class="fw ms" id="fwAr"><button type="button" class="msb" id="fAr" aria-haspopup="true" aria-expanded="false" aria-label="Artist (you can pick several)">All artists</button><div class="msp" id="pAr" hidden><input class="msq" type="search" placeholder="Find…" aria-label="Find in list"><div class="msl"></div></div><button class="fx" type="button" data-clr="ar" aria-label="Clear artist filter">✕</button></span>
      <span class="fw ms" id="fwCo"><button type="button" class="msb" id="fCo" aria-haspopup="true" aria-expanded="false" aria-label="Collection: the museum or gallery where it is normally hung (you can pick several)" title="The museum or gallery where each painting is normally hung">All collections</button><div class="msp" id="pCo" hidden><input class="msq" type="search" placeholder="Find…" aria-label="Find in list"><div class="msl"></div></div><button class="fx" type="button" data-clr="co" aria-label="Clear collection filter">✕</button></span>
      <span class="fw ms" id="fwKw"><button type="button" class="msb" id="fKw" aria-haspopup="true" aria-expanded="false" aria-label="Keyword (you can pick several)">All keywords</button><div class="msp" id="pKw" hidden><input class="msq" type="search" placeholder="Find…" aria-label="Find in list"><div class="msl"></div></div><button class="fx" type="button" data-clr="kw" aria-label="Clear keyword filter">✕</button></span>
-     <button class="chip" id="fAddMy" title="Upload a painting of your own, add notes and hotspots. It stays on your device.">⬆ Upload my own painting</button><button class="chip" id="fRec" aria-pressed="false" aria-controls="rec" title="Type some words and get the paintings that match them best">✨ Find by words</button>
+     <button class="chip" id="fAddMy" title="Upload a picture of your own to your account. A person checks it first and it is private to you.">⬆ Upload a picture</button><button class="chip" id="fRec" aria-pressed="false" aria-controls="rec" title="Type some words and get the paintings that match them best">✨ Find by words</button>
     </div>
     <div id="rec" hidden>
      <label for="rq">Type some words or names, separated by commas. We search titles, artists, descriptions and every close-up note, and show the best matches.</label>
@@ -741,7 +741,6 @@ body.showVisit #visit{display:flex}
  <div id="apF" class="apf"></div>
  <div id="apGrid"></div>
 </div></div>
-<div class="modal" id="um" role="dialog" aria-modal="true" aria-labelledby="umT"><div class="box" id="umBox" style="max-height:92vh;overflow-y:auto"></div></div>
 <div class="modal" id="sm" role="dialog" aria-modal="true" aria-labelledby="smT"><div class="box" id="smBox"></div></div>
 <div class="modal" id="hm" role="dialog" aria-modal="true" aria-labelledby="hmT"><div class="box" id="hmBox"></div></div>
 <div class="modal" id="shareM" role="dialog" aria-modal="true" aria-labelledby="shH">
@@ -749,7 +748,7 @@ body.showVisit #visit{display:flex}
   <h2 id="shH">Send your gallery</h2>
   <p>This link opens your gallery exactly as you hung it, starting at the entrance.</p>
   <input id="shareLink" readonly aria-label="Gallery link">
-  <p id="shWarn" hidden>Paintings you added yourself are not included for other people: they are kept only on this device and a link cannot carry them.</p>
+  <p id="shWarn" hidden>Pictures you uploaded are private to you, so a link to this gallery does not include them. Other people will see that space empty.</p>
   <p>The person you send it to needs to be able to open this page. Share the page from its Share menu first: a public link for people outside your organisation.</p>
   <div class="row"><button class="btn" id="shClose">Close</button><button class="btn" id="shNative" hidden>Share…</button><button class="btn main" id="shCopy">Copy link</button></div>
  </div>
@@ -1037,18 +1036,11 @@ function downloadJSON(name,obj){const a=document.createElement("a");a.href=URL.c
 const stamp=()=>new Date().toISOString().slice(0,10);
 const b64Of=b=>new Promise((ok,no)=>{const f=new FileReader();f.onload=()=>ok(f.result);f.onerror=()=>no(f.error);f.readAsDataURL(b)});
 async function exportStudio(ids){const st={};for(const id of ids||Object.keys(STUDIO))if(STUDIO[id])st[id]=STUDIO[id];
- const pa=[];try{const all=await myAll();for(const o of all||[])if(!ids||ids.includes(o.id))pa.push({id:o.id,t:o.t,a:o.a,d:o.d,yr:o.yr,md:o.md,h:o.h,w:o.w,added:o.added,img:await b64Of(o.blob)})}catch(e){}
+ const pa=[];
  downloadJSON(`gallery-studio-${stamp()}.json`,{app:"gallery-maker-studio",version:1,exported:new Date().toISOString(),favourites:ids?[]:[...FAVS],studio:st,paintings:pa})}
 async function importStudio(text){let o;try{o=JSON.parse(text)}catch(e){return"That file is not a studio file."}
  if(!o||o.app!=="gallery-maker-studio"||typeof o.studio!=="object")return"That file is not a studio file.";
- let pAdded=0,pSkip=0;for(const p of Array.isArray(o.paintings)?o.paintings:[]){
-  try{if(!p||!UIDRE.test(String(p.id))||BY[p.id])continue;if(myCount()>=MY_MAX){pSkip++;continue}
-   if(typeof p.img!=="string"||p.img.length>14e6||!/^data:image\/(jpeg|png|webp);base64,[A-Za-z0-9+\/=]+$/.test(p.img)){pSkip++;continue}
-   const t=myStr(p.t,90);if(!t){pSkip++;continue}
-   const blob=await (await fetch(p.img)).blob(),im=await myResize(new File([blob],"p.jpg",{type:blob.type}));
-   const yrm=myStr(p.d,30).match(/-?\d{3,4}/),h=myNum(p.h,1,2000),w=myNum(p.w,1,2000),rec={id:p.id,t,a:myStr(p.a,60),d:myStr(p.d,30),yr:yrm?+yrm[0]:null,md:myStr(p.md,60),h:h&&w?h:null,w:h&&w?w:null,iw:im.iw,ih:im.ih,blob:im.blob,thumb:im.thumb,added:clampN(p.added,0,9e15,Date.now())};
-   await myPut(rec);myApply(rec);pAdded++}catch(e){pSkip++}}
- if(pAdded)myRefresh();
+ let pAdded=0,pSkip=0;
  let added=0,newer=0,kept=0,skipped=0;for(const [id,v] of Object.entries(o.studio||{})){if(!BY[id]){skipped++;continue}const c=cleanStudio(v);if(!c){skipped++;continue}
   const mine=STUDIO[id];if(!mine){STUDIO[id]=c;added++}else if(c.t>mine.t){STUDIO[id]=c;newer++}else kept++}
  let fv=0;if(Array.isArray(o.favourites))for(const id of o.favourites)if(BY[id]&&!FAVS.has(id)){FAVS.add(id);fv++}
@@ -1057,13 +1049,13 @@ function renderSM(msg){const ids=Object.keys(STUDIO).filter(id=>BY[id]).sort((a,
  $("smBox").innerHTML=`<h2 id="smT">Backup &amp; restore</h2><p>Your own introductions and hotspots, and your favourites. They are kept in this browser on this device. They stay until you clear this browser's site data, so use <b>Export</b> to keep a copy and to move them to another device. There is no account.</p>
  ${msg?`<p class="hmn">${esc(msg)}</p>`:""}
  <div class="smlist">${ids.length?ids.map(id=>`<div class="smrow"><div><b>${esc(BY[id].t)}</b><small>${esc(BY[id].a||"")} · edited ${esc(new Date(STUDIO[id].t).toLocaleDateString())} · ${STUDIO[id].spots.length} hotspot${STUDIO[id].spots.length===1?"":"s"}</small></div><button type="button" class="btn" data-smopen="${esc(id)}">Open</button><button type="button" class="btn" data-smdel="${esc(id)}" aria-label="Delete">🗑</button></div>`).join(""):`<p class="edhint">Nothing here yet. Open a painting and press “✎ Studio”.</p>`}</div>
- <p>${FAVS.size} favourite${FAVS.size===1?"":"s"} saved. ${myCount()} of your own painting${myCount()===1?"":"s"} (the pictures too are kept only in this browser and are included in Export).</p>
- <div class="row" style="justify-content:flex-start"><button type="button" class="btn" id="smAddMy">＋ Add my painting</button><button type="button" class="btn main" id="smExp"${ids.length||FAVS.size||myCount()?"":" disabled"}>⬇ Export everything</button><label class="btn" for="smFile" style="display:inline-flex;align-items:center;cursor:pointer">⬆ Import a file</label><input type="file" id="smFile" accept=".json,application/json" hidden><button type="button" class="btn" id="smClose" style="margin-left:auto">Close</button></div>`}
+ <p>${FAVS.size} favourite${FAVS.size===1?"":"s"} saved.</p>
+ <div class="row" style="justify-content:flex-start"><button type="button" class="btn" id="smAddMy">＋ Upload a picture</button><button type="button" class="btn main" id="smExp"${ids.length||FAVS.size||myCount()?"":" disabled"}>⬇ Export everything</button><label class="btn" for="smFile" style="display:inline-flex;align-items:center;cursor:pointer">⬆ Import a file</label><input type="file" id="smFile" accept=".json,application/json" hidden><button type="button" class="btn" id="smClose" style="margin-left:auto">Close</button></div>`}
 function openSM(msg){renderSM(msg);$("sm").classList.add("show")}
 $("fStudio").onclick=()=>openSM();
 $("sm").addEventListener("click",e=>{const t=e.target;if(t===$("sm")||t.closest("#smClose")){$("sm").classList.remove("show");return}
  if(t.closest("#smExp")){exportStudio();return}
- if(t.closest("#smAddMy")){$("sm").classList.remove("show");openUM();return}
+ if(t.closest("#smAddMy")){$("sm").classList.remove("show");openMyUploads();return}
  const o=t.closest("[data-smopen]");if(o){$("sm").classList.remove("show");openLC(o.dataset.smopen,-1);return}
  const d=t.closest("[data-smdel]");if(d){if(!d.dataset.sure){d.dataset.sure=1;d.textContent="Sure?";return}delete STUDIO[d.dataset.smdel];syncNote(d.dataset.smdel);saveStudio();renderSM();renderGrid();updStN()}});
 $("sm").addEventListener("change",e=>{if(e.target.id!=="smFile"||!e.target.files[0])return;const f=e.target.files[0];if(f.size>80e6){renderSM("That file is too large.");return}
@@ -1078,7 +1070,7 @@ function lcInfoHTML(id){const r=BY[id],n=NOTES[id],life=(r.ab||r.ad)?` (${esc(r.
  const head=`<h2>${esc(r.t)}</h2><div class="who">${esc(r.a||"Unknown artist")}${life}</div><div class="meta">${esc([r.d,(r.c||[])[0]].filter(Boolean).join(" · "))}</div><div id="lcAct"><button type="button" id="lcFav" aria-pressed="false">♡ Favourite</button><button type="button" id="lcStudio">✎ ${r.u?"Edit notes":mine?"Edit in studio":"Studio"}</button>${r.u?`<button type="button" id="lcMyEdit">🖼 Details</button>`:""}<button type="button" id="lcPrint">🖨 Print</button><button type="button" id="lcShare" aria-haspopup="true">↗ Share</button><div id="shMenu" role="menu"></div></div>`;
  if(EDIT)return head+lcEditorHTML();
  const stud=r.u?"":(mine||shared)?`<div class="stud"><div class="studt">${shared&&!VIEWSTD.has(id)?`Shared studio version${SHARED.note.author?" by "+esc(SHARED.note.author):""}`:mine?"Your studio version":"Standard notes"}</div><p>${shared&&!VIEWSTD.has(id)?"Written by someone else, not the standard notes.":showing?"Written by you. Only you see it unless you share it.":"The standard notes are showing."}</p><div class="seg2"><button type="button" data-view="std" aria-pressed="${!showing}">Standard notes</button><button type="button" data-view="mine" aria-pressed="${!!showing}">${shared&&!mine?"Shared version":"Your version"}</button></div>${shared&&!mine&&showing?`<button type="button" class="stbtn" data-savesh="1">Save a copy to my studio</button>`:""}</div>`:"";
- const scn=r.u?`<p class="scn">🖼 One of your own paintings. The picture is kept only in this browser on this device. It is not uploaded or published.</p>`:r.sc?`<p class="scn">🗿 A sculpture, shown from the front. The markers point to features of the figure as seen from this side; in a gallery room you can walk all the way round it in 3D.</p>`:"";
+ const scn=r.u?`<p class="scn">🖼 One of your uploads. Only you can see it, and a link to your gallery does not carry it.</p>`:r.sc?`<p class="scn">🗿 A sculpture, shown from the front. The markers point to features of the figure as seen from this side; in a gallery room you can walk all the way round it in 3D.</p>`:"";
  return head+scn+stud+(n?(n.about?`<div class="about">${n.about.split("\n").map(p=>`<p>${esc(p)}</p>`).join("")}</div>`:"")+(n.spots.length?`<h3>Details: click one, or a marker on the painting</h3><div class="dl">${n.spots.map((sp,i)=>`<button data-i="${i}"><i>${i+1}</i><div><b>${esc(sp.t||"Hotspot "+(i+1))}</b><span>${esc(sp.d)}${nxBtn(i,n.spots.length)}</span></div></button>`).join("")}</div>`:"")+(n.src&&n.src.length?`<div class="det">${srcBlock(n)}</div>`:""):`<p class="lcnone">Zoom in with the mouse wheel, by pinching, or with the + button, and drag to move around. Press “✎ Studio” to add your own notes and hotspots.</p>`)}
 function lcMarkers(){const n=NOTES[LC.id];
  $("lcMk").innerHTML=n?n.spots.map((sp,i)=>`<button class="mk" data-i="${i}" style="left:${sp.x*100}%;top:${sp.y*100}%" aria-label="${esc(sp.t)}">${i+1}</button>`).join(""):"";
@@ -1107,7 +1099,6 @@ $("lcInfo").addEventListener("input",e=>{if(!EDIT)return;const t=e.target,sp=t.c
  if(t.classList.contains("edt")||t.classList.contains("edd"))lcEdRefresh(false)});
 $("lcInfo").addEventListener("click",e=>{const t=e.target;
  if(t.closest("#lcStudio")){lcMin(false);if(!EDIT)lcEdit();return}
- if(t.closest("#lcMyEdit")){openUM(LC.id);return}
  const v=t.closest("[data-view]");if(v){const id=LC.id;if(v.dataset.view==="std")VIEWSTD.add(id);else VIEWSTD.delete(id);syncNote(id);lcRender();lcSel(-1);return}
  if(t.closest("[data-savesh]")){const id=LC.id,o=cleanStudio(Object.assign({},SHARED.note,{t:Date.now()}));if(o){STUDIO[id]=o;saveStudio();SHARED=null;VIEWSTD.delete(id);syncNote(id);lcRender();toast("Saved to your studio");renderGrid()}return}
  if(!EDIT)return;const d=EDIT.draft;
@@ -1140,7 +1131,7 @@ function printSheet(id){const r=BY[id],n=NOTES[id];if(!r)return;let el=$("printS
    <div class="pf">${srcs?`Sources: ${srcs}. `:""}${r.u?"Image: the owner’s own picture.":"Images: Wikimedia Commons (public domain)."} makeyourown.gallery, ${esc(BASE_URL)}</div>`;
   const im=el.querySelector("img"),go=()=>{setTimeout(()=>window.print(),150)};if(im.complete)go();else{im.onload=go;im.onerror=go}})}
 function shMenu(id){const r=BY[id],t=`${r.t}, ${r.a||"unknown artist"}`,u=paintURL(id),eu=encodeURIComponent(u),et=encodeURIComponent(t),m=BASE_URL+"img/"+id+".jpg";
- if(r.u)return `<button type="button" data-sh="studiofile">Download this painting and its notes (file)</button><p class="shn">A link cannot carry your picture, so only the file lets someone else see it. Only share work you have the right to show.</p>`;
+ if(r.u)return `<p class="shn">Your uploads are private to you for now, so they cannot be shared.</p>`;
  return (STUDIO[id]?`<button type="button" data-sh="studio">Copy link to my studio version</button><button type="button" data-sh="studiofile">Download my studio version (file)</button>`:"")+(navigator.share?`<button type="button" data-sh="native">Share…</button>`:"")+`<button type="button" data-sh="copy">Copy link</button>
  <a target="_blank" rel="noopener" href="https://bsky.app/intent/compose?text=${encodeURIComponent(t+" "+u)}">Bluesky</a>
  <a target="_blank" rel="noopener" href="https://twitter.com/intent/tweet?text=${et}&url=${eu}">X (Twitter)</a>
@@ -1350,7 +1341,7 @@ function renderGrid(reset){updCol();
  $("recMsg").textContent=F.rec?(gridList.length?`Showing the best ${gridList.length} of ${F.rec.found} painting${F.rec.found===1?"":"s"} that mention ${F.rec.terms.map(t=>"“"+t+"”").join(", ")}. Matching more of your words ranks higher.`:"Nothing matches those words with the filters you have set. Try other words or press Reset all."):"";const g=$("grid");
  if(reset){gridN=CHUNK;g.scrollTop=0}else gridN=Math.max(gridN,CHUNK);
  gridN=Math.min(gridN,gridList.length);const st=g.scrollTop;
- const bits=[];if(F.notes)bits.push("works you have written notes for");if(F.mine)bits.push("works in your gallery");if(F.my)bits.push("your own paintings");if(F.ty.length)bits.push(F.ty.join(" or ").toLowerCase());if(F.fav)bits.push("your favourites");if(F.rec)bits.unshift(`best matches for “${F.rec.terms.join(", ")}”`);if(F.q)bits.push(`matching “${F.q}”`);if(F.mv.length)bits.push(F.mv.join(" or "));if(F.ar.length)bits.push(F.ar.map(artLabel).join(" or "));if(F.co.length)bits.push(F.co.join(" or "));if(F.kw.length)bits.push(F.kw.join(" or "));if(F.y0!==null||F.y1!==null)bits.push($("tlTxt").textContent);
+ const bits=[];if(F.notes)bits.push("works you have written notes for");if(F.mine)bits.push("works in your gallery");if(F.my)bits.push("your uploads");if(F.ty.length)bits.push(F.ty.join(" or ").toLowerCase());if(F.fav)bits.push("your favourites");if(F.rec)bits.unshift(`best matches for “${F.rec.terms.join(", ")}”`);if(F.q)bits.push(`matching “${F.q}”`);if(F.mv.length)bits.push(F.mv.join(" or "));if(F.ar.length)bits.push(F.ar.map(artLabel).join(" or "));if(F.co.length)bits.push(F.co.join(" or "));if(F.kw.length)bits.push(F.kw.join(" or "));if(F.y0!==null||F.y1!==null)bits.push($("tlTxt").textContent);
  $("count").textContent=`${gridList.length} work${gridList.length===1?"":"s"}`+(bits.length?" · "+bits.join(" · "):"");
  {const h=$("fHang"),n=gridList.length;h.hidden=!n;h.textContent=n>CAP?`＋ Hang the first ${CAP} of these ${n} in a gallery…`:n===1?"＋ Hang this one in a gallery…":`＋ Hang all ${n} in a gallery…`}
  fsUpd();
@@ -3315,73 +3306,30 @@ async function roundPalette(body,finish,roundNo){
   if(i===right){over=true;b.classList.add(byArtist?"zok":"ok");body.querySelectorAll(".gcap").forEach(x=>x.hidden=false);const pts=Math.max(0,2-tries);
    finish(pts,2,`Right. The palette is from ${esc(r.t)} by ${esc(r.a)}${r.d?" ("+esc(r.d)+")":""}. Score: ${pts}.`)}
   else{tries++;b.dataset.used=1;b.classList.add(byArtist?"zbad":"bad");if(tries>=2){over=true;const c=body.querySelector(`[data-i="${right}"]`);c.classList.add(byArtist?"zok":"ok");body.querySelectorAll(".gcap").forEach(x=>x.hidden=false);finish(0,2,`Not this time. The palette is from ${esc(r.t)} by ${esc(r.a)}. Score: 0.`)}}}}
-// ---------- my own paintings: kept only in this browser (IndexedDB), never uploaded ----------
-const MY_MAX=30,UIDRE=/^U[0-9a-z]{6,16}$/,MTH={};let MYDB=null;
-const myStr=(v,m)=>String(v??"").replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f<>]/g,"").trim().slice(0,m);
-function myDB(){return MYDB||(MYDB=new Promise((ok,no)=>{try{const q=indexedDB.open("gm-mine",1);q.onupgradeneeded=()=>q.result.createObjectStore("p",{keyPath:"id"});q.onsuccess=()=>ok(q.result);q.onerror=()=>no(q.error);q.onblocked=()=>no(new Error("blocked"))}catch(e){no(e)}}))}
-const myTx=(mode,fn)=>myDB().then(db=>new Promise((ok,no)=>{const tx=db.transaction("p",mode);let res;const rq=fn(tx.objectStore("p"));if(rq)rq.onsuccess=()=>{res=rq.result};tx.oncomplete=()=>ok(res);tx.onerror=tx.onabort=()=>no(tx.error||new Error("failed"))}));
-const myAll=()=>myTx("readonly",s=>s.getAll()),myPut=r=>myTx("readwrite",s=>s.put(r)),myDel=id=>myTx("readwrite",s=>s.delete(id));
+// ---------- my uploads: pictures a signed-in member uploaded to their account and a person approved ----------
+// They are private to the member. The page asks Supabase for short-lived links to the pictures, so nothing here is public.
+const MY_MAX=100,UIDRE=/^U[0-9a-z]{6,16}$/,MTH={};
 const myCount=()=>LIB.reduce((n,r)=>n+(r.u?1:0),0);
-async function myResize(file){
- if(!/^image\//.test(file.type)&&!/\.(jpe?g|png|webp|gif|avif|bmp)$/i.test(file.name||""))throw new Error("That does not look like an image file.");
- if(file.size>30e6)throw new Error("That file is over 30 MB. Please use a smaller copy.");
- let bm;try{bm=await createImageBitmap(file,{imageOrientation:"from-image"})}catch(e){try{bm=await createImageBitmap(file)}catch(e2){throw new Error("This browser could not read that image. JPEG, PNG and WebP work everywhere.")}}
- const draw=(max,q)=>{const k=Math.min(1,max/Math.max(bm.width,bm.height)),w=Math.max(1,Math.round(bm.width*k)),h=Math.max(1,Math.round(bm.height*k)),c=document.createElement("canvas");c.width=w;c.height=h;const x=c.getContext("2d");x.fillStyle="#fff";x.fillRect(0,0,w,h);x.drawImage(bm,0,0,w,h);return new Promise((ok,no)=>c.toBlob(b=>b?ok({b,w,h}):no(new Error("The image could not be processed.")),"image/jpeg",q))};
- const big=await draw(2400,.88),sm=await draw(420,.8);if(bm.close)bm.close();return{blob:big.b,thumb:sm.b,iw:big.w,ih:big.h}}
-const myNum=(v,a,b)=>{v=parseFloat(String(v).replace(",","."));return Number.isFinite(v)&&v>=a&&v<=b?v:null};
-function myApply(rec){const old=BY[rec.id];if(old){const i=LIB.indexOf(old);if(i>=0)LIB.splice(i,1)}
- if(!MURL[rec.id]&&rec.blob)MURL[rec.id]=URL.createObjectURL(rec.blob);if(!MTH[rec.id]&&rec.thumb)MTH[rec.id]=TH[rec.id]=URL.createObjectURL(rec.thumb);else if(MTH[rec.id])TH[rec.id]=MTH[rec.id];
- const yr=Number.isFinite(rec.yr)?rec.yr:new Date().getFullYear();
- const r={id:rec.id,t:rec.t,a:rec.a,d:rec.d||"",u:true,p:"My paintings",c:["My paintings, kept on this device"],md:rec.md?[rec.md]:[],g:[],ar:+(rec.iw/rec.ih).toFixed(4),yr,y:(String(rec.d||"").match(/\d{3,4}/)||[""])[0],m:["My paintings"],k:["my painting"],sc:false,ty:"Paintings",mrec:{added:rec.added}};
- if(rec.h&&rec.w){r.h=rec.h;r.w=rec.w}
- r.s=[r.t,r.a,r.p,"my paintings","mine",r.md.join(" "),r.d].join(" ").toLowerCase();
- BY[r.id]=r;LIB.push(r);if(r.a&&!BY_ARTIST[r.a])BY_ARTIST[r.a]={ab:"",ad:""};return r}
-async function loadMine(){try{const all=await myAll();for(const rec of all||[])if(UIDRE.test(rec.id)&&rec.blob&&rec.thumb&&rec.t)myApply(rec)}catch(e){MYFAIL=true}}
-let MYFAIL=false;
-function myForget(id){const r=BY[id];if(r){const i=LIB.indexOf(r);if(i>=0)LIB.splice(i,1)}delete BY[id];delete TH[id];delete NOTES[id];delete STD[id];delete STUDIO[id];FAVS.delete(id);
- for(const u of [MURL[id],MTH[id]])if(u)URL.revokeObjectURL(u);delete MURL[id];delete MTH[id];delete IMU[id];
- for(const g of GALS)for(const R of g.rooms||[]){R.items=(R.items||[]).filter(x=>x!==id);if(R.pos)delete R.pos[id]}
- saveStudio();saveFavs();save()}
+function accApply(rec){const old=BY[rec.id];if(old){const i=LIB.indexOf(old);if(i>=0)LIB.splice(i,1)}
+ MURL[rec.id]=rec.full;MTH[rec.id]=TH[rec.id]=rec.thumb||rec.full;delete IMU[rec.id];
+ const yr=new Date(rec.added||Date.now()).getFullYear(),a=rec.a||"";
+ const r={id:rec.id,t:rec.t,a,d:"",u:true,acc:true,p:"My uploads",c:["My uploads"],md:[],g:[],ar:rec.ar>0?+rec.ar.toFixed(4):1,yr,y:"",m:["My uploads"],k:["my upload"],sc:false,ty:"Paintings",mrec:{added:rec.added}};
+ r.s=[r.t,r.a,"my uploads","mine"].join(" ").toLowerCase();BY[r.id]=r;LIB.push(r);return r}
+// remove the uploads from the page only; galleries keep their ids so a picture reappears when the account does
+function accDrop(){for(let i=LIB.length-1;i>=0;i--){const r=LIB[i];if(r.acc){LIB.splice(i,1);delete BY[r.id];delete TH[r.id];delete MURL[r.id];delete MTH[r.id];delete IMU[r.id]}}}
+let ACCSYNC=0,ACCAT=0;
+async function accSync(){const my=++ACCSYNC,U=window.GMUploads,A=window.GMAcct;
+ if(!U||!U.records||!A||!A.ready)return;
+ if(!A.user){if(LIB.some(r=>r.acc)){accDrop();myRefresh()}return}
+ let recs;try{recs=await U.records()}catch(e){return}
+ if(my!==ACCSYNC)return;
+ accDrop();for(const rec of recs)accApply(rec);ACCAT=Date.now();LIB.sort((x,y)=>x.yr-y.yr);myRefresh()}
+window.addEventListener("gm-account",()=>{accSync()});
+document.addEventListener("visibilitychange",()=>{if(!document.hidden&&ACCAT&&Date.now()-ACCAT>4*36e5)accSync()});
 function myRefresh(){updMyChip();refresh(true);renderPlan();if(window.renderAcctPage&&document.body.classList.contains("showAcct"))renderAcctPage()}
 function updMyChip(){updCol()}
-const UM={id:null,file:null,busy:false};
-function umHTML(msg){const r=UM.id?BY[UM.id]:null,rec=r||{},nm=(()=>{try{return localStorage.getItem("gm-studio-name")||""}catch(e){return""}})(),h=r&&r.h?r.h:"",w=r&&r.w?r.w:"";
- return `<h2 id="umT">${r?"Painting details":"Add my own painting"}</h2>
- <p class="umnote"><b>Stays on this device.</b> The picture is kept only in this browser. This site does not upload it, publish it or add it to the public library. Only add work you made yourself or have permission to show. A printout, a file you export or a screenshot sends the picture to whoever you give it to.</p>
- ${msg?`<p class="hmn">${esc(msg)}</p>`:""}
- ${r?"":`<label class="ef">Picture (JPEG, PNG or WebP)<input type="file" id="umFile" accept="image/*"></label><img id="umPrev" alt="" hidden>`}
- <label class="ef">Title<input id="umT1" maxlength="90" value="${esc(rec.t||"")}" placeholder="Title of the painting"></label>
- <div class="umrow"><label class="ef">Artist<input id="umA" maxlength="60" value="${esc(r?r.a:nm)}" placeholder="Your name"></label><label class="ef">Year or date<input id="umD" maxlength="30" value="${esc(rec.d||"")}" placeholder="e.g. 2024"></label></div>
- <label class="ef">Medium (optional)<input id="umM" maxlength="60" value="${esc((rec.md||[])[0]||"")}" placeholder="e.g. oil on canvas"></label>
- <div class="umrow"><label class="ef">Height, cm (optional)<input id="umH" inputmode="decimal" maxlength="6" value="${esc(h)}"></label><label class="ef">Width, cm (optional)<input id="umW" inputmode="decimal" maxlength="6" value="${esc(w)}"></label></div>
- <p class="edhint">Real sizes make it hang at the right scale in a gallery. Without them it hangs at about 1.2 m.</p>
- ${r?"":`<label class="ef">Introduction (optional)<textarea id="umI" rows="4" maxlength="2500" placeholder="Tell visitors about it. You can add hotspots next."></textarea></label>
- <label class="umck"><input type="checkbox" id="umOK"> I made this work, or I have permission to show it.</label>`}
- <div class="row" style="justify-content:flex-start;flex-wrap:wrap"><button type="button" class="btn main" id="umSave">${r?"Save details":"Add painting"}</button><button type="button" class="btn" id="umClose">Cancel</button>${r?`<button type="button" class="btn" id="umDel" style="margin-left:auto">🗑 Remove from this device</button>`:""}</div>`}
-function openUM(id,msg){UM.id=id||null;UM.file=null;UM.busy=false;if(!id&&myCount()>=MY_MAX){toast(`You can keep up to ${MY_MAX} of your own paintings here. Remove one first.`);return}$("umBox").innerHTML=umHTML(msg);$("um").classList.add("show");setTimeout(()=>{const f=$("umFile")||$("umT1");f&&f.focus()},50)}
-const umClose=()=>{$("um").classList.remove("show");UM.busy=false};
-$("um").addEventListener("change",e=>{if(e.target.id!=="umFile")return;const f=e.target.files[0];UM.file=f||null;const p=$("umPrev");if(f&&f.type.startsWith("image/")){p.src=URL.createObjectURL(f);p.hidden=false;p.onload=()=>URL.revokeObjectURL(p.src);if(!$("umT1").value)$("umT1").value=f.name.replace(/\.[^.]+$/,"").replace(/[_-]+/g," ").slice(0,90)}else p.hidden=true});
-$("um").addEventListener("click",async e=>{const t=e.target;if(t===$("um")||t.closest("#umClose")){umClose();return}
- const dl=t.closest("#umDel");if(dl){if(!dl.dataset.sure){dl.dataset.sure=1;dl.textContent="Sure? This removes the picture and your notes";return}
-  const id=UM.id;try{await myDel(id)}catch(x){}if(LC.id===id)closeLC();myForget(id);umClose();myRefresh();toast("Removed from this browser");return}
- if(!t.closest("#umSave")||UM.busy)return;
- const title=myStr($("umT1").value,90);if(!title){$("umT1").focus();toast("Please give it a title");return}
- const d=myStr($("umD").value,30),yrm=d.match(/-?\d{3,4}/),yr=yrm?+yrm[0]:null,md=myStr($("umM").value,60),h=myNum($("umH").value,1,2000),w=myNum($("umW").value,1,2000),a=myStr($("umA").value,60);
- if(UM.id){const r=BY[UM.id],o=await myAll().then(l=>l.find(x=>x.id===UM.id)).catch(()=>null);if(!o){toast("Could not find the saved picture.");return}
-  let hh=h,ww=w;if(hh&&!ww)ww=+(hh*o.iw/o.ih).toFixed(1);else if(ww&&!hh)hh=+(ww*o.ih/o.iw).toFixed(1);if(!(hh&&ww)){hh=null;ww=null}
-  Object.assign(o,{t:title,a,d,yr,md,h:hh,w:ww});try{await myPut(o)}catch(x){toast("This browser would not save the change.");return}myApply(o);umClose();myRefresh();if(LC.id===o.id){lcRender();lcMarkers()}toast("Saved");return}
- if(!UM.file){toast("Choose a picture first");return}
- if(!$("umOK").checked){toast("Please tick the box to say you have the right to show this work");return}
- UM.busy=true;const sv=$("umSave");sv.textContent="Saving…";sv.disabled=true;
- try{const im=await myResize(UM.file);let hh=h,ww=w;if(hh&&!ww)ww=+(hh*im.iw/im.ih).toFixed(1);else if(ww&&!hh)hh=+(ww*im.ih/im.iw).toFixed(1);if(!(hh&&ww)){hh=null;ww=null}
-  const id="U"+Date.now().toString(36)+Math.random().toString(36).slice(2,6),rec={id,t:title,a,d,yr,md,h:hh,w:ww,iw:im.iw,ih:im.ih,blob:im.blob,thumb:im.thumb,added:Date.now()};
-  try{await myPut(rec)}catch(x){throw new Error(x&&x.name==="QuotaExceededError"?"This device has no room left for the picture. Remove some of your paintings or free up space.":"This browser would not store the picture (private browsing can block this).")}
-  try{localStorage.setItem("gm-studio-name",a)}catch(x){}
-  myApply(rec);const intro=myStr($("umI").value,2500);if(intro||true){const c=cleanStudio({about:intro,spots:[],author:a});if(c){STUDIO[id]=c;saveStudio()}}
-  if(navigator.storage&&navigator.storage.persist)navigator.storage.persist();
-  umClose();myRefresh();openLC(id,-1);lcEdit();toast("Added. Use “Add a hotspot” to point things out.")}
- catch(x){UM.busy=false;sv.textContent="Add painting";sv.disabled=false;$("umBox").querySelector(".hmn")?($("umBox").querySelector(".hmn").textContent=x.message):$("umBox").querySelector(".umnote").insertAdjacentHTML("afterend",`<p class="hmn">${esc(x.message)}</p>`)}});
-$("fAddMy").onclick=()=>openUM();
+function openMyUploads(){if(window.GMUploads&&window.GMAcct&&window.GMAcct.user)window.GMUploads.open();else{toast("Sign in to upload pictures to your account.");if(window.GMAcct)window.GMAcct.openSignIn()}}
+$("fAddMy").onclick=openMyUploads;
 /* notes.json (about texts and hotspots, several MB) loads after the first screen of paintings is on screen.
    Anything that needs the notes waits on whenNotes(). */
 let NOTESP=null,NOTESOK=false;
@@ -3399,8 +3347,8 @@ fetch("library.json",{cache:"no-cache"}).then(r=>r.json()).then(async data=>{
  for(const r of LIB){BY[r.id]=r;if(r.a&&!BY_ARTIST[r.a])BY_ARTIST[r.a]={ab:r.ab,ad:r.ad};r.y=(String(r.d||"").match(/\d{3,4}/)||[""])[0];{const t=TAGS[r.id]||{};r.yr=t.y??1800;r.m=t.m||[];r.sc=r.k==="s";r.k=r.sc?["sculpture","statue","3D",...(t.k||[])]:(t.k||[])}r.ty=typeOf(r);r.s=[r.t,r.a,r.p,...r.m,...(r.md||[]),...r.k,...(r.mv||[]),...(r.dp||[]),...(r.g||[]),...(r.c||[]),r.d].join(" ").toLowerCase()}
  for(const r of LIB)TH[r.id]=THDIR+r.id+".webp";
  resolveCollections();for(const r of LIB)if(r.co&&r.co!=="Unknown")r.s+=" "+r.co.toLowerCase();
- await loadMine();LIB.sort((x,y)=>x.yr-y.yr);updMyChip();
- for(const R of G.rooms)R.items=R.items.filter(id=>BY[id]);
+ LIB.sort((x,y)=>x.yr-y.yr);updMyChip();setTimeout(accSync,0);
+ for(const R of G.rooms)R.items=R.items.filter(id=>BY[id]||UIDRE.test(id));
  renderStarters();renderVisit();
   $("starters").onclick=e=>{const b=e.target.closest("[data-s]");if(!b)return;const s=STARTERS[+b.dataset.s];
   useGallery(s)};
@@ -3419,7 +3367,7 @@ window.GMPage={setTab,
  copyGallery(i,o){const src=GALS[i];if(!src)return false;if(GALS.length>=12){toast("That is the most galleries you can keep. Delete one first.");return false}
   const c=JSON.parse(JSON.stringify(src));c.gid=newGid();c.forN=String(o.forN||"").slice(0,80);c.fromN=String(o.fromN||"").slice(0,80);c.ded=String(o.ded||"").slice(0,200);GALS[AI]=G;GALS.push(c);save();renderGalSw();toast("Copied. The title is unchanged.");return true},
  shareGallery(i){setActive(i);if(!gcnt(G)){toast("Hang a painting in this gallery first.");return}$("shareBtn").onclick()},uploads:()=>LIB.filter(r=>r.u).sort((a,b)=>((b.mrec&&b.mrec.added)||0)-((a.mrec&&a.mrec.added)||0)),
- addUpload(){openUM()},editUpload(id){openUM(id)},removeUpload:async id=>{try{await myDel(id)}catch(x){}if(LC.id===id)closeLC();myForget(id);myRefresh();toast("Removed from this browser")},myMax:MY_MAX,
+ addUpload:openMyUploads,editUpload(){openMyUploads()},removeUpload(){openMyUploads()},myMax:MY_MAX,
  sent:sentList,sentRemove(i){const l=sentList();l.splice(i,1);sentSave(l)},sentLink:c=>(BASE_URL.startsWith("http")?BASE_URL:"")+"#"+c,
  async sentOpen(c){try{await document.fonts.ready;const g=await unpack(c);if(g.rooms.length)openWalk(g,true)}catch(e){toast("That gallery link could not be opened")}},toast,esc,th,thSp,gname,gcnt,isEmptyG,
  BY:()=>BY,GALS:()=>GALS,AI:()=>AI,STARTERS:()=>STARTERS,FAVS:()=>FAVS,FAVG:()=>FAVG,STUDIO:()=>STUDIO,

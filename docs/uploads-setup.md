@@ -7,6 +7,8 @@ Nothing here is live until you do these steps. **Try it on a separate test Supab
 2. Make yourself the reviewer: run `insert into public.admins select id from auth.users where email = 'YOU@EXAMPLE.COM';` (sign in on the site once first so your account exists).
 3. Check: Storage shows a private bucket called `uploads`.
 
+> **If you already ran `supabase/uploads.sql` before:** run the file again (it is safe to re-run). The designer update adds width, height and artist columns and lets thumbnails be stored.
+
 ## 2. Try it
 - Sign in > My account > Pictures uploaded to your account (or Account > My uploads). Upload a picture with the tick box ticked. It is private to you.
 - Open `/review.html` while signed in as the admin. Approve or Reject each one. Rejecting deletes the file, so rejected images never use storage. "Reject and ban member" also deletes all that member's files.
@@ -20,3 +22,6 @@ Supabase > Table editor > `upload_limits`: `max_images` (kept at once) and `per_
 
 ## Not in this build
 Sharing links, the public report button and takedown link, teacher accounts, and using an uploaded image inside the 3D gallery designer. `app/upload-terms.html` and the privacy wording are drafts that need a lawyer.
+
+## Hanging uploads in galleries
+Approved uploads appear in the gallery designer under Show > My uploads (and in the Upload a picture button's list) and can be hung like any painting. They are loaded through links that expire after 6 hours, only while the member is signed in. A link to a gallery does **not** include uploads: other people see an empty space. Making uploads shareable is a later phase and needs the member's consent and legal review.

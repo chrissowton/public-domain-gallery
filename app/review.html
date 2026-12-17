@@ -42,7 +42,7 @@ let sb, view = "pending", rows = [];
 
 async function load() {
   $("app").innerHTML = "<p>Loading…</p>";
-  const q = await sb.from("uploads").select("id,user_id,title,status,created_at,upload_screening(label,reasons,flags,description)").eq("status", view).order("created_at", { ascending: true }).limit(100);
+  const q = await sb.from("uploads").select("id,user_id,title,artist,status,created_at,upload_screening(label,reasons,flags,description)").eq("status", view).order("created_at", { ascending: true }).limit(100);
   if (q.error) { $("app").innerHTML = "<p>Could not load: " + esc(q.error.message) + "</p>"; return; }
   rows = (q.data || []).map((r) => { const s = Array.isArray(r.upload_screening) ? r.upload_screening[0] : r.upload_screening; return { ...r, s: s || null, label: s ? s.label : "none" }; });
   rows.sort((x, y) => ORDER[x.label] - ORDER[y.label] || x.created_at.localeCompare(y.created_at));
@@ -64,7 +64,7 @@ async function load() {
 function item(r, url) {
   const s = r.s, flags = s ? Object.keys(s.flags || {}).filter((k) => s.flags[k]).map((k) => `<span>${esc(NICE[k] || k)}</span>`).join("") : "";
   return `<div class="item"><div>${url ? `<a href="${esc(url)}" target="_blank" rel="noopener"><img src="${esc(url)}" alt="${esc(r.title)}"></a>` : "(no image)"}</div>
-<div><span class="tag ${esc(r.label)}">${esc(({ approve: "Approve", needs_look: "Needs a look", reject: "Reject", none: "To review" })[r.label])}</span> <b>${esc(r.title || "Untitled")}</b>
+<div><span class="tag ${esc(r.label)}">${esc(({ approve: "Approve", needs_look: "Needs a look", reject: "Reject", none: "To review" })[r.label])}</span> <b>${esc(r.title || "Untitled")}</b>${r.artist ? " by " + esc(r.artist) : ""}
 <div class="sm">member ${esc(r.user_id.slice(0, 8))} · ${esc(new Date(r.created_at).toLocaleString())}</div>
 ${s ? `<p>${esc(s.description || "")}</p><ul>${(s.reasons || []).map((x) => "<li>" + esc(x) + "</li>").join("")}</ul><div class="flags">${flags}</div>` : ""}
 <div class="bar">${r.status !== "approved" ? `<button class="main" data-act="approve" data-id="${esc(r.id)}">Approve</button>` : ""}${r.status !== "rejected" ? `<button class="bad" data-act="reject" data-id="${esc(r.id)}">Reject</button>` : ""}
@@ -72,7 +72,7 @@ ${s ? `<p>${esc(s.description || "")}</p><ul>${(s.reasons || []).map((x) => "<li
 }
 
 async function dropFiles(list) {
-  const paths = list.map((r) => r.user_id + "/" + r.id + ".jpg");
+  const paths = list.flatMap((r) => [r.user_id + "/" + r.id + ".jpg", r.user_id + "/" + r.id + "_t.jpg"]);
   for (let i = 0; i < paths.length; i += 100) await sb.storage.from("uploads").remove(paths.slice(i, i + 100));
 }
 async function decide(ids, status) {
