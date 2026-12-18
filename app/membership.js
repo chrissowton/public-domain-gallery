@@ -116,5 +116,22 @@
       }; setTimeout(tick, 1500);
     }
   }
+
+  /* ----- Membership section on the My account page ----- */
+  window.GM_ACCT_SLOTS = window.GM_ACCT_SLOTS || {};
+  const prevSlot = window.GM_ACCT_SLOTS.membership;
+  window.GM_ACCT_SLOTS.membership = function (el, acct) {
+    if (prevSlot) try { prevSlot(el, acct); } catch (e) {}
+    if (!el) return;
+    if (!M.on) { el.innerHTML = '<h4>Your plan</h4><p class="sub">Membership is opening soon. <a href="membership.html">See what it includes</a>.</p>'; return; }
+    const info = (A() && A().member && A().member()) || {};
+    const mem = isMember();
+    const when = info.until ? new Date(info.until).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" }) : "";
+    el.innerHTML = mem
+      ? `<span class="ap-chip">MEMBER</span><h4>Your membership</h4><p class="sub">Every gallery is open to you, with up to 50 saved galleries, 100 uploads and 300 "Write for me" boards a month.${when ? " " + (info.status === "canceling" ? "Ends on " : "Renews on ") + when + "." : ""}</p><div class="ap-btns"><button class="btn main" type="button" data-mm>Manage membership</button></div><p class="sub">Manage lets you change card, switch monthly or yearly, see receipts or cancel.</p>`
+      : `<h4>Your plan: free</h4><p class="sub">10 galleries are open, with up to 3 saved galleries. Members get every gallery and bigger allowances for £1.99 a month or £19.99 a year.</p><div class="ap-btns"><button class="btn main" type="button" data-mj>Become a member</button> <a class="btn" href="membership.html">What members get</a></div>`;
+    const j = el.querySelector("[data-mj]"); if (j) j.onclick = () => M.join();
+    const m = el.querySelector("[data-mm]"); if (m) m.onclick = () => M.manage();
+  };
   window.addEventListener("gm-plan", redraw);
 })();
