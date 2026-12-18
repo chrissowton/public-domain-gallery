@@ -11,10 +11,10 @@
   const SNAP = "gm-acct-snap";
   const LIMITS = { free: 3, supporter: 50 };
   const LIB = C.lib || "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.0/dist/umd/supabase.js";
-  let sb = null, user = null, plan = "free", applying = false, busy = false, again = false, timer = null, status = "", booting = null;
+  let sb = null, user = null, plan = "free", applying = false, busy = false, again = false, timer = null, status = "", booting = null, memberInfo = {};
 
   /* a small door for uploads.js, which shares this sign-in */
-  window.GMAccount = { client: () => sb, user: () => user, plan: () => plan, say: (t) => say(t) };
+  window.GMAccount = { client: () => sb, user: () => user, plan: () => plan, say: (t) => say(t), member: () => memberInfo, refreshPlan: async () => { if (user && sb) { await loadPlan(); notify(); } return plan; } };
   const $a = (id) => document.getElementById(id);
   const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const say = (t) => {
@@ -158,8 +158,12 @@
     return booting;
   }
   async function loadPlan() {
-    const r = await sb.from("profiles").select("plan").eq("user_id", user.id).maybeSingle();
-    plan = r.data && r.data.plan === "supporter" ? "supporter" : "free";
+    const r = await sb.from("profiles").select("plan, member_until, member_status, member_interval, stripe_customer_id").eq("user_id", user.id).maybeSingle();
+    const d = r.data || {};
+    /* "supporter" with a past end date is treated as free, so a missed cancel event cannot leave anyone a member for ever; no date = switched on by hand */
+    const lapsed = d.member_until && new Date(d.member_until).getTime() < Date.now();
+    plan = d.plan === "supporter" && !lapsed ? "supporter" : "free";
+    memberInfo = { until: d.member_until || null, status: d.member_status || null, interval: d.member_interval || null, customer: !!d.stripe_customer_id };
   }
 
   /* ---------- UI ---------- */
@@ -204,10 +208,11 @@
       const n = Object.keys(readLocal().gals).length;
       modal.innerHTML = `<div class="box"><h2>Your account</h2><p>${esc(user.email || "Signed in")}<br><span class="sm">${plan === "supporter" ? "Supporter" : "Free account"}: ${n} of ${LIMITS[plan]} galleries saved</span></p>
 <div class="st" id="acctSt" role="status">${esc(status)}</div>
-<div class="row"><button class="btn main" id="acS" type="button">Sync now</button><button class="btn" id="acU" type="button">My uploads</button><button class="btn" id="acD" type="button">Download my data</button>
+<div class="row"><button class="btn main" id="acS" type="button">Sync now</button><button class="btn" id="acU" type="button">My uploads</button>${window.GMMembership && window.GMMembership.on ? `<button class="btn" id="acM" type="button">${plan === "supporter" ? "Manage membership" : "Become a member"}</button>` : ""}<button class="btn" id="acD" type="button">Download my data</button>
 <button class="btn" id="acO" type="button">Sign out</button><button class="btn" id="acC" type="button">Sign out and clear this device</button><button class="btn" id="acDel" type="button">Delete my account</button></div>
 <p class="sm">Sign out keeps your galleries in this browser. Deleting your account removes everything stored on our servers; copies in this browser stay until you clear them.</p>${privacy}<button class="btn" id="acX" type="button">Close</button></div>`;
       $a("acS").onclick = () => syncNow();
+      if ($a("acM")) $a("acM").onclick = () => { plan === "supporter" ? window.GMMembership.manage() : window.GMMembership.join(); };
       $a("acD").onclick = downloadData;
       $a("acU").onclick = () => { if (modal) { modal.remove(); modal = null; } if (window.GMUploads) window.GMUploads.open(); else say("Uploads are not available on this page."); };
       $a("acO").onclick = async () => { await signOut(false); };

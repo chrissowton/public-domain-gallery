@@ -1,0 +1,18 @@
+import assert from "node:assert/strict";
+import { form, hmac, verifySignature, subscriptionPatch } from "../supabase/functions/_shared/stripe.mjs";
+assert.equal(form({ a: { b: 1 }, c: [{ d: 2 }], e: "x y" }), "a%5Bb%5D=1&c%5B0%5D%5Bd%5D=2&e=x+y");
+const raw = '{"id":"evt_1"}', secret = "whsec_test", t = 1000;
+const sig = await hmac(secret, `${t}.${raw}`);
+assert.equal(await verifySignature(raw, `t=${t},v1=${sig}`, secret, 1010), true);
+assert.equal(await verifySignature(raw, `t=${t},v1=${sig}`, secret, 5000), false, "old timestamp");
+assert.equal(await verifySignature(raw + " ", `t=${t},v1=${sig}`, secret, 1010), false, "tampered body");
+assert.equal(await verifySignature(raw, `t=${t},v1=bad`, secret, 1010), false);
+assert.equal(await verifySignature(raw, "", secret, 1010), false);
+const sub = (o) => ({ status: "active", cancel_at_period_end: false, items: { data: [{ price: { recurring: { interval: "month" } }, current_period_end: 2000 }] }, ...o });
+let p = subscriptionPatch(sub({}), 1000); assert.equal(p.plan, "supporter"); assert.equal(p.member_interval, "month"); assert.equal(p.member_status, "active");
+assert.equal(subscriptionPatch(sub({ cancel_at_period_end: true }), 1000).member_status, "cancelling");
+assert.equal(subscriptionPatch(sub({ status: "past_due" }), 1000).plan, "supporter", "grace while paid period remains");
+assert.equal(subscriptionPatch(sub({ status: "past_due" }), 3000).plan, "free", "grace over");
+assert.equal(subscriptionPatch(sub({ status: "canceled" }), 1000).plan, "free");
+assert.equal(subscriptionPatch(sub({ status: "incomplete" }), 1000).plan, "free");
+console.log("stripe lib tests passed");
