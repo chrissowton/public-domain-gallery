@@ -1,5 +1,5 @@
 // Stripe calls this (and only Stripe: the signature on the raw body is the check). Deploy with --no-verify-jwt.
-// Secrets: STRIPE_WEBHOOK_SECRET. Events to send: checkout.session.completed, customer.subscription.created/updated/deleted.
+// Secrets: STRIPE_WEBHOOK_SECRET. Events to send: checkout.session.completed, customer.subscription.created/updated/deleted, charge.refunded.
 import { createClient } from "npm:@supabase/supabase-js@2";
 import { verifySignature, subscriptionPatch, isUKSession, stripe } from "../_shared/stripe.mjs";
 
@@ -27,6 +27,14 @@ Deno.serve(async (req) => {
         if (ch.data && ch.data[0] && !ch.data[0].refunded) await stripe(key, "refunds", { charge: ch.data[0].id });
         if (o.client_reference_id) await sb.from("profiles").update({ plan: "free", member_status: null, member_interval: null }).eq("user_id", o.client_reference_id);
         console.warn("non-UK sign-up refunded and cancelled", o.id);
+      }
+    } else if (ev.type === "charge.refunded") {
+      // A full refund ends the membership now: cancel the customer's subscriptions and lock the account (partial refunds change nothing).
+      if (o.customer && o.amount_refunded >= o.amount) {
+        const key = env("STRIPE_SECRET_KEY");
+        const subs = await stripe(key, "subscriptions", { customer: o.customer, status: "all", limit: 20 }, "GET");
+        for (const x of subs.data || []) if (!["canceled", "incomplete_expired"].includes(x.status)) await stripe(key, "subscriptions/" + x.id, null, "DELETE");
+        await sb.from("profiles").update({ plan: "free", member_status: null, member_interval: null }).eq("stripe_customer_id", o.customer);
       }
     } else if (/^customer\.subscription\.(created|updated|deleted)$/.test(ev.type)) {
       const patch = ev.type.endsWith("deleted") ? { plan: "free", member_status: null, member_interval: null } : subscriptionPatch(o);

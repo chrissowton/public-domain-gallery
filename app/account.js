@@ -242,6 +242,10 @@
   async function deleteAccount(skipConfirm) {
     if (!skipConfirm && !confirm("Delete your account and everything saved to it on our servers? This cannot be undone.")) return;
     clearTimeout(timer);
+    if (memberInfo.customer && window.GMMembership && window.GMMembership.on) {   // stop any subscription first, or a deleted account would keep being billed
+      const c = await sb.functions.invoke("cancel-membership", { body: {} });
+      if (c.error || !(c.data && c.data.ok)) { setStatus((c.data && c.data.error) || "Could not cancel your membership, so your account was not deleted. Please try again."); return; }
+    }
     try { if (window.GMUploads) await window.GMUploads.purge(); } catch (e) { console.warn("upload cleanup", e); }
     const r = await sb.rpc("delete_my_account");
     if (r.error) { setStatus("Could not delete: " + r.error.message); return; }
