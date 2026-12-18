@@ -77,7 +77,7 @@
     const prov = (u.app_metadata && u.app_metadata.provider) || "";
     const how = prov === "google" ? "Signed in with Google" : prov === "email" ? "Signed in with an email link" : "Signed in";
     const mail = u.email || "Signed in";
-    return `<div class="ap-card"><div class="ap-id"><span class="ap-av" aria-hidden="true">${esc(mail.charAt(0).toUpperCase())}</span><div style="flex:1;min-width:200px"><b>${esc(mail)}</b><small>${how}</small></div><span class="ap-chip">${a.plan === "supporter" ? "SUPPORTER" : "FREE ACCOUNT"}</span></div>
+    return `<div class="ap-card"><div class="ap-id"><span class="ap-av" aria-hidden="true">${esc(mail.charAt(0).toUpperCase())}</span><div style="flex:1;min-width:200px"><b>${esc(mail)}</b><small>${how}</small></div><span class="ap-chip">${a.plan === "supporter" ? "MEMBER" : "FREE ACCOUNT"}</span></div>
 <div class="ap-st" id="acctSt" role="status">${esc(a.status)}</div>
 <div class="ap-btns"><button class="btn main sm" type="button" data-ap="sync">Sync now</button><button class="btn sm" type="button" data-ap="download">Download my data</button></div></div>`;
   }
