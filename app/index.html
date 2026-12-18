@@ -1706,7 +1706,7 @@ function renderRoom0(){
     <div class="hopts">${hang==="grid"?`<label>Rows <select data-rows aria-label="Number of rows"><option value="">Automatic</option>${[1,2,3,4,5].map(n=>`<option${+R.gr===n?" selected":""}>${n}</option>`).join("")}</select></label><label class="chk"><input type="checkbox" data-uni ${R.uni?"checked":""}> Same-size frames and mounts</label>`:""}<label class="chk"><input type="checkbox" data-lab ${lay.lab?"checked":""}> Wall labels</label></div></div>
    <div class="grp g-dress"><h4>Frames &amp; light</h4><label>Frames <select data-fr aria-label="Frames">${FRAMES.map(([v,t])=>`<option value="${v}"${(R.fr||"auto")===v?" selected":""}>${t}</option>`).join("")}</select></label><label class="chk"><input type="checkbox" data-mt ${R.mt?"checked":""}> White card mounts</label><label>Lighting <select data-lt aria-label="Lighting"><option value="spot"${R.lt==="even"?"":" selected"}>Spotlight on each painting</option><option value="even"${R.lt==="even"?" selected":""}>Even gallery light</option></select></label></div>
    <div class="grp g-text"><h4>Text on the walls <button type="button" class="ib" data-t="Nothing is written for you. Add a text box wherever you like: a few words about the room, a dedication, a quote. Add as many as you want, or none. Drag a box on the wall to move it and pull its corner to resize it. It is saved with the room so you can edit it any time." aria-label="About text on the walls">i</button></h4>
-    ${lay.tbs.length?lay.tbs.map((b,n)=>`<div class="tbc${ARRI.tb===b.i?" sel":""}" data-tbc="${b.i}"><div class="tbh"><b>Text ${n+1}</b><select data-tbwall aria-label="Which wall">${["L","R","E","F"].map(w=>`<option value="${w}"${b.wall===w?" selected":""}>${WALL_NAME[w]}</option>`).join("")}</select><button type="button" data-tbdel aria-label="Delete this text" title="Delete this text">🗑</button></div><textarea data-tbtxt maxlength="900" aria-label="Text ${n+1}" placeholder="Type your text here…">${esc(b.t)}</textarea>
+    ${lay.tbs.length?lay.tbs.map((b,n)=>`<div class="tbc${ARRI.tb===b.i?" sel":""}" data-tbc="${b.i}"><div class="tbh"><b>Text ${n+1}</b><select data-tbwall aria-label="Which wall">${["L","R","E","F"].map(w=>`<option value="${w}"${b.wall===w?" selected":""}>${WALL_NAME[w]}</option>`).join("")}</select>${R.items.length?`<button type="button" data-tbfill aria-label="Rewrite this text from the works in this room" title="Rewrite from the works in this room">↻</button>`:""}<button type="button" data-tbdel aria-label="Delete this text" title="Delete this text">🗑</button></div><textarea data-tbtxt maxlength="900" aria-label="Text ${n+1}" placeholder="Type your text here…">${esc(b.t)}</textarea>
       <div class="isz"><div><span>Width</span><button type="button" data-tbsz="w:-0.1" aria-label="Narrower">−</button><b>${b.w.toFixed(1)} m</b><button type="button" data-tbsz="w:0.1" aria-label="Wider">+</button></div><div><span>Height</span><button type="button" data-tbsz="h:-0.1" aria-label="Shorter">−</button><b>${b.h.toFixed(1)} m</b><button type="button" data-tbsz="h:0.1" aria-label="Taller">+</button></div></div></div>`).join(""):`<p class="tbnone">No text on the walls yet.</p>`}
     <button type="button" class="chip tbadd" data-tbadd>＋ Add a text box to the ${WALL_NAME[wl].toLowerCase()}</button></div>
   </section>
@@ -1740,7 +1740,8 @@ $("rp").addEventListener("click",e=>{const R=G.rooms[act];if(!R)return;let t;
  if(t=e.target.closest("[data-dim]")){const [kd,dv]=t.dataset.dim.split(":");stepDim(act,kd,+dv);return}
  if(t=e.target.closest("[data-tbadd]")){const lay=layoutRoom(R,G,isLastRoom(R)),tb=ensureTB(R,lay.ST),wl=ARRI.wall,len=wallLen(lay,wl),w=TBW,h=TBH,used=[...lay.items.filter(x=>x.wall===wl).map(x=>[x.u-OW(x.dm)/2-.2,x.u+OW(x.dm)/2+.4]),...tb.filter(b=>b.wl===wl).map(b=>[b.u-b.w/2-.15,b.u+b.w/2+.15])];
   let u=len/2;for(let c=.8+w/2;c<=len-.8-w/2;c+=.1){if(!used.some(r=>c+w/2>r[0]&&c-w/2<r[1])){u=c;break}}
-  tb.push({t:"",wl,u:+u.toFixed(2),y:Math.min(lay.ST.dado?1.8:1.6,lay.ST.H-h/2-.2),w,h});ARRI.tb=tb.length-1;changed();setTimeout(()=>{const x=$("rp").querySelector(`[data-tbc="${ARRI.tb}"] textarea`);if(x)x.focus()},30);return}
+  tb.push({t:tb.some(b=>String(b.t||"").trim())?"":boardDraft(R),wl,u:+u.toFixed(2),y:Math.min(lay.ST.dado?1.8:1.6,lay.ST.H-h/2-.2),w,h});ARRI.tb=tb.length-1;changed();setTimeout(()=>{const x=$("rp").querySelector(`[data-tbc="${ARRI.tb}"] textarea`);if(x)x.focus()},30);return}
+ if(t=e.target.closest("[data-tbfill]")){const i=tbIdx(R,+t.closest("[data-tbc]").dataset.tbc),b=R.tb[i];if(b&&(!String(b.t||"").trim()||boardDraft(R)===b.t||confirm("Replace this text with a fresh summary of the works in this room?"))){b.t=boardDraft(R);ARRI.tb=i;changed()}return}
  if(t=e.target.closest("[data-tbdel]")){const i=tbIdx(R,+t.closest("[data-tbc]").dataset.tbc);R.tb.splice(i,1);ARRI.tb=null;changed();return}
  if(t=e.target.closest("[data-tbsz]")){const i=tbIdx(R,+t.closest("[data-tbc]").dataset.tbc),[kz,dz]=t.dataset.tbsz.split(":"),b=R.tb[i];b[kz]=+Math.max(.3,Math.min(kz==="w"?5:4,(+b[kz]||(kz==="w"?TBW:TBH))+ +dz)).toFixed(2);ARRI.tb=i;changed();return}
  if(t=e.target.closest("[data-tbc]")){if(!e.target.closest("textarea,select,button")&&ARRI.tb!==+t.dataset.tbc){ARRI.tb=+t.dataset.tbc;renderRoom()}return}
@@ -2429,6 +2430,35 @@ function autoIntro(R){const items=R.items.map(id=>BY[id]).filter(Boolean),n=item
  if(per.length>1)t+=` Together they span ${per.length} chapters of European art history, from the ${per[0]} to the ${per[per.length-1]}, so look out for how ideas about light, space and the human figure change from one picture to the next.`;
  else t+=` Look out for what these works share, and for what each artist does differently.`;
  return{title:R.name||"This room",text:t,kind:"mix"}}
+// Pre-filled text for a room's information board. Plain templates over the works' own data and the artist/movement/period intros: no AI, nothing leaves the page. Members can edit or replace the result.
+const BD_NUM=["no","one","two","three","four","five","six","seven","eight","nine","ten","eleven","twelve"],BD_PLACE={Italy:"Italy",Venice:"Italy",Holland:"the Netherlands",Paris:"France",Seine:"France",Normandy:"France",Provence:"France",London:"England",Japan:"Japan"};
+function boardDraft(R){const items=(R.items||[]).map(id=>BY[id]).filter(Boolean),n=items.length;if(!n)return"";
+ const cnt=(f)=>{const c={};for(const r of items)for(const k of new Set([].concat(f(r)||[]))){if(k)c[k]=(c[k]||0)+1}return Object.entries(c).sort((a,b)=>b[1]-a[1]||(a[0]<b[0]?-1:1))};
+ const list=a=>a.length<2?a.join(""):a.slice(0,-1).join(", ")+" and "+a[a.length-1],cap=t=>t.charAt(0).toUpperCase()+t.slice(1),num=k=>BD_NUM[k]||String(k);
+ const kind=wkN(items,n),own=items.every(r=>r.u);
+ const ys=items.map(r=>+r.y).filter(y=>y>0).sort((a,b)=>a-b),y0=ys[0],y1=ys[ys.length-1];
+ const arts=cnt(r=>r.a),art=arts[0];
+ let a=cap(num(n))+" "+kind+(n===1?"":"s");
+ if(ys.length&&!own){a+=y0===y1?` from ${y0}`:` made between ${y0} and ${y1}`}
+ if(arts.length&&arts.length<=3)a+=`, by ${list(arts.map(x=>x[0]))}`;
+ else if(art&&art[1]>1)a+=`, led by ${art[0]} with ${num(art[1])}`;
+ a+=".";
+ if(ys.length&&!own&&y1-y0>=15)a+=` Together they span ${y1-y0} years.`;
+ const bits=[];
+ if(!own){
+  const md=cnt(r=>{const l=(r.md||[]).join(" ").toLowerCase();return/woodblock/.test(l)?"woodblock prints":/photograph|albumen|gelatin|calotype/.test(l)?"photographs":/watercolo/.test(l)?"watercolour":/engrav|etching|lithograph/.test(l)?"prints":/oil/.test(l)&&/canvas/.test(l)?"oil on canvas":/oil/.test(l)&&/panel|wood/.test(l)?"oil on panel":/oil/.test(l)?"oil paint":/tempera/.test(l)?"tempera":/marble|bronze|plaster/.test(l)?"sculpture":null})[0];
+  const mdOk=n>1&&md&&md[1]>n*.5;
+  const mv=cnt(r=>[...(r.mv||[]).map(m=>INTROS.alias[m]||m),...(r.m||[])].filter(m=>m&&m!=="My uploads"))[0];
+  const mvOk=n>1&&mv&&mv[1]>n*.5;if(mdOk||mvOk)bits.push("Most "+(mdOk?`are ${md[0]}`+(mvOk?` and belong to ${mv[0]}`:""):`belong to ${mv[0]}`));
+  const pl=cnt(r=>[...new Set((r.k||[]).map(k=>BD_PLACE[k]).filter(Boolean))]).filter(x=>x[1]>=Math.max(2,n*.25)).slice(0,2).map(x=>x[0]);
+  if(pl.length)bits.push(`Many are tied to ${list(pl)}`)}
+ let b=bits.length?bits.join(". ")+".":"";
+ const share=(f)=>{const t=cnt(f)[0];return t&&t[1]>n*.5?t[0]:null};
+ const mvk=share(r=>(r.mv||[]).map(m=>INTROS.alias[m]||m).filter(m=>INTROS.movements[m])),ak=share(r=>r.a),pk=share(r=>r.p);
+ const anyMv=!own&&(share(r=>[...(r.mv||[]),...(r.m||[])])||"");let src=mvk&&INTROS.movements[mvk]?INTROS.movements[mvk][1]:ak&&INTROS.artists[ak]?INTROS.artists[ak]:!own&&!anyMv&&pk&&INTROS.periods[pk]?INTROS.periods[pk]:"";
+ let c="";if(src){const ss=src.split(/(?<=[.!?])\s+(?=[A-Z"])/);c=(ss[0]||"").replace(/^The (paintings|prints|sculptures) in this room come from /,"These works come from ");if(c.length>260||c.length<30)c=""}
+ if(!c&&!own){const PO=["Medieval and early Renaissance","Renaissance","Baroque and Golden Age","Rococo and Enlightenment","Romantic era","Impressionist era and after","Modern art to 1930"],PN=["late Middle Ages","Renaissance","Baroque","eighteenth century","Romantic era","Impressionist era","early twentieth century"],ps=cnt(r=>r.p).map(x=>PO.indexOf(x[0])).filter(i=>i>=0).sort((x,y)=>x-y);if(ps.length>1)c=`The room moves from the ${PN[ps[0]]} to the ${PN[ps[ps.length-1]]}, so look for how light, space and the human figure change from one picture to the next.`}
+ return[a,b,c].filter(Boolean).join(" ").slice(0,880)}
 function roomIntro(R){if(!introOn(R))return null;return{title:R.name||"Introduction",text:R.intro.trim(),kind:"own"}}
 
 function engine(){
