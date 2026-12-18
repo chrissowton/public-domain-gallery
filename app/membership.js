@@ -41,7 +41,7 @@
     return m;
   }
   const thumbs = (title) => {
-    try { const g = STARTERS.find((x) => x.title === title); if (!g) return ""; const ids = g.rooms.flatMap((r) => r.items).filter((id) => BY[id]);
+    try { const P = window.GMPage, BY = P.by(), TH = P.th(), g = P.starters().find((x) => x.title === title); if (!g) return ""; const ids = g.rooms.flatMap((r) => r.items).filter((id) => BY[id]);
       const n = Math.floor(ids.length / 3); return `<div class="th">${[ids[0], ids[n], ids[2 * n]].filter(Boolean).map((id) => `<span style="background-image:url('${TH[id] || ""}')"></span>`).join("")}</div>`; } catch (e) { return ""; }
   };
 
@@ -80,9 +80,9 @@
 
   /* ----- grid: padlocks, banner ----- */
   function decorate() {
-    if (typeof STARTERS === "undefined") return;
+    if (!window.GMPage) return;
     document.querySelectorAll("#vGrid .vgc[data-g]").forEach((b) => {
-      const g = STARTERS[+b.dataset.g]; if (!g || !locked(g.title)) return;
+      const g = GMPage.starters()[+b.dataset.g]; if (!g || !locked(g.title)) return;
       b.classList.add("lk"); b.setAttribute("aria-label", g.title + ", members only. Unlock.");
       const t = b.querySelector(".gcm b"); if (t) t.textContent = "🔒 Unlock";
     });
@@ -91,15 +91,15 @@
     if (!ban && grid) { ban = document.createElement("div"); ban.id = "memBan"; grid.parentNode.insertBefore(ban, grid); }
     if (ban) { ban.innerHTML = `<span>10 galleries are free. Join for £1.99 a month to walk through them all.</span><button class="btn main" type="button" id="memBanB">Join</button>`; ban.querySelector("button").onclick = () => M.join(); }
   }
-  const wrap = (name, fn) => { const o = window[name]; if (typeof o === "function") window[name] = fn(o); };
-  wrap("renderVisit", (o) => function () { const r = o.apply(this, arguments); decorate(); return r; });
-  wrap("openGV", (o) => function (i) { const g = STARTERS[i]; if (g && locked(g.title)) return M.join(g.title); return o.apply(this, arguments); });
-  wrap("useGallery", (o) => function (s) { if (s && locked(s.title)) return M.join(s.title); return o.apply(this, arguments); });
-  document.addEventListener("click", (e) => {   /* the card's own handler would open the gallery: stop it first */
+  /* hooks called by index.html: renderVisit, openGV and useGallery */
+  M.afterVisit = decorate;
+  M.blocks = (title) => { if (!locked(title)) return false; M.join(title); return true; };
+  document.addEventListener("click", (e) => {   /* a locked card opens the dialog (openGV also checks, this is the belt) */
     const b = e.target.closest && e.target.closest("#vGrid .vgc.lk"); if (!b) return;
-    e.stopPropagation(); e.preventDefault(); M.join(STARTERS[+b.dataset.g].title);
+    e.stopPropagation(); e.preventDefault(); M.join(GMPage.starters()[+b.dataset.g].title);
   }, true);
-  setTimeout(() => { try { if (typeof renderVisit === "function") renderVisit(); } catch (e) {} }, 0);
+  const redraw = () => { try { GMPage.renderVisit(); } catch (e) {} };
+  setTimeout(redraw, 0);
 
   /* ----- coming back from Stripe ----- */
   const q = new URLSearchParams(location.search).get("member");
@@ -109,10 +109,10 @@
       let tries = 0; const tick = async () => {
         if (!A() || !A().user()) { if (++tries < 15) return setTimeout(tick, 1000); return; }
         const p = await A().refreshPlan();
-        if (p === "supporter") { A().say("Welcome, member! Every gallery is now open."); try { renderVisit(); } catch (e) {} } else if (++tries < 12) setTimeout(tick, 2000);
+        if (p === "supporter") { A().say("Welcome, member! Every gallery is now open."); redraw(); } else if (++tries < 12) setTimeout(tick, 2000);
         else A().say("Payment received. Your membership can take a minute to appear: reload the page shortly.");
       }; setTimeout(tick, 1500);
     }
   }
-  window.addEventListener("gm-plan", () => { try { renderVisit(); } catch (e) {} });
+  window.addEventListener("gm-plan", redraw);
 })();
