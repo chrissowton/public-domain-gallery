@@ -177,7 +177,8 @@
   btn.className = "btn"; btn.id = "acctBtn"; btn.type = "button";
   const hdr = $a("langSel");
   if (hdr && hdr.parentNode) hdr.parentNode.insertBefore(btn, hdr); else (document.querySelector("header") || document.body).appendChild(btn);
-  function paintButton() { btn.textContent = "My account"; btn.title = user ? user.email || "Your account" : "Your galleries and favourites, and signing in"; }
+  function paintButton() { try { window.dispatchEvent(new Event("gm-account")); } catch (e) {}
+    btn.textContent = "My account"; btn.title = user ? user.email || "Your account" : "Your galleries and favourites, and signing in"; }
   paintButton();
   btn.onclick = async () => {
     if (window.GMPage) { window.GMPage.setTab("acct"); if (!sb) { try { await boot(); } catch (e) {} } return; }

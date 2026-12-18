@@ -38,6 +38,9 @@ create table if not exists public.uploads (
   reviewed_at   timestamptz,
   review_note   text
 );
+alter table public.uploads add column if not exists w int check (w is null or w between 1 and 20000);
+alter table public.uploads add column if not exists h int check (h is null or h between 1 and 20000);
+alter table public.uploads add column if not exists artist text not null default '' check (char_length(artist) <= 60);
 create index if not exists uploads_user_idx on public.uploads (user_id, created_at desc);
 create index if not exists uploads_status_idx on public.uploads (status, created_at);
 alter table public.uploads enable row level security;
@@ -115,7 +118,7 @@ create policy "uploads own read" on storage.objects for select using (bucket_id 
 create policy "uploads own insert" on storage.objects for insert with check (
   bucket_id = 'uploads' and (storage.foldername(name))[1] = auth.uid()::text
   and exists (select 1 from public.uploads u where u.user_id = auth.uid() and u.status = 'pending'
-              and name = u.user_id::text || '/' || u.id::text || '.jpg')
+              and name in (u.user_id::text || '/' || u.id::text || '.jpg', u.user_id::text || '/' || u.id::text || '_t.jpg'))
 );
 create policy "uploads own delete" on storage.objects for delete using (bucket_id = 'uploads' and (storage.foldername(name))[1] = auth.uid()::text);
 create policy "uploads admin read" on storage.objects for select using (bucket_id = 'uploads' and public.is_admin());

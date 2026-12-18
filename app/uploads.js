@@ -25,20 +25,24 @@
 
   const label = { screening: "Waiting for review", pending: "Waiting for review", approved: "Approved", rejected: "Removed: it did not meet the rules" };
 
-  // shrink + re-encode: drops EXIF/GPS and keeps files small
+  // shrink + re-encode: drops EXIF/GPS and keeps files small. Returns the picture, a small thumbnail and the picture's size.
   async function shrink(file) {
     if (!/^image\/(jpeg|png|webp)$/.test(file.type)) throw new Error("Please choose a JPEG, PNG or WebP picture.");
     if (file.size > MAX_SOURCE) throw new Error("That file is over 20 MB. Please choose a smaller one.");
     const url = URL.createObjectURL(file);
     try {
       const img = await new Promise((res, rej) => { const i = new Image(); i.onload = () => res(i); i.onerror = () => rej(new Error("That picture could not be read.")); i.src = url; });
-      const k = Math.min(1, MAX_SIDE / Math.max(img.naturalWidth, img.naturalHeight));
-      const w = Math.max(1, Math.round(img.naturalWidth * k)), h = Math.max(1, Math.round(img.naturalHeight * k));
-      const c = document.createElement("canvas"); c.width = w; c.height = h;
-      const g = c.getContext("2d"); g.fillStyle = "#fff"; g.fillRect(0, 0, w, h); g.drawImage(img, 0, 0, w, h);
-      const blob = await new Promise((res) => c.toBlob(res, "image/jpeg", 0.85));
-      if (!blob) throw new Error("That picture could not be prepared.");
-      return blob;
+      const draw = async (max, q) => {
+        const k = Math.min(1, max / Math.max(img.naturalWidth, img.naturalHeight));
+        const w = Math.max(1, Math.round(img.naturalWidth * k)), h = Math.max(1, Math.round(img.naturalHeight * k));
+        const c = document.createElement("canvas"); c.width = w; c.height = h;
+        const g = c.getContext("2d"); g.fillStyle = "#fff"; g.fillRect(0, 0, w, h); g.drawImage(img, 0, 0, w, h);
+        const blob = await new Promise((res) => c.toBlob(res, "image/jpeg", q));
+        if (!blob) throw new Error("That picture could not be prepared.");
+        return { blob, w, h };
+      };
+      const big = await draw(MAX_SIDE, 0.85), sm = await draw(420, 0.8);
+      return { blob: big.blob, thumb: sm.blob, w: big.w, h: big.h };
     } finally { URL.revokeObjectURL(url); }
   }
 
@@ -71,6 +75,7 @@
 <p class="sm">${used} of ${limit} images used. Pictures are shrunk to 1800 pixels and stripped of hidden data such as location before upload.</p>
 <div class="row"><input type="file" id="upF" accept="image/jpeg,image/png,image/webp" aria-label="Choose a picture">
 <input type="text" id="upT" maxlength="80" placeholder="Title (optional)" aria-label="Title">
+<input type="text" id="upA" maxlength="60" placeholder="Artist name (optional, shown on the gallery wall)" aria-label="Artist name">
 <label class="chk"><input type="checkbox" id="upC"><span>This is my own work, or I have the right to use it, and I have read the <a href="upload-terms.html" target="_blank" rel="noopener">upload terms</a>.</span></label>
 <button class="btn main" id="upGo" type="button">Upload</button></div>
 <div class="st" id="upSt" role="status"></div>
@@ -86,19 +91,20 @@
 
   async function upload() {
     if (busy) return;
-    const f = $("upF").files[0], title = $("upT").value.trim().slice(0, 80);
+    const f = $("upF").files[0], title = $("upT").value.trim().slice(0, 80), artist = $("upA").value.trim().slice(0, 60);
     if (!f) { status("Choose a picture first."); return; }
     if (!$("upC").checked) { status("Please tick the box to confirm it is your own work."); return; }
     busy = true; $("upGo").disabled = true;
     const sb = A().client(), uid = A().user().id, id = crypto.randomUUID();
     try {
       status("Preparing picture…");
-      const blob = await shrink(f);
+      const im = await shrink(f), blob = im.blob;
       status("Uploading…");
-      const ins = await sb.from("uploads").insert({ id, user_id: uid, title, own_work_at: new Date().toISOString(), terms_version: TERMS_VERSION });
+      const ins = await sb.from("uploads").insert({ id, user_id: uid, title, artist, w: im.w, h: im.h, own_work_at: new Date().toISOString(), terms_version: TERMS_VERSION });
       if (ins.error) throw ins.error;
       const up = await sb.storage.from("uploads").upload(uid + "/" + id + ".jpg", blob, { contentType: "image/jpeg", upsert: false });
       if (up.error) { await sb.from("uploads").delete().eq("id", id); throw up.error; }
+      await sb.storage.from("uploads").upload(uid + "/" + id + "_t.jpg", im.thumb, { contentType: "image/jpeg", upsert: false }); // thumbnail is optional
       status("Uploaded. It is private to you and waiting to be reviewed."); busy = false;
       setTimeout(open, 900);
     } catch (e) {
@@ -110,7 +116,7 @@
   async function del(id) {
     if (!confirm("Delete this upload?")) return;
     const sb = A().client(), uid = A().user().id;
-    await sb.storage.from("uploads").remove([uid + "/" + id + ".jpg"]);
+    await sb.storage.from("uploads").remove([uid + "/" + id + ".jpg", uid + "/" + id + "_t.jpg"]);
     const r = await sb.from("uploads").delete().eq("id", id);
     if (r.error) { status("Could not delete: " + r.error.message); return; }
     if (modal) open(); else if (typeof window.renderAcctPage === "function") window.renderAcctPage();
@@ -121,11 +127,32 @@
     const a = A(); if (!a || !a.user()) return;
     const sb = a.client(), uid = a.user().id;
     const r = await sb.from("uploads").select("id");
-    const paths = (r.data || []).map((x) => uid + "/" + x.id + ".jpg");
+    const paths = (r.data || []).flatMap((x) => [uid + "/" + x.id + ".jpg", uid + "/" + x.id + "_t.jpg"]);
     if (paths.length) await sb.storage.from("uploads").remove(paths);
   }
 
-  window.GMUploads = { open, purge };
+  // approved uploads as picture records for the gallery designer (index.html turns them into paintings)
+  async function records() {
+    const a = A(); if (!a || !a.user()) return [];
+    const sb = a.client(), uid = a.user().id;
+    const r = await sb.from("uploads").select("id,title,artist,w,h,created_at").eq("status", "approved").order("created_at", { ascending: false });
+    if (r.error) throw r.error;
+    const rows = r.data || []; if (!rows.length) return [];
+    const TTL = 6 * 3600;
+    const full = await sb.storage.from("uploads").createSignedUrls(rows.map((x) => uid + "/" + x.id + ".jpg"), TTL);
+    const thumb = await sb.storage.from("uploads").createSignedUrls(rows.map((x) => uid + "/" + x.id + "_t.jpg"), TTL);
+    const measure = (url) => new Promise((res) => { const i = new Image(); i.onload = () => res(i.naturalWidth / i.naturalHeight); i.onerror = () => res(1); i.src = url; });
+    const out = [];
+    for (let i = 0; i < rows.length; i++) {
+      const x = rows[i], f = full.data && full.data[i], t = thumb.data && thumb.data[i];
+      if (!f || !f.signedUrl) continue;
+      const ar = x.w && x.h ? x.w / x.h : await measure(f.signedUrl);
+      out.push({ id: "U" + x.id.replace(/-/g, "").slice(0, 12), t: x.title || "Untitled", a: x.artist || "", added: Date.parse(x.created_at), ar, full: f.signedUrl, thumb: t && t.signedUrl && !t.error ? t.signedUrl : "" });
+    }
+    return out;
+  }
+
+  window.GMUploads = { open, purge, records };
 
   /* the account's own uploads, drawn at the top of the My uploads section on the My account page */
   window.GM_ACCT_SLOTS = window.GM_ACCT_SLOTS || {};
@@ -136,7 +163,7 @@
       if (el) el.innerHTML = '<p class="sub">Sign in to upload pictures to your account. They are private to you and are looked at by a person before anything could be shared.</p>';
       return;
     }
-    el.innerHTML = '<h4 style="margin:0 0 4px">In your account</h4><p class="sub">Pictures uploaded to your account are private to you. A person looks at each one; once approved it is marked Approved here.</p><p class="sub" data-load>Loading…</p>';
+    el.innerHTML = '<h4 style="margin:0 0 4px">In your account</h4><p class="sub">Pictures uploaded to your account are private to you. A person looks at each one. Once it is approved it is marked Approved here and you can hang it in your galleries in the designer.</p><p class="sub" data-load>Loading…</p>';
     let data;
     try { data = await list(); } catch (e) { if (el.isConnected) el.querySelector("[data-load]").textContent = "Account uploads are not available yet."; return; }
     if (!el.isConnected) return;
