@@ -61,6 +61,7 @@
 <p>Members can visit all the curated galleries, save up to 50 galleries, keep up to 100 of their own pictures, and get more “Write for me” room boards. Everything that is free stays free. <a href="membership.html">What's included</a></p>
 <label class="pl"><input type="radio" name="memI" value="year" checked><span><b>£19.99 a year</b><br><small>about two months free</small></span></label>
 <label class="pl"><input type="radio" name="memI" value="month"><span><b>£1.99 a month</b></span></label>
+<label class="pl"><input type="checkbox" id="memUK"><span>I live in the United Kingdom and will pay with a UK billing address. <small>Membership is UK only for now. The free parts of the site are open to everyone.</small></span></label>
 <p><small>Renews automatically until you cancel. Cancel any time from your account; you keep your membership to the end of the period you paid for. Payment is taken by Stripe.</small></p>
 <div class="st" id="memSt" role="status"></div>
 <div class="row"><button class="btn main" type="button" id="memGo">${user ? "Continue to payment" : "Sign in to continue"}</button><button class="btn" type="button" id="memX">Not now</button></div>`);
@@ -68,8 +69,9 @@
     m.querySelector("#memGo").onclick = async () => {
       const st = m.querySelector("#memSt");
       if (!A() || !A().user()) { close(); if (window.GMAcct) GMAcct.openSignIn(); return; }
+      if (!m.querySelector("#memUK").checked) { st.textContent = "Please tick the box to confirm you live in the UK. Membership is UK only for now."; return; }
       st.textContent = "Opening payment…"; m.querySelector("#memGo").disabled = true;
-      try { const d = await call("create-checkout", { interval: m.querySelector("input[name=memI]:checked").value }); location.href = d.url; }
+      try { const d = await call("create-checkout", { interval: m.querySelector("input[name=memI]:checked").value, uk: true }); location.href = d.url; }
       catch (e) { st.textContent = e.message; m.querySelector("#memGo").disabled = false; }
     };
   };

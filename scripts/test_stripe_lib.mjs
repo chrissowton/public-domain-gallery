@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { form, hmac, verifySignature, subscriptionPatch } from "../supabase/functions/_shared/stripe.mjs";
+import { form, hmac, verifySignature, subscriptionPatch, isUKSession } from "../supabase/functions/_shared/stripe.mjs";
 assert.equal(form({ a: { b: 1 }, c: [{ d: 2 }], e: "x y" }), "a%5Bb%5D=1&c%5B0%5D%5Bd%5D=2&e=x+y");
 const raw = '{"id":"evt_1"}', secret = "whsec_test", t = 1000;
 const sig = await hmac(secret, `${t}.${raw}`);
@@ -15,4 +15,7 @@ assert.equal(subscriptionPatch(sub({ status: "past_due" }), 1000).plan, "support
 assert.equal(subscriptionPatch(sub({ status: "past_due" }), 3000).plan, "free", "grace over");
 assert.equal(subscriptionPatch(sub({ status: "canceled" }), 1000).plan, "free");
 assert.equal(subscriptionPatch(sub({ status: "incomplete" }), 1000).plan, "free");
+assert.equal(isUKSession({ customer_details: { address: { country: "GB" } } }), true);
+assert.equal(isUKSession({ customer_details: { address: { country: "FR" } } }), false);
+assert.equal(isUKSession({}), false);
 console.log("stripe lib tests passed");

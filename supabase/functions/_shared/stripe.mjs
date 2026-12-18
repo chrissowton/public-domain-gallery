@@ -14,11 +14,12 @@ export function form(obj, prefix = "", out = []) {
   return prefix ? out : new URLSearchParams(out).toString();
 }
 
-export async function stripe(secret, path, body) {
-  const r = await fetch("https://api.stripe.com/v1/" + path, {
-    method: "POST",
+export async function stripe(secret, path, body, method = "POST") {
+  const get = method === "GET";
+  const r = await fetch("https://api.stripe.com/v1/" + path + (get && body ? "?" + form(body) : ""), {
+    method,
     headers: { Authorization: "Bearer " + secret, "Content-Type": "application/x-www-form-urlencoded" },
-    body: form(body),
+    body: get || method === "DELETE" || !body ? undefined : form(body),
   });
   const j = await r.json();
   if (!r.ok) throw new Error("Stripe " + r.status + " " + (j.error && j.error.message));
@@ -55,3 +56,9 @@ export function subscriptionPatch(sub, nowSec = Date.now() / 1000) {
   }
   return { plan: "free", member_until: until, member_interval: null, member_status: null };
 }
+
+/* UK only at launch (EU VAT, see docs/membership-setup.md): the billing country the person typed at Checkout must be GB. */
+export const isUKSession = (session) => {
+  const c = session && session.customer_details && session.customer_details.address && session.customer_details.address.country;
+  return c === "GB";
+};

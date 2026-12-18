@@ -41,7 +41,7 @@ Set `on: true`, merge, and run Deploy to Hostinger.
 - **Delete my account** doesn't yet cancel the Stripe subscription. A deleted member would keep being billed, so do not launch without this.
 - **Refund handling:** refunding does not lock the account by itself.
 - **Locks are light:** the galleries' data is still in the public `galleries.json`, as agreed. Room presets in the designer still list locked galleries' rooms.
-- **UK-only:** not enforced (undecided).
+- **UK only:** the Join dialog needs a tick ("I live in the UK"), the payment page says so, and the webhook cancels and refunds any checkout whose billing country is not GB. Stripe can't restrict the country box itself, so a non-UK buyer is charged and then refunded within seconds. Test this with a non-UK billing address on a real card or ask a friend abroad.
 - **Terms of membership** and the privacy-notice update aren't written.
 - **The four large galleries** (Atlas, East and West, Paint Ink and Gold, The Human Comedy) are open to everyone until decided.
 - Webhook events can in theory arrive out of order; the period-end date limits the damage.
