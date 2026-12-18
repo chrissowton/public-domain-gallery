@@ -11,7 +11,7 @@ Cost: on `claude-haiku-5-5` one board is a fraction of a penny, so 300 a month f
 
 ## 2. The limits table
 Supabase > SQL editor > paste all of `supabase/ai_boards.sql` > Run (after `schema.sql` and `uploads.sql`; safe to re-run).
-Then Table editor > `ai_limits` to change any number without code: `enabled` (set 0 to switch the feature off for everyone), `free_per_month` 5, `supporter_per_month` 300, `per_minute` 3, `site_per_day` 500.
+Then Table editor > `ai_limits` to change any number without code: `enabled` (set 0 to switch the feature off for everyone), `free_per_month` 0 (the Add text button is locked for free accounts, so keep this at 0), `supporter_per_month` 300, `per_minute` 3, `site_per_day` 500.
 `ai_usage` shows every write; sort by `created_at` to watch usage.
 
 ## 3. Deploy the function
@@ -24,7 +24,7 @@ supabase functions deploy write-board
 Leave "Verify JWT" on (the default); the function also checks the sign-in itself. Optional secret `AI_BOARD_MODEL` to pick another model.
 
 ## 4. Try it
-Sign in on the site, open a room with a few paintings, add a text box, press **✨ Write for me**. Check `ai_usage` gets a row. Press it 4 times in a minute to see the per-minute message. Set `enabled` to 0 to see the "switched off" message.
+Sign in on the site, open a room with a few paintings, add a text box, press **✨ Add text** (needs a supporter account). Check `ai_usage` gets a row. Press it 4 times in a minute to see the per-minute message. Set `enabled` to 0 to see the "switched off" message.
 
 ## Making someone a supporter
 Until payments are connected, set it by hand: Table editor > `profiles` > change `plan` to `supporter`.

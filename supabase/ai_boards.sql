@@ -8,7 +8,7 @@ create table if not exists public.ai_limits (
 );
 insert into public.ai_limits (key, value, note) values
   ('enabled',             1,   '1 = feature on, 0 = switched off for everyone straight away'),
-  ('free_per_month',      5,   'Writes a free account can make each calendar month (UTC)'),
+  ('free_per_month',      0,   'Writes a free account can make each calendar month (UTC); 0 = members only'),
   ('supporter_per_month', 300, 'Writes a supporter can make each calendar month (UTC)'),
   ('per_minute',          3,   'Most writes one person can make in any one minute'),
   ('site_per_day',        500, 'Most writes across the whole site each day (UTC): the safety stop on cost')
