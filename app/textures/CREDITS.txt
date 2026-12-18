@@ -8,3 +8,9 @@ Poly Haven (https://polyhaven.com), CC0 1.0: textures oak_wood_planks, walnut_ve
 Poly Haven HDRIs added 2026-12 (CC0 1.0, reduced to 512x256 Radiance .hdr in app/env): ballroom, vestibule, combination_room, reading_room, small_empty_room_1, sculpture_exhibition, st_fagans_interior, empty_warehouse_01, paul_lobe_haus. Each gallery style uses one (see HDRS in app/index.html). art_studio and entrance_hall remain in app/env but are no longer used.
 
 JulioVII, "Texture Pack: Tiles & Roaches" (https://juliovii.itch.io/ftp-tiles-roaches), CC-BY. Used here (reduced to 1K JPG): Bricks_Destroyed_Plaster (folder PlasterBrickWorn), Terrazo_Tiles_Gray (TerrazzoGray), Terrazo_Tiles_Decorative (TerrazzoDecorative), Ground_Bricks_Herringbone (BrickHerringbone), Colored_Tiles_Small (ColouredTilesSmall).
+
+Added 2026-12 (reduced to 1K JPG; normal and roughness maps for fine fabrics at 512):
+Tempisq, "Stucco Walls Vol.1" (royalty-free, modification allowed, no resale or redistribution of the textures as a pack, credit appreciated): stucco_real_s622_seamless (folder Stucco), stucco_beige_s42 (StuccoBeige), stucco_gray_s42 (StuccoGray). The pack ships colour only, so the normal and roughness maps were derived from the colour image.
+"Materials MixPack 07" (supplied pack, 4K, reduced to 1K): Wall_PlasterStones (PlasterStones), Floor_TilesAndBricks (TerracottaTiles), Fabric_Decorative_03 (DecorativeA), Fabric_Decorative_02 (DecorativeB).
+"Fabric PBR Texture Pack 2K" (supplied pack, AI-assisted base colours made seamless and converted to PBR maps by the pack's artist): Wool_Felt (WoolFelt), Natural_Linen (NaturalLinen).
+Used in: Grand (stucco), White cube (beige and grey stucco), Scandinavian (linen), Contemporary (plaster stones), Brutalist (felt), Classical and Heritage (decorative wallpapers), Eclectic (terracotta tiles).

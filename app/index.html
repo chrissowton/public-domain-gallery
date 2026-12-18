@@ -2022,7 +2022,7 @@ const WALL_NAME={L:"Left wall",E:"Far wall",R:"Right wall",F:"Entrance wall"};
 const wallLen=(lay,id)=>id==="L"||id==="R"?lay.D:lay.W;
 // one wall drawn flat, as seen standing in the room facing it
 function wallHTML(lay,R,id,s,last,first){const ST=lay.ST,D=lay.D,W=lay.W,H=ST.H,col=roomColour(R),len=wallLen(lay,id);
- const WLC={white:"#ebe8e2",chalk:"#ebe5da",brick:"#8a4a34",oldbrick:"#b99a8a",travertine:"#e3d8c2",whitebrick:"#e4e1da",concrete:"#8e8c88",timber:"#cdb48c"},FLC={concrete:"#8d8b87",polished:"#a29f99",slab:"#6f6d69",darkboards:"#3b271a",checker:"#8a8782",marble:"#e3e1dc",marble2:"#b9bec3",travertine:"#d9ccb0",terrazzo2:"#d6cdbd",zigzag:"#b07a3a",oak:"#cdb58f",herring:"#9a7448",terrazzo:"#d9d3c8",encaustic:"#b5472f",chevron:"#6b4a2c",boards:"#7a5534"};
+ const WLC={stucco:"#c9b98f",stuccob:"#d9ccb4",stuccog:"#a9abad",stone:"#e1ded8",felt:"#8f9093",linen:"#cfc3ae",paperA:"#b98f4a",paperB:"#9a7f52",white:"#ebe8e2",chalk:"#ebe5da",brick:"#8a4a34",oldbrick:"#b99a8a",travertine:"#e3d8c2",whitebrick:"#e4e1da",concrete:"#8e8c88",timber:"#cdb48c"},FLC={terracotta:"#a8543a",concrete:"#8d8b87",polished:"#a29f99",slab:"#6f6d69",darkboards:"#3b271a",checker:"#8a8782",marble:"#e3e1dc",marble2:"#b9bec3",travertine:"#d9ccb0",terrazzo2:"#d6cdbd",zigzag:"#b07a3a",oak:"#cdb58f",herring:"#9a7448",terrazzo:"#d9d3c8",encaustic:"#b5472f",chevron:"#6b4a2c",boards:"#7a5534"};
  const wallBg=WLC[ST.wall]||col,dk=ST.dado,fl=ST.floor==="carpet"?(ST.carpet||"#5b2326"):(FLC[ST.floor]||"#7a5534");
  const dw=ST.door+.36;
  return `<div class="wv" data-wall="${id}" style="width:${len*s}px;height:${H*s}px;background:${wallBg};border-bottom-color:${fl}">`+
@@ -2246,26 +2246,26 @@ $("wEnter").onclick=()=>{const w=$("walk");if(w.classList.contains("entering"))r
 // ---------- room layout (shared by the 3D gallery and the wall editor) ----------
 const STY={
  ng:{H:3.6,door:1.8,doorH:2.6,arch:false,floor:"boards",wall:"paint",paint:"#7a1f2a",rope:1,ceil:"cove",frame:"gilt",bench:"ottoman",sofa:"sofa_02",leather:"lea21",doorcase:"wood",wash:.2,expo:.8,amb:.55,
-  variants:[{},{floor:"herring",dado:true,panel:"#3a2418",rug:true,paint:"#1f4635"},{floor:"carpet",carpet:"#4d1f26",paint:"#1d2d57"},{floor:"checker",paint:"#a9792a"}]},
+  variants:[{},{floor:"herring",dado:true,panel:"#3a2418",rug:true,paint:"#1f4635"},{floor:"carpet",carpet:"#4d1f26",paint:"#1d2d57"},{floor:"checker",wall:"paperB"}]},
  louvre:{H:4.2,door:2.4,doorH:3.2,arch:true,floor:"chevron",wall:"plaster",ceil:"vault",frame:"gilt",bench:"ottoman",sofa:"sofa_02",leather:"lea33c",columns:true,rope:1,wash:.16,expo:.82,amb:.58,
-  variants:[{},{floor:"checker",wall:"paint",paint:"#2b4a43"},{floor:"marble"},{floor:"chevron",wall:"paint",paint:"#7a2a2c"}]},
+  variants:[{},{floor:"checker",wall:"paint",paint:"#2b4a43"},{floor:"marble",wall:"stucco"},{floor:"chevron",wall:"paint",paint:"#7a2a2c"}]},
  frick:{H:3.4,door:1.6,doorH:2.4,arch:false,floor:"darkboards",wall:"paint",paint:"#1f4a3d",rope:1,dado:true,ceil:"flat",frame:"gilt",bench:"settee",sofa:"sofa_02",leather:"lea33b",doorcase:"wood",rug:true,wash:.24,expo:.78,amb:.62,
-  variants:[{},{floor:"carpet",carpet:"#2f3d33",rug:false,panel:"#2b372e",paint:"#1c2c4f"},{floor:"herring",paint:"#6e1d27",panel:"#5a4a38",sofa:"painted_wooden_bench"},{floor:"checker",dado:false,paint:"#a8782a"}]},
+  variants:[{},{floor:"carpet",carpet:"#2f3d33",rug:false,panel:"#2b372e",paint:"#1c2c4f"},{floor:"herring",paint:"#6e1d27",panel:"#5a4a38",sofa:"painted_wooden_bench"},{floor:"checker",dado:false,wall:"paperA"}]},
  modern:{H:3.6,door:2.2,doorH:2.8,arch:false,floor:"polished",wall:"white",ceil:"track",frame:"black",bench:"slab",plain:true,wash:.2,expo:.74,amb:.75,
-  variants:[{},{wall:"chalk",floor:"oak"},{floor:"concrete"}]},
+  variants:[{},{wall:"stuccob",floor:"oak"},{wall:"stuccog",floor:"concrete"}]},
  industrial:{H:4.6,door:2.2,doorH:3,arch:false,floor:"concrete",wall:"brick",ceil:"beams",frame:"black",bench:"steel",plain:true,wash:.2,expo:.88,amb:.66,
   variants:[{},{wall:"plasterbrick",floor:"brickherring"},{wall:"concrete",floor:"slab"},{wall:"oldbrick",floor:"darkboards"}]},
  brutalist:{H:4.4,door:2.4,doorH:3.2,arch:false,floor:"slab",wall:"concrete",ceil:"coffer",frame:"black",bench:"block",plain:true,wash:.18,expo:.86,amb:.68,
-  variants:[{},{floor:"polished"},{floor:"concrete"}]},
+  variants:[{},{floor:"polished",wall:"felt"},{floor:"concrete"}]},
  contemporary:{H:4.8,door:2.4,doorH:3.4,arch:false,floor:"marble2",wall:"white",ceil:"facet",frame:"black",bench:"sculpt",plain:true,wash:.18,expo:.8,amb:.72,
-  variants:[{},{wall:"travertine",floor:"travertine"},{wall:"concrete",floor:"terrazzo2"}]},
+  variants:[{},{wall:"travertine",floor:"travertine"},{wall:"stone",floor:"terrazzo2"}]},
  scandinavian:{H:3.4,door:2,doorH:2.5,arch:false,floor:"oak",wall:"chalk",ceil:"slats",frame:"oak",bench:"timber",sofa:"painted_wooden_sofa",plain:true,feat:"plants",wash:.18,expo:.76,amb:.82,
-  variants:[{},{wall:"timber"},{wall:"white",floor:"herring"}]},
+  variants:[{},{wall:"timber"},{wall:"linen",floor:"herring"}]},
  eclectic:{H:3.5,door:2,doorH:2.6,arch:false,floor:"encaustic",wall:"paint",paint:"#8c2d55",ceil:"pend",frame:"gilt",bench:"pouf",sofa:"painted_wooden_sofa",pillows:true,plantM:["potted_plant_02"],doorcase:"paint",rug:true,feat:"plants",wash:.24,expo:.8,amb:.66,
-  variants:[{},{floor:"terrazzo",wall:"paint",paint:"#c9962b",dado:true,panel:"#2f5d62"},{floor:"carpet",carpet:"#2d4a6b",rug:false,frame:"black",wall:"paint",paint:"#2a6b52"},{floor:"zigzag",wall:"paint",paint:"#c4533a",frame:"oak"}]}
+  variants:[{},{floor:"terrazzo",wall:"paint",paint:"#c9962b",dado:true,panel:"#2f5d62"},{floor:"carpet",carpet:"#2d4a6b",rug:false,frame:"black",wall:"paint",paint:"#2a6b52"},{floor:"terracotta",wall:"paint",paint:"#c4533a",frame:"oak"}]}
 };
-const WLUM={white:.93,chalk:.9,whitebrick:.9,brick:.3,oldbrick:.5,concrete:.5,timber:.68,travertine:.8};
-function roomIdx(R,gal){const rs=gal.rooms||[];let i=rs.indexOf(R);if(i<0)i=rs.findIndex(x=>x&&R&&x.name===R.name&&x.items&&R.items&&x.items[0]===R.items[0]);return Math.max(0,i)}
+const WLUM={stucco:.62,stuccob:.78,stuccog:.62,stone:.8,felt:.5,linen:.72,paperA:.55,paperB:.5,white:.93,chalk:.9,whitebrick:.9,brick:.3,oldbrick:.5,concrete:.5,timber:.68,travertine:.8};
+function roomIdx(R,gal){const rs=gal.rooms||[];let i=rs.indexOf(R);if(i<0)i=rs.findIndex(x=>x&&R&&x.name===R.name&&x.items&&R.items&&x.items[0]===R.items[0]);if(i<0)i=rs.findIndex(x=>x&&R&&x.name===R.name);return Math.max(0,i)}
 const WD=6,LBL=.42,LGAP=.1,GAP=.85,ENDM=1.3,D0=9,D0S=8,LMIN=4.5,INTRO_W=1.1,INTRO_H=1.3;
 const HANG_LIST=[["classic","Classic","One tidy row of paintings along each wall at eye level, with a small label beside each one. The traditional museum look."],["centre","Centre","One row where the middle of every painting sits at the same height (1.45 m), as in most museums. Large and small works line up on their centres."],["symmetric","Symmetrical","The largest work goes in the middle of each wall, with matching pairs mirrored either side of it."],["grid","Grid","Equal rows and columns with identical gaps between them. Ideal for prints, drawings and series."],["cluster","Gallery Cluster","One tight, homely group of pictures in the middle of each wall, like a gallery wall at home."],["salon","Salon","Packed several rows high, frame to frame, like a 19th-century salon exhibition."]];
 const HANG_NAME=Object.fromEntries(HANG_LIST.map(([k,t])=>[k,t]));
@@ -2485,7 +2485,7 @@ function engine(){
  function tex(c,rep,srgb=true){const t=new THREE.CanvasTexture(c);t.wrapS=t.wrapT=THREE.RepeatWrapping;if(rep)t.repeat.set(rep,rep);if(srgb)t.encoding=THREE.sRGBEncoding;t.anisotropy=Math.min(8,aniso);return t}
  function noise(g,w,h,a,n=6000){for(let i=0;i<n;i++){const v=Math.random()<.5?0:255;g.fillStyle=`rgba(${v},${v},${v},${a*Math.random()})`;g.fillRect(Math.random()*w,Math.random()*h,1+Math.random()*2,1+Math.random()*2)}}
  const shade=(hex,f)=>{const n=parseInt(hex.slice(1),16);let r=n>>16&255,g=n>>8&255,b=n&255;const m=f<0?0:255,k=Math.abs(f);r=Math.round(r+(m-r)*k);g=Math.round(g+(m-g)*k);b=Math.round(b+(m-b)*k);return`rgb(${r},${g},${b})`};
-function floorTex(kind,hex){if(kind==="brickherring")kind="herring";const key="f"+kind+(hex||"");if(TX[key])return TX[key];const c=cnv(1024,1024),g=c.getContext("2d");
+function floorTex(kind,hex){if(kind==="brickherring")kind="herring";if(kind==="terracotta")kind="encaustic";const key="f"+kind+(hex||"");if(TX[key])return TX[key];const c=cnv(1024,1024),g=c.getContext("2d");
   const conc=(base,rough,slabs)=>{g.fillStyle=base;g.fillRect(0,0,1024,1024);for(let i=0;i<160;i++){const r=g.createRadialGradient(rnd(0,1024),rnd(0,1024),0,rnd(0,1024),rnd(0,1024),rnd(60,260));const v=Math.random()<.5?0:255;r.addColorStop(0,`rgba(${v},${v},${v},${rough?.05:.025})`);r.addColorStop(1,"rgba(0,0,0,0)");g.fillStyle=r;g.fillRect(0,0,1024,1024)}noise(g,1024,1024,rough?.08:.025,rough?40000:12000);g.strokeStyle="rgba(40,40,40,.35)";g.lineWidth=2;g.strokeRect(0,0,1024,1024);if(slabs){g.strokeStyle="rgba(20,20,20,.5)";g.lineWidth=3;g.beginPath();g.moveTo(512,0);g.lineTo(512,1024);g.moveTo(0,512);g.lineTo(1024,512);g.stroke()}};
   if(kind==="marble"||kind==="marble2")return floorTex("checker");if(kind==="travertine")return floorTex("oak");if(kind==="terrazzo2")return floorTex("terrazzo");if(kind==="zigzag")return floorTex("herring");if(kind==="concrete")conc("#7a7874",1,0);else if(kind==="polished")conc("#a29f99",0,1);else if(kind==="slab")conc("#625f5c",1,1);
   else if(kind==="chevron"||kind==="herring"){const hr=kind==="herring",hue=hr?36:30,L=256,Wp=64,lm=hr?1.3:1;g.fillStyle=hr?"#8a6840":"#6b4a2c";g.fillRect(0,0,1024,1024);
@@ -2502,7 +2502,7 @@ function floorTex(kind,hex){if(kind==="brickherring")kind="herring";const key="f
   // long roller and brush strokes, mostly vertical with a slight lean
   for(let i=0;i<140;i++){const x=rnd(0,512),w=rnd(6,30),l=rnd(120,420),y=rnd(-100,512),lean=rnd(-10,10),a=rnd(.006,.018),lt=Math.random()<.5;g.fillStyle=lt?`rgba(255,255,255,${a})`:`rgba(0,0,0,${a*1.4})`;for(const ox of [0,-512,512]){g.beginPath();g.moveTo(x+ox,y);g.lineTo(x+ox+w,y);g.lineTo(x+ox+w+lean,y+l);g.lineTo(x+ox+lean,y+l);g.fill()}}
   noise(g,512,512,.02,22000);const t=tex(c);return TX[key]=t}
- function wallTex(kind,col){if(kind==="oldbrick")kind="brick";if(kind==="plasterbrick")kind="whitebrick";if(kind==="travertine")kind="chalk";if(kind==="paint")return paintTex(col);const key="w"+kind+col;if(TX[key])return TX[key];const c=cnv(512,512),g=c.getContext("2d");
+ function wallTex(kind,col){kind=({stucco:"chalk",stuccob:"chalk",stuccog:"concrete",stone:"chalk",felt:"concrete",linen:"chalk",paperA:"chalk",paperB:"chalk"})[kind]||kind;if(kind==="oldbrick")kind="brick";if(kind==="plasterbrick")kind="whitebrick";if(kind==="travertine")kind="chalk";if(kind==="paint")return paintTex(col);const key="w"+kind+col;if(TX[key])return TX[key];const c=cnv(512,512),g=c.getContext("2d");
   const fixed={white:"#eeece7",chalk:"#f0ebe1",brick:"#8a4a34",whitebrick:"#e9e6df",concrete:"#8e8c88",timber:"#cdb48c",travertine:"#e3d8c2"};
   g.fillStyle=fixed[kind]||col;g.fillRect(0,0,512,512);
   if(kind==="damask"){const dk=shade(col,-.09),lt=shade(col,.045);
@@ -2553,7 +2553,7 @@ function floorTex(kind,hex){if(kind==="brickherring")kind="herring";const key="f
   carpetR:{d:"Fabric040",tile:.6,ns:1},carpetG:{d:"Fabric037",tile:.6,ns:1},carpetB:{d:"Fabric023",tile:.6,ns:1},
   wconcrete:{d:"Concrete010",tile:4,ns:.8},wplaster:{d:"Plaster001",tile:2,ns:.9,col:1},wchalk:{d:"Plaster001",tile:2,ns:.9,tint:"#f2ece2"},wbrick:{d:"Bricks059",tile:1.2,ns:1},woldbrick:{d:"Bricks018",tile:1.2,ns:1},
   lea21:{d:"Leather021",tile:.3,ns:1},lea33b:{d:"Leather033B",tile:.3,ns:1},lea33c:{d:"Leather033C",tile:.3,ns:1},lea35:{d:"Leather035D",tile:.3,ns:.8},
-  checker:{d:"Tiles012",tile:2.4,ns:.5},travertine:{d:"Tiles139",tile:2,ns:.4},terrazzo:{d:"TerrazzoDecorative",tile:1.6,ns:.5},terrazzo2:{d:"TerrazzoGray",tile:1.6,ns:.5},encaustic:{d:"ColouredTilesSmall",tile:1.6,ns:.6},brickherring:{d:"BrickHerringbone",tile:1.6,ns:.8},wplasterbrick:{d:"PlasterBrickWorn",tile:3,ns:.9},oak:{d:"WoodFloor062",tile:1.2,ns:.7},
+  checker:{d:"Tiles012",tile:2.4,ns:.5},travertine:{d:"Tiles139",tile:2,ns:.4},terrazzo:{d:"TerrazzoDecorative",tile:1.6,ns:.5},terrazzo2:{d:"TerrazzoGray",tile:1.6,ns:.5},encaustic:{d:"ColouredTilesSmall",tile:1.6,ns:.6},brickherring:{d:"BrickHerringbone",tile:1.6,ns:.8},wplasterbrick:{d:"PlasterBrickWorn",tile:3,ns:.9},wstucco:{d:"Stucco",tile:2,ns:.9},wstuccob:{d:"StuccoBeige",tile:2.4,ns:.7},wstuccog:{d:"StuccoGray",tile:2.4,ns:.7},wstone:{d:"PlasterStones",tile:2.4,ns:.7},wfelt:{d:"WoolFelt",tile:.9,ns:1},wlinen:{d:"NaturalLinen",tile:.9,ns:.8},wpaperA:{d:"DecorativeA",tile:1.2,ns:.5},wpaperB:{d:"DecorativeB",tile:1.4,ns:.5},terracotta:{d:"TerracottaTiles",tile:2.4,ns:.6},oak:{d:"WoodFloor062",tile:1.2,ns:.7},
   wwhite:{d:"PaintedPlaster017",tile:2,ns:.35,tint:"#f4f2ee"},wtimber:{d:"oak_wood_planks",tile:1.2,ns:.8},wtravertine:{d:"Travertine009",tile:1.6,ns:.4},walnut:{d:"walnut_veneer",tile:.6,ns:.8,tint:"#8a7262"},brass:{d:"Metal042A",tile:.5,ns:.8,m:1},
   met15:{d:"Metal015",tile:1,ns:1,m:1},met38:{d:"Metal038",tile:1,ns:1,m:1},met55:{d:"Metal055A",tile:1,ns:1,m:1},plate:{d:"DiamondPlate006C",tile:.5,ns:1,m:1}};
  const PT={};
@@ -2566,7 +2566,7 @@ function floorTex(kind,hex){if(kind==="brickherring")kind="herring";const key="f
  const carpetKey=hex=>{const n=parseInt((hex||"#5b2326").slice(1),16),r=n>>16&255,g=n>>8&255,b=n&255;return r>=g&&r>=b?"carpetR":g>=b?"carpetG":"carpetB"};
  // ---------- materials ----------
  // floors: [roughness, clearcoat, tile size in metres, bump scale]
- const FLR={brickherring:[.5,0,2,.4],concrete:[.6,0,4,.25],polished:[.2,.6,4,.1],slab:[.6,0,6,.25],chevron:[.34,.25,2.4,.4],herring:[.32,.3,2.4,.4],checker:[.12,.8,2.4,.15],terrazzo:[.22,.5,3,.3],encaustic:[.4,.2,2.4,.3],carpet:[1,0,3,.8],oak:[.5,0,3,.4],travertine:[.35,.4,2,.2],terrazzo2:[.22,.5,1.6,.3],marble:[.12,.8,2,.1],marble2:[.12,.8,2,.1],zigzag:[.34,.25,1.4,.3],boards:[.36,.15,3,.5],darkboards:[.34,.25,3,.5]};
+ const FLR={terracotta:[.4,.2,2.4,.3],brickherring:[.5,0,2,.4],concrete:[.6,0,4,.25],polished:[.2,.6,4,.1],slab:[.6,0,6,.25],chevron:[.34,.25,2.4,.4],herring:[.32,.3,2.4,.4],checker:[.12,.8,2.4,.15],terrazzo:[.22,.5,3,.3],encaustic:[.4,.2,2.4,.3],carpet:[1,0,3,.8],oak:[.5,0,3,.4],travertine:[.35,.4,2,.2],terrazzo2:[.22,.5,1.6,.3],marble:[.12,.8,2,.1],marble2:[.12,.8,2,.1],zigzag:[.34,.25,1.4,.3],boards:[.36,.15,3,.5],darkboards:[.34,.25,3,.5]};
  const std=(o)=>new THREE.MeshStandardMaterial(Object.assign({envMap:ENV,envMapIntensity:1},o));
  const giltM=std({color:"#a07a2c",metalness:1,roughness:.3,envMapIntensity:1});giltM.userData.pt=.5;usePhoto(giltM,"brass");
  const blackM=std({color:"#1d1b19",metalness:.1,roughness:.55});
@@ -2798,7 +2798,7 @@ function floorTex(kind,hex){if(kind==="brickherring")kind="herring";const key="f
  function buildRoom0(k,Rm,gal,col,lay){if(lay.ST.wall==="paint"&&lay.ST.paint)col=lay.ST.paint;CURCOL=col;roomHangNow=lay.hang;roomK=k;ST=lay.ST;WD=lay.W;DOOR=ST.door;RW[k]=WD;RS[k]=ST;
   const H=ST.H,z0=bounds[k],z1=bounds[k+1],D=z0-z1,cz=(z0+z1)/2,last=k===roomsC.length-1,first=k===0;
   const turn=!!lay.door,dsd=lay.door?(lay.door.side==='L'?-1:1):0,zd=lay.door?z0-lay.door.u:0;CURDOOR=lay.door?{s:dsd,zd,hw:DOOR/2+.15}:null;
-  const wph=({concrete:"wconcrete",plaster:"wplaster",chalk:"wchalk",brick:"wbrick",oldbrick:"woldbrick",plasterbrick:"wplasterbrick",white:"wwhite",timber:"wtimber",travertine:"wtravertine"})[ST.wall];
+  const wph=({concrete:"wconcrete",plaster:"wplaster",chalk:"wchalk",brick:"wbrick",oldbrick:"woldbrick",plasterbrick:"wplasterbrick",white:"wwhite",timber:"wtimber",travertine:"wtravertine",stucco:"wstucco",stuccob:"wstuccob",stuccog:"wstuccog",stone:"wstone",felt:"wfelt",linen:"wlinen",paperA:"wpaperA",paperB:"wpaperB"})[ST.wall];
   const wt=wallTex(ST.wall,col),wm=std({map:wt,roughness:ST.wall==="paint"?.5:ST.wall==="damask"?.78:ST.wall==="timber"?.6:.92,envMapIntensity:ST.wall==="paint"?.7:.55});wm.userData.own=1;
   {const tile=wph?PHOTO[wph].tile:({damask:.7,fabric:1.2,paper:1.4,concrete:3,brick:2,oldbrick:2,whitebrick:2,plasterbrick:2,timber:2,travertine:2,paint:2.4})[ST.wall]||2;UVK=1/tile;
   const bs=({brick:1.1,oldbrick:1.1,whitebrick:.9,plasterbrick:.9,concrete:.3,timber:.7,damask:.5,fabric:.6,paper:.5,plaster:.5,paint:.05})[ST.wall];if(bs){wm.bumpMap=wt;wm.bumpScale=bs}
