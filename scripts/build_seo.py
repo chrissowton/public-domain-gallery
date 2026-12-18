@@ -182,7 +182,7 @@ def main():
     open(f"{site}/sitemap.xml", "w", encoding="utf-8").write(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         + "".join(f"<url><loc>{e(base + '/' + u)}</loc></url>\n" for u in urls) + "</urlset>\n")
-    open(f"{site}/robots.txt", "w").write(f"User-agent: *\nAllow: /\nDisallow: /review.html\n\nSitemap: {base}/sitemap.xml\n")
+    open(f"{site}/robots.txt", "w").write(f"User-agent: *\nAllow: /\nDisallow: /review.html\nDisallow: /school/\n\nSitemap: {base}/sitemap.xml\n")
     print(f"seo: {len(names)} artists, {written - len(names) - 1} painting pages, {len(urls)} sitemap urls")
 
 main()
