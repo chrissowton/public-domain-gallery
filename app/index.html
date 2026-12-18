@@ -956,15 +956,16 @@ const total=()=>G.rooms.reduce((n,r)=>n+r.items.length,0);
 const roomOfItem=id=>G.rooms.findIndex(r=>r.items.includes(id));
 
 // ---------- details block ----------
-const IPK={},IMU={},MURL={};function imgURL(id){const r=BY[id];if(r&&r.u)return Promise.resolve(MURL[id]||"");if(!r||!r.ip)return Promise.resolve("img/"+id+".jpg");if(IMU[id])return IMU[id];IMU[id]=(IPK[r.ip]||(IPK[r.ip]=fetch(r.ip).then(x=>x.json()))).then(pk=>{const b=pk[id];if(!b)return"";const bin=atob(b),a=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)a[i]=bin.charCodeAt(i);return URL.createObjectURL(new Blob([a],{type:"image/jpeg"}))}).catch(()=>"");return IMU[id]}
+const IPK={},IMU={},MURL={};function imgURL(id){const r=BY[id];if(r&&r.sch)return Promise.resolve(r.img);if(r&&r.u)return Promise.resolve(MURL[id]||"");if(!r||!r.ip)return Promise.resolve("img/"+id+".jpg");if(IMU[id])return IMU[id];IMU[id]=(IPK[r.ip]||(IPK[r.ip]=fetch(r.ip).then(x=>x.json()))).then(pk=>{const b=pk[id];if(!b)return"";const bin=atob(b),a=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)a[i]=bin.charCodeAt(i);return URL.createObjectURL(new Blob([a],{type:"image/jpeg"}))}).catch(()=>"");return IMU[id]}
 const fullURL=r=>"https://commons.wikimedia.org/wiki/File:"+encodeURIComponent(r.f.replace(/ /g,"_"));
 const hiURL=r=>"https://commons.wikimedia.org/wiki/Special:FilePath/"+encodeURIComponent(r.f.replace(/ /g,"_"))+"?width=3840";
 function size(r){if(!r.h||!r.w)return null;return `${Math.round(r.h)} × ${Math.round(r.w)} cm`}
 function detailsHTML(r,full){
  const life=(r.ab||r.ad)?` <small>(${esc(r.ab||"?")}–${esc(r.ad||"?")})</small>`:"";
- const rows=[["Date",r.d],["Medium",(r.md||[]).join(", ")],["Size",r.sc?(r.h?`${r.h} cm high`:null):size(r)],["3D scan",r.lic],["Collection",r.co&&r.co!=="Unknown"?r.co:r.u?null:(r.c||[])[0]],["Location",(r.l||[])[0]&&(r.l[0]!==(r.c||[])[0])?r.l[0]:null],["Movement",(r.mv||[]).join(", ")],["Genre",(r.g||[]).join(", ")],["Shows",(r.dp||[]).slice(0,full?12:6).join(", ")]].filter(x=>x[1]);
+ const rows=[["Date",r.d],["Year group",r.yg],["Medium",(r.md||[]).join(", ")],["Size",r.sc?(r.h?`${r.h} cm high`:null):size(r)],["3D scan",r.lic],["Collection",r.co&&r.co!=="Unknown"?r.co:r.u?null:(r.c||[])[0]],["Location",(r.l||[])[0]&&(r.l[0]!==(r.c||[])[0])?r.l[0]:null],["Movement",(r.mv||[]).join(", ")],["Genre",(r.g||[]).join(", ")],["Shows",(r.dp||[]).slice(0,full?12:6).join(", ")]].filter(x=>x[1]);
  const n=NOTES[r.id];
  let h=`<h3>${esc(r.t)}</h3><div class="who">${esc(r.a||"Unknown artist")}${life}</div>`;
+ if(r.say&&full)h+=`<div class="about"><p>\u201c${esc(r.say)}\u201d</p></div>`;
  if(n&&full)h+=`<div class="about">${n.about.split("\n").map(p=>`<p>${esc(p)}</p>`).join("")}</div><button class="lcgo" data-lcgo="${esc(r.id)}">✦ Look closer: ${n.spots.length} details</button>`;
  else if(full)h+=`<button class="lcgo" data-lcgo="${esc(r.id)}">🔍 Zoom in close</button>`;
  h+=`<dl>${rows.map(([k,v])=>`<dt>${k}</dt><dd>${esc(v)}</dd>`).join("")}</dl>`;
@@ -1129,9 +1130,9 @@ function printSheet(id){const r=BY[id],n=NOTES[id];if(!r)return;let el=$("printS
    <div class="pimg"><img src="${esc(src)}" alt="">${spots.map((x,i)=>`<span class="pk" style="left:${x.x*100}%;top:${x.y*100}%">${i+1}</span>`).join("")}</div>
    ${about?`<div class="pab">${about}</div>`:""}
    ${spots.length?`<ol class="pn">${spots.map((x,i)=>`<li><i>${i+1}</i><div><b>${esc(x.t)}</b> ${esc(x.d)}</div></li>`).join("")}</ol>`:""}
-   <div class="pf">${srcs?`Sources: ${srcs}. `:""}${r.u?"Image: the owner’s own picture.":"Images: Wikimedia Commons (public domain)."} makeyourown.gallery, ${esc(BASE_URL)}</div>`;
+   <div class="pf">${srcs?`Sources: ${srcs}. `:""}${r.sch?"Image: made for the sample school gallery (an imaginary pupil).":r.u?"Image: the owner’s own picture.":"Images: Wikimedia Commons (public domain)."} makeyourown.gallery, ${esc(BASE_URL)}</div>`;
   const im=el.querySelector("img"),go=()=>{setTimeout(()=>window.print(),150)};if(im.complete)go();else{im.onload=go;im.onerror=go}})}
-function shMenu(id){const r=BY[id],t=`${r.t}, ${r.a||"unknown artist"}`,u=paintURL(id),eu=encodeURIComponent(u),et=encodeURIComponent(t),m=BASE_URL+"img/"+id+".jpg";
+function shMenu(id){const r=BY[id],t=`${r.t}, ${r.a||"unknown artist"}`,u=paintURL(id),eu=encodeURIComponent(u),et=encodeURIComponent(t),m=BASE_URL+(r.img||"img/"+id+".jpg");
  if(r.u)return `<p class="shn">Your uploads are private to you for now, so they cannot be shared.</p>`;
  return (STUDIO[id]?`<button type="button" data-sh="studio">Copy link to my studio version</button><button type="button" data-sh="studiofile">Download my studio version (file)</button>`:"")+(navigator.share?`<button type="button" data-sh="native">Share…</button>`:"")+`<button type="button" data-sh="copy">Copy link</button>
  <a target="_blank" rel="noopener" href="https://bsky.app/intent/compose?text=${encodeURIComponent(t+" "+u)}">Bluesky</a>
@@ -2290,7 +2291,7 @@ function roomST(R,gal){const B0=STY[gal.style]||STY.ng,V=B0.variants&&B0.variant
  if(R.ht)S.H=Math.max(B.doorH+.9,Math.min(9,R.ht));if(R.fr&&R.fr!=="auto")S.frame=R.fr;if(R.cx||typeof R.c==="string"){const cc=roomColour(R);S.wall="paint";S.paint=cc;S.wl=lumHx(cc)}S.mount=!!R.mt;S.even=R.lt==="even";S.WD=Math.max(B.door+1.6,Math.min(18,R.wd||WD));return S}
 function dims(r,ST){if(r.cut)return{w:.95,h:2.4,f:0,m:0};// photo statue: a free-standing plinth against the wall, about a metre wide
  const ar=r.ar||.75;const SH=r.h||(r.sz&&r.sz[0]),SW=r.w||(r.sz&&r.sz[1]);let h=(SH&&SW)?Math.sqrt(SH*SW/ar)/100:(ar<1?1.2:1.2/ar),w=h*ar;
- const s=Math.max(1,.55/Math.max(w,h));w*=s;h*=s;const maxH=ST.dado?ST.H-1.95:ST.H-1.15;if(h>maxH){w*=maxH/h;h=maxH}if(w>6.2){h*=6.2/w;w=6.2}
+ const s=Math.max(1,.55/Math.max(w,h))*(r.hs||1);w*=s;h*=s;const maxH=ST.dado?ST.H-1.95:ST.H-1.15;if(h>maxH){w*=maxH/h;h=maxH}if(w>6.2){h*=6.2/w;w=6.2}
  const thin=ST.frame==="black"||ST.frame==="white";
  const f=thin?Math.max(.028,Math.min(.05,Math.max(w,h)*.022)):(ST.frame==="wood"||ST.frame==="oak")?Math.min(.12,Math.max(.05,Math.max(w,h)*.05)):Math.min(.2,Math.max(.08,Math.max(w,h)*.075));
  const m=ST.mount?Math.max(.05,Math.min(.14,Math.min(w,h)*.17)):0;
@@ -2337,7 +2338,9 @@ function layoutRoom1(R,gal,last){
 function layoutRoom0(R,gal,last){
  const ST=roomST(R,gal),W=ST.WD,DOOR=ST.door,hang=roomHang(R,gal),lab=roomLabels(R,gal),items=R.items.map(id=>BY[id]).filter(Boolean);
  const tbs=tbList(R,ST),intro=null;
- const sL=ENDM,sR=Math.max(ENDM,...tbs.filter(b=>b.wall==="R"&&b.u-b.w/2<1.2).map(b=>b.u+b.w/2+.45)),LW=lab?LGAP+LBL:0;
+ // paintings start beyond any boards hung at the entrance end of a wall (a first board that starts within 1.2 m, then boards that follow it closely)
+ const lobbyEnd=wl=>{let end=ENDM,open=false;for(const b of tbs.filter(x=>x.wall===wl).sort((x,y)=>x.u-y.u)){const l=b.u-b.w/2;if(open?l<end:l<1.2){end=Math.max(end,b.u+b.w/2+.45);open=true}}return end};
+ const sL=lobbyEnd("L"),sR=lobbyEnd("R"),LW=lab?LGAP+LBL:0;
  const out=[];let D;
  const endRoom=()=>{const inner=DOOR/2+(ST.columns?.85:.35);return{inner,room:W/2-inner-.25}};
  if(R.pos){
@@ -2615,13 +2618,14 @@ function floorTex(kind,hex){if(kind==="brickherring")kind="herring";if(kind==="t
  function labelCols(){const light=ST.wl!==undefined?ST.wl>.5:lumH(CURCOL)>.5;return light?{bg:"#1a1713",t:"#fff9ec",a:"#f0d58f",d:"#ddd0b8"}:{bg:"#fbf8f0",t:"#120d07",a:"#5e4010",d:"#3d3225"}}
  const lumH=hex=>{if(!/^#[0-9a-f]{6}$/i.test(hex))return .3;const n=parseInt(hex.slice(1),16);return(.299*(n>>16&255)+.587*(n>>8&255)+.114*(n&255))/255};
  function labelPlane(r,w,h,C){const S=1860,c=cnv(Math.round(w*S),Math.round(h*S)),g=c.getContext("2d"),F='"Instrument Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif',pad=c.width*.07;
-  const title=r.t+(r.d?` (${r.d})`:""),life=(r.ab||r.ad)?` (${r.ab||"?"}\u2013${r.ad||"?"})`:"",artist=(r.a||"Unknown artist")+life,lim=c.width-2*pad;
+  const title=r.t+(r.d?` (${r.d})`:""),life=(r.ab||r.ad)?` (${r.ab||"?"}\u2013${r.ad||"?"})`:"",artist=(r.a||"Unknown artist")+life,lim=c.width-2*pad,sub=r.lb||"";
   const wrap=(t,sz,wt)=>{g.font=`${wt} ${sz}px ${F}`;const out=[];let line="";out.bad=false;for(const wd of String(t).split(" ")){const test=line?line+" "+wd:wd;if(g.measureText(test).width>lim&&line){out.push(line);line=wd}else line=test}out.push(line);for(const l of out)if(g.measureText(l).width>lim)out.bad=true;return out};
   const draw=()=>{g.clearRect(0,0,c.width,c.height);
    // largest type that fits the card, with the title about 1.3 times the artist line
-   let k=1,T,A,ts,as;for(let sz=132;sz>=28;sz-=3){ts=sz;as=Math.round(sz*.74);T=wrap(title,ts,"700");A=wrap(artist,as,"500");const hh=T.length*ts*1.14+as*.5+A.length*as*1.18;k=hh;if(!T.bad&&!A.bad&&hh<=c.height-2*pad*.8&&T.length<=4)break}
+   let k=1,T,A,B=[],ts,as;for(let sz=132;sz>=28;sz-=3){ts=sz;as=Math.round(sz*.74);T=wrap(title,ts,"700");A=wrap(artist,as,"500");B=sub?wrap(sub,Math.round(as*.82),"400"):[];const hh=T.length*ts*1.14+as*.5+A.length*as*1.18+(B.length?as*.35+B.length*as*.82*1.18:0);k=hh;if(!T.bad&&!A.bad&&!B.bad&&hh<=c.height-2*pad*.8&&T.length<=4)break}
    let y=(c.height-k)/2;g.textBaseline="top";g.font=`700 ${ts}px ${F}`;g.fillStyle=C.t;for(const l of T){g.fillText(l,pad,y);y+=ts*1.14}
-   y+=as*.5;g.font=`500 ${as}px ${F}`;g.fillStyle=C.a;for(const l of A){g.fillText(l,pad,y);y+=as*1.18}};
+   y+=as*.5;g.font=`500 ${as}px ${F}`;g.fillStyle=C.a;for(const l of A){g.fillText(l,pad,y);y+=as*1.18}
+   if(B.length){const bs=Math.round(as*.82);y+=as*.35-as*.1;g.font=`italic 400 ${bs}px ${F}`;for(const l of B){g.fillText(l,pad,y);y+=bs*1.18}}};
   draw();
   const t=new THREE.CanvasTexture(c);t.encoding=THREE.sRGBEncoding;t.anisotropy=8;
   // if the web font was not ready when the card was drawn, draw it again once it is
@@ -3388,11 +3392,16 @@ function startNotes(){return NOTESP||(NOTESP=fetch("notes.json",{cache:"no-cache
 const whenNotes=()=>NOTESOK?Promise.resolve():startNotes();
 fetch("library.json",{cache:"no-cache"}).then(r=>r.json()).then(async data=>{
  const jget=(u,d)=>fetch(u,{cache:"no-cache"}).then(r=>r.json()).catch(()=>d);
- const [intr,tg,cod,gal]=await Promise.all([jget("intros.json",INTROS),jget("tags.json",{}),jget("collections.json",{}),fetch("galleries.json").then(r=>r.ok?r.json():[]).catch(()=>[])]);
+ const [intr,tg,cod,gal,sch]=await Promise.all([jget("intros.json",INTROS),jget("tags.json",{}),jget("collections.json",{}),fetch("galleries.json").then(r=>r.ok?r.json():[]).catch(()=>[]),jget("school.json",null)]);
  INTROS=intr;TAGS=tg;CODATA=cod;
  LIB=data.paintings;STARTERS=gal;if(!STARTERS.length)STARTERS=data.starters||[];$("q").placeholder="Search…";
  for(const r of LIB){BY[r.id]=r;if(r.a&&!BY_ARTIST[r.a])BY_ARTIST[r.a]={ab:r.ab,ad:r.ad};r.y=(String(r.d||"").match(/\d{3,4}/)||[""])[0];{const t=TAGS[r.id]||{};r.yr=t.y??1800;r.m=t.m||[];r.sc=r.k==="s";r.k=r.sc?["sculpture","statue","3D",...(t.k||[])]:(t.k||[])}r.ty=typeOf(r);r.s=[r.t,r.a,r.p,...r.m,...(r.md||[]),...r.k,...(r.mv||[]),...(r.dp||[]),...(r.g||[]),...(r.c||[]),r.d].join(" ").toLowerCase()}
  for(const r of LIB)TH[r.id]=THDIR+r.id+".webp";
+ /* The sample school gallery (school.json) is a closed set: its pictures are looked up by id (BY, TH) so the walk-through,
+    labels and picture cards work, but they are never added to LIB, so they cannot reach the library grid, search, filters,
+    artist and collection lists, instant galleries, the surprise pool or the sitemap. */
+ if(sch&&Array.isArray(sch.paintings)&&sch.gallery&&sch.gallery.rooms){for(const p of sch.paintings){p.sch=1;p.m=[];p.k=[];p.ty="Paintings";p.s="";BY[p.id]=p;TH[p.id]=p.th}
+  STARTERS=STARTERS.concat([sch.gallery])}
  resolveCollections();for(const r of LIB)if(r.co&&r.co!=="Unknown")r.s+=" "+r.co.toLowerCase();
  LIB.sort((x,y)=>x.yr-y.yr);updMyChip();setTimeout(accSync,0);
  for(const R of G.rooms)R.items=R.items.filter(id=>BY[id]||UIDRE.test(id));
@@ -3403,10 +3412,11 @@ fetch("library.json",{cache:"no-cache"}).then(r=>r.json()).then(async data=>{
  requestAnimationFrame(()=>setTimeout(startNotes,0));
 
  const h=location.hash.slice(1);
- {let w=/^[spg]-/.test(h);try{w=w||sessionStorage.getItem("gm-walk")==="1"}catch(e){}if(w)await whenNotes()}
+ {let w=/^([spg]-|school$)/.test(h);try{w=w||sessionStorage.getItem("gm-walk")==="1"}catch(e){}if(w)await whenNotes()}
  if(h.startsWith("s-")){try{const d=await decodeCode(h.slice(2));if(BY[d.id]&&d.note){SHARED={id:d.id,note:asNote(d.note)};openLC(d.id,-1)}else toast("That studio link could not be opened")}catch(e){toast("That studio link could not be opened")}}
  if(h.startsWith("p-")){const pid=decodeURIComponent(h.slice(2));if(BY[pid])openLC(pid,-1)}
- if(h.startsWith("g-")){try{await document.fonts.ready;const gal=await unpack(h);if(gal.rooms.length)openWalk(gal,true)}catch(e){toast("That gallery link could not be opened")}}
+ if(h==="school"){const sg=STARTERS.find(x=>x.school);if(sg){try{await document.fonts.ready;const c=JSON.parse(JSON.stringify(sg));c.rooms=c.rooms.map(R=>Object.assign(R,{items:R.items.filter(id=>BY[id])}));openWalk(c,"visit")}catch(e){toast("That gallery could not be opened")}}}
+ else if(h.startsWith("g-")){try{await document.fonts.ready;const gal=await unpack(h);if(gal.rooms.length)openWalk(gal,true)}catch(e){toast("That gallery link could not be opened")}}
  else{try{if(sessionStorage.getItem("gm-walk")==="1"&&G.rooms.some(r=>r.items.length)){openWalk(G,false);$("walk").classList.remove("intro");$("wIntro").classList.add("gone");W3&&W3.entered()}}catch(e){}}
 }).catch(()=>{$("count").textContent="The library could not be loaded. Try reloading the page."});
 /* bridge for the "My account" view (account-page.js), which loads as a separate script outside this block */

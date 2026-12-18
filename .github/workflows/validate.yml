@@ -14,6 +14,9 @@ on:
       - "scripts/build_seo.py"
       - "scripts/check_seo.py"
       - "scripts/validate_library.py"
+      - "scripts/validate_school.py"
+      - "app/school.json"
+      - "app/school/**"
   workflow_dispatch:
 
 permissions:
@@ -28,5 +31,6 @@ jobs:
         with:
           python-version: "3.12"
       - run: python scripts/validate_library.py
+      - run: python scripts/validate_school.py
       - run: pip install pillow
       - run: python scripts/build_pages.py && python scripts/check_site.py _site && python scripts/build_seo.py && python scripts/check_seo.py _site
