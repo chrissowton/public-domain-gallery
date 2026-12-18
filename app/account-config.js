@@ -4,8 +4,8 @@ window.GM_ACCOUNT = { url: "https://yjhbxieajolftawomvac.supabase.co", anonKey: 
 
 /* Membership (Stripe). Everything stays off, and the site behaves as before, until "on" is true.
    Before switching on: run supabase/membership.sql, deploy the three Stripe functions and set their secrets (docs/membership-setup.md). */
-window.GM_MEMBERSHIP = { on: false };
+window.GM_MEMBERSHIP = { on: true };
 
 /* "Write for me" room boards: the button stays hidden until this is true.
    Before switching on: run supabase/ai_boards.sql, set ANTHROPIC_API_KEY and deploy write-board (docs/ai-boards-setup.md). */
-window.GM_AI_BOARDS = { on: false };
+window.GM_AI_BOARDS = { on: true };
