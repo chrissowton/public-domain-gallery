@@ -17,6 +17,7 @@ Supabase > Edge Functions > Secrets (or `supabase secrets set`):
 ```
 supabase functions deploy create-checkout
 supabase functions deploy create-portal
+supabase functions deploy cancel-membership
 supabase functions deploy stripe-webhook --no-verify-jwt
 ```
 The webhook has no sign-in: Stripe's signature on the body is its check.
@@ -35,11 +36,9 @@ Set `on: true`, merge, and run Deploy to Hostinger.
 2. Tap a locked one > Join > choose monthly > pay £1.99 with a real card.
 3. You return to the site and the padlocks vanish within a few seconds. In Supabase `profiles` shows `plan = supporter` and a `member_until` date.
 4. Account menu > Manage membership > cancel. The status becomes `cancelling`; access stays to the end of the period.
-5. Refund the payment in Stripe. (A full refund does not cancel automatically yet: cancel the subscription as well.)
+5. Refund the payment in Stripe. A full refund cancels the subscription and locks the account within seconds.
 
 ## What is not built yet
-- **Delete my account** doesn't yet cancel the Stripe subscription. A deleted member would keep being billed, so do not launch without this.
-- **Refund handling:** refunding does not lock the account by itself.
 - **Locks are light:** the galleries' data is still in the public `galleries.json`, as agreed. Room presets in the designer still list locked galleries' rooms.
 - **UK only:** the Join dialog needs a tick ("I live in the UK"), the payment page says so, and the webhook cancels and refunds any checkout whose billing country is not GB. Stripe can't restrict the country box itself, so a non-UK buyer is charged and then refunded within seconds. Test this with a non-UK billing address on a real card or ask a friend abroad.
 - **Terms of membership** and the privacy-notice update aren't written.
