@@ -134,6 +134,8 @@ for g in GAL:
     for k,t in LAYOUTS.get(g['title'],{}).items():
         assert k<len(g['rooms'])-1,(g['title'],k)
         g['rooms'][k]['turn']=t
+import room_intros
+room_intros.apply(GAL)   # information boards (data/room_intros.json), shown as the panel by each room's door
 json.dump(GAL,open('app/galleries.json','w'),ensure_ascii=False,separators=(',',':'))
 for g in GAL:print(g['id'],g['title'],[len(r['items']) for r in g['rooms']])
 print(len(GAL))
