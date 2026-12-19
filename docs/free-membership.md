@@ -12,17 +12,17 @@ Three ways to give membership without Stripe. All of it is run from the Supabase
 
 ## 1. One shared trial code, good for 50 people (3 months each)
 ```sql
-select * from public.create_codes(1, 'trial', 3, 'trial-2026-12', 'TRYGALLERY', 50);
+select * from public.create_codes(1, 'trial', 3, 'trial-2026-12', 'GOGOGOGH', 50);
 ```
-Anyone who types `TRYGALLERY` (any case, spaces and hyphens ignored) gets 3 months of free membership, starting when they redeem it. After 50 people have used it, it stops working. Each person can have only one trial, and their email must be confirmed. Choose your own word (6+ letters or numbers). Optional extra argument `redeem_by` (e.g. `..., 50, '2027-03-01')`) makes it stop working on a date.
+Anyone who types `GOGOGOGH` (any case, spaces and hyphens ignored) gets 3 months of free membership, starting when they redeem it. After 50 people have used it, it stops working. Each person can have only one trial, and their email must be confirmed. Optional extra argument `redeem_by` (e.g. `..., 50, '2027-03-01')`) makes it stop working on a date.
 
 Prefer 50 separate single-use codes you can hand out one by one? `select * from public.create_codes(50, 'trial', 3, 'friends-2026-12');` returns 50 codes like `GALL-7QK2-MD4X-RT9P` (use Download CSV in the results panel to export).
 
 ## 2. A codeword for permanent free membership
 ```sql
-select * from public.create_codes(1, 'permanent', null, 'family', 'FRIENDS-OF-CHRIS', 10);
+select * from public.create_codes(1, 'permanent', null, 'permanent-free', 'FREEDAKAHLO', 20);
 ```
-Anyone who types `FRIENDS-OF-CHRIS` gets free membership with no end date, up to 10 people. Pick a long word, not a guessable one; revoke it when you like.
+Anyone who types `FREEDAKAHLO` gets free membership with no end date, up to 20 people (20 is a placeholder; change the number in the line above before running). Revoke it any time with `select public.revoke_code('FREEDAKAHLO', true);`.
 
 ## 3. Grant by email (permanent or for N months)
 ```sql
