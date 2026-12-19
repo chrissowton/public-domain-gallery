@@ -164,6 +164,7 @@
     const lapsed = d.member_until && new Date(d.member_until).getTime() < Date.now();
     plan = d.plan === "supporter" && !lapsed ? "supporter" : "free";
     memberInfo = { until: d.member_until || null, status: d.member_status || null, interval: d.member_interval || null, customer: !!d.stripe_customer_id };
+    try { window.dispatchEvent(new Event("gm-plan")); } catch (e) {}   /* membership.js redraws locks and the account page */
   }
 
   /* ---------- UI ---------- */
