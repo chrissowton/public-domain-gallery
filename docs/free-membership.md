@@ -22,7 +22,7 @@ Prefer 50 separate single-use codes you can hand out one by one? `select * from 
 ```sql
 select * from public.create_codes(1, 'permanent', null, 'permanent-free', 'FREEDAKAHLO', 20);
 ```
-Anyone who types `FREEDAKAHLO` gets free membership with no end date, up to 20 people (20 is a placeholder; change the number in the line above before running). Revoke it any time with `select public.revoke_code('FREEDAKAHLO', true);`.
+Anyone who types `FREEDAKAHLO` gets free membership with no end date, up to 20 people. Revoke it any time with `select public.revoke_code('FREEDAKAHLO', true);`.
 
 ## 3. Grant by email (permanent or for N months)
 ```sql
