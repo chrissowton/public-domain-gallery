@@ -54,10 +54,14 @@ footer{margin-top:40px;color:var(--mute);font-size:15px}
 <tr><td>Saved galleries</td><td>In this browser only</td><td>3</td><td>50</td></tr>
 <tr><td>Your own pictures (private, checked by a person)</td><td>None</td><td>10</td><td>100</td></tr>
 <tr><td>Uploads in one day</td><td>None</td><td>20</td><td>20</td></tr>
-<tr><td>Choose your own link name (makeyourown.gallery/your-name), up to 10</td><td>No</td><td>No</td><td>Yes</td></tr>
+<tr><td>Choose your own link name (makeyourown.gallery/your-name), up to 10</td><td>No</td><td>No (or one gallery with a Share pass)</td><td>Yes</td></tr>
 <tr><td>✨ Add text, AI room boards (fair use)</td><td>No</td><td>No</td><td>300 a month</td></tr>
 </table></div>
 
+<section id="passInfo" hidden>
+<h2>Share pass: one gallery, £1.49</h2>
+<p>Not ready for membership? A Share pass is a single payment of <b>£1.49</b> (not a subscription) for <b>one gallery</b>. For 12 months it gives that gallery its own link name, such as <b>makeyourown.gallery/your-name</b>, and <b>10</b> ✨ Add text writes. The first time you press Share on a gallery we will offer it once; you can also get it from the Share window at any time. It is for people living in the United Kingdom, like membership, and a refund ends the pass. After 12 months the link keeps working for another 30 days, and you can buy a new pass to keep the name. Members never need one.</p>
+</section>
 <h2>✨ Add text: AI room boards</h2>
 <p>In the designer, every room can have a text board. The ↻ Quick summary button fills one in from the works in the room, free for everyone. Members also get ✨ Add text, which asks Claude, an AI model made by Anthropic, to write the board from facts the site already holds about the works (title, artist, year, medium) and the room’s name. It never sees the pictures or your account details. Allowances are fair-use limits and restart on the 1st of each month. Read <a href="privacy.html">the privacy notice</a> for details, and check what it writes before you share.</p>
 <h2>Good to know</h2>
@@ -70,4 +74,10 @@ footer{margin-top:40px;color:var(--mute);font-size:15px}
 
 <p style="margin-top:28px"><a class="btn" href="./">Start exploring for free</a></p>
 <footer>Plans, prices and allowances may change before membership opens. <a href="privacy.html">Privacy</a> · <a href="upload-terms.html">Upload terms</a></footer>
-</main></body></html>
+</main>
+<script src="account-config.js"></script>
+<script>/* the Share pass paragraph only shows once the site has switched the pass on */
+(function(){var C=window.GM_ACCOUNT;if(!C||!C.url||!C.anonKey||!(window.GM_SHAREPASS||{on:true}).on)return;
+fetch(C.url+"/rest/v1/rpc/share_pass_enabled",{method:"POST",headers:{apikey:C.anonKey,Authorization:"Bearer "+C.anonKey,"Content-Type":"application/json"},body:"{}"})
+.then(function(r){return r.ok?r.json():false}).then(function(v){if(v===true)document.getElementById("passInfo").hidden=false}).catch(function(){})})();</script>
+</body></html>

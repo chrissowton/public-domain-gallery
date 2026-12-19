@@ -48,6 +48,7 @@ export const MESSAGES = {
   off: "Write for me is switched off for the moment. Please try again later.",
   minute: "Please wait a minute, then try again.",
   month: "You have used all of this month's writes. They renew on the 1st.",
+  pass_ai: "This gallery’s Share pass has used all of its ✨ Add text writes. Members get many more each month.",
   site: "Write for me is very busy today. Please try again tomorrow.",
   fail: "That did not work this time, and it has not been counted. Please try again.",
 };

@@ -9,3 +9,6 @@ window.GM_MEMBERSHIP = { on: true };
 /* "Write for me" room boards: the button stays hidden until this is true.
    Before switching on: run supabase/ai_boards.sql, set ANTHROPIC_API_KEY and deploy write-board (docs/ai-boards-setup.md). */
 window.GM_AI_BOARDS = { on: true };
+
+/* Share pass (one-off £1.49 per gallery). Stays hidden until the database says it is on: set ai_limits.pass_enabled = 1 after the setup in docs/share-pass-setup.md. */
+window.GM_SHAREPASS = { on: true };

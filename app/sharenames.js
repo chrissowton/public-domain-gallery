@@ -47,9 +47,15 @@
       $("snSign").onclick = () => { $("shareM").classList.remove("show"); if (window.GMAcct) window.GMAcct.openSignIn(); };
       return;
     }
-    if (!isMember()) {
-      host.innerHTML = `<h3>Choose your own link name</h3><p>Members can give a gallery a web address of their choosing, such as ${SITE}your-name. The long link above works for everyone.</p>
-<div class="snrow"><button class="btn" type="button" id="snMem">About membership</button></div>`;
+    const SPS = window.GMSharePass;
+    const pass = !isMember() && SPS && cur.gid ? await SPS.status(cur.gid) : null;
+    if (!$("shName") || tok !== rtok) return;
+    if (!isMember() && !pass) {
+      const on = SPS && (await SPS.enabled());
+      if (!$("shName") || tok !== rtok) return;
+      host.innerHTML = `<h3>Choose your own link name</h3><p>${on ? "A Share pass (£1.49, once) gives this gallery a web address of your choosing, such as " + SITE + "your-name, for 12 months. Members can do this for up to 10 galleries." : "Members can give a gallery a web address of their choosing, such as " + SITE + "your-name."} The long link above works for everyone.</p>
+<div class="snrow">${on ? '<button class="btn main" type="button" id="snPass">Get a Share pass</button>' : ""}<button class="btn" type="button" id="snMem">About membership</button></div>`;
+      if (on) $("snPass").onclick = () => SPS.offer(cur.gid, cur.title);
       $("snMem").onclick = () => { $("shareM").classList.remove("show"); if (window.GMPage) window.GMPage.setTab("acct"); };
       return;
     }
@@ -57,7 +63,8 @@
     const list = await loadMine();
     if (!$("shName") || tok !== rtok) return;
     const own = cur.gid ? list.find((r) => active(r) && r.gid === cur.gid) : null;
-    host.innerHTML = `<h3>Your own link name</h3>
+    const passNote = pass ? `<p class="sm">Share pass: live until ${esc(new Date(pass.expires_at).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" }))}, with ${Math.max(0, (pass.ai_cap || 0) - (pass.ai_used || 0))} ✨ Add text writes left for this gallery.</p>` : "";
+    host.innerHTML = `<h3>Your own link name</h3>${passNote}
 <p>${own ? "This gallery is at <b>" + esc(SITE + own.name) + "</b>. Press Save to point it at the gallery as it is now, or type a different name." : "Pick the end of the address. Letters, numbers and hyphens, 3 to 30 characters."}</p>
 <div class="snrow"><span class="snpre">${esc(SITE.replace("https://", ""))}</span><input type="text" id="snIn" maxlength="30" autocomplete="off" autocapitalize="none" spellcheck="false" aria-label="Link name" value="${esc(own ? own.name : "")}" placeholder="your-name"></div>
 <div class="snmsg" id="snMsg" role="status"></div>
@@ -106,8 +113,11 @@
     const rows = await loadMine();
     if (!el.isConnected) return;
     if (!rows.length) { box.innerHTML = member ? `<h4>Your link names</h4><p>No link names yet. Open a gallery, press Share and choose a name such as ${SITE}your-name.</p>` : ""; return; }
-    const held = !member;
-    box.innerHTML = `<h4>Your link names</h4>` + rows.map((r, i) => `<div class="sn-item"><div class="sn-main"><b>${esc(SITE.replace("https://", "") + r.name)}</b><small>${esc(r.title || "Untitled gallery")} · ${r.released_at ? "released, held for you for 30 days" : r.blocked ? "switched off by the site owner" : held ? "paused until you rejoin" : "live"}</small></div>${active(r) ? `<button class="btn sm" type="button" data-sncopy="${i}">Copy link</button><button class="btn sm" type="button" data-snrel="${i}">Release</button>` : ""}</div>`).join("") + (held ? `<p>Your names stop working 30 days after membership ends and are released after 90 days. Rejoin to switch them back on.</p>` : "");
+    const SPS = window.GMSharePass, passRows = !member && SPS ? await SPS.mine() : [];
+    if (!el.isConnected) return;
+    const passLive = (gid) => passRows.some((p) => p.gid === gid && p.active);
+    const held = !member && !rows.some((r) => active(r) && passLive(r.gid));
+    box.innerHTML = `<h4>Your link names</h4>` + rows.map((r, i) => `<div class="sn-item"><div class="sn-main"><b>${esc(SITE.replace("https://", "") + r.name)}</b><small>${esc(r.title || "Untitled gallery")} · ${r.released_at ? "released, held for you for 30 days" : r.blocked ? "switched off by the site owner" : !member && !passLive(r.gid) ? "paused until you rejoin or get a Share pass" : "live"}</small></div>${active(r) ? `<button class="btn sm" type="button" data-sncopy="${i}">Copy link</button><button class="btn sm" type="button" data-snrel="${i}">Release</button>` : ""}</div>`).join("") + (held ? `<p>Your names stop working 30 days after membership (or a Share pass) ends and are released after 90 days. Rejoin, or buy a new Share pass for the gallery, to switch them back on.</p>` : "");
     box.onclick = async (e) => {
       const c = e.target.closest("[data-sncopy]"), r = e.target.closest("[data-snrel]");
       if (c) copy(SITE + rows[+c.dataset.sncopy].name);

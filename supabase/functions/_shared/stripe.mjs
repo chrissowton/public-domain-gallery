@@ -62,3 +62,13 @@ export const isUKSession = (session) => {
   const c = session && session.customer_details && session.customer_details.address && session.customer_details.address.country;
   return c === "GB";
 };
+
+/* A completed one-off Share pass checkout -> what to record, or null when this session is not a Share pass (e.g. a membership). */
+export function passFromSession(s) {
+  const m = (s && s.metadata) || {};
+  if (!s || s.mode !== "payment" || m.kind !== "share_pass") return null;
+  const user = m.user_id || s.client_reference_id;
+  const gid = String(m.gid || "").slice(0, 40);
+  if (!user || !gid) return null;
+  return { user, gid, title: String(m.title || "").slice(0, 80), session: s.id, pi: typeof s.payment_intent === "string" ? s.payment_intent : (s.payment_intent && s.payment_intent.id) || "", amount: Number.isInteger(s.amount_total) ? s.amount_total : null, paid: s.payment_status === "paid" };
+}
