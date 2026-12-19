@@ -134,4 +134,5 @@
     const m = el.querySelector("[data-mm]"); if (m) m.onclick = () => M.manage();
   };
   window.addEventListener("gm-plan", redraw);
+  window.addEventListener("gm-account", redraw);
 })();
