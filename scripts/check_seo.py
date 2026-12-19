@@ -14,7 +14,7 @@ for u in locs:
     if not u.startswith(base + "/"): errs.append(f"bad url {u}"); continue
     path = u[len(base) + 1:]
     if not path: continue
-    f = os.path.join(site, path, "index.html")
+    f = os.path.join(site, path) if path.endswith(".html") else os.path.join(site, path, "index.html")
     if not os.path.exists(f): errs.append(f"{u}: no file"); continue
     h = open(f, encoding="utf-8").read()
     for pat, what in ((r"<title>[^<]{10,}</title>", "title"), (r'<meta name="description" content="[^"]{30,}"', "description"),
