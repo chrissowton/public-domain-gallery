@@ -31,11 +31,18 @@ Deno.serve(async (req) => {
     const { data: u } = await sb.auth.getUser(jwt);
     if (!u?.user) return reply({ ok: false, code: "auth", error: "Please sign in to use Write for me." }, 401);
 
-    const facts = cleanFacts(await req.json().catch(() => null));
+    const raw = await req.json().catch(() => null);
+    const facts = cleanFacts(raw);
+    const gid = raw && typeof raw.gid === "string" ? raw.gid.slice(0, 40) : "";
     if (!facts) return reply({ ok: false, code: "empty", error: "Add some works to the room first." }, 400);
 
-    const { data: res, error } = await sb.rpc("ai_board_reserve", { p_user: u.user.id });
+    let { data: res, error } = await sb.rpc("ai_board_reserve", { p_user: u.user.id });
     if (error || !res) { console.error("reserve", error); return reply({ ok: false, code: "fail", error: MESSAGES.fail }); }
+    // Not a member with allowance left: a Share pass on THIS gallery can pay for the write (supabase/sharepass.sql). If that is not installed, nothing changes.
+    if (!res.ok && gid && ["month", "nopass"].includes(res.code)) {
+      const p = await sb.rpc("ai_board_reserve_pass", { p_user: u.user.id, p_gid: gid });
+      if (!p.error && p.data && (p.data.ok || p.data.code !== "nopass")) res = p.data;
+    }
     if (!res.ok) return reply({ ok: false, code: res.code, plan: res.plan, limit: res.limit, error: (MESSAGES as Record<string, string>)[res.code] || MESSAGES.fail });
     reservation = res.id;
 
@@ -45,7 +52,7 @@ Deno.serve(async (req) => {
       await sb.rpc("ai_board_refund", { p_id: reservation });   // a failed write is never charged to the member
       return reply({ ok: false, code: "fail", error: MESSAGES.fail });
     }
-    return reply({ ok: true, text, plan: res.plan, used: res.used, limit: res.limit, left: Math.max(0, res.limit - res.used) });
+    return reply({ ok: true, text, plan: res.plan, used: res.used, limit: res.limit, left: Math.max(0, res.limit - res.used), pass: res.plan === "pass" });
   } catch (e) {
     console.error(e);
     if (reservation) await sb.rpc("ai_board_refund", { p_id: reservation });

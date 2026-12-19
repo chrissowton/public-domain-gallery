@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { form, hmac, verifySignature, subscriptionPatch, isUKSession } from "../supabase/functions/_shared/stripe.mjs";
+import { form, hmac, verifySignature, subscriptionPatch, isUKSession, passFromSession } from "../supabase/functions/_shared/stripe.mjs";
 assert.equal(form({ a: { b: 1 }, c: [{ d: 2 }], e: "x y" }), "a%5Bb%5D=1&c%5B0%5D%5Bd%5D=2&e=x+y");
 const raw = '{"id":"evt_1"}', secret = "whsec_test", t = 1000;
 const sig = await hmac(secret, `${t}.${raw}`);
@@ -18,4 +18,11 @@ assert.equal(subscriptionPatch(sub({ status: "incomplete" }), 1000).plan, "free"
 assert.equal(isUKSession({ customer_details: { address: { country: "GB" } } }), true);
 assert.equal(isUKSession({ customer_details: { address: { country: "FR" } } }), false);
 assert.equal(isUKSession({}), false);
+const ps = { id: "cs_1", mode: "payment", payment_status: "paid", amount_total: 149, payment_intent: "pi_1", client_reference_id: "u1", metadata: { kind: "share_pass", user_id: "u1", gid: "g-123", title: "Summer" } };
+assert.deepEqual(passFromSession(ps), { user: "u1", gid: "g-123", title: "Summer", session: "cs_1", pi: "pi_1", amount: 149, paid: true });
+assert.equal(passFromSession({ ...ps, mode: "subscription" }), null, "membership checkout is not a pass");
+assert.equal(passFromSession({ ...ps, metadata: {} }), null);
+assert.equal(passFromSession({ ...ps, metadata: { kind: "share_pass", user_id: "u1" } }), null, "no gallery");
+assert.equal(passFromSession({ ...ps, payment_status: "unpaid" }).paid, false);
+assert.equal(passFromSession(null), null);
 console.log("stripe lib tests passed");

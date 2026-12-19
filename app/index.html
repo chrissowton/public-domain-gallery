@@ -1726,7 +1726,7 @@ function renderRoom0(){
     <div class="hopts">${hang==="grid"?`<label>Rows <select data-rows aria-label="Number of rows"><option value="">Automatic</option>${[1,2,3,4,5].map(n=>`<option${+R.gr===n?" selected":""}>${n}</option>`).join("")}</select></label><label class="chk"><input type="checkbox" data-uni ${R.uni?"checked":""}> Same-size frames and mounts</label>`:""}<label class="chk"><input type="checkbox" data-lab ${lay.lab?"checked":""}> Wall labels</label></div></div>
    <div class="grp g-dress"><h4>Frames &amp; light</h4><label>Frames <select data-fr aria-label="Frames">${FRAMES.map(([v,t])=>`<option value="${v}"${(R.fr||"auto")===v?" selected":""}>${t}</option>`).join("")}</select></label><label class="chk"><input type="checkbox" data-mt ${R.mt?"checked":""}> White card mounts</label><label>Lighting <select data-lt aria-label="Lighting"><option value="spot"${R.lt==="even"?"":" selected"}>Spotlight on each painting</option><option value="even"${R.lt==="even"?" selected":""}>Even gallery light</option></select></label></div>
    <div class="grp g-text"><h4>Text on the walls <button type="button" class="ib" data-t="Nothing is written for you. Add a text box wherever you like: a few words about the room, a dedication, a quote. Add as many as you want, or none. Drag a box on the wall to move it and pull its corner to resize it. It is saved with the room so you can edit it any time." aria-label="About text on the walls">i</button></h4>
-    ${lay.tbs.length?lay.tbs.map((b,n)=>`<div class="tbc${ARRI.tb===b.i?" sel":""}" data-tbc="${b.i}"><div class="tbh"><b>Text ${n+1}</b><select data-tbwall aria-label="Which wall">${["L","R","E","F"].map(w=>`<option value="${w}"${b.wall===w?" selected":""}>${WALL_NAME[w]}</option>`).join("")}</select><button type="button" class="tbdel" data-tbdel aria-label="Delete this text" title="Delete this text">🗑</button></div>${R.items.length?`<div class="tbtools"><button type="button" class="tbq" data-tbfill aria-label="Rewrite this text as a quick summary of the works in this room" title="Rewrite as a quick summary of the works in this room (free for everyone)">↻ Quick summary</button>${window.GM_AI_BOARDS&&GM_AI_BOARDS.on?(isMember()?`<button type="button" class="tbai" data-tbai aria-label="Add text: the AI writes this text from the works in this room" title="The AI writes this from the works in this room (members)">✨ Add text</button>`:`<button type="button" class="tbai locked" data-tbai aria-disabled="true" aria-label="Add text, a members-only feature. Press to find out how to join" title="Members only: press to find out how to join">🔒 Add text <small>members</small></button>`):""}</div>`:""}<textarea data-tbtxt maxlength="900" aria-label="Text ${n+1}" placeholder="Type your text here…">${esc(b.t)}</textarea>
+    ${lay.tbs.length?lay.tbs.map((b,n)=>`<div class="tbc${ARRI.tb===b.i?" sel":""}" data-tbc="${b.i}"><div class="tbh"><b>Text ${n+1}</b><select data-tbwall aria-label="Which wall">${["L","R","E","F"].map(w=>`<option value="${w}"${b.wall===w?" selected":""}>${WALL_NAME[w]}</option>`).join("")}</select><button type="button" class="tbdel" data-tbdel aria-label="Delete this text" title="Delete this text">🗑</button></div>${R.items.length?`<div class="tbtools"><button type="button" class="tbq" data-tbfill aria-label="Rewrite this text as a quick summary of the works in this room" title="Rewrite as a quick summary of the works in this room (free for everyone)">↻ Quick summary</button>${window.GM_AI_BOARDS&&GM_AI_BOARDS.on?(isMember()||(window.GMSharePass&&GMSharePass.aiLeft(G.gid)>0)?`<button type="button" class="tbai" data-tbai aria-label="Add text: the AI writes this text from the works in this room" title="The AI writes this from the works in this room (members, or a Share pass for this gallery)">✨ Add text</button>`:`<button type="button" class="tbai locked" data-tbai aria-disabled="true" aria-label="Add text, a members-only feature. Press to find out how to join" title="Members only: press to find out how to join">🔒 Add text <small>${window.GMSharePass&&GMSharePass.offered()?"pass or members":"members"}</small></button>`):""}</div>`:""}<textarea data-tbtxt maxlength="900" aria-label="Text ${n+1}" placeholder="Type your text here…">${esc(b.t)}</textarea>
       <div class="isz"><div><span>Width</span><button type="button" data-tbsz="w:-0.1" aria-label="Narrower">−</button><b>${b.w.toFixed(1)} m</b><button type="button" data-tbsz="w:0.1" aria-label="Wider">+</button></div><div><span>Height</span><button type="button" data-tbsz="h:-0.1" aria-label="Shorter">−</button><b>${b.h.toFixed(1)} m</b><button type="button" data-tbsz="h:0.1" aria-label="Taller">+</button></div></div></div>`).join(""):`<p class="tbnone">No text on the walls yet.</p>`}
     <button type="button" class="chip tbadd" data-tbadd>＋ Add a text box to the ${WALL_NAME[wl].toLowerCase()}</button></div>
   </section>
@@ -2491,15 +2491,20 @@ function boardDraft(R){const items=(R.items||[]).map(id=>BY[id]).filter(Boolean)
 let AIBUSY=false;
 const isMember=()=>{const A=window.GMAccount;return !!(A&&A.user()&&A.plan()==="supporter")};
 async function aiBoard(R,i,btn){const A=window.GMAccount,b=R.tb&&R.tb[i];if(!b||AIBUSY)return;
- if(!isMember()){if(window.GMMembership)GMMembership.join();else toast("Add text is for members. See the Membership page to join.");return}
+ if(!isMember()){const SP=window.GMSharePass;
+  if(SP&&A&&A.user())await SP.status(G.gid);
+  if(SP&&A&&A.user()&&SP.aiLeft(G.gid)>0){}
+  else if(SP&&A&&A.user()&&SP.hasPass(G.gid)){toast("This gallery's Share pass has used all its Add text writes. Members get 300 a month.");return}
+  else if(SP&&SP.offered()){SP.offer(G.gid,G.title);return}
+  else{if(window.GMMembership)GMMembership.join();else toast("Add text is for members. See the Membership page to join.");return}}
  if(!A||!A.client()){toast("Add text needs accounts, which are not switched on here.");return}
  if(!A.user()){toast("Sign in to use Add text.");return}
  if(String(b.t||"").trim()&&boardDraft(R)!==b.t&&!confirm("Replace this text with a newly written one?"))return;
  const works=(R.items||[]).map(id=>BY[id]).filter(Boolean),pick=works.slice(0,40).map(r=>({title:r.t,artist:r.u?"":r.a,year:r.y||r.d||"",medium:(r.md||[]).join(", "),movement:(r.mv||[])[0]||(r.m||[])[0]||"",period:r.p||""}));
  AIBUSY=true;const was=btn.textContent;btn.disabled=true;btn.textContent="Writing…";
- try{const r=await A.client().functions.invoke("write-board",{body:{room:R.name||"",total:works.length,works:pick}});
+ try{const r=await A.client().functions.invoke("write-board",{body:{room:R.name||"",total:works.length,works:pick,gid:G.gid||""}});
   const d=r.data&&typeof r.data==="object"?r.data:null;
-  if(d&&d.ok&&d.text){b.t=d.text;ARRI.tb=i;changed();toast(d.left>0?`Written. You have ${d.left} left this month.`:"Written. That was your last one this month.");return}
+  if(d&&d.ok&&d.text){b.t=d.text;ARRI.tb=i;changed();if(d.pass){const SP=window.GMSharePass;if(SP)SP.status(G.gid,true).then(()=>{try{renderRoom()}catch(e){}});toast(d.left>0?`Written. This gallery's pass has ${d.left} left.`:"Written. That was the last one on this gallery's pass.")}else toast(d.left>0?`Written. You have ${d.left} left this month.`:"Written. That was your last one this month.");return}
   toast(d&&d.error?d.error:"Add text did not work this time. Please try again.")}
  catch(e){toast("Add text did not work this time. Please try again.")}
  finally{AIBUSY=false;if(btn.isConnected){btn.disabled=false;btn.textContent=was}}}
@@ -3399,6 +3404,8 @@ async function accSync(){const my=++ACCSYNC,U=window.GMUploads,A=window.GMAcct;
  let recs;try{recs=await U.records()}catch(e){return}
  if(my!==ACCSYNC)return;
  accDrop();for(const rec of recs)accApply(rec);ACCAT=Date.now();LIB.sort((x,y)=>x.yr-y.yr);myRefresh()}
+window.GM_CURGID=()=>G&&G.gid||"";
+window.addEventListener("gm-pass",()=>{if(typeof renderRoom==="function"&&$("rp")&&$("rp").querySelector(".tbai")&&!document.activeElement.closest?.("#rp"))try{renderRoom()}catch(e){}});
 window.addEventListener("gm-account",()=>{accSync();if(typeof renderRoom==="function"&&$("rp")&&$("rp").querySelector(".tbai")&&!document.activeElement.closest?.("#rp"))try{renderRoom()}catch(e){}});
 document.addEventListener("visibilitychange",()=>{if(!document.hidden&&ACCAT&&Date.now()-ACCAT>4*36e5)accSync()});
 function myRefresh(){updMyChip();refresh(true);renderPlan();if(window.renderAcctPage&&document.body.classList.contains("showAcct"))renderAcctPage()}
@@ -3475,6 +3482,7 @@ renderPlan();
 <script src="uploads.js"></script>
 <script src="membership.js"></script>
 <script src="sharenames.js"></script>
+<script src="sharepass.js"></script>
 <style id="draft">
 @font-face{font-family:"Nunito";font-style:normal;font-weight:400 800;font-display:swap;src:url(fonts/nunito-latin.woff2) format("woff2")}
 @font-face{font-family:"Patrick Hand";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/patrickhand-latin.woff2) format("woff2")}
