@@ -1,0 +1,50 @@
+# Free membership: trial codes, codewords and grants
+
+Three ways to give membership without Stripe. All of it is run from the Supabase SQL editor; nothing here is visible on the site until `supabase/redeem.sql` has been run.
+
+## Setup (once)
+1. Supabase > SQL editor > paste all of `supabase/redeem.sql` > Run. Safe to re-run. Run it after `schema.sql`, `membership.sql` and `sharenames.sql`.
+2. Deploy the changed checkout function: `supabase functions deploy create-checkout`.
+3. Publish the site (the redeem box is in the **Become a member** dialog and in **My account > Membership**).
+4. Optional but recommended: run the expiry sweep daily so the database (not only the page) drops lapsed trials. Supabase > Database > Extensions > enable `pg_cron`, then run:
+   `select cron.schedule('sync-free-members', '15 3 * * *', 'select public.sync_comps()');`
+   (Without it, the page still treats an ended trial as free; only the server-side limits and member link names lag until the person next redeems or you run `select public.sync_comps();`.)
+
+## 1. Up to 50 free 3-month trial licences
+```sql
+select * from public.create_codes(50, 'trial', 3, 'friends-2026-12');
+```
+That returns 50 codes like `GALL-7QK2-MD4X-RT9P`. In the results panel use **Download CSV** to export the list. Each code works once; one trial per account for ever; the 3 months start when the person redeems it. Need more later? Run it again with a new batch name. Optional extra argument `redeem_by` (e.g. `... , null, 1, '2027-03-01'`) makes unredeemed codes stop working on a date. In the list the code is shown with hyphens, but hyphens, spaces and lower case are ignored when typing it.
+
+## 2. A codeword (permanent, reusable)
+```sql
+select * from public.create_codes(1, 'permanent', null, 'family', 'FRIENDS-OF-CHRIS', 10);
+```
+Anyone who types `FRIENDS-OF-CHRIS` gets free membership with no end date, up to 10 people. Pick a long word, not a guessable one; revoke it when you like.
+
+## 3. Grant by email (permanent or for N months)
+```sql
+select public.grant_member('you@example.com');                    -- permanent
+select public.grant_member('friend@example.com', 12, 'beta');     -- 12 months
+```
+Works even if the person has no account yet: it applies the first time that email signs in with a confirmed address.
+
+## See and revoke
+```sql
+select * from public.admin_codes;            -- every code: available / used up / revoked, and who redeemed it
+select * from public.admin_free_members;     -- everyone on a free grant: running or ended, and whether they also pay
+select * from public.admin_pending_grants;  -- grants waiting for someone to sign up
+select public.revoke_code('GALL7QK2MD4XRT9P');          -- stop the code being used
+select public.revoke_code('GALL7QK2MD4XRT9P', true);    -- ...and end membership of whoever already used it
+select public.revoke_member('friend@example.com');      -- end that person's free membership
+```
+
+## How it works with Stripe
+A free grant is stored separately (`profiles.comp_until`), never in the columns the Stripe webhook writes. A database trigger makes the final plan: while a grant is running the plan is `supporter` no matter what Stripe sends (cancel, refund, failed payment cannot wipe it); when it ends or is revoked the plan returns to `free` unless Stripe says a paid period is still running. A trial holder can subscribe at any time; the grant just runs in the background. People you switched on by hand in the table (no grant, no Stripe) are left alone.
+
+## Abuse limits
+- Email must be confirmed; 5 wrong codes in 15 minutes (20 a day) pauses further tries; codes are ~59 bits, so guessing is hopeless.
+- One trial per account; a trial code is refused for people who already have free membership or are paying.
+- Not covered: someone making a new account with another email to get a second trial. Keep batches small and use `redeem_by`.
+
+Nothing is emailed or sent by this; you pass codes out yourself.
