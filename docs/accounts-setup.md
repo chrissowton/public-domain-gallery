@@ -25,3 +25,6 @@ The code is on the `accounts` branch and does nothing until `app/account-config.
 - Free accounts sync their first 3 galleries; the rest stay in that browser. The limit is also enforced by a database trigger. Set a person's `profiles.plan` to `supporter` in the Table editor to raise it to 50.
 - After pulling changes from the account the page reloads once to redraw.
 - `scripts/test_account_sync.js` tests the merge rules (`node scripts/test_account_sync.js`).
+
+## Member link names
+See `docs/share-names-setup.md` (run `supabase/sharenames.sql`; a member can then choose `makeyourown.gallery/their-name`). What members get: `docs/member-guide.md`.

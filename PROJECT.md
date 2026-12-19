@@ -23,7 +23,7 @@ Gallery Maker is a 3D gallery builder for public-domain art. Users pick painting
 - By period label: Impressionist era and after 693, Modern art to 1930 202, Renaissance 75, Baroque and Golden Age 75, Botanical prints 57, Medieval and early Renaissance 55, Romantic era 55, Rococo and Enlightenment 30, Sculpture 8.
 - Artists added most recently, with notes: Renoir, Cézanne, Pissarro, Sisley, Degas, Manet, Gauguin, Morisot, Caillebotte, Van Gogh, Franz Marc, Max Beckmann, Frederic Leighton (batches b15a-b26c).
 - The site has three tabs: Visit galleries (30 galleries from `app/galleries.json`), Browse paintings (filters by movement, artist, keyword; timeline), Design a gallery.
-- Not yet started unless asked: custom short links, "My galleries" list, more sculpture, Ko-fi link, library label fixes listed in HANDOFF.md.
+- Member link names (makeyourown.gallery/your-name): built, see docs/share-names-setup.md. Not yet started unless asked: "My galleries" list, more sculpture, Ko-fi link, library label fixes listed in HANDOFF.md.
 
 ## Notes: the data and the hard limits
 Each painting has `about` (intro text) and `spots` (hotspots) in `app/notes.json`. Sources live in `src/notes/<batch>.py` (a dict `N`: painting id -> `dict(src=[[title,url]], about=..., spots=[sp(x,y,r,title,description), ...])`). `python3 src/tools/merge.py <batch> ...` validates and merges into `app/notes.json`.

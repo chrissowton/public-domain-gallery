@@ -749,6 +749,7 @@ body.showVisit #visit{display:flex}
   <h2 id="shH">Send your gallery</h2>
   <p>This link opens your gallery exactly as you hung it, starting at the entrance.</p>
   <input id="shareLink" readonly aria-label="Gallery link">
+  <div id="shName"></div>
   <p id="shWarn" hidden>Pictures you uploaded are private to you, so a link to this gallery does not include them. Other people will see that space empty.</p>
   <p>The person you send it to needs to be able to open this page. Share the page from its Share menu first: a public link for people outside your organisation.</p>
   <div class="row"><button class="btn" id="shClose">Close</button><button class="btn" id="shNative" hidden>Share…</button><button class="btn main" id="shCopy">Copy link</button></div>
@@ -2028,8 +2029,12 @@ async function unpack(h){
   if(x){if(x.h)R.hang=HD[x.h]||"classic";if(x.w)R.wd=+x.w;if(x.t)R.ht=+x.t;if(x.fr)R.fr=String(x.fr);if(x.mt)R.mt=true;if(x.lt)R.lt=String(x.lt);if(x.gr)R.gr=+x.gr;if(x.u)R.uni=true;if(x.sk)R.sky=1;if(x.cx)R.cx=1;if(x.of){const of=String(x.of).split(".").map(q).filter(id=>BY[id]);if(of.length)R.off=of}if(x.wn)R.win=1;if(x.tn==="L"||x.tn==="R")R.turn=x.tn;if(x.l!==undefined)R.lab=!!x.l;if(x.n)R.len=+x.n;if(x.i===0)R.intro=false;else if(typeof x.i==="string")R.intro=x.i;if(x.iw)R.iw=+x.iw;if(x.ih)R.ih=+x.ih;if(Array.isArray(x.tb))R.tb=x.tb.slice(0,12).map(a=>({t:String(a[0]||"").slice(0,900),wl:"LREF".includes(a[1])?a[1]:"R",u:+a[2]||1,y:+a[3]||1.6,w:+a[4]||TBW,h:+a[5]||TBH}));
    if(x.p){R.pos={};for(const e of String(x.p).split(",")){const [id,w,u,y,kk]=e.split(":");if(BY[q(id)]&&"LREF".includes(w)){R.pos[q(id)]=[w,+u/100,+y/100];if(kk)R.pos[q(id)].push(+kk/100)}}}}
   return R}).filter(R=>R.items.length)}}
+/* members' own link names: makeyourown.gallery/your-name. The host rewrites an unknown one-word path to this page (see .htaccess);
+   the name is looked up in Supabase (public function get_share_code), which returns the packed gallery. */
+function nameFromPath(){const p=location.pathname.split("/").pop().toLowerCase();return /^[a-z0-9]+(-[a-z0-9]+)*$/.test(p)&&p.length>=3&&p.length<=30&&p!=="index"?p:""}
+async function resolveShareName(n){const C=window.GM_ACCOUNT||{};if(!C.url||!C.anonKey)return null;const r=await fetch(C.url+"/rest/v1/rpc/get_share_code",{method:"POST",headers:{apikey:C.anonKey,Authorization:"Bearer "+C.anonKey,"Content-Type":"application/json"},body:JSON.stringify({p_name:n})});if(!r.ok)throw new Error("lookup failed");const v=await r.json();return typeof v==="string"?v:null}
 $("shareBtn").onclick=async()=>{const code=await pack();logSent(code);try{history.replaceState(null,"","#"+code)}catch(e){try{location.hash=code}catch(_){}}
- $("shareLink").value=(BASE_URL.startsWith("http")?BASE_URL:"")+"#"+code;$("shWarn").hidden=!G.rooms.some(R=>R.items.some(id=>BY[id]&&BY[id].u));$("shareM").classList.add("show");$("shCopy").focus()};
+ $("shareLink").value=(BASE_URL.startsWith("http")?BASE_URL:"")+"#"+code;$("shWarn").hidden=!G.rooms.some(R=>R.items.some(id=>BY[id]&&BY[id].u));$("shareM").classList.add("show");$("shCopy").focus();try{window.dispatchEvent(new CustomEvent("gm-share",{detail:{code,gid:G.gid||"",title:G.title||""}}))}catch(e){}};
 $("shClose").onclick=()=>$("shareM").classList.remove("show");
 $("shareM").onclick=e=>{if(e.target.id==="shareM")$("shareM").classList.remove("show")};
 if(navigator.share)$("shNative").hidden=false;$("shNative").onclick=()=>{navigator.share({title:G.title||"My gallery on makeyourown.gallery",text:"Walk through my 3D gallery of public-domain paintings",url:$("shareLink").value}).catch(()=>{})};
@@ -3430,11 +3435,13 @@ fetch("library.json",{cache:"no-cache"}).then(r=>r.json()).then(async data=>{
  requestAnimationFrame(()=>setTimeout(startNotes,0));
 
  const h=location.hash.slice(1);
- {let w=/^([spg]-|school$)/.test(h);try{w=w||sessionStorage.getItem("gm-walk")==="1"}catch(e){}if(w)await whenNotes()}
+ const NAMEROUTE=h?"":nameFromPath();
+ {let w=/^([spg]-|school$)/.test(h)||!!NAMEROUTE;try{w=w||sessionStorage.getItem("gm-walk")==="1"}catch(e){}if(w)await whenNotes()}
  if(h.startsWith("s-")){try{const d=await decodeCode(h.slice(2));if(BY[d.id]&&d.note){SHARED={id:d.id,note:asNote(d.note)};openLC(d.id,-1)}else toast("That studio link could not be opened")}catch(e){toast("That studio link could not be opened")}}
  if(h.startsWith("p-")){const pid=decodeURIComponent(h.slice(2));if(BY[pid])openLC(pid,-1)}
  if(h==="school"){const sg=STARTERS.find(x=>x.school);if(sg){try{await document.fonts.ready;const c=JSON.parse(JSON.stringify(sg));c.rooms=c.rooms.map(R=>Object.assign(R,{items:R.items.filter(id=>BY[id])}));openWalk(c,"visit")}catch(e){toast("That gallery could not be opened")}}}
  else if(h.startsWith("g-")){try{await document.fonts.ready;const gal=await unpack(h);if(gal.rooms.length)openWalk(gal,true)}catch(e){toast("That gallery link could not be opened")}}
+ else if(NAMEROUTE){try{const code=await resolveShareName(NAMEROUTE);await document.fonts.ready;const gal=code&&/^g-[zu]/.test(code)?await unpack(code):null;if(gal&&gal.rooms.length)openWalk(gal,true);else toast("That gallery link is not available. It may have been changed or removed.")}catch(e){toast("That gallery link could not be opened")}}
  else{try{if(sessionStorage.getItem("gm-walk")==="1"&&G.rooms.some(r=>r.items.length)){openWalk(G,false);$("walk").classList.remove("intro");$("wIntro").classList.add("gone");W3&&W3.entered()}}catch(e){}}
 }).catch(()=>{$("count").textContent="The library could not be loaded. Try reloading the page."});
 /* bridge for the "My account" view (account-page.js), which loads as a separate script outside this block */
@@ -3466,6 +3473,7 @@ renderPlan();
 <script src="account-page.js"></script>
 <script src="uploads.js"></script>
 <script src="membership.js"></script>
+<script src="sharenames.js"></script>
 <style id="draft">
 @font-face{font-family:"Nunito";font-style:normal;font-weight:400 800;font-display:swap;src:url(fonts/nunito-latin.woff2) format("woff2")}
 @font-face{font-family:"Patrick Hand";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/patrickhand-latin.woff2) format("woff2")}
