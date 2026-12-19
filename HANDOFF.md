@@ -43,7 +43,7 @@ x, y = fractions of the image, r = radius as a fraction of max(w,h). `src` is op
    (The sandbox cannot reach chrissowton.github.io; verify the deploy with `gh run list`.)
 
 ## Next jobs, in order
-1. Batch 8 (about 32): Ehret B131 B132 B134 B136 B139 B145 B212 B219 B221 B231; Curtis B172 B176 B193 B196; Fitch B178 B237 B244; Müller B202 B205; Haeckel B260; Sowerby B282 B285 B297; Delany B171; then start the modern paintings.
+1. Batch 8 (about 32): Ehret B131 B132 B134 B136 B139 B145 B212 B219 B221 B231; Curtis B172 B176 B193 B196; Fitch B178 B237 B244; Müller B202 B205; Haeckel B260; Sowerby B282 B297; Delany B171; then start the modern paintings.
 2. Batch 9 and 10: modern paintings and sculptures S1-S8 (about 47 items, shorter notes, many have Wikipedia articles for the artist but not the work: use museum catalogues).
 3. Part 1: rewrite the ~340 old-style formulaic notes in house style, keeping existing spot positions (find them by comparing `notes.json` entries not produced by a `src/notes/b*.py` file).
 4. Only if asked: the "ideas for later" and the library label fixes.
@@ -54,7 +54,7 @@ x, y = fractions of the image, r = radius as a fraction of max(w,h). `src` is op
 - Walter Hood Fitch (3): B178 B237 B244
 - Walther Otto Müller (2): B202 B205
 - Ernst Haeckel (1): B260
-- James Sowerby (3): B282 B285 B297
+- James Sowerby (2): B282 B297
 - Mary Delany (1): B171
 - Wassily Kandinsky (2): Q18705525 Q19609199
 - Piet Mondrian (1): Q18710650
