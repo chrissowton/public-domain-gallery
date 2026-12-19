@@ -35,8 +35,11 @@ Deno.serve(async (req) => {
       if (chk !== "ok") return json({ ok: false, code: chk, error: WHY[chk] || WHY.off }, chk === "already" || chk === "member" ? 409 : 400);
     }
 
-    const { data: prof } = await sb.from("profiles").select("plan, stripe_customer_id").eq("user_id", u.user.id).maybeSingle();
-    if (!pass && prof?.plan === "supporter") return json({ ok: false, code: "already", error: "You are already a member. Use Manage membership in your account." }, 409);
+    const { data: prof } = await sb.from("profiles").select("plan, stripe_customer_id, member_status, member_until, comp_until").eq("user_id", u.user.id).maybeSingle();
+    // A free trial or grant does not block paying (it lets a trial holder keep going); only a live Stripe membership does.
+    const paying = ["active", "past_due", "cancelling"].includes(prof?.member_status || "") && new Date(prof?.member_until || 0).getTime() > Date.now();
+    const handMade = prof?.plan === "supporter" && !prof?.member_status && !prof?.comp_until;   // switched on by hand in the table
+    if (!pass && (paying || handMade)) return json({ ok: false, code: "already", error: "You are already a member. Use Manage membership in your account." }, 409);
 
     let customer = prof?.stripe_customer_id as string | undefined;
     if (!customer) {

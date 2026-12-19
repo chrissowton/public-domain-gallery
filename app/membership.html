@@ -34,50 +34,8 @@ footer{margin-top:40px;color:var(--mute);font-size:15px}
 <h1>Membership</h1>
 <p class="lead">makeyourown.gallery is free to explore. Membership is for people who want every curated gallery and more room for their own work.</p>
 <div class="note"><b>Membership is for people living in the United Kingdom.</b> Everyone, anywhere, can use the free parts. To join, open any members-only gallery and choose Join, or use your account menu.</div>
-
-<div class="cards">
- <section class="card"><h3>Free</h3><div class="price">£0</div>
-  <ul><li>Browse and search every painting</li><li>Design a gallery with any painting</li><li>Walk through it in 3D</li><li>Share a gallery by link</li><li>10 of the curated galleries</li><li>Automatic room boards (the &#8635; button)</li></ul></section>
- <section class="card"><h3>Free account</h3><div class="price">£0 <small>with a Google or email sign-in</small></div>
-  <ul><li>Everything above</li><li>Your favourites and galleries saved to your account and kept on all your devices</li><li>3 saved galleries</li><li>Upload up to 10 of your own pictures</li></ul></section>
- <section class="card m"><h3>Member</h3><div class="price">£1.99 <small>a month, or £19.99 a year</small></div>
-  <ul><li>Everything above</li><li><b>All 30</b> curated galleries, including the Meridian Gallery</li><li><b>50</b> saved galleries</li><li>Up to <b>100</b> of your own pictures</li><li>✨ Add text: <b>300</b> AI-written room boards a month</li><li>Your own link name for a gallery, such as <b>makeyourown.gallery/your-name</b></li><li>Supports the site</li></ul></section>
-</div>
-
-<h2>Side by side</h2>
-<div class="tw"><table>
-<tr><th></th><th>Not signed in</th><th>Free account</th><th>Member</th></tr>
-<tr><td>Browse and search all paintings</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
-<tr><td>Design a gallery, 3D walk-through, share links</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
-<tr><td>Curated galleries to visit</td><td>10</td><td>10</td><td>All 30</td></tr>
-<tr><td>Saved to your account across devices</td><td>No</td><td>Yes</td><td>Yes</td></tr>
-<tr><td>Saved galleries</td><td>In this browser only</td><td>3</td><td>50</td></tr>
-<tr><td>Your own pictures (private, checked by a person)</td><td>None</td><td>10</td><td>100</td></tr>
-<tr><td>Uploads in one day</td><td>None</td><td>20</td><td>20</td></tr>
-<tr><td>Choose your own link name (makeyourown.gallery/your-name), up to 10</td><td>No</td><td>No (or one gallery with a Share pass)</td><td>Yes</td></tr>
-<tr><td>✨ Add text, AI room boards (fair use)</td><td>No</td><td>No</td><td>300 a month</td></tr>
-</table></div>
-
-<section id="passInfo" hidden>
-<h2>Share pass: one gallery, £1.49</h2>
-<p>Not ready for membership? A Share pass is a single payment of <b>£1.49</b> (not a subscription) for <b>one gallery</b>. For 12 months it gives that gallery its own link name, such as <b>makeyourown.gallery/your-name</b>, and <b>10</b> ✨ Add text writes. The first time you press Share on a gallery we will offer it once; you can also get it from the Share window at any time. It is for people living in the United Kingdom, like membership, and a refund ends the pass. After 12 months the link keeps working for another 30 days, and you can buy a new pass to keep the name. Members never need one.</p>
-</section>
-<h2>✨ Add text: AI room boards</h2>
-<p>In the designer, every room can have a text board. The ↻ Quick summary button fills one in from the works in the room, free for everyone. Members also get ✨ Add text, which asks Claude, an AI model made by Anthropic, to write the board from facts the site already holds about the works (title, artist, year, medium) and the room’s name. It never sees the pictures or your account details. Allowances are fair-use limits and restart on the 1st of each month. Read <a href="privacy.html">the privacy notice</a> for details, and check what it writes before you share.</p>
-<h2>Good to know</h2>
-<details><summary>What does my payment pay for?</summary><p>The paintings are public domain and stay free to everyone. Membership pays for hosting, for checking uploaded pictures, and for building new features.</p></details>
-<details><summary>How do link names work?</summary><p>Anyone can share a gallery with the ordinary link. As a member you can also give a gallery its own address, like makeyourown.gallery/summer-in-paris: open the gallery, press Share and type the name you would like. Names use letters, numbers and hyphens, and are first come, first served. If your membership ends your links keep working for 30 days, then pause; they come back if you rejoin.</p></details>
-<details><summary>Can I cancel?</summary><p>Yes, whenever you like, from your account. You keep your membership until the end of the period you paid for. Full cancellation and refund terms will be published here before membership opens.</p></details>
-<details><summary>What happens to my galleries if I stop being a member?</summary><p>Nothing is deleted. Galleries you copied into your designer stay yours. Locked galleries lock again, your link names pause after 30 days, and you can't add more saved galleries or pictures until you are back under the free allowance.</p></details>
-<details><summary>Who can join?</summary><p>For now, membership is only for people who live in the United Kingdom, and you will be asked to pay with a UK billing address. Anyone paying with a billing address outside the UK is refunded automatically. Everyone, anywhere, can use the free parts of the site.</p></details>
-<details><summary>What about schools?</summary><p>For now a teacher can use a free account or membership on their own, for example to build a gallery to show in an assembly. Pupils don't need accounts. We may add something designed for whole schools later.</p></details>
-
-<p style="margin-top:28px"><a class="btn" href="./">Start exploring for free</a></p>
-<footer>Plans, prices and allowances may change before membership opens. <a href="privacy.html">Privacy</a> · <a href="upload-terms.html">Upload terms</a></footer>
-</main>
-<script src="account-config.js"></script>
-<script>/* the Share pass paragraph only shows once the site has switched the pass on */
-(function(){var C=window.GM_ACCOUNT;if(!C||!C.url||!C.anonKey||!(window.GM_SHAREPASS||{on:true}).on)return;
-fetch(C.url+"/rest/v1/rpc/share_pass_enabled",{method:"POST",headers:{apikey:C.anonKey,Authorization:"Bearer "+C.anonKey,"Content-Type":"application/json"},body:"{}"})
-.then(function(r){return r.ok?r.json():false}).then(function(v){if(v===true)document.getElementById("passInfo").hidden=false}).catch(function(){})})();</script>
-</body></html>
+<p><b>Member: £1.99 a month, or £19.99 a year.</b> You get all 30 curated galleries, 50 saved galleries, up to 100 of your own pictures, ✨ Add text room boards, and your own link names for galleries. A free account keeps 3 saved galleries and up to 10 of your own pictures, with 10 curated galleries open to visit.</p>
+<p>The full comparison, the questions people ask and how cancelling works are on the <a href="about.html#membership">About MYOG page</a>.</p>
+<p style="margin-top:28px"><a class="btn" href="about.html#membership">See everything membership includes</a></p>
+<footer><a href="about.html">About MYOG</a> · <a href="privacy.html">Privacy</a> · <a href="upload-terms.html">Upload terms</a></footer>
+</main></body></html>

@@ -46,4 +46,4 @@ Supabase > Table editor > `ai_limits` > set `pass_enabled` to **1**. Set it back
 Check the table `share_passes` (user, gallery id, expiry, `revoked_at`).
 
 ## Wording
-`app/membership.html` has a Share pass paragraph that only appears when `pass_enabled` is 1. The privacy notice and terms are not changed here; a lawyer should look at the pass wording (digital service, 14-day cancellation right waived by starting at once, VAT).
+`app/about.html` (Membership section) has a Share pass paragraph that only appears when `pass_enabled` is 1. The privacy notice and terms are not changed here; a lawyer should look at the pass wording (digital service, 14-day cancellation right waived by starting at once, VAT).

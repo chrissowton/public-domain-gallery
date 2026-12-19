@@ -98,7 +98,7 @@ def main():
         aslug[n] = s
     pslug = {r["id"]: f"{slug(r['t'])}-{slug(r['id'])}" for n in names for r in by_artist[n]}
 
-    urls, written = [""], 0
+    urls, written = ["", "about.html"], 0
     def write(path, content):
         nonlocal written
         d = os.path.join(site, path); os.makedirs(d, exist_ok=True)
