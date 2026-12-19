@@ -13,6 +13,8 @@ on:
       - "scripts/check_site.py"
       - "scripts/build_seo.py"
       - "scripts/check_seo.py"
+      - "scripts/build_share_cards.py"
+      - "app/galleries.json"
       - "scripts/validate_library.py"
       - "scripts/validate_school.py"
       - "app/school.json"
@@ -33,4 +35,4 @@ jobs:
       - run: python scripts/validate_library.py
       - run: python scripts/validate_school.py
       - run: pip install pillow
-      - run: python scripts/build_pages.py && python scripts/check_site.py _site && python scripts/build_seo.py && python scripts/check_seo.py _site
+      - run: python scripts/build_pages.py && python scripts/check_site.py _site && python scripts/build_seo.py && python scripts/check_seo.py _site && python scripts/build_share_cards.py

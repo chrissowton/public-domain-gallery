@@ -54,7 +54,9 @@
     return d;
   }
 
+  const track = (n, p) => { try { window.gmTrack && window.gmTrack(n, p); } catch (e) {} };
   M.join = function (title) {
+    track("Join clicked");
     if (!M.on) { modal(`<h2>Membership is opening soon</h2><p>You can't join yet. See <a href="membership.html">what membership includes</a>.</p><div class="row"><button class="btn" type="button" id="memX">Close</button></div>`).querySelector("#memX").onclick = close; return; }
     const user = A() && A().user();
     const m = modal(`<h2>${title ? esc(title) + " is for members" : "Become a member"}</h2>${title ? thumbs(title) : ""}
@@ -62,7 +64,7 @@
 <label class="pl"><input type="radio" name="memI" value="year" checked><span><b>£19.99 a year</b><br><small>about two months free</small></span></label>
 <label class="pl"><input type="radio" name="memI" value="month"><span><b>£1.99 a month</b></span></label>
 <label class="pl"><input type="checkbox" id="memUK"><span>I live in the United Kingdom and will pay with a UK billing address. <small>Membership is UK only for now. The free parts of the site are open to everyone.</small></span></label>
-<p><small>Renews automatically until you cancel. Cancel any time from your account; you keep your membership to the end of the period you paid for. Payment is taken by Stripe.</small></p>
+<p><small>Renews automatically until you cancel. Cancel any time from your account; you keep your membership to the end of the period you paid for. If you change your mind, ask within 14 days of your first payment for a full refund (<a href="about.html#membership" target="_blank" rel="noopener">details</a>). Payment is taken by Stripe.</small></p>
 <div class="st" id="memSt" role="status"></div>
 <div class="row"><button class="btn main" type="button" id="memGo">${user ? "Continue to payment" : "Sign in to continue"}</button><button class="btn" type="button" id="memX">Not now</button></div>`);
     m.querySelector("#memX").onclick = close;
@@ -71,7 +73,7 @@
       const st = m.querySelector("#memSt");
       if (!A() || !A().user()) { close(); if (window.GMAcct) GMAcct.openSignIn(); return; }
       if (!m.querySelector("#memUK").checked) { st.textContent = "Please tick the box to confirm you live in the UK. Membership is UK only for now."; return; }
-      st.textContent = "Opening payment…"; m.querySelector("#memGo").disabled = true;
+      track("Join checkout"); st.textContent = "Opening payment…"; m.querySelector("#memGo").disabled = true;
       try { const d = await call("create-checkout", { interval: m.querySelector("input[name=memI]:checked").value, uk: true }); location.href = d.url; }
       catch (e) { st.textContent = e.message; m.querySelector("#memGo").disabled = false; }
     };
@@ -92,6 +94,7 @@
         const r = await A().client().rpc("redeem_code", { p_code: inp.value });
         const d = r.data || {};
         if (r.error || !d.ok) { st.textContent = d.error || "Something went wrong. Please try again."; go.disabled = false; return; }
+        track("Code redeemed");
         await A().refreshPlan();
         const msg = d.kind === "permanent" ? "Welcome! Your free membership is on, with no end date." : "Welcome! Your free membership is on until " + fmtDate(d.until) + ".";
         close(); A().say(msg); redrawNow();

@@ -9,6 +9,12 @@ RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME} !-d
 RewriteRule ^([A-Za-z0-9]+(-[A-Za-z0-9]+)*)/$ /$1 [L,R=301]
+# Link-preview robots (WhatsApp, iMessage, Facebook, X, Slack, Telegram, LinkedIn, Discord) cannot run the site, so they are
+# given a small static page with a "A gallery made for you" preview card instead of the home page. People get the gallery as usual.
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{HTTP_USER_AGENT} (WhatsApp|facebookexternalhit|facebookcatalog|Facebot|Twitterbot|Slackbot|Slack-ImgProxy|TelegramBot|LinkedInBot|Discordbot|Applebot|SkypeUriPreview|Pinterestbot|redditbot|Mastodon|Signal|vkShare|Iframely) [NC]
+RewriteRule ^[A-Za-z0-9]+(-[A-Za-z0-9]+)*$ /share-card.html [L]
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME} !-d
 RewriteRule ^[A-Za-z0-9]+(-[A-Za-z0-9]+)*$ /index.html [L]

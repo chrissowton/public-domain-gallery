@@ -80,6 +80,7 @@
     if (!gid || !configured()) return;
     const user = signedIn();
     close();
+    try { window.gmTrack && window.gmTrack("Share pass offered"); } catch (e) {}
     const m = document.createElement("div"); m.id = "spM"; m.setAttribute("role", "dialog"); m.setAttribute("aria-modal", "true"); m.setAttribute("aria-labelledby", "spH");
     m.innerHTML = `<div class="box"><h2 id="spH">Give this gallery its own address</h2>
 <div class="opt main"><b>Share pass: £1.49, once</b>

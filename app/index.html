@@ -31,6 +31,7 @@ h1,h2,h3{margin:0;line-height:1.1;font-weight:600;text-wrap:balance}
 a{color:var(--gilt)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
+<script src="analytics-config.js"></script><script src="analytics.js"></script>
 </head>
 <body>
 <style>
@@ -629,7 +630,6 @@ body.showVisit #visit{display:flex}
   <h1><a href="./" id="homeLink" title="Browse artworks (home)" aria-label="makeyourown.gallery: back to Browse artworks"><img class="logo" src="img/logo/makeyourown-gallery.svg" alt="makeyourown.gallery"></a></h1>
   <nav id="tabs" aria-label="Sections"><button id="tLib" aria-pressed="true">Browse artworks</button><button id="tVisit" aria-pressed="false">Visit galleries</button><button id="tPlan" aria-pressed="false">Design a gallery <b id="tCount"></b></button><button id="tGames" aria-pressed="false">Gallery Games</button></nav>
   <a class="btn" id="aboutLink" href="about.html" title="What makeyourown.gallery is for, and what membership includes">About MYOG</a>
-  <a class="btn" id="memLink" href="membership.html" title="What a free account and a supporter membership include">Membership</a>
   <div class="sp"></div>
   <select id="langSel" class="btn" aria-label="Language" title="Translate the page"></select>
   <button class="btn" id="shareBtn" disabled>Share</button>
@@ -1570,12 +1570,16 @@ function renderVisit(){
   return `<button class="vgc" type="button" data-g="${i}" style="--ac:${g.accent||"#8a5a2b"}"><div class="gcimg">${pick.map(thSp).join("")}</div><div class="vgcb"><span class="gck">${FAVG.has(g.title)?"♥ ":""}${esc(g.cat||"")}</span><h3>${esc(g.title)}</h3><p>${esc(g.strap||"")}</p><div class="gcm"><span>${g.rooms.length} room${g.rooms.length>1?"s":""} · ${ids.length} paintings</span><b>Step inside ›</b></div></div></button>`}).join("");
  window.GMMembership&&GMMembership.afterVisit&&GMMembership.afterVisit()}
 $("vCats").onclick=e=>{const b=e.target.closest("[data-vc]");if(!b)return;VCAT=b.dataset.vc;renderVisit()};
+/* Link to a ready-made gallery: /gallery/<slug>/ (a small page that shows a preview card, then opens #v-<slug>). Same slug rule as scripts/build_share_cards.py. */
+const gvSlug=t=>(String(t||"").normalize("NFKD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"").slice(0,60).replace(/^-+|-+$/g,""))||"x";
+const gvURL=g=>BASE_URL+"gallery/"+gvSlug(g.title)+"/";
 function openGV(i){const g=STARTERS[i];if(!g)return;if(window.GMMembership&&GMMembership.blocks&&GMMembership.blocks(g.title))return;const ids=g.rooms.flatMap(r=>r.items).filter(id=>BY[id]);
  $("gvBox").style.setProperty("--ac",g.accent||"#8a5a2b");
- $("gvBox").innerHTML=`<div class="gvh"><button class="gvx" type="button" id="gvX" aria-label="Close">✕</button><span class="vk">${esc(g.cat||"Gallery")}</span><h2 id="gvT">${esc(g.title)}</h2><p class="st">${esc(g.strap||"")}</p><p class="bl">${esc(g.blurb||"")}</p><div class="gvbtn"><button class="btn main" type="button" id="gvWalk">Walk through ›</button><button class="btn" type="button" id="gvCopy">Copy into my designer</button></div></div><div class="gvrooms">${g.rooms.map((R,k)=>`<div class="gvr"><h3>${k+1}. ${esc(R.name)} <small>${R.items.filter(id=>BY[id]).length} paintings</small></h3><div class="gvt">${R.items.filter(id=>BY[id]).map(thSp).join("")}</div></div>`).join("")}</div>`;
+ $("gvBox").innerHTML=`<div class="gvh"><button class="gvx" type="button" id="gvX" aria-label="Close">✕</button><span class="vk">${esc(g.cat||"Gallery")}</span><h2 id="gvT">${esc(g.title)}</h2><p class="st">${esc(g.strap||"")}</p><p class="bl">${esc(g.blurb||"")}</p><div class="gvbtn"><button class="btn main" type="button" id="gvWalk">Walk through ›</button><button class="btn" type="button" id="gvCopy">Copy into my designer</button><button class="btn" type="button" id="gvLink">Copy link</button></div></div><div class="gvrooms">${g.rooms.map((R,k)=>`<div class="gvr"><h3>${k+1}. ${esc(R.name)} <small>${R.items.filter(id=>BY[id]).length} paintings</small></h3><div class="gvt">${R.items.filter(id=>BY[id]).map(thSp).join("")}</div></div>`).join("")}</div>`;
  $("gv").classList.add("show");
  $("gvX").onclick=()=>$("gv").classList.remove("show");
  $("gvWalk").onclick=()=>{$("gv").classList.remove("show");const c=JSON.parse(JSON.stringify(g));c.rooms=c.rooms.map(R=>Object.assign(R,{items:R.items.filter(id=>BY[id])}));openWalk(c,"visit");try{sessionStorage.removeItem("gm-walk")}catch(e){}if(MUS.mode!=="off")musStart()};
+ $("gvLink").onclick=async()=>{const u=gvURL(g);try{await navigator.clipboard.writeText(u);toast("Link copied")}catch(e){try{window.prompt("Copy this link",u)}catch(_){}}try{window.gmTrack&&window.gmTrack("Gallery link copied")}catch(e){}};
  $("gvCopy").onclick=()=>{$("gv").classList.remove("show");useGallery(g,true)}}
 
 // ---------- instant gallery: pick from any list, or leave it on Surprise Me! ----------
@@ -3447,6 +3451,7 @@ fetch("library.json",{cache:"no-cache"}).then(r=>r.json()).then(async data=>{
  {let w=/^([spg]-|school$)/.test(h)||!!NAMEROUTE;try{w=w||sessionStorage.getItem("gm-walk")==="1"}catch(e){}if(w)await whenNotes()}
  if(h.startsWith("s-")){try{const d=await decodeCode(h.slice(2));if(BY[d.id]&&d.note){SHARED={id:d.id,note:asNote(d.note)};openLC(d.id,-1)}else toast("That studio link could not be opened")}catch(e){toast("That studio link could not be opened")}}
  if(h.startsWith("p-")){const pid=decodeURIComponent(h.slice(2));if(BY[pid])openLC(pid,-1)}
+ if(h.startsWith("v-")){const vi=STARTERS.findIndex(x=>!x.school&&gvSlug(x.title)===h.slice(2));if(vi>=0){try{history.replaceState(null,"","./")}catch(e){}setTab("visit");openGV(vi)}else toast("That gallery could not be found")}
  if(h==="school"){const sg=STARTERS.find(x=>x.school);if(sg){try{await document.fonts.ready;const c=JSON.parse(JSON.stringify(sg));c.rooms=c.rooms.map(R=>Object.assign(R,{items:R.items.filter(id=>BY[id])}));openWalk(c,"visit")}catch(e){toast("That gallery could not be opened")}}}
  else if(h.startsWith("g-")){try{await document.fonts.ready;const gal=await unpack(h);if(gal.rooms.length)openWalk(gal,true)}catch(e){toast("That gallery link could not be opened")}}
  else if(NAMEROUTE){try{const code=await resolveShareName(NAMEROUTE);await document.fonts.ready;const gal=code&&/^g-[zu]/.test(code)?await unpack(code):null;if(gal&&gal.rooms.length)openWalk(gal,true);else toast("That gallery link is not available. It may have been changed or removed.")}catch(e){toast("That gallery link could not be opened")}}
