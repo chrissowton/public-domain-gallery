@@ -31,6 +31,7 @@ jobs:
       - name: Build search-engine pages (artists, paintings, sitemap, robots)
         run: |
           python scripts/build_seo.py
+          python scripts/build_share_cards.py
           python scripts/check_seo.py _site
           du -sh _site/art _site/artists; find _site/art _site/artists -type f | wc -l
       - name: Write version marker and check whether live is already current

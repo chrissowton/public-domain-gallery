@@ -181,7 +181,7 @@
 #acctM h2{margin:0 0 6px;font-size:20px}#acctM p{margin:8px 0;line-height:1.45;font-size:14px;opacity:.9}
 #acctM .row{display:flex;flex-direction:column;gap:10px;margin:14px 0}
 #acctM input[type=email]{min-height:44px;border-radius:8px;border:1px solid var(--line,#3a342b);background:var(--bg,#12100d);color:inherit;padding:0 12px;font-size:15px}
-#acctM .sm{font-size:12px;opacity:.75}#acctM a{color:var(--gilt,#d4af57)}#acctM .st{min-height:18px;font-size:13px}`;
+#acctBtn,#acctBtn.btn{background:#8c2f45;border-color:#8c2f45;color:#fff;font-weight:600}#acctBtn:hover,#acctBtn.btn:hover{background:#a63a54;border-color:#d4ab55}#acctM .sm{font-size:12px;opacity:.75}#acctM a{color:var(--gilt,#d4af57)}#acctM .st{min-height:18px;font-size:13px}`;
   document.head.appendChild(css);
 
   let modal = null;
