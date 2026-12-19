@@ -10,13 +10,15 @@ Three ways to give membership without Stripe. All of it is run from the Supabase
    `select cron.schedule('sync-free-members', '15 3 * * *', 'select public.sync_comps()');`
    (Without it, the page still treats an ended trial as free; only the server-side limits and member link names lag until the person next redeems or you run `select public.sync_comps();`.)
 
-## 1. Up to 50 free 3-month trial licences
+## 1. One shared trial code, good for 50 people (3 months each)
 ```sql
-select * from public.create_codes(50, 'trial', 3, 'friends-2026-12');
+select * from public.create_codes(1, 'trial', 3, 'trial-2026-12', 'TRYGALLERY', 50);
 ```
-That returns 50 codes like `GALL-7QK2-MD4X-RT9P`. In the results panel use **Download CSV** to export the list. Each code works once; one trial per account for ever; the 3 months start when the person redeems it. Need more later? Run it again with a new batch name. Optional extra argument `redeem_by` (e.g. `... , null, 1, '2027-03-01'`) makes unredeemed codes stop working on a date. In the list the code is shown with hyphens, but hyphens, spaces and lower case are ignored when typing it.
+Anyone who types `TRYGALLERY` (any case, spaces and hyphens ignored) gets 3 months of free membership, starting when they redeem it. After 50 people have used it, it stops working. Each person can have only one trial, and their email must be confirmed. Choose your own word (6+ letters or numbers). Optional extra argument `redeem_by` (e.g. `..., 50, '2027-03-01')`) makes it stop working on a date.
 
-## 2. A codeword (permanent, reusable)
+Prefer 50 separate single-use codes you can hand out one by one? `select * from public.create_codes(50, 'trial', 3, 'friends-2026-12');` returns 50 codes like `GALL-7QK2-MD4X-RT9P` (use Download CSV in the results panel to export).
+
+## 2. A codeword for permanent free membership
 ```sql
 select * from public.create_codes(1, 'permanent', null, 'family', 'FRIENDS-OF-CHRIS', 10);
 ```
