@@ -46,3 +46,6 @@ Set `on: true`, merge, and run Deploy to Hostinger.
 - Webhook events can in theory arrive out of order; the period-end date limits the damage.
 
 Tests: `node scripts/test_stripe_lib.mjs` (signature check and plan rules).
+
+## Free membership
+Trial codes, codewords and free grants by email: see `docs/free-membership.md` (run `supabase/redeem.sql`).

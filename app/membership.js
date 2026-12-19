@@ -66,6 +66,7 @@
 <div class="st" id="memSt" role="status"></div>
 <div class="row"><button class="btn main" type="button" id="memGo">${user ? "Continue to payment" : "Sign in to continue"}</button><button class="btn" type="button" id="memX">Not now</button></div>`);
     m.querySelector("#memX").onclick = close;
+    m.querySelector(".row").insertAdjacentHTML("afterend", M.redeemHtml()); M.wireRedeem(m);
     m.querySelector("#memGo").onclick = async () => {
       const st = m.querySelector("#memSt");
       if (!A() || !A().user()) { close(); if (window.GMAcct) GMAcct.openSignIn(); return; }
@@ -78,6 +79,30 @@
   M.manage = async function () {
     try { const d = await call("create-portal"); location.href = d.url; } catch (e) { if (A()) A().say(e.message); }
   };
+  /* Redeem box: a code box for free trials and members' codewords. Shared by the Join dialog and My account. */
+  const fmtDate = (x) => new Date(x).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
+  M.redeemHtml = () => `<div class="rd"><label for="rdIn"><b>Have a code?</b></label><div class="rdrow"><input id="rdIn" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="GALL-XXXX-XXXX-XXXX" maxlength="40"><button class="btn" type="button" id="rdGo">Redeem</button></div><div class="st" id="rdSt" role="status"></div></div>`;
+  M.wireRedeem = (root, done) => {
+    const go = root.querySelector("#rdGo"), inp = root.querySelector("#rdIn"), st = root.querySelector("#rdSt"); if (!go) return;
+    const run = async () => {
+      if (!A() || !A().user()) { close(); if (window.GMAcct) GMAcct.openSignIn(); return; }
+      if (!inp.value.trim()) { st.textContent = "Type or paste your code first."; return; }
+      go.disabled = true; st.textContent = "Checking…";
+      try {
+        const r = await A().client().rpc("redeem_code", { p_code: inp.value });
+        const d = r.data || {};
+        if (r.error || !d.ok) { st.textContent = d.error || "Something went wrong. Please try again."; go.disabled = false; return; }
+        await A().refreshPlan();
+        const msg = d.kind === "permanent" ? "Welcome! Your free membership is on, with no end date." : "Welcome! Your free membership is on until " + fmtDate(d.until) + ".";
+        close(); A().say(msg); redrawNow();
+      } catch (e) { st.textContent = "Something went wrong. Please try again."; go.disabled = false; }
+      if (done) done();
+    };
+    go.onclick = run; inp.addEventListener("keydown", (e) => { if (e.key === "Enter") run(); });
+  };
+  const redrawNow = () => { try { GMPage.renderVisit(); } catch (e) {} try { window.dispatchEvent(new Event("gm-plan")); } catch (e) {} };
+  css.textContent += `#memM .rd{margin:14px 0 4px;padding-top:12px;border-top:1px solid var(--line,#3a342b)}#memM .rdrow,.ap-slot .rdrow{display:flex;gap:8px;margin-top:6px}
+.rdrow input{flex:1;min-width:0;padding:10px;border-radius:8px;border:1px solid var(--line,#3a342b);background:var(--bg,#15130f);color:inherit;font:inherit;letter-spacing:.06em;text-transform:uppercase}`;
   if (!M.on) return;
 
   /* ----- grid: padlocks, banner ----- */
@@ -126,10 +151,17 @@
     if (!M.on) { el.innerHTML = '<h4>Your plan</h4><p class="sub">Membership is opening soon. <a href="membership.html">See what it includes</a>.</p>'; return; }
     const info = (A() && A().member && A().member()) || {};
     const mem = isMember();
-    const when = info.until ? new Date(info.until).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" }) : "";
-    el.innerHTML = mem
-      ? `<span class="ap-chip">MEMBER</span><h4>Your membership</h4><p class="sub">Every gallery is open to you, with up to 50 saved galleries, 100 uploads and 300 ✨ Add text room boards a month.${when ? " " + (info.status === "cancelling" ? "Ends on " : "Renews on ") + when + "." : ""}</p><div class="ap-btns"><button class="btn main" type="button" data-mm>Manage membership</button></div><p class="sub">Manage lets you change card, switch monthly or yearly, see receipts or cancel.</p>`
-      : `<h4>Your plan: free</h4><p class="sub">10 galleries are open, with up to 3 saved galleries. Members get every gallery and bigger allowances for £1.99 a month or £19.99 a year.</p><div class="ap-btns"><button class="btn main" type="button" data-mj>Become a member</button> <a class="btn" href="membership.html">What members get</a></div>`;
+    const when = info.until ? fmtDate(info.until) : "";
+    const comp = info.comp;
+    const perks = "Every gallery is open to you, with up to 50 saved galleries, 100 uploads and 300 ✨ Add text room boards a month.";
+    if (mem && comp && !info.paying) {   /* free membership: nothing to manage with Stripe */
+      el.innerHTML = `<span class="ap-chip">MEMBER</span><h4>Your free membership</h4><p class="sub">${perks} ${comp.kind === "permanent" ? "It has no end date." : "It runs until " + fmtDate(comp.until) + ". After that you can join for £1.99 a month or £19.99 a year, and everything you have made stays yours."}</p>${comp.kind === "permanent" ? "" : '<div class="ap-btns"><button class="btn main" type="button" data-mj>Become a paying member</button></div>'}`;
+    } else {
+      el.innerHTML = mem
+        ? `<span class="ap-chip">MEMBER</span><h4>Your membership</h4><p class="sub">${perks}${when ? " " + (info.status === "cancelling" ? "Ends on " : "Renews on ") + when + "." : ""}</p><div class="ap-btns"><button class="btn main" type="button" data-mm>Manage membership</button></div><p class="sub">Manage lets you change card, switch monthly or yearly, see receipts or cancel.</p>`
+        : `<h4>Your plan: free</h4><p class="sub">10 galleries are open, with up to 3 saved galleries. Members get every gallery and bigger allowances for £1.99 a month or £19.99 a year.</p><div class="ap-btns"><button class="btn main" type="button" data-mj>Become a member</button> <a class="btn" href="membership.html">What members get</a></div>`;
+    }
+    if (!mem || (comp && !info.paying && comp.kind !== "permanent")) { el.insertAdjacentHTML("beforeend", M.redeemHtml()); M.wireRedeem(el); }
     const j = el.querySelector("[data-mj]"); if (j) j.onclick = () => M.join();
     const m = el.querySelector("[data-mm]"); if (m) m.onclick = () => M.manage();
   };

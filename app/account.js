@@ -157,13 +157,20 @@
     booting.catch((e) => { booting = null; say(e.message); });
     return booting;
   }
-  async function loadPlan() {
-    const r = await sb.from("profiles").select("plan, member_until, member_status, member_interval, stripe_customer_id").eq("user_id", user.id).maybeSingle();
+  async function loadPlan(claimed) {
+    const r = await sb.from("profiles").select("plan, member_until, member_status, member_interval, stripe_customer_id, comp_until, comp_kind").eq("user_id", user.id).maybeSingle();
     const d = r.data || {};
-    /* "supporter" with a past end date is treated as free, so a missed cancel event cannot leave anyone a member for ever; no date = switched on by hand */
-    const lapsed = d.member_until && new Date(d.member_until).getTime() < Date.now();
+    /* "supporter" with a past end date is treated as free, so a missed cancel event cannot leave anyone a member for ever; no date = switched on by hand.
+       A free grant (redeem code or admin grant) has its own end date, comp_until; the later of the two dates counts. */
+    const t = (x) => (x ? new Date(x).getTime() : 0);
+    const comp = t(d.comp_until) > Date.now();
+    const lapsed = (d.member_until || d.comp_until) && Math.max(t(d.member_until), t(d.comp_until)) < Date.now();
     plan = d.plan === "supporter" && !lapsed ? "supporter" : "free";
-    memberInfo = { until: d.member_until || null, status: d.member_status || null, interval: d.member_interval || null, customer: !!d.stripe_customer_id };
+    if (plan === "free" && !claimed) {   /* a grant made for this email before sign-up is applied here */
+      try { const c = await sb.rpc("claim_grants"); if (c.data && c.data.ok) return loadPlan(true); } catch (e) {}
+    }
+    memberInfo = { until: d.member_until || null, status: d.member_status || null, interval: d.member_interval || null, customer: !!d.stripe_customer_id,
+      comp: comp ? { until: d.comp_until, kind: d.comp_kind } : null, paying: ["active", "past_due", "cancelling"].includes(d.member_status) && t(d.member_until) > Date.now() };
     try { window.dispatchEvent(new Event("gm-plan")); } catch (e) {}   /* membership.js redraws locks and the account page */
   }
 
@@ -209,7 +216,7 @@
       const n = Object.keys(readLocal().gals).length;
       modal.innerHTML = `<div class="box"><h2>Your account</h2><p>${esc(user.email || "Signed in")}<br><span class="sm">${plan === "supporter" ? "Supporter" : "Free account"}: ${n} of ${LIMITS[plan]} galleries saved</span></p>
 <div class="st" id="acctSt" role="status">${esc(status)}</div>
-<div class="row"><button class="btn main" id="acS" type="button">Sync now</button><button class="btn" id="acU" type="button">My uploads</button>${window.GMMembership && window.GMMembership.on ? `<button class="btn" id="acM" type="button">${plan === "supporter" ? "Manage membership" : "Become a member"}</button>` : ""}<button class="btn" id="acD" type="button">Download my data</button>
+<div class="row"><button class="btn main" id="acS" type="button">Sync now</button><button class="btn" id="acU" type="button">My uploads</button>${window.GMMembership && window.GMMembership.on && (plan !== "supporter" || memberInfo.customer) ? `<button class="btn" id="acM" type="button">${plan === "supporter" ? "Manage membership" : "Become a member"}</button>` : ""}<button class="btn" id="acD" type="button">Download my data</button>
 <button class="btn" id="acO" type="button">Sign out</button><button class="btn" id="acC" type="button">Sign out and clear this device</button><button class="btn" id="acDel" type="button">Delete my account</button></div>
 <p class="sm">Sign out keeps your galleries in this browser. Deleting your account removes everything stored on our servers; copies in this browser stay until you clear them.</p>${privacy}<button class="btn" id="acX" type="button">Close</button></div>`;
       $a("acS").onclick = () => syncNow();
