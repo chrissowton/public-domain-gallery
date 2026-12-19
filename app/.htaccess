@@ -3,6 +3,16 @@ RewriteEngine On
 RewriteCond %{HTTPS} off
 RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 
+# Members' own link names: makeyourown.gallery/your-name opens the gallery page, which looks the name up.
+# Only a single lowercase word (letters, numbers, hyphens) that is not a real file or folder is rewritten, so img/, models/ and
+# every page keep working. A trailing slash is removed first, because the page's other files are found relative to the root.
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^([A-Za-z0-9]+(-[A-Za-z0-9]+)*)/$ /$1 [L,R=301]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^[A-Za-z0-9]+(-[A-Za-z0-9]+)*$ /index.html [L]
+
 # Always revalidate the page and the data so a deploy shows up straight away.
 # Images and 3D assets keep normal caching (they are large and rarely change).
 <IfModule mod_headers.c>
