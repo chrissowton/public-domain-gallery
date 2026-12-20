@@ -581,6 +581,28 @@ body.showVisit #visit{display:flex}
 @media(max-width:900px){#lcInfo .dl{position:static;z-index:auto;background:none;color:inherit;font:inherit;padding:0;border-radius:0;line-height:inherit;pointer-events:auto;display:grid}#lcInfo .dl button{font-size:15px}#lcInfo .dl button b{font-size:15px;line-height:1.3}#lcInfo .dl button span{font-size:14.5px}}
 @media(max-width:900px){#lc{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,52vh) minmax(0,1fr)}#lcSide{min-height:0}}
 #fsHead,#fsFoot,#fOpen{display:none}
+/* Browse toolbar, wide screens: the same Filters panel as on phones, plus a More menu for the occasional tools */
+@media(min-width:701px){
+ #fOpen{display:inline-flex;align-items:center;gap:6px;min-height:42px;font-size:14px;color:#1a140a;border-color:var(--gilt)}
+ #fOpen i{font-style:normal;min-width:20px;height:20px;border-radius:10px;background:var(--gilt);color:#1a140a;font-size:12px;font-weight:700;display:none;align-items:center;justify-content:center;padding:0 5px}
+ #fOpen i.on{display:inline-flex}
+ body.fsOpen #bar>#fOpen,body.fsOpen #moreW{display:none}
+ body:not(.fsOpen) #bar>:is(#fSafe,#fAll,.fw){display:none}
+ body:not(.fsOpen) #tl{display:none}
+ #qw{width:34ch}
+ #moreW{display:block;position:relative}
+ #moreM{position:absolute;top:calc(100% + 6px);left:0;z-index:30;min-width:250px;background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:6px;display:grid;gap:2px;box-shadow:0 12px 30px rgba(0,0,0,.5)}
+ #moreM[hidden],#moreM>[hidden]{display:none!important}
+ #moreM .chip{color:var(--ink);border:0;background:none;justify-content:flex-start;text-align:left;min-height:40px;font-size:14px;width:100%;border-radius:8px}
+ #moreM .chip:hover,#moreM .chip:focus-visible{background:rgba(212,171,85,.14)}
+ body.fsOpen #tools{border:1px solid var(--gilt);border-radius:14px;margin:6px max(2vw,14px) 10px;background:var(--bg2);padding-top:10px}
+ body.fsOpen #fsHead{display:flex;align-items:center;justify-content:space-between;font-size:16px;color:var(--gilt)}
+ #fsX{min-width:34px;min-height:34px;border-radius:50%;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+ body.fsOpen #fsFoot{display:flex;gap:10px;justify-content:flex-end}
+ body.fsOpen #tlBox{height:80px}
+}
+@media(max-width:700px){#moreW,body.fsOpen #moreW{display:none!important}}
+
 @media(max-width:700px){
  header{padding:6px 12px;row-gap:4px!important}
  header h1{font-size:17px}
@@ -591,7 +613,7 @@ body.showVisit #visit{display:flex}
  #bar{flex-wrap:nowrap}
  #qw{flex:1 1 auto;width:auto;min-width:0}
  body:not(.fsOpen) #bar>:not(#qw):not(#fOpen){display:none}
- #fOpen{display:inline-flex;align-items:center;gap:6px;min-height:42px;font-size:14px;color:var(--ink);border-color:var(--gilt)}
+ #fOpen{display:inline-flex;align-items:center;gap:6px;min-height:42px;font-size:14px;color:#1a140a;border-color:var(--gilt)}
  #fOpen i{font-style:normal;min-width:20px;height:20px;border-radius:10px;background:var(--gilt);color:#1a140a;font-size:12px;font-weight:700;display:none;align-items:center;justify-content:center;padding:0 5px}
  #fOpen i.on{display:inline-flex}
  #rec,#tl,#countRow>:not(#count){display:none}
@@ -656,7 +678,7 @@ body.showVisit #visit{display:flex}
     <div id="fsHead"><b>Filters</b><button type="button" id="fsX" aria-label="Close filters">✕</button></div>
     <div id="bar">
      <div id="qw"><input id="q" type="search" placeholder="Search…" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="sug" aria-label="Search works, artists and subjects"><div id="sug" role="listbox"></div><button class="fx" type="button" data-clr="q" aria-label="Clear search">✕</button></div>
-     <button class="chip" id="fOpen" type="button" aria-haspopup="dialog">⚙ Filters <i id="fOpenN"></i></button>
+     <button class="chip" id="fOpen" type="button" aria-haspopup="dialog" aria-expanded="false">⚙ Filters <i id="fOpenN"></i></button><span id="moreW"><button class="chip" id="fMore" type="button" aria-haspopup="true" aria-expanded="false">⋯ More</button><div id="moreM" role="group" aria-label="More tools" hidden></div></span>
      <button class="chip" id="fSafe" type="button" aria-pressed="false" title="Safe search hides nude and explicit works.">🛡 Safe search: off</button>
      <button class="chip" id="fAll" aria-pressed="false" disabled title="Clear every filter, the timeline and the search">↺ Reset all</button>
      <span class="fw ms" id="fwTy"><button type="button" class="msb" id="fTy" aria-haspopup="true" aria-expanded="false" aria-label="Type of work: paintings, sculpture, photographs or prints (you can pick several)">All types</button><div class="msp" id="pTy" hidden><input class="msq" type="search" placeholder="Find…" aria-label="Find in list"><div class="msl"></div></div><button class="fx" type="button" data-clr="ty" aria-label="Clear type filter">✕</button></span>
@@ -1200,7 +1222,7 @@ addEventListener("keydown",e=>{if(!LC.id)return;const n=NOTES[LC.id],hmOpen=$("h
 // ---------- library ----------
 let TAGS={};
 const F={notes:false,my:false,fav:false,rec:null,ty:[],mv:[],ar:[],co:[],kw:[],y0:null,y1:null,det:false,mine:false,q:""};
-const YMIN=-500,YMAX=1935,BIN=25,YKNEE=1400,PKNEE=.16,YLOG=60;
+const YMIN=-500,YMAX=1935,BIN=25,YKNEE=1400,PKNEE=.08,YLOG=60;
 // Timeline scale: 1400 onwards is linear; before 1400 the years are squeezed on a log-style scale so antiquity fits at the left.
 const yPos=y=>{y=Math.max(YMIN,Math.min(YMAX,y));return y>=YKNEE?PKNEE+(1-PKNEE)*(y-YKNEE)/(YMAX-YKNEE):PKNEE*(1-Math.log1p((YKNEE-y)/YLOG)/Math.log1p((YKNEE-YMIN)/YLOG))};
 const yFromPos=p=>{if(p>=PKNEE)return Math.round(YKNEE+(p-PKNEE)/(1-PKNEE)*(YMAX-YKNEE));const y=YKNEE-YLOG*Math.expm1((1-p/PKNEE)*Math.log1p((YKNEE-YMIN)/YLOG));return Math.round(y/5)*5};
@@ -1213,6 +1235,8 @@ function typeOf(r){if(r.sc||r.p==="Sculpture")return"Sculpture";if(r.m.includes(
 // words people type that mean a type (a typed word matches if it starts one of these, or is one with a plural s)
 const TYWORDS={Sculpture:["sculpture","sculptures","sculptor","statue","statues","statuary","bust","busts","3d"],Photographs:["photo","photos","photograph","photographs","photography","photographer","daguerreotype","calotype","albumen"],Prints:["print","prints","engraving","engravings","lithograph","lithographs","botanical plate","botanical plates","aquatint","etching"],Paintings:["painting","paintings","oil painting","canvas"]};
 const tyOfQuery=q=>{q=q.trim();if(q.length<3)return[];const o=[];for(const t of TYORDER)if(TYWORDS[t].some(w=>w.startsWith(q)||w+"s"===q))o.push(t);return o};
+/* shorter display names for movements (the data keeps the full name) */
+const MVN={"Pre-Raphaelite Brotherhood":"Pre-Raphaelites"},mvName=m=>MVN[m]||m;
 const MVORDER=["Medieval and Gothic","Renaissance","Mannerism","Baroque","Ukiyo-e","Rococo","Neoclassicism","Romanticism","Pre-Raphaelite Brotherhood","Realism","Academic art","Orientalism","Barbizon School","Aesthetic Movement","Arts and Crafts Movement","Impressionism","Symbolism","Neo-Impressionism","Pointillism","Post-Impressionism","Nabis","Art Nouveau","Naïve art","Fauvism","Expressionism","Cubism","Futurism","Vorticism","Suprematism","Constructivism","Dadaism","De Stijl","Neoplasticism","Bauhaus","Art Deco","Modernism","Abstract art","Harlem Renaissance","New Objectivity","Regionalism","Surrealism","Social Realism","Abstract Expressionism","Botanical illustration","Photography","Classical antiquity","Non-Western art"];
 const PART=new Set(["van","von","de","da","del","della","di","le","la","du","der","den","ten","ter","el","al"]);
 const NAMEFIX={"Curtis's Botanical Magazine":["Curtis's Botanical Magazine",""],"after Myron":["Myron","after"],"Unknown Greek sculptor":["Unknown Greek sculptor",""],"Joseph Wright of Derby":["Wright of Derby","Joseph"],"Giuseppe Pellizza da Volpedo":["Pellizza da Volpedo","Giuseppe"],"Élisabeth Louise Vigée Le Brun":["Vigée Le Brun","Élisabeth Louise"],"Antonio da Correggio":["Correggio","Antonio da"],"Leonardo da Vinci":["Leonardo da Vinci",""],"Andrea del Verrocchio":["Verrocchio","Andrea del"],"Andrea del Sarto":["Andrea del Sarto",""],"Piero della Francesca":["Piero della Francesca",""],"Amadeo de Souza Cardoso":["de Souza Cardoso","Amadeo"],"Julio Romero de Torres":["Romero de Torres","Julio"],"Tivadar Csontváry Kosztka":["Csontváry Kosztka","Tivadar"],"Osman Hamdi Bey":["Osman Hamdi Bey",""],"Huang Gongwang":["Huang Gongwang",""],"El Greco":["El Greco",""],"Fra Angelico":["Fra Angelico",""]};
@@ -1245,7 +1269,7 @@ const anyFilter=()=>!!(F.notes||F.my||F.fav||F.rec||F.ty.length||F.mv.length||F.
 function renderFilters(){
  const ct=tally(listWithout("ty"),r=>[r.ty]),cm=tally(listWithout("mv"),r=>r.m),ca=tally(listWithout("ar"),r=>[r.a]),cc=tally(listWithout("co"),r=>[r.co||"Unknown"]),ck=tally(listWithout("kw"),r=>r.k);
  setMS("ty","All types",TYORDER.filter(t=>ct.get(t)||F.ty.includes(t)).map(t=>[t,t,ct.get(t)||0]));
- setMS("mv","All movements",MVORDER.filter(m=>cm.get(m)||F.mv.includes(m)).map(m=>[m,m,cm.get(m)||0]));
+ setMS("mv","All movements",MVORDER.filter(m=>cm.get(m)||F.mv.includes(m)).map(m=>[m,mvName(m),cm.get(m)||0]));
  setMS("ar","All artists",[...new Set([...ca.keys(),...F.ar])].filter(Boolean).map(a=>[a,artLabel(a),ca.get(a)||0]).sort((x,y)=>x[1].localeCompare(y[1],"en",{sensitivity:"base"})));
  setMS("co","All collections",[...new Set([...cc.keys(),...F.co])].map(c=>[c,c,cc.get(c)||0]).sort((x,y)=>(x[0]==="Unknown")-(y[0]==="Unknown")||y[2]-x[2]||x[1].localeCompare(y[1],"en",{sensitivity:"base"})));
  setMS("kw","All keywords",[...new Set([...ck.keys(),...F.kw])].map(k=>[k,k,ck.get(k)||0]).sort((x,y)=>x[0].localeCompare(y[0],"en",{sensitivity:"base"})));
@@ -1269,7 +1293,7 @@ function renderTimeline(){
  const a=$("tlA"),b=$("tlB");a.min=b.min=0;a.max=b.max=1000;a.step=b.step=1;if(document.activeElement!==a)a.value=Math.round(yPos(lo)*1000);if(document.activeElement!==b)b.value=Math.round(yPos(hi)*1000);
  $("tlTxt").textContent=(F.y0===null&&F.y1===null)?"All dates":`${F.y0===null?"Earliest":yrText(F.y0)} to ${F.y1===null?"1930s":yrText(F.y1)}`;
  $("tlReset").hidden=F.y0===null&&F.y1===null}
-{let tk="";for(const y of [-400,1000,1400,1600,1800])tk+=`<span style="left:${yPos(y)*100}%${y<0?";transform:none":""}">${y<0?-y+" BC":y===0?"1 AD":y}</span>`;$("tlTicks").innerHTML=tk}
+{let tk="";for(const y of [-400,1400,1600,1800])tk+=`<span style="left:${yPos(y)*100}%${y<0?";transform:none":""}">${y<0?-y+" BC":y===0?"1 AD":y}</span>`;$("tlTicks").innerHTML=tk}
 function tlInput(e){let lo=+$("tlA").value,hi=+$("tlB").value;if(lo>hi){if(e.target.id==="tlA"){lo=hi;$("tlA").value=lo}else{hi=lo;$("tlB").value=hi}}const y0=yFromPos(lo/1000),y1=yFromPos(hi/1000);F.y0=lo<=0?null:y0;F.y1=hi>=1000?null:y1;refresh(true)}
 $("tlA").oninput=tlInput;$("tlB").oninput=tlInput;
 $("tlSvg").addEventListener("click",e=>{const c=e.target.closest(".tld");if(!c)return;const y=+c.dataset.y;F.y0=y<=YMIN?null:y;F.y1=y>=YMAX?null:y;refresh(true)});
@@ -1278,8 +1302,8 @@ $("tlReset").onclick=()=>{F.y0=F.y1=null;refresh()};
 // selects, toggles
 // multi-select dropdowns: ticking several values in one list matches any of them; different lists are combined
 const MSK={ty:["fTy","pTy","fwTy"],mv:["fMv","pMv","fwMv"],ar:["fAr","pAr","fwAr"],co:["fCo","pCo","fwCo"],kw:["fKw","pKw","fwKw"]},MSI={},MSALL={};
-function msLabel(k){const v=F[k];return !v.length?MSALL[k]:(k==="ar"?artLabel(v[0]):v[0])+(v.length>1?` +${v.length-1}`:"")}
-function setMS(k,all,items){MSALL[k]=all;MSI[k]=items;const b=$(MSK[k][0]);b.textContent=msLabel(k);b.classList.toggle("on",F[k].length>0);b.title=F[k].length>1?F[k].map(v=>k==="ar"?artLabel(v):v).join(", "):"";if(!$(MSK[k][1]).hidden)msList(k)}
+function msLabel(k){const v=F[k];return !v.length?MSALL[k]:(k==="ar"?artLabel(v[0]):k==="mv"?mvName(v[0]):v[0])+(v.length>1?` +${v.length-1}`:"")}
+function setMS(k,all,items){MSALL[k]=all;MSI[k]=items;const b=$(MSK[k][0]);b.textContent=msLabel(k);b.classList.toggle("on",F[k].length>0);b.title=F[k].length>1?F[k].map(v=>k==="ar"?artLabel(v):k==="mv"?mvName(v):v).join(", "):"";if(!$(MSK[k][1]).hidden)msList(k)}
 function msList(k){const P=$(MSK[k][1]),q=P.querySelector(".msq").value.trim().toLowerCase(),L=P.querySelector(".msl"),st=L.scrollTop;
  const rows=(MSI[k]||[]).filter(([v,l])=>!q||l.toLowerCase().includes(q));
  L.innerHTML=(F[k].length?`<div class="msh">${F[k].length} selected. Tick more to add to them.</div>`:`<div class="msh">Tick one or more.</div>`)+rows.map(([v,l,n])=>`<label class="mso${n?"":" zero"}"><input type="checkbox" value="${esc(v)}"${F[k].includes(v)?" checked":""}><span>${esc(l)}</span><em>${n}</em></label>`).join("")||`<div class="msh">Nothing matches.</div>`;L.scrollTop=st}
@@ -1292,11 +1316,20 @@ addEventListener("keydown",e=>{if(e.key==="Escape"&&document.querySelector(".msp
 // phone: filters live in a full-screen sheet
 function fsUpd(){const n=F.ty.length+F.mv.length+F.ar.length+F.co.length+F.kw.length+(F.y0!=null||F.y1!=null?1:0)+(colOf()?1:0)+(F.rec?1:0),b=$("fOpenN");if(b){b.textContent=n;b.classList.toggle("on",n>0)}
  const c=gridList.length,a=$("fsApply");if(a)a.textContent=c?`Show ${c} work${c===1?"":"s"}`:"No works match";$("fsReset").disabled=!anyFilter()&&!F.q}
-function fsSet(o){document.body.classList.toggle("fsOpen",o);if(!o)msOpen(null,false);if(o){$("tools").scrollTop=0;requestAnimationFrame(()=>renderTimeline())}}
+function fsSet(o){document.body.classList.toggle("fsOpen",o);$("fOpen").setAttribute("aria-expanded",o);if(!o)msOpen(null,false);if(o){$("tools").scrollTop=0;requestAnimationFrame(()=>renderTimeline())}}
 $("fOpen").onclick=()=>fsSet(true);$("fsX").onclick=$("fsApply").onclick=()=>fsSet(false);$("fsReset").onclick=()=>$("fAll").onclick();
 for(const k in MSK)$(MSK[k][0]).addEventListener("click",()=>{if(document.body.classList.contains("fsOpen"))setTimeout(()=>{const P=$(MSK[k][1]);if(!P.hidden)$(MSK[k][2]).scrollIntoView({block:"start",behavior:"smooth"})},30)});
 addEventListener("keydown",e=>{if(e.key==="Escape"&&document.body.classList.contains("fsOpen"))fsSet(false)});
 matchMedia("(min-width:701px)").addEventListener("change",e=>{if(e.matches)fsSet(false)});
+/* wide screens: the occasional tools live in the More menu; on phones they stay in the Filters sheet */
+{const mm=$("moreM"),mb=$("fMore"),ids=["fAddMy","fRec","fHang","fSc","fStudio"],els=ids.map($),home=els.map(e=>e.parentNode);
+ const place=wide=>{els.forEach((e,i)=>wide?mm.appendChild(e):home[i].appendChild(e));if(!wide)moreSet(false)};
+ function moreSet(o){mm.hidden=!o;mb.setAttribute("aria-expanded",o)}
+ mb.onclick=e=>{e.stopPropagation();moreSet(mm.hidden)};mm.addEventListener("click",e=>{if(e.target.closest("button"))moreSet(false)});
+ document.addEventListener("click",e=>{if(!mm.hidden&&!e.target.closest("#moreW"))moreSet(false)});
+ addEventListener("keydown",e=>{if(e.key==="Escape")moreSet(false)});
+ const q=matchMedia("(min-width:701px)");place(q.matches);q.addEventListener("change",e=>place(e.matches))}
+
 $("fHang").onclick=()=>openHang(gridList.map(r=>r.id));
 $("fSafe").onclick=()=>setSafe(!SAFE);updSafe();
 $("fSc").onclick=()=>{const i=F.ty.indexOf("Sculpture");if(i<0)F.ty.push("Sculpture");else F.ty.splice(i,1);refresh()};
@@ -1321,7 +1354,7 @@ function buildSug(q){
  take("ty","Type of work",TYORDER.filter(t=>LIB.some(r=>r.ty===t)).map(t=>({t,v:t,sc:tyOfQuery(q).includes(t)?3:sc(t,q)})),2);
  take("ti","Works",LIB.filter(r=>sxOK(r.id)).map(r=>({t:r.t,v:r.id,sub:r.a,sc:sc(r.t,q)})),6);
  take("co","Collections",COLS_ALL().map(c=>({t:c,v:c,sc:sc(c,q)})),3);
- take("mv","Movements",MVORDER.filter(m=>LIB.some(r=>r.m.includes(m))).map(m=>({t:m,v:m,sc:sc(m,q)})),2);
+ take("mv","Movements",MVORDER.filter(m=>LIB.some(r=>r.m.includes(m))).map(m=>({t:mvName(m),v:m,sc:Math.max(sc(m,q),sc(mvName(m),q))})),2);
  if(/^fav/.test(q)&&FAVS.size)out.unshift({head:"Your paintings"},{type:"fav",t:`♥ Your favourites (${FAVS.size})`,v:"fav",sc:3});
  const kws=[...new Set(LIB.flatMap(r=>r.k))];take("kw","Keywords",kws.map(k=>({t:k,v:k,sc:sc(k,q)})),3);
  return out}
@@ -1376,7 +1409,7 @@ function renderGrid(reset){updCol();
  $("recMsg").textContent=F.rec?(gridList.length?`Showing the best ${gridList.length} of ${F.rec.found} painting${F.rec.found===1?"":"s"} that mention ${F.rec.terms.map(t=>"“"+t+"”").join(", ")}. Matching more of your words ranks higher.`:"Nothing matches those words with the filters you have set. Try other words or press Reset all."):"";const g=$("grid");
  if(reset){gridN=CHUNK;g.scrollTop=0}else gridN=Math.max(gridN,CHUNK);
  gridN=Math.min(gridN,gridList.length);const st=g.scrollTop;
- const bits=[];if(F.notes)bits.push("works you have written notes for");if(F.mine)bits.push("works in your gallery");if(F.my)bits.push("your uploads");if(F.ty.length)bits.push(F.ty.join(" or ").toLowerCase());if(F.fav)bits.push("your favourites");if(F.rec)bits.unshift(`best matches for “${F.rec.terms.join(", ")}”`);if(F.q)bits.push(`matching “${F.q}”`);if(F.mv.length)bits.push(F.mv.join(" or "));if(F.ar.length)bits.push(F.ar.map(artLabel).join(" or "));if(F.co.length)bits.push(F.co.join(" or "));if(F.kw.length)bits.push(F.kw.join(" or "));if(F.y0!==null||F.y1!==null)bits.push($("tlTxt").textContent);
+ const bits=[];if(F.notes)bits.push("works you have written notes for");if(F.mine)bits.push("works in your gallery");if(F.my)bits.push("your uploads");if(F.ty.length)bits.push(F.ty.join(" or ").toLowerCase());if(F.fav)bits.push("your favourites");if(F.rec)bits.unshift(`best matches for “${F.rec.terms.join(", ")}”`);if(F.q)bits.push(`matching “${F.q}”`);if(F.mv.length)bits.push(F.mv.map(mvName).join(" or "));if(F.ar.length)bits.push(F.ar.map(artLabel).join(" or "));if(F.co.length)bits.push(F.co.join(" or "));if(F.kw.length)bits.push(F.kw.join(" or "));if(F.y0!==null||F.y1!==null)bits.push($("tlTxt").textContent);
  $("count").textContent=`${gridList.length} work${gridList.length===1?"":"s"}`+(bits.length?" · "+bits.join(" · "):"");
  {const h=$("fHang"),n=gridList.length;h.hidden=!n;h.textContent=n>CAP?`＋ Hang the first ${CAP} of these ${n} in a gallery…`:n===1?"＋ Hang this one in a gallery…":`＋ Hang all ${n} in a gallery…`}
  fsUpd();
@@ -1609,7 +1642,7 @@ const igPass=(k,r,v)=>Array.isArray(v)?v.some(x=>IGPASS[k](r,x)):IGPASS[k](r,v);
 const igList=(sel,ex)=>LIB.filter(r=>sxOK(r.id)&&IGF.every(([k])=>k===ex||!sel[k]||sel[k]==="~"||igPass(k,r,sel[k])));
 function igOptions(k,sel){const L=igList(sel,k),c=new Map(),add=v=>c.set(v,(c.get(v)||0)+1);
  for(const r of L){if(k==="ty")add(r.ty);else if(k==="mv")r.m.forEach(add);else if(k==="ar"){if(r.a)add(r.a)}else if(k==="co")add(r.co||"Unknown");else if(k==="kw")r.k.forEach(add);else IGERA.forEach((e,i)=>{if(r.yr>=e[1]&&r.yr<=e[2])add(String(i))})}
- let o;if(k==="ty")o=TYORDER.filter(t=>c.get(t)).map(t=>[t,t]);else if(k==="mv")o=MVORDER.filter(m=>c.get(m)).map(m=>[m,m]);else if(k==="ar")o=[...c.keys()].map(a=>[a,artLabel(a)]).sort((x,y)=>x[1].localeCompare(y[1],"en",{sensitivity:"base"}));else if(k==="co")o=[...c.keys()].map(x=>[x,x]).sort((x,y)=>(x[0]==="Unknown")-(y[0]==="Unknown")||c.get(y[0])-c.get(x[0]));else if(k==="kw")o=[...c.keys()].map(x=>[x,x]).sort((x,y)=>x[0].localeCompare(y[0],"en",{sensitivity:"base"}));else o=IGERA.map((e,i)=>[String(i),e[0]]).filter(x=>c.get(x[0]));
+ let o;if(k==="ty")o=TYORDER.filter(t=>c.get(t)).map(t=>[t,t]);else if(k==="mv")o=MVORDER.filter(m=>c.get(m)).map(m=>[m,mvName(m)]);else if(k==="ar")o=[...c.keys()].map(a=>[a,artLabel(a)]).sort((x,y)=>x[1].localeCompare(y[1],"en",{sensitivity:"base"}));else if(k==="co")o=[...c.keys()].map(x=>[x,x]).sort((x,y)=>(x[0]==="Unknown")-(y[0]==="Unknown")||c.get(y[0])-c.get(x[0]));else if(k==="kw")o=[...c.keys()].map(x=>[x,x]).sort((x,y)=>x[0].localeCompare(y[0],"en",{sensitivity:"base"}));else o=IGERA.map((e,i)=>[String(i),e[0]]).filter(x=>c.get(x[0]));
  return o.map(([v,l])=>[v,l,c.get(v)||0])}
 function igPanel(k,opts){const v=IGS[k],ch=Array.isArray(v)?v:[],w=IGF.find(f=>f[0]===k)[2];
  return `<label class="igm mode"><input type="checkbox" data-mode="~"${v==="~"?" checked":""}> Surprise Me!</label><label class="igm mode"><input type="checkbox" data-mode=""${v===""?" checked":""}> Any ${w}</label><label class="igm mode"><input type="checkbox" data-all${opts.length&&ch.length===opts.length?" checked":""}> Select all <small>${opts.length}</small></label>`+opts.map(([x,l,n])=>`<label class="igm"><input type="checkbox" data-v="${esc(x)}"${ch.includes(x)?" checked":""}> ${esc(l)} <small>${n}</small></label>`).join("")}
