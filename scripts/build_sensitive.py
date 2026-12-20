@@ -1,0 +1,35 @@
+#!/usr/bin/env python3
+"""Build app/sensitive.json: ids of works hidden when a visitor turns Safe search on.
+
+Rule (reads only data already in app/library.json, so it is repeatable and reviewable):
+  1. genre list `g` contains "nude" (Wikidata genre)                       -> hide
+  2. depicts list `dp` has an explicit term (naked, nude, toplessness,
+     "breast", genitals, erotic, odalisque ...)                            -> hide
+  3. `dp` has plain "nudity" and the work is not a Madonna / Christ Child
+     picture (an unclothed infant is not what people mean by nude art)      -> hide
+Breastfeeding / breast milk alone never counts. KEEP lists correct known false
+positives; ADD lists works the data misses. Edit them and re-run:
+    python3 scripts/build_sensitive.py
+"""
+import json, re, pathlib
+root = pathlib.Path(__file__).resolve().parent.parent
+lib = json.loads((root / "app/library.json").read_text())["paintings"]
+STRONG = re.compile(r"naked|nude|topless|^breast$|genital|erotic|shunga|odalisque|male nudity|public nudity|female nudity", re.I)
+FEED = re.compile(r"breast ?(milk|feed)", re.I)
+CHILD = re.compile(r"Christ Child|Madonna|infant|Jesus|\bchild\b", re.I)
+KEEP = set()   # ids to never hide (false positives); filled below by title match
+ADD = set()
+KEEP_TITLES = {"The Death of Marat","La Grenouillère","Children's Games","A Sunday Afternoon on the Island of La Grande Jatte",
+  "Bathers at Asnières","Girl Reading a Letter at an Open Window","Lady Writing a Letter with her Maid",
+  "A Young Woman Standing at a Virginal","The Anatomy Lesson of Dr. Nicolaes Tulp","The Colossus","Bonaparte Visiting the Plague Victims at Jaffa"}
+out = []
+for r in lib:
+    g, dp = r.get("g") or [], r.get("dp") or []
+    hide = "nude" in g or "erotic art" in g or "shunga" in g
+    if not hide: hide = any(STRONG.search(d) and not FEED.search(d) for d in dp)
+    if not hide and "nudity" in dp: hide = not any(CHILD.search(d) for d in dp)
+    if r["t"] in KEEP_TITLES and "nude" not in g: hide = False
+    if hide: out.append(r["id"])
+out = sorted(set(out) | ADD)
+(root / "app/sensitive.json").write_text(json.dumps(out, separators=(",", ":")))
+print(len(out), "of", len(lib), "works flagged")
