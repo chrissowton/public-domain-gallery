@@ -657,7 +657,7 @@ body.showVisit #visit{display:flex}
     <div id="bar">
      <div id="qw"><input id="q" type="search" placeholder="Search…" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="sug" aria-label="Search works, artists and subjects"><div id="sug" role="listbox"></div><button class="fx" type="button" data-clr="q" aria-label="Clear search">✕</button></div>
      <button class="chip" id="fOpen" type="button" aria-haspopup="dialog">⚙ Filters <i id="fOpenN"></i></button>
-     <button class="chip" id="fSafe" type="button" aria-pressed="false" title="Safe search: hide nude and explicit works everywhere on the site (Browse, the gallery designer and the galleries you walk round). Your choice is remembered on this device.">🛡 Safe search: off</button>
+     <button class="chip" id="fSafe" type="button" aria-pressed="false" title="Safe search hides nude and explicit works.">🛡 Safe search: off</button>
      <button class="chip" id="fAll" aria-pressed="false" disabled title="Clear every filter, the timeline and the search">↺ Reset all</button>
      <span class="fw ms" id="fwTy"><button type="button" class="msb" id="fTy" aria-haspopup="true" aria-expanded="false" aria-label="Type of work: paintings, sculpture, photographs or prints (you can pick several)">All types</button><div class="msp" id="pTy" hidden><input class="msq" type="search" placeholder="Find…" aria-label="Find in list"><div class="msl"></div></div><button class="fx" type="button" data-clr="ty" aria-label="Clear type filter">✕</button></span>
      <span class="fw ms" id="fwMv"><button type="button" class="msb" id="fMv" aria-haspopup="true" aria-expanded="false" aria-label="Movement (you can pick several)">All movements</button><div class="msp" id="pMv" hidden><input class="msq" type="search" placeholder="Find…" aria-label="Find in list"><div class="msl"></div></div><button class="fx" type="button" data-clr="mv" aria-label="Clear movement filter">✕</button></span>
@@ -1223,11 +1223,19 @@ const yrText=y=>y<0?`${-y} BC`:String(y);
 /* Safe search: SX holds the ids of nude or explicit works (app/sensitive.json, built by scripts/build_sensitive.py).
    While SAFE is on they are left out of Browse, search, the designer pickers, ready-made rooms and games, and are not hung in the galleries a visitor walks round. The choice is remembered per device. */
 let SX=new Set(),SAFE=false;try{SAFE=localStorage.getItem("gm-safe")==="on"}catch(e){}
+/* Lock: an account holder (e.g. a teacher) can lock Safe search on. The lock is remembered on the device as gm-safe-lock (the owner's account id) and on the account (user_metadata.safe_lock). While locked the chip cannot be switched off. Only the owner, signed in, can unlock. */
+const sxLockOwner=()=>{try{return localStorage.getItem("gm-safe-lock")||""}catch(e){return""}};
+if(sxLockOwner())SAFE=true;
+const SAFE_INFO="Hides nude and explicit works: nude figures (including classical, mythological and religious scenes), topless or naked figures and anything the library tags as erotic. About 2% of the library. It goes by the library's own tags, so a few borderline pictures may be missed or hidden unnecessarily. It does not filter violence or other subjects. Applies to Browse, the gallery designer and the galleries you visit.";
 const sxHide=id=>SAFE&&SX.has(id);
 const sxOK=id=>!(SAFE&&SX.has(id));
 function sxGal(g){if(!SAFE||!g)return g;const c=JSON.parse(JSON.stringify(g));c.rooms=(c.rooms||[]).map(R=>Object.assign(R,{items:R.items.filter(sxOK),off:R.off?R.off.filter(sxOK):R.off}));return c}
-function updSafe(){const b=$("fSafe");if(b){b.setAttribute("aria-pressed",SAFE);b.textContent="🛡 Safe search: "+(SAFE?"on":"off")}}
-function setSafe(v){SAFE=!!v;try{localStorage.setItem("gm-safe",SAFE?"on":"off")}catch(e){}updSafe();if(typeof renderFilters==="function"&&LIB.length){renderFilters();renderGrid(true);renderStarters();renderVisit();if(typeof apRender==="function"&&$("apGrid")&&$("addp")&&$("addp").classList.contains("show")){apFilters();apRender()}}toast(SAFE?"Safe search is on. Nude and explicit works are hidden.":"Safe search is off.")}
+function updSafe(){const b=$("fSafe");if(b){const L=!!sxLockOwner();b.setAttribute("aria-pressed",SAFE);b.setAttribute("aria-disabled",L);b.textContent=L?"🔒 Safe search: locked on":"🛡 Safe search: "+(SAFE?"on":"off");b.title=(L?"Safe search is locked on for this device by an account (open My account to change it, if it is yours). ":"")+SAFE_INFO}}
+function sxSetLock(uid){try{if(uid)localStorage.setItem("gm-safe-lock",uid);else localStorage.removeItem("gm-safe-lock")}catch(e){}if(uid&&!SAFE)setSafe(true,true);else updSafe()}
+/* an account that has the lock set puts it on this device; the owner unlocking elsewhere takes it off here */
+function sxAdopt(){const A=window.GMAcct,u=A&&A.user;if(!u)return;const on=!!(u.user_metadata&&u.user_metadata.safe_lock),own=sxLockOwner();if(on&&own!==u.id)sxSetLock(u.id);else if(!on&&own===u.id){sxSetLock(null);toast("Safe search is no longer locked")}}
+window.addEventListener("gm-account",sxAdopt);
+function setSafe(v,quiet){if(!v&&sxLockOwner()){toast("Safe search is locked on. The person who set the lock can unlock it in My account.");return}SAFE=!!v;try{localStorage.setItem("gm-safe",SAFE?"on":"off")}catch(e){}updSafe();if(typeof renderFilters==="function"&&LIB.length){renderFilters();renderGrid(true);renderStarters();renderVisit();if(typeof apRender==="function"&&$("apGrid")&&$("addp")&&$("addp").classList.contains("show")){apFilters();apRender()}}if(!quiet)toast(SAFE?"Safe search is on. Nudity and explicit works are hidden.":"Safe search is off.")}
 const pass={sx:r=>sxOK(r.id),notes:r=>!F.notes||!!STUDIO[r.id],my:r=>!F.my||r.u,ty:r=>!F.ty.length||F.ty.includes(r.ty),fav:r=>!F.fav||FAVS.has(r.id),mv:r=>!F.mv.length||F.mv.some(m=>r.m.includes(m)),ar:r=>!F.ar.length||F.ar.includes(r.a),co:r=>!F.co.length||F.co.includes(r.co||"Unknown"),kw:r=>!F.kw.length||F.kw.some(k=>r.k.includes(k)),yr:r=>(F.y0===null||r.yr>=F.y0)&&(F.y1===null||r.yr<=F.y1),det:r=>!F.det||!!NOTES[r.id],mine:r=>!F.mine||roomOfItem(r.id)>=0,q:r=>!F.q||r.s.includes(F.q)||tyOfQuery(F.q).includes(r.ty)};
 const PK=Object.keys(pass);
 const matches=r=>PK.every(k=>pass[k](r));
@@ -3479,7 +3487,7 @@ window.GMPage={setTab,starters:()=>STARTERS,by:()=>BY,th:()=>TH,renderVisit:()=>
  BY:()=>BY,GALS:()=>GALS,AI:()=>AI,STARTERS:()=>STARTERS,FAVS:()=>FAVS,FAVG:()=>FAVG,STUDIO:()=>STUDIO,
  ready:()=>LIB.length>0&&!!TH[LIB[0].id],
  openGallery(i){setActive(i);setTab("plan")},
- walkGallery(i){setActive(i);if(!gcnt(G)){toast("Hang a painting in this gallery first.");setTab("plan")}else openWalk(G,false)},
+ safe:()=>({on:SAFE,owner:sxLockOwner()}),setSafeLock:sxSetLock,walkGallery(i){setActive(i);if(!gcnt(G)){toast("Hang a painting in this gallery first.");setTab("plan")}else openWalk(G,false)},
  newGallery(){if(GALS.length>=12){toast("That is the most galleries you can keep. Delete one first.");return}if(!isEmptyG(G)){GALS[AI]=G;GALS.push(blank());setActive(GALS.length-1)}setTab("plan")},
  renameGallery(i,v){if(!GALS[i])return;GALS[i].title=v;if(i===AI){G.title=v;syncInputs()}GALS[AI]=G;changed()},
  deleteGallery(i){GALS[AI]=G;GALS.splice(i,1);if(!GALS.length)GALS.push(blank());if(i<AI)AI--;else if(i===AI)AI=Math.min(AI,GALS.length-1);AI=Math.max(0,Math.min(AI,GALS.length-1));G=GALS[AI];act=0;syncInputs();changed()},

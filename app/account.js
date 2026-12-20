@@ -257,6 +257,7 @@
     try { if (window.GMUploads) await window.GMUploads.purge(); } catch (e) { console.warn("upload cleanup", e); }
     const r = await sb.rpc("delete_my_account");
     if (r.error) { setStatus("Could not delete: " + r.error.message); return; }
+    try { if (LS.getItem("gm-safe-lock") === user.id) LS.removeItem("gm-safe-lock"); } catch (e) {}
     try { await sb.auth.signOut(); } catch (e) {}
     rawSet.call(LS, SNAP, "{}"); user = null; paintButton(); if (modal) { modal.remove(); modal = null; } say("Your account was deleted"); notify();
   }
@@ -266,7 +267,9 @@
     get user() { return user; }, get plan() { return plan; }, get limit() { return LIMITS[plan] || LIMITS.free; },
     get status() { return status; }, get ready() { return !!sb || !hasStoredSession(); },
     openSignIn: () => { openModal(); if (!sb) boot().catch(() => {}); },
-    syncNow, signOut, downloadData, deleteAccount
+    syncNow, signOut, downloadData, deleteAccount,
+    /* Safe search lock: stored on the account (user_metadata, no database change) */
+    async setSafeLock(on) { if (!sb || !user) return "Sign in first"; const r = await sb.auth.updateUser({ data: { safe_lock: !!on } }); if (r.error) return r.error.message; if (r.data && r.data.user) user = r.data.user; return ""; }
   };
 
   if (hasStoredSession() || new URL(location.href).searchParams.has("code")) boot();
