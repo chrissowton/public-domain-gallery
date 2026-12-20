@@ -154,6 +154,17 @@
     }).join("") + `</div>`;
   }
 
+  function safeHTML() {
+    const a = A(), p = P(); if (!p || !p.safe) return "";
+    const sf = p.safe(), u = a && a.user, mine = u && sf.owner === u.id;
+    let body, btn = "";
+    if (sf.owner && mine) { body = "Safe search is <b>locked on</b> by this account, on every device you sign in to. Nobody can switch it off in Browse. Signed-out visitors using a device you locked stay locked too."; btn = `<button class="btn" type="button" data-ap="safeoff">Unlock safe search</button>`; }
+    else if (sf.owner) body = "Safe search is <b>locked on</b> on this device. Only the account that locked it can unlock it: sign in as that account.";
+    else if (!u) body = "Safe search hides nude and explicit works in Browse, the designer and visited galleries. Sign in to lock it on, for example for pupils on a shared computer.";
+    else { body = "Lock safe search on for this account. Once locked, it stays on whenever you are signed in, on this device even after you sign out, and cannot be switched off from the Browse page. Handy for a teacher setting up a classroom computer."; btn = `<button class="btn" type="button" data-ap="safeon">Lock safe search on</button>`; }
+    return `<section aria-labelledby="apSf"><div class="sh"><h3 id="apSf">Safe search</h3></div><div class="ap-card"><p>${body}</p><p style="font-size:13px">It hides about 2% of the library: nudity (including classical and religious scenes) and anything tagged erotic. It does not filter violence.</p>${btn ? `<div class="ap-btns">${btn}</div>` : ""}${!sf.owner && !u ? `<div class="ap-btns"><button class="btn" type="button" data-ap="signin">Sign in</button></div>` : ""}</div></section>`;
+  }
+
   function dangerHTML() {
     const a = A(); if (!a || !a.user) return "";
     return `<section aria-labelledby="apDz"><div class="sh"><h3 id="apDz">Sign out and account</h3></div>
@@ -193,7 +204,7 @@ ${gals ? `<div class="ap-btns" style="margin-top:14px"><button class="btn" type=
 <section id="apFg" aria-labelledby="apFgT"><div class="sh"><h3 id="apFgT">Favourite galleries</h3><p>${fg}</p></div>${favGalsHTML()}</section>
 <section id="apUp" aria-labelledby="apUpT"><div class="sh"><h3 id="apUpT">My uploads</h3></div><div id="apSlotUploads" data-slot="uploads"></div></section>
 <section id="apNotes" aria-labelledby="apNT"><div class="sh"><h3 id="apNT">My notes</h3><p>${noteIds.length}</p></div><p class="sub">Introductions and hotspots you have written or changed.</p>${notesHTML(noteIds)}</section>
-${slotsHTML()}${dangerHTML()}</div>`;
+${slotsHTML()}${safeHTML()}${dangerHTML()}</div>`;
     host.scrollTop = keep;
     const S = window.GM_ACCT_SLOTS || {};
     try { if (S.membership) S.membership(document.getElementById("apSlotMember"), a); if (S.uploads) S.uploads(document.getElementById("apSlotUploads"), a); } catch (e) { console.warn(e); }
@@ -252,6 +263,7 @@ ${slotsHTML()}${dangerHTML()}</div>`;
       case "sopen": p.sentOpen(p.sent()[i].code); break;
       case "scopy": { const l = p.sentLink(p.sent()[i].code); (navigator.clipboard ? navigator.clipboard.writeText(l) : Promise.reject()).then(() => p.toast("Link copied"), () => p.toast("Could not copy the link")); break; }
       case "sdel": p.sentRemove(i); renderAcctPage(); break;
+      case "safeon": case "safeoff": { const on = b.dataset.ap === "safeon"; b.disabled = true; a.setSafeLock(on).then((err) => { if (err) { p.toast("Could not change the lock: " + err); b.disabled = false; return; } p.setSafeLock(on ? a.user.id : null); p.toast(on ? "Safe search is locked on" : "Safe search is unlocked"); renderAcctPage(); }); break; }
       case "browse": p.setTab("lib"); break;
       case "visit": p.setTab("visit"); break;
     }

@@ -657,6 +657,7 @@ body.showVisit #visit{display:flex}
     <div id="bar">
      <div id="qw"><input id="q" type="search" placeholder="Search…" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="sug" aria-label="Search works, artists and subjects"><div id="sug" role="listbox"></div><button class="fx" type="button" data-clr="q" aria-label="Clear search">✕</button></div>
      <button class="chip" id="fOpen" type="button" aria-haspopup="dialog">⚙ Filters <i id="fOpenN"></i></button>
+     <button class="chip" id="fSafe" type="button" aria-pressed="false" title="Safe search hides nude and explicit works.">🛡 Safe search: off</button>
      <button class="chip" id="fAll" aria-pressed="false" disabled title="Clear every filter, the timeline and the search">↺ Reset all</button>
      <span class="fw ms" id="fwTy"><button type="button" class="msb" id="fTy" aria-haspopup="true" aria-expanded="false" aria-label="Type of work: paintings, sculpture, photographs or prints (you can pick several)">All types</button><div class="msp" id="pTy" hidden><input class="msq" type="search" placeholder="Find…" aria-label="Find in list"><div class="msl"></div></div><button class="fx" type="button" data-clr="ty" aria-label="Clear type filter">✕</button></span>
      <span class="fw ms" id="fwMv"><button type="button" class="msb" id="fMv" aria-haspopup="true" aria-expanded="false" aria-label="Movement (you can pick several)">All movements</button><div class="msp" id="pMv" hidden><input class="msq" type="search" placeholder="Find…" aria-label="Find in list"><div class="msl"></div></div><button class="fx" type="button" data-clr="mv" aria-label="Clear movement filter">✕</button></span>
@@ -1219,7 +1220,23 @@ function nameParts(a){if(NAMEFIX[a])return NAMEFIX[a];let t=a.split(" "),suf="";
 const cap1=x=>x.charAt(0).toUpperCase()+x.slice(1);
 const artLabel=a=>{const [sn,gv]=nameParts(a);return cap1(sn)+(gv?", "+gv:"")};
 const yrText=y=>y<0?`${-y} BC`:String(y);
-const pass={notes:r=>!F.notes||!!STUDIO[r.id],my:r=>!F.my||r.u,ty:r=>!F.ty.length||F.ty.includes(r.ty),fav:r=>!F.fav||FAVS.has(r.id),mv:r=>!F.mv.length||F.mv.some(m=>r.m.includes(m)),ar:r=>!F.ar.length||F.ar.includes(r.a),co:r=>!F.co.length||F.co.includes(r.co||"Unknown"),kw:r=>!F.kw.length||F.kw.some(k=>r.k.includes(k)),yr:r=>(F.y0===null||r.yr>=F.y0)&&(F.y1===null||r.yr<=F.y1),det:r=>!F.det||!!NOTES[r.id],mine:r=>!F.mine||roomOfItem(r.id)>=0,q:r=>!F.q||r.s.includes(F.q)||tyOfQuery(F.q).includes(r.ty)};
+/* Safe search: SX holds the ids of nude or explicit works (app/sensitive.json, built by scripts/build_sensitive.py).
+   While SAFE is on they are left out of Browse, search, the designer pickers, ready-made rooms and games, and are not hung in the galleries a visitor walks round. The choice is remembered per device. */
+let SX=new Set(),SAFE=false;try{SAFE=localStorage.getItem("gm-safe")==="on"}catch(e){}
+/* Lock: an account holder (e.g. a teacher) can lock Safe search on. The lock is remembered on the device as gm-safe-lock (the owner's account id) and on the account (user_metadata.safe_lock). While locked the chip cannot be switched off. Only the owner, signed in, can unlock. */
+const sxLockOwner=()=>{try{return localStorage.getItem("gm-safe-lock")||""}catch(e){return""}};
+if(sxLockOwner())SAFE=true;
+const SAFE_INFO="Hides nude and explicit works: nude figures (including classical, mythological and religious scenes), topless or naked figures and anything the library tags as erotic. About 2% of the library. It goes by the library's own tags, so a few borderline pictures may be missed or hidden unnecessarily. It does not filter violence or other subjects. Applies to Browse, the gallery designer and the galleries you visit.";
+const sxHide=id=>SAFE&&SX.has(id);
+const sxOK=id=>!(SAFE&&SX.has(id));
+function sxGal(g){if(!SAFE||!g)return g;const c=JSON.parse(JSON.stringify(g));c.rooms=(c.rooms||[]).map(R=>Object.assign(R,{items:R.items.filter(sxOK),off:R.off?R.off.filter(sxOK):R.off}));return c}
+function updSafe(){const b=$("fSafe");if(b){const L=!!sxLockOwner();b.setAttribute("aria-pressed",SAFE);b.setAttribute("aria-disabled",L);b.textContent=L?"🔒 Safe search: locked on":"🛡 Safe search: "+(SAFE?"on":"off");b.title=(L?"Safe search is locked on for this device by an account (open My account to change it, if it is yours). ":"")+SAFE_INFO}}
+function sxSetLock(uid){try{if(uid)localStorage.setItem("gm-safe-lock",uid);else localStorage.removeItem("gm-safe-lock")}catch(e){}if(uid&&!SAFE)setSafe(true,true);else updSafe()}
+/* an account that has the lock set puts it on this device; the owner unlocking elsewhere takes it off here */
+function sxAdopt(){const A=window.GMAcct,u=A&&A.user;if(!u)return;const on=!!(u.user_metadata&&u.user_metadata.safe_lock),own=sxLockOwner();if(on&&own!==u.id)sxSetLock(u.id);else if(!on&&own===u.id){sxSetLock(null);toast("Safe search is no longer locked")}}
+window.addEventListener("gm-account",sxAdopt);
+function setSafe(v,quiet){if(!v&&sxLockOwner()){toast("Safe search is locked on. The person who set the lock can unlock it in My account.");return}SAFE=!!v;try{localStorage.setItem("gm-safe",SAFE?"on":"off")}catch(e){}updSafe();if(typeof renderFilters==="function"&&LIB.length){renderFilters();renderGrid(true);renderStarters();renderVisit();if(typeof apRender==="function"&&$("apGrid")&&$("addp")&&$("addp").classList.contains("show")){apFilters();apRender()}}if(!quiet)toast(SAFE?"Safe search is on. Nudity and explicit works are hidden.":"Safe search is off.")}
+const pass={sx:r=>sxOK(r.id),notes:r=>!F.notes||!!STUDIO[r.id],my:r=>!F.my||r.u,ty:r=>!F.ty.length||F.ty.includes(r.ty),fav:r=>!F.fav||FAVS.has(r.id),mv:r=>!F.mv.length||F.mv.some(m=>r.m.includes(m)),ar:r=>!F.ar.length||F.ar.includes(r.a),co:r=>!F.co.length||F.co.includes(r.co||"Unknown"),kw:r=>!F.kw.length||F.kw.some(k=>r.k.includes(k)),yr:r=>(F.y0===null||r.yr>=F.y0)&&(F.y1===null||r.yr<=F.y1),det:r=>!F.det||!!NOTES[r.id],mine:r=>!F.mine||roomOfItem(r.id)>=0,q:r=>!F.q||r.s.includes(F.q)||tyOfQuery(F.q).includes(r.ty)};
 const PK=Object.keys(pass);
 const matches=r=>PK.every(k=>pass[k](r));
 const listWithout=ex=>LIB.filter(r=>PK.every(k=>k===ex||pass[k](r)));
@@ -1281,6 +1298,7 @@ for(const k in MSK)$(MSK[k][0]).addEventListener("click",()=>{if(document.body.c
 addEventListener("keydown",e=>{if(e.key==="Escape"&&document.body.classList.contains("fsOpen"))fsSet(false)});
 matchMedia("(min-width:701px)").addEventListener("change",e=>{if(e.matches)fsSet(false)});
 $("fHang").onclick=()=>openHang(gridList.map(r=>r.id));
+$("fSafe").onclick=()=>setSafe(!SAFE);updSafe();
 $("fSc").onclick=()=>{const i=F.ty.indexOf("Sculpture");if(i<0)F.ty.push("Sculpture");else F.ty.splice(i,1);refresh()};
 const COLS=[["","All works"],["fav","♥ My favourites"],["up","⬆ My uploads"],["notes","✎ With my own notes"],["gal","In the gallery I am designing"]];
 const colOf=()=>F.fav?"fav":F.my?"up":F.notes?"notes":F.mine?"gal":"";
@@ -1301,7 +1319,7 @@ function buildSug(q){
  const arts=[...new Set(LIB.map(r=>r.a))].filter(Boolean);
  take("ar","Artists",arts.map(a=>({t:artLabel(a),v:a,sc:Math.max(sc(a,q),sc(artLabel(a),q))})),4);
  take("ty","Type of work",TYORDER.filter(t=>LIB.some(r=>r.ty===t)).map(t=>({t,v:t,sc:tyOfQuery(q).includes(t)?3:sc(t,q)})),2);
- take("ti","Works",LIB.map(r=>({t:r.t,v:r.id,sub:r.a,sc:sc(r.t,q)})),6);
+ take("ti","Works",LIB.filter(r=>sxOK(r.id)).map(r=>({t:r.t,v:r.id,sub:r.a,sc:sc(r.t,q)})),6);
  take("co","Collections",COLS_ALL().map(c=>({t:c,v:c,sc:sc(c,q)})),3);
  take("mv","Movements",MVORDER.filter(m=>LIB.some(r=>r.m.includes(m))).map(m=>({t:m,v:m,sc:sc(m,q)})),2);
  if(/^fav/.test(q)&&FAVS.size)out.unshift({head:"Your paintings"},{type:"fav",t:`♥ Your favourites (${FAVS.size})`,v:"fav",sc:3});
@@ -1521,8 +1539,8 @@ $("pvUse").onclick=()=>{const x=PV.list[PV.i];$("pv").classList.remove("show");
 
 // a ready-made set for room `at`: pictures already hung in other rooms are swapped for unused ones in the same style
 function setItems(S,at){const used=new Set(G.rooms.flatMap((r,i)=>i===at?[]:r.items)),mine=new Set(),out=[],miss=[];
- for(const id of S.items){if(!BY[id]||mine.has(id))continue;if(used.has(id))miss.push(id);else{out.push(id);mine.add(id)}}
- if(miss.length){const taken=new Set([...used,...mine]),pool=LIB.filter(r=>r&&r.id&&!r.u&&!taken.has(r.id));
+ for(const id of S.items){if(!BY[id]||mine.has(id)||!sxOK(id))continue;if(used.has(id))miss.push(id);else{out.push(id);mine.add(id)}}
+ if(miss.length){const taken=new Set([...used,...mine]),pool=LIB.filter(r=>r&&r.id&&!r.u&&!taken.has(r.id)&&sxOK(r.id));
   const score=(o,r)=>{let v=0;const om=o.m||o.mv||[],rm=r.m||r.mv||[];v+=4*om.filter(x=>rm.includes(x)).length;if(o.a&&o.a===r.a)v+=3;if(o.g&&o.g===r.g)v+=2;if(o.ty===r.ty)v+=2;else v-=6;const dy=Math.abs((+o.yr||0)-(+r.yr||0));if(o.yr&&r.yr)v+=Math.max(0,3-dy/25);return v};
   for(const id of miss){const o=BY[id];if(!o)continue;let best=null,bs=0;for(const r of pool){if(taken.has(r.id))continue;const sc=score(o,r);if(sc>bs){bs=sc;best=r}}if(best){taken.add(best.id);out.push(best.id)}}}
  return out.slice(0,MAXP)}
@@ -1554,26 +1572,26 @@ function wallHang(R,wl,v){
  (R.wh=R.wh||{})[wl]=v}
 const PRESETS=()=>{const out=[];(STARTERS||[]).forEach((s,i)=>s.rooms.forEach((R,j)=>out.push({k:i+":"+j,label:R.name+" ("+s.title+")",R})));return out};
 
-function useGallery(s,go){if(window.GMMembership&&GMMembership.blocks&&GMMembership.blocks(s.title))return;const had=!isEmptyG(G);if(had){GALS[AI]=G;GALS.push(null);AI=GALS.length-1}G={title:s.title,style:s.style||G.style||"ng",hang:s.hang||G.hang||"classic",forN:G.forN,fromN:G.fromN,about:G.about,ded:G.ded,rooms:s.rooms.map(R=>Object.assign({},R,{items:R.items.filter(id=>BY[id])}))};act=0;GALS[AI]=G;syncInputs();changed();setStart("own");if(go){setTab("plan");const pl=$("plan");pl.scrollTop=0;requestAnimationFrame(()=>{pl.scrollTop=0});window.scrollTo(0,0)}toast(had?`“${s.title}” is copied as a new gallery. Your other gallery is kept.`:`“${s.title}” is copied. Change anything you like.`)}
+function useGallery(s,go){if(window.GMMembership&&GMMembership.blocks&&GMMembership.blocks(s.title))return;const had=!isEmptyG(G);if(had){GALS[AI]=G;GALS.push(null);AI=GALS.length-1}G={title:s.title,style:s.style||G.style||"ng",hang:s.hang||G.hang||"classic",forN:G.forN,fromN:G.fromN,about:G.about,ded:G.ded,rooms:s.rooms.map(R=>Object.assign({},R,{items:R.items.filter(id=>BY[id]&&sxOK(id))}))};act=0;GALS[AI]=G;syncInputs();changed();setStart("own");if(go){setTab("plan");const pl=$("plan");pl.scrollTop=0;requestAnimationFrame(()=>{pl.scrollTop=0});window.scrollTo(0,0)}toast(had?`“${s.title}” is copied as a new gallery. Your other gallery is kept.`:`“${s.title}” is copied. Change anything you like.`)}
 let VCAT="All";
-const gcount=g=>g.rooms.reduce((a,r)=>a+r.items.filter(id=>BY[id]).length,0);
+const gcount=g=>g.rooms.reduce((a,r)=>a+r.items.filter(id=>BY[id]&&sxOK(id)).length,0);
 const thSp=id=>`<span style="background-image:url('${TH[id]||""}')"></span>`;
 const mosOK=id=>{const a=(BY[id]||{}).ar;return !a||(a>.45&&a<2.2)};/* very long scrolls make a blurry sliver when cropped into a square tile */
 function renderVisit(){
  if(!STARTERS.length)return;
  const cats=["All",...(FAVG.size?["♥ Favourites"]:[]),...new Set(STARTERS.map(g=>g.cat).filter(Boolean))];
  $("vCats").innerHTML=cats.map(c=>`<button type="button" data-vc="${esc(c)}" aria-pressed="${c===VCAT}">${esc(c)}</button>`).join("");
- const seen=new Set(),mos=[0,5,6,14,17,20,24,2,9,4,10,13].map(i=>STARTERS[i]).filter(Boolean).map(g=>g.rooms[g.rooms.length-1].items.find(id=>BY[id]&&mosOK(id)&&!seen.has(id)&&seen.add(id)));
+ const seen=new Set(),mos=[0,5,6,14,17,20,24,2,9,4,10,13].map(i=>STARTERS[i]).filter(Boolean).map(g=>g.rooms[g.rooms.length-1].items.find(id=>BY[id]&&sxOK(id)&&mosOK(id)&&!seen.has(id)&&seen.add(id)));
  $("vMos").innerHTML=mos.slice(0,8).map(id=>id?thSp(id):"").join("");
  renderIG();
- $("vGrid").innerHTML=STARTERS.map((g,i)=>({g,i})).filter(x=>VCAT==="All"||(VCAT==="♥ Favourites"?FAVG.has(x.g.title):x.g.cat===VCAT)).map(({g,i})=>{const ids=g.rooms.flatMap(r=>r.items).filter(id=>BY[id]),good=ids.filter(mosOK),pool=good.length>=3?good:ids,n=Math.floor(pool.length/3),pick=[pool[0],pool[n],pool[2*n]];
+ $("vGrid").innerHTML=STARTERS.map((g,i)=>({g,i})).filter(x=>VCAT==="All"||(VCAT==="♥ Favourites"?FAVG.has(x.g.title):x.g.cat===VCAT)).map(({g,i})=>{const ids=g.rooms.flatMap(r=>r.items).filter(id=>BY[id]&&sxOK(id)),good=ids.filter(mosOK),pool=good.length>=3?good:ids,n=Math.floor(pool.length/3),pick=[pool[0],pool[n],pool[2*n]];
   return `<button class="vgc" type="button" data-g="${i}" style="--ac:${g.accent||"#8a5a2b"}"><div class="gcimg">${pick.map(thSp).join("")}</div><div class="vgcb"><span class="gck">${FAVG.has(g.title)?"♥ ":""}${esc(g.cat||"")}</span><h3>${esc(g.title)}</h3><p>${esc(g.strap||"")}</p><div class="gcm"><span>${g.rooms.length} room${g.rooms.length>1?"s":""} · ${ids.length} paintings</span><b>Step inside ›</b></div></div></button>`}).join("");
  window.GMMembership&&GMMembership.afterVisit&&GMMembership.afterVisit()}
 $("vCats").onclick=e=>{const b=e.target.closest("[data-vc]");if(!b)return;VCAT=b.dataset.vc;renderVisit()};
 /* Link to a ready-made gallery: /gallery/<slug>/ (a small page that shows a preview card, then opens #v-<slug>). Same slug rule as scripts/build_share_cards.py. */
 const gvSlug=t=>(String(t||"").normalize("NFKD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"").slice(0,60).replace(/^-+|-+$/g,""))||"x";
 const gvURL=g=>BASE_URL+"gallery/"+gvSlug(g.title)+"/";
-function openGV(i){const g=STARTERS[i];if(!g)return;if(window.GMMembership&&GMMembership.blocks&&GMMembership.blocks(g.title))return;const ids=g.rooms.flatMap(r=>r.items).filter(id=>BY[id]);
+function openGV(i){const g=STARTERS[i];if(!g)return;if(window.GMMembership&&GMMembership.blocks&&GMMembership.blocks(g.title))return;const ids=g.rooms.flatMap(r=>r.items).filter(id=>BY[id]&&sxOK(id));
  $("gvBox").style.setProperty("--ac",g.accent||"#8a5a2b");
  $("gvBox").innerHTML=`<div class="gvh"><button class="gvx" type="button" id="gvX" aria-label="Close">✕</button><span class="vk">${esc(g.cat||"Gallery")}</span><h2 id="gvT">${esc(g.title)}</h2><p class="st">${esc(g.strap||"")}</p><p class="bl">${esc(g.blurb||"")}</p><div class="gvbtn"><button class="btn main" type="button" id="gvWalk">Walk through ›</button><button class="btn" type="button" id="gvCopy">Copy into my designer</button><button class="btn" type="button" id="gvLink">Copy link</button></div></div><div class="gvrooms">${g.rooms.map((R,k)=>`<div class="gvr"><h3>${k+1}. ${esc(R.name)} <small>${R.items.filter(id=>BY[id]).length} paintings</small></h3><div class="gvt">${R.items.filter(id=>BY[id]).map(thSp).join("")}</div></div>`).join("")}</div>`;
  $("gv").classList.add("show");
@@ -1588,7 +1606,7 @@ const IGERA=[["Before 1400",-1e9,1399],["1400 to 1599",1400,1599],["1600 to 1799
 const IGPASS={ty:(r,v)=>r.ty===v,mv:(r,v)=>r.m.includes(v),ar:(r,v)=>r.a===v,co:(r,v)=>(r.co||"Unknown")===v,kw:(r,v)=>r.k.includes(v),yr:(r,v)=>{const e=IGERA[+v];return r.yr>=e[1]&&r.yr<=e[2]}};
 const IGS={ty:"~",mv:"~",ar:"~",co:"~",kw:"~",yr:"~"};   // "~" = Surprise Me!, "" = Any, otherwise a list of chosen values (any of them may match)
 const igPass=(k,r,v)=>Array.isArray(v)?v.some(x=>IGPASS[k](r,x)):IGPASS[k](r,v);
-const igList=(sel,ex)=>LIB.filter(r=>IGF.every(([k])=>k===ex||!sel[k]||sel[k]==="~"||igPass(k,r,sel[k])));
+const igList=(sel,ex)=>LIB.filter(r=>sxOK(r.id)&&IGF.every(([k])=>k===ex||!sel[k]||sel[k]==="~"||igPass(k,r,sel[k])));
 function igOptions(k,sel){const L=igList(sel,k),c=new Map(),add=v=>c.set(v,(c.get(v)||0)+1);
  for(const r of L){if(k==="ty")add(r.ty);else if(k==="mv")r.m.forEach(add);else if(k==="ar"){if(r.a)add(r.a)}else if(k==="co")add(r.co||"Unknown");else if(k==="kw")r.k.forEach(add);else IGERA.forEach((e,i)=>{if(r.yr>=e[1]&&r.yr<=e[2])add(String(i))})}
  let o;if(k==="ty")o=TYORDER.filter(t=>c.get(t)).map(t=>[t,t]);else if(k==="mv")o=MVORDER.filter(m=>c.get(m)).map(m=>[m,m]);else if(k==="ar")o=[...c.keys()].map(a=>[a,artLabel(a)]).sort((x,y)=>x[1].localeCompare(y[1],"en",{sensitivity:"base"}));else if(k==="co")o=[...c.keys()].map(x=>[x,x]).sort((x,y)=>(x[0]==="Unknown")-(y[0]==="Unknown")||c.get(y[0])-c.get(x[0]));else if(k==="kw")o=[...c.keys()].map(x=>[x,x]).sort((x,y)=>x[0].localeCompare(y[0],"en",{sensitivity:"base"}));else o=IGERA.map((e,i)=>[String(i),e[0]]).filter(x=>c.get(x[0]));
@@ -1634,7 +1652,7 @@ function igRun(mode,all){const b=igBuild(all);if(b.err){$("igMsg").textContent=b
 $("igGo").onclick=()=>igRun("walk",false);$("igDes").onclick=()=>igRun("des",false);$("vSurprise").onclick=()=>igRun("walk",true);
 $("vGrid").onclick=e=>{const b=e.target.closest("[data-g]");if(b)openGV(+b.dataset.g)};
 $("gv").addEventListener("click",e=>{if(e.target===$("gv"))$("gv").classList.remove("show")});
-function renderStarters(){$("starters").innerHTML=STARTERS.map((s,i)=>{const ids=s.rooms.flatMap(r=>r.items).filter(id=>BY[id]),th=[0,1,2].map(k=>ids[Math.floor(k*ids.length/3)]).filter(Boolean);return `<button data-s="${i}" title="${esc(s.title)}"><span class="st">${th.map(id=>`<span style="background-image:url('${TH[id]||""}')"></span>`).join("")}</span><b>${esc(s.title)}</b><small>${s.rooms.length} rooms · ${ids.length} pictures</small></button>`}).join("")}
+function renderStarters(){$("starters").innerHTML=STARTERS.map((s,i)=>{const ids=s.rooms.flatMap(r=>r.items).filter(id=>BY[id]&&sxOK(id)),th=[0,1,2].map(k=>ids[Math.floor(k*ids.length/3)]).filter(Boolean);return `<button data-s="${i}" title="${esc(s.title)}"><span class="st">${th.map(id=>`<span style="background-image:url('${TH[id]||""}')"></span>`).join("")}</span><b>${esc(s.title)}</b><small>${s.rooms.length} rooms · ${ids.length} pictures</small></button>`}).join("")}
 function renderBP(){
  const svg=$("bp"),bx=$("bpBox");bx.style.height=innerWidth<=1100?`calc(62vh + ${["bpMsg","arWiz"].reduce((a,i)=>a+($(i).hidden?0:$(i).offsetHeight+6),0)}px)`:"";
  const cs=getComputedStyle(bx),bxW=bx.offsetWidth-parseFloat(cs.borderLeftWidth)-parseFloat(cs.borderRightWidth)-parseFloat(cs.paddingLeft)-parseFloat(cs.paddingRight),bxH=bx.offsetHeight-parseFloat(cs.borderTopWidth)-parseFloat(cs.borderBottomWidth)-parseFloat(cs.paddingTop)-parseFloat(cs.paddingBottom);bx.classList.toggle("zoomed",BPZ>1);
@@ -1783,7 +1801,7 @@ $("rp").addEventListener("click",e=>{const R=G.rooms[act];if(!R)return;let t;
 // ----- add pictures from inside the designer -----
 const AP={tab:"s",q:"",f:{ty:[],fav:false,my:false,notes:false,mine:false,mv:"",co:"",ar:"",y0:"",y1:""}};
 let APL=null;function apLists(){if(APL)return APL;const mv=new Map,co=new Map,ar=new Map;for(const r of LIB){for(const m of r.m||[])mv.set(m,(mv.get(m)||0)+1);if(r.co)co.set(r.co,(co.get(r.co)||0)+1);if(r.a)ar.set(r.a,(ar.get(r.a)||0)+1)}const top=(m,n)=>[...m.entries()].sort((a,b)=>b[1]-a[1]).slice(0,n).map(x=>x[0]).sort((a,b)=>a.localeCompare(b));return APL={mv:top(mv,80),co:top(co,80),ar:top(ar,400)}}
-function apPass(r){const f=AP.f,q=AP.q.trim().toLowerCase();if(f.ty.length&&!f.ty.includes(r.ty))return false;if(f.fav&&!FAVS.has(r.id))return false;if(f.my&&!r.u)return false;if(f.notes&&!NOTES[r.id])return false;if(f.mine&&roomOfItem(r.id)<0)return false;if(f.mv&&!(r.m||[]).includes(f.mv))return false;if(f.co&&(r.co||"")!==f.co)return false;if(f.ar&&r.a!==f.ar)return false;if(f.y0!==""&&!(r.yr>=+f.y0))return false;if(f.y1!==""&&!(r.yr<=+f.y1))return false;if(q&&!q.split(/\s+/).every(w=>(r.s||(r.t+" "+(r.a||""))).toLowerCase().includes(w)))return false;return true}
+function apPass(r){const f=AP.f,q=AP.q.trim().toLowerCase();if(!sxOK(r.id))return false;if(f.ty.length&&!f.ty.includes(r.ty))return false;if(f.fav&&!FAVS.has(r.id))return false;if(f.my&&!r.u)return false;if(f.notes&&!NOTES[r.id])return false;if(f.mine&&roomOfItem(r.id)<0)return false;if(f.mv&&!(r.m||[]).includes(f.mv))return false;if(f.co&&(r.co||"")!==f.co)return false;if(f.ar&&r.a!==f.ar)return false;if(f.y0!==""&&!(r.yr>=+f.y0))return false;if(f.y1!==""&&!(r.yr<=+f.y1))return false;if(q&&!q.split(/\s+/).every(w=>(r.s||(r.t+" "+(r.a||""))).toLowerCase().includes(w)))return false;return true}
 function apAny(){const f=AP.f;return !!(AP.q.trim()||f.ty.length||f.fav||f.my||f.notes||f.mine||f.mv||f.co||f.ar||f.y0!==""||f.y1!=="")}
 function apFilters(){const f=AP.f,L=apLists(),chip=(k,t,on)=>`<button type="button" class="apc" data-apc="${k}" aria-pressed="${on}">${t}</button>`;
  $("apF").innerHTML=(AP.tab==="s"?`<div class="apr">${["Paintings","Sculpture","Photographs","Prints"].map(t=>chip("ty:"+t,t,f.ty.includes(t))).join("")}${chip("fav","♥ Favourites",f.fav)}${chip("my","⬆ My uploads",f.my)}${chip("notes","✎ With notes",f.notes)}${chip("mine","In my gallery",f.mine)}</div><div class="apr"><select data-apsel="mv" aria-label="Movement"><option value="">Any movement</option>${L.mv.map(x=>`<option${f.mv===x?" selected":""}>${esc(x)}</option>`).join("")}</select><select data-apsel="co" aria-label="Collection"><option value="">Any collection</option>${L.co.map(x=>`<option${f.co===x?" selected":""}>${esc(x)}</option>`).join("")}</select><select data-apsel="ar" aria-label="Artist"><option value="">Any artist</option>${L.ar.map(x=>`<option${f.ar===x?" selected":""}>${esc(x)}</option>`).join("")}</select><input data-apy="y0" type="number" placeholder="From year" value="${esc(f.y0)}" aria-label="From year"><input data-apy="y1" type="number" placeholder="To year" value="${esc(f.y1)}" aria-label="To year">${apAny()?`<button type="button" class="apc" data-apc="reset">Clear filters</button>`:""}</div>`:"")}
@@ -1800,7 +1818,7 @@ function apRender(keep){const R=G.rooms[act];if(!R)return;const g=$("apGrid"),st
   const n=l.length;l=l.slice(0,120);
   g.innerHTML=(apAny()?`<p class="apn">${n} found${n>120?", showing the first 120":""}</p>`:`<p class="apn">Well-known paintings with notes. Search or filter to see all ${LIB.length}.</p>`)+l.map(r=>{const k=roomOfItem(r.id);return `<button type="button" class="apt${k>=0?" on":""}" data-ap="${r.id}"><img src="${th(r.id)}" alt="" loading="lazy"><b>${esc(r.t)}</b><small>${esc(r.a||"Unknown artist")}</small><i>${k>=0?(k===act?"✓ In this room":"In room "+(k+1)):"＋ Add"}</i></button>`}).join("")}
  else{const out=PRESETS().filter(p=>!ws.length||ws.every(w=>(p.R.name+" "+p.label+" "+p.R.items.map(id=>BY[id]?BY[id].a||"":"").join(" ")).toLowerCase().includes(w)));
-  g.innerHTML=`<p class="apn">${out.length} ready-made rooms. Choosing one replaces what is hung in this room.</p>`+out.map(p=>{const ids=p.R.items.filter(id=>BY[id]);return `<button type="button" class="apk" data-aps="${p.k}"><span class="apm">${ids.slice(0,6).map(id=>`<img src="${th(id)}" alt="" loading="lazy">`).join("")}</span><b>${esc(p.R.name)}</b><small>${esc(p.label.replace(/^.*\((.*)\)$/,"$1"))} · ${ids.length} pictures</small></button>`}).join("")}
+  g.innerHTML=`<p class="apn">${out.length} ready-made rooms. Choosing one replaces what is hung in this room.</p>`+out.map(p=>{const ids=p.R.items.filter(id=>BY[id]&&sxOK(id));return `<button type="button" class="apk" data-aps="${p.k}"><span class="apm">${ids.slice(0,6).map(id=>`<img src="${th(id)}" alt="" loading="lazy">`).join("")}</span><b>${esc(p.R.name)}</b><small>${esc(p.label.replace(/^.*\((.*)\)$/,"$1"))} · ${ids.length} pictures</small></button>`}).join("")}
  g.scrollTop=st}
 $("apTabS").onclick=()=>{AP.tab="s";AP.q="";$("apQ").value="";apRender()};$("apTabK").onclick=()=>{AP.tab="k";AP.q="";$("apQ").value="";apRender()};
 let apT=0;$("apQ").oninput=e=>{AP.q=e.target.value;clearTimeout(apT);apT=setTimeout(()=>apRender(),180)};
@@ -2248,6 +2266,7 @@ function setLang(c){LANG=c;$("langSel").value=c;$("wLangSel").value=c;document.d
 $("langSel").onchange=()=>setLang($("langSel").value);$("wLangSel").innerHTML=$("langSel").innerHTML;$("wLangSel").value=LANG;$("wLangSel").onchange=()=>setLang($("wLangSel").value);
 
 function openWalk(gal,visitor){if(!NOTESOK){whenNotes().then(()=>openWalk(gal,visitor));return}
+ if(visitor)gal=sxGal(gal);/* Safe search: visitors never see hidden works; your own gallery in the designer is left as you built it */
  const rooms=gal.rooms.filter(R=>R.items.length);if(!rooms.length)return;WG=gal;WR=rooms;WV=visitor;if(W3)W3.vis(LABV,NOTV);
  $("walk").classList.add("show");$("wIntro").classList.remove("gone");$("wZIn").onclick=()=>W3&&W3.zoom(1.5);$("wZOut").onclick=()=>W3&&W3.zoom(1/1.5);$("wZoomR").onclick=()=>W3&&W3.zoom(-1);
  $("wTitle").textContent=gal.title||"A gallery";
@@ -3260,7 +3279,7 @@ function openGame(id,preset){if(!NOTESOK){whenNotes().then(()=>openGame(id,prese
 $("gList").addEventListener("click",e=>{const b=e.target.closest("[data-g]");if(b)openGame(b.dataset.g)});
 // ----- shared helpers for the quiz-style games -----
 const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
-const gPool=()=>{const l=LIB.filter(r=>!r.sc&&!r.u&&r.a&&r.a!=="Unknown artist"&&TH[r.id]),n=l.filter(r=>NOTES[r.id]&&!(r.g||[]).includes("botanical illustration"));return n.length>300?n:l};
+const gPool=()=>{const l=LIB.filter(r=>sxOK(r.id)&&!r.sc&&!r.u&&r.a&&r.a!=="Unknown artist"&&TH[r.id]),n=l.filter(r=>NOTES[r.id]&&!(r.g||[]).includes("botanical illustration"));return n.length>300?n:l};
 const gLoad=async id=>{const u=await imgURL(id);if(!u)throw new Error("no image");return new Promise((ok,no)=>{const i=new Image();i.onload=()=>ok(i);i.onerror=()=>no(new Error("image"));i.src=u})};
 const gBestGet=()=>{try{return JSON.parse(localStorage.getItem("gm-games-best")||"{}")||{}}catch(e){return{}}};
 const lifeOf=a=>{const b=BY_ARTIST[a];return b&&(b.ab||b.ad)?` (${b.ab||"?"}–${b.ad||"?"})`:""};
@@ -3427,8 +3446,8 @@ function startNotes(){return NOTESP||(NOTESP=fetch("notes.json",{cache:"no-cache
 const whenNotes=()=>NOTESOK?Promise.resolve():startNotes();
 fetch("library.json",{cache:"no-cache"}).then(r=>r.json()).then(async data=>{
  const jget=(u,d)=>fetch(u,{cache:"no-cache"}).then(r=>r.json()).catch(()=>d);
- const [intr,tg,cod,fam,gal,sch]=await Promise.all([jget("intros.json",INTROS),jget("tags.json",{}),jget("collections.json",{}),jget("fame.json",{}),fetch("galleries.json").then(r=>r.ok?r.json():[]).catch(()=>[]),jget("school.json",null)]);
- INTROS=intr;TAGS=tg;CODATA=cod;FAMEW=fam;
+ const [intr,tg,cod,fam,gal,sch,sxl]=await Promise.all([jget("intros.json",INTROS),jget("tags.json",{}),jget("collections.json",{}),jget("fame.json",{}),fetch("galleries.json").then(r=>r.ok?r.json():[]).catch(()=>[]),jget("school.json",null),jget("sensitive.json",[])]);
+ SX=new Set(Array.isArray(sxl)?sxl:[]);INTROS=intr;TAGS=tg;CODATA=cod;FAMEW=fam;
  LIB=data.paintings;STARTERS=gal;if(!STARTERS.length)STARTERS=data.starters||[];$("q").placeholder="Search…";
  for(const r of LIB){BY[r.id]=r;if(r.a&&!BY_ARTIST[r.a])BY_ARTIST[r.a]={ab:r.ab,ad:r.ad};r.y=(String(r.d||"").match(/\d{3,4}/)||[""])[0];{const t=TAGS[r.id]||{};r.yr=t.y??1800;r.m=t.m||[];r.sc=r.k==="s";r.k=r.sc?["sculpture","statue","3D",...(t.k||[])]:(t.k||[])}r.ty=typeOf(r);r.s=[r.t,r.a,r.p,...r.m,...(r.md||[]),...r.k,...(r.mv||[]),...(r.dp||[]),...(r.g||[]),...(r.c||[]),r.d].join(" ").toLowerCase()}
  for(const r of LIB)TH[r.id]=THDIR+r.id+".webp";
@@ -3468,7 +3487,7 @@ window.GMPage={setTab,starters:()=>STARTERS,by:()=>BY,th:()=>TH,renderVisit:()=>
  BY:()=>BY,GALS:()=>GALS,AI:()=>AI,STARTERS:()=>STARTERS,FAVS:()=>FAVS,FAVG:()=>FAVG,STUDIO:()=>STUDIO,
  ready:()=>LIB.length>0&&!!TH[LIB[0].id],
  openGallery(i){setActive(i);setTab("plan")},
- walkGallery(i){setActive(i);if(!gcnt(G)){toast("Hang a painting in this gallery first.");setTab("plan")}else openWalk(G,false)},
+ safe:()=>({on:SAFE,owner:sxLockOwner()}),setSafeLock:sxSetLock,walkGallery(i){setActive(i);if(!gcnt(G)){toast("Hang a painting in this gallery first.");setTab("plan")}else openWalk(G,false)},
  newGallery(){if(GALS.length>=12){toast("That is the most galleries you can keep. Delete one first.");return}if(!isEmptyG(G)){GALS[AI]=G;GALS.push(blank());setActive(GALS.length-1)}setTab("plan")},
  renameGallery(i,v){if(!GALS[i])return;GALS[i].title=v;if(i===AI){G.title=v;syncInputs()}GALS[AI]=G;changed()},
  deleteGallery(i){GALS[AI]=G;GALS.splice(i,1);if(!GALS.length)GALS.push(blank());if(i<AI)AI--;else if(i===AI)AI=Math.min(AI,GALS.length-1);AI=Math.max(0,Math.min(AI,GALS.length-1));G=GALS[AI];act=0;syncInputs();changed()},
