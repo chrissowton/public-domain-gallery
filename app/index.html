@@ -581,6 +581,28 @@ body.showVisit #visit{display:flex}
 @media(max-width:900px){#lcInfo .dl{position:static;z-index:auto;background:none;color:inherit;font:inherit;padding:0;border-radius:0;line-height:inherit;pointer-events:auto;display:grid}#lcInfo .dl button{font-size:15px}#lcInfo .dl button b{font-size:15px;line-height:1.3}#lcInfo .dl button span{font-size:14.5px}}
 @media(max-width:900px){#lc{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,52vh) minmax(0,1fr)}#lcSide{min-height:0}}
 #fsHead,#fsFoot,#fOpen{display:none}
+/* Browse toolbar, wide screens: the same Filters panel as on phones, plus a More menu for the occasional tools */
+@media(min-width:701px){
+ #fOpen{display:inline-flex;align-items:center;gap:6px;min-height:42px;font-size:14px;color:var(--ink);border-color:var(--gilt)}
+ #fOpen i{font-style:normal;min-width:20px;height:20px;border-radius:10px;background:var(--gilt);color:#1a140a;font-size:12px;font-weight:700;display:none;align-items:center;justify-content:center;padding:0 5px}
+ #fOpen i.on{display:inline-flex}
+ body.fsOpen #bar>#fOpen,body.fsOpen #moreW{display:none}
+ body:not(.fsOpen) #bar>:is(#fSafe,#fAll,.fw){display:none}
+ body:not(.fsOpen) #tl{display:none}
+ #qw{width:34ch}
+ #moreW{display:block;position:relative}
+ #moreM{position:absolute;top:calc(100% + 6px);left:0;z-index:30;min-width:250px;background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:6px;display:grid;gap:2px;box-shadow:0 12px 30px rgba(0,0,0,.5)}
+ #moreM[hidden],#moreM>[hidden]{display:none!important}
+ #moreM .chip{color:var(--ink);border:0;background:none;justify-content:flex-start;text-align:left;min-height:40px;font-size:14px;width:100%;border-radius:8px}
+ #moreM .chip:hover,#moreM .chip:focus-visible{background:rgba(212,171,85,.14)}
+ body.fsOpen #tools{border:1px solid var(--gilt);border-radius:14px;margin:6px max(2vw,14px) 10px;background:var(--bg2);padding-top:10px}
+ body.fsOpen #fsHead{display:flex;align-items:center;justify-content:space-between;font-size:16px;color:var(--gilt)}
+ #fsX{min-width:34px;min-height:34px;border-radius:50%;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+ body.fsOpen #fsFoot{display:flex;gap:10px;justify-content:flex-end}
+ body.fsOpen #tlBox{height:80px}
+}
+@media(max-width:700px){#moreW,body.fsOpen #moreW{display:none!important}}
+
 @media(max-width:700px){
  header{padding:6px 12px;row-gap:4px!important}
  header h1{font-size:17px}
@@ -656,7 +678,7 @@ body.showVisit #visit{display:flex}
     <div id="fsHead"><b>Filters</b><button type="button" id="fsX" aria-label="Close filters">✕</button></div>
     <div id="bar">
      <div id="qw"><input id="q" type="search" placeholder="Search…" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="sug" aria-label="Search works, artists and subjects"><div id="sug" role="listbox"></div><button class="fx" type="button" data-clr="q" aria-label="Clear search">✕</button></div>
-     <button class="chip" id="fOpen" type="button" aria-haspopup="dialog">⚙ Filters <i id="fOpenN"></i></button>
+     <button class="chip" id="fOpen" type="button" aria-haspopup="dialog" aria-expanded="false">⚙ Filters <i id="fOpenN"></i></button><span id="moreW"><button class="chip" id="fMore" type="button" aria-haspopup="true" aria-expanded="false">⋯ More</button><div id="moreM" role="group" aria-label="More tools" hidden></div></span>
      <button class="chip" id="fSafe" type="button" aria-pressed="false" title="Safe search hides nude and explicit works.">🛡 Safe search: off</button>
      <button class="chip" id="fAll" aria-pressed="false" disabled title="Clear every filter, the timeline and the search">↺ Reset all</button>
      <span class="fw ms" id="fwTy"><button type="button" class="msb" id="fTy" aria-haspopup="true" aria-expanded="false" aria-label="Type of work: paintings, sculpture, photographs or prints (you can pick several)">All types</button><div class="msp" id="pTy" hidden><input class="msq" type="search" placeholder="Find…" aria-label="Find in list"><div class="msl"></div></div><button class="fx" type="button" data-clr="ty" aria-label="Clear type filter">✕</button></span>
@@ -1200,7 +1222,7 @@ addEventListener("keydown",e=>{if(!LC.id)return;const n=NOTES[LC.id],hmOpen=$("h
 // ---------- library ----------
 let TAGS={};
 const F={notes:false,my:false,fav:false,rec:null,ty:[],mv:[],ar:[],co:[],kw:[],y0:null,y1:null,det:false,mine:false,q:""};
-const YMIN=-500,YMAX=1935,BIN=25,YKNEE=1400,PKNEE=.16,YLOG=60;
+const YMIN=-500,YMAX=1935,BIN=25,YKNEE=1400,PKNEE=.08,YLOG=60;
 // Timeline scale: 1400 onwards is linear; before 1400 the years are squeezed on a log-style scale so antiquity fits at the left.
 const yPos=y=>{y=Math.max(YMIN,Math.min(YMAX,y));return y>=YKNEE?PKNEE+(1-PKNEE)*(y-YKNEE)/(YMAX-YKNEE):PKNEE*(1-Math.log1p((YKNEE-y)/YLOG)/Math.log1p((YKNEE-YMIN)/YLOG))};
 const yFromPos=p=>{if(p>=PKNEE)return Math.round(YKNEE+(p-PKNEE)/(1-PKNEE)*(YMAX-YKNEE));const y=YKNEE-YLOG*Math.expm1((1-p/PKNEE)*Math.log1p((YKNEE-YMIN)/YLOG));return Math.round(y/5)*5};
@@ -1271,7 +1293,7 @@ function renderTimeline(){
  const a=$("tlA"),b=$("tlB");a.min=b.min=0;a.max=b.max=1000;a.step=b.step=1;if(document.activeElement!==a)a.value=Math.round(yPos(lo)*1000);if(document.activeElement!==b)b.value=Math.round(yPos(hi)*1000);
  $("tlTxt").textContent=(F.y0===null&&F.y1===null)?"All dates":`${F.y0===null?"Earliest":yrText(F.y0)} to ${F.y1===null?"1930s":yrText(F.y1)}`;
  $("tlReset").hidden=F.y0===null&&F.y1===null}
-{let tk="";for(const y of [-400,1000,1400,1600,1800])tk+=`<span style="left:${yPos(y)*100}%${y<0?";transform:none":""}">${y<0?-y+" BC":y===0?"1 AD":y}</span>`;$("tlTicks").innerHTML=tk}
+{let tk="";for(const y of [-400,1400,1600,1800])tk+=`<span style="left:${yPos(y)*100}%${y<0?";transform:none":""}">${y<0?-y+" BC":y===0?"1 AD":y}</span>`;$("tlTicks").innerHTML=tk}
 function tlInput(e){let lo=+$("tlA").value,hi=+$("tlB").value;if(lo>hi){if(e.target.id==="tlA"){lo=hi;$("tlA").value=lo}else{hi=lo;$("tlB").value=hi}}const y0=yFromPos(lo/1000),y1=yFromPos(hi/1000);F.y0=lo<=0?null:y0;F.y1=hi>=1000?null:y1;refresh(true)}
 $("tlA").oninput=tlInput;$("tlB").oninput=tlInput;
 $("tlSvg").addEventListener("click",e=>{const c=e.target.closest(".tld");if(!c)return;const y=+c.dataset.y;F.y0=y<=YMIN?null:y;F.y1=y>=YMAX?null:y;refresh(true)});
@@ -1294,11 +1316,20 @@ addEventListener("keydown",e=>{if(e.key==="Escape"&&document.querySelector(".msp
 // phone: filters live in a full-screen sheet
 function fsUpd(){const n=F.ty.length+F.mv.length+F.ar.length+F.co.length+F.kw.length+(F.y0!=null||F.y1!=null?1:0)+(colOf()?1:0)+(F.rec?1:0),b=$("fOpenN");if(b){b.textContent=n;b.classList.toggle("on",n>0)}
  const c=gridList.length,a=$("fsApply");if(a)a.textContent=c?`Show ${c} work${c===1?"":"s"}`:"No works match";$("fsReset").disabled=!anyFilter()&&!F.q}
-function fsSet(o){document.body.classList.toggle("fsOpen",o);if(!o)msOpen(null,false);if(o){$("tools").scrollTop=0;requestAnimationFrame(()=>renderTimeline())}}
+function fsSet(o){document.body.classList.toggle("fsOpen",o);$("fOpen").setAttribute("aria-expanded",o);if(!o)msOpen(null,false);if(o){$("tools").scrollTop=0;requestAnimationFrame(()=>renderTimeline())}}
 $("fOpen").onclick=()=>fsSet(true);$("fsX").onclick=$("fsApply").onclick=()=>fsSet(false);$("fsReset").onclick=()=>$("fAll").onclick();
 for(const k in MSK)$(MSK[k][0]).addEventListener("click",()=>{if(document.body.classList.contains("fsOpen"))setTimeout(()=>{const P=$(MSK[k][1]);if(!P.hidden)$(MSK[k][2]).scrollIntoView({block:"start",behavior:"smooth"})},30)});
 addEventListener("keydown",e=>{if(e.key==="Escape"&&document.body.classList.contains("fsOpen"))fsSet(false)});
 matchMedia("(min-width:701px)").addEventListener("change",e=>{if(e.matches)fsSet(false)});
+/* wide screens: the occasional tools live in the More menu; on phones they stay in the Filters sheet */
+{const mm=$("moreM"),mb=$("fMore"),ids=["fAddMy","fRec","fHang","fSc","fStudio"],els=ids.map($),home=els.map(e=>e.parentNode);
+ const place=wide=>{els.forEach((e,i)=>wide?mm.appendChild(e):home[i].appendChild(e));if(!wide)moreSet(false)};
+ function moreSet(o){mm.hidden=!o;mb.setAttribute("aria-expanded",o)}
+ mb.onclick=e=>{e.stopPropagation();moreSet(mm.hidden)};mm.addEventListener("click",e=>{if(e.target.closest("button"))moreSet(false)});
+ document.addEventListener("click",e=>{if(!mm.hidden&&!e.target.closest("#moreW"))moreSet(false)});
+ addEventListener("keydown",e=>{if(e.key==="Escape")moreSet(false)});
+ const q=matchMedia("(min-width:701px)");place(q.matches);q.addEventListener("change",e=>place(e.matches))}
+
 $("fHang").onclick=()=>openHang(gridList.map(r=>r.id));
 $("fSafe").onclick=()=>setSafe(!SAFE);updSafe();
 $("fSc").onclick=()=>{const i=F.ty.indexOf("Sculpture");if(i<0)F.ty.push("Sculpture");else F.ty.splice(i,1);refresh()};
