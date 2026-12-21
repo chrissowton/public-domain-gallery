@@ -7,7 +7,7 @@
 # Env: H (host) U (user) P (password) D (remote dir). Optional: CHUNK (files per session),
 #      FTP_TLS=false for a plain test server.
 set -u
-SITE="${1:-_site}"; LIST="${2:-changed.txt}"; CHUNK="${CHUNK:-100}"; D="${D:-.}"
+SITE="${1:-_site}"; LIST="${2:-changed.txt}"; CHUNK="${CHUNK:-25}"; D="${D:-.}"
 TLS="${FTP_TLS:-true}"
 export SITE D CHUNK TLS H U P
 
@@ -16,7 +16,7 @@ upload_chunk() {  # $1 = file with one relative path per line
   cmds=$(mktemp)
   {
     echo "set ftp:ssl-force $TLS; set ssl:check-hostname no; set net:max-retries 5; set net:reconnect-interval-base 5"
-    echo "set net:persist-retries 3; set net:timeout 20; set net:idle 20; set cmd:fail-exit true"
+    echo "set net:persist-retries 3; set net:timeout 20; set net:idle 20; set cmd:fail-exit true; debug 3"
     # make each folder once, then put each file
     sed 's|/[^/]*$||' "$f" | grep '/' | sort -u | while read -r d; do echo "mkdir -p -f \"$D/$d\""; done
     while read -r p; do
@@ -24,10 +24,11 @@ upload_chunk() {  # $1 = file with one relative path per line
     done < "$f"
     echo "bye"
   } > "$cmds"
-  for n in 1 2 3; do
-    if timeout 600 lftp -u "$U","$P" -e "source $cmds" "$H" >"$f.out" 2>&1; then rm -f "$cmds"; return 0; fi
-    echo "  $(basename "$f") try $n failed: $(tail -n 2 "$f.out" | tr '\n' ' ')"; sleep 5
+  for n in 1 2; do
+    if timeout "${CHUNK_TIMEOUT:-120}" lftp -u "$U","$P" -e "source $cmds" "$H" >"$f.out" 2>&1; then rm -f "$cmds"; return 0; fi
+    echo "  $(basename "$f") try $n failed"; sleep 5
   done
+  echo "---- last lines of $(basename "$f") (first file: $(head -n 1 "$f")) ----"; sed -E 's/(PASS ).*/\1***/' "$f.out" | tail -n 30
   return 1
 }
 export -f upload_chunk
