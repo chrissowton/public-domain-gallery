@@ -20,6 +20,8 @@ ALIASES = {
     "Joseph Mallord William Turner": "J. M. W. Turner", "Sir Peter Paul Rubens": "Peter Paul Rubens",
     "James Abbott McNeill Whistler": "James McNeill Whistler",
     "Jean Auguste Dominique Ingres": "Jean-Auguste-Dominique Ingres",
+    "Francis Calcroft Turner": "Francis Calcraft Turner", "Samuel Finley Breese Morse": "Samuel F. B. Morse",
+    "Arthur G. Dove": "Arthur Dove", "Harold J. W. Gilman": "Harold Gilman",
 }
 # The pilot: thirty of the best-known artists.
 PILOT = ["Leonardo da Vinci", "Michelangelo", "Raphael", "Sandro Botticelli", "Titian", "Caravaggio", "Rembrandt",
