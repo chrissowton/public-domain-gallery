@@ -37,6 +37,25 @@ def main(site, out, skip_images):
     except Exception as e:
         live = {}
         print("no live manifest (%s): treating every file as changed" % e)
+    if not live:
+        # No manifest yet: ask the live site for each file and keep only those that differ or are missing.
+        from concurrent.futures import ThreadPoolExecutor
+        import urllib.parse
+        def same(rel):
+            if rel == ".htaccess": return True   # cannot be fetched over HTTP; leave the live one alone
+            try:
+                url = "https://makeyourown.gallery/" + urllib.parse.quote(rel)
+                data = urllib.request.urlopen(urllib.request.Request(url, headers={"Cache-Control": "no-cache"}), timeout=30).read()
+                return hashlib.sha1(data).hexdigest() == files[rel]
+            except Exception:
+                return False
+        cand = [r for r in files if not (skip_images and r.startswith("img/"))]
+        with ThreadPoolExecutor(8) as ex:
+            ok = dict(zip(cand, ex.map(same, cand)))
+        live = {r: files[r] for r, v in ok.items() if v}
+        if skip_images:
+            live.update({r: h for r, h in files.items() if r.startswith("img/")})
+        print("probed the live site: %d of %d files already match" % (len(live), len(files)))
     changed = [r for r, h in files.items() if live.get(r) != h]
     if skip_images:
         changed = [r for r in changed if not r.startswith("img/")]

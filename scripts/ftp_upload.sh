@@ -1,13 +1,13 @@
 #!/usr/bin/env bash
 # Upload only the changed files (list from scripts/deploy_plan.py) to the FTP account.
-# The list is cut into chunks, sent one connection at a time (the host hangs on parallel connections), each its own lftp session with a
+# One file per lftp session (the host hangs a session after its first transfer), 3 sessions at a time, each with a
 # time limit and 2 tries. After every chunk is up, deploy-manifest.json and version.json
 # are sent last, so the live site only claims to be current once everything is there.
 # Usage: ftp_upload.sh SITE_DIR CHANGED.txt
 # Env: H (host) U (user) P (password) D (remote dir). Optional: CHUNK (files per session),
 #      FTP_TLS=false for a plain test server.
 set -u
-SITE="${1:-_site}"; LIST="${2:-changed.txt}"; CHUNK="${CHUNK:-100}"; PAR="${PAR:-1}"; D="${D:-.}"
+SITE="${1:-_site}"; LIST="${2:-changed.txt}"; CHUNK="${CHUNK:-1}"; PAR="${PAR:-3}"; D="${D:-.}"
 TLS="${FTP_TLS:-true}"
 export SITE D CHUNK TLS H U P CHUNK_TIMEOUT
 
@@ -25,7 +25,7 @@ upload_chunk() {  # $1 = file with one relative path per line
     echo "bye"
   } > "$cmds"
   for n in 1 2; do
-    if timeout "${CHUNK_TIMEOUT:-300}" lftp -u "$U","$P" -e "source $cmds" "$H" >"$f.out" 2>&1; then rm -f "$cmds"; return 0; fi
+    if timeout "${CHUNK_TIMEOUT:-60}" lftp -u "$U","$P" -e "source $cmds" "$H" >"$f.out" 2>&1; then rm -f "$cmds"; return 0; fi
     echo "  $(basename "$f") try $n failed"; sleep 5
   done
   echo "---- chunk $(basename "$f") failed twice; last lines of its log (first file: $(head -n 1 "$f")) ----"; sed -E 's/(PASS ).*/\1***/' "$f.out" | tail -n 12
