@@ -1,0 +1,69 @@
+{
+ "id": "CMA85861",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "2020.120",
+ "url": "https://clevelandart.org/art/2020.120",
+ "title": "Orchard",
+ "date": "1897",
+ "y0": 1897,
+ "y1": 1897,
+ "culture": [
+  "France"
+ ],
+ "tech": "oil on board",
+ "dept": "Modern European Painting and Sculpture",
+ "tomb": "Orchard, 1897. Édouard Vuillard (French, 1868–1940). Oil on board; unframed: 22.4 x 29.4 cm (8 13/16 x 11 9/16 in.). The Cleveland Museum of Art, Nancy F. and Joseph P. Keithley Collection Gift, 2020.120",
+ "dim": "Unframed: 22.4 x 29.4 cm (8 13/16 x 11 9/16 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.224,
+   "height_inch": 8,
+   "height_inch_fraction": 0.8125,
+   "width": 0.294,
+   "width_inch": 11,
+   "width_inch_fraction": 0.5625
+  },
+  "framed": {
+   "height": 0.365,
+   "height_inch": 14,
+   "height_inch_fraction": 0.375,
+   "width": 0.438,
+   "width_inch": 17,
+   "width_inch_fraction": 0.25,
+   "depth": 0.043,
+   "depth_inch": 1,
+   "depth_inch_fraction": 0.6875
+  }
+ },
+ "desc": "The organic strokes that comprise Vuillard’s trees contrast with the linear divisions of agricultural land. The imagery is reminiscent of a passage written by the artist’s muse, Misia Natanson: “Solemn and dreamy, Vuillard led me along the river, past high silver birch trees. . . . He slowly moved through the yellowed grass. . . . Our silhouettes were just shadows against a pale sky.”",
+ "prov": [
+  "(Galerie Paul Vallotton, Lausanne, Switzerland)",
+  "(Galerie Kornfeld, Bern Switzerland, June 18, 2004, lot 150, sold to a private collector)",
+  "(sold at Sotheby's, New York, NY, May 30, 2014, lot 11)",
+  "(Galerie Berès, Paris, France, at the New York Art Fair, sold to Nancy F. and Joseph P. Keithley)",
+  "Nancy F. and Joseph P. Keithley, Cleveland, OH, given to the Cleveland Museum of Art",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [
+  "signed lower center: E Vuillard"
+ ],
+ "exh": [
+  "Impressionism to Modernism: The Keithley Collection . The Cleveland Museum of Art, Cleveland, OH (organizer) (September 11, 2022-January 8, 2023).",
+  "Exposition à l'occasion du 60e anniversaire de sa fondation . Galerie Paul Vallotton, Lausanne, Switzerland (1973).",
+  "Édouard Vuillard . Galerie Paul Vallotton, Lausanne, Switzerland (1989).",
+  "Maîtres suisses et francais des XIXe et siècles . Galerie Paul Vallotton, Lausanne, Switzerland (1991)."
+ ],
+ "dyk": "Fellow artist Maurice Denis noted in his journal that Vuillard paid little attention to color theory. In this painting, Vuillard used several colors that are next to each other on the color wheel such as orange, yellow, and green rather than pairing complementary colors.",
+ "credit": "Nancy F. and Joseph P. Keithley Collection Gift",
+ "creators": [
+  {
+   "description": "Édouard Vuillard (French, 1868–1940)",
+   "role": "artist",
+   "birth_year": "1868",
+   "death_year": "1940"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/2020.120/2020.120_print.jpg",
+ "series": null
+}
