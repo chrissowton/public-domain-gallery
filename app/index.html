@@ -1245,6 +1245,8 @@ const PART=new Set(["van","von","de","da","del","della","di","le","la","du","der
 const NAMEFIX={"Curtis's Botanical Magazine":["Curtis's Botanical Magazine",""],"after Myron":["Myron","after"],"Unknown Greek sculptor":["Unknown Greek sculptor",""],"Joseph Wright of Derby":["Wright of Derby","Joseph"],"Giuseppe Pellizza da Volpedo":["Pellizza da Volpedo","Giuseppe"],"Élisabeth Louise Vigée Le Brun":["Vigée Le Brun","Élisabeth Louise"],"Antonio da Correggio":["Correggio","Antonio da"],"Leonardo da Vinci":["Leonardo da Vinci",""],"Andrea del Verrocchio":["Verrocchio","Andrea del"],"Andrea del Sarto":["Andrea del Sarto",""],"Piero della Francesca":["Piero della Francesca",""],"Amadeo de Souza Cardoso":["de Souza Cardoso","Amadeo"],"Julio Romero de Torres":["Romero de Torres","Julio"],"Tivadar Csontváry Kosztka":["Csontváry Kosztka","Tivadar"],"Osman Hamdi Bey":["Osman Hamdi Bey",""],"Huang Gongwang":["Huang Gongwang",""],"El Greco":["El Greco",""],"Fra Angelico":["Fra Angelico",""]};
 function nameParts(a){if(NAMEFIX[a])return NAMEFIX[a];let t=a.split(" "),suf="";if(t.length>2&&/^the$/i.test(t[t.length-2])&&/^(Elder|Younger)$/.test(t[t.length-1])){suf=" "+t.slice(-2).join(" ");t=t.slice(0,-2)}if(t.length===1)return[t[0]+suf,""];let i=t.length-1;while(i>1&&PART.has(t[i-1].toLowerCase()))i--;return[t.slice(i).join(" ")+suf,t.slice(0,i).join(" ")]}
 const cap1=x=>x.charAt(0).toUpperCase()+x.slice(1);
+/* the same artist spelled two ways in the source data -> the one name used everywhere (keep in step with ALIASES in scripts/build_seo.py) */
+const ARTALIAS={"Michelangelo Buonarroti":"Michelangelo","Botticelli":"Sandro Botticelli","Rembrandt van Rijn":"Rembrandt","Velázquez":"Diego Velázquez","Francisco de Goya":"Francisco Goya","Goya":"Francisco Goya","Auguste Renoir":"Pierre-Auguste Renoir","Edouard Manet":"Édouard Manet","Joseph Mallord William Turner":"J. M. W. Turner","Francis Calcroft Turner":"Francis Calcraft Turner","Sir Peter Paul Rubens":"Peter Paul Rubens","James Abbott McNeill Whistler":"James McNeill Whistler","Jean Auguste Dominique Ingres":"Jean-Auguste-Dominique Ingres","Samuel Finley Breese Morse":"Samuel F. B. Morse","Arthur G. Dove":"Arthur Dove","Harold J. W. Gilman":"Harold Gilman"};
 const artLabel=a=>{const [sn,gv]=nameParts(a);return cap1(sn)+(gv?", "+gv:"")};
 const yrText=y=>y<0?`${-y} BC`:String(y);
 /* Safe search: SX holds the ids of nude or explicit works (app/sensitive.json, built by scripts/build_sensitive.py).
@@ -1349,11 +1351,13 @@ $("fAll").onclick=()=>{F.rec=null;$("rq").value="";Object.assign(F,{notes:false,
 let SUG=[],sugI=-1;
 function hideSug(){$("sug").classList.remove("show");$("q").setAttribute("aria-expanded","false");sugI=-1}
 function hl(t,q){const i=t.toLowerCase().indexOf(q);return i<0?esc(t):esc(t.slice(0,i))+"<mark>"+esc(t.slice(i,i+q.length))+"</mark>"+esc(t.slice(i+q.length))}
-function sc(t,q){t=t.toLowerCase();return t.startsWith(q)?3:t.includes(" "+q)?2:t.includes(q)?1:0}
+const fold=t=>t.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+function sc(t,q){t=fold(t);q=fold(q);return t.startsWith(q)?3:t.includes(" "+q)?2:t.includes(q)?1:0}
 function buildSug(q){
- const out=[],take=(type,head,arr,n)=>{const r=arr.filter(x=>x.sc>0).sort((a,b)=>b.sc-a.sc||a.t.localeCompare(b.t)).slice(0,n);if(r.length){out.push({head});for(const x of r)out.push(Object.assign({type},x))}};
+ const out=[],take=(type,head,arr,n)=>{const r=arr.filter(x=>x.sc>0).sort((a,b)=>b.sc-a.sc||(b.n||0)-(a.n||0)||a.t.localeCompare(b.t)).slice(0,n);if(r.length){out.push({head});for(const x of r)out.push(Object.assign({type},x))}};
  const arts=[...new Set(LIB.map(r=>r.a))].filter(Boolean);
- take("ar","Artists",arts.map(a=>({t:artLabel(a),v:a,sc:Math.max(sc(a,q),sc(artLabel(a),q))})),4);
+ const nW={};for(const r of LIB)if(r.a)nW[r.a]=(nW[r.a]||0)+1;
+ take("ar","Artists",arts.map(a=>({t:artLabel(a),v:a,n:nW[a],sc:Math.max(sc(a,q),sc(artLabel(a),q))})),5);
  take("ty","Type of work",TYORDER.filter(t=>LIB.some(r=>r.ty===t)).map(t=>({t,v:t,sc:tyOfQuery(q).includes(t)?3:sc(t,q)})),2);
  take("ti","Works",LIB.filter(r=>sxOK(r.id)).map(r=>({t:r.t,v:r.id,sub:r.a,sc:sc(r.t,q)})),6);
  take("co","Collections",COLS_ALL().map(c=>({t:c,v:c,sc:sc(c,q)})),3);
@@ -3478,7 +3482,7 @@ fetch("library.json",{cache:"no-cache"}).then(r=>r.json()).then(async data=>{
  const jget=(u,d)=>fetch(u,{cache:"no-cache"}).then(r=>r.json()).catch(()=>d);
  const [intr,tg,cod,fam,gal,sch,sxl]=await Promise.all([jget("intros.json",INTROS),jget("tags.json",{}),jget("collections.json",{}),jget("fame.json",{}),fetch("galleries.json").then(r=>r.ok?r.json():[]).catch(()=>[]),jget("school.json",null),jget("sensitive.json",[])]);
  SX=new Set(Array.isArray(sxl)?sxl:[]);INTROS=intr;TAGS=tg;CODATA=cod;FAMEW=fam;
- LIB=data.paintings;STARTERS=gal;if(!STARTERS.length)STARTERS=data.starters||[];$("q").placeholder="Search…";
+ LIB=data.paintings;for(const r of LIB)if(r.a&&ARTALIAS[r.a])r.a=ARTALIAS[r.a];STARTERS=gal;if(!STARTERS.length)STARTERS=data.starters||[];$("q").placeholder="Search…";
  for(const r of LIB){BY[r.id]=r;if(r.a&&!BY_ARTIST[r.a])BY_ARTIST[r.a]={ab:r.ab,ad:r.ad};r.y=(String(r.d||"").match(/\d{3,4}/)||[""])[0];{const t=TAGS[r.id]||{};r.yr=t.y??1800;r.m=t.m||[];r.sc=r.k==="s";r.k=r.sc?["sculpture","statue","3D",...(t.k||[])]:(t.k||[])}r.ty=typeOf(r);r.s=[r.t,r.a,r.p,...r.m,...(r.md||[]),...r.k,...(r.mv||[]),...(r.dp||[]),...(r.g||[]),...(r.c||[]),r.d].join(" ").toLowerCase()}
  for(const r of LIB)TH[r.id]=THDIR+r.id+".webp";
  /* The sample school gallery (school.json) is a closed set: its pictures are looked up by id (BY, TH) so the walk-through,
