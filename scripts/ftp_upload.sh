@@ -1,54 +1,45 @@
 #!/usr/bin/env bash
-# Upload _site/ to the FTP account in small batches, so one dropped connection
-# only costs one batch. Each batch is its own lftp session with its own
-# timeout and retries. Only files whose size differs are sent.
-# Env: H (host) U (user) P (password) D (remote dir). Optional: BATCH (files per batch).
+# Upload only the changed files (list from scripts/deploy_plan.py) to the FTP account.
+# The list is cut into chunks; 4 chunks go up at once, each its own lftp session with a
+# time limit and 3 tries. After every chunk is up, deploy-manifest.json and version.json
+# are sent last, so the live site only claims to be current once everything is there.
+# Usage: ftp_upload.sh SITE_DIR CHANGED.txt
+# Env: H (host) U (user) P (password) D (remote dir). Optional: CHUNK (files per session),
+#      FTP_TLS=false for a plain test server.
 set -u
-SRC="${1:-_site}"; BATCH="${BATCH:-300}"; D="${D:-.}"
-failed=0; done_batches=0
+SITE="${1:-_site}"; LIST="${2:-changed.txt}"; CHUNK="${CHUNK:-100}"; D="${D:-.}"
+TLS="${FTP_TLS:-true}"
+export SITE D CHUNK TLS H U P
 
-run_lftp() {  # $1 = lftp commands; retries 3 times, 12 minutes max per try
-  local cmds="$1" n
+upload_chunk() {  # $1 = file with one relative path per line
+  local f="$1" cmds n
+  cmds=$(mktemp)
+  {
+    echo "set ftp:ssl-force $TLS; set ssl:check-hostname no; set net:max-retries 5; set net:reconnect-interval-base 5"
+    echo "set net:persist-retries 3; set net:timeout 20; set net:idle 20; set cmd:fail-exit true"
+    # make each folder once, then put each file
+    sed 's|/[^/]*$||' "$f" | grep '/' | sort -u | while read -r d; do echo "mkdir -p -f \"$D/$d\""; done
+    while read -r p; do
+      dir=$(dirname "$p"); echo "put -O \"$D/$dir\" \"$SITE/$p\""
+    done < "$f"
+    echo "bye"
+  } > "$cmds"
   for n in 1 2 3; do
-    if timeout 720 lftp -u "$U","$P" -e "set ftp:ssl-force true; set ssl:check-hostname no; set net:max-retries 5; set net:reconnect-interval-base 5; set net:persist-retries 3; set net:timeout 20; set net:idle 20; set cmd:fail-exit true; $cmds; bye" "$H" >/tmp/lftp.out 2>&1; then
-      return 0
-    fi
-    echo "  try $n failed: $(tail -n 2 /tmp/lftp.out | tr '\n' ' ')"; sleep 10
+    if timeout 600 lftp -u "$U","$P" -e "source $cmds" "$H" >"$f.out" 2>&1; then rm -f "$cmds"; return 0; fi
+    echo "  $(basename "$f") try $n failed: $(tail -n 2 "$f.out" | tr '\n' ' ')"; sleep 5
   done
   return 1
 }
+export -f upload_chunk
 
-# Upload the entries (files, and folders with everything in them) of $1 to remote $2
-# in batches of $BATCH. With flat=1 only plain files are sent (no sub-folders).
-batch_dir() {
-  local dir="$1" remote="$2" flat="${3:-0}" list chunk i=0 total rec=""
-  [ "$flat" = 1 ] && rec="--no-recursion"
-  list=$(cd "$dir" && find . -mindepth 1 -maxdepth 1 ${rec:+-type f} -printf '%f\n' | sort)
-  total=$(printf '%s\n' "$list" | grep -c . || true)
-  echo "== $remote: $total files in batches of $BATCH"
-  while :; do
-    chunk=$(printf '%s\n' "$list" | sed -n "$((i*BATCH+1)),$(((i+1)*BATCH))p")
-    [ -z "$chunk" ] && break
-    # regex of exact file names (dots escaped)
-    local re; re=$(printf '%s\n' "$chunk" | sed 's/[.[\*^$()+?{|]/\\&/g' | paste -sd'|')
-    if run_lftp "mirror -R --ignore-time $rec -i '^($re)(/|\$)' \"$dir\" \"$remote\""; then
-      done_batches=$((done_batches+1))
-    else
-      echo "::warning::batch $i of $remote failed"; failed=$((failed+1))
-    fi
-    i=$((i+1)); [ $((i % 10)) -eq 0 ] && echo "  $remote: $((i*BATCH)) of $total checked"
-  done
-}
-
-batch_dir "$SRC/img" "$D/img" 1
-[ -d "$SRC/img/th" ] && batch_dir "$SRC/img/th" "$D/img/th" 1
-for sub in art artists sculpt cut; do
-  [ -d "$SRC/$sub" ] && batch_dir "$SRC/$sub" "$D/$sub"
-done
-# Everything else at the top level, and any other sub-folders (small).
-echo "== rest of the site"
-if run_lftp "mirror -R --exclude-glob .nojekyll --exclude-glob img/ --exclude-glob art/ --exclude-glob artists/ --exclude-glob sculpt/ --exclude-glob cut/ \"$SRC\" \"$D\""; then
-  done_batches=$((done_batches+1))
-else failed=$((failed+1)); fi
-echo "batches ok: $done_batches, failed: $failed"
-[ "$failed" -eq 0 ]
+total=$(grep -c . "$LIST" || true)
+echo "== uploading $total changed files in chunks of $CHUNK (4 at a time)"
+work=$(mktemp -d); split -l "$CHUNK" -d -a 4 "$LIST" "$work/c_"
+if [ "$total" -gt 0 ]; then
+  ls "$work"/c_* | xargs -P 4 -I{} bash -c 'upload_chunk {} && echo "chunk $(basename {}) ok" || { echo "::warning::chunk $(basename {}) failed"; exit 255; }' ; rc=$?
+  [ "$rc" -eq 0 ] || { echo "::error::some chunks failed; not publishing the manifest, so the next run redoes them"; exit 1; }
+fi
+echo "== publishing manifest and version marker"
+printf 'deploy-manifest.json\nversion.json\n' > "$work/last"
+upload_chunk "$work/last" || { echo "::error::could not upload the manifest"; exit 1; }
+echo "done"

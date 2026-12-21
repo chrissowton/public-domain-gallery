@@ -9,6 +9,11 @@ name: Deploy to Hostinger
 # A manual run always uploads, then checks the live site matches.
 on:
   workflow_dispatch:
+    inputs:
+      skip_images:
+        description: "Skip the images and thumbnails (use after a run that already uploaded them)"
+        type: boolean
+        default: false
 
 concurrency:
   group: hostinger
@@ -69,8 +74,12 @@ jobs:
           U: ${{ secrets.HOSTINGER_FTP_USER }}
           P: ${{ secrets.HOSTINGER_FTP_PASSWORD }}
           D: "."  # the FTP account home IS the site web root (public_html)
-        # Sends the site in small batches (scripts/ftp_upload.sh): one dropped connection only costs one batch.
-        run: bash scripts/ftp_upload.sh _site
+        # Only files that differ from the live site go up (scripts/deploy_plan.py compares against
+        # the live deploy-manifest.json), 4 chunks at a time, each with its own time limit and retries.
+        # The manifest is uploaded last, so an unfinished deploy is simply redone.
+        run: |
+          python scripts/deploy_plan.py _site changed.txt ${{ inputs.skip_images && '--skip-images' || '' }}
+          bash scripts/ftp_upload.sh _site changed.txt
       - name: Verify the live site matches this build
         if: steps.check.outputs.skip != 'true'
         run: |
