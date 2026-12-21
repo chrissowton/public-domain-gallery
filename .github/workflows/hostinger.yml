@@ -14,6 +14,10 @@ on:
         description: "Skip the images and thumbnails (use after a run that already uploaded them)"
         type: boolean
         default: false
+      diagnose:
+        description: "Only run short connection tests with debug output (no upload)"
+        type: boolean
+        default: false
 
 concurrency:
   group: hostinger
@@ -66,8 +70,17 @@ jobs:
           fi
       - if: steps.check.outputs.skip != 'true'
         run: sudo apt-get install -y lftp
+      - name: Diagnose the FTP connection
+        if: inputs.diagnose
+        timeout-minutes: 15
+        env:
+          H: ${{ secrets.HOSTINGER_FTP_HOST }}
+          U: ${{ secrets.HOSTINGER_FTP_USER }}
+          P: ${{ secrets.HOSTINGER_FTP_PASSWORD }}
+          D: "."
+        run: bash scripts/ftp_diagnose.sh
       - name: Upload
-        if: steps.check.outputs.skip != 'true'
+        if: steps.check.outputs.skip != 'true' && !inputs.diagnose
         timeout-minutes: 150
         env:
           H: ${{ secrets.HOSTINGER_FTP_HOST }}
@@ -81,7 +94,7 @@ jobs:
           python scripts/deploy_plan.py _site changed.txt ${{ inputs.skip_images && '--skip-images' || '' }}
           bash scripts/ftp_upload.sh _site changed.txt
       - name: Verify the live site matches this build
-        if: steps.check.outputs.skip != 'true'
+        if: steps.check.outputs.skip != 'true' && !inputs.diagnose
         run: |
           want=$(cat _site/version.json)
           for i in 1 2 3 4 5 6; do
