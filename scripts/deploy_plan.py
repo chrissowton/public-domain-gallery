@@ -6,7 +6,7 @@ the full manifest to _site/deploy-manifest.json (uploaded last, after everything
 has gone up, so a half-finished deploy is simply redone next time).
 The live manifest is read over HTTPS; if it is missing, every file counts as changed.
 """
-import hashlib, json, os, sys, urllib.parse, urllib.request
+import functools, hashlib, json, os, sys, time, urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
 MANIFEST = "deploy-manifest.json"
@@ -21,7 +21,11 @@ def sha1(path):
     return h.hexdigest()
 
 
-def main(site, out, skip_images):
+print = functools.partial(print, flush=True)  # show progress in the Actions log as it happens
+
+
+def main(site, out, skip_images, marker_only=False):
+    t0 = time.time()
     files = {}
     for root, dirs, names in os.walk(site):
         dirs.sort()
@@ -31,6 +35,12 @@ def main(site, out, skip_images):
             if rel in (MANIFEST, ".nojekyll"):
                 continue
             files[rel] = sha1(p)
+            if len(files) % 5000 == 0: print("hashed %d files (%ds)" % (len(files), time.time() - t0))
+    print("hashed all %d files in %ds" % (len(files), time.time() - t0))
+    if marker_only:
+        with open(out, "w") as f: f.write("")
+        with open(os.path.join(site, MANIFEST), "w") as f: json.dump({"files": files}, f, separators=(",", ":"))
+        print("marker only: nothing to upload except the manifest and version.json"); return
     try:
         req = urllib.request.Request(LIVE + "?cb=%d" % int.from_bytes(os.urandom(3), "big"), headers={"Cache-Control": "no-cache"})
         live = json.load(urllib.request.urlopen(req, timeout=30))["files"]
@@ -70,4 +80,4 @@ def main(site, out, skip_images):
 
 if __name__ == "__main__":
     a = [x for x in sys.argv[1:] if not x.startswith("--")]
-    main(a[0], a[1], "--skip-images" in sys.argv)
+    main(a[0], a[1], "--skip-images" in sys.argv, "--marker-only" in sys.argv)
