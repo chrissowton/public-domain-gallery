@@ -1,0 +1,74 @@
+{
+ "id": "CMA92844",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "2020.110",
+ "url": "https://clevelandart.org/art/2020.110",
+ "title": "Blessing of a Yacht on the Belon River",
+ "date": "1899",
+ "y0": 1899,
+ "y1": 1899,
+ "culture": [
+  "France"
+ ],
+ "tech": "oil on canvas",
+ "dept": "Modern European Painting and Sculpture",
+ "tomb": "Blessing of a Yacht on the Belon River, 1899. Maurice Denis (French, 1870–1943). Oil on canvas; unframed: 75 x 80 cm (29 1/2 x 31 1/2 in.). The Cleveland Museum of Art, Nancy F. and Joseph P. Keithley Collection Gift, 2020.110",
+ "dim": "Unframed: 75 x 80 cm (29 1/2 x 31 1/2 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.75,
+   "height_inch": 29,
+   "height_inch_fraction": 0.5,
+   "width": 0.8,
+   "width_inch": 31,
+   "width_inch_fraction": 0.5
+  },
+  "framed": {
+   "height": 0.987,
+   "height_inch": 38,
+   "height_inch_fraction": 0.875,
+   "width": 1.046,
+   "width_inch": 41,
+   "width_inch_fraction": 0.1875,
+   "depth": 0.083,
+   "depth_inch": 3,
+   "depth_inch_fraction": 0.25
+  }
+ },
+ "desc": "Maurice Denis made this painting during the summer of 1899 while vacationing with his family in the coastal village of Le Pouldu in Brittany in northwestern France. Two-thirds of this canvas is filled by the lavender-pink surface of the water, dotted with touches of color that suggest reflections of flags and sails on the Belon River. Local women wearing traditional headdresses observe the scene from the riverbank in the foreground, shaded by trees whose foliage frames the top of the composition.",
+ "prov": [
+  "Collection of the Artist",
+  "(La Livre Esthetique, Brussels, Belgium, acquired by Thomas Braun directly from the artist)",
+  "Thomas Braun [1876-1961] Brussels, Belgium, consigned to Galerie Andrew Maurice",
+  "(Galerie Andrew Maurice, Paris, France, May 14, 1962, sold to the family of Samuel Josefowicz)",
+  "Family of Samuel Josefowicz, sold to Nancy F. and Joseph P. Keithley",
+  "Nancy F. and Joseph P. Keithley, Cleveland, OH, given to the Cleveland Museum of Art",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [
+  "signed lower right: MAVD"
+ ],
+ "exh": [
+  "Impressionism to Modernism: The Keithley Collection . The Cleveland Museum of Art, Cleveland, OH (organizer) (September 11, 2022-January 8, 2023).",
+  "Galerie Bernheim, Paris France (April 1900).",
+  "La Libre Esthetique, Brussels, Belgium (1903).",
+  "Union Centrale des Arts decoratifs . Pavillon Marsan, Paris, France (1924).",
+  "Retrospective Maurice Denis . Tate Gallery, London, United Kingdom (January-February, 1966).",
+  "Pont-Aven: Gauguin und sein Kreis in der Bretagne . Kunsthaus, Zurich, Switzerland (March-April 1966).",
+  "Maurice Denis . Orangerie des Tuileries, Paris, France (June 3-August 31, 1970).",
+  "Maurice Denis . Kunsthalle, Bremen, Germany (October 17-December 5, 1971); Kunsthaus, Zurich, Switzerland (January 29-March 12, 1972); Stantens Museum fur Kunst, Copenhagen, Denmark (April 8-May 7, 1972)."
+ ],
+ "dyk": "Denis was an extremely prolific artist who experimented with other art forms. His decorative murals can be viewed in many French churches as well as on the ceiling of the Champs Élysées Theatre in Paris.",
+ "credit": "Nancy F. and Joseph P. Keithley Collection Gift",
+ "creators": [
+  {
+   "description": "Maurice Denis (French, 1870–1943)",
+   "role": "artist",
+   "birth_year": "1870",
+   "death_year": "1943"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/2020.110/2020.110_print.jpg",
+ "series": null
+}
