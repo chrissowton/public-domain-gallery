@@ -6,7 +6,8 @@ the full manifest to _site/deploy-manifest.json (uploaded last, after everything
 has gone up, so a half-finished deploy is simply redone next time).
 The live manifest is read over HTTPS; if it is missing, every file counts as changed.
 """
-import hashlib, json, os, sys, urllib.request
+import hashlib, json, os, sys, urllib.parse, urllib.request
+from concurrent.futures import ThreadPoolExecutor
 
 MANIFEST = "deploy-manifest.json"
 LIVE = os.environ.get("DEPLOY_LIVE_BASE", "https://makeyourown.gallery/") + MANIFEST
@@ -39,8 +40,6 @@ def main(site, out, skip_images):
         print("no live manifest (%s): treating every file as changed" % e)
     if not live:
         # No manifest yet: ask the live site for each file and keep only those that differ or are missing.
-        from concurrent.futures import ThreadPoolExecutor
-        import urllib.parse
         def same(rel):
             if rel == ".htaccess": return True   # cannot be fetched over HTTP; leave the live one alone
             try:
