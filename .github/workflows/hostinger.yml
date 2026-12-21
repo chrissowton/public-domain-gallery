@@ -69,30 +69,8 @@ jobs:
           U: ${{ secrets.HOSTINGER_FTP_USER }}
           P: ${{ secrets.HOSTINGER_FTP_PASSWORD }}
           D: "."  # the FTP account home IS the site web root (public_html)
-        run: |
-          cat > /tmp/upload.lftp <<EOF
-          set ftp:ssl-force true
-          set ssl:check-hostname no
-          set net:max-retries 15
-          set net:reconnect-interval-base 10
-          set net:persist-retries 5
-          set net:timeout 30
-          set net:idle 30
-          set cmd:fail-exit true
-          mirror -R --ignore-time --parallel=2 --verbose=1 _site/img "$D/img"
-          mirror -R --ignore-time --parallel=4 --verbose=1 _site/art "$D/art"
-          mirror -R --ignore-time --parallel=4 --verbose=1 _site/artists "$D/artists"
-          mirror -R --parallel=2 --exclude-glob .nojekyll --exclude-glob img/ --exclude-glob art/ --exclude-glob artists/ --verbose=1 _site "$D"
-          bye
-          EOF
-          # A dropped connection is retried; each attempt resumes (only missing/changed files are sent).
-          for attempt in 1 2 3 4 5; do
-            echo "Upload attempt $attempt"
-            if lftp -u "$U","$P" -e "source /tmp/upload.lftp" "$H"; then exit 0; fi
-            echo "Attempt $attempt failed; retrying in 30s"; sleep 30
-          done
-          echo "::error::Upload failed after 5 attempts"
-          exit 1
+        # Sends the site in small batches (scripts/ftp_upload.sh): one dropped connection only costs one batch.
+        run: bash scripts/ftp_upload.sh _site
       - name: Verify the live site matches this build
         if: steps.check.outputs.skip != 'true'
         run: |
