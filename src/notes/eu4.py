@@ -81,9 +81,3 @@ sp(.66,.2,.09,"Blue ribbon","The band in the hair, whose ends flutter out, is a 
 sp(.3,.55,.17,"Rose cloak","The warm pink and red of the drapery are laid in clear planes with fine folds. Such harmonious colour is a hallmark of the art linked with Rublev."),
 sp(.2,.35,.14,"Wing","The golden-brown feathers almost merge with the background. Damage to the edges shows the long and rough history of the panel before its restoration.")])
 
-N['Q130564700']=dict(src=W('Q130564700',a=R),about="""Above, Christ is carried upward in a blue circle of glory held by angels. Below, the Virgin stands between two angels in white while the apostles gesture and look towards heaven.
-The icon was made for the Dormition Cathedral in Vladimir, which Andrei Rublev decorated in 1408 together with Daniel Chorny, and it is credited to them and their workshop. The layout follows Orthodox tradition: the scene is less a report of an event than an image of the Church gathered in expectation. It is now in the Tretyakov Gallery.""",spots=[
-sp(.45,.12,.14,"Christ in glory","The concentric circle of blue surrounding Christ is called a mandorla. It signals that he belongs to a heavenly order even as he leaves the earth."),
-sp(.49,.6,.11,"The Virgin","Mary stands upright and still at the centre, in dark red. Although the Gospel accounts of the Ascension do not name her there, icons traditionally give her this place."),
-sp(.41,.5,.12,"Angels in white","The two figures behind the Virgin frame her with their pale robes. In the biblical account, two men in white tell the apostles that Christ will return."),
-sp(.17,.6,.15,"Apostles","The disciples form two groups with varied, flowing gestures. Their movement contrasts with the calm of the central figure and leads the eye upward.")])

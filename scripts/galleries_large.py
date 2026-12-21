@@ -3,7 +3,7 @@ Called from scripts/galleries.py (add(GAL, lib, tags, notes)); also runs standal
 Selection is rule-based from library.json / tags.json / notes.json: per-artist and per-collection caps keep each gallery varied."""
 import re, json
 SKIP = {  # works the quality reports (reports/*.md) flag as unresolved or unreliable
- "CMA124165","CMA124167","NGA46615","NGA1217","NGA52215","NGA22","NGA177033","Q130564700","Q1000128"}
+ "CMA124165","CMA124167","NGA46615","NGA1217","NGA52215","NGA22","NGA177033","Q1000128"}
 def region(p):
     a=p['a']; md=' '.join(p.get('md') or []).lower(); cs=' '.join(p.get('c') or [])
     if 'Japan' in a or 'Utagawa' in a or 'Hokusai' in a or 'Utamaro' in a or 'Kano' in a: return 'japan'
