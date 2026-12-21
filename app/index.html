@@ -1349,11 +1349,13 @@ $("fAll").onclick=()=>{F.rec=null;$("rq").value="";Object.assign(F,{notes:false,
 let SUG=[],sugI=-1;
 function hideSug(){$("sug").classList.remove("show");$("q").setAttribute("aria-expanded","false");sugI=-1}
 function hl(t,q){const i=t.toLowerCase().indexOf(q);return i<0?esc(t):esc(t.slice(0,i))+"<mark>"+esc(t.slice(i,i+q.length))+"</mark>"+esc(t.slice(i+q.length))}
-function sc(t,q){t=t.toLowerCase();return t.startsWith(q)?3:t.includes(" "+q)?2:t.includes(q)?1:0}
+const fold=t=>t.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+function sc(t,q){t=fold(t);q=fold(q);return t.startsWith(q)?3:t.includes(" "+q)?2:t.includes(q)?1:0}
 function buildSug(q){
- const out=[],take=(type,head,arr,n)=>{const r=arr.filter(x=>x.sc>0).sort((a,b)=>b.sc-a.sc||a.t.localeCompare(b.t)).slice(0,n);if(r.length){out.push({head});for(const x of r)out.push(Object.assign({type},x))}};
+ const out=[],take=(type,head,arr,n)=>{const r=arr.filter(x=>x.sc>0).sort((a,b)=>b.sc-a.sc||(b.n||0)-(a.n||0)||a.t.localeCompare(b.t)).slice(0,n);if(r.length){out.push({head});for(const x of r)out.push(Object.assign({type},x))}};
  const arts=[...new Set(LIB.map(r=>r.a))].filter(Boolean);
- take("ar","Artists",arts.map(a=>({t:artLabel(a),v:a,sc:Math.max(sc(a,q),sc(artLabel(a),q))})),4);
+ const nW={};for(const r of LIB)if(r.a)nW[r.a]=(nW[r.a]||0)+1;
+ take("ar","Artists",arts.map(a=>({t:artLabel(a),v:a,n:nW[a],sc:Math.max(sc(a,q),sc(artLabel(a),q))})),5);
  take("ty","Type of work",TYORDER.filter(t=>LIB.some(r=>r.ty===t)).map(t=>({t,v:t,sc:tyOfQuery(q).includes(t)?3:sc(t,q)})),2);
  take("ti","Works",LIB.filter(r=>sxOK(r.id)).map(r=>({t:r.t,v:r.id,sub:r.a,sc:sc(r.t,q)})),6);
  take("co","Collections",COLS_ALL().map(c=>({t:c,v:c,sc:sc(c,q)})),3);
