@@ -757,7 +757,7 @@ body.showVisit #visit{display:flex}
 <div id="tip" class="det" role="tooltip"></div>
 <div id="toast" role="status"></div>
 
-<div class="modal" id="credits" role="dialog" aria-modal="true" aria-labelledby="crT"><div class="box crbox"><h2 id="crT">Sources and credits</h2><p>Facts: Wikidata. Images: Wikimedia Commons (public domain). Notes and close-up details: written by Claude and checked against museum and scholarly sources, listed with each painting. Room introductions: written by Claude. Music: Kimiko Ishizaka (Goldberg Aria, CC0), Karine Gilanyan, Luke Faulkner and Musopen performers (public domain), and Edison disc recordings from 1913 to 1919 (Edison Sound Recordings Project, public domain), all via the Internet Archive.</p><button class="bpb main" id="crX" type="button">Close</button></div></div>
+<div class="modal" id="credits" role="dialog" aria-modal="true" aria-labelledby="crT"><div class="box crbox"><h2 id="crT">Sources and credits</h2><p>Facts: Wikidata. Images: Wikimedia Commons (public domain). Notes and close-up details: written by Claude and checked against museum and scholarly sources, listed with each painting. Room introductions: written by Claude. Music: Kimiko Ishizaka (Goldberg Aria, CC0), Karine Gilanyan, Luke Faulkner and Musopen performers (public domain), and Edison disc recordings from 1913 to 1919 (Edison Sound Recordings Project, public domain), all via the Internet Archive. Door sound: "Heavy Door Unlocking" by Dragon Studio, from <a href="https://pixabay.com/service/license-summary/" target="_blank" rel="noopener">Pixabay</a> (Pixabay Content Licence, free to use).</p><button class="bpb main" id="crX" type="button">Close</button></div></div>
 <div class="modal" id="pv" role="dialog" aria-modal="true" aria-labelledby="pvT"><div class="box pvbox"><button class="pvx" id="pvX" type="button" aria-label="Close">✕</button><div class="pvim"><button class="pvn" id="pvPrev" type="button" aria-label="Previous">‹</button><img id="pvImg" alt=""><button class="pvn" id="pvNext" type="button" aria-label="Next">›</button></div><div class="pvtx"><h3 id="pvT"></h3><p id="pvD"></p><div class="pvb"><button class="bpb main" id="pvUse" type="button"></button><button class="bpb" id="pvNo" type="button">Back to the list</button></div></div></div></div>
 <div class="modal" id="addp" role="dialog" aria-modal="true" aria-labelledby="addpT"><div class="box addbox">
  <div class="arrhead"><h2 id="addpT">Add pictures to <span id="addpRoom"></span></h2><span id="apCount"></span><button class="btn main" id="addpX" type="button">Done</button></div>
@@ -2313,15 +2313,8 @@ function gallerySummary(gal,rooms){const its=rooms.flatMap(R=>R.items).map(id=>B
  let t="Step inside"+(ys.length>1&&ys[ys.length-1]-ys[0]>20?` for a journey from ${ys[0]} to ${ys[ys.length-1]}`:" and wander at your own pace")+(names.length?`, through ${list(names)}`:"")+".";
  if(arts.length)t+=` You will meet ${list(arts)}`+(mvs.length?`, and the ideas of ${list(mvs)}`:"")+".";
  return t+" Every painting hangs at its true size, so you can stand in front of it, move in close, and let each room lead you on."}
-// walking in: footsteps, a door that squeaks open, then the gallery
-let SFX=null;
-function walkInSound(){try{const C=window.AudioContext||window.webkitAudioContext;if(!SFX)SFX=new C();const c=SFX,t0=c.currentTime+.1,out=c.createGain();out.gain.value=.6;out.connect(c.destination);
- const nb=c.createBuffer(1,c.sampleRate,c.sampleRate),d=nb.getChannelData(0);for(let i=0;i<d.length;i++)d[i]=Math.random()*2-1;
- const noise=(t,dur,f,q,v,type)=>{const s=c.createBufferSource();s.buffer=nb;const fl=c.createBiquadFilter();fl.type=type||"lowpass";fl.frequency.value=f;fl.Q.value=q||1;const g=c.createGain();g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(v,t+.008);g.gain.exponentialRampToValueAtTime(.0008,t+dur);s.connect(fl);fl.connect(g);g.connect(out);s.start(t,Math.random()*.5);s.stop(t+dur+.05)};
- const tone=(t,dur,f0,f1,v,type)=>{const o=c.createOscillator();o.type=type||"sine";o.frequency.setValueAtTime(f0,t);o.frequency.exponentialRampToValueAtTime(f1,t+dur);const g=c.createGain();g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(v,t+.01);g.gain.exponentialRampToValueAtTime(.0008,t+dur);o.connect(g);g.connect(out);o.start(t);o.stop(t+dur+.05)};
- // six footsteps on a wooden floor
- for(let i=0;i<6;i++){const t=t0+.1+i*.42+(i%2?.03:0),v=.55+(i%2)*.1;noise(t,.1,900+(i%2)*200,1,v);noise(t+.012,.05,2600,3,v*.5,"bandpass");tone(t,.14,110,55,v*.6)}
-}catch(e){}}
+// walking in: a heavy door unlocks, then the gallery (sound: Dragon Studio, Pixabay)
+function walkInSound(){try{const a=new Audio("sounds/door-unlocking.mp3");a.volume=.7;const p=a.play();if(p&&p.catch)p.catch(()=>{})}catch(e){}}
 $("wEnter").onclick=()=>{const w=$("walk");if(w.classList.contains("entering"))return;w.classList.add("entering");const rm=matchMedia("(prefers-reduced-motion:reduce)").matches;if(!rm)walkInSound();
  setTimeout(()=>{w.classList.remove("intro");$("wIntro").classList.add("gone");w.classList.add("opening");W3&&W3.entered(true);setTimeout(()=>w.classList.remove("entering","opening"),2100)},rm?500:2500)};
 
