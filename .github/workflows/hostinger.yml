@@ -18,6 +18,10 @@ on:
         description: "Build a zip of the changed files to upload by hand in Hostinger File Manager (no FTP)"
         type: boolean
         default: false
+      marker_only:
+        description: "Upload only deploy-manifest.json and version.json (everything else is already live)"
+        type: boolean
+        default: false
       diagnose:
         description: "Only run short connection tests with debug output (no upload)"
         type: boolean
@@ -99,7 +103,7 @@ jobs:
         run: bash scripts/ftp_diagnose.sh
       - name: Upload
         if: steps.check.outputs.skip != 'true' && !inputs.diagnose && !inputs.zip_only
-        timeout-minutes: 150
+        timeout-minutes: 40
         env:
           H: ${{ secrets.HOSTINGER_FTP_HOST }}
           U: ${{ secrets.HOSTINGER_FTP_USER }}
@@ -109,7 +113,7 @@ jobs:
         # the live deploy-manifest.json), 4 chunks at a time, each with its own time limit and retries.
         # The manifest is uploaded last, so an unfinished deploy is simply redone.
         run: |
-          python scripts/deploy_plan.py _site changed.txt ${{ inputs.skip_images && '--skip-images' || '' }}
+          python scripts/deploy_plan.py _site changed.txt ${{ inputs.skip_images && '--skip-images' || '' }} ${{ inputs.marker_only && '--marker-only' || '' }}
           bash scripts/ftp_upload.sh _site changed.txt
       - name: Verify the live site matches this build
         if: steps.check.outputs.skip != 'true' && !inputs.diagnose && !inputs.zip_only
