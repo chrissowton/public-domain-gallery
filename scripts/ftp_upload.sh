@@ -28,8 +28,17 @@ upload_chunk() {  # $1 = file with one relative path per line
     if timeout "${CHUNK_TIMEOUT:-300}" lftp -u "$U","$P" -e "source $cmds" "$H" >"$f.out" 2>&1; then rm -f "$cmds"; return 0; fi
     echo "  $(basename "$f") try $n failed"; sleep 5
   done
-  echo "---- last lines of $(basename "$f") (first file: $(head -n 1 "$f")) ----"; sed -E 's/(PASS ).*/\1***/' "$f.out" | tail -n 30
-  return 1
+  echo "---- chunk $(basename "$f") failed twice; last lines of its log (first file: $(head -n 1 "$f")) ----"; sed -E 's/(PASS ).*/\1***/' "$f.out" | tail -n 12
+  # Fall back to one file per connection, so one bad file cannot hold up the rest and we learn which one it is.
+  local bad=0 p dir
+  while read -r p; do
+    dir=$(dirname "$p")
+    if timeout 90 lftp -u "$U","$P" -e "set ftp:ssl-force $TLS; set ssl:check-hostname no; set net:max-retries 2; set net:timeout 30; set cmd:fail-exit true; $( [ "$dir" != . ] && echo "mkdir -p -f \"$D/$dir\";" ) put -O \"$D/$dir\" \"$SITE/$p\"; bye" "$H" >/dev/null 2>&1; then :; else
+      echo "FAILED_FILE $p ($(stat -c %s "$SITE/$p") bytes)"; bad=$((bad+1))
+    fi
+  done < "$f"
+  echo "  $(basename "$f"): $bad files could not be uploaded one by one"
+  [ "$bad" -eq 0 ]
 }
 export -f upload_chunk
 
@@ -37,7 +46,7 @@ total=$(grep -c . "$LIST" || true)
 echo "== uploading $total changed files in chunks of $CHUNK ($PAR at a time)"
 work=$(mktemp -d); split -l "$CHUNK" -d -a 4 "$LIST" "$work/c_"
 if [ "$total" -gt 0 ]; then
-  ls "$work"/c_* | xargs -P "$PAR" -I{} bash -c 'upload_chunk {} && echo "chunk $(basename {}) ok" || { echo "::warning::chunk $(basename {}) failed"; exit 255; }' ; rc=$?
+  ls "$work"/c_* | xargs -P "$PAR" -I{} bash -c 'upload_chunk {} && echo "chunk $(basename {}) ok" || { echo "::warning::chunk $(basename {}) failed"; exit 1; }' ; rc=$?
   [ "$rc" -eq 0 ] || { echo "::error::some chunks failed; not publishing the manifest, so the next run redoes them"; exit 1; }
 fi
 echo "== publishing manifest and version marker"
