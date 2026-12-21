@@ -14,13 +14,17 @@ on:
         description: "Skip the images and thumbnails (use after a run that already uploaded them)"
         type: boolean
         default: false
+      zip_only:
+        description: "Build a zip of the changed files to upload by hand in Hostinger File Manager (no FTP)"
+        type: boolean
+        default: false
       diagnose:
         description: "Only run short connection tests with debug output (no upload)"
         type: boolean
         default: false
 
 concurrency:
-  group: hostinger
+  group: hostinger-${{ inputs.zip_only && 'zip' || 'ftp' }}
   cancel-in-progress: false
 
 jobs:
@@ -68,7 +72,21 @@ jobs:
             echo "Live site already has this content; nothing to deploy."
             echo "skip=true" >> "$GITHUB_OUTPUT"
           fi
-      - if: steps.check.outputs.skip != 'true'
+      - name: Build a zip of the changed files (fallback to upload by hand)
+        if: inputs.zip_only
+        run: |
+          python scripts/deploy_plan.py _site changed.txt --skip-images
+          printf 'deploy-manifest.json\nversion.json\n' >> changed.txt
+          (cd _site && zip -q -@ ../site-update.zip < ../changed.txt)
+          ls -l site-update.zip; unzip -l site-update.zip | tail -1
+      - name: Keep the zip
+        if: inputs.zip_only
+        uses: actions/upload-artifact@v4
+        with:
+          name: site-update
+          path: site-update.zip
+          retention-days: 14
+      - if: steps.check.outputs.skip != 'true' && !inputs.zip_only
         run: sudo apt-get install -y lftp
       - name: Diagnose the FTP connection
         if: inputs.diagnose
@@ -80,7 +98,7 @@ jobs:
           D: "."
         run: bash scripts/ftp_diagnose.sh
       - name: Upload
-        if: steps.check.outputs.skip != 'true' && !inputs.diagnose
+        if: steps.check.outputs.skip != 'true' && !inputs.diagnose && !inputs.zip_only
         timeout-minutes: 150
         env:
           H: ${{ secrets.HOSTINGER_FTP_HOST }}
@@ -94,7 +112,7 @@ jobs:
           python scripts/deploy_plan.py _site changed.txt ${{ inputs.skip_images && '--skip-images' || '' }}
           bash scripts/ftp_upload.sh _site changed.txt
       - name: Verify the live site matches this build
-        if: steps.check.outputs.skip != 'true' && !inputs.diagnose
+        if: steps.check.outputs.skip != 'true' && !inputs.diagnose && !inputs.zip_only
         run: |
           want=$(cat _site/version.json)
           for i in 1 2 3 4 5 6; do
