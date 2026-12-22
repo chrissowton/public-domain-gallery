@@ -9,8 +9,8 @@ sp(0.3,0.95,0.03,"The decorated border","A narrow band of dark pattern runs alon
 
 N['Q3945928']=dict(src=[["Wikidata: Christ Blessing", "https://www.wikidata.org/wiki/Q3945928"]],about="Christ Blessing is an oil painting on panel of about 1465 by Antonello da Messina, about 39 by 30 centimetres, in the National Gallery. Christ is shown half-length, facing the viewer, with one hand raised in blessing and the other resting on a ledge in front of him. He wears a red tunic with a blue cloak.\nA small piece of paper, a cartellino, is painted on the ledge as though stuck there, and carries a Latin inscription.",spots=[
 sp(0.35,0.65,0.07,"The blessing hand","His right hand is raised in blessing."),
-sp(0.8,0.86,0.08,"The ledge","He rests the other hand on a stone ledge."),
-sp(0.78,0.89,0.05,"The painted note","A small curled paper with an inscription seems to be stuck to the ledge."),
+sp(0.9,0.78,0.05,"The ledge","He rests the other hand on a stone ledge."),
+sp(0.5,0.93,0.04,"The painted note","A small curled paper with an inscription seems to be stuck to the ledge."),
 sp(0.2,0.78,0.1,"The red tunic","His tunic is a dark red.")])
 
 N['Q3851958']=dict(src=[["Wikidata: The Virgin and Child with Saints", "https://www.wikidata.org/wiki/Q3851958"]],about="The Virgin and Child with Saints is an altarpiece of about 1490 by Ambrogio Bergognone, about 188 by 130 centimetres, in the National Gallery. The Virgin sits on a throne in a blue robe, with the Child on her knee, between Saint Catherine of Alexandria in a red dress at the left and a nun in black and white at the right.\nBehind them the throne stands under a painted coffered ceiling and an arch, with a wooden step and a small basin in the foreground.",spots=[
