@@ -1,0 +1,71 @@
+"""Pre-PR quality gate for new paintings. Run: python3 scripts/check_batch.py [base-ref]
+
+Compares app/library.json with the base ref (default origin/release) and checks only the paintings added since,
+on top of validate_library.py (which must also say 0 problems). Exit 1 on any ERROR; WARN lines need a human look.
+Every lesson from a review pass should become a check here, so the same mistake is caught automatically next time.
+
+ERROR: date after 1930; artist death year missing or 1956 or later; notes with source names (Wikipedia, AIC), first person, or process wording; fewer than 2 or more than 12 hotspots;
+       hotspot circle outside the image or radius not between 0.02 and 0.2; image shorter than 800 px on its long side.
+WARN:  same title and artist as an existing work; note outside 50..128 words; hotspot text under 10 words; two circles overlapping; wide white or black margins
+       (photo of a display, bad crop); a hotspot title that says where it is ("on the left").
+Faces cannot be checked automatically: always view scripts/batch/ov.py overlays (4 works per image) before the PR.
+"""
+import json, os, re, subprocess, sys
+from PIL import Image
+
+root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+base = sys.argv[1] if len(sys.argv) > 1 else "origin/release"
+cur = json.load(open(os.path.join(root, "app/library.json"), encoding="utf-8"))["paintings"]
+old = json.loads(subprocess.check_output(["git", "-C", root, "show", f"{base}:app/library.json"]))["paintings"]
+notes = json.load(open(os.path.join(root, "app/notes.json"), encoding="utf-8"))
+oldids = {p["id"] for p in old}
+oldkeys = {((p.get("t") or "").lower(), (p.get("a") or "").lower()) for p in old}
+new = [p for p in cur if p["id"] not in oldids]
+errs, warns = [], []
+
+def year(s):
+    m = re.findall(r"\d{4}", str(s or ""))
+    return int(m[0]) if m else None
+
+BAD = re.compile(r"wikipedia|pubhist|wikidata|\bAIC\b|\bI (was|am|have|think|see|saw|will|can|would)\b|\bwe\b|let's|catalogue says|according to the (museum|article)", re.I)
+WHERE = re.compile(r"\b(on the (left|right)|at the (left|right|top|bottom)|in the (top|bottom|upper|lower))\b", re.I)
+for p in new:
+    i = p["id"]; tag = f"{i} ({p.get('t')})"
+    y = year(p.get("d"))
+    if y and y > 1930: errs.append(f"{tag}: date {p.get('d')} is after 1930")
+    ad = year(p.get("ad"))
+    if ad is None or ad >= 1956: errs.append(f"{tag}: artist death year {ad} does not show public domain")
+    if ((p.get("t") or "").lower(), (p.get("a") or "").lower()) in oldkeys: warns.append(f"{tag}: same title and artist as a work already in the library (check it is a different version, not a duplicate)")
+    n = notes.get(i) or {}
+    about = n.get("about") or ""
+    w = len(about.split())
+    if not 50 <= w <= 128: warns.append(f"{tag}: note is {w} words")
+    if BAD.search(about): errs.append(f"{tag}: note mentions a source or uses first person: {BAD.search(about).group(0)}")
+    sp = n.get("spots") or []
+    if not 2 <= len(sp) <= 12: errs.append(f"{tag}: {len(sp)} hotspots")
+    for k, s in enumerate(sp):
+        x, yy, r = s.get("x"), s.get("y"), s.get("r")
+        if not all(isinstance(v, (int, float)) for v in (x, yy, r)) or not (0 <= x <= 1 and 0 <= yy <= 1) or not (0.02 <= r <= 0.2):
+            errs.append(f"{tag}: hotspot {k} outside the image or odd radius {x},{yy},{r}")
+            continue
+        txt = s.get("d") or ""
+        if len(txt.split()) < 10: warns.append(f"{tag}: hotspot {k} text is {len(txt.split())} words")
+        if WHERE.search(s.get("t") or ""): warns.append(f"{tag}: hotspot {k} title says where it is")
+        if BAD.search(txt): errs.append(f"{tag}: hotspot {k} text mentions a source or first person")
+        for j in range(k):
+            o = sp[j]
+            if isinstance(o.get("x"), (int, float)) and ((o["x"] - x) ** 2 + (o["y"] - yy) ** 2) ** 0.5 < 0.6 * (o["r"] + r) * 0.8: warns.append(f"{tag}: hotspots {j} and {k} overlap")
+    try:
+        im = Image.open(os.path.join(root, "library/img", f"{i}.jpg")).convert("L")
+        if max(im.size) < 800: errs.append(f"{tag}: image only {im.size}")
+        sm = im.resize((100, 100)); px = sm.load()
+        for name, cells in (("top", [(a, 1) for a in range(100)]), ("bottom", [(a, 98) for a in range(100)]), ("left", [(1, a) for a in range(100)]), ("right", [(98, a) for a in range(100)])):
+            wh = sum(1 for c in cells if px[c] > 245) / 100; bl = sum(1 for c in cells if px[c] < 8) / 100
+            if wh > 0.7 or bl > 0.9: warns.append(f"{tag}: {name} edge is {'white' if wh > 0.7 else 'black'}, check for a bad crop or a photo of a display")
+    except Exception as e:
+        errs.append(f"{tag}: image unreadable {e}")
+print(f"checked {len(new)} new paintings against {base}")
+for w in warns: print("WARN ", w)
+for e in errs: print("ERROR", e)
+print(f"{len(errs)} errors, {len(warns)} warnings")
+sys.exit(1 if errs else 0)
