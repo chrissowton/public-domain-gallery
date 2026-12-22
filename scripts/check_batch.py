@@ -27,7 +27,7 @@ def year(s):
     m = re.findall(r"\d{4}", str(s or ""))
     return int(m[0]) if m else None
 
-BAD = re.compile(r"wikipedia|pubhist|wikidata|\bAIC\b|\bI (was|am|have|think|see|saw|will|can|would)\b|we|let's|catalogue says|according to the (museum|article)", re.I)
+BAD = re.compile(r"wikipedia|pubhist|wikidata|\bAIC\b|\bI (was|am|have|think|see|saw|will|can|would)\b|\bwe\b|let's|catalogue says|according to the (museum|article)", re.I)
 WHERE = re.compile(r"\b(on the (left|right)|at the (left|right|top|bottom)|in the (top|bottom|upper|lower))\b", re.I)
 for p in new:
     i = p["id"]; tag = f"{i} ({p.get('t')})"
