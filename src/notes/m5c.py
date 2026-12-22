@@ -1,27 +1,77 @@
 N={}
 def sp(x,y,r,t,d): return dict(x=x,y=y,r=r,t=t,d=d)
 
-N['CMA149606']=dict(src=[["Cleveland Museum of Art: Paintings after Ancient Masters: Landscape in the Style of Ni Zan", "https://clevelandart.org/art/1979.27.1.10"]],about="This leaf from Paintings after Ancient Masters is a landscape in the style of Ni Zan, the fourteenth-century painter known for sparse, monochromatic ink landscapes. It comes from a double album by Chen Hongshou with twenty paintings of landscapes, figures and flowers.\nChen's late works are summations of his peculiar and quirky art, archaistic and hyper-refined but without shallowness or sentimentality. The figures and landscapes in these albums are miniaturised, like small Chinese gardens or the small table rocks and old roots used for contemplation to see the world in miniature. The loss of scale is deliberate and reflects the position of Ming loyalist officials and scholars, deprived of integrity and honour and forced to lead a diminished existence.",spots=[
-sp(0.5,0.35,0.2,"Bare trees","Thin bare trees rise from the rocks in sparse ink strokes, a monochromatic landscape in the manner of Ni Zan, who was known for sparse ink landscapes."),
-sp(0.35,0.75,0.2,"Table rocks","Carefully arranged rocks, like the small table rocks used for contemplation, fill the lower part of the leaf so that one may see the world in miniature."),
-sp(0.18,0.6,0.12,"Bamboo at the left","Bamboo grows beside the rocks at the left of the leaf, painted in ink and light colour on silk in Chen Hongshou's archaistic, hyper-refined manner."),
-sp(0.93,0.87,0.06,"Chen Hongshou's seals","Red seals appear at the lower corners of the leaf, in an album whose deliberate loss of scale reflects the position of the Ming loyalist scholars.")])
+N['Q21121968']=dict(src=[["Wikidata: A Scene on the Ice near a Town", "https://www.wikidata.org/wiki/Q21121968"]],about="A Scene on the Ice near a Town is an oil painting on oak panel of 1615 by Hendrick Avercamp, about 58 by 90 centimetres, in the National Gallery. A crowd of townspeople skate, walk, play and work on a frozen waterway under a pale winter sky. On the right, a large brick house and a small bare tree stand on the bank of the ice.\nAvercamp is known for winter scenes like this, with many small figures in coloured clothes spread along the whole length of the panel.",spots=[
+sp(0.82,0.28,0.1,"The brick house","A tall house with a red-tiled roof stands on the right bank."),
+sp(0.1,0.8,0.1,"The skaters at left","A crowd of skaters and walkers gather at the left."),
+sp(0.58,0.45,0.08,"The bare tree","A small leafless tree stands by the low hut on the bank."),
+sp(0.3,0.1,0.2,"The pale sky","A wide grey and pink winter sky takes up the upper half.")])
 
-N['CMA160736']=dict(src=[["Cleveland Museum of Art: Mt. Biyan (Green Cliff)", "https://clevelandart.org/art/1998.78.4"]],about="This leaf comes from an album of landscape paintings called Eighteen Views of Huzhou, which depicts the famous scenic areas in and around the city of Wuxing in southeastern China. These places were known for their natural beauty, and a number were linked to eminent historical figures and events.\nSong Xu was not a native of Wuxing but must have visited it for the commission, for he depicted all eighteen views and commented on each. His note on this leaf says that Mt. Biyan, or Green Cliff Mountain, used to have a primeval forest with a temple hidden within it. The forests have been wantonly cut down, so few travellers come, yet with its peaks, cliffs and waterfall there is no lack of scenic beauty.",spots=[
-sp(0.6,0.12,0.18,"Peaks and cliffs","With its peaks and cliffs, the mountain does not lack scenic beauty, even though its forests have been cut down and few travellers now come."),
-sp(0.3,0.15,0.08,"A waterfall","A waterfall drops through the mountain at the upper left, one of the scenic features of Green Cliff Mountain that Song Xu notes in his inscription as worth seeing."),
-sp(0.6,0.55,0.2,"A felled primeval forest","The mountain used to have a primeval forest, but those forests have been wantonly and completely cut down, giving the slopes their devastated look."),
-sp(0.08,0.8,0.1,"The gazetteer notation","Song's gazetteer-like notation at the lower left records the history of Green Cliff Mountain, which once had a temple that was hidden within its primeval forest.")])
+N['Q21499502']=dict(src=[["Wikidata: Frederick Rihel on Horseback", "https://www.wikidata.org/wiki/Q21499502"]],about="Frederick Rihel on Horseback is a large oil painting of 1663 by Rembrandt, about 295 by 241 centimetres, in the National Gallery. A rider in a broad black hat and a gold jacket with a white lace collar sits on a grey horse that rears slightly, in a dark landscape with trees.\nThe picture is very dark overall, and the light falls on the gold jacket, the white collar and the horse's grey coat.",spots=[
+sp(0.58,0.45,0.1,"The gold jacket","The rider wears a gold jacket with lace-trimmed sleeves."),
+sp(0.3,0.4,0.1,"The grey horse","The horse's pale head and neck shows against the dark ground."),
+sp(0.1,0.7,0.08,"The dark trees","Trees and foliage fill the shadow at the left and top."),
+sp(0.45,0.78,0.1,"The horse's legs","Its legs and hooves are almost lost in the dark ground.")])
 
-N['CMA163106']=dict(src=[["Cleveland Museum of Art: Album of Daoist and Buddhist Themes: Procession of Daoist Deities", "https://clevelandart.org/art/2004.1.1"]],about="This is the first leaf of an album of Daoist and Buddhist themes, the Procession of Daoist Deities. It portrays one of the three supreme deities of the Daoist religion, dressed in a garment and hat like those of an earthly emperor and holding a tablet in a posture reminiscent of a mortal ruler.\nHe is shaded by a pair of fans, surrounded by female consorts and their maidens, and attended by minister-like figures on both sides. As in the mundane world, two armed guards stand immediately in front of and below the platform supporting him. Despite the symmetry and hierarchical composition, the scene is full of clarity and subtlety, sketched in fine lines with flowing draperies and set in an exquisite architectural setting.",spots=[
-sp(0.5,0.32,0.1,"A heavenly emperor","The Ziwei Emperor, one of the three supreme deities, wears a garment and hat like those of an earthly emperor and holds a tablet in a ruler's posture."),
-sp(0.5,0.2,0.1,"A pair of fans","He is shaded by a pair of fans, in a symmetrical, hierarchical composition that nonetheless feels clear and subtle, sketched with fine ink lines on paper."),
-sp(0.3,0.38,0.14,"Consorts and attendants","Female consorts and their maidens surround him, and he is attended by minister-like figures on both sides of the platform in the palace hall."),
-sp(0.4,0.65,0.14,"Armed guards","As in the mundane world, two guards holding weapons stand immediately in front of and below the platform that supports the majestic figure in the centre of the scene."),
-sp(0.5,0.55,0.07,"Purple crepe myrtle","A pot of purple crepe myrtle blossoms, ziwei, stands directly before the Ziwei Emperor, whose title shares its name, a quiet detail in the courtyard before the platform of the majestic figure.")])
+N['Q5956432']=dict(src=[["Wikidata: Juno discovering Jupiter with Io", "https://www.wikidata.org/wiki/Q5956432"]],about="Juno Discovering Jupiter with Io is an oil painting on oak panel of 1618 by Pieter Lastman, about 54 by 78 centimetres, in the National Gallery. In the Greek myth, Jupiter hides his lover Io by turning her into a white cow, and Juno, shown at the upper left with a peacock, finds them. A cupid pulls a cloth along the cow's side.\nTwo bare-chested men, one seated at the right and one behind the cow, form the group, and heavy clouds and leaves surround them.",spots=[
+sp(0.08,0.4,0.07,"Juno's peacock","A peacock stands by Juno at the left, one of her symbols."),
+sp(0.57,0.5,0.06,"The white cow","The white cow is shown with horns, with the cupid at its side."),
+sp(0.65,0.85,0.06,"The blue cloth","A blue cloth falls over the legs of the man seated at the right."),
+sp(0.25,0.8,0.12,"The clouds","Heavy grey clouds roll in from the left across the lower half.")])
 
-N['CMA162432']=dict(src=[["Cleveland Museum of Art: Maid bringing a hookah to a lady (recto), from a Kalighat album", "https://clevelandart.org/art/2003.107.a"]],about="Kalighat paintings reflect the time and context in which they were made. Kalighat painters offered penetrating critiques of British-influenced Indians and of the British themselves through satires and caricatures. Newly rich Bengali clerks, called babus, aspired to dress and behave like their British masters, and the painters taunted them for it.\nHere a maid in green holds a hookah in her right hand. The lady in red is likely a fashionable high-society concubine or prostitute, who was depicted at this time as hookah-smoking, makeup-wearing and paan-chewing. The wealth created by the East India Company made it possible for Bengali babu dandies to keep concubines and pay for prostitutes. The painting dates to about 1890.",spots=[
-sp(0.3,0.4,0.14,"A maid in green","The maid, dressed in green, holds a hookah in her right hand as she brings it to the lady, in a Kalighat satire on the fashionable society of Bengal."),
-sp(0.72,0.5,0.16,"A lady in red","The lady in red is likely a fashionable high-society concubine or prostitute, of a type depicted at this time as hookah-smoking, makeup-wearing and paan-chewing."),
-sp(0.55,0.3,0.06,"A flower in hand","The lady holds a flower up in her hand in front of her, in the portrayal of a fashionable woman of the babus' world who is shown in vivid colours."),
-sp(0.5,0.7,0.25,"Wealth of the babus","The wealth created by the East India Company made it possible for Bengali babu dandies to have concubines and pay for prostitutes, which Kalighat painters mocked.")])
+N['Q26705894']=dict(src=[["Wikidata: Philip IV hunting Wild Boar (La Tela Real)", "https://www.wikidata.org/wiki/Q26705894"]],about="Philip IV Hunting Wild Boar (La Tela Real) is an oil painting of about 1635 by Diego Vel\u00e1zquez, about 182 by 302 centimetres, in the National Gallery. The king and his court gather around a great circle, closed by a cloth screen, where a boar hunt is held in woodland. Nobles on horseback ride around the rim and a crowd of spectators stands in the foreground.\nA line of carriages is parked at the right, and dogs rest at the lower left.",spots=[
+sp(0.2,0.5,0.05,"The riders","Mounted figures ride around the edge of the enclosure."),
+sp(0.5,0.85,0.08,"The spectators","A crowd of onlookers stands close together at the front."),
+sp(0.8,0.75,0.06,"The carriages","Coaches wait in a row at the right."),
+sp(0.1,0.9,0.05,"The hounds","White hunting dogs stand by the spectators at the lower left."),
+sp(0.4,0.25,0.1,"The woodland","Dense dark trees rise up the hill behind the enclosure.")])
+
+N['Q26708460']=dict(src=[["Wikidata: A Dutch Ship, a Yacht and Smaller Vessels in a Breeze", "https://www.wikidata.org/wiki/Q26708460"]],about="A Dutch Ship, a Yacht and Smaller Vessels in a Breeze is a small oil painting of about 1660 by Willem van de Velde the Younger, about 33 by 37 centimetres, in the National Gallery. A large Dutch ship at the left and a yacht at the right heel in the wind on a choppy grey-green sea.\nTall clouds fill the upper half, and a few small boats show on the horizon.",spots=[
+sp(0.38,0.62,0.1,"The Dutch ship","A full-rigged ship leans in the wind at the left."),
+sp(0.75,0.55,0.1,"The yacht","A yacht with a pale sail leans over at the right."),
+sp(0.5,0.85,0.1,"The waves","Dark waves with white crests fill the foreground."),
+sp(0.5,0.2,0.15,"The clouds","Big white clouds drift across a blue sky.")])
+
+N['Q26492836']=dict(src=[["Wikidata: A Dutch Vessel in a Strong Breeze", "https://www.wikidata.org/wiki/Q26492836"]],about="A Dutch Vessel in a Strong Breeze is a small oil painting of about 1670 by Willem van de Velde the Younger, about 23 by 33 centimetres, in the National Gallery. A single-masted vessel with a pale sail tilts hard as it runs before the wind, with waves breaking over its bow.\nA huge mass of dark storm cloud takes up the left and top, and a small boat is almost hidden in the swell at the left.",spots=[
+sp(0.65,0.62,0.12,"The Dutch vessel","The boat's tan sail swells in the wind."),
+sp(0.75,0.2,0.05,"The flag","A flag flies from the top of the mast."),
+sp(0.2,0.12,0.15,"The storm cloud","Heavy grey cloud masses darken the left of the sky."),
+sp(0.15,0.88,0.06,"The small boat","A little boat rides among the waves at the left.")])
+
+N['Q26493116']=dict(src=[["Wikidata: Landscape with Aeneas at Delos", "https://www.wikidata.org/wiki/Q26493116"]],about="Landscape with Aeneas at Delos is an oil painting of 1672 by Claude Lorrain, about 100 by 134 centimetres, in the National Gallery. It shows the Trojan hero Aeneas arriving on the island of Delos, where he is welcomed by the king and priest. A group of figures in the right middle ground stands near a round temple with a dome.\nTall columns frame the right edge, a bridge crosses a stream in the middle, and a bay with ships and a tower is seen at the left.",spots=[
+sp(0.75,0.44,0.07,"The round temple","A domed circular temple stands beside the bay."),
+sp(0.7,0.78,0.06,"The welcome party","A small group meet at the right of the middle ground."),
+sp(0.93,0.3,0.1,"The tall columns","Large columns and a carved frieze frame the right edge."),
+sp(0.35,0.32,0.12,"The tall trees","Pine and other trees reach up beside the water."),
+sp(0.18,0.62,0.08,"The bay","A harbour with a tower and ships lies at the left.")])
+
+N['Q26706190']=dict(src=[["Wikidata: A Dutch Ship coming to Anchor", "https://www.wikidata.org/wiki/Q26706190"]],about="A Dutch Ship Coming to Anchor is an oil painting of 1657 by Willem van de Velde the Younger, about 55 by 62 centimetres, in the National Gallery. A tall Dutch ship, with sails being taken in, rides on a calm sea at the left, with smaller boats around it and more vessels on the right.\nGreat white clouds fill the upper two-thirds of the picture, and the calm water shows their reflections.",spots=[
+sp(0.28,0.7,0.12,"The Dutch ship","The ship has its sails partly furled as it comes to anchor."),
+sp(0.88,0.8,0.08,"The ships at the right","Two more ships sit on the horizon at the right."),
+sp(0.4,0.3,0.15,"The clouds","Large cumulus clouds rise over the calm sea."),
+sp(0.1,0.8,0.06,"The small boats","Small sailing boats lie at the left.")])
+
+N['Q26706679']=dict(src=[["Wikidata: Portrait of Thomas Howard, 2nd Earl of Arundel", "https://www.wikidata.org/wiki/Q26706679"]],about="The Portrait of Thomas Howard, 2nd Earl of Arundel is an oil painting of about 1630 by Peter Paul Rubens, about 67 by 54 centimetres, in the National Gallery. The sitter, a bearded man with dark tousled hair, looks to the left. He wears a white linen collar, and a dark blue ribbon crosses a heavy brown fur-trimmed coat.\nThe background is a plain dark brown.",spots=[
+sp(0.7,0.5,0.08,"The white collar","A broad white collar lies on his shoulder."),
+sp(0.45,0.68,0.08,"The blue ribbon","A blue band crosses his chest."),
+sp(0.5,0.9,0.08,"The fur coat","A heavy coat trimmed with brown fur fills the lower part."),
+sp(0.15,0.2,0.12,"The dark ground","The plain brown background leaves the face the main focus.")])
+
+N['Q26708292']=dict(src=[["Wikidata: Saint Francis in Meditation", "https://www.wikidata.org/wiki/Q26708292"]],about="Saint Francis in Meditation is an oil painting of 1639 by Francisco de Zurbar\u00e1n, about 162 by 137 centimetres, in the National Gallery. The saint kneels in a brown, patched and worn habit with the hood pulled up, and holds a skull in his hands as he looks upward with one hand raised.\nThe rest of the picture is very dark, so that the light falls on the habit, the hands and the skull, and a small paper lies on the floor at the lower right.",spots=[
+sp(0.7,0.47,0.06,"The skull","He holds a human skull in his hands."),
+sp(0.35,0.68,0.15,"The worn habit","The worn habit has patches and folds painted with great care."),
+sp(0.9,0.95,0.04,"The small paper","A small folded note lies on the floor in the corner."),
+sp(0.82,0.4,0.06,"The raised hand","One hand is raised as he looks up.")])
+
+N['Q26713950']=dict(src=[["Wikidata: A Dutch Ship and Other Small Vessels in a Strong Breeze", "https://www.wikidata.org/wiki/Q26713950"]],about="A Dutch Ship and Other Small Vessels in a Strong Breeze is an oil painting of 1658 by Willem van de Velde the Younger, about 55 by 70 centimetres, in the National Gallery. A small fishing boat with a brown sail and a Dutch ship with a white sail ride in rough water under a sky of towering clouds.\nWhite-capped waves roll across the foreground, and a low coast appears far off at the left.",spots=[
+sp(0.35,0.65,0.1,"The brown sail","A fishing vessel with a rust-coloured sail leans into the wind."),
+sp(0.75,0.65,0.08,"The white sail","A larger ship shows a bright white sail at the right."),
+sp(0.5,0.88,0.12,"The rough water","Waves with white crests break in front of the boats."),
+sp(0.4,0.2,0.15,"The clouds","Large grey and white clouds fill the upper sky.")])
+
+N['Q26714108']=dict(src=[["Wikidata: Orpheus", "https://www.wikidata.org/wiki/Q26714108"]],about="Orpheus is an oil painting on panel of 1628 by Roelant Savery, about 53 by 82 centimetres, in the National Gallery. Orpheus, in a red cloak with a golden mantle, plays the violin in a woodland clearing, and animals of many kinds gather around him: a lion, a horse, birds, a peacock and others.\nIn the story from Greek myth, his music charmed the animals. A waterfall and a distant landscape with a tower open in the middle, and a red parrot sits in the tree at the upper right.",spots=[
+sp(0.34,0.77,0.06,"Orpheus","Orpheus plays a violin in a red cloak, seated near the lower left."),
+sp(0.82,0.42,0.07,"The white horse","A white horse stands among the animals at the right."),
+sp(0.09,0.7,0.08,"The lion","A lion lies at the left, listening."),
+sp(0.94,0.25,0.04,"The parrot","A red parrot perches in the tree at the upper right."),
+sp(0.5,0.5,0.1,"The waterfall","A white waterfall tumbles through the middle of the picture.")])
