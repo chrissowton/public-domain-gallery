@@ -388,7 +388,14 @@ body:has(#lc.show) #toast{bottom:84px}
 #sug button small{display:block;color:var(--mute);font-size:12px}
 #sug button.on,#sug button:hover{background:rgba(212,171,85,.18)}
 #sug mark{background:none;color:var(--gilt);font-weight:600}
-#tl{display:grid;gap:2px}
+#tl{display:none;gap:2px;padding:10px 14px 8px;border:1px solid var(--gilt);border-radius:12px;background:var(--bg2)}body.tlOpen #tl{display:grid}
+#fTl[aria-pressed=true],#fSafe[aria-pressed=true]{border-color:var(--gilt);color:var(--gilt)}
+#fSafe{min-width:68px;justify-content:center}
+.mshead{display:flex;gap:6px;align-items:center}.mshead .msq{flex:1;min-width:0}
+.mss{flex:none;min-height:34px;padding:0 10px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-size:13px;white-space:nowrap}
+.mss:hover,.mss:focus-visible{border-color:var(--gilt);color:var(--gilt)}
+.mss.dir{min-width:34px;font-size:16px;padding:0 6px}
+body.fsOpen .mss{min-height:44px;font-size:14px}
 #tlHead{display:flex;align-items:baseline;gap:10px;font-size:13px;color:var(--mute)}
 #tlHead b{color:var(--ink);font-weight:600}
 #tlTxt{color:var(--gilt)}
@@ -586,22 +593,15 @@ body.showVisit #visit{display:flex}
  #fOpen{display:inline-flex;align-items:center;gap:6px;min-height:42px;font-size:14px;color:#1a140a;border-color:var(--gilt)}
  #fOpen i{font-style:normal;min-width:20px;height:20px;border-radius:10px;background:var(--gilt);color:#1a140a;font-size:12px;font-weight:700;display:none;align-items:center;justify-content:center;padding:0 5px}
  #fOpen i.on{display:inline-flex}
- body.fsOpen #bar>#fOpen,body.fsOpen #moreW{display:none}
- body:not(.fsOpen) #bar>:is(#fSafe,#fAll,.fw){display:none}
- body:not(.fsOpen) #tl{display:none}
+ body.fsOpen #bar>#fOpen{display:none}
+ body:not(.fsOpen) #bar>.fw{display:none}
  #qw{width:34ch}
- #moreW{display:block;position:relative}
- #moreM{position:absolute;top:calc(100% + 6px);left:0;z-index:30;min-width:250px;background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:6px;display:grid;gap:2px;box-shadow:0 12px 30px rgba(0,0,0,.5)}
- #moreM[hidden],#moreM>[hidden]{display:none!important}
- #moreM .chip{color:var(--ink);border:0;background:none;justify-content:flex-start;text-align:left;min-height:40px;font-size:14px;width:100%;border-radius:8px}
- #moreM .chip:hover,#moreM .chip:focus-visible{background:rgba(212,171,85,.14)}
  body.fsOpen #tools{border:1px solid var(--gilt);border-radius:14px;margin:6px max(2vw,14px) 10px;background:var(--bg2);padding-top:10px}
  body.fsOpen #fsHead{display:flex;align-items:center;justify-content:space-between;font-size:16px;color:var(--gilt)}
  #fsX{min-width:34px;min-height:34px;border-radius:50%;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
  body.fsOpen #fsFoot{display:flex;gap:10px;justify-content:flex-end}
  body.fsOpen #tlBox{height:80px}
 }
-@media(max-width:700px){#moreW,body.fsOpen #moreW{display:none!important}}
 
 @media(max-width:700px){
  header{padding:6px 12px;row-gap:4px!important}
@@ -612,11 +612,13 @@ body.showVisit #visit{display:flex}
  #tools{padding:8px 12px 6px;gap:6px}
  #bar{flex-wrap:nowrap}
  #qw{flex:1 1 auto;width:auto;min-width:0}
- body:not(.fsOpen) #bar>:not(#qw):not(#fOpen){display:none}
+ body:not(.fsOpen) #bar>:not(#qw):not(#fOpen):not(#fSafe):not(#fAll){display:none}
+ body:not(.fsOpen) #tl{display:none}
+ #fSafe,#fAll{padding:0 12px}
  #fOpen{display:inline-flex;align-items:center;gap:6px;min-height:42px;font-size:14px;color:#1a140a;border-color:var(--gilt)}
  #fOpen i{font-style:normal;min-width:20px;height:20px;border-radius:10px;background:var(--gilt);color:#1a140a;font-size:12px;font-weight:700;display:none;align-items:center;justify-content:center;padding:0 5px}
  #fOpen i.on{display:inline-flex}
- #rec,#tl,#countRow>:not(#count){display:none}
+ #countRow>:not(#count){display:none}
  #countRow{min-height:18px}#count{font-size:12.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0;flex:1}
  #grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px 10px;padding:4px 12px 24px}
  .tile .im{height:132px}.tile .lcb{top:100px}.tile .fav{top:98px}.tile b{font-size:13.5px}.tile small{font-size:12px}.tile .inf{bottom:52px}
@@ -637,9 +639,8 @@ body.showVisit #visit{display:flex}
  body.fsOpen .msl{max-height:46vh}
  body.fsOpen .mso{min-height:46px;font-size:15px;grid-template-columns:26px 1fr auto}
  body.fsOpen .mso input{width:20px;height:20px}
- body.fsOpen #tl,body.fsOpen #countRow{display:grid}
- body.fsOpen #rec:not([hidden]){display:grid}
- body.fsOpen #countRow{display:flex}body.fsOpen #countRow>:not(#count){display:inline-flex}body.fsOpen #countRow>#fHang[hidden]{display:none}
+ body.fsOpen #countRow{display:grid}
+ body.fsOpen #countRow{display:flex}body.fsOpen #countRow>:not(#count){display:inline-flex}
  body.fsOpen #countRow #count{display:none}
  body.fsOpen #tlBox{height:90px}
  body.fsOpen #fsFoot{display:flex;position:sticky;bottom:0;z-index:3;gap:10px;background:var(--bg);padding:10px 0 calc(10px + env(safe-area-inset-bottom));border-top:1px solid var(--line);margin-top:auto}
@@ -677,28 +678,23 @@ body.showVisit #visit{display:flex}
    <div id="tools">
     <div id="fsHead"><b>Filters</b><button type="button" id="fsX" aria-label="Close filters">✕</button></div>
     <div id="bar">
-     <div id="qw"><input id="q" type="search" placeholder="Search…" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="sug" aria-label="Search works, artists and subjects"><div id="sug" role="listbox"></div><button class="fx" type="button" data-clr="q" aria-label="Clear search">✕</button></div>
-     <button class="chip" id="fOpen" type="button" aria-haspopup="dialog" aria-expanded="false">⚙ Filters <i id="fOpenN"></i></button><span id="moreW"><button class="chip" id="fMore" type="button" aria-haspopup="true" aria-expanded="false">⋯ More</button><div id="moreM" role="group" aria-label="More tools" hidden></div></span>
+     <div id="qw"><input id="q" type="search" placeholder="Search… or several words, separated by commas" title="Type one word or name, or several separated by commas (love, Paris, van gogh) to get the best matches for all of them" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="sug" aria-label="Search works, artists and subjects"><div id="sug" role="listbox"></div><button class="fx" type="button" data-clr="q" aria-label="Clear search">✕</button></div>
+     <button class="chip" id="fOpen" type="button" aria-haspopup="dialog" aria-expanded="false">⚙ Filters <i id="fOpenN"></i></button>
      <button class="chip" id="fSafe" type="button" aria-pressed="false" title="Safe search hides nude and explicit works.">🛡 Safe search: off</button>
-     <button class="chip" id="fAll" aria-pressed="false" disabled title="Clear every filter, the timeline and the search">↺ Reset all</button>
+     <button class="chip" id="fAll" aria-pressed="false" disabled title="Clear every filter, the timeline and the search" aria-label="Reset all filters and the search">↺ Reset</button><button class="chip" id="fTl" type="button" aria-pressed="false" aria-controls="tl" title="Show or hide the timeline of dates">🕰 Timeline</button>
      <span class="fw ms" id="fwTy"><button type="button" class="msb" id="fTy" aria-haspopup="true" aria-expanded="false" aria-label="Type of work: paintings, sculpture, photographs or prints (you can pick several)">All types</button><div class="msp" id="pTy" hidden><input class="msq" type="search" placeholder="Find…" aria-label="Find in list"><div class="msl"></div></div><button class="fx" type="button" data-clr="ty" aria-label="Clear type filter">✕</button></span>
      <span class="fw ms" id="fwMv"><button type="button" class="msb" id="fMv" aria-haspopup="true" aria-expanded="false" aria-label="Movement (you can pick several)">All movements</button><div class="msp" id="pMv" hidden><input class="msq" type="search" placeholder="Find…" aria-label="Find in list"><div class="msl"></div></div><button class="fx" type="button" data-clr="mv" aria-label="Clear movement filter">✕</button></span>
      <span class="fw ms" id="fwAr"><button type="button" class="msb" id="fAr" aria-haspopup="true" aria-expanded="false" aria-label="Artist (you can pick several)">All artists</button><div class="msp" id="pAr" hidden><input class="msq" type="search" placeholder="Find…" aria-label="Find in list"><div class="msl"></div></div><button class="fx" type="button" data-clr="ar" aria-label="Clear artist filter">✕</button></span>
-     <span class="fw ms" id="fwCo"><button type="button" class="msb" id="fCo" aria-haspopup="true" aria-expanded="false" aria-label="Collection: the museum or gallery where it is normally hung (you can pick several)" title="The museum or gallery where each painting is normally hung">All collections</button><div class="msp" id="pCo" hidden><input class="msq" type="search" placeholder="Find…" aria-label="Find in list"><div class="msl"></div></div><button class="fx" type="button" data-clr="co" aria-label="Clear collection filter">✕</button></span>
      <span class="fw ms" id="fwKw"><button type="button" class="msb" id="fKw" aria-haspopup="true" aria-expanded="false" aria-label="Keyword (you can pick several)">All keywords</button><div class="msp" id="pKw" hidden><input class="msq" type="search" placeholder="Find…" aria-label="Find in list"><div class="msl"></div></div><button class="fx" type="button" data-clr="kw" aria-label="Clear keyword filter">✕</button></span>
-     <button class="chip" id="fAddMy" title="Upload a picture of your own to your account. A person checks it first and it is private to you.">⬆ Upload a picture</button><button class="chip" id="fRec" aria-pressed="false" aria-controls="rec" title="Type some words and get the paintings that match them best">✨ Find by words</button>
+     <button class="chip" id="fAddMy" title="Upload a picture of your own to your account. A person checks it first and it is private to you.">⬆ Upload a picture</button>
     </div>
-    <div id="rec" hidden>
-     <label for="rq">Type some words or names, separated by commas. We search titles, artists, descriptions and every close-up note, and show the best matches.</label>
-     <div class="recrow"><input id="rq" type="text" placeholder="love, Paris, van gogh" autocomplete="off" maxlength="200"><label class="recn">Show the top <input id="rn" type="number" min="1" max="200" value="20" inputmode="numeric" aria-label="How many paintings to show"></label><button class="btn main" id="rGo" type="button">Find</button><button class="btn" id="rClr" type="button">Clear</button></div>
-     <div id="recMsg" role="status"></div>
-    </div>
+    <div id="recMsg" role="status"></div>
     <div id="tl" aria-label="Timeline">
      <div id="tlHead"><b>Timeline</b><span id="tlTxt"></span><button id="tlReset" hidden>Reset</button></div>
      <div id="tlBox"><svg id="tlSvg" viewBox="0 0 280 40" preserveAspectRatio="none" aria-hidden="true"></svg><input type="range" id="tlA" aria-label="From year"><input type="range" id="tlB" aria-label="To year"></div>
      <div id="tlTicks" aria-hidden="true"></div>
     </div>
-    <div id="countRow"><div id="count">Loading the library…</div><label class="colw" title="Show everything, or only the paintings you have collected or changed"><span>Show</span><select id="fCol" aria-label="Show"></select></label><label class="colw" title="Which works come first"><span>Order</span><select id="fOrd" aria-label="Order"><option value="fame">Best known first</option><option value="old">Oldest first</option><option value="new">Newest first</option></select></label><button class="chip" id="fHang" title="Hang every painting that matches the filters in one of your galleries">＋ Hang all in a gallery…</button><button class="chip" id="fSc" aria-pressed="false" title="Only statues and other sculptures, which you can walk round in 3D">🗿 Statues only</button><button class="chip" id="fStudio" title="Back up or restore your favourites, notes and uploaded paintings">⚙ Backup &amp; restore</button></div>
+    <div id="countRow"><div id="count">Loading the library…</div><label class="colw" title="Show everything, or only the paintings you have collected or changed"><span>Show</span><select id="fCol" aria-label="Show"></select></label><label class="colw" title="Which works come first"><span>Sort by</span><select id="fOrd" aria-label="Sort by"><option value="old">Oldest</option><option value="new">Most recent</option><option value="fame">Best known</option><option value="added">Newest to site</option></select></label></div>
     <div id="fsFoot"><button type="button" class="btn" id="fsReset">Reset all</button><button type="button" class="btn main" id="fsApply">Show works</button></div>
    </div>
    <div id="grid"></div>
@@ -1082,7 +1078,7 @@ function renderSM(msg){const ids=Object.keys(STUDIO).filter(id=>BY[id]).sort((a,
  <p>${FAVS.size} favourite${FAVS.size===1?"":"s"} saved.</p>
  <div class="row" style="justify-content:flex-start"><button type="button" class="btn" id="smAddMy">＋ Upload a picture</button><button type="button" class="btn main" id="smExp"${ids.length||FAVS.size||myCount()?"":" disabled"}>⬇ Export everything</button><label class="btn" for="smFile" style="display:inline-flex;align-items:center;cursor:pointer">⬆ Import a file</label><input type="file" id="smFile" accept=".json,application/json" hidden><button type="button" class="btn" id="smClose" style="margin-left:auto">Close</button></div>`}
 function openSM(msg){renderSM(msg);$("sm").classList.add("show")}
-$("fStudio").onclick=()=>openSM();
+
 $("sm").addEventListener("click",e=>{const t=e.target;if(t===$("sm")||t.closest("#smClose")){$("sm").classList.remove("show");return}
  if(t.closest("#smExp")){exportStudio();return}
  if(t.closest("#smAddMy")){$("sm").classList.remove("show");openMyUploads();return}
@@ -1261,7 +1257,7 @@ const SAFE_INFO="Hides nude and explicit works: nude figures (including classica
 const sxHide=id=>SAFE&&SX.has(id);
 const sxOK=id=>!(SAFE&&SX.has(id));
 function sxGal(g){if(!SAFE||!g)return g;const c=JSON.parse(JSON.stringify(g));c.rooms=(c.rooms||[]).map(R=>Object.assign(R,{items:R.items.filter(sxOK),off:R.off?R.off.filter(sxOK):R.off}));return c}
-function updSafe(){const b=$("fSafe");if(b){const L=!!sxLockOwner();b.setAttribute("aria-pressed",SAFE);b.setAttribute("aria-disabled",L);b.textContent=L?"🔒 Safe search: locked on":"🛡 Safe search: "+(SAFE?"on":"off");b.title=(L?"Safe search is locked on for this device by an account (open My account to change it, if it is yours). ":"")+SAFE_INFO}}
+function updSafe(){const b=$("fSafe");if(b){const L=!!sxLockOwner();b.setAttribute("aria-pressed",SAFE);b.setAttribute("aria-disabled",L);b.textContent=(L?"🔒":"🛡")+" "+(SAFE||L?"On":"Off");b.setAttribute("aria-label","Safe search: "+(SAFE?"on":"off")+(L?", locked":"")+". "+SAFE_INFO);b.title="Safe search is "+(SAFE?"on":"off")+". "+(L?"It is locked on for this device by an account (open My account to change it, if it is yours). ":"")+SAFE_INFO}}
 function sxSetLock(uid){try{if(uid)localStorage.setItem("gm-safe-lock",uid);else localStorage.removeItem("gm-safe-lock")}catch(e){}if(uid&&!SAFE)setSafe(true,true);else updSafe()}
 /* an account that has the lock set puts it on this device; the owner unlocking elsewhere takes it off here */
 function sxAdopt(){const A=window.GMAcct,u=A&&A.user;if(!u)return;const on=!!(u.user_metadata&&u.user_metadata.safe_lock),own=sxLockOwner();if(on&&own!==u.id)sxSetLock(u.id);else if(!on&&own===u.id){sxSetLock(null);toast("Safe search is no longer locked")}}
@@ -1274,14 +1270,13 @@ const listWithout=ex=>LIB.filter(r=>PK.every(k=>k===ex||pass[k](r)));
 function tally(list,f){const c=new Map();for(const r of list)for(const v of f(r))c.set(v,(c.get(v)||0)+1);return c}
 const anyFilter=()=>!!(F.notes||F.my||F.fav||F.rec||F.ty.length||F.mv.length||F.ar.length||F.co.length||F.kw.length||F.q||F.det||F.mine||F.y0!==null||F.y1!==null);
 function renderFilters(){
- const ct=tally(listWithout("ty"),r=>[r.ty]),cm=tally(listWithout("mv"),r=>r.m),ca=tally(listWithout("ar"),r=>[r.a]),cc=tally(listWithout("co"),r=>[r.co||"Unknown"]),ck=tally(listWithout("kw"),r=>r.k);
+ const ct=tally(listWithout("ty"),r=>[r.ty]),cm=tally(listWithout("mv"),r=>r.m),ca=tally(listWithout("ar"),r=>[r.a]),ck=tally(listWithout("kw"),r=>r.k);
  setMS("ty","All types",TYORDER.filter(t=>ct.get(t)||F.ty.includes(t)).map(t=>[t,t,ct.get(t)||0]));
  setMS("mv","All movements",MVORDER.filter(m=>cm.get(m)||F.mv.includes(m)).map(m=>[m,mvName(m),cm.get(m)||0]));
  setMS("ar","All artists",[...new Set([...ca.keys(),...F.ar])].filter(Boolean).map(a=>[a,artLabel(a),ca.get(a)||0]).sort((x,y)=>x[1].localeCompare(y[1],"en",{sensitivity:"base"})));
- setMS("co","All collections",[...new Set([...cc.keys(),...F.co])].map(c=>[c,c,cc.get(c)||0]).sort((x,y)=>(x[0]==="Unknown")-(y[0]==="Unknown")||y[2]-x[2]||x[1].localeCompare(y[1],"en",{sensitivity:"base"})));
  setMS("kw","All keywords",[...new Set([...ck.keys(),...F.kw])].map(k=>[k,k,ck.get(k)||0]).sort((x,y)=>x[0].localeCompare(y[0],"en",{sensitivity:"base"})));
- for(const [k,id] of [["ty","fwTy"],["mv","fwMv"],["ar","fwAr"],["co","fwCo"],["kw","fwKw"]])$(id).classList.toggle("set",F[k].length>0);$("qw").classList.toggle("set",!!F.q);
- $("fSc").setAttribute("aria-pressed",F.ty.includes("Sculpture"));updCol();
+ for(const [k,id] of [["ty","fwTy"],["mv","fwMv"],["ar","fwAr"],["kw","fwKw"]])$(id).classList.toggle("set",F[k].length>0);$("qw").classList.toggle("set",!!F.q);
+ updCol();
  $("fAll").disabled=!anyFilter();
  renderTimeline()}
 // timeline
@@ -1308,14 +1303,26 @@ addEventListener("resize",()=>{if($("tlBox").clientWidth)renderTimeline()});
 $("tlReset").onclick=()=>{F.y0=F.y1=null;refresh()};
 // selects, toggles
 // multi-select dropdowns: ticking several values in one list matches any of them; different lists are combined
-const MSK={ty:["fTy","pTy","fwTy"],mv:["fMv","pMv","fwMv"],ar:["fAr","pAr","fwAr"],co:["fCo","pCo","fwCo"],kw:["fKw","pKw","fwKw"]},MSI={},MSALL={};
+const MSKEYS={ty:["def","az","n"],mv:["def","az","n"],ar:["az","n"],kw:["az","n"]},MSKL={def:"Default order",az:"A–Z",n:"Number of works"},MSS={};
+for(const k in MSKEYS)MSS[k]={key:MSKEYS[k][0],dir:1};
+function msSortUI(k){const S=MSS[k],P=$(MSK[k][1]);let h=P.querySelector(".mshead");if(!h){const q=P.querySelector(".msq");h=document.createElement("div");h.className="mshead";q.replaceWith(h);h.appendChild(q);
+  const a=document.createElement("button");a.type="button";a.className="mss key";const d=document.createElement("button");d.type="button";d.className="mss dir";h.append(a,d);
+  a.onclick=()=>{const K=MSKEYS[k];S.key=K[(K.indexOf(S.key)+1)%K.length];S.dir=1;msSortUI(k);msList(k)};
+  d.onclick=()=>{S.dir=-S.dir;msSortUI(k);msList(k)}}
+ const a=h.querySelector(".key"),d=h.querySelector(".dir"),num=S.key==="n";
+ a.textContent=S.key==="n"?"Count":S.key==="az"?"A–Z":"Default";a.title="Sort this list by: "+MSKL[S.key]+". Press to change.";a.setAttribute("aria-label","Sort this list by "+MSKL[S.key]+". Press to change.");
+ d.textContent=S.dir>0?"↓":"↑";const t=S.key==="n"?(S.dir>0?"Largest first":"Smallest first"):S.key==="az"?(S.dir>0?"A to Z":"Z to A"):(S.dir>0?"Normal direction":"Reversed");d.title=t+". Press to reverse.";d.setAttribute("aria-label",t+". Press to reverse.")}
+const MSK={ty:["fTy","pTy","fwTy"],mv:["fMv","pMv","fwMv"],ar:["fAr","pAr","fwAr"],kw:["fKw","pKw","fwKw"]},MSI={},MSALL={};
 function msLabel(k){const v=F[k];return !v.length?MSALL[k]:(k==="ar"?artLabel(v[0]):k==="mv"?mvName(v[0]):v[0])+(v.length>1?` +${v.length-1}`:"")}
 function setMS(k,all,items){MSALL[k]=all;MSI[k]=items;const b=$(MSK[k][0]);b.textContent=msLabel(k);b.classList.toggle("on",F[k].length>0);b.title=F[k].length>1?F[k].map(v=>k==="ar"?artLabel(v):k==="mv"?mvName(v):v).join(", "):"";if(!$(MSK[k][1]).hidden)msList(k)}
 function msList(k){const P=$(MSK[k][1]),q=P.querySelector(".msq").value.trim().toLowerCase(),L=P.querySelector(".msl"),st=L.scrollTop;
- const rows=(MSI[k]||[]).filter(([v,l])=>!q||l.toLowerCase().includes(q));
+ let rows=(MSI[k]||[]).filter(([v,l])=>!q||l.toLowerCase().includes(q));
+ {const S=MSS[k],cmp=(a,b)=>a[1].localeCompare(b[1],"en",{sensitivity:"base"});
+  if(S.key==="az")rows=rows.slice().sort(cmp);else if(S.key==="n")rows=rows.slice().sort((a,b)=>b[2]-a[2]||cmp(a,b));
+  if(S.dir<0)rows=rows.slice().reverse()}
  L.innerHTML=(F[k].length?`<div class="msh">${F[k].length} selected. Tick more to add to them.</div>`:`<div class="msh">Tick one or more.</div>`)+rows.map(([v,l,n])=>`<label class="mso${n?"":" zero"}"><input type="checkbox" value="${esc(v)}"${F[k].includes(v)?" checked":""}><span>${esc(l)}</span><em>${n}</em></label>`).join("")||`<div class="msh">Nothing matches.</div>`;L.scrollTop=st}
 function msOpen(k,on){for(const j in MSK){const P=$(MSK[j][1]);const o=j===k&&on;P.hidden=!o;$(MSK[j][0]).setAttribute("aria-expanded",o)}if(on){msList(k);const q=$(MSK[k][1]).querySelector(".msq");if(innerWidth>700)q.focus()}}
-for(const k in MSK){$(MSK[k][0]).onclick=()=>msOpen(k,$(MSK[k][1]).hidden);
+for(const k in MSK){msSortUI(k);$(MSK[k][0]).onclick=()=>msOpen(k,$(MSK[k][1]).hidden);
  $(MSK[k][1]).querySelector(".msq").oninput=()=>msList(k);
  $(MSK[k][1]).addEventListener("change",e=>{const c=e.target;if(!c.matches("input[type=checkbox]"))return;const i=F[k].indexOf(c.value);if(c.checked&&i<0)F[k].push(c.value);else if(!c.checked&&i>=0)F[k].splice(i,1);refresh()})}
 document.addEventListener("pointerdown",e=>{if(!e.target.closest(".ms"))msOpen(null,false)});
@@ -1328,18 +1335,11 @@ $("fOpen").onclick=()=>fsSet(true);$("fsX").onclick=$("fsApply").onclick=()=>fsS
 for(const k in MSK)$(MSK[k][0]).addEventListener("click",()=>{if(document.body.classList.contains("fsOpen"))setTimeout(()=>{const P=$(MSK[k][1]);if(!P.hidden)$(MSK[k][2]).scrollIntoView({block:"start",behavior:"smooth"})},30)});
 addEventListener("keydown",e=>{if(e.key==="Escape"&&document.body.classList.contains("fsOpen"))fsSet(false)});
 matchMedia("(min-width:701px)").addEventListener("change",e=>{if(e.matches)fsSet(false)});
-/* wide screens: the occasional tools live in the More menu; on phones they stay in the Filters sheet */
-{const mm=$("moreM"),mb=$("fMore"),ids=["fAddMy","fRec","fHang","fSc","fStudio"],els=ids.map($),home=els.map(e=>e.parentNode);
- const place=wide=>{els.forEach((e,i)=>wide?mm.appendChild(e):home[i].appendChild(e));if(!wide)moreSet(false)};
- function moreSet(o){mm.hidden=!o;mb.setAttribute("aria-expanded",o)}
- mb.onclick=e=>{e.stopPropagation();moreSet(mm.hidden)};mm.addEventListener("click",e=>{if(e.target.closest("button"))moreSet(false)});
- document.addEventListener("click",e=>{if(!mm.hidden&&!e.target.closest("#moreW"))moreSet(false)});
- addEventListener("keydown",e=>{if(e.key==="Escape")moreSet(false)});
- const q=matchMedia("(min-width:701px)");place(q.matches);q.addEventListener("change",e=>place(e.matches))}
+/* timeline: a button in the toolbar pops it open and shut */
+function tlSet(o){document.body.classList.toggle("tlOpen",o);$("fTl").setAttribute("aria-pressed",o);$("fTl").textContent=o?"🕰 Hide timeline":"🕰 Timeline";if(o)requestAnimationFrame(()=>renderTimeline())}
+$("fTl").onclick=()=>tlSet(!document.body.classList.contains("tlOpen"));
 
-$("fHang").onclick=()=>openHang(gridList.map(r=>r.id));
 $("fSafe").onclick=()=>setSafe(!SAFE);updSafe();
-$("fSc").onclick=()=>{const i=F.ty.indexOf("Sculpture");if(i<0)F.ty.push("Sculpture");else F.ty.splice(i,1);refresh()};
 const COLS=[["","All works"],["fav","♥ My favourites"],["up","⬆ My uploads"],["notes","✎ With my own notes"],["gal","In the gallery I am designing"]];
 const colOf=()=>F.fav?"fav":F.my?"up":F.notes?"notes":F.mine?"gal":"";
 function setCol(v){F.fav=v==="fav";F.my=v==="up";F.notes=v==="notes";F.mine=v==="gal";refresh()}
@@ -1347,8 +1347,8 @@ function updCol(){const sel=$("fCol");if(!sel)return;const n={fav:[...FAVS].filt
  const sig=JSON.stringify(n)+colOf();if(sel.dataset.sig===sig)return;sel.dataset.sig=sig;sel.innerHTML=COLS.map(([v,l])=>`<option value="${v}"${colOf()===v?" selected":""}>${l}${v?` (${n[v]})`:""}</option>`).join("");sel.classList.toggle("set",!!colOf())}
 $("fCol").onchange=e=>setCol(e.target.value);
 
-document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-clr]");if(!b)return;const k=b.dataset.clr;F[k]=Array.isArray(F[k])?[]:"";if(k==="q"){$("q").value="";hideSug()}refresh();if(k==="q")$("q").focus()});
-$("fAll").onclick=()=>{F.rec=null;$("rq").value="";Object.assign(F,{notes:false,my:false,fav:false,ty:[],mv:[],ar:[],co:[],kw:[],y0:null,y1:null,det:false,mine:false,q:""});$("q").value="";hideSug();refresh()};
+document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-clr]");if(!b)return;const k=b.dataset.clr;F[k]=Array.isArray(F[k])?[]:"";if(k==="q"){$("q").value="";F.rec=null;hideSug()}refresh();if(k==="q")$("q").focus()});
+$("fAll").onclick=()=>{F.rec=null;Object.assign(F,{notes:false,my:false,fav:false,ty:[],mv:[],ar:[],co:[],kw:[],y0:null,y1:null,det:false,mine:false,q:""});$("q").value="";hideSug();refresh()};
 // search with suggestions
 let SUG=[],sugI=-1;
 function hideSug(){$("sug").classList.remove("show");$("q").setAttribute("aria-expanded","false");sugI=-1}
@@ -1374,7 +1374,10 @@ function pickSug(x){hideSug();$("q").value="";F.q="";
  if(x.type==="ti"){openLC(x.v,-1);refresh();return}
  const L=x.type==="ar"?F.ar:x.type==="ty"?F.ty:x.type==="mv"?F.mv:x.type==="co"?F.co:F.kw;if(!L.includes(x.v))L.push(x.v);refresh()}
 function moveSug(d){const b=[...$("sug").querySelectorAll("button")];if(!b.length)return;sugI=(sugI+d+b.length)%b.length;b.forEach((e,i)=>e.classList.toggle("on",i===sugI));b[sugI].scrollIntoView({block:"nearest"})}
-$("q").oninput=e=>{F.q=e.target.value.trim().toLowerCase();showSug();refresh()};
+$("q").oninput=e=>{const v=e.target.value;
+ /* several words separated by commas: rank every painting by how many of the words it matches */
+ if(/[,;]/.test(v)){const terms=recTerms(v);F.q="";hideSug();F.rec=terms.length?{terms,n:1e9,found:0}:null}
+ else{F.rec=null;F.q=v.trim().toLowerCase();showSug()}refresh()};
 $("q").onfocus=()=>{if($("q").value)showSug()};
 $("q").onkeydown=e=>{if(e.key==="ArrowDown"){e.preventDefault();moveSug(1)}else if(e.key==="ArrowUp"){e.preventDefault();moveSug(-1)}else if(e.key==="Enter"){const b=$("sug").querySelectorAll("button")[sugI];if(b){e.preventDefault();pickSug(SUG[+b.dataset.i])}else hideSug()}else if(e.key==="Escape")hideSug()};
 $("sug").onmousedown=e=>{const b=e.target.closest("button");if(b){e.preventDefault();pickSug(SUG[+b.dataset.i])}};
@@ -1392,7 +1395,7 @@ function fameRank(){const norm=t=>String(t||"").normalize("NFD").replace(/[\u030
  for(const r of LIB)if(/^unknown/i.test(r.a||""))r.fk=2e5+(+r.yr||1800)}
 let BROWSE_ORD="fame";try{BROWSE_ORD=localStorage.getItem("gm-ord")||"fame"}catch(e){}
 $("fOrd").value=BROWSE_ORD;$("fOrd").onchange=e=>{BROWSE_ORD=e.target.value;try{localStorage.setItem("gm-ord",BROWSE_ORD)}catch(_){}renderGrid(true)};
-function orderList(l){if(BROWSE_ORD==="old")return l.slice().sort((a,b)=>a.yr-b.yr);if(BROWSE_ORD==="new")return l.slice().sort((a,b)=>b.yr-a.yr);return l.slice().sort((a,b)=>(a.fk??1e5)-(b.fk??1e5)||a.yr-b.yr)}
+function orderList(l){if(BROWSE_ORD==="added")return l.slice().sort((a,b)=>(b.ix??0)-(a.ix??0));if(BROWSE_ORD==="old")return l.slice().sort((a,b)=>a.yr-b.yr);if(BROWSE_ORD==="new")return l.slice().sort((a,b)=>b.yr-a.yr);return l.slice().sort((a,b)=>(a.fk??1e5)-(b.fk??1e5)||a.yr-b.yr)}
 let gridList=[],gridN=0;const CHUNK=120;
 function renderChips(){}
 function tileHTML(r){const k=roomOfItem(r.id);return `<button class="tile${k>=0?" on":""}" data-id="${r.id}" aria-label="${esc(r.t)} by ${esc(r.a||"unknown artist")}${k>=0?", in room "+(k+1):""}"><div class="im"><img src="${th(r.id)}" alt="" loading="lazy" decoding="async"></div>${r.u?`<span class="mineb">Mine</span>`:""}${k>=0?`<span class="badge">Room ${k+1}</span>`:""}<span class="fav${isFav(r.id)?" on":""}" data-fav="1" role="button" aria-pressed="${isFav(r.id)}" aria-label="${isFav(r.id)?"Remove from favourites":"Add to favourites"}" title="${isFav(r.id)?"Remove from favourites":"Add to favourites"}">${isFav(r.id)?"♥":"♡"}</span><span class="add" data-add="1" role="button" title="${k>=0?"Take down":"Hang in the selected room"}">${k>=0?"−":"+"}</span><span class="inf" data-inf="1" aria-hidden="true">i</span>${NOTES[r.id]?`<span class="lcb" data-lc="1" role="button" aria-label="Look closer">✦ ${NOTES[r.id].spots.length}</span>`:""}<b>${esc(r.t)}</b><small>${esc(r.a||"Unknown artist")}${r.yr<0?" · "+yrText(r.yr):r.y?" · "+esc(r.y):""}</small>${RECINFO.has(r.id)?`<small class="why">Matches: ${esc(RECINFO.get(r.id).join(", "))}</small>`:""}</button>`}
@@ -1409,18 +1412,13 @@ function recRank(list){const terms=F.rec.terms,res=RECINFO=new Map(),res2=[];
   if(hits.length){sc+=hits.length*hits.length*4;res.set(r.id,hits);res2.push([r,sc])}}
  res2.sort((a,b)=>b[1]-a[1]||a[0].yr-b[0].yr);F.rec.found=res2.length;return res2.slice(0,F.rec.n).map(x=>x[0])}
 let RECINFO=new Map();
-function recGo(){const terms=recTerms($("rq").value);if(!terms.length){$("recMsg").textContent="Type at least one word first.";return}
- const n=Math.max(1,Math.min(200,Math.round(+$("rn").value)||20));$("rn").value=n;F.rec={terms,n,found:0};refresh()}
-$("fRec").onclick=()=>{const o=$("rec").hidden;$("rec").hidden=!o;$("fRec").setAttribute("aria-pressed",o);if(o)$("rq").focus()};
-$("rGo").onclick=recGo;$("rClr").onclick=()=>{F.rec=null;$("rq").value="";refresh()};$("rq").onkeydown=e=>{if(e.key==="Enter"){e.preventDefault();recGo()}};$("rn").onkeydown=e=>{if(e.key==="Enter"){e.preventDefault();recGo()}};
 function renderGrid(reset){updCol();
  gridList=LIB.filter(matches);if(F.rec)gridList=recRank(gridList);else{RECINFO=new Map();gridList=orderList(gridList)}
- $("recMsg").textContent=F.rec?(gridList.length?`Showing the best ${gridList.length} of ${F.rec.found} painting${F.rec.found===1?"":"s"} that mention ${F.rec.terms.map(t=>"“"+t+"”").join(", ")}. Matching more of your words ranks higher.`:"Nothing matches those words with the filters you have set. Try other words or press Reset all."):"";const g=$("grid");
+ $("recMsg").textContent=F.rec?(gridList.length?`Showing the best ${gridList.length} of ${F.rec.found} painting${F.rec.found===1?"":"s"} that mention ${F.rec.terms.map(t=>"“"+t+"”").join(", ")}. Matching more of your words ranks higher. Clear the commas to search normally.`:"Nothing matches those words with the filters you have set. Try other words or press Reset."):"";const g=$("grid");
  if(reset){gridN=CHUNK;g.scrollTop=0}else gridN=Math.max(gridN,CHUNK);
  gridN=Math.min(gridN,gridList.length);const st=g.scrollTop;
  const bits=[];if(F.notes)bits.push("works you have written notes for");if(F.mine)bits.push("works in your gallery");if(F.my)bits.push("your uploads");if(F.ty.length)bits.push(F.ty.join(" or ").toLowerCase());if(F.fav)bits.push("your favourites");if(F.rec)bits.unshift(`best matches for “${F.rec.terms.join(", ")}”`);if(F.q)bits.push(`matching “${F.q}”`);if(F.mv.length)bits.push(F.mv.map(mvName).join(" or "));if(F.ar.length)bits.push(F.ar.map(artLabel).join(" or "));if(F.co.length)bits.push(F.co.join(" or "));if(F.kw.length)bits.push(F.kw.join(" or "));if(F.y0!==null||F.y1!==null)bits.push($("tlTxt").textContent);
  $("count").textContent=`${gridList.length} work${gridList.length===1?"":"s"}`+(bits.length?" · "+bits.join(" · "):"");
- {const h=$("fHang"),n=gridList.length;h.hidden=!n;h.textContent=n>CAP?`＋ Hang the first ${CAP} of these ${n} in a gallery…`:n===1?"＋ Hang this one in a gallery…":`＋ Hang all ${n} in a gallery…`}
  fsUpd();
  g.innerHTML=gridList.slice(0,gridN).map(tileHTML).join("")||`<div class="empty" style="grid-column:1/-1">No works match. Try loosening a filter, or press “All”.</div>`;g.scrollTop=st}
 $("grid").addEventListener("scroll",()=>{const g=$("grid");if(gridN<gridList.length&&g.scrollTop+g.clientHeight>g.scrollHeight-700){const a=gridN;gridN=Math.min(gridList.length,gridN+CHUNK);g.insertAdjacentHTML("beforeend",gridList.slice(a,gridN).map(tileHTML).join(""))}},{passive:true});
@@ -3453,7 +3451,7 @@ function accApply(rec){const old=BY[rec.id];if(old){const i=LIB.indexOf(old);if(
  MURL[rec.id]=rec.full;MTH[rec.id]=TH[rec.id]=rec.thumb||rec.full;delete IMU[rec.id];
  const yr=new Date(rec.added||Date.now()).getFullYear(),a=rec.a||"";
  const r={id:rec.id,t:rec.t,a,d:"",u:true,acc:true,p:"My uploads",c:["My uploads"],md:[],g:[],ar:rec.ar>0?+rec.ar.toFixed(4):1,yr,y:"",m:["My uploads"],k:["my upload"],sc:false,ty:"Paintings",mrec:{added:rec.added}};
- r.s=[r.t,r.a,"my uploads","mine"].join(" ").toLowerCase();BY[r.id]=r;LIB.push(r);return r}
+ r.s=[r.t,r.a,"my uploads","mine"].join(" ").toLowerCase();r.ix=1e6+LIB.length;BY[r.id]=r;LIB.push(r);return r}
 // remove the uploads from the page only; galleries keep their ids so a picture reappears when the account does
 function accDrop(){for(let i=LIB.length-1;i>=0;i--){const r=LIB[i];if(r.acc){LIB.splice(i,1);delete BY[r.id];delete TH[r.id];delete MURL[r.id];delete MTH[r.id];delete IMU[r.id]}}}
 let ACCSYNC=0,ACCAT=0;
@@ -3484,7 +3482,7 @@ fetch("library.json",{cache:"no-cache"}).then(r=>r.json()).then(async data=>{
  const jget=(u,d)=>fetch(u,{cache:"no-cache"}).then(r=>r.json()).catch(()=>d);
  const [intr,tg,cod,fam,gal,sch,sxl]=await Promise.all([jget("intros.json",INTROS),jget("tags.json",{}),jget("collections.json",{}),jget("fame.json",{}),fetch("galleries.json").then(r=>r.ok?r.json():[]).catch(()=>[]),jget("school.json",null),jget("sensitive.json",[])]);
  SX=new Set(Array.isArray(sxl)?sxl:[]);INTROS=intr;TAGS=tg;CODATA=cod;FAMEW=fam;
- LIB=data.paintings;for(const r of LIB)if(r.a&&ARTALIAS[r.a])r.a=ARTALIAS[r.a];STARTERS=gal;if(!STARTERS.length)STARTERS=data.starters||[];$("q").placeholder="Search…";
+ LIB=data.paintings;LIB.forEach((r,i)=>{r.ix=i});for(const r of LIB)if(r.a&&ARTALIAS[r.a])r.a=ARTALIAS[r.a];STARTERS=gal;if(!STARTERS.length)STARTERS=data.starters||[];$("q").placeholder="Search… or several words, separated by commas";
  for(const r of LIB){BY[r.id]=r;if(r.a&&!BY_ARTIST[r.a])BY_ARTIST[r.a]={ab:r.ab,ad:r.ad};r.y=(String(r.d||"").match(/\d{3,4}/)||[""])[0];{const t=TAGS[r.id]||{};r.yr=t.y??1800;r.m=t.m||[];r.sc=r.k==="s";r.k=r.sc?["sculpture","statue","3D",...(t.k||[])]:(t.k||[])}r.ty=typeOf(r);r.s=[r.t,r.a,r.p,...r.m,...(r.md||[]),...r.k,...(r.mv||[]),...(r.dp||[]),...(r.g||[]),...(r.c||[]),r.d].join(" ").toLowerCase()}
  for(const r of LIB)TH[r.id]=THDIR+r.id+".webp";
  /* The sample school gallery (school.json) is a closed set: its pictures are looked up by id (BY, TH) so the walk-through,
@@ -3513,7 +3511,7 @@ fetch("library.json",{cache:"no-cache"}).then(r=>r.json()).then(async data=>{
  else{try{if(sessionStorage.getItem("gm-walk")==="1"&&G.rooms.some(r=>r.items.length)){openWalk(G,false);$("walk").classList.remove("intro");$("wIntro").classList.add("gone");W3&&W3.entered()}}catch(e){}}
 }).catch(()=>{$("count").textContent="The library could not be loaded. Try reloading the page."});
 /* bridge for the "My account" view (account-page.js), which loads as a separate script outside this block */
-window.GMPage={setTab,starters:()=>STARTERS,by:()=>BY,th:()=>TH,renderVisit:()=>renderVisit(),
+window.GMPage={openBackup:()=>openSM(),setTab,starters:()=>STARTERS,by:()=>BY,th:()=>TH,renderVisit:()=>renderVisit(),
  copyGallery(i,o){const src=GALS[i];if(!src)return false;if(GALS.length>=12){toast("That is the most galleries you can keep. Delete one first.");return false}
   const c=JSON.parse(JSON.stringify(src));c.gid=newGid();c.forN=String(o.forN||"").slice(0,80);c.fromN=String(o.fromN||"").slice(0,80);c.ded=String(o.ded||"").slice(0,200);GALS[AI]=G;GALS.push(c);save();renderGalSw();toast("Copied. The title is unchanged.");return true},
  shareGallery(i){setActive(i);if(!gcnt(G)){toast("Hang a painting in this gallery first.");return}$("shareBtn").onclick()},uploads:()=>LIB.filter(r=>r.u).sort((a,b)=>((b.mrec&&b.mrec.added)||0)-((a.mrec&&a.mrec.added)||0)),
