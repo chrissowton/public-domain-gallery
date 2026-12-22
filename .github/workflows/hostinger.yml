@@ -103,7 +103,7 @@ jobs:
         run: bash scripts/ftp_diagnose.sh
       - name: Upload
         if: steps.check.outputs.skip != 'true' && !inputs.diagnose && !inputs.zip_only
-        timeout-minutes: 40
+        timeout-minutes: 90
         env:
           H: ${{ secrets.HOSTINGER_FTP_HOST }}
           U: ${{ secrets.HOSTINGER_FTP_USER }}
