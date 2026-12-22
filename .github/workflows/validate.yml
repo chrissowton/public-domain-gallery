@@ -3,7 +3,20 @@ name: Validate painting library
 # Fails the run if any painting lacks an image, notes, hotspots, a unique id,
 # a source or a public-domain basis, or if a hotspot lies outside its image.
 on:
+  # Runs on pull requests and on release, not on every work-in-progress branch.
+  # Branches pushed by the computer download lane hold data without notes until
+  # the notes are written, and should not show a red cross before then.
+  pull_request:
+    branches: [release]
+    paths:
+      - "app/library.json"
+      - "app/notes.json"
+      - "library/img/**"
+      - "library/thumb/**"
+      - "app/galleries.json"
+      - "scripts/validate_library.py"
   push:
+    branches: [release]
     paths:
       - "app/library.json"
       - "app/notes.json"
