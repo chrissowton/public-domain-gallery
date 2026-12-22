@@ -6,7 +6,7 @@ the full manifest to _site/deploy-manifest.json (uploaded last, after everything
 has gone up, so a half-finished deploy is simply redone next time).
 The live manifest is read over HTTPS; if it is missing, every file counts as changed.
 """
-import functools, hashlib, json, os, sys, time, urllib.parse, urllib.request
+import urllib.error, functools, hashlib, json, os, sys, time, urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
 MANIFEST = "deploy-manifest.json"
@@ -41,13 +41,26 @@ def main(site, out, skip_images, marker_only=False):
         with open(out, "w") as f: f.write("")
         with open(os.path.join(site, MANIFEST), "w") as f: json.dump({"files": files}, f, separators=(",", ":"))
         print("marker only: nothing to upload except the manifest and version.json"); return
-    try:
-        req = urllib.request.Request(LIVE + "?cb=%d" % int.from_bytes(os.urandom(3), "big"), headers={"Cache-Control": "no-cache"})
-        live = json.load(urllib.request.urlopen(req, timeout=30))["files"]
-        print("live manifest:", len(live), "files")
-    except Exception as e:
-        live = {}
-        print("no live manifest (%s): treating every file as changed" % e)
+    live = {}
+    last = None
+    for attempt in range(6):   # the runner's network can drop out for a moment; retry before giving up
+        try:
+            req = urllib.request.Request(LIVE + "?cb=%d" % int.from_bytes(os.urandom(3), "big"), headers={"Cache-Control": "no-cache"})
+            live = json.load(urllib.request.urlopen(req, timeout=30))["files"]
+            print("live manifest:", len(live), "files")
+            break
+        except urllib.error.HTTPError as e:
+            last = e
+            if e.code == 404: break          # genuinely no manifest yet
+            time.sleep(20)
+        except Exception as e:
+            last = e
+            time.sleep(20)
+    else:
+        # Network trouble, not a missing manifest: probing 23,000 files would hang for hours, so stop here and let the deploy be re-run.
+        print("could not reach the live site (%s) after 6 tries; stopping so the deploy can be re-run" % last)
+        sys.exit(1)
+    if not live: print("no live manifest (%s): checking the live site file by file" % last)
     if not live:
         # No manifest yet: ask the live site for each file and keep only those that differ or are missing.
         def same(rel):
