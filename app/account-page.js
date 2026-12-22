@@ -165,6 +165,10 @@
     return `<section aria-labelledby="apSf"><div class="sh"><h3 id="apSf">Safe search</h3></div><div class="ap-card"><p>${body}</p><p style="font-size:13px">It hides about 2% of the library: nudity (including classical and religious scenes) and anything tagged erotic. It does not filter violence.</p>${btn ? `<div class="ap-btns">${btn}</div>` : ""}${!sf.owner && !u ? `<div class="ap-btns"><button class="btn" type="button" data-ap="signin">Sign in</button></div>` : ""}</div></section>`;
   }
 
+  function backupHTML() {
+    return `<section aria-labelledby="apBk"><div class="sh"><h3 id="apBk">Backup and restore</h3></div><div class="ap-card"><p>Keep a copy of your favourites, notes and hotspots, or move them to another device. Export saves a file; Import adds one back.</p><div class="ap-btns"><button class="btn" type="button" data-ap="backup">⚙ Backup and restore…</button></div></div></section>`;
+  }
+
   function dangerHTML() {
     const a = A(); if (!a || !a.user) return "";
     return `<section aria-labelledby="apDz"><div class="sh"><h3 id="apDz">Sign out and account</h3></div>
@@ -204,7 +208,7 @@ ${gals ? `<div class="ap-btns" style="margin-top:14px"><button class="btn" type=
 <section id="apFg" aria-labelledby="apFgT"><div class="sh"><h3 id="apFgT">Favourite galleries</h3><p>${fg}</p></div>${favGalsHTML()}</section>
 <section id="apUp" aria-labelledby="apUpT"><div class="sh"><h3 id="apUpT">My uploads</h3></div><div id="apSlotUploads" data-slot="uploads"></div></section>
 <section id="apNotes" aria-labelledby="apNT"><div class="sh"><h3 id="apNT">My notes</h3><p>${noteIds.length}</p></div><p class="sub">Introductions and hotspots you have written or changed.</p>${notesHTML(noteIds)}</section>
-${slotsHTML()}${safeHTML()}${dangerHTML()}</div>`;
+${backupHTML()}${slotsHTML()}${safeHTML()}${dangerHTML()}</div>`;
     host.scrollTop = keep;
     const S = window.GM_ACCT_SLOTS || {};
     try { if (S.membership) S.membership(document.getElementById("apSlotMember"), a); if (S.uploads) S.uploads(document.getElementById("apSlotUploads"), a); } catch (e) { console.warn(e); }
@@ -264,6 +268,7 @@ ${slotsHTML()}${safeHTML()}${dangerHTML()}</div>`;
       case "scopy": { const l = p.sentLink(p.sent()[i].code); (navigator.clipboard ? navigator.clipboard.writeText(l) : Promise.reject()).then(() => p.toast("Link copied"), () => p.toast("Could not copy the link")); break; }
       case "sdel": p.sentRemove(i); renderAcctPage(); break;
       case "safeon": case "safeoff": { const on = b.dataset.ap === "safeon"; b.disabled = true; a.setSafeLock(on).then((err) => { if (err) { p.toast("Could not change the lock: " + err); b.disabled = false; return; } p.setSafeLock(on ? a.user.id : null); p.toast(on ? "Safe search is locked on" : "Safe search is unlocked"); renderAcctPage(); }); break; }
+      case "backup": if (p.openBackup) p.openBackup(); break;
       case "browse": p.setTab("lib"); break;
       case "visit": p.setTab("visit"); break;
     }
