@@ -43,6 +43,17 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install pillow
+      - name: Check the FTP login works (fail in the first minute, not after the build)
+        if: ${{ !inputs.zip_only }}
+        timeout-minutes: 3
+        env:
+          H: ${{ secrets.HOSTINGER_FTP_HOST }}
+          U: ${{ secrets.HOSTINGER_FTP_USER }}
+          P: ${{ secrets.HOSTINGER_FTP_PASSWORD }}
+        run: |
+          sudo apt-get install -y lftp >/dev/null
+          timeout 120 lftp -u "$U","$P" -e "set ftp:ssl-force true; set ssl:check-hostname no; set net:max-retries 2; set net:timeout 20; set cmd:fail-exit true; cls -1; bye" "$H" >/dev/null || { echo "::error::Could not log in to the Hostinger FTP account (host, user or password secret wrong, or the host is down)."; exit 1; }
+          echo "FTP login works"
       - run: python scripts/build_pages.py
       - run: python scripts/check_site.py _site
       - name: Build search-engine pages (artists, paintings, sitemap, robots)
@@ -119,10 +130,17 @@ jobs:
         if: steps.check.outputs.skip != 'true' && !inputs.diagnose && !inputs.zip_only
         run: |
           want=$(cat _site/version.json)
+          reached=false
           for i in 1 2 3 4 5 6; do
-            got=$(curl -fsS -H 'Cache-Control: no-cache' "https://makeyourown.gallery/version.json?cb=$(date +%s)" || true)
+            got=$(curl -fsS --max-time 30 -H 'Cache-Control: no-cache' "https://makeyourown.gallery/version.json?cb=$(date +%s)" || true)
+            if [ -n "$got" ]; then reached=true; fi
             if [ "$got" = "$want" ]; then echo "Live site matches: $got"; exit 0; fi
             echo "Attempt $i: live=[$got] expected=[$want]"; sleep 20
           done
+          if [ "$reached" = false ]; then
+            # The runner cannot reach the site over the web at all (seen on 22 Dec); the upload itself finished, so do not show a red failure.
+            echo "::warning::The upload finished, but this runner could not reach makeyourown.gallery to double-check it. Look at the site to confirm."
+            exit 0
+          fi
           echo "::error::Live site does not match this build. The upload went to the wrong folder or was incomplete."
           exit 1
