@@ -47,7 +47,7 @@ sp(0.18,0.62,0.08,"The bay","A harbour with a tower and ships lies at the left."
 
 N['Q26706190']=dict(src=[["Wikidata: A Dutch Ship coming to Anchor", "https://www.wikidata.org/wiki/Q26706190"]],about="A Dutch Ship Coming to Anchor is an oil painting of 1657 by Willem van de Velde the Younger, about 55 by 62 centimetres, in the National Gallery. A tall Dutch ship, with sails being taken in, rides on a calm sea at the left, with smaller boats around it and more vessels on the right.\nGreat white clouds fill the upper two-thirds of the picture, and the calm water shows their reflections.",spots=[
 sp(0.28,0.7,0.12,"The Dutch ship","The ship has its sails partly furled as it comes to anchor."),
-sp(0.88,0.8,0.08,"The ships at the right","Two more ships sit on the horizon at the right."),
+sp(0.88,0.8,0.08,"The distant ships","Two more ships sit on the horizon at the right."),
 sp(0.4,0.3,0.15,"The clouds","Large cumulus clouds rise over the calm sea."),
 sp(0.1,0.8,0.06,"The small boats","Small sailing boats lie at the left.")])
 

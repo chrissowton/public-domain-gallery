@@ -10,7 +10,7 @@ sp(0.55,0.8,0.12,"The striped field","Fields in diagonal green and brown stripes
 N['Q3948029']=dict(src=[["Wikidata: Saint Vincent Ferrer", "https://www.wikidata.org/wiki/Q3948029"]],about="Saint Vincent Ferrer is a tall oil painting on panel of 1472 by Francesco del Cossa, about 153 by 60 centimetres, in the National Gallery. The Dominican saint stands in a black and white habit and holds up an open book in his left hand and a raised finger with the other.\nA halo hangs behind his head, a small scene of figures appears in the arched top, and he stands on a red cloth in front of a view of architecture.",spots=[
 sp(0.8,0.37,0.06,"The open book","He holds an open book up at the right."),
 sp(0.5,0.62,0.15,"The black habit","The saint's black cloak falls in long straight folds."),
-sp(0.5,0.14,0.12,"The scene at the top","A group of small figures fills the arched top of the panel."),
+sp(0.5,0.14,0.12,"The small scene","A group of small figures fills the arched top of the panel."),
 sp(0.5,0.9,0.07,"The red cloth","A red cloth with a patterned edge covers the base he stands on.")])
 
 N['Q3842548']=dict(src=[["Wikidata: The Virgin and Child with Saints Francis and Sebastian", "https://www.wikidata.org/wiki/Q3842548"]],about="The Virgin and Child with Saints Francis and Sebastian is a large panel in tempera and gold of 1491 by Carlo Crivelli, about 175 by 151 centimetres, in the National Gallery. The Virgin sits on a throne with the Child on her knee, between Saint Francis in a brown habit at the left and Saint Sebastian, nearly nude and pierced by arrows, at the right.\nGold-patterned cloth hangs behind the throne and apples and fruit decorate the architecture above. A small kneeling donor in black is at the lower left.",spots=[
