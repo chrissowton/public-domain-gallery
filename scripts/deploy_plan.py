@@ -24,6 +24,22 @@ def sha1(path):
 print = functools.partial(print, flush=True)  # show progress in the Actions log as it happens
 
 
+def ftp_manifest():
+    """Fetch deploy-manifest.json from the FTP account (env H, U, P, D as in ftp_upload.sh)."""
+    import subprocess, tempfile
+    H, U, P, D = (os.environ.get(k) for k in ("H", "U", "P", "D"))
+    if not (H and U and P): raise RuntimeError("no FTP settings in the environment")
+    tls = os.environ.get("FTP_TLS", "true")
+    out = os.path.join(tempfile.mkdtemp(), MANIFEST)
+    cmd = ("set ftp:ssl-force %s; set ssl:check-hostname no; set net:max-retries 3; set net:timeout 20; set cmd:fail-exit true; "
+           'get -O "%s" "%s/%s"; bye') % (tls, os.path.dirname(out), D or ".", MANIFEST)
+    r = subprocess.run(["lftp", "-u", "%s,%s" % (U, P), "-e", cmd, H], capture_output=True, timeout=120)
+    if r.returncode != 0 or not os.path.exists(out):
+        if b"No such file" in r.stderr or b"550" in r.stderr: return {}   # no manifest on the server yet
+        raise RuntimeError("lftp failed (%d)" % r.returncode)
+    return json.load(open(out))["files"]
+
+
 def main(site, out, skip_images, marker_only=False):
     t0 = time.time()
     files = {}
@@ -43,23 +59,29 @@ def main(site, out, skip_images, marker_only=False):
         print("marker only: nothing to upload except the manifest and version.json"); return
     live = {}
     last = None
-    for attempt in range(6):   # the runner's network can drop out for a moment; retry before giving up
+    got = False
+    for attempt in range(3):   # the runner's network can drop out for a moment; retry before falling back
         try:
             req = urllib.request.Request(LIVE + "?cb=%d" % int.from_bytes(os.urandom(3), "big"), headers={"Cache-Control": "no-cache"})
-            live = json.load(urllib.request.urlopen(req, timeout=30))["files"]
-            print("live manifest:", len(live), "files")
+            live = json.load(urllib.request.urlopen(req, timeout=20))["files"]
+            print("live manifest:", len(live), "files"); got = True
             break
         except urllib.error.HTTPError as e:
             last = e
-            if e.code == 404: break          # genuinely no manifest yet
-            time.sleep(20)
+            if e.code == 404: got = True; break    # genuinely no manifest yet
+            time.sleep(10)
         except Exception as e:
             last = e
-            time.sleep(20)
-    else:
-        # Network trouble, not a missing manifest: probing 23,000 files would hang for hours, so stop here and let the deploy be re-run.
-        print("could not reach the live site (%s) after 6 tries; stopping so the deploy can be re-run" % last)
-        sys.exit(1)
+            time.sleep(10)
+    if not got:
+        # The host sometimes refuses connections from the GitHub runners over HTTPS while FTP still works,
+        # so read the manifest from the FTP account instead.
+        try:
+            live = ftp_manifest()
+            print("live manifest (via FTP):", len(live), "files"); got = True
+        except Exception as e:
+            print("could not read the live manifest over HTTPS (%s) or FTP (%s); stopping so the deploy can be re-run" % (last, e))
+            sys.exit(1)
     if not live: print("no live manifest (%s): checking the live site file by file" % last)
     if not live:
         # No manifest yet: ask the live site for each file and keep only those that differ or are missing.
