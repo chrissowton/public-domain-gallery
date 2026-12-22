@@ -20,23 +20,22 @@ sp(0.45,0.72,0.05,"The hand","His hand rests on the hilt of a sword."),
 sp(0.9,0.88,0.07,"The sleeve at the edge","A bit of a second figure's pale sleeve shows at the lower right."),
 sp(0.1,0.5,0.06,"The shoulder","A hand lies on the shoulder of the man at the left.")])
 
-N['Q2459887']=dict(src=[["Wikipedia: The Tribute Money (Titian)", "https://en.wikipedia.org/wiki/The_Tribute_Money_(Titian)"]],about="The Tribute Money is an oil painting on panel of 1516 by Titian, in the Gem\u00e4ldegalerie Alte Meister in Dresden. It shows Christ and a Pharisee at the moment in the Gospels when Christ is shown a coin and answers: 'Render unto Caesar the things that are Caesar's, and unto God the things that are God's.' The Pharisee at the right holds out the coin while Christ points to it with his own hand.\nThe artist's signature, 'Ticianus F.', is painted on the edge of the Pharisee's collar. The picture was made for Alfonso I d'Este, the Duke of Ferrara, and the subject was rare at the time.",spots=[
+N['Q2459887']=dict(src=[["Wikipedia: The Tribute Money (Titian)", "https://en.wikipedia.org/wiki/The_Tribute_Money_(Titian)"]],about="The Tribute Money is an oil painting on panel of 1516 by Titian, in the Gem\u00e4ldegalerie Alte Meister in Dresden. It shows Christ and a Pharisee at the moment in the Gospels when Christ is shown a coin and answers: 'Render unto Caesar the things that are Caesar's, and unto God the things that are God's.' The Pharisee at the right holds out the coin while Christ points to it with his own hand.\nThe artist signed it 'Ticianus F.' on the Pharisee's collar. The picture was made for Alfonso I d'Este, the Duke of Ferrara, and the subject was rare at the time.",spots=[
 sp(0.35,0.87,0.06,"The coin","The Pharisee holds out a coin in his rough hand."),
 sp(0.43,0.78,0.06,"Christ's hand","Christ's pale hand points at the coin."),
 sp(0.3,0.6,0.12,"The orange robe","Christ wears a deep orange-red robe."),
-sp(0.88,0.63,0.07,"The white sleeve","The Pharisee's white sleeve is rolled up."),
-sp(0.97,0.2,0.03,"The signature","Titian's signature is on the collar at the right.")])
+sp(0.88,0.63,0.07,"The white sleeve","The Pharisee's white sleeve is rolled up.")])
 
 N['Q3686086']=dict(src=[["Wikipedia: Pastoral Concert", "https://en.wikipedia.org/wiki/Pastoral_Concert"]],about="The Pastoral Concert, or Le Concert Champ\u00eatre, is an oil painting of about 1509 to 1510 attributed to Titian, in the Louvre in Paris. It was long thought to be by Giorgione. Two young men sit in a meadow, one in red robes playing a lute, with two nude women, one pouring water from a glass jug into a well and the other holding a flute. A shepherd and his flock are in the distance.\nThe calm scene was painted during the troubled years of the League of Cambrai war in Venice, and one historian describes it as an escape from the war. The title Concert Champ\u00eatre was first used in 1754.",spots=[
-sp(0.35,0.78,0.04,"The glass jug","One woman pours water from a glass jug."),
-sp(0.55,0.55,0.07,"The lute player","A man in red robes plays the lute."),
-sp(0.77,0.45,0.04,"The flute","The other woman holds a pale flute."),
-sp(0.95,0.35,0.06,"The shepherd","A shepherd and his flock graze in the far meadow."),
+sp(0.04,0.6,0.04,"The glass jug","One woman pours water from a glass jug."),
+sp(0.46,0.6,0.05,"The lute player","A man in red robes plays the lute."),
+sp(0.65,0.52,0.03,"The flute","The other woman holds a pale flute."),
+sp(0.88,0.55,0.05,"The shepherd","A shepherd and his flock graze in the far meadow."),
 sp(0.75,0.2,0.1,"The trees","Dark round trees stand on the hill at the right.")])
 
 N['Q666982']=dict(src=[["Wikipedia: The Peasant and the Nest Robber", "https://en.wikipedia.org/wiki/The_Peasant_and_the_Nest_Robber"]],about="The Peasant and the Nest Robber, also called The Peasant and the Birdnester, is an oil painting on panel of 1568 by Pieter Bruegel the Elder, in the Kunsthistorisches Museum in Vienna. It was painted the year before Bruegel's death, and like his other late works it is dominated by large, solid figures. A peasant in a brown jerkin points up at the tree where a boy is stealing a nest, and fails to see the stream in front of him, which he is about to step into.\nThe picture is based on a Flemish proverb about the person who knows where the nest is but who falls in the water.",spots=[
 sp(0.12,0.1,0.05,"The boy in the tree","A boy hangs from the branches at the upper left to take the nest."),
-sp(0.45,0.33,0.04,"The pointing hand","The peasant points up at the boy."),
+sp(0.4,0.27,0.04,"The pointing hand","The peasant points up at the boy."),
 sp(0.72,0.5,0.06,"The farm","A group of farm buildings sits in the sunlit meadow."),
 sp(0.5,0.85,0.07,"The path to the water","The ground in front of the peasant leads to the stream.")])
 
