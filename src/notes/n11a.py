@@ -23,8 +23,8 @@ N['Q14425553']=dict(src=[["Wikipedia: Dana\u00eb (Titian, Prado)", "https://en.w
 sp(0.62,0.18,0.1,"The golden shower","Gold coins fall from dark clouds at the top."),
 sp(0.72,0.5,0.06,"The old maid's apron","An old woman holds out her apron to catch the coins."),
 sp(0.06,0.3,0.06,"The red curtain","Deep red hangings frame the bed at the left."),
-sp(0.4,0.85,0.1,"The white linen","The sheets are rumpled in creamy white."),
-sp(0.1,0.93,0.05,"The gold cushion","A gold cushion lies at the lower left.")])
+sp(0.55,0.93,0.05,"The white linen","The sheets are rumpled in creamy white."),
+sp(0.1,0.93,0.05,"The small dog","A small dog curls up at the lower left.")])
 
 N['Q973260']=dict(src=[["Wikipedia: Philip II in Armour", "https://en.wikipedia.org/wiki/Philip_II_in_Armour"]],about="Philip II in Armour is a portrait by Titian of 1551, in the Museo del Prado in Madrid, painted when the prince was in Augsburg with his father. It is full of symbols of royal majesty: the column, a table covered with red velvet and above all the splendid gold-inlaid armour. As with the portrait of his father Charles V on horseback of 1548, Titian made the young prince's figure more stately.\nPhilip was not entirely pleased and thought the face had been painted too quickly, though this probably referred to a replica sent to his aunt Mary of Hungary. Rubens copied the picture in Madrid in 1628, and it moved to the Prado in 1827.",spots=[
 sp(0.45,0.52,0.1,"The gilded armour","His armour is engraved and inlaid with gold."),
