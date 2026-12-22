@@ -34,7 +34,7 @@ concurrency:
 jobs:
   deploy:
     runs-on: ubuntu-latest
-    timeout-minutes: 180
+    timeout-minutes: 240
     steps:
       - uses: actions/checkout@v4
         with:
@@ -114,7 +114,7 @@ jobs:
         run: bash scripts/ftp_diagnose.sh
       - name: Upload
         if: steps.check.outputs.skip != 'true' && !inputs.diagnose && !inputs.zip_only
-        timeout-minutes: 90
+        timeout-minutes: 200
         env:
           H: ${{ secrets.HOSTINGER_FTP_HOST }}
           U: ${{ secrets.HOSTINGER_FTP_USER }}
