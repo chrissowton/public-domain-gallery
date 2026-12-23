@@ -3,16 +3,20 @@
  "src": "commons",
  "museum": "British Library",
  "acc": "",
- "url": "https://commons.wikimedia.org/wiki/File:Sugriva_roars_out_his_challenge_to_his_usurping_brother_Bali.jpg",
- "title": "Sugriva Challenges Bali",
- "date": "1653",
- "y0": 1653,
- "y1": 1653,
+ "url": "https://commons.wikimedia.org/wiki/File:Pecheli_Sive_Peking_-_Atlas_Maior%2C_vol_11%2C_map_13_-_Joan_Blaeu%2C_1667_-_BL_114.h%28star%29.11.%2813%29.jpg",
+ "title": "Beijing province (Pecheli)",
+ "date": "1667",
+ "y0": 1667,
+ "y1": 1667,
  "culture": [
-  "India, Mewar (Udaipur), Rajput"
+  "Netherlands"
  ],
- "tech": "Opaque watercolour on paper; Mewar Ramayana, Kishkindha Kanda",
- "dept": "Indian and Southeast Asian Art",
- "creators": [],
- "commons_file": "Sugriva roars out his challenge to his usurping brother Bali.jpg"
+ "tech": "Map: engraved map, hand-coloured, Atlas Maior vol. 11, BL 114.h*",
+ "dept": "Maps",
+ "creators": [
+  {
+   "description": "Joan Blaeu"
+  }
+ ],
+ "commons_file": "Pecheli Sive Peking - Atlas Maior, vol 11, map 13 - Joan Blaeu, 1667 - BL 114.h(star).11.(13).jpg"
 }
