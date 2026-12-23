@@ -709,6 +709,13 @@ header .btn{white-space:nowrap}#tabs{flex:none}
 @media(max-width:700px){header{gap:5px!important}header h1{min-width:0}header h1 .logo{height:20px}.hbtn,header .btn.hbtn,#acctBtn{padding:0 8px!important}#langW{gap:3px}}
 @media(max-width:700px){header .sp{display:none}#fAddMy{margin-left:auto}#langW{padding:0 7px!important}header h1 .logo{height:19px}}
 @media(min-width:701px) and (max-width:999px){body:not(.fsOpen) #bar>#fTl{display:none}}
+@media(min-width:1000px) and (max-width:1179px){
+ #ordW .cl{display:none}#fTy{width:120px}#fMv{width:150px}#fAr{width:130px}#qw{flex:1 1 110px;min-width:110px}
+ #bar{gap:6px}#bar .chip{padding:0 10px}#ordW select{max-width:130px}
+ header{gap:6px}#tabs .ti{display:none}#tabs button,#tabs a{padding:0 10px;font-size:14px}.hbtn .hl{display:none}
+ #acctBtn{font-size:0!important;padding:0 10px!important;min-height:40px}#acctBtn::before{content:"👤";font-size:16px}
+ body.showPlan header{flex-wrap:wrap}
+}
 /* gallery badge: the tile is in a gallery the visitor has made; a number inside shows how many */
 .tile .gbadge{position:absolute;top:6px;left:6px;width:30px;height:30px;display:block;filter:drop-shadow(0 1px 2px rgba(0,0,0,.6));pointer-events:auto}
 .tile .gbadge svg{width:100%;height:100%;display:block}
@@ -755,7 +762,7 @@ header .btn{white-space:nowrap}#tabs{flex:none}
      <span class="fw ms" id="fwMv"><button type="button" class="msb" id="fMv" aria-haspopup="true" aria-expanded="false" aria-label="Movement (you can pick several)">All movements</button><div class="msp" id="pMv" hidden><input class="msq" type="search" placeholder="Find…" aria-label="Find in list"><div class="msl"></div></div><button class="fx" type="button" data-clr="mv" aria-label="Clear movement filter">✕</button></span>
      <span class="fw ms" id="fwAr"><button type="button" class="msb" id="fAr" aria-haspopup="true" aria-expanded="false" aria-label="Artist (you can pick several)">All artists</button><div class="msp" id="pAr" hidden><input class="msq" type="search" placeholder="Find…" aria-label="Find in list"><div class="msl"></div></div><button class="fx" type="button" data-clr="ar" aria-label="Clear artist filter">✕</button></span>
      <span class="fw ms" id="fwKw"><button type="button" class="msb" id="fKw" aria-haspopup="true" aria-expanded="false" aria-label="Keyword (you can pick several)">All keywords</button><div class="msp" id="pKw" hidden><input class="msq" type="search" placeholder="Find…" aria-label="Find in list"><div class="msl"></div></div><button class="fx" type="button" data-clr="kw" aria-label="Clear keyword filter">✕</button></span>
-     <label class="colw" id="ordW" title="Which works come first, or show only your favourites or uploads"><span class="ci" aria-hidden="true">⇅</span><span class="cl">Sort by</span><select id="fOrd" aria-label="Sort by"><optgroup label="Order"><option value="fame">Best known</option><option value="old">Oldest</option><option value="new">Most recent</option><option value="added">Newest to site</option></optgroup><optgroup label="Show only mine"><option value="fav">♥ My favourites</option><option value="up">⬆ My uploads</option></optgroup></select></label>
+     <label class="colw" id="ordW" title="Which works come first, or show only your favourites or uploads"><span class="ci" aria-hidden="true">⇅</span><span class="cl">Sort by</span><select id="fOrd" aria-label="Sort by"><optgroup label="Order"><option value="fame">Best known</option><option value="old">Oldest</option><option value="new">Most recent</option><option value="added">Newest to site</option></optgroup><optgroup label="Show only mine"><option value="fav">♥ My favourites</option><option value="up">⬆ My uploads</option><option value="notes" hidden>✎ Works with my notes</option><option value="gal" hidden>In the gallery I am designing</option></optgroup></select></label>
      <button class="chip" id="fAll" aria-pressed="false" disabled title="Clear every filter, the timeline and the search" aria-label="Reset all filters and the search">↺ Reset</button><button class="chip" id="fTl" type="button" aria-pressed="false" aria-controls="tl" title="Show or hide the timeline of dates">🕰 Timeline</button>
     </div>
     <div id="recMsg" role="status"></div>
@@ -1414,9 +1421,10 @@ $("fSafe").onclick=()=>setSafe(!SAFE);updSafe();
 
 const colOf=()=>F.fav?"fav":F.my?"up":F.notes?"notes":F.mine?"gal":"";
 function setCol(v){F.fav=v==="fav";F.my=v==="up";F.notes=v==="notes";F.mine=v==="gal";refresh()}
-function updCol(){const sel=$("fOrd");if(!sel)return;const n={fav:[...FAVS].filter(id=>BY[id]).length,up:myCount()},c=colOf(),v=c==="fav"||c==="up"?c:BROWSE_ORD;
+function updCol(){const sel=$("fOrd");if(!sel)return;const n={fav:[...FAVS].filter(id=>BY[id]).length,up:myCount()},c=colOf(),v=c||BROWSE_ORD;
  for(const o of sel.options)if(n[o.value]!==undefined)o.textContent=(o.value==="fav"?"♥ My favourites":"⬆ My uploads")+" ("+n[o.value]+")";
- if(sel.value!==v)sel.value=v;sel.classList.toggle("set",c==="fav"||c==="up")}
+ for(const o of sel.options)if(o.value==="notes"||o.value==="gal")o.hidden=c!==o.value;
+ if(sel.value!==v)sel.value=v;sel.classList.toggle("set",!!c)}
 /* My account can open Browse showing one collection of the visitor's own: favourites, uploads, works with notes, or the gallery being designed */
 function showCollection(v){setTab("lib");setCol(v);try{$("grid").scrollTop=0}catch(_){}}
 
@@ -1468,7 +1476,7 @@ function fameRank(){const norm=t=>String(t||"").normalize("NFD").replace(/[\u030
  for(const r of LIB)if(/^unknown/i.test(r.a||""))r.fk=2e5+(+r.yr||1800)}
 let BROWSE_ORD="fame";try{BROWSE_ORD=localStorage.getItem("gm-ord")||"fame"}catch(e){}
 if(!["fame","old","new","added"].includes(BROWSE_ORD))BROWSE_ORD="fame";$("fOrd").value=BROWSE_ORD;
-$("fOrd").onchange=e=>{const v=e.target.value;if(v==="fav"||v==="up"){setCol(v);return}BROWSE_ORD=v;try{localStorage.setItem("gm-ord",BROWSE_ORD)}catch(_){}const c=colOf();if(c==="fav"||c==="up")setCol("");else renderGrid(true)};
+$("fOrd").onchange=e=>{const v=e.target.value;if(v==="fav"||v==="up"){setCol(v);return}BROWSE_ORD=v;try{localStorage.setItem("gm-ord",BROWSE_ORD)}catch(_){}if(colOf())setCol("");else renderGrid(true)};
 function orderList(l){if(BROWSE_ORD==="added")return l.slice().sort((a,b)=>(b.ix??0)-(a.ix??0));if(BROWSE_ORD==="old")return l.slice().sort((a,b)=>a.yr-b.yr);if(BROWSE_ORD==="new")return l.slice().sort((a,b)=>b.yr-a.yr);return l.slice().sort((a,b)=>(a.fk??1e5)-(b.fk??1e5)||a.yr-b.yr)}
 let gridList=[],gridN=0;const CHUNK=120;
 function renderChips(){}
