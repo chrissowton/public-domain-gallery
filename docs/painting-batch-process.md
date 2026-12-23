@@ -35,7 +35,7 @@ Run `python3 /tmp/nb/<batch>.py && python3 src/tools/merge.py <batch>`. A clean 
 - No padding: no "in the lower left", no tacked-on closing clause, no unrelated biography.
 - A second pass, by someone other than the writer, checks each batch against images and records before it is pushed.
 - `about`: 85-128 words, exactly 2 paragraphs. Provenance/history goes here.
-- 4 to 12 hotspots (5 is typical); each description 18-48 words. Shorter than 18 is fine where there is little to say; `merge.py` only warns. Never add words to reach a length. A hotspot must tell something not visible (history, technique, symbolism, provenance). Never describe where it is. Title and text must agree. No padding.
+- 2 or 3 hotspots only (Chris, 23 Dec 2026): add one only if it tells the viewer something they cannot see at a glance (history, names, technique, symbolism, provenance). Never a hotspot that just names an obvious object, a signature, the sky or the background; fewer is better than padding. `scripts/check_batch.py` fails on more than 3. Each description 18-48 words. Shorter than 18 is fine where there is little to say; `merge.py` only warns. Never add words to reach a length. A hotspot must tell something not visible (history, technique, symbolism, provenance). Never describe where it is. Title and text must agree. No padding.
 - Third person only. Never first person or process language ("I", "could not confirm", "the source says"). Claude is invisible.
 - Paraphrase sources; at most one quote per source, under 15 words. No source names in note text (museum names are fine as locations or owners).
 - Do not invent facts. Audit every claim against the source text; if unsupported, drop it or use neutral wording.

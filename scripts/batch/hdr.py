@@ -8,6 +8,7 @@ def W(i,*x):
     if i in ALT: return ALT[i]
     t=LIBP[i]['wk'];return [["Wikipedia: "+t,"https://en.wikipedia.org/wiki/"+t.replace(" ","_")]]+list(x)
 def add(i,about,spots,src=None):
+    if not 2<=len(spots)<=3: raise SystemExit(f'{i}: use 2 or 3 hotspots, only ones that add information, not {len(spots)}')
     D[i]=dict(src=src or W(i),about=about.replace("\n\n","\n"),spots=spots)
 def build(name):
     out=["N={}","def sp(x,y,r,t,d): return dict(x=x,y=y,r=r,t=t,d=d)",""]
