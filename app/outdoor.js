@@ -17,11 +17,12 @@ const KINDS={
  jungle:{sky:"rainforest_trail",yaw:1.2,skyTint:"#f4f4f4",fog:["#8f9a78",9,58],haze:[-.16,.03],hemi:["#e9f2d2","#5d6040",.75],sun:["#fff4d2",.6,[.3,1,-.4]],
   ground:{set:"Ground078",tile:3.2,base:"#5a4a34",tint:"#a79f8f",ns:1},patch:"#2c2418",bark:"#8a8672",wood:"#a89a84",
   trees:[["leafy",1]],gap:3.4,reach:46,under:[["bigleaf",.55],["fern",.45]],rocks:.06,rockCol:"#8a8c7c"},
+ // tint darkens and gam (>1) deepens the photograph; pillar is the angle in the panorama of something that should sit in a corner of the room, not on a wall
  // photo halls: a whole panorama of a real interior wrapped around each room (pano), turned by yaw so its best end faces down the room
  oldhall:{pano:"old_hall",yaw:0,hemi:["#fff4dc","#6a6050",.45],tint:1},
- metro:{pano:"metro_vijzelgracht",yaw:0,hemi:["#f2f4f6","#77756f",.5],tint:1},
+ metro:{pano:"metro_vijzelgracht",yaw:0,pillar:-2.76,hemi:["#f2f4f6","#77756f",.5],tint:1},
  powerplant:{pano:"peppermint_powerplant",yaw:0,hemi:["#eef2f0","#6a665c",.45],tint:1},
- cloister:{pano:"bellapais_abbey_cloister",yaw:0,hemi:["#fff0d2","#7a6a4c",.5],tint:1}
+ cloister:{pano:"bellapais_abbey_cloister",yaw:0,hemi:["#fff0d2","#7a6a4c",.42],tint:.8,gam:1.3}
 };
 window.GMOutdoor=function(E){
  const T=E.THREE,coarse=!!E.coarse,TX={},PH={},SKY={};
@@ -159,9 +160,9 @@ window.GMOutdoor=function(E){
  // ---------- a photo hall: the room is a plain box, painted with a panorama as seen from the middle of the room at eye height ----------
  // o as for room(), plus cw(x,z) = room point to world, phi = the room's turn in the plan, walls = the engine's list of things that stop a click
  const PANO_V="varying vec3 vW;void main(){vW=(modelMatrix*vec4(position,1.)).xyz;gl_Position=projectionMatrix*viewMatrix*vec4(vW,1.);}";
- const PANO_F="uniform sampler2D map;uniform vec3 uC;uniform float uYaw;uniform float uOn;uniform vec3 uTint;varying vec3 vW;void main(){vec3 d=normalize(vW-uC);float a=atan(d.z,d.x)+uYaw;vec2 uv=vec2(fract(a/6.2831853+.5),asin(clamp(d.y,-1.,1.))/3.14159265+.5);vec3 c=mix(vec3(.45,.43,.4),texture2D(map,uv).rgb,uOn);gl_FragColor=vec4(c*uTint,1.);}";
+ const PANO_F="uniform sampler2D map;uniform vec3 uC;uniform float uYaw;uniform float uOn;uniform vec3 uTint;uniform float uGam;varying vec3 vW;void main(){vec3 d=normalize(vW-uC);float a=atan(d.z,d.x)+uYaw;vec2 uv=vec2(fract(a/6.2831853+.5),asin(clamp(d.y,-1.,1.))/3.14159265+.5);vec3 c=mix(vec3(.45,.43,.4),pow(texture2D(map,uv).rgb,vec3(uGam)),uOn);gl_FragColor=vec4(c*uTint,1.);}";
  function hall(o){const K=cur.K,{scene,WD,D,z0,z1,cz,H,ST,DOOR}=o,file=`sky/${K.pano}${coarse?"_2k":""}.jpg`,[CX,CZ]=o.cw(0,cz);
-  const mat=own(new T.ShaderMaterial({vertexShader:PANO_V,fragmentShader:PANO_F,side:T.DoubleSide,uniforms:{map:{value:null},uC:{value:new T.Vector3(CX,1.6,CZ)},uYaw:{value:K.yaw+o.phi+(o.k%2?Math.PI:0)},uOn:{value:0},uTint:{value:new T.Vector3(K.tint,K.tint,K.tint)}}}));
+  const mat=own(new T.ShaderMaterial({vertexShader:PANO_V,fragmentShader:PANO_F,side:T.DoubleSide,uniforms:{map:{value:null},uC:{value:new T.Vector3(CX,1.6,CZ)},uYaw:{value:(K.pillar!=null?K.pillar+Math.PI-Math.atan2(Math.abs(z1-z0)/2+.2,WD/2):K.yaw)+o.phi+(o.k%2?Math.PI:0)},uGam:{value:K.gam||1},uOn:{value:0},uTint:{value:new T.Vector3(K.tint,K.tint,K.tint)}}}));
   const use=t=>{if(!t||mat.userData.dead)return;mat.uniforms.map.value=t;mat.uniforms.uOn.value=1};
   if(SKY[file]&&SKY[file].isTexture)use(SKY[file]);else{SKY[file]=SKY[file]||new Promise(res=>E.loader.load(file,t=>{t.generateMipmaps=false;t.minFilter=T.LinearFilter;t.wrapS=T.RepeatWrapping;SKY[file]=t;res(t)},undefined,()=>{SKY[file]=null;res(null)}));SKY[file].then(use)}
   const mk=()=>{const p=[],ix=[];let n=0;return{quad(a,b,c,d){p.push(...a,...b,...c,...d);ix.push(n,n+1,n+2,n,n+2,n+3);n+=4},mesh(){const g=new T.BufferGeometry();g.setAttribute("position",new T.Float32BufferAttribute(p,3));g.setIndex(ix);return new T.Mesh(g,mat)}}};
