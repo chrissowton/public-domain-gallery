@@ -18,7 +18,7 @@ STRONG = re.compile(r"naked|nude|topless|^breast$|genital|erotic|shunga|odalisqu
 FEED = re.compile(r"breast ?(milk|feed)", re.I)
 CHILD = re.compile(r"Christ Child|Madonna|infant|Jesus|\bchild\b", re.I)
 KEEP = set()   # ids to never hide (false positives); filled below by title match
-ADD = set()
+ADD = {"Q28004357"}   # Fuseli, Thor Battering the Midgard Serpent: frontal adult male nude, no depicts data
 KEEP_TITLES = {"The Death of Marat","La Grenouillère","Children's Games","A Sunday Afternoon on the Island of La Grande Jatte",
   "Bathers at Asnières","Girl Reading a Letter at an Open Window","Lady Writing a Letter with her Maid",
   "A Young Woman Standing at a Virginal","The Anatomy Lesson of Dr. Nicolaes Tulp","The Colossus","Bonaparte Visiting the Plague Victims at Jaffa"}
