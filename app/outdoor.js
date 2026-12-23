@@ -16,7 +16,12 @@ const KINDS={
   trees:[["bare",.6],["fir",.4]],gap:4.8,reach:70,under:[["mound",.8],["drygrass",.2]],rocks:.03,rockCol:"#c9d0d8",flakes:1},
  jungle:{sky:"rainforest_trail",yaw:1.2,skyTint:"#f4f4f4",fog:["#8f9a78",9,58],haze:[-.16,.03],hemi:["#e9f2d2","#5d6040",.75],sun:["#fff4d2",.6,[.3,1,-.4]],
   ground:{set:"Ground078",tile:3.2,base:"#5a4a34",tint:"#a79f8f",ns:1},patch:"#2c2418",bark:"#8a8672",wood:"#a89a84",
-  trees:[["leafy",1]],gap:3.4,reach:46,under:[["bigleaf",.55],["fern",.45]],rocks:.06,rockCol:"#8a8c7c"}
+  trees:[["leafy",1]],gap:3.4,reach:46,under:[["bigleaf",.55],["fern",.45]],rocks:.06,rockCol:"#8a8c7c"},
+ // photo halls: a whole panorama of a real interior wrapped around each room (pano), turned by yaw so its best end faces down the room
+ oldhall:{pano:"old_hall",yaw:0,hemi:["#fff4dc","#6a6050",.45],tint:1},
+ metro:{pano:"metro_vijzelgracht",yaw:0,hemi:["#f2f4f6","#77756f",.5],tint:1},
+ powerplant:{pano:"peppermint_powerplant",yaw:0,hemi:["#eef2f0","#6a665c",.45],tint:1},
+ cloister:{pano:"bellapais_abbey_cloister",yaw:0,hemi:["#fff0d2","#7a6a4c",.5],tint:1}
 };
 window.GMOutdoor=function(E){
  const T=E.THREE,coarse=!!E.coarse,TX={},PH={},SKY={};
@@ -84,6 +89,7 @@ window.GMOutdoor=function(E){
  // ---------- scene: sky, fog, light, ground ----------
  let cur=null;
  function begin(scene,kind,R,exposure){const K=KINDS[kind]||KINDS.misty;seed=0x9e3779b9^(kind.length*7919);
+  if(K.pano){scene.add(new T.HemisphereLight(new T.Color(K.hemi[0]),new T.Color(K.hemi[1]),K.hemi[2]));cur={K,kind,scene,sky:null,flakes:null,t:0};return K}
   const fogC=new T.Color(K.fog[0]);scene.background=fogC.clone();scene.fog=new T.Fog(fogC.getHex(),K.fog[1],K.fog[2]);
   scene.add(new T.HemisphereLight(new T.Color(K.hemi[0]),new T.Color(K.hemi[1]),K.hemi[2]));
   const sun=new T.DirectionalLight(new T.Color(K.sun[0]),K.sun[1]);sun.position.set(K.sun[2][0],K.sun[2][1],K.sun[2][2]).multiplyScalar(40);scene.add(sun);
@@ -102,7 +108,7 @@ window.GMOutdoor=function(E){
   scene.add(g);
   cur={K,kind,scene,sky:g,flakes:null,t:0};return K}
  // the forest floor, the trees and the undergrowth around the rooms. dist(X,Z) = metres from the nearest room (0 inside one); box = [minX,minZ,maxX,maxZ] of the rooms
- function finish(scene,dist,box){if(!cur)return;const K=cur.K,reach=K.reach*(coarse?.8:1);
+ function finish(scene,dist,box){if(!cur||cur.K.pano)return;const K=cur.K,reach=K.reach*(coarse?.8:1);
   const cx=(box[0]+box[2])/2,cz=(box[1]+box[3])/2,rad=Math.hypot(box[2]-box[0],box[3]-box[1])/2+K.fog[2]+30;
   {const G=K.ground,gm=own(E.std({color:G.base,roughness:.95,metalness:0,envMapIntensity:.35}));photo(gm,G.set,G.tint,G.ns);
    const gg=new T.CircleGeometry(rad,40),a=gg.attributes.uv;for(let i=0;i<a.count;i++)a.setXY(i,(a.getX(i)-.5)*2*rad/G.tile,(a.getY(i)-.5)*2*rad/G.tile);
@@ -146,11 +152,33 @@ window.GMOutdoor=function(E){
    const g=new T.BufferGeometry();g.setAttribute("position",new T.BufferAttribute(p,3));const m=own(new T.PointsMaterial({map:dotTex(),color:"#ffffff",size:.07,transparent:true,opacity:.9,depthWrite:false,sizeAttenuation:true}));
    const pts=new T.Points(g,m);pts.frustumCulled=false;scene.add(pts);cur.flakes={pts,p,v,n}}
   cur.stats={trees:TR.length,under:under.length,rocks:rocks.length}}
- function tick(cam,dt){if(!cur)return;cur.sky.position.copy(cam.position);const f=cur.flakes;if(f){cur.t+=dt;const p=f.p,cx=cam.position.x,cz=cam.position.z;for(let i=0;i<f.n;i++){let y=p[i*3+1]-f.v[i]*dt;if(y<0)y+=11;p[i*3+1]=y;p[i*3]+=Math.sin(cur.t*.6+i)*.12*dt}f.pts.position.set(cx,0,cz);f.pts.geometry.attributes.position.needsUpdate=true}}
+ function tick(cam,dt){if(!cur||!cur.sky)return;cur.sky.position.copy(cam.position);const f=cur.flakes;if(f){cur.t+=dt;const p=f.p,cx=cam.position.x,cz=cam.position.z;for(let i=0;i<f.n;i++){let y=p[i*3+1]-f.v[i]*dt;if(y<0)y+=11;p[i*3+1]=y;p[i*3]+=Math.sin(cur.t*.6+i)*.12*dt}f.pts.position.set(cx,0,cz);f.pts.geometry.attributes.position.needsUpdate=true}}
  function end(){cur=null}
  // ---------- one room: clearing, fence, gateway, easels and boards ----------
  // o: {scene,k,WD,D,z0,z1,cz,H,ST,lay,first,last,turn,dsd,zd,DOOR,idx0,signs,floors,LBL,LGAP,OW,OH}
- function room(o){const K=(cur&&cur.K)||KINDS.misty,{scene,WD,D,z0,z1,cz,H,ST,lay,DOOR}=o,B=batch(),PB=batch(),painted=ST.wall==="paint"&&ST.paint;
+ // ---------- a photo hall: the room is a plain box, painted with a panorama as seen from the middle of the room at eye height ----------
+ // o as for room(), plus cw(x,z) = room point to world, phi = the room's turn in the plan, walls = the engine's list of things that stop a click
+ const PANO_V="varying vec3 vW;void main(){vW=(modelMatrix*vec4(position,1.)).xyz;gl_Position=projectionMatrix*viewMatrix*vec4(vW,1.);}";
+ const PANO_F="uniform sampler2D map;uniform vec3 uC;uniform float uYaw;uniform float uOn;uniform vec3 uTint;varying vec3 vW;void main(){vec3 d=normalize(vW-uC);float a=atan(d.z,d.x)+uYaw;vec2 uv=vec2(fract(a/6.2831853+.5),asin(clamp(d.y,-1.,1.))/3.14159265+.5);vec3 c=mix(vec3(.45,.43,.4),texture2D(map,uv).rgb,uOn);gl_FragColor=vec4(c*uTint,1.);}";
+ function hall(o){const K=cur.K,{scene,WD,D,z0,z1,cz,H,ST,DOOR}=o,file=`sky/${K.pano}${coarse?"_2k":""}.jpg`,[CX,CZ]=o.cw(0,cz);
+  const mat=own(new T.ShaderMaterial({vertexShader:PANO_V,fragmentShader:PANO_F,side:T.DoubleSide,uniforms:{map:{value:null},uC:{value:new T.Vector3(CX,1.6,CZ)},uYaw:{value:K.yaw+o.phi+(o.k%2?Math.PI:0)},uOn:{value:0},uTint:{value:new T.Vector3(K.tint,K.tint,K.tint)}}}));
+  const use=t=>{if(!t||mat.userData.dead)return;mat.uniforms.map.value=t;mat.uniforms.uOn.value=1};
+  if(SKY[file]&&SKY[file].isTexture)use(SKY[file]);else{SKY[file]=SKY[file]||new Promise(res=>E.loader.load(file,t=>{t.generateMipmaps=false;t.minFilter=T.LinearFilter;t.wrapS=T.RepeatWrapping;SKY[file]=t;res(t)},undefined,()=>{SKY[file]=null;res(null)}));SKY[file].then(use)}
+  const mk=()=>{const p=[],ix=[];let n=0;return{quad(a,b,c,d){p.push(...a,...b,...c,...d);ix.push(n,n+1,n+2,n,n+2,n+3);n+=4},mesh(){const g=new T.BufferGeometry();g.setAttribute("position",new T.Float32BufferAttribute(p,3));g.setIndex(ix);return new T.Mesh(g,mat)}}};
+  const xa=-WD/2,xb=WD/2,za=z0-.2,zb=z1+.2,W=mk(),F=mk(),dh=ST.doorH,hd=DOOR/2;
+  // a wall from p to q (x,z pairs), with one doorway centred s metres along it if s is a number
+  const wall=(px,pz,qx,qz,s)=>{const L=Math.hypot(qx-px,qz-pz),ux=(qx-px)/L,uz=(qz-pz)/L,at=(t,y)=>[px+ux*t,y,pz+uz*t],seg=(t0,t1,y0,y1)=>W.quad(at(t0,y0),at(t1,y0),at(t1,y1),at(t0,y1));
+   if(typeof s!=="number"){seg(0,L,0,H);return}seg(0,s-hd,0,H);seg(s+hd,L,0,H);seg(s-hd,s+hd,dh,H)};
+  wall(xa,za,xb,za,o.first?null:WD/2);wall(xa,zb,xb,zb,!o.last&&!o.turn?WD/2:null);
+  for(const sd of [-1,1])wall(sd*WD/2,za,sd*WD/2,zb,o.turn&&sd===o.dsd?za-o.zd:null);
+  W.quad([xa,H,za],[xb,H,za],[xb,H,zb],[xa,H,zb]);F.quad([xa,0,za],[xb,0,za],[xb,0,zb],[xa,0,zb]);
+  const wm=W.mesh(),fm=F.mesh();scene.add(wm);scene.add(fm);o.walls.push(wm);o.floors.push(fm);
+  // plain dark reveals inside each doorway, so the gap between two rooms is not a hole
+  const dk=own(E.std({color:"#2b2723",roughness:.8,envMapIntensity:.3})),rev=(x,z,alongX)=>{for(const s of [-1,1]){const j=new T.Mesh(new T.BoxGeometry(alongX?.06:.42,dh,alongX?.42:.06),dk);j.position.set(x+(alongX?s*(hd+.03):0),dh/2,z+(alongX?0:s*(hd+.03)));scene.add(j)}
+   const l=new T.Mesh(new T.BoxGeometry(alongX?DOOR+.12:.42,.06,alongX?.42:DOOR+.12),dk);l.position.set(x,dh+.03,z);scene.add(l);const t=new T.Mesh(new T.BoxGeometry(alongX?DOOR:.42,.02,alongX?.42:DOOR),dk);t.position.set(x,.01,z);scene.add(t)};
+  if(!o.last&&!o.turn)rev(0,z1,true);if(o.turn)rev(o.dsd*(WD/2+.2),o.zd,false);
+  return{sign(wall,x,y,w,h){const z=wall==="E"?zb:za,s=wall==="E"?1:-1,m=new T.Mesh(new T.BoxGeometry(w+.16,h+.1,.008),dk);m.position.set(x,y,z+s*.005);scene.add(m)},done(){}}}
+ function room(o){if(cur&&cur.K.pano)return hall(o);const K=(cur&&cur.K)||KINDS.misty,{scene,WD,D,z0,z1,cz,H,ST,lay,DOOR}=o,B=batch(),PB=batch(),painted=ST.wall==="paint"&&ST.paint;
   const wood=own(E.std({color:"#6b5a48",roughness:.9,envMapIntensity:.3}));photo(wood,"Planks012",K.wood,.9);
   // worn ground: also the surface a click lands on to walk somewhere
   {const pm=own(new T.MeshBasicMaterial({color:K.patch,alphaMap:patchTex(),transparent:true,opacity:.42,depthWrite:false}));const fl=new T.Mesh(new T.PlaneGeometry(WD+1.2,D+.9),pm);fl.rotation.x=-Math.PI/2;fl.position.set(0,.012,cz);fl.renderOrder=-3;scene.add(fl);o.floors.push(fl)}
