@@ -1,0 +1,58 @@
+N={}
+def sp(x,y,r,t,d): return dict(x=x,y=y,r=r,t=t,d=d)
+
+N['Q4657632']=dict(src=[["Wikipedia: A Lane in the Public Garden at Arles", "https://en.wikipedia.org/wiki/A_Lane_in_the_Public_Garden_at_Arles"]],about="A shady lane in a public garden, filled with trees in many greens and yellows, with dense dark conifers at the centre and right, a path in pale yellow-green running across the foreground, and tiny strolling figures in dark clothes under the trees at the left and centre, with a patch of blue sky showing at the upper right.\nIt is A Lane in the Public Garden at Arles, painted by Van Gogh in 1888. The lane runs through the town's public garden, surrounded by trees in different greens and yellows as summer gives way to autumn. The sky is blue, and people are out walking along the lane enjoying the surroundings. He blends the shades of green and yellow with the blue of the sky and the path in a harmonious view. It is in the Kr\u00f6ller-M\u00fcller Museum in the Netherlands.",spots=[
+sp(0.55,0.5,0.12,"Dark conifers","Tall dark conifers stand at the centre."),
+sp(0.4,0.76,0.1,"Strolling figures","People in dark clothes walk under the trees."),
+sp(0.5,0.12,0.14,"Yellow-green foliage","Light leaves in yellow and green fill the top."),
+sp(0.3,0.92,0.1,"The pale path","A pale path curves across the foreground."),
+sp(0.95,0.15,0.04,"Patch of blue sky","A little blue sky shows at the top right.")])
+
+N['Q26221216']=dict(src=[["Wikipedia: Blossoming Chestnut Trees", "https://en.wikipedia.org/wiki/Blossoming_Chestnut_Trees"]],about="A huge horse chestnut tree in full bloom fills the picture, its dense green leaves and pale pink, white and orange flower spikes painted in thick dabs and dashes against a deep blue sky, with a white house and a red-roofed building at the left, a road in pale yellow across the foreground and a few small figures walking beneath the tree.\nIt is Blossoming Chestnut Trees, or Ch\u00e2taigniers en fleurs, painted by Van Gogh in 1890. The trees are in fact horse chestnuts. With intense, layered brushwork of dabs and dashes, he gives the mighty trees volume, and he exaggerates the natural colours, with the pink blossoms ranging from subtle pinks to yellows and orange-pinks, so that the tree seems to be set aflame, against complementary greens, oranges, blues and pinks. The picture was owned by the Fischer family, and a dispute over ownership by the heirs of Samuel Fischer was settled before it was sold.",spots=[
+sp(0.6,0.25,0.15,"Blossoming chestnut","Flower spikes cover the great tree."),
+sp(0.15,0.65,0.07,"White house","A white house with a red roof stands at the left."),
+sp(0.55,0.78,0.07,"Small figures","A few small figures walk under the tree."),
+sp(0.5,0.93,0.1,"Yellow road","A pale yellow road crosses the foreground."),
+sp(0.15,0.15,0.12,"Deep blue sky","Dark blue sky shows at the left.")])
+
+N['Q3203818']=dict(src=[["Wikipedia: A Man with an Axe", "https://en.wikipedia.org/wiki/A_Man_with_an_Axe"]],about="A bare-chested man in black shorts stands in a red and orange landscape with an axe raised high above his head, ready to strike at a dead tree, while a second figure in a dark patterned cloth sits at the left, close to a pale curved shape and a bank of white at the lower left, and curling orange lines wind across the dark ground at the bottom. The signature is at the lower left.\nIt is A Man with an Axe, painted by Gauguin in 1891 and now in a Swiss private collection. It is one of his first major paintings from his Tahiti period, painted soon after he arrived in Papeete in the summer of 1891, when he came looking for a simplicity he had failed to find in Paris. He saw a man chopping a dead tree and a woman arranging nets in front of his hut. He called the central figure Totefa or Jotefa, versions of Joseph, which may be his own invention. A study is in the Art Institute of Chicago. It is read as the end of his moral crisis, and as showing raw masculine power next to the pre-Christian innocent sexuality of the woman.",spots=[
+sp(0.58,0.08,0.06,"The raised axe","He swings the axe above his head."),
+sp(0.77,0.48,0.06,"Black shorts","He wears short black trunks."),
+sp(0.2,0.58,0.08,"Seated figure","A second figure sits close to the tree."),
+sp(0.28,0.82,0.12,"Curling orange lines","Orange lines wind across the dark ground."),
+sp(0.92,0.16,0.06,"Red-orange ground","Hot orange and red fill the landscape.")])
+
+N['Q6314660']=dict(src=[["Wikipedia: Jupiter and Semele", "https://en.wikipedia.org/wiki/Jupiter_and_Semele"]],about="A tall, ornate, jewel-like painting: at the centre top a god sits enthroned under a great arch with a halo of red-orange rays against a deep blue sky, a pale woman in white leaning back at his left side towards him, a lyre at his right, and a small winged cherub below her. Rich columns hung with flowers and gems frame the scene, and below them a crowd of fantastic figures, a great black eagle with spread wings, and glowing, haloed beings fills the dark lower half.\nIt is Jupiter and Semele, painted in 1894 to 1895 by the French Symbolist Gustave Moreau. It depicts a moment from the classical myth of the mortal Semele, mother of Dionysus, and her lover Jupiter, king of the gods. Juno treacherously advised her to ask him to appear in all his divine splendour. He obliged, and his thunder and lightning brought about her violent death. The picture is a representation of divinised physical love and the overpowering experience that consumes Semele when the god appears in supreme beauty. Moreau wrote that Semele, penetrated by the divine effluence, regenerated and purified, dies struck by lightning, and with her dies the genius of earthly love, the genius with goat hooves. It is in the Mus\u00e9e Gustave Moreau.",spots=[
+sp(0.51,0.18,0.05,"Halo of rays","Red-orange rays radiate behind the god."),
+sp(0.5,0.42,0.05,"Semele","She leans back in white at his side."),
+sp(0.61,0.35,0.04,"The lyre","A golden lyre stands beside the throne."),
+sp(0.58,0.6,0.06,"The black eagle","A great eagle spreads its dark wings."),
+sp(0.52,0.9,0.05,"Glowing centre","A radiant light shines at the base."),
+sp(0.51,0.08,0.03,"Star at the top","A star glows in the dark blue sky.")])
+
+N['Q7113015']=dict(src=[["Wikipedia: Outskirts of Paris (Van Gogh)", "https://en.wikipedia.org/wiki/Outskirts_of_Paris_(Van_Gogh)"]],about="A sunlit path of pale yellow and green dabs runs across a suburban field, with a solitary man in blue and white with a hoe over his shoulder standing at the right of the centre, tall leafy trees at the left, a low fence and rows of vegetables, and pale buildings at the right edge under a pale blue sky. The whole surface is made of tiny dots and dashes of colour.\nIt is Outskirts of Paris, one of the paintings Van Gogh made in 1887 while living in Paris with his brother Theo. He liked to explore the outskirts of Paris, looking for pastoral settings in parks and the wooded suburbs, with the aim of finding scenes that let him explore the techniques he had learned in Paris.",spots=[
+sp(0.55,0.8,0.05,"The man with a hoe","A lone figure carries a tool over his shoulder."),
+sp(0.22,0.3,0.15,"Leafy trees","Tall trees in dotted greens stand at the left."),
+sp(0.5,0.9,0.12,"Dotted path","Pale yellow dots make up the path."),
+sp(0.95,0.4,0.05,"Pale buildings","Pale buildings stand at the right edge."),
+sp(0.76,0.55,0.05,"Distant houses","Small houses sit behind the fence.")])
+
+N['Q7973322']=dict(src=[["Wikipedia: Water Mill at Kollen Near Nuenen", "https://en.wikipedia.org/wiki/Water_Mill_at_Kollen_Near_Nuenen"]],about="Two dark mill buildings with red roofs stand among tall poplar trees under a pale grey-green evening sky, a wooden footbridge and a mill wheel at the centre, and a stream running in the lower left with a white splash of water. The whole scene is painted in very dark browns and greens, and the foreground is muddy.\nIt is Water Mill at Kollen near Nuenen, painted on 28 and 29 May 1884 while Van Gogh was living at Nuenen. It is 60.5 by 80 centimetres. He mentioned it to Anthon van Rappard in a letter of 29 May 1884, writing that he had been working on a water mill, one with two red roofs seen square from the front, with poplars around it. After passing through the hands of dealers and collectors in the Netherlands and the US, it was sold at Sotheby's in New York in November 2017 for 3.1 million dollars, and it was acquired by the Noordbrabants Museum in 's-Hertogenbosch, about 40 kilometres north of the mill. The watermill became a Dutch national monument in 1972.",spots=[
+sp(0.4,0.55,0.1,"The red roofs","Two red roofs show above the dark walls."),
+sp(0.7,0.75,0.07,"Footbridge and wheel","A wooden bridge crosses by the mill wheel."),
+sp(0.2,0.35,0.1,"Poplar trees","Tall poplars rise at the left."),
+sp(0.9,0.35,0.1,"Poplars at the right","More trees frame the right."),
+sp(0.3,0.82,0.08,"Splash of water","A white splash marks the stream.")])
+
+N['Q21621393']=dict(src=[["Wikipedia: Peasant Woman Digging Up Potatoes", "https://en.wikipedia.org/wiki/Peasant_Woman_Digging_Up_Potatoes"]],about="A peasant woman in dark clothing and a dark cap bends deeply over a field of brown earth, her head bowed and one arm raised across her head as she digs up potatoes, with a basket of potatoes at the lower left and a few tall dry stalks and a dark band of trees behind her under a pale sky. The colours are earth browns and olive greens.\nIt is Peasant Woman Digging Up Potatoes, probably painted in 1885, on oil on canvas mounted on panel. Between 1883 and 1885 Van Gogh worked in the villages of Nieuw-Amsterdam and Nuenen, where the poor soil made it almost impossible for farm workers and smallholders to survive. Inspired by Jean-Fran\u00e7ois Millet, whom he saw as the eternal master of the peasant genre, he saw peasants as pious people ennobled by hard labour. In mid-July 1885 he made six or so large canvases, including The Potato Eaters, and then decided to make only small works for a while, such as this figure study. It is in the Royal Museum of Fine Arts Antwerp, which bought it at auction for 300,000 francs.",spots=[
+sp(0.15,0.77,0.08,"Basket of potatoes","A basket of potatoes stands at the lower left."),
+sp(0.42,0.45,0.12,"The stooping woman","She bends over the ground."),
+sp(0.5,0.9,0.1,"Dry stalks","Tall dry stalks cover the foreground."),
+sp(0.82,0.2,0.1,"Dark band of trees","A dark band of trees runs behind."),
+sp(0.78,0.65,0.1,"Brown earth","Dark brown earth fills the field.")])
+
+N['Q26220151']=dict(src=[["Wikipedia: Head of an Old Farmer's Wife in a White Hat", "https://en.wikipedia.org/wiki/Head_of_an_Old_Farmer's_Wife_in_a_White_Hat"]],about="A close view of an old woman's weathered face, with deep lines, a firm mouth and tired eyes, framed by a large white cap with frilled flaps and a dark shawl, against a very dark ground. The paint is brown and ochre, in thick strokes.\nIt is Head of an Old Farmer's Wife in a White Hat, painted by Van Gogh in 1884 while he was living with his parents at Nuenen, about a year before he finished The Potato Eaters. It measures 63 by 48 centimetres. According to the Kr\u00f6ller-M\u00fcller Museum, it shows Gordina de Groot, a farmer from Nuenen, who also appears in The Potato Eaters and in about twenty other paintings by Van Gogh.",spots=[
+sp(0.55,0.2,0.1,"The white cap","A big frilled cap frames her face."),
+sp(0.1,0.6,0.07,"Cap flap at the left","A frilled flap hangs out at the left."),
+sp(0.9,0.78,0.07,"Cap flap at the right","The right flap points down toward her shoulder."),
+sp(0.5,0.9,0.1,"Dark shawl","A dark shawl covers her shoulders.")])
