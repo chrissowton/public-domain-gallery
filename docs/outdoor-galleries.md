@@ -40,6 +40,10 @@ Every asset is CC0 1.0 Universal (public domain dedication; no attribution requi
 | aarfontein_night | https://polyhaven.com/a/aarfontein_night | Greg Zaal | CC0 | not yet |
 | small_cave | https://polyhaven.com/a/small_cave | Andreas Mischok | CC0 | not yet |
 | ladybrand_heritage_house | https://polyhaven.com/a/ladybrand_heritage_house | Dario Barresi | CC0 | not yet |
+| old_hall | https://polyhaven.com/a/old_hall | Sergej Majboroda | CC0 | Old hall (photo hall, trial) |
+| bellapais_abbey_cloister | https://polyhaven.com/a/bellapais_abbey_cloister | Jarod Guest, Dimitrios Savva | CC0 | Abbey cloister (photo hall, trial) |
+| peppermint_powerplant | https://polyhaven.com/a/peppermint_powerplant | Andreas Mischok | CC0 | Power plant (photo hall, trial) |
+| metro_vijzelgracht | https://polyhaven.com/a/metro_vijzelgracht | Greg Zaal | CC0 | Metro station (photo hall, trial) |
 | Ground068, Ground078, Snow006, Bark014, Planks012 | https://ambientcg.com | ambientCG | CC0 | ground, trunks, timber |
 
 The supplied files were 1k `.exr`. The lighting files in `app/env/` are that 1k HDR reduced to 256x128. A 1k image is too soft to look at as a backdrop, so the visible sky in `app/sky/` comes from the same asset's tonemapped JPG on Poly Haven, cut to the part above the ground.
@@ -55,3 +59,17 @@ The supplied files were 1k `.exr`. The lighting files in `app/env/` are that 1k 
 - No preset gallery in Visit galleries uses an outdoor style yet.
 - Trees and plants are drawn in code, not photographic models. They read well in mist and snow; the rainforest canopy is the weakest.
 - Beach and underwater.
+
+## Photo halls (trial, added 2026-12-23)
+
+Four more Poly Haven panoramas were supplied that are interiors, not skies: a Victorian hall, an abbey cloister, an abandoned power plant and a metro platform. The forest code does not suit them, so they use a second, much simpler builder in the same file (`hall()` in `app/outdoor.js`, chosen when the kind in `KINDS` has `pano`).
+
+- Each room is a plain box the size of the room in the plan, with doorways cut where the plan has them. A small shader paints the whole panorama onto the walls, floor and ceiling as it would be seen from the middle of that room at eye height. From the middle the photograph looks exactly right; as you walk towards a wall it stretches, like a painted backdrop, because the photograph has no real depth.
+- Every room of a gallery shows the same photograph, turned half way round in alternate rooms so the view ahead changes.
+- Pictures, frames, labels, plinths and signs are the ordinary ones, hung on the box. Signs get a plain dark backing so they read against a busy photograph. There are no spotlight pools and no forest.
+- Lighting and reflections come from `app/env/<name>.hdr` as for the other styles.
+- Cost: one draw call per room for the whole building, and one image: 0.8 to 1.2 MB on a computer (4096 px), 220 to 370 KB on a phone (2048 px). This is lighter than any indoor style.
+
+Styles: `oldhall`, `cloister`, `powerplant`, `metro`, marked "trial" in the picker. Try any gallery with `?preview-style=oldhall` and so on.
+
+Known limits: stretching away from the room centre (worst in long rooms and in the power plant, which has machinery close to the camera); things in the photograph such as the metro pillar or the fireplace sit "in" the wall and a picture can land on top of them; the room in the photograph is not the size of the room in the plan, so a 6 m room and a 12 m room show the same hall.
