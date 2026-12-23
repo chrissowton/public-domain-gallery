@@ -1,0 +1,16 @@
+N={}
+def sp(x,y,r,t,d): return dict(x=x,y=y,r=r,t=t,d=d)
+
+N['Q106158825']=dict(src=[["Wikipedia: Jeanne H\u00e9buterne with Hat and Necklace", "https://en.wikipedia.org/wiki/Jeanne_H\u00e9buterne_with_Hat_and_Necklace"]],about="A young woman with a long, narrow face, almond-shaped pale blue eyes and a small red mouth sits with her head tilted, wearing a dark brimmed hat that frames her face and a string of blue and white beads, with a dark violet dress, one hand resting at the lower left, and a background of warm browns on the left and cool blues and a window at the right.\nIt is Jeanne H\u00e9buterne with Hat and Necklace, an oil on canvas by the Italian painter Amedeo Modigliani, created in 1917. It shows a modern woman with her hair tucked under a stylish hat, and special attention is given to her light blue eyes, which stand out against the darker background. Modigliani met Jeanne H\u00e9buterne, a nineteen-year-old art student, in the spring of 1917 through the Russian sculptor Chana Orloff. Soon afterwards they moved into a studio together on the Rue de la Grande Chaumi\u00e8re, and she began to pose for him, becoming a principal subject of his work. He painted her in more than twenty works, but never nude, and turned her into a symbol of the modern woman.",spots=[
+sp(0.46,0.06,0.12,"Dark brimmed hat","A dark hat frames her face."),
+sp(0.49,0.58,0.07,"Blue bead necklace","A string of blue and white beads hangs at her neck."),
+sp(0.11,0.84,0.07,"Resting hand","A hand rests at the lower left."),
+sp(0.85,0.16,0.08,"Window at the right","Cool blue marks a window at the right."),
+sp(0.55,0.82,0.14,"Violet dress","A dark violet dress fills the lower part.")])
+
+N['Q21711989']=dict(src=[["Wikipedia: Dynamism of a Human Body: Boxer", "https://en.wikipedia.org/wiki/Dynamism_of_a_Human_Body:_Boxer"]],about="A fast black ink drawing on white paper breaks a standing boxer's body into overlapping curved lines, hatched wedges and sweeping arcs, with the swing of an arm and the bunching of shoulders and legs suggested rather than outlined. The artist's signature is at the lower right.\nIt is Dynamism of a Human Body: Boxer, a 1913 dynamism drawing by the Italian Futurist Umberto Boccioni, intended to show a subject between a state of motion and stillness. It belongs to a series of forty-six drawings made when he was exploring dynamism, and shortly after he turned in 1912 to sculpture. Boccioni wanted to find a single form that captured all movement instead of a series of images, and wrote that plastic dynamism is the simultaneous action of the motion characteristic of the object, mixed with the transformation it undergoes in relation to its mobile and immobile environment. Although the drawing is abstract, the viewer can make out movement through the contours and bundles of muscle. It is in the Thyssen-Bornemisza Museum in Madrid.",spots=[
+sp(0.24,0.21,0.12,"Shoulders and arm","Curved lines gather around the raised shoulder."),
+sp(0.59,0.38,0.15,"Hatched wedges","Dense hatching builds the swing of the torso."),
+sp(0.74,0.71,0.1,"Right-hand forms","Angular strokes mark the other arm and leg."),
+sp(0.54,0.82,0.12,"Legs","Lines sweep down to the planted legs."),
+sp(0.8,0.94,0.08,"Signature","The artist's signature is at the lower right.")])
