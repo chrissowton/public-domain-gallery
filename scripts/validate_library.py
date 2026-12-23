@@ -32,7 +32,7 @@ for p in lib:
     if not (n.get("about") or "").strip():
         errs.append(f"{tag}: no about text")
     sp = n.get("spots") or []
-    if not sp:
+    if not sp and not any(str(m).lower().startswith("map") for m in (p.get("md") or [])):  # maps may have none
         errs.append(f"{tag}: no hotspots")
     for k, s in enumerate(sp):
         try:
