@@ -120,6 +120,7 @@ jobs:
           U: ${{ secrets.HOSTINGER_FTP_USER }}
           P: ${{ secrets.HOSTINGER_FTP_PASSWORD }}
           D: "."  # the FTP account home IS the site web root (public_html)
+          PAR: "6"  # uploads at a time (was 3); the host accepts parallel single-file sessions
         # Only files that differ from the live site go up (scripts/deploy_plan.py compares against
         # the live deploy-manifest.json), 4 chunks at a time, each with its own time limit and retries.
         # The manifest is uploaded last, so an unfinished deploy is simply redone.
