@@ -14,3 +14,7 @@ Tempisq, "Stucco Walls Vol.1" (royalty-free, modification allowed, no resale or 
 "Materials MixPack 07" (supplied pack, 4K, reduced to 1K): Wall_PlasterStones (PlasterStones), Floor_TilesAndBricks (TerracottaTiles), Fabric_Decorative_03 (DecorativeA), Fabric_Decorative_02 (DecorativeB).
 "Fabric PBR Texture Pack 2K" (supplied pack, AI-assisted base colours made seamless and converted to PBR maps by the pack's artist): Wool_Felt (WoolFelt), Natural_Linen (NaturalLinen).
 Used in: Grand (stucco), White cube (beige and grey stucco), Scandinavian (linen), Contemporary (plaster stones), Brutalist (felt), Classical and Heritage (decorative wallpapers), Eclectic (terracotta tiles).
+
+Outdoor galleries, added 2026-12-23 (all CC0 1.0 Universal; see docs/outdoor-galleries.md):
+Poly Haven HDRIs (https://polyhaven.com/license: "Our assets are all licensed as CC0"): misty_pines (Greg Zaal), snowy_forest_path_01 (Oliksiy Yakovlyev), rainforest_trail (Dimitrios Savva, Jarod Guest). app/sky/<name>.jpg is the upper part of the tonemapped panorama (4096 or 3072 px wide; <name>_2k.jpg for phones) used as the visible sky; app/env/<name>.hdr is the 1k HDR reduced to 256x128 and scaled to the brightness of the indoor ones, used for lighting and reflections.
+ambientCG (https://ambientcg.com, CC0 1.0): Ground068 (forest floor), Ground078 (leaf litter), Snow006, Bark014, Planks012, resized from the 1K-JPG downloads (c/n/r as above).
