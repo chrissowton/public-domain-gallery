@@ -1181,8 +1181,8 @@ function setSpots(v){SPOTS=v;try{localStorage.setItem("gm-spots",v?"on":"off")}c
 $("wSpots").onclick=()=>setSpots(!SPOTS);$("lcSpots").onclick=()=>setSpots(!SPOTS);
 const lcZoom=(f,cx,cy)=>{const k2=Math.max(1,Math.min(16,LC.k*f));cx??=LC.SW/2;cy??=LC.SH/2;LC.X=cx-(cx-LC.X)*(k2/LC.k);LC.Y=cy-(cy-LC.Y)*(k2/LC.k);LC.k=k2;lcApply(false)};
 $("lcIn").onclick=()=>lcZoom(1.5);$("lcOut").onclick=()=>lcZoom(1/1.5);
-$("lcInfo").addEventListener("click",e=>{const x=e.target.closest(".nx");if(x){e.stopPropagation();lcSel((+x.dataset.nx+1)%NOTES[LC.id].spots.length);return}const b=e.target.closest(".dl button");if(b){const i=+b.dataset.i;lcSel(LC.sel===i?-1:i)}});
-$("lcLab").addEventListener("click",e=>{const x=e.target.closest(".nx");if(x){e.stopPropagation();lcSel((+x.dataset.nx+1)%NOTES[LC.id].spots.length);return}const b=e.target.closest(".lclab");if(b){const i=+b.dataset.i;lcSel(LC.sel===i?-1:i)}});
+$("lcInfo").addEventListener("click",e=>{const x=e.target.closest(".nx");if(x){e.stopPropagation();const nn=NOTES[LC.id];if(nn&&nn.spots.length)lcSel((+x.dataset.nx+1)%nn.spots.length);return}const b=e.target.closest(".dl button");if(b){const i=+b.dataset.i;lcSel(LC.sel===i?-1:i)}});
+$("lcLab").addEventListener("click",e=>{const x=e.target.closest(".nx");if(x){e.stopPropagation();const nn=NOTES[LC.id];if(nn&&nn.spots.length)lcSel((+x.dataset.nx+1)%nn.spots.length);return}const b=e.target.closest(".lclab");if(b){const i=+b.dataset.i;lcSel(LC.sel===i?-1:i)}});
 const lcHL=(i,on)=>{const m=$("lcMk").querySelector(`.mk[data-i="${i}"]`);if(m)m.classList.toggle("hl",on);const p=$("lcLines").querySelector(`path[data-i="${i}"]`);if(p)p.classList.toggle("hl",on)};
 $("lcLab").addEventListener("pointerover",e=>{const b=e.target.closest(".lclab");if(b)lcHL(+b.dataset.i,true)});
 $("lcLab").addEventListener("pointerout",e=>{const b=e.target.closest(".lclab");if(b)lcHL(+b.dataset.i,false)});
@@ -1215,8 +1215,8 @@ $("lcStrMinus").onclick=()=>{LM.z=Math.max(1.5,+(LM.z-.5).toFixed(1));lcMagUI()}
 addEventListener("resize",()=>{if(LC.id){lcLayout();lcSel(LC.sel,false)}});
 addEventListener("keydown",e=>{if(!LC.id)return;const n=NOTES[LC.id],hmOpen=$("hm").classList.contains("show");if(e.key==="Escape"){if(hmOpen)closeHM();else if(LM.on)lcMagSet(false);else closeLC();e.stopPropagation()}
  else if(hmOpen||e.target.closest&&e.target.closest("input,select,textarea")){}
- else if(n&&(e.key==="ArrowRight"||e.key==="ArrowDown")){e.preventDefault();lcSel((LC.sel+1)%n.spots.length)}
- else if(n&&(e.key==="ArrowLeft"||e.key==="ArrowUp")){e.preventDefault();lcSel(LC.sel<=0?n.spots.length-1:LC.sel-1)}},true);
+ else if(n&&n.spots.length&&(e.key==="ArrowRight"||e.key==="ArrowDown")){e.preventDefault();lcSel((LC.sel+1)%n.spots.length)}
+ else if(n&&n.spots.length&&(e.key==="ArrowLeft"||e.key==="ArrowUp")){e.preventDefault();lcSel(LC.sel<=0?n.spots.length-1:LC.sel-1)}},true);
 
 // ---------- library ----------
 let TAGS={};
