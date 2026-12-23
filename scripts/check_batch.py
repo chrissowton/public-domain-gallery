@@ -4,7 +4,7 @@ Compares app/library.json with the base ref (default origin/release) and checks 
 on top of validate_library.py (which must also say 0 problems). Exit 1 on any ERROR; WARN lines need a human look.
 Every lesson from a review pass should become a check here, so the same mistake is caught automatically next time.
 
-ERROR: date after 1930; artist death year missing or 1956 or later; notes with source names (Wikipedia, AIC), first person, or process wording; fewer than 2 or more than 12 hotspots;
+ERROR: date after 1930; artist death year missing or 1956 or later; notes with source names (Wikipedia, AIC), first person, or process wording; fewer than 2 or more than 3 hotspots;
        hotspot circle outside the image or radius not between 0.02 and 0.2; image shorter than 800 px on its long side.
 WARN:  same title and artist as an existing work; note outside 50..128 words; hotspot text under 10 words; two circles overlapping; wide white or black margins
        (photo of a display, bad crop); a hotspot title that says where it is ("on the left").
@@ -42,7 +42,7 @@ for p in new:
     if not 50 <= w <= 128: warns.append(f"{tag}: note is {w} words")
     if BAD.search(about): errs.append(f"{tag}: note mentions a source or uses first person: {BAD.search(about).group(0)}")
     sp = n.get("spots") or []
-    if not 2 <= len(sp) <= 12: errs.append(f"{tag}: {len(sp)} hotspots")
+    if not 2 <= len(sp) <= 3: errs.append(f"{tag}: {len(sp)} hotspots (use 2 or 3, only ones that add information)")
     for k, s in enumerate(sp):
         x, yy, r = s.get("x"), s.get("y"), s.get("r")
         if not all(isinstance(v, (int, float)) for v in (x, yy, r)) or not (0 <= x <= 1 and 0 <= yy <= 1) or not (0.02 <= r <= 0.2):
@@ -52,6 +52,7 @@ for p in new:
         if len(txt.split()) < 10: warns.append(f"{tag}: hotspot {k} text is {len(txt.split())} words")
         if WHERE.search(s.get("t") or ""): warns.append(f"{tag}: hotspot {k} title says where it is")
         if BAD.search(txt): errs.append(f"{tag}: hotspot {k} text mentions a source or first person")
+        if re.match(r"^(the )?(signature|monogram|sky|background|foreground|ground|clouds?|frame|border|title|date|wall|floor|horizon|water|trees?|landscape)( and [a-z ]+)?$", (s.get("t") or "").strip(), re.I): warns.append(f"{tag}: hotspot {k} is generic ({s.get('t')}); drop it unless the text says something not visible")
         for j in range(k):
             o = sp[j]
             if isinstance(o.get("x"), (int, float)) and ((o["x"] - x) ** 2 + (o["y"] - yy) ** 2) ** 0.5 < 0.6 * (o["r"] + r) * 0.8: warns.append(f"{tag}: hotspots {j} and {k} overlap")
