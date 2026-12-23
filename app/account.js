@@ -187,7 +187,7 @@
   let modal = null;
   const btn = document.createElement("button");
   btn.className = "btn"; btn.id = "acctBtn"; btn.type = "button";
-  const hdr = $a("langSel");
+  const hdr = $a("langW") || $a("langSel");
   if (hdr && hdr.parentNode) hdr.parentNode.insertBefore(btn, hdr); else (document.querySelector("header") || document.body).appendChild(btn);
   function paintButton() { try { window.dispatchEvent(new Event("gm-account")); } catch (e) {}
     btn.textContent = "My account"; btn.title = user ? user.email || "Your account" : "Your galleries and favourites, and signing in"; }

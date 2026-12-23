@@ -390,7 +390,7 @@ body:has(#lc.show) #toast{bottom:84px}
 #sug mark{background:none;color:var(--gilt);font-weight:600}
 #tl{display:none;gap:2px;padding:10px 14px 8px;border:1px solid var(--gilt);border-radius:12px;background:var(--bg2)}body.tlOpen #tl{display:grid}
 #fTl[aria-pressed=true],#fSafe[aria-pressed=true]{border-color:var(--gilt);color:var(--gilt)}
-#fSafe{min-width:68px;justify-content:center}
+#fSafe{justify-content:center}
 .mshead{display:flex;gap:6px;align-items:center}.mshead .msq{flex:1;min-width:0}
 .mss{flex:none;min-height:34px;padding:0 10px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-size:13px;white-space:nowrap}
 .mss:hover,.mss:focus-visible{border-color:var(--gilt);color:var(--gilt)}
@@ -589,7 +589,7 @@ body.showVisit #visit{display:flex}
 @media(max-width:900px){#lc{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,52vh) minmax(0,1fr)}#lcSide{min-height:0}}
 #fsHead,#fsFoot,#fOpen{display:none}
 /* Browse toolbar, wide screens: the same Filters panel as on phones, plus a More menu for the occasional tools */
-@media(min-width:701px){
+@media(min-width:701px) and (max-width:999px){
  #fOpen{display:inline-flex;align-items:center;gap:6px;min-height:42px;font-size:14px;color:#1a140a;border-color:var(--gilt)}
  #fOpen i{font-style:normal;min-width:20px;height:20px;border-radius:10px;background:var(--gilt);color:#1a140a;font-size:12px;font-weight:700;display:none;align-items:center;justify-content:center;padding:0 5px}
  #fOpen i.on{display:inline-flex}
@@ -612,7 +612,7 @@ body.showVisit #visit{display:flex}
  #tools{padding:8px 12px 6px;gap:6px}
  #bar{flex-wrap:nowrap}
  #qw{flex:1 1 auto;width:auto;min-width:0}
- body:not(.fsOpen) #bar>:not(#qw):not(#fOpen):not(#fSafe):not(#fAll){display:none}
+ body:not(.fsOpen) #bar>:not(#qw):not(#fOpen):not(#fAll){display:none}
  body:not(.fsOpen) #tl{display:none}
  #fSafe,#fAll{padding:0 12px}
  #fOpen{display:inline-flex;align-items:center;gap:6px;min-height:42px;font-size:14px;color:#1a140a;border-color:var(--gilt)}
@@ -647,14 +647,84 @@ body.showVisit #visit{display:flex}
  #fsFoot .btn{flex:1;justify-content:center}#fsFoot #fsApply{flex:2}
 }
 @media(max-width:700px) and (max-height:700px){.tile .im{height:116px}.tile .lcb{top:84px}.tile .fav{top:82px}.tile .inf{bottom:50px}}
+
+/* ---- Browse header and filter row redesign: one slim top line, filters in their own row, a colour and symbol for each control ---- */
+header{flex-wrap:nowrap}
+#tabs a{min-height:38px;padding:0 16px;border-radius:999px;border:0;background:none;color:var(--mute);font-weight:600;display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
+#tabs a:hover,#tabs button:hover{color:var(--ink)}
+#tabs button,#tabs a{gap:6px;white-space:nowrap}
+#tabs .ti{font-size:15px;line-height:1}
+.hbtn{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 12px;white-space:nowrap;cursor:pointer;position:relative}
+#fAddMy{background:var(--gilt);color:#1a140a;border-color:var(--gilt);font-weight:700}
+#bar .chip{background:none;color:var(--mute);border:1px solid var(--line);font:600 14px "Instrument Sans",system-ui,sans-serif;display:inline-flex;align-items:center;gap:6px;cursor:pointer}
+#bar .chip:disabled{opacity:.45;cursor:default}
+#bar #fOpen{background:var(--gilt)}
+#tabs .ti{margin-right:2px}
+#fSafe{--c:#5fbf7f;border-color:color-mix(in srgb,var(--c) 55%,var(--line));font-size:17px;padding:0 11px}
+#fSafe.on,#fSafe[aria-pressed=true]{background:color-mix(in srgb,var(--c) 22%,transparent);border-color:var(--c);color:var(--c)}
+#fSafe.on::after{content:"✓";position:absolute;right:2px;bottom:1px;font-size:10px;font-weight:800;color:var(--c)}
+#langW{--c:#5cc1e0;border-color:color-mix(in srgb,var(--c) 55%,var(--line));overflow:hidden}
+#langW #langCode{font-size:14px;font-weight:600;color:var(--c)}
+#langW select{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;font-size:16px;border:0;background:transparent;min-height:0}
+#langW:focus-within{outline:2px solid var(--gilt);outline-offset:2px}
+/* second row: search, filters, sort, reset, timeline at the far right */
+#fwTy{--c:#4fb3a9}#fwMv{--c:#a58ae0}#fwAr{--c:#e8847a}#ordW{--c:#e0b84f}#fTl{--c:#7b93ee}#qw{--c:#d4ab55}
+.fw .msb::before{display:inline-block;margin-right:7px;color:var(--c)}
+#fwTy .msb::before{content:"🖼"}#fwMv .msb::before{content:"🎨"}#fwAr .msb::before{content:"👤"}
+.fw .msb{border-color:color-mix(in srgb,var(--c) 50%,var(--line))}
+.fw.set .msb,.fw .msb.on{border-color:var(--c);color:var(--c);background:color-mix(in srgb,var(--c) 14%,var(--bg2))}
+#ordW{border:1px solid color-mix(in srgb,var(--c) 50%,var(--line));border-radius:10px;background:var(--bg2);padding:0 0 0 10px;min-height:42px;gap:6px}
+#ordW .ci{color:var(--c);font-size:15px}#ordW .cl{color:var(--mute);font-size:13px}
+#ordW select{border:0!important;background:transparent!important;color:var(--ink);min-height:40px;padding:0 8px 0 2px;font-size:14px;max-width:170px}
+#ordW select.set{color:var(--c)}
+#bar #fTl{border-color:color-mix(in srgb,var(--c) 55%,var(--line))}
+#fTl[aria-pressed=true]{border-color:var(--c);color:var(--c);background:color-mix(in srgb,var(--c) 16%,transparent)}
+#fwKw{display:none!important}
+@media(min-width:1000px){
+ #bar{flex-wrap:nowrap}
+ #qw{flex:1 1 220px;width:auto;min-width:160px;max-width:34ch}
+ #bar>.fw,#bar>#ordW,#bar>.chip{flex:none}
+ #fMv{width:190px}#fAr{width:170px}#fTy{width:150px}
+ #fTl{margin-left:auto}
+ #fOpen{display:none!important}
+}
+@media(max-width:999px){#fTl{margin-left:auto}}
+@media(max-width:1180px) and (min-width:1000px){header{gap:8px}#tabs button,#tabs a{padding:0 11px}.hbtn .hl{display:none}}
+@media(max-width:900px){header{flex-wrap:wrap!important}#tabs{order:5}.hbtn{min-height:40px;padding:0 10px}header .btn.hbtn{padding:0 10px}}
+@media(max-width:700px){.hbtn{min-height:34px;padding:0 8px}#fSafe{font-size:15px}#langW #langCode{font-size:13px}#tabs button,#tabs a{flex-direction:column;gap:0;font-size:12px!important;min-height:44px!important}#tabs a{flex:1}#tabs .ti{font-size:15px}}
+header .btn{white-space:nowrap}#tabs{flex:none}
+@media(min-width:1000px) and (max-width:1439px){header{gap:8px}#tabs button,#tabs a{padding:0 11px}body.showPlan .hbtn .hl{display:none}body.showPlan #acctBtn{padding:0 10px}}
+#tabs button{display:inline-flex;align-items:center;justify-content:center}
+#bar #fOpen{background:var(--gilt);color:#1a140a;border-color:var(--gilt)}
+@media(min-width:1000px) and (max-width:1439px){body.showPlan #tabs .ti{display:none}body.showPlan #tabs button,body.showPlan #tabs a{padding:0 10px;font-size:14px}}
+@media(max-width:700px){
+ header h1 .logo{height:22px}
+ #fAddMy .hl{display:none}#fAddMy{padding:0 11px}
+ #acctBtn{font-size:0!important;padding:0 10px!important;min-height:34px}#acctBtn::before{content:"👤";font-size:15px}
+ header #tabs{order:5}
+ body.fsOpen #fTl{margin-left:0;align-self:flex-start}
+ body.fsOpen #ordW{width:100%}body.fsOpen #ordW select{flex:1;max-width:none}
+}
+@media(min-width:1000px) and (max-width:1439px){body.showPlan header{gap:6px}body.showPlan header>.btn{padding:0 10px}header h1{flex:none}}
+@media(max-width:700px){header{gap:5px!important}header h1{min-width:0}header h1 .logo{height:20px}.hbtn,header .btn.hbtn,#acctBtn{padding:0 8px!important}#langW{gap:3px}}
+@media(max-width:700px){header .sp{display:none}#fAddMy{margin-left:auto}#langW{padding:0 7px!important}header h1 .logo{height:19px}}
+@media(min-width:701px) and (max-width:999px){body:not(.fsOpen) #bar>#fTl{display:none}}
+/* gallery badge: the tile is in a gallery the visitor has made; a number inside shows how many */
+.tile .gbadge{position:absolute;top:6px;left:6px;width:30px;height:30px;display:block;filter:drop-shadow(0 1px 2px rgba(0,0,0,.6));pointer-events:auto}
+.tile .gbadge svg{width:100%;height:100%;display:block}
+.tile .gbadge .gr{fill:#d4ab55}.tile .gbadge .gb{fill:#1b1812;stroke:#d4ab55;stroke-width:1.6}.tile .gbadge .gc{stroke:#d4ab55;stroke-width:2.6;stroke-linecap:round;fill:none}
+.tile .gbadge text{fill:#f6e6b4;font:700 13px/1 "Instrument Sans",system-ui,sans-serif}
+.tile .gbadge~.badge{left:42px}
+.tile .gbadge~.mineb{top:40px}
 </style>
 <div id="app">
  <header>
   <h1><a href="./" id="homeLink" title="Browse artworks (home)" aria-label="makeyourown.gallery: back to Browse artworks"><img class="logo" src="img/logo/makeyourown-gallery.svg" alt="makeyourown.gallery"></a></h1>
-  <nav id="tabs" aria-label="Sections"><button id="tLib" aria-pressed="true">Browse artworks</button><button id="tVisit" aria-pressed="false">Visit galleries</button><button id="tPlan" aria-pressed="false">Design a gallery <b id="tCount"></b></button><button id="tGames" aria-pressed="false">Gallery Games</button></nav>
-  <a class="btn" id="aboutLink" href="about.html" title="What makeyourown.gallery is for, and what membership includes">About MYOG</a>
+  <nav id="tabs" aria-label="Sections"><button id="tLib" aria-pressed="true" title="Browse artworks"><span class="ti" aria-hidden="true">🖼</span><span class="tl">Browse</span></button><button id="tVisit" aria-pressed="false" title="Visit galleries"><span class="ti" aria-hidden="true">🏛</span><span class="tl">Visit</span></button><button id="tPlan" aria-pressed="false" title="Design a gallery"><span class="ti" aria-hidden="true">📐</span><span class="tl">Design</span> <b id="tCount"></b></button><button id="tGames" aria-pressed="false" title="Gallery Games"><span class="ti" aria-hidden="true">🎮</span><span class="tl">Games</span></button><a id="aboutLink" href="about.html" title="What makeyourown.gallery is for, and what membership includes"><span class="ti" aria-hidden="true">ℹ️</span><span class="tl">About</span></a></nav>
   <div class="sp"></div>
-  <select id="langSel" class="btn" aria-label="Language" title="Translate the page"></select>
+  <button class="btn hbtn" id="fAddMy" type="button" title="Upload a picture of your own to your account. A person checks it first and it is private to you."><span aria-hidden="true">⬆</span> <span class="hl">Upload</span></button>
+  <button class="btn hbtn" id="fSafe" type="button" aria-pressed="false" title="Safe search hides nude and explicit works.">🛡</button>
+  <label class="btn hbtn" id="langW" title="Language: translate the page"><span aria-hidden="true">🌐</span> <span id="langCode">Eng</span><select id="langSel" aria-label="Language"></select></label>
   <button class="btn" id="shareBtn" disabled>Share</button>
   <button class="btn main" id="walkBtn" disabled>Walk through ›</button>
  </header>
@@ -680,13 +750,13 @@ body.showVisit #visit{display:flex}
     <div id="bar">
      <div id="qw"><input id="q" type="search" placeholder="Search… or several words, separated by commas" title="Type one word or name, or several separated by commas (love, Paris, van gogh) to get the best matches for all of them" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="sug" aria-label="Search works, artists and subjects"><div id="sug" role="listbox"></div><button class="fx" type="button" data-clr="q" aria-label="Clear search">✕</button></div>
      <button class="chip" id="fOpen" type="button" aria-haspopup="dialog" aria-expanded="false">⚙ Filters <i id="fOpenN"></i></button>
-     <button class="chip" id="fSafe" type="button" aria-pressed="false" title="Safe search hides nude and explicit works.">🛡 Safe search: off</button>
-     <button class="chip" id="fAll" aria-pressed="false" disabled title="Clear every filter, the timeline and the search" aria-label="Reset all filters and the search">↺ Reset</button><button class="chip" id="fTl" type="button" aria-pressed="false" aria-controls="tl" title="Show or hide the timeline of dates">🕰 Timeline</button>
+     
      <span class="fw ms" id="fwTy"><button type="button" class="msb" id="fTy" aria-haspopup="true" aria-expanded="false" aria-label="Type of work: paintings, sculpture, photographs or prints (you can pick several)">All types</button><div class="msp" id="pTy" hidden><input class="msq" type="search" placeholder="Find…" aria-label="Find in list"><div class="msl"></div></div><button class="fx" type="button" data-clr="ty" aria-label="Clear type filter">✕</button></span>
      <span class="fw ms" id="fwMv"><button type="button" class="msb" id="fMv" aria-haspopup="true" aria-expanded="false" aria-label="Movement (you can pick several)">All movements</button><div class="msp" id="pMv" hidden><input class="msq" type="search" placeholder="Find…" aria-label="Find in list"><div class="msl"></div></div><button class="fx" type="button" data-clr="mv" aria-label="Clear movement filter">✕</button></span>
      <span class="fw ms" id="fwAr"><button type="button" class="msb" id="fAr" aria-haspopup="true" aria-expanded="false" aria-label="Artist (you can pick several)">All artists</button><div class="msp" id="pAr" hidden><input class="msq" type="search" placeholder="Find…" aria-label="Find in list"><div class="msl"></div></div><button class="fx" type="button" data-clr="ar" aria-label="Clear artist filter">✕</button></span>
      <span class="fw ms" id="fwKw"><button type="button" class="msb" id="fKw" aria-haspopup="true" aria-expanded="false" aria-label="Keyword (you can pick several)">All keywords</button><div class="msp" id="pKw" hidden><input class="msq" type="search" placeholder="Find…" aria-label="Find in list"><div class="msl"></div></div><button class="fx" type="button" data-clr="kw" aria-label="Clear keyword filter">✕</button></span>
-     <button class="chip" id="fAddMy" title="Upload a picture of your own to your account. A person checks it first and it is private to you.">⬆ Upload a picture</button>
+     <label class="colw" id="ordW" title="Which works come first, or show only your favourites or uploads"><span class="ci" aria-hidden="true">⇅</span><span class="cl">Sort by</span><select id="fOrd" aria-label="Sort by"><optgroup label="Order"><option value="fame">Best known</option><option value="old">Oldest</option><option value="new">Most recent</option><option value="added">Newest to site</option></optgroup><optgroup label="Show only mine"><option value="fav">♥ My favourites</option><option value="up">⬆ My uploads</option></optgroup></select></label>
+     <button class="chip" id="fAll" aria-pressed="false" disabled title="Clear every filter, the timeline and the search" aria-label="Reset all filters and the search">↺ Reset</button><button class="chip" id="fTl" type="button" aria-pressed="false" aria-controls="tl" title="Show or hide the timeline of dates">🕰 Timeline</button>
     </div>
     <div id="recMsg" role="status"></div>
     <div id="tl" aria-label="Timeline">
@@ -694,7 +764,7 @@ body.showVisit #visit{display:flex}
      <div id="tlBox"><svg id="tlSvg" viewBox="0 0 280 40" preserveAspectRatio="none" aria-hidden="true"></svg><input type="range" id="tlA" aria-label="From year"><input type="range" id="tlB" aria-label="To year"></div>
      <div id="tlTicks" aria-hidden="true"></div>
     </div>
-    <div id="countRow"><div id="count">Loading the library…</div><label class="colw" title="Show everything, or only the paintings you have collected or changed"><span>Show</span><select id="fCol" aria-label="Show"></select></label><label class="colw" title="Which works come first"><span>Sort by</span><select id="fOrd" aria-label="Sort by"><option value="old">Oldest</option><option value="new">Most recent</option><option value="fame">Best known</option><option value="added">Newest to site</option></select></label></div>
+    <div id="countRow"><div id="count">Loading the library…</div></div>
     <div id="fsFoot"><button type="button" class="btn" id="fsReset">Reset all</button><button type="button" class="btn main" id="fsApply">Show works</button></div>
    </div>
    <div id="grid"></div>
@@ -1258,7 +1328,7 @@ const SAFE_INFO="Hides nude and explicit works: nude figures (including classica
 const sxHide=id=>SAFE&&SX.has(id);
 const sxOK=id=>!(SAFE&&SX.has(id));
 function sxGal(g){if(!SAFE||!g)return g;const c=JSON.parse(JSON.stringify(g));c.rooms=(c.rooms||[]).map(R=>Object.assign(R,{items:R.items.filter(sxOK),off:R.off?R.off.filter(sxOK):R.off}));return c}
-function updSafe(){const b=$("fSafe");if(b){const L=!!sxLockOwner();b.setAttribute("aria-pressed",SAFE);b.setAttribute("aria-disabled",L);b.textContent=(L?"🔒":"🛡")+" "+(SAFE||L?"On":"Off");b.setAttribute("aria-label","Safe search: "+(SAFE?"on":"off")+(L?", locked":"")+". "+SAFE_INFO);b.title="Safe search is "+(SAFE?"on":"off")+". "+(L?"It is locked on for this device by an account (open My account to change it, if it is yours). ":"")+SAFE_INFO}}
+function updSafe(){const b=$("fSafe");if(b){const L=!!sxLockOwner();b.setAttribute("aria-pressed",SAFE);b.setAttribute("aria-disabled",L);b.textContent=L?"🔒":"🛡";b.classList.toggle("on",SAFE||L);b.setAttribute("aria-label","Safe search: "+(SAFE?"on":"off")+(L?", locked":"")+". "+SAFE_INFO);b.title="Safe search is "+(SAFE?"on":"off")+". "+(L?"It is locked on for this device by an account (open My account to change it, if it is yours). ":"")+SAFE_INFO}}
 function sxSetLock(uid){try{if(uid)localStorage.setItem("gm-safe-lock",uid);else localStorage.removeItem("gm-safe-lock")}catch(e){}if(uid&&!SAFE)setSafe(true,true);else updSafe()}
 /* an account that has the lock set puts it on this device; the owner unlocking elsewhere takes it off here */
 function sxAdopt(){const A=window.GMAcct,u=A&&A.user;if(!u)return;const on=!!(u.user_metadata&&u.user_metadata.safe_lock),own=sxLockOwner();if(on&&own!==u.id)sxSetLock(u.id);else if(!on&&own===u.id){sxSetLock(null);toast("Safe search is no longer locked")}}
@@ -1341,12 +1411,14 @@ function tlSet(o){document.body.classList.toggle("tlOpen",o);$("fTl").setAttribu
 $("fTl").onclick=()=>tlSet(!document.body.classList.contains("tlOpen"));
 
 $("fSafe").onclick=()=>setSafe(!SAFE);updSafe();
-const COLS=[["","All works"],["fav","♥ My favourites"],["up","⬆ My uploads"],["notes","✎ With my own notes"],["gal","In the gallery I am designing"]];
+
 const colOf=()=>F.fav?"fav":F.my?"up":F.notes?"notes":F.mine?"gal":"";
 function setCol(v){F.fav=v==="fav";F.my=v==="up";F.notes=v==="notes";F.mine=v==="gal";refresh()}
-function updCol(){const sel=$("fCol");if(!sel)return;const n={fav:[...FAVS].filter(id=>BY[id]).length,up:myCount(),notes:Object.keys(STUDIO).filter(id=>BY[id]&&!BY[id].u).length,gal:G.rooms.reduce((a,R)=>a+R.items.length,0)};
- const sig=JSON.stringify(n)+colOf();if(sel.dataset.sig===sig)return;sel.dataset.sig=sig;sel.innerHTML=COLS.map(([v,l])=>`<option value="${v}"${colOf()===v?" selected":""}>${l}${v?` (${n[v]})`:""}</option>`).join("");sel.classList.toggle("set",!!colOf())}
-$("fCol").onchange=e=>setCol(e.target.value);
+function updCol(){const sel=$("fOrd");if(!sel)return;const n={fav:[...FAVS].filter(id=>BY[id]).length,up:myCount()},c=colOf(),v=c==="fav"||c==="up"?c:BROWSE_ORD;
+ for(const o of sel.options)if(n[o.value]!==undefined)o.textContent=(o.value==="fav"?"♥ My favourites":"⬆ My uploads")+" ("+n[o.value]+")";
+ if(sel.value!==v)sel.value=v;sel.classList.toggle("set",c==="fav"||c==="up")}
+/* My account can open Browse showing one collection of the visitor's own: favourites, uploads, works with notes, or the gallery being designed */
+function showCollection(v){setTab("lib");setCol(v);try{$("grid").scrollTop=0}catch(_){}}
 
 document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-clr]");if(!b)return;const k=b.dataset.clr;F[k]=Array.isArray(F[k])?[]:"";if(k==="q"){$("q").value="";F.rec=null;hideSug()}refresh();if(k==="q")$("q").focus()});
 $("fAll").onclick=()=>{F.rec=null;Object.assign(F,{notes:false,my:false,fav:false,ty:[],mv:[],ar:[],co:[],kw:[],y0:null,y1:null,det:false,mine:false,q:""});$("q").value="";hideSug();refresh()};
@@ -1395,11 +1467,16 @@ function fameRank(){const norm=t=>String(t||"").normalize("NFD").replace(/[\u030
  for(const [k,l] of by){l.sort((a,b)=>(FAMEW[b.id]||0)-(FAMEW[a.id]||0)||(a.wk?0:1)-(b.wk?0:1)||a.yr-b.yr);l.forEach((r,i)=>{r.fk=k+i*FAME_SPREAD})}
  for(const r of LIB)if(/^unknown/i.test(r.a||""))r.fk=2e5+(+r.yr||1800)}
 let BROWSE_ORD="fame";try{BROWSE_ORD=localStorage.getItem("gm-ord")||"fame"}catch(e){}
-$("fOrd").value=BROWSE_ORD;$("fOrd").onchange=e=>{BROWSE_ORD=e.target.value;try{localStorage.setItem("gm-ord",BROWSE_ORD)}catch(_){}renderGrid(true)};
+if(!["fame","old","new","added"].includes(BROWSE_ORD))BROWSE_ORD="fame";$("fOrd").value=BROWSE_ORD;
+$("fOrd").onchange=e=>{const v=e.target.value;if(v==="fav"||v==="up"){setCol(v);return}BROWSE_ORD=v;try{localStorage.setItem("gm-ord",BROWSE_ORD)}catch(_){}const c=colOf();if(c==="fav"||c==="up")setCol("");else renderGrid(true)};
 function orderList(l){if(BROWSE_ORD==="added")return l.slice().sort((a,b)=>(b.ix??0)-(a.ix??0));if(BROWSE_ORD==="old")return l.slice().sort((a,b)=>a.yr-b.yr);if(BROWSE_ORD==="new")return l.slice().sort((a,b)=>b.yr-a.yr);return l.slice().sort((a,b)=>(a.fk??1e5)-(b.fk??1e5)||a.yr-b.yr)}
 let gridList=[],gridN=0;const CHUNK=120;
 function renderChips(){}
-function tileHTML(r){const k=roomOfItem(r.id);return `<button class="tile${k>=0?" on":""}" data-id="${r.id}" aria-label="${esc(r.t)} by ${esc(r.a||"unknown artist")}${k>=0?", in room "+(k+1):""}"><div class="im"><img src="${th(r.id)}" alt="" loading="lazy" decoding="async"></div>${r.u?`<span class="mineb">Mine</span>`:""}${k>=0?`<span class="badge">Room ${k+1}</span>`:""}<span class="fav${isFav(r.id)?" on":""}" data-fav="1" role="button" aria-pressed="${isFav(r.id)}" aria-label="${isFav(r.id)?"Remove from favourites":"Add to favourites"}" title="${isFav(r.id)?"Remove from favourites":"Add to favourites"}">${isFav(r.id)?"♥":"♡"}</span><span class="add" data-add="1" role="button" title="${k>=0?"Take down":"Hang in the selected room"}">${k>=0?"−":"+"}</span><span class="inf" data-inf="1" aria-hidden="true">i</span>${NOTES[r.id]?`<span class="lcb" data-lc="1" role="button" aria-label="Look closer">✦ ${NOTES[r.id].spots.length}</span>`:""}<b>${esc(r.t)}</b><small>${esc(r.a||"Unknown artist")}${r.yr<0?" · "+yrText(r.yr):r.y?" · "+esc(r.y):""}</small>${RECINFO.has(r.id)?`<small class="why">Matches: ${esc(RECINFO.get(r.id).join(", "))}</small>`:""}</button>`}
+/* which of the visitor's own galleries each painting hangs in (for the badge at the top left of a tile) */
+let GMAP=new Map();
+function galMap(){GMAP=new Map();GALS.forEach((g,i)=>{if(!g||!g.rooms)return;const seen=new Set();for(const R of g.rooms)for(const id of R.items||[])if(!seen.has(id)){seen.add(id);(GMAP.get(id)||GMAP.set(id,[]).get(id)).push(gname(g,i))}})}
+function galBadge(id){const L=GMAP.get(id);if(!L)return"";const n=L.length,t=(n===1?"In your gallery: ":"In "+n+" of your galleries: ")+L.join(", ");return `<span class="gbadge" role="img" aria-label="${esc(t)}" title="${esc(t)}"><svg viewBox="0 0 32 32" aria-hidden="true"><path class="gr" d="M16 2.5 30 11.5H2z"/><rect class="gb" x="3.5" y="13" width="25" height="16.5" rx="2"/>${n>1?`<text x="16" y="25.6" text-anchor="middle">${n>99?"99+":n}</text>`:`<path class="gc" d="M9.5 17v8M16 17v8M22.5 17v8"/>`}</svg></span>`}
+function tileHTML(r){const k=roomOfItem(r.id);return `<button class="tile${k>=0?" on":""}" data-id="${r.id}" aria-label="${esc(r.t)} by ${esc(r.a||"unknown artist")}${k>=0?", in room "+(k+1):""}"><div class="im"><img src="${th(r.id)}" alt="" loading="lazy" decoding="async"></div>${r.u?`<span class="mineb">Mine</span>`:""}${galBadge(r.id)}${k>=0?`<span class="badge">Room ${k+1}</span>`:""}<span class="fav${isFav(r.id)?" on":""}" data-fav="1" role="button" aria-pressed="${isFav(r.id)}" aria-label="${isFav(r.id)?"Remove from favourites":"Add to favourites"}" title="${isFav(r.id)?"Remove from favourites":"Add to favourites"}">${isFav(r.id)?"♥":"♡"}</span><span class="add" data-add="1" role="button" title="${k>=0?"Take down":"Hang in the selected room"}">${k>=0?"−":"+"}</span><span class="inf" data-inf="1" aria-hidden="true">i</span>${NOTES[r.id]?`<span class="lcb" data-lc="1" role="button" aria-label="Look closer">✦ ${NOTES[r.id].spots.length}</span>`:""}<b>${esc(r.t)}</b><small>${esc(r.a||"Unknown artist")}${r.yr<0?" · "+yrText(r.yr):r.y?" · "+esc(r.y):""}</small>${RECINFO.has(r.id)?`<small class="why">Matches: ${esc(RECINFO.get(r.id).join(", "))}</small>`:""}</button>`}
 // ---------- find by words ----------
 const norm=t=>String(t||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
 function corpus(r){if(r._c)return r._c;const n=NOTES[r.id]||{spots:[]};
@@ -1427,7 +1504,7 @@ function recRank(list){const terms=F.rec.terms,res=RECINFO=new Map(),res2=[];
   if(hits.length){sc+=hits.length*hits.length*4;res.set(r.id,hits);res2.push([r,sc])}}
  res2.sort((a,b)=>b[1]-a[1]||a[0].yr-b[0].yr);F.rec.found=res2.length;return res2.slice(0,F.rec.n).map(x=>x[0])}
 let RECINFO=new Map();
-function renderGrid(reset){updCol();
+function renderGrid(reset){updCol();galMap();
  gridList=LIB.filter(matches);if(F.rec)gridList=recRank(gridList);else{RECINFO=new Map();gridList=orderList(gridList);if(F.q&&NOTESOK)gridList=qOrder(gridList)}
  $("recMsg").textContent=F.rec?(gridList.length?`Showing the best ${gridList.length} of ${F.rec.found} painting${F.rec.found===1?"":"s"} that mention ${F.rec.terms.map(t=>"“"+t+"”").join(", ")}. Matching more of your words ranks higher. Clear the commas to search normally.`:"Nothing matches those words with the filters you have set. Try other words or press Reset."):"";const g=$("grid");
  if(reset){gridN=CHUNK;g.scrollTop=0}else gridN=Math.max(gridN,CHUNK);
@@ -2309,7 +2386,7 @@ $("wMus").onclick=()=>{if(MUS.mode==="off"){MUS.mode="goldberg-aria";musSync();t
 // ---------- translation (Google Translate widget, loaded only when a language is chosen) ----------
 const LANGS=[["en","English"],["fr","Français"],["de","Deutsch"],["es","Español"],["it","Italiano"],["pt","Português"],["nl","Nederlands"],["ru","Русский"],["uk","Українська"],["pl","Polski"],["tr","Türkçe"],["ar","العربية"],["hi","हिन्दी"],["zh-CN","中文 (简体)"],["zh-TW","中文 (繁體)"],["ja","日本語"],["ko","한국어"],["el","Ελληνικά"],["sv","Svenska"],["cy","Cymraeg"]];
 let LANG="en",gtLoaded=false;
-$("langSel").innerHTML=`<option value="en">🌐 Language</option>`+LANGS.slice(1).map(([c,n])=>`<option value="${c}">${n}</option>`).join("");
+$("langSel").innerHTML=`<option value="en">English</option>`+LANGS.slice(1).map(([c,n])=>`<option value="${c}">${n}</option>`).join("");
 function gtApply(force){const cb=document.querySelector(".goog-te-combo");if(!cb){setTimeout(()=>gtApply(force),300);return}
  if(force&&cb.value===LANG){cb.value="";cb.dispatchEvent(new Event("change"));setTimeout(()=>{cb.value=LANG;cb.dispatchEvent(new Event("change"))},120);return}
  cb.value=LANG;cb.dispatchEvent(new Event("change"))}
@@ -2317,7 +2394,9 @@ function gtApply(force){const cb=document.querySelector(".goog-te-combo");if(!cb
 // translation widget. Google wraps translated text in <font>; if new text has none, ask the widget to translate the page again.
 function gtNudge(el){if(LANG==="en"||!gtLoaded)return;clearTimeout(gtNudge.t);gtNudge.t=setTimeout(()=>{if(LANG==="en")return;const miss=[...document.querySelectorAll("#lcInfo,#lcLab,#tip,#wDet,#lcMk")].some(e=>e.getClientRects().length>0&&e.textContent.trim().length>20&&!e.querySelector("font"));if(miss)gtApply(true)},1100)}
 {const mo=new MutationObserver(m=>gtNudge(m[0].target));for(const id of ["lcInfo","lcLab","tip","wDet"])mo.observe($(id),{childList:true})}
-function setLang(c){LANG=c;$("langSel").value=c;$("wLangSel").value=c;document.documentElement.lang=c;if(c==="en"&&!gtLoaded)return;
+const LCODE={en:"Eng",fr:"Fra",de:"Deu",es:"Esp",it:"Ita",pt:"Por",nl:"Ned",ru:"Rus",uk:"Ukr",pl:"Pol",tr:"Tür",ar:"عربي",hi:"हिन्दी","zh-CN":"中文","zh-TW":"繁體",ja:"日本語",ko:"한국어",el:"Ελλ",sv:"Sve",cy:"Cym"};
+function langLbl(){$("langCode").textContent=LCODE[LANG]||LANG}
+function setLang(c){LANG=c;langLbl();$("langSel").value=c;$("wLangSel").value=c;document.documentElement.lang=c;if(c==="en"&&!gtLoaded)return;
  if(!gtLoaded){gtLoaded=true;const d=document.createElement("div");d.id="gt_el";document.body.appendChild(d);window.gtInit=()=>{new google.translate.TranslateElement({pageLanguage:"en",autoDisplay:false},"gt_el");gtApply()};const sc=document.createElement("script");sc.src="https://translate.google.com/translate_a/element.js?cb=gtInit";sc.onerror=()=>toast("Translation could not be loaded");document.head.appendChild(sc)}else gtApply()}
 $("langSel").onchange=()=>setLang($("langSel").value);$("wLangSel").innerHTML=$("langSel").innerHTML;$("wLangSel").value=LANG;$("wLangSel").onchange=()=>setLang($("wLangSel").value);
 
@@ -3536,7 +3615,7 @@ window.GMPage={openBackup:()=>openSM(),setTab,starters:()=>STARTERS,by:()=>BY,th
  BY:()=>BY,GALS:()=>GALS,AI:()=>AI,STARTERS:()=>STARTERS,FAVS:()=>FAVS,FAVG:()=>FAVG,STUDIO:()=>STUDIO,
  ready:()=>LIB.length>0&&!!TH[LIB[0].id],
  openGallery(i){setActive(i);setTab("plan")},
- safe:()=>({on:SAFE,owner:sxLockOwner()}),setSafeLock:sxSetLock,walkGallery(i){setActive(i);if(!gcnt(G)){toast("Hang a painting in this gallery first.");setTab("plan")}else openWalk(G,false)},
+ safe:()=>({on:SAFE,owner:sxLockOwner()}),setSafeLock:sxSetLock,showCollection,walkGallery(i){setActive(i);if(!gcnt(G)){toast("Hang a painting in this gallery first.");setTab("plan")}else openWalk(G,false)},
  newGallery(){if(GALS.length>=12){toast("That is the most galleries you can keep. Delete one first.");return}if(!isEmptyG(G)){GALS[AI]=G;GALS.push(blank());setActive(GALS.length-1)}setTab("plan")},
  renameGallery(i,v){if(!GALS[i])return;GALS[i].title=v;if(i===AI){G.title=v;syncInputs()}GALS[AI]=G;changed()},
  deleteGallery(i){GALS[AI]=G;GALS.splice(i,1);if(!GALS.length)GALS.push(blank());if(i<AI)AI--;else if(i===AI)AI=Math.min(AI,GALS.length-1);AI=Math.max(0,Math.min(AI,GALS.length-1));G=GALS[AI];act=0;syncInputs();changed()},

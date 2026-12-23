@@ -200,6 +200,7 @@
 <button class="ap-stat" type="button" data-jump="apFg"><b>${fg}</b><span>favourite galleries</span></button>
 <button class="ap-stat" type="button" data-jump="apSent"><b>${sentN}</b><span>sent</span></button>
 <button class="ap-stat" type="button" data-jump="apNotes"><b>${noteIds.length}</b><span>${noteIds.length === 1 ? "note" : "notes"}</span></button></div>
+<div class="ap-btns" role="group" aria-label="Show in Browse"><span class="sub" style="align-self:center;margin:0">Show in Browse:</span><button class="btn sm" type="button" data-ap="col" data-v="fav">♥ My favourites</button><button class="btn sm" type="button" data-ap="col" data-v="up">⬆ My uploads</button><button class="btn sm" type="button" data-ap="col" data-v="notes">✎ Works with my notes</button><button class="btn sm" type="button" data-ap="col" data-v="gal">In the gallery I am designing</button></div>
 <section id="apGal" aria-labelledby="apGalT"><div class="sh"><h3 id="apGalT">My galleries</h3><p>${gals} ${gals === 1 ? "gallery" : "galleries"}${lim}</p></div>
 <p class="sub">Open one in the designer, walk through it, rename it or delete it.</p>${galleryCards()}
 ${gals ? `<div class="ap-btns" style="margin-top:14px"><button class="btn" type="button" data-ap="new">＋ New gallery</button></div>` : ""}</section>
@@ -270,6 +271,7 @@ ${backupHTML()}${slotsHTML()}${safeHTML()}${dangerHTML()}</div>`;
       case "safeon": case "safeoff": { const on = b.dataset.ap === "safeon"; b.disabled = true; a.setSafeLock(on).then((err) => { if (err) { p.toast("Could not change the lock: " + err); b.disabled = false; return; } p.setSafeLock(on ? a.user.id : null); p.toast(on ? "Safe search is locked on" : "Safe search is unlocked"); renderAcctPage(); }); break; }
       case "backup": if (p.openBackup) p.openBackup(); break;
       case "browse": p.setTab("lib"); break;
+      case "col": p.showCollection(b.dataset.v); break;
       case "visit": p.setTab("visit"); break;
     }
   });
