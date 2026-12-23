@@ -4,7 +4,7 @@ Compares app/library.json with the base ref (default origin/release) and checks 
 on top of validate_library.py (which must also say 0 problems). Exit 1 on any ERROR; WARN lines need a human look.
 Every lesson from a review pass should become a check here, so the same mistake is caught automatically next time.
 
-ERROR: date after 1930; artist death year missing (passes only when the work has a `pd` public-domain basis and is dated 1900 or earlier, as anonymous and museum open-access works are) or 1956 or later; notes with source names (Wikipedia, AIC), first person, or process wording; fewer than 2 or more than 3 hotspots;
+ERROR: date after 1930; artist death year missing (passes only when the work has a `pd` public-domain basis and is dated 1900 or earlier, as anonymous and museum open-access works are) or 1956 or later; notes with source names (Wikipedia, AIC), first person, or process wording; fewer than 2 or more than 3 hotspots (maps: 0 to 3);
        hotspot centre outside the image or radius not between 0.02 and 0.2 (r is a fraction of the SHORTER side; a circle running past an edge is a WARN); image shorter than 800 px on its long side.
 WARN:  same title and artist as an existing work; note outside 50..128 words; hotspot text under 10 words; two circles overlapping; wide white or black margins
        (photo of a display, bad crop); a hotspot title that says where it is ("on the left").
@@ -42,7 +42,9 @@ for p in new:
     if not 50 <= w <= 128: warns.append(f"{tag}: note is {w} words")
     if BAD.search(about): errs.append(f"{tag}: note mentions a source or uses first person: {BAD.search(about).group(0)}")
     sp = n.get("spots") or []
-    if not 2 <= len(sp) <= 3: errs.append(f"{tag}: {len(sp)} hotspots (use 2 or 3, only ones that add information)")
+    is_map = any(str(m).lower().startswith("map") for m in (p.get("md") or []))  # maps: 0 to 3 hotspots, never padded
+    lo, hi = (0, 3) if is_map else (2, 3)
+    if not lo <= len(sp) <= hi: errs.append(f"{tag}: {len(sp)} hotspots (use {lo} to {hi}, only ones that add information)")
     for k, s in enumerate(sp):
         x, yy, r = s.get("x"), s.get("y"), s.get("r")
         if not all(isinstance(v, (int, float)) for v in (x, yy, r)) or not (0 <= x <= 1 and 0 <= yy <= 1) or not (0.02 <= r <= 0.2):

@@ -990,10 +990,10 @@ function detailsHTML(r,full){
  const n=NOTES[r.id];
  let h=`<h3>${esc(r.t)}</h3><div class="who">${esc(r.a||"Unknown artist")}${life}</div>`;
  if(r.say&&full)h+=`<div class="about"><p>\u201c${esc(r.say)}\u201d</p></div>`;
- if(n&&full)h+=`<div class="about">${n.about.split("\n").map(p=>`<p>${esc(p)}</p>`).join("")}</div><button class="lcgo" data-lcgo="${esc(r.id)}">✦ Look closer: ${n.spots.length} details</button>`;
+ if(n&&full)h+=`<div class="about">${n.about.split("\n").map(p=>`<p>${esc(p)}</p>`).join("")}</div><button class="lcgo" data-lcgo="${esc(r.id)}">${n.spots.length?`✦ Look closer: ${n.spots.length} details`:"🔍 Zoom in close"}</button>`;
  else if(full)h+=`<button class="lcgo" data-lcgo="${esc(r.id)}">🔍 Zoom in close</button>`;
  h+=`<dl>${rows.map(([k,v])=>`<dt>${k}</dt><dd>${esc(v)}</dd>`).join("")}</dl>`;
- if(n&&!full)h+=`<div class="hasd">✦ ${n.spots.length} close-up details to explore</div>`;
+ if(n&&!full&&n.spots.length)h+=`<div class="hasd">✦ ${n.spots.length} close-up details to explore</div>`;
  if(full&&n&&n.src)h+=`${srcBlock(n)}`;
  if(full){const l=[];if(r.wk)l.push(`<a href="https://en.wikipedia.org/wiki/${encodeURIComponent(r.wk.replace(/ /g,"_"))}" target="_blank" rel="noopener">Read about it on Wikipedia</a>`);if(/^Q\d+$/.test(r.id))l.push(`<a href="https://www.wikidata.org/wiki/${esc(r.id)}" target="_blank" rel="noopener">Wikidata</a>`);if(r.f&&r.sc)l.unshift(`<a href="${fullURL(r)}" target="_blank" rel="noopener">Original 3D scan ↗</a>`);h+=`<div class="links">${l.join("")}</div>`}
  return h}
@@ -1017,7 +1017,7 @@ document.addEventListener("click",e=>{const b=e.target.closest("[data-lcgo]");if
 // ---------- look closer viewer ----------
 const LC={id:null,k:1,X:0,Y:0,bw:0,bh:0,sel:-1},LM={on:false,z:3,size:230};
 const lcLW=()=>Math.round(Math.min(210,Math.max(160,$("lcStage").clientWidth*.19)));
-function lcLayout(){const st=$("lcStage"),SW=st.clientWidth,SH=st.clientHeight-(innerWidth<=900?116:0),r=BY[LC.id],ar=r.ar||1;const res=(NOTES[LC.id]&&innerWidth>900)?2*(lcLW()+26):0;let bw=Math.min(SW*.92,SW-res),bh=bw/ar;if(bh>SH*.9){bh=SH*.9;bw=bh*ar}LC.bw=bw;LC.bh=bh;LC.SW=SW;LC.SH=SH;LC.T=innerWidth<=900?52:0;const w=$("lcWrap");w.style.width=bw+"px";w.style.height=bh+"px"}
+function lcLayout(){const st=$("lcStage"),SW=st.clientWidth,SH=st.clientHeight-(innerWidth<=900?116:0),r=BY[LC.id],ar=r.ar||1;const res=(NOTES[LC.id]&&NOTES[LC.id].spots.length&&innerWidth>900)?2*(lcLW()+26):0;let bw=Math.min(SW*.92,SW-res),bh=bw/ar;if(bh>SH*.9){bh=SH*.9;bw=bh*ar}LC.bw=bw;LC.bh=bh;LC.SW=SW;LC.SH=SH;LC.T=innerWidth<=900?52:0;const w=$("lcWrap");w.style.width=bw+"px";w.style.height=bh+"px"}
 function lcHi(){const r=BY[LC.id];if(LC.hi||!r||!r.f||(LC.k<2.2&&!LM.on))return;LC.hi=true;const id=LC.id,im=new Image();im.referrerPolicy="no-referrer";im.onload=()=>{if(LC.id===id&&im.naturalWidth>1900)$("lcImg").src=im.src};im.onerror=()=>{};try{im.src=hiURL(r)}catch(e){}}
 let lcT;
 function lcLabels(){
@@ -1181,8 +1181,8 @@ function setSpots(v){SPOTS=v;try{localStorage.setItem("gm-spots",v?"on":"off")}c
 $("wSpots").onclick=()=>setSpots(!SPOTS);$("lcSpots").onclick=()=>setSpots(!SPOTS);
 const lcZoom=(f,cx,cy)=>{const k2=Math.max(1,Math.min(16,LC.k*f));cx??=LC.SW/2;cy??=LC.SH/2;LC.X=cx-(cx-LC.X)*(k2/LC.k);LC.Y=cy-(cy-LC.Y)*(k2/LC.k);LC.k=k2;lcApply(false)};
 $("lcIn").onclick=()=>lcZoom(1.5);$("lcOut").onclick=()=>lcZoom(1/1.5);
-$("lcInfo").addEventListener("click",e=>{const x=e.target.closest(".nx");if(x){e.stopPropagation();lcSel((+x.dataset.nx+1)%NOTES[LC.id].spots.length);return}const b=e.target.closest(".dl button");if(b){const i=+b.dataset.i;lcSel(LC.sel===i?-1:i)}});
-$("lcLab").addEventListener("click",e=>{const x=e.target.closest(".nx");if(x){e.stopPropagation();lcSel((+x.dataset.nx+1)%NOTES[LC.id].spots.length);return}const b=e.target.closest(".lclab");if(b){const i=+b.dataset.i;lcSel(LC.sel===i?-1:i)}});
+$("lcInfo").addEventListener("click",e=>{const x=e.target.closest(".nx");if(x){e.stopPropagation();const nn=NOTES[LC.id];if(nn&&nn.spots.length)lcSel((+x.dataset.nx+1)%nn.spots.length);return}const b=e.target.closest(".dl button");if(b){const i=+b.dataset.i;lcSel(LC.sel===i?-1:i)}});
+$("lcLab").addEventListener("click",e=>{const x=e.target.closest(".nx");if(x){e.stopPropagation();const nn=NOTES[LC.id];if(nn&&nn.spots.length)lcSel((+x.dataset.nx+1)%nn.spots.length);return}const b=e.target.closest(".lclab");if(b){const i=+b.dataset.i;lcSel(LC.sel===i?-1:i)}});
 const lcHL=(i,on)=>{const m=$("lcMk").querySelector(`.mk[data-i="${i}"]`);if(m)m.classList.toggle("hl",on);const p=$("lcLines").querySelector(`path[data-i="${i}"]`);if(p)p.classList.toggle("hl",on)};
 $("lcLab").addEventListener("pointerover",e=>{const b=e.target.closest(".lclab");if(b)lcHL(+b.dataset.i,true)});
 $("lcLab").addEventListener("pointerout",e=>{const b=e.target.closest(".lclab");if(b)lcHL(+b.dataset.i,false)});
@@ -1215,8 +1215,8 @@ $("lcStrMinus").onclick=()=>{LM.z=Math.max(1.5,+(LM.z-.5).toFixed(1));lcMagUI()}
 addEventListener("resize",()=>{if(LC.id){lcLayout();lcSel(LC.sel,false)}});
 addEventListener("keydown",e=>{if(!LC.id)return;const n=NOTES[LC.id],hmOpen=$("hm").classList.contains("show");if(e.key==="Escape"){if(hmOpen)closeHM();else if(LM.on)lcMagSet(false);else closeLC();e.stopPropagation()}
  else if(hmOpen||e.target.closest&&e.target.closest("input,select,textarea")){}
- else if(n&&(e.key==="ArrowRight"||e.key==="ArrowDown")){e.preventDefault();lcSel((LC.sel+1)%n.spots.length)}
- else if(n&&(e.key==="ArrowLeft"||e.key==="ArrowUp")){e.preventDefault();lcSel(LC.sel<=0?n.spots.length-1:LC.sel-1)}},true);
+ else if(n&&n.spots.length&&(e.key==="ArrowRight"||e.key==="ArrowDown")){e.preventDefault();lcSel((LC.sel+1)%n.spots.length)}
+ else if(n&&n.spots.length&&(e.key==="ArrowLeft"||e.key==="ArrowUp")){e.preventDefault();lcSel(LC.sel<=0?n.spots.length-1:LC.sel-1)}},true);
 
 // ---------- library ----------
 let TAGS={};
