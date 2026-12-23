@@ -4,7 +4,7 @@ Compares app/library.json with the base ref (default origin/release) and checks 
 on top of validate_library.py (which must also say 0 problems). Exit 1 on any ERROR; WARN lines need a human look.
 Every lesson from a review pass should become a check here, so the same mistake is caught automatically next time.
 
-ERROR: date after 1930; artist death year missing or 1956 or later; notes with source names (Wikipedia, AIC), first person, or process wording; fewer than 2 or more than 3 hotspots;
+ERROR: date after 1930; artist death year missing (unless the work has a `pd` public-domain basis, as museum open-access and anonymous works do) or 1956 or later; notes with source names (Wikipedia, AIC), first person, or process wording; fewer than 2 or more than 3 hotspots;
        hotspot circle outside the image or radius not between 0.02 and 0.2; image shorter than 800 px on its long side.
 WARN:  same title and artist as an existing work; note outside 50..128 words; hotspot text under 10 words; two circles overlapping; wide white or black margins
        (photo of a display, bad crop); a hotspot title that says where it is ("on the left").
@@ -34,7 +34,7 @@ for p in new:
     y = year(p.get("d"))
     if y and y > 1930: errs.append(f"{tag}: date {p.get('d')} is after 1930")
     ad = year(p.get("ad"))
-    if ad is None or ad >= 1956: errs.append(f"{tag}: artist death year {ad} does not show public domain")
+    if (ad is None and not p.get("pd")) or (ad is not None and ad >= 1956): errs.append(f"{tag}: artist death year {ad} does not show public domain")
     if ((p.get("t") or "").lower(), (p.get("a") or "").lower()) in oldkeys: warns.append(f"{tag}: same title and artist as a work already in the library (check it is a different version, not a duplicate)")
     n = notes.get(i) or {}
     about = n.get("about") or ""
