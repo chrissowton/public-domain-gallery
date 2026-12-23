@@ -1090,7 +1090,7 @@ function updStN(){updCol()}
 function saveStudio(){try{updStN();localStorage.setItem("gm-studio",JSON.stringify(STUDIO));if(navigator.storage&&navigator.storage.persist)navigator.storage.persist()}catch(e){toast("This browser would not let the studio save. Use Export to keep a copy.")}}
 const asNote=o=>({about:o.about||"",spots:o.spots,studio:true,src:[],author:o.author||""});
 function noteFor(id){if(EDIT&&EDIT.id===id)return EDIT.draft;if(SHARED&&SHARED.id===id&&!VIEWSTD.has(id))return SHARED.note;if(STUDIO[id]&&!VIEWSTD.has(id)&&!(SHARED&&SHARED.id===id))return asNote(STUDIO[id]);return STD[id]||null}
-function syncNote(id){if(BY[id])delete BY[id]._c;const n=noteFor(id);if(n)NOTES[id]=n;else delete NOTES[id]}
+function syncNote(id){QN.q=null;if(BY[id])delete BY[id]._c;const n=noteFor(id);if(n)NOTES[id]=n;else delete NOTES[id]}
 function lcInfoHTML(id){const r=BY[id],n=NOTES[id],life=(r.ab||r.ad)?` (${esc(r.ab||"?")}–${esc(r.ad||"?")})`:"";
  const mine=!!STUDIO[id],shared=SHARED&&SHARED.id===id,showing=n&&n.studio&&!EDIT;
  const head=`<h2>${esc(r.t)}</h2><div class="who">${esc(r.a||"Unknown artist")}${life}</div><div class="meta">${esc([r.d,(r.c||[])[0]].filter(Boolean).join(" · "))}</div><div id="lcAct"><button type="button" id="lcFav" aria-pressed="false">♡ Favourite</button><button type="button" id="lcStudio">✎ ${r.u?"Edit notes":mine?"Edit in studio":"Studio"}</button>${r.u?`<button type="button" id="lcMyEdit">🖼 Details</button>`:""}<button type="button" id="lcPrint">🖨 Print</button><button type="button" id="lcShare" aria-haspopup="true">↗ Share</button><div id="shMenu" role="menu"></div></div>`;
@@ -1264,7 +1264,7 @@ function sxSetLock(uid){try{if(uid)localStorage.setItem("gm-safe-lock",uid);else
 function sxAdopt(){const A=window.GMAcct,u=A&&A.user;if(!u)return;const on=!!(u.user_metadata&&u.user_metadata.safe_lock),own=sxLockOwner();if(on&&own!==u.id)sxSetLock(u.id);else if(!on&&own===u.id){sxSetLock(null);toast("Safe search is no longer locked")}}
 window.addEventListener("gm-account",sxAdopt);
 function setSafe(v,quiet){if(!v&&sxLockOwner()){toast("Safe search is locked on. The person who set the lock can unlock it in My account.");return}SAFE=!!v;try{localStorage.setItem("gm-safe",SAFE?"on":"off")}catch(e){}updSafe();if(typeof renderFilters==="function"&&LIB.length){renderFilters();renderGrid(true);renderStarters();renderVisit();if(typeof apRender==="function"&&$("apGrid")&&$("addp")&&$("addp").classList.contains("show")){apFilters();apRender()}}if(!quiet)toast(SAFE?"Safe search is on. Nudity and explicit works are hidden.":"Safe search is off.")}
-const pass={sx:r=>sxOK(r.id),notes:r=>!F.notes||!!STUDIO[r.id],my:r=>!F.my||r.u,ty:r=>!F.ty.length||F.ty.includes(r.ty),fav:r=>!F.fav||FAVS.has(r.id),mv:r=>!F.mv.length||F.mv.some(m=>r.m.includes(m)),ar:r=>!F.ar.length||F.ar.includes(r.a),co:r=>!F.co.length||F.co.includes(r.co||"Unknown"),kw:r=>!F.kw.length||F.kw.some(k=>r.k.includes(k)),yr:r=>(F.y0===null||r.yr>=F.y0)&&(F.y1===null||r.yr<=F.y1),det:r=>!F.det||!!NOTES[r.id],mine:r=>!F.mine||roomOfItem(r.id)>=0,q:r=>!F.q||r.s.includes(F.q)||tyOfQuery(F.q).includes(r.ty)};
+const pass={sx:r=>sxOK(r.id),notes:r=>!F.notes||!!STUDIO[r.id],my:r=>!F.my||r.u,ty:r=>!F.ty.length||F.ty.includes(r.ty),fav:r=>!F.fav||FAVS.has(r.id),mv:r=>!F.mv.length||F.mv.some(m=>r.m.includes(m)),ar:r=>!F.ar.length||F.ar.includes(r.a),co:r=>!F.co.length||F.co.includes(r.co||"Unknown"),kw:r=>!F.kw.length||F.kw.some(k=>r.k.includes(k)),yr:r=>(F.y0===null||r.yr>=F.y0)&&(F.y1===null||r.yr<=F.y1),det:r=>!F.det||!!NOTES[r.id],mine:r=>!F.mine||roomOfItem(r.id)>=0,q:r=>!F.q||sn(r).includes(norm(F.q))||tyOfQuery(F.q).includes(r.ty)||!!qNote(r)};
 const PK=Object.keys(pass);
 const matches=r=>PK.every(k=>pass[k](r));
 const listWithout=ex=>LIB.filter(r=>PK.every(k=>k===ex||pass[k](r)));
@@ -1404,6 +1404,20 @@ function tileHTML(r){const k=roomOfItem(r.id);return `<button class="tile${k>=0?
 const norm=t=>String(t||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
 function corpus(r){if(r._c)return r._c;const n=NOTES[r.id]||{spots:[]};
  return(NOTESOK?(c=>r._c=c):(c=>c))({title:norm(r.t),artist:norm(r.a),tags:norm([...r.m,...r.k].join(" | ")),meta:norm([r.p,...(r.mv||[]),...(r.dp||[]),...(r.g||[]),...(r.c||[]),...(r.md||[]),r.d].join(" | ")),about:norm(n.about),st:norm((n.spots||[]).map(x=>x.t).join(" | ")),sd:norm((n.spots||[]).map(x=>x.d).join(" | "))})}
+/* Plain (no comma) search also looks in the painting's description and its hotspot titles and texts (notes.json).
+   Matches are whole-word starts, so "art" does not hit "part". qNote(r) returns 2 for a description match, 3 for a hotspot-only match,
+   0 for none; it is worked out once per query for the whole library and cached, so filter counts and the grid share one pass. */
+let QN={q:null,ok:false,m:new Map()};
+/* r.s folded to plain letters (Müller = muller), cached */
+const sn=r=>r._sn||(r._sn=norm(r.s));
+function wordAt(t,q){for(let i=t.indexOf(q);i>=0;i=t.indexOf(q,i+1)){if(i===0||!/[a-z0-9]/.test(t[i-1]))return true}return false}
+function qNote(r){if(!NOTESOK||!F.q)return 0;const q=norm(F.q).trim();if(q.length<3)return 0;
+ if(QN.q!==q||QN.ok!==NOTESOK||QN.n!==LIB.length){QN={q,ok:NOTESOK,n:LIB.length,m:new Map()};for(const x of LIB){const c=corpus(x),k=wordAt(c.about,q)?2:(wordAt(c.st,q)||wordAt(c.sd,q))?3:0;if(k)QN.m.set(x.id,k)}}
+ return QN.m.get(r.id)||0}
+/* rank for plain search: 0 title/artist, 1 other details (tags, movement, medium, gallery...), 2 description, 3 hotspot only */
+function qTier(r){const q=F.q;if(!q)return 0;const c=corpus(r);if(c.title.includes(norm(q))||c.artist.includes(norm(q)))return 0;if(sn(r).includes(norm(q))||tyOfQuery(q).includes(r.ty))return 1;return qNote(r)||1}
+/* with Oldest / Newest / Newest-to-site chosen, details matches stay in that order together with title/artist matches; only note matches follow */
+function qOrder(l){const b=[[],[],[],[]],keep=BROWSE_ORD!=="fame";for(const r of l){const t=qTier(r);b[keep&&t===1?0:t].push(r)}RECINFO=new Map();for(const r of b[2])RECINFO.set(r.id,["in the description"]);for(const r of b[3])RECINFO.set(r.id,["in a hotspot"]);return b[0].concat(b[1],b[2],b[3])}
 const RECW={title:6,artist:6,tags:3,meta:2,st:3,about:2,sd:1};
 function recTerms(txt){const parts=txt.split(/[,;\n]+/).map(x=>norm(x).replace(/\s+/g," ").trim()).filter(Boolean);return(parts.length===1&&/\s/.test(parts[0])&&!/,/.test(txt)?parts[0].split(" "):parts).filter((x,i,a)=>x.length>1&&a.indexOf(x)===i).slice(0,12)}
 function recRank(list){const terms=F.rec.terms,res=RECINFO=new Map(),res2=[];
@@ -1414,7 +1428,7 @@ function recRank(list){const terms=F.rec.terms,res=RECINFO=new Map(),res2=[];
  res2.sort((a,b)=>b[1]-a[1]||a[0].yr-b[0].yr);F.rec.found=res2.length;return res2.slice(0,F.rec.n).map(x=>x[0])}
 let RECINFO=new Map();
 function renderGrid(reset){updCol();
- gridList=LIB.filter(matches);if(F.rec)gridList=recRank(gridList);else{RECINFO=new Map();gridList=orderList(gridList)}
+ gridList=LIB.filter(matches);if(F.rec)gridList=recRank(gridList);else{RECINFO=new Map();gridList=orderList(gridList);if(F.q&&NOTESOK)gridList=qOrder(gridList)}
  $("recMsg").textContent=F.rec?(gridList.length?`Showing the best ${gridList.length} of ${F.rec.found} painting${F.rec.found===1?"":"s"} that mention ${F.rec.terms.map(t=>"“"+t+"”").join(", ")}. Matching more of your words ranks higher. Clear the commas to search normally.`:"Nothing matches those words with the filters you have set. Try other words or press Reset."):"";const g=$("grid");
  if(reset){gridN=CHUNK;g.scrollTop=0}else gridN=Math.max(gridN,CHUNK);
  gridN=Math.min(gridN,gridList.length);const st=g.scrollTop;
@@ -3477,7 +3491,7 @@ function startNotes(){return NOTESP||(NOTESP=fetch("notes.json",{cache:"no-cache
  NOTES=Object.assign(n,NOTES);STD=Object.assign({},n);
  for(const id of Object.keys(STUDIO)){const o=cleanStudio(STUDIO[id]);if(o){STUDIO[id]=o;syncNote(id)}else delete STUDIO[id]}
  NOTESOK=true;updStN();for(const r of LIB)delete r._c;
- if(typeof renderGrid==="function"&&gridList.length)renderGrid(false)}))}
+ if(typeof renderGrid==="function"&&(gridList.length||F.q)){renderFilters();renderGrid(false)}}))}
 const whenNotes=()=>NOTESOK?Promise.resolve():startNotes();
 fetch("library.json",{cache:"no-cache"}).then(r=>r.json()).then(async data=>{
  const jget=(u,d)=>fetch(u,{cache:"no-cache"}).then(r=>r.json()).catch(()=>d);
