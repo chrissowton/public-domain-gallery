@@ -1,0 +1,26 @@
+N={}
+def sp(x,y,r,t,d): return dict(x=x,y=y,r=r,t=t,d=d)
+
+N['Q134307231']=dict(src=[["Wikidata: Two Women with Flowers", "https://www.wikidata.org/wiki/Q134307231"]],about="Two tall, smooth figures stand side by side in long, pleated white and grey dresses, their heads blank and rounded, one holding a bouquet of flowers in a basket at her chest, against a busy background of black, white and orange bars, circles and a red and white ball-shaped vase at the right. An orange and white striped floor runs along the bottom.\nIt is Two Women with Flowers, painted by Fernand L\u00e9ger in 1921, oil on canvas, 92 by 65 centimetres. It belongs to his mechanical period, in which people are built from smooth, tubular forms like machine parts and placed among bold, flat patterns of modern life. It is in the Museum of Fine Arts of Lyon.",spots=[
+sp(0.42,0.62,0.13,"The tubular figures","The women are modelled like polished metal tubes."),
+sp(0.82,0.4,0.08,"The ball-shaped vase","A red and white vase repeats the roundness of the figures.")])
+
+N['Q18927486']=dict(src=[["Wikidata: Eiffel Tower", "https://www.wikidata.org/wiki/Q18927486"]],about="A tall, bright image of the Eiffel Tower in yellow, orange, red and white, its lattice tilted and fractured into colour planes, with green, blue, pink and violet shapes in the sky and ground around it, and the curve of a pink arc at the upper left.\nIt is Eiffel Tower, painted by Robert Delaunay in 1926, oil on canvas, 170 by 104 centimetres. He painted the tower again and again from 1909 through the 1920s, breaking it into colour and light, and it became the symbol of his art. The Champ de Mars, the park at its foot in Paris, is named in the work's record.",spots=[
+sp(0.6,0.56,0.14,"The lattice","The iron lattice is painted in brilliant yellow and orange."),
+sp(0.2,0.17,0.12,"Pink arc","A curved pink and violet form sweeps over the tower.")])
+
+N['Q94637061']=dict(src=[["Wikidata: Siren", "https://www.wikidata.org/wiki/Q94637061"]],about="A small, dark and misty picture of a siren, a green-skinned figure in a red scaled costume sitting on a wave beside a huge spiral shell, with spiky dark rays around her, a swirling grey and blue sky and a green sea below.\nIt is Siren, painted by Odilon Redon around 1900, only 27 by 22 centimetres, in the Kunstmuseum Basel. Redon was a Symbolist and liked to paint figures from myth and dreams, fixing them in a glowing, uncertain space, and he loved shells and sea creatures.",spots=[
+sp(0.46,0.55,0.1,"The siren","The siren sits among spiky dark rays."),
+sp(0.66,0.65,0.1,"The spiral shell","A large spiral shell rises beside her.")])
+
+N['Q21711783']=dict(src=[["Wikidata: Omega 5 (Traps)", "https://www.wikidata.org/wiki/Q21711783"]],about="A dark red ground is covered with scratched and layered texture, with a large cone-shaped trap of fine wicker at the left with a spiral of rings at its mouth, a smaller trap at the lower right with its own round opening, a small square patterned object like a frame at the upper right, and woven patterns of basket-like shapes hanging from the top.\nIt is Omega 5 (Traps), painted by Paul Klee in 1927, 57 by 43 centimetres, in the Thyssen-Bornemisza Museum in Madrid. The title Omega refers to the last letter of the Greek alphabet. The traps are woven like the fish traps and baskets of everyday life, and Klee, who often scratched and layered his surfaces, gave them the look of old, dark relics.",spots=[
+sp(0.35,0.58,0.15,"The large trap","A cone-shaped wicker trap ends in a spiral opening."),
+sp(0.63,0.4,0.08,"Square object","A small framed square hangs in the upper right.")])
+
+N['Q60585385']=dict(src=[["Wikidata: The Book", "https://www.wikidata.org/wiki/Q60585385"]],about="A grey-toned Cubist still life, built of tilted flat planes, with a coffee pot at the upper centre and a second pot at the left, a white cup in the middle at the right, and a dark red-brown book lying on a table at the lower right, all in cool greys, blues and browns.\nIt is The Book, painted by Juan Gris in 1911, oil on canvas, 55 by 46 centimetres. Gris was a Spaniard who arrived in Paris and came to Cubism in 1911, and this is among his first pictures in the style, in which objects are broken into planes, here with the coffee pots and cup. It is in the Centre Pompidou in Paris.",spots=[
+sp(0.5,0.18,0.12,"Coffee pot","A coffee pot is broken into flat planes."),
+sp(0.7,0.74,0.12,"The book","The book lies open on a dark table.")])
+
+N['Q3612717']=dict(src=[["Wikidata: Sitting Almaiisa", "https://www.wikidata.org/wiki/Q3612717"]],about="A woman sits straight, with a long, dark, oval face and black hair, wearing a dark jacket over a white collar with a thin necklace, one hand on the back of the chair and the other resting with a bracelet in her lap, against a plum-coloured wall with a pale shape at the upper right.\nIt is Sitting Almaiisa, painted by Amedeo Modigliani in 1916, oil on canvas, 92 by 54 centimetres, a portrait in his elongated style of those years. The title is spelled in several ways in different catalogues.",spots=[
+sp(0.46,0.45,0.08,"The white collar","A white collar and thin necklace brighten the dark jacket."),
+sp(0.55,0.85,0.09,"Hands and bracelet","A hand with bracelets rests in her lap.")])
