@@ -1,0 +1,22 @@
+{
+ "id": "BLC01",
+ "src": "commons",
+ "museum": "British Library",
+ "acc": "",
+ "url": "https://commons.wikimedia.org/wiki/File:Burney_MS_111_f105v-f106r_Ptolemy%27s_World_Map_1420.jpg",
+ "title": "Ptolemy's World Map",
+ "date": "ca. 1420",
+ "y0": 1415,
+ "y1": 1425,
+ "culture": [
+  "Greece"
+ ],
+ "tech": "Map: Greek manuscript of Ptolemy's Geography, Burney MS 111",
+ "dept": "Maps",
+ "creators": [
+  {
+   "description": "Ptolemy (c. 100-170)"
+  }
+ ],
+ "commons_file": "Burney MS 111 f105v-f106r Ptolemy's World Map 1420.jpg"
+}
