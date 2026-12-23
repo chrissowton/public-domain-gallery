@@ -10,7 +10,7 @@ def one(q,W,H,spots=None):
             d.text((x+2,2),str(i),fill=(255,255,0),font=f,stroke_width=2,stroke_fill=(0,0,0));d.text((2,y+2),str(i),fill=(255,255,0),font=f,stroke_width=2,stroke_fill=(0,0,0))
     else:
         for j,sp in enumerate(spots):
-            x,y,r=sp['x']*w,sp['y']*h,sp['r']*max(w,h);d.ellipse([x-r,y-r,x+r,y+r],outline=(255,0,0),width=3);d.text((x-5,y-9),str(j),fill=(255,255,0),font=ImageFont.load_default(20),stroke_width=3,stroke_fill=(0,0,0))
+            x,y,r=sp['x']*w,sp['y']*h,sp['r']*min(w,h);d.ellipse([x-r,y-r,x+r,y+r],outline=(255,0,0),width=3);d.text((x-5,y-9),str(j),fill=(255,255,0),font=ImageFont.load_default(20),stroke_width=3,stroke_fill=(0,0,0))
     return im
 def sheet(ids,out,spots=None):
     W,H=640,500;S=Image.new('RGB',(W*2,H*2),(30,30,30));d=ImageDraw.Draw(S)
