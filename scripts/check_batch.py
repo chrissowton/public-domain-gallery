@@ -70,6 +70,13 @@ for p in new:
         for name, cells in (("top", [(a, 1) for a in range(100)]), ("bottom", [(a, 98) for a in range(100)]), ("left", [(1, a) for a in range(100)]), ("right", [(98, a) for a in range(100)])):
             wh = sum(1 for c in cells if px[c] > 245) / 100; bl = sum(1 for c in cells if px[c] < 8) / 100
             if wh > 0.7 or bl > 0.9: warns.append(f"{tag}: {name} edge is {'white' if wh > 0.7 else 'black'}, check for a bad crop or a photo of a display")
+        # a picture frame or card mount: the outer band differs strongly from the picture within the outer 15% on four sides
+        fr = 0
+        for prof in ([sum(px[a, d] for a in range(10, 90)) / 80 for d in range(20)], [sum(px[a, 99 - d] for a in range(10, 90)) / 80 for d in range(20)],
+                     [sum(px[d, a] for a in range(10, 90)) / 80 for d in range(20)], [sum(px[99 - d, a] for a in range(10, 90)) / 80 for d in range(20)]):
+            ob = sum(prof[:3]) / 3
+            if max(abs(sum(prof[d:d + 3]) / 3 - ob) for d in range(4, 16)) > 45: fr += 1
+        if fr >= 4: warns.append(f"{tag}: outer band looks like a frame or mount; view it and crop to the picture unless the frame or mount is part of the object")
     except Exception as e:
         errs.append(f"{tag}: image unreadable {e}")
 print(f"checked {len(new)} new paintings against {base}")
