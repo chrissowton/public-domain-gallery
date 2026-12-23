@@ -77,3 +77,9 @@ Photographs come from the Cleveland open-access dataset (CC0), the only photogra
 - A hotspot `r` is a fraction of the image's SHORTER side (that is how the site measures the click area). The overlay sheet and `check_batch.py` now use the same rule; a circle running past an edge is a WARN.
 - Every batch needs an independent second pass before it is merged: a fresh reviewer (not the writer) reads each note against the facts file, the library record and the overlay. The first such pass on batch 23 found wrong places, a wrong date, an invented residence, a printed margin, a watermark and several hotspots on plain background, so do not skip it.
 - Add watermark and scan-of-a-mount checks by eye on the contact sheets (text like "(C) ArtsDot.com", cream margins with pencil writing, grey mount shadows).
+
+## Frames, mounts and borders (23 Dec 2026)
+- Crop every image to the picture itself. Gilt or wooden frames, card mounts, black screen backgrounds, cream page margins, museum labels, rulers and watermarks all go, unless they are part of the object (an altarpiece's own frame, an album page of miniatures, a scroll's brocade).
+- Check by eye on a sheet that includes the grid overlay: look at all four edges at 100 percent for a thin dark or light line left after cropping.
+- Trim with pixels measured from the image, then remap hotspot centres (new_x = (x*W - left) / new_width, same for y) and regenerate the 360 px thumbnail; keep every thumbnail at 360 px on the long side.
+- check_batch now warns when the outer band steps sharply to the picture on all four sides. It is a warning only (paper mounts and printed margins also trigger it), so view each flagged image and decide.
