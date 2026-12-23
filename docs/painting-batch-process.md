@@ -72,3 +72,8 @@ Photographs come from the Cleveland open-access dataset (CC0), the only photogra
 - Hotspots: tenth-grid contact sheets work well. Read y carefully, since the sheet origin is offset by the label row. For photographs on mounts, coordinates are fractions of the whole image, mount included, so a printed caption or seal can be a hotspot. Descriptions are normally 18 to 34 words; do not pad short ones.
 - Push one batch of 10 to 12 per push with `scripts/batch/push.sh`, and rebase before pushing. `app/*.json` conflict on every rebase, so regenerate them (`add.py`, `merge.py`, `tag.py`, `galleries.py`) instead of merging by hand.
 - The app lists no Photographs period or movement of its own, so photographs sit under the existing periods by date.
+
+## Hotspot radius and independent review (23 Dec 2026)
+- A hotspot `r` is a fraction of the image's SHORTER side (that is how the site measures the click area). The overlay sheet and `check_batch.py` now use the same rule; a circle running past an edge is a WARN.
+- Every batch needs an independent second pass before it is merged: a fresh reviewer (not the writer) reads each note against the facts file, the library record and the overlay. The first such pass on batch 23 found wrong places, a wrong date, an invented residence, a printed margin, a watermark and several hotspots on plain background, so do not skip it.
+- Add watermark and scan-of-a-mount checks by eye on the contact sheets (text like "(C) ArtsDot.com", cream margins with pencil writing, grey mount shadows).

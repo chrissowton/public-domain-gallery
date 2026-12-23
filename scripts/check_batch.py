@@ -5,7 +5,7 @@ on top of validate_library.py (which must also say 0 problems). Exit 1 on any ER
 Every lesson from a review pass should become a check here, so the same mistake is caught automatically next time.
 
 ERROR: date after 1930; artist death year missing or 1956 or later; notes with source names (Wikipedia, AIC), first person, or process wording; fewer than 2 or more than 3 hotspots;
-       hotspot circle outside the image or radius not between 0.02 and 0.2; image shorter than 800 px on its long side.
+       hotspot centre outside the image or radius not between 0.02 and 0.2 (r is a fraction of the SHORTER side; a circle running past an edge is a WARN); image shorter than 800 px on its long side.
 WARN:  same title and artist as an existing work; note outside 50..128 words; hotspot text under 10 words; two circles overlapping; wide white or black margins
        (photo of a display, bad crop); a hotspot title that says where it is ("on the left").
 Faces cannot be checked automatically: always view scripts/batch/ov.py overlays (4 works per image) before the PR.
@@ -48,6 +48,13 @@ for p in new:
         if not all(isinstance(v, (int, float)) for v in (x, yy, r)) or not (0 <= x <= 1 and 0 <= yy <= 1) or not (0.02 <= r <= 0.2):
             errs.append(f"{tag}: hotspot {k} outside the image or odd radius {x},{yy},{r}")
             continue
+        try:
+            _w, _h = Image.open(os.path.join(root, "library/img", f"{i}.jpg")).size
+            _r = r * min(_w, _h)  # the site hit radius is r times the SHORTER side
+            if x * _w - _r < -1 or x * _w + _r > _w + 1 or yy * _h - _r < -1 or yy * _h + _r > _h + 1:
+                warns.append(f"{tag}: hotspot {k} circle runs past the image edge (r is a fraction of the shorter side); move it inward or shrink it")
+        except Exception:
+            pass
         txt = s.get("d") or ""
         if len(txt.split()) < 10: warns.append(f"{tag}: hotspot {k} text is {len(txt.split())} words")
         if WHERE.search(s.get("t") or ""): warns.append(f"{tag}: hotspot {k} title says where it is")
