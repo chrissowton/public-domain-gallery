@@ -1229,7 +1229,7 @@ const yFromPos=p=>{if(p>=PKNEE)return Math.round(YKNEE+(p-PKNEE)/(1-PKNEE)*(YMAX
 function wkN(l,n){const ks=new Set(l.map(x=>typeof x==="string"?BY[x]:x).filter(Boolean).map(r=>r.sc?"sculpture":({Photographs:"photograph",Prints:"print",Manuscripts:"manuscript page",Maps:"map",Posters:"poster"}[r.ty]||"painting"))),k=ks.size===1?[...ks][0]:ks.size?"work":"painting";return k+(n===1?"":"s")}
 const TYORDER=["Paintings","Sculpture","Photographs","Prints","Manuscripts","Maps","Posters"];
 // what kind of object a record is, from its medium, movement and sculpture flag
-const MANURX=/manuscript|\bbifolium\b|\bfolios?\b|book of hours|psalter|missal|codex|breviary|antiphonary|lectionary|\bleaf from\b|\b(miniature|illustration|initial) (from|excised)|illuminated (frontispiece|page|letter|initial|bible)|ragamala|shahnama|khamsa|qur.an|mushaf|parchment|bestiary|\bbeatus\b|apocalypse|hebrew bible|belles heures/i;
+const MANURX=/manuscript|\bbifolium\b|\bfolios?\b|book of hours|psalter|missal|codex|breviary|antiphonary|lectionary|\bleaf from\b|\b(miniature|illustration|initial) (from|excised)|illuminated (frontispiece|page|letter|initial|bible)|ragamala|shahnama|khamsa|qur.an|mushaf|bestiary|\bbeatus\b|apocalypse|hebrew bible|belles heures/i;
 const MAPRX=/^(map|chart|atlas|plan)\b/i;
 const POSTERRX=/\bposters?\b/i;
 const PRINTRX=/engraving|lithograph|aquatint|woodcut|woodblock|etching|mezzotint|\bprint\b|hand-coloured print/i;
