@@ -116,3 +116,6 @@ Optional Supabase accounts (Google and email magic link) that sync favourites, f
 
 ## Floor plans (turns)
 Most galleries are one straight line of rooms. `LAYOUTS` in `scripts/galleries.py` sets `turn: "L"|"R"` on a room so the next room opens off that side wall (L, U, C and stepped plans). Run `python3 scripts/galleries.py` to rebuild `app/galleries.json`. The blueprint window (Gallery blueprint) shows the whole plan first, then each room.
+
+## Outdoor galleries (branch `outdoor-forest-glade`, 2026-12-23, prototype)
+Three open-air styles (`glade`, `snowglade`, `rainglade` in `STY`, flag `outdoor`) built by `app/outdoor.js`: no walls or ceiling, pictures on easels and plank boards, a rail fence and timber gateways, an instanced forest and a Poly Haven sky (`app/sky/`, `app/env/`). The room plan, blueprint and wall editor are the indoor ones. `?preview-style=glade` shows any gallery in an outdoor style. Details, licences and what the four unused skies suit: docs/outdoor-galleries.md.
