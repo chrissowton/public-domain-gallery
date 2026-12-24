@@ -1697,7 +1697,7 @@ function renderBase(){const q=$("baseQ").value.trim().toLowerCase(),hit=t=>!q||t
 function useBase(src,note){if(GALS.length>=12){toast("That is the most galleries you can keep. Delete one first.");return}
  const c=JSON.parse(JSON.stringify(src)),from=(src.title||"").trim()||"Untitled gallery";GALS[AI]=G;
  const g={gid:newGid(),title:baseTitle(src.title),forN:"",fromN:"",about:c.about||"",ded:"",style:c.style||"ng",hang:c.hang||"classic",rooms:c.rooms.map(R=>Object.assign(R,{items:R.items.filter(id=>(BY[id]&&sxOK(id))||UIDRE.test(id))}))};if(c.tpl)g.tpl=c.tpl;
- const e=GALS.findIndex(isEmptyG);if(e>=0)GALS[e]=g;else GALS.push(g);closePops(null);setActive(e>=0?e:GALS.length-1);$("plan").scrollTop=0;toast(`“${from}” is saved as a new gallery, “${g.title}”. Click the name to change it.`);setTimeout(()=>{try{$("gTitle").focus();$("gTitle").select()}catch(_){}},60)}
+ const e=GALS.findIndex(isEmptyG);if(e>=0){GALS[e]=g;if(e===AI)G=g}else GALS.push(g);closePops(null);setActive(e>=0?e:GALS.length-1);$("plan").scrollTop=0;toast(`“${from}” is saved as a new gallery, “${g.title}”. Click the name to change it.`);setTimeout(()=>{try{$("gTitle").focus();$("gTitle").select()}catch(_){}},60)}
 $("pkBase").addEventListener("click",()=>{if(!$("popBase").hidden){$("baseQ").value="";renderBase()}});
 $("baseQ").oninput=renderBase;
 $("baseList").onclick=e=>{const b=e.target.closest(".bsr");if(!b)return;if(b.dataset.bown!==undefined){GALS[AI]=G;useBase(GALS[+b.dataset.bown])}else{const s=STARTERS[+b.dataset.bpub];if(!s||(window.GMMembership&&GMMembership.blocks&&GMMembership.blocks(s.title)))return;useBase(s)}};
@@ -4090,7 +4090,7 @@ body.galHome #secStart,body.galHome #secAbout,body.galHome #secRooms,body.galHom
 #wTake .wth .chip{min-height:34px;padding:3px 6px;font-size:13px;border:1.5px solid #ffffff77;background:#0004;color:#fff;justify-content:center;text-align:center;border-radius:8px}#wTake .wth .chip[aria-pressed=true]{background:#ffd47a;color:#1a140a;border-color:#ffd47a;font-weight:700}
 #wTakeS{font-size:13.5px;line-height:1.35}
 #wTake .wundo{grid-template-columns:1fr 1fr}#wTake .wundo .btn{font-size:13px;padding:0 4px;white-space:nowrap}
-@media(min-width:701px){#walk.take #wCard,#walk.take #wCard.left{right:290px}#walk.take #wHangM{right:290px}}
+@media(min-width:701px){#walk.take #wCard,#walk.take #wCard.left{right:290px}#walk.take #wCard:not(.show),#walk.take #wCard.left:not(.show){transform:translateX(calc(100% + 330px))!important}#walk.take #wHangM{right:290px}}
 @media(max-width:700px){#wTake{right:auto;left:10px;top:auto;bottom:78px;width:min(230px,calc(100% - 176px));max-height:calc(100% - 290px);padding:6px 10px 10px}#walk.arranging #wTake{bottom:20px;max-height:calc(100% - 232px)}#wTake .wtt{font-size:15px;min-height:36px}#wTake.shut{padding-bottom:6px}#wTake .wth{gap:4px}#wTake .wth .chip{min-height:30px;font-size:12px;padding:2px 3px}#wTakeB,#wEditP{gap:7px}#wTake .wundo .btn{font-size:12px;min-height:34px}#wTop:not(.open)>#wMusG{display:none}}
 </style>
 </body>
