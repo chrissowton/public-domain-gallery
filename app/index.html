@@ -519,18 +519,25 @@ body.showAcct #lib,body.showAcct #plan,body.showAcct #visit,body.showAcct #games
 #games{display:none;overflow-y:auto;flex-direction:column;background:radial-gradient(1200px 500px at 70% -10%,#2a2114 0,transparent 70%),var(--bg);min-height:0}body.showGames #games{display:flex}
 .gh{max-width:900px;margin:0 auto;padding:34px 18px 10px;display:grid;gap:8px}.gh h2{margin:0;font-size:32px}.gh p{margin:0;color:var(--mute)}
 #gList{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px;max-width:1100px;margin:0 auto;padding:18px;width:100%}
-.gcard{display:grid;gap:6px;text-align:left;background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:20px;color:var(--ink);font:inherit;cursor:pointer}.gcard:hover:not(.soon){border-color:var(--gilt)}.gcard.soon{opacity:.55;cursor:default}.gcard .gi{font-size:34px}.gcard b{font-size:19px}.gcard small{color:var(--mute);font-size:14px;line-height:1.4}
+.gcard{display:grid;gap:6px;align-content:start;text-align:left;background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:20px;color:var(--ink);font:inherit;cursor:pointer}.gcard:hover:not(.soon){border-color:var(--gilt)}.gcard.soon{opacity:.55;cursor:default}.gcard .gi{font-size:34px}.gcard b{font-size:19px}.gcard small{color:var(--mute);font-size:14px;line-height:1.4}
 .jg{max-width:900px;margin:0 auto;padding:18px;display:grid;gap:12px;width:100%}.jg h2{margin:0}.jg h3{margin:10px 0 0;font-size:16px;color:var(--gilt)}.jrow{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.jrow input[type=search]{flex:1;min-width:200px;background:var(--bg2);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font:inherit}.jrow input[type=range]{flex:1;min-width:200px}
-
-
-#gPlay:not([hidden]){flex:1;min-height:0;display:flex;overflow-y:auto}.jgap{flex:1}
-
-
-
-.gg h3{margin:0}.gpick{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}@media(max-width:600px){.gpick{grid-template-columns:repeat(3,1fr)}}
-.gt{position:relative;aspect-ratio:1;padding:0;border:3px solid transparent;border-radius:10px;overflow:hidden;background:#111;cursor:pointer}.gt img{width:100%;height:100%;object-fit:cover;display:block}.gt.sel{border-color:var(--gilt);box-shadow:0 0 0 2px var(--gilt)}.gt.ok{border-color:#58b368}.gt.bad{border-color:#e8607a}.gt.miss{border-color:#e0a030;border-style:dashed}
-.gcap{position:absolute;left:0;right:0;bottom:0;background:rgba(10,8,5,.85);color:#fff;font-size:11px;line-height:1.25;padding:3px 5px;text-align:left}.gcap small{color:#bbb}
-#gRes{display:flex;gap:14px;align-items:center;flex-wrap:wrap;background:var(--bg2);border:1px solid var(--gilt);border-radius:12px;padding:12px 16px}#gRes[hidden]{display:none}#gRes p{margin:0;flex:1;min-width:200px}.mfr{display:flex;gap:14px;flex-wrap:wrap;margin-top:12px;align-items:center}.mf{border-radius:4px;cursor:grab;background:#111}.mf.used{opacity:.25;cursor:default}.mf.shake{animation:shk .35s}@keyframes shk{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}.dpair{display:flex;gap:16px;flex-wrap:wrap}.dw{position:relative;line-height:0}.dl{position:absolute;left:6px;top:6px;z-index:2;background:rgba(10,8,5,.75);color:#fff;font:600 11px system-ui;padding:2px 8px;border-radius:999px;line-height:1.4;pointer-events:none}.dring{position:absolute;transform:translate(-50%,-50%);border:3px solid #58b368;border-radius:50%;pointer-events:none;box-sizing:border-box}.dring.bad{border-color:#e8607a}.dring.hint{border-color:#d4ab55;animation:pls .7s infinite alternate}.dring.show{border-color:#e0a030}@keyframes pls{to{transform:translate(-50%,-50%) scale(1.25)}}.zbar{height:6px;background:#2a251c;border-radius:3px;margin:8px 0;max-width:640px}.zbar i{display:block;height:100%;background:var(--gilt);border-radius:3px}.zopt{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px;max-width:760px}.zopt .btn{display:grid;text-align:left;gap:2px;border-radius:12px;padding:10px 14px}.zopt .btn small{color:var(--mute)}.zopt .zok{border-color:#58b368;background:rgba(88,179,104,.2)}.zopt .zbad{border-color:#e8607a;opacity:.45}.pal{display:flex;height:84px;max-width:640px;border-radius:12px;overflow:hidden;margin:8px 0 14px;box-shadow:0 4px 18px rgba(0,0,0,.4)}.pal span{flex:1}.gpick.pq{grid-template-columns:repeat(4,1fr);max-width:760px}@media(max-width:600px){.gpick.pq{grid-template-columns:repeat(2,1fr)}}.gend{text-align:center;display:grid;gap:10px;justify-items:center;padding:24px}
+#jRes{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:8px;max-height:340px;overflow-y:auto}.jt{display:grid;gap:4px;background:var(--bg2);border:2px solid transparent;border-radius:10px;padding:4px;color:var(--ink);font:inherit;font-size:12px;cursor:pointer;text-align:left}.jt.on{border-color:var(--gilt)}.jt img{width:100%;height:84px;object-fit:cover;border-radius:6px;background:#111}.jt span{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.jpick{display:flex;gap:12px;align-items:center;color:var(--mute)}.jpick img{height:64px;border-radius:6px}.jsv{display:grid;gap:8px;justify-items:start}
+#gPlay:not([hidden]){flex:1;min-height:0;display:flex;overflow-y:auto}#jPlay{display:flex;flex-direction:column;height:100%;min-height:0;width:100%}#jBar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding:8px 12px;border-bottom:1px solid var(--line);background:var(--bg2)}#jBar .btn{padding:6px 12px;font-size:14px;min-height:0}#jBar .btn[aria-pressed=true]{border-color:var(--gilt);color:var(--gilt)}.jgap{flex:1}#jTitle{max-width:28ch;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}#jTime,#jProg{color:var(--mute);font-size:14px;font-variant-numeric:tabular-nums}
+#jStage{position:relative;flex:1;min-height:0}#jCv{position:absolute;inset:0;width:100%;height:100%;cursor:grab}#jRef{position:absolute;right:10px;top:10px;width:200px;background:#000;border:2px solid var(--gilt);border-radius:8px;overflow:hidden;cursor:zoom-in;box-shadow:0 8px 24px rgba(0,0,0,.5)}#jRef.big{width:min(70%,640px);cursor:zoom-out}#jRef img{width:100%;display:block}
+#jMsg{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:16px 22px;text-align:center;color:var(--ink)}#jMsg:empty{display:none}#jMsg.done{border-color:var(--gilt)}
+@media(max-width:600px){#jRef{width:120px}}
+.gg{align-content:start;max-width:1040px}#gIntro:empty{display:none}.gg h3{margin:0}
+.oo4{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.of{margin:0;display:grid;gap:5px;align-content:start;min-width:0}
+.ot{position:relative;aspect-ratio:1;width:100%;padding:0;border:3px solid var(--line);border-radius:10px;overflow:hidden;background:#0d0b08;cursor:pointer}.ot:disabled{cursor:default}.ot img{width:100%;height:100%;object-fit:contain;display:block}.ot i{position:absolute;left:6px;top:6px;width:26px;height:26px;display:grid;place-items:center;border-radius:50%;background:rgba(10,8,5,.8);color:#fff;font:600 13px system-ui}
+.ot.sel{border-color:var(--gilt);box-shadow:0 0 0 2px var(--gilt)}.ot.ok{border-color:#58b368;box-shadow:0 0 0 2px #58b368}.ot.bad{border-color:#e8607a}
+.of figcaption{font-size:12.5px;line-height:1.3;overflow-wrap:anywhere}.of figcaption small{display:block;color:var(--mute)}
+.owhy{display:grid;gap:4px;font-size:14px;max-width:640px}.owhy[hidden]{display:none}.owhy small{color:var(--mute)}.owhy textarea{background:var(--bg2);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font:inherit;resize:vertical}
+@media(max-width:700px){.oo4{grid-template-columns:repeat(2,1fr);gap:8px}}
+.zlv{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}.zlv .zbest{color:var(--gilt)}
+.zwrap{display:flex;gap:12px;align-items:stretch}.zpic{position:relative;flex:none;border-radius:8px;overflow:hidden;background:#111}.zpic canvas{width:100%;height:100%;display:block}#zReady{position:absolute;inset:0;display:grid;place-items:center;background:#15120d;color:var(--gilt);font-weight:700;font-size:20px}
+.zcol{display:flex;flex-direction:column;gap:6px;flex:none}.zcol b{text-align:center;font-size:22px;line-height:1.5;font-variant-numeric:tabular-nums;color:var(--gilt);background:#0d0b08;border:1px solid var(--gilt);border-radius:8px}.ztrack{flex:1;min-height:110px;position:relative;background:#0d0b08;border:1px solid var(--line);border-radius:8px;overflow:hidden}.ztrack i{position:absolute;left:0;right:0;bottom:0;height:100%;background:repeating-linear-gradient(to top,#d4ab55 0 7px,#7a5c22 7px 9px)}
+#gRes{display:flex;gap:14px;align-items:center;flex-wrap:wrap;background:var(--bg2);border:1px solid var(--gilt);border-radius:12px;padding:12px 16px}#gRes[hidden]{display:none}#gRes p{margin:0;flex:1;min-width:200px}.zopt{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;max-width:716px}.zopt .btn{display:grid;align-content:center;text-align:left;gap:2px;border-radius:12px;padding:10px 14px}.zopt .btn small{color:var(--mute)}.zopt .btn:disabled{opacity:.5}.zopt .btn.zok{border-color:#58b368;background:rgba(88,179,104,.25);opacity:1}.zopt .btn.zbad{border-color:#e8607a;opacity:.8}@media(max-width:600px){.zcol b{font-size:17px}.zopt{gap:6px;grid-template-columns:1fr}.zopt .btn{padding:6px 12px;min-height:0;font-size:14.5px}}.gend{text-align:center;display:grid;gap:10px;justify-items:center;padding:24px}
 #visit{display:none;overflow-y:auto;flex-direction:column;background:radial-gradient(1200px 500px at 70% -10%,#2a2114 0,transparent 70%),var(--bg)}
 body.showVisit #visit{display:flex}
 #vHero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;align-items:center;padding:34px max(3vw,18px) 26px;max-width:1500px;margin:0 auto;width:100%}
@@ -798,7 +805,7 @@ header .btn{white-space:nowrap}#tabs{flex:none}
    <div id="planBar"><div><h2>Design your gallery</h2><span id="planSub">Everything here is about your own gallery. The paintings are on the other tab.</span></div><div class="sp"></div><button class="btn" id="planFull" type="button" aria-pressed="false"><span id="planFullT">⤢ Full screen</span></button></div>
    <div id="planIn">
     <section class="nbs" id="galBar" aria-label="Your galleries">
-     <div class="gbw"><small>You are working on</small><b id="gbName"></b><span id="gbSaved" class="gbsv" role="status" aria-live="polite"></span></div>
+     <div class="gbw"><small>You are working on</small><label class="gbn" title="Click the name to change it"><input id="gTitle" maxlength="70" placeholder="Untitled gallery" aria-label="Gallery name: click to change it"><span class="gbpen" aria-hidden="true">✎</span></label><b id="gbName" hidden></b><span id="gbSaved" class="gbsv" role="status" aria-live="polite"></span></div>
      <label class="gbsel"><span>Switch to another saved gallery</span><select id="gSel" aria-label="Switch to another of your saved galleries"></select></label>
      <div class="gbb"><button class="btn main" id="gNew" type="button">＋ Start a new gallery</button><button class="btn" id="gClose" type="button" title="Saves this gallery and shows all your galleries">✕ Close this gallery</button><button class="btn" id="gDel" type="button" title="Delete this gallery" aria-label="Delete this gallery">🗑</button></div>
     </section>
@@ -808,8 +815,8 @@ header .btn{white-space:nowrap}#tabs{flex:none}
     </section>
     <section class="nbs" id="secStart">
      <div class="strip">
-      <div class="field nm"><label for="gTitle">Gallery name</label><input id="gTitle" maxlength="70" placeholder="My gallery"></div>
       <div class="pkw"><button class="pk" id="pkPre" type="button" aria-haspopup="true" aria-expanded="false"><small>Start from a preset</small><b id="pkPreV">Choose a gallery…</b><span class="car">▾</span></button><div class="pop" id="popPre" hidden><div class="pophd">Start from a preset gallery</div><div class="pgrid" id="tplGrid"></div></div></div>
+      <div class="pkw"><button class="pk" id="pkBase" type="button" aria-haspopup="true" aria-expanded="false"><small>Start from a gallery</small><b id="pkBaseV">Choose one…</b><span class="car">▾</span></button><div class="pop" id="popBase" hidden><div class="pophd">Use an existing gallery as your base</div><p class="popnote">This saves a copy under a new name for you to change. The gallery you copy stays exactly as it is.</p><input type="search" id="baseQ" placeholder="Find a gallery…" aria-label="Find a gallery" autocomplete="off"><div id="baseList"></div></div></div>
       <div class="pkw"><button class="pk" id="pkSty" type="button" aria-haspopup="true" aria-expanded="false"><small>Building</small><b id="pkStyV"></b><span class="car">▾</span></button><div class="pop" id="popSty" hidden><div class="pophd">Choose a building style</div><div class="pgrid" id="stys"></div></div></div>
       <div class="pkw"><button class="pk" id="pkHang" type="button" aria-haspopup="true" aria-expanded="false"><small>Hanging</small><b id="pkHangV"></b><span class="car">▾</span></button><div class="pop" id="popHang" hidden><div class="pophd">Choose how pictures are hung</div><div class="pgrid g2" id="hangs"></div></div></div>
       <div class="pkw"><button class="pk" id="pkMus" type="button" aria-haspopup="true" aria-expanded="false"><small>Music</small><b id="pkMusV"></b><span class="car">▾</span></button><div class="pop" id="popMus" hidden><div class="pophd">Choose the music</div><div class="pgrid" id="musGrid"></div><div class="pfoot"><button class="btn" id="musOff" type="button">No music</button><label class="vol">Volume <input id="musVol" type="range" min="0" max="100" step="5"></label></div><select id="musSel" hidden aria-label="Background music"></select></div></div>
@@ -1001,11 +1008,12 @@ header .btn{white-space:nowrap}#tabs{flex:none}
  <canvas id="cv"></canvas>
  <div id="wFx"></div>
  <div id="portal" aria-hidden="true"></div>
- <div id="wTake" class="panel" hidden><div class="wtr"><b>Taking a look</b><span class="wtn">Click a picture to go up to it, just like a visit.</span><button type="button" id="wEdit" class="btn" aria-pressed="false">✎ Change things</button></div><div id="wEditP" hidden><div class="wtr"><span class="wtl">Hanging in this room</span><span id="wTakeH" class="wth"></span></div><div class="wtr"><span id="wTakeS"></span><button type="button" id="wTakeDn" class="btn" hidden>✕ Take it down</button><button type="button" id="wTakeTx" class="btn" hidden>🗑 Delete this text</button></div><div class="wtr wundo"><button type="button" id="wUndo" class="btn" disabled title="Go back one change. Click again to keep going back.">↶ Undo</button><button type="button" id="wReset" class="btn" disabled title="Back to how this room was when you came in">⟲ Reset room</button></div></div></div>
+ <aside id="wTake" hidden aria-label="The drawing board"><button type="button" id="wTakeT" class="wtt" aria-expanded="true" aria-controls="wTakeB" title="Open or close the drawing board"><span>📐 The drawing board</span><i class="car" aria-hidden="true">▾</i></button><div id="wTakeB"><p class="wtn">You are taking a look. Click a picture to go up to it, just like a visit.</p><button type="button" id="wEdit" class="btn" aria-pressed="false">✎ Change things</button><div id="wEditP" hidden><div class="wtr"><span class="wtl">Hanging in this room</span><span id="wTakeH" class="wth"></span></div><div class="wtr"><span id="wTakeS"></span><button type="button" id="wTakeDn" class="btn" hidden>✕ Take it down</button><button type="button" id="wTakeTx" class="btn" hidden>🗑 Delete this text</button></div><div class="wtr wundo"><button type="button" id="wUndo" class="btn" disabled title="Go back one change. Click again to keep going back.">↶ Undo</button><button type="button" id="wReset" class="btn" disabled title="Back to how this room was when you came in">⟲ Reset room</button></div></div></div></aside>
+ <button type="button" id="wCtl" class="panel" aria-pressed="false" title="Hide or show the controls (H)">✕ Hide controls</button>
 <div id="wLeft">
  <div id="wRoom" class="panel"><small id="wRoomNo"></small><b id="wRoomName"></b></div>
  <div id="wBar" class="panel"><button id="wPrev" aria-label="Previous painting">‹</button><div id="wNow">Start the tour →</div><button id="wNext" aria-label="Next painting">›</button></div>
- <div id="wTop"><button id="wOpts" class="btn panel" aria-expanded="false">☰ Options</button><div id="wZoomG" class="panel" role="group" aria-label="Zoom"><button id="wZOut" aria-label="Zoom out" title="Zoom out (−)">−</button><button id="wZIn" aria-label="Zoom in" title="Zoom in (+)">+</button></div><button id="wFs" class="btn panel" aria-pressed="false" title="Full screen (F). Esc to leave.">⛶ Full screen</button><select id="wLangSel" class="btn panel" aria-label="Language" title="Translate the page"></select><button id="wLab" class="btn panel" aria-pressed="true" title="Show or hide the wall labels beside the paintings">🏷 Labels on</button><button id="wSpots" class="btn panel" aria-pressed="true">✦ Details on</button><div id="wMusG" class="panel" role="group" aria-label="Music"><button id="wMus" class="btn panel" aria-pressed="false" title="Music on or off">♪ Music</button><select id="wMusSel" aria-label="Choose the music"></select><label class="wvol">Volume<input id="wMusVol" type="range" min="0" max="100" step="5" aria-label="Music volume"></label></div><div id="wFavs" role="group" aria-label="Favourites"><span>Favourite</span><button id="wFavP" class="btn panel" aria-pressed="false" title="Add the painting in front of you to your favourites">♡ Painting</button><button id="wFavG" class="btn panel" aria-pressed="false" title="Add this gallery to your favourites">♡ Gallery</button></div><button id="wBlue" class="btn panel" title="Open the gallery plan in a separate window">▦ Gallery blueprint ↗</button><button id="wExit" class="btn panel">✕ Leave gallery</button><button id="wNextRoom" class="btn panel" title="Walk to the next room">Next room ›</button></div>
+ <div id="wTop"><button id="wOpts" class="btn panel" aria-expanded="false">☰ Options</button><div id="wZoomG" class="panel" role="group" aria-label="Zoom"><button id="wZOut" aria-label="Zoom out" title="Zoom out (−)">−</button><button id="wZIn" aria-label="Zoom in" title="Zoom in (+)">+</button></div><button id="wFs" class="btn panel" aria-pressed="false" title="Full screen (F). Esc to leave.">⛶ Full screen</button><select id="wLangSel" class="btn panel" aria-label="Language" title="Translate the page"></select><button id="wInfo" class="btn panel" aria-pressed="true" title="The information box opens when you step up to a painting. Switch it off to walk round without it.">ⓘ Info box on</button><button id="wLab" class="btn panel" aria-pressed="false" title="Show or hide the small wall labels beside the paintings">🏷 Labels off</button><button id="wSpots" class="btn panel" aria-pressed="true">✦ Details on</button><div id="wMusG" class="panel" role="group" aria-label="Music"><button id="wMus" class="btn panel" aria-pressed="false" title="Music on or off">♪ Music</button><select id="wMusSel" aria-label="Choose the music"></select><label class="wvol">Volume<input id="wMusVol" type="range" min="0" max="100" step="5" aria-label="Music volume"></label></div><div id="wFavs" role="group" aria-label="Favourites"><span>Favourite</span><button id="wFavP" class="btn panel" aria-pressed="false" title="Add the painting in front of you to your favourites">♡ Painting</button><button id="wFavG" class="btn panel" aria-pressed="false" title="Add this gallery to your favourites">♡ Gallery</button></div><button id="wBlue" class="btn panel" title="Open the gallery plan in a separate window">▦ Gallery blueprint ↗</button><button id="wExit" class="btn panel">✕ Leave gallery</button><button id="wNextRoom" class="btn panel" title="Walk to the next room">Next room ›</button></div>
  <div id="wMove">
  <div id="wHt" class="panel" role="group" aria-label="Eye height"><button id="wHtUp" aria-label="Raise your view" title="Raise your view (↑)">▲</button><span id="wHtV">1.6 m</span><button id="wHtDn" aria-label="Lower your view" title="Lower your view (↓)">▼</button></div>
  <div id="wPad" class="panel" role="group" aria-label="Move around the room"><button data-pd="N" class="n" aria-label="Walk north, towards the far end" title="Walk towards the far end (hold)">N</button><button data-pd="W" class="w" aria-label="Walk west, to the left" title="Walk to the left (hold)">W</button><button id="wCentre" class="c" aria-label="Centre me in this room" title="Stand in the centre of this room">⌖</button><button data-pd="E" class="e" aria-label="Walk east, to the right" title="Walk to the right (hold)">E</button><button data-pd="S" class="s" aria-label="Walk south, back towards the entrance" title="Walk back towards the entrance (hold)">S</button></div>
@@ -1107,6 +1115,8 @@ function placeTip(x,y,av,an){const w=tip.offsetWidth,h=tip.offsetHeight,W=innerW
  tip.style.left=best[0]+"px";tip.style.top=best[1]+"px"}
 function showTip(r,x,y,av,an){tip.innerHTML=detailsHTML(r,false);tip.classList.add("show");placeTip(x,y,av,an)}
 function hideTip(){tip.classList.remove("show")}
+function showNameTip(r,x,y,av){tip.innerHTML=`<div class="ntag"><b>${esc(r.t||"Untitled")}</b><span>${esc(r.a||"Unknown artist")}${r.d?" · "+esc(r.d):""}</span><small>Click to step up to it</small></div>`;tip.classList.add("show");placeTip(x,y,av)}
+function showSpotName(sp,x,y){tip.innerHTML=`<div class="ntag"><b>✦ ${esc(sp.t)}</b><small>Click to read about it</small></div>`;tip.classList.add("show");placeTip(x,y,{left:x-60,right:x+60,top:y-60,bottom:y+60})}
 function showSpotTip(r,sp,x,y,av){tip.innerHTML=`<h3>${esc(sp.t)}</h3><div class="about"><p>${esc(sp.d)}</p></div><div class="hasd">Click to look closer</div>`;tip.classList.add("show");placeTip(x,y,av&&{left:x-60,right:x+60,top:y-60,bottom:y+60})}
 document.addEventListener("click",e=>{const b=e.target.closest("[data-lcgo]");if(!b)return;if($("walk").classList.contains("show")&&W3){W3.look(b.dataset.lcgo,b.dataset.spot?+b.dataset.spot:-1);return}openLC(b.dataset.lcgo,b.dataset.spot?+b.dataset.spot:-1)});
 
@@ -1189,7 +1199,7 @@ function noteFor(id){if(EDIT&&EDIT.id===id)return EDIT.draft;if(SHARED&&SHARED.i
 function syncNote(id){QN.q=null;if(BY[id])delete BY[id]._c;const n=noteFor(id);if(n)NOTES[id]=n;else delete NOTES[id]}
 function lcInfoHTML(id){const r=BY[id],n=NOTES[id],life=(r.ab||r.ad)?` (${esc(r.ab||"?")}–${esc(r.ad||"?")})`:"";
  const mine=!!STUDIO[id],shared=SHARED&&SHARED.id===id,showing=n&&n.studio&&!EDIT;
- const head=`<h2>${esc(r.t)}</h2><div class="who">${esc(r.a||"Unknown artist")}${life}</div><div class="meta">${esc([r.d,(r.c||[])[0]].filter(Boolean).join(" · "))}</div><div id="lcAct"><button type="button" id="lcFav" aria-pressed="false">♡ Favourite</button><button type="button" id="lcStudio">✎ ${r.u?"Edit notes":mine?"Edit in studio":"Studio"}</button>${r.u?`<button type="button" id="lcMyEdit">🖼 Details</button>`:""}<button type="button" id="lcPrint">🖨 Print</button><button type="button" id="lcShare" aria-haspopup="true">↗ Share</button><div id="shMenu" role="menu"></div></div>`;
+ const head=`<h2>${esc(r.t)}</h2><div class="who">${esc(r.a||"Unknown artist")}${life}</div><div class="meta">${esc([r.d,(r.c||[])[0]].filter(Boolean).join(" · "))}</div><div id="lcAct"><button type="button" id="lcFav" aria-pressed="false">♡ Favourite</button><button type="button" id="lcStudio">✎ ${r.u?"Edit notes":mine?"Edit in studio":"Studio"}</button>${r.u?`<button type="button" id="lcMyEdit">🖼 Details</button>`:""}${gOK(r)?`<button type="button" id="lcJig">🧩 Jigsaw</button>`:""}<button type="button" id="lcPrint">🖨 Print</button><button type="button" id="lcShare" aria-haspopup="true">↗ Share</button><div id="shMenu" role="menu"></div></div>`;
  if(EDIT)return head+lcEditorHTML();
  const stud=r.u?"":(mine||shared)?`<div class="stud"><div class="studt">${shared&&!VIEWSTD.has(id)?`Shared studio version${SHARED.note.author?" by "+esc(SHARED.note.author):""}`:mine?"Your studio version":"Standard notes"}</div><p>${shared&&!VIEWSTD.has(id)?"Written by someone else, not the standard notes.":showing?"Written by you. Only you see it unless you share it.":"The standard notes are showing."}</p><div class="seg2"><button type="button" data-view="std" aria-pressed="${!showing}">Standard notes</button><button type="button" data-view="mine" aria-pressed="${!!showing}">${shared&&!mine?"Shared version":"Your version"}</button></div>${shared&&!mine&&showing?`<button type="button" class="stbtn" data-savesh="1">Save a copy to my studio</button>`:""}</div>`:"";
  const scn=r.u?`<p class="scn">🖼 One of your uploads. Only you can see it, and a link to your gallery does not carry it.</p>`:r.sc?`<p class="scn">🗿 A sculpture, shown from the front. The markers point to features of the figure as seen from this side; in a gallery room you can walk all the way round it in 3D.</p>`:"";
@@ -1227,6 +1237,7 @@ $("lcInfo").addEventListener("input",e=>{if(!EDIT)return;const t=e.target,sp=t.c
  if(t.classList.contains("edt")||t.classList.contains("edd"))lcEdRefresh(false)});
 $("lcInfo").addEventListener("click",e=>{const t=e.target;
  if(t.closest("#lcStudio")){lcMin(false);if(!EDIT)lcEdit();return}
+ if(t.closest("#lcJig")){const id=LC.id;closeLC();setTab("games");openGame("jigsaw",id);return}
  const v=t.closest("[data-view]");if(v){const id=LC.id;if(v.dataset.view==="std")VIEWSTD.add(id);else VIEWSTD.delete(id);syncNote(id);lcRender();lcSel(-1);return}
  if(t.closest("[data-savesh]")){const id=LC.id,o=cleanStudio(Object.assign({},SHARED.note,{t:Date.now()}));if(o){STUDIO[id]=o;saveStudio();SHARED=null;VIEWSTD.delete(id);syncNote(id);lcRender();toast("Saved to your studio");renderGrid()}return}
  if(!EDIT)return;const d=EDIT.draft;
@@ -1360,6 +1371,8 @@ if(sxLockOwner())SAFE=true;
 const SAFE_INFO="Hides nude and explicit works: nude figures (including classical, mythological and religious scenes), topless or naked figures and anything the library tags as erotic. About 2% of the library. It goes by the library's own tags, so a few borderline pictures may be missed or hidden unnecessarily. It does not filter violence or other subjects. Applies to Browse, the gallery designer and the galleries you visit.";
 const sxHide=id=>SAFE&&SX.has(id);
 const sxOK=id=>!(SAFE&&SX.has(id));
+/* Games leave out every Safe search work, whether Safe search is on or off, and the sample school's pupil pictures. */
+const gOK=r=>!!r&&!SX.has(r.id)&&!r.sch;
 function sxGal(g){if(!SAFE||!g)return g;const c=JSON.parse(JSON.stringify(g));c.rooms=(c.rooms||[]).map(R=>Object.assign(R,{items:R.items.filter(sxOK),off:R.off?R.off.filter(sxOK):R.off}));return c}
 function updSafe(){const b=$("fSafe");if(b){const L=!!sxLockOwner();b.setAttribute("aria-pressed",SAFE);b.setAttribute("aria-disabled",L);b.textContent=L?"🔒":"🛡";b.classList.toggle("on",SAFE||L);b.setAttribute("aria-label","Safe search: "+(SAFE?"on":"off")+(L?", locked":"")+". "+SAFE_INFO);b.title="Safe search is "+(SAFE?"on":"off")+". "+(L?"It is locked on for this device by an account (open My account to change it, if it is yours). ":"")+SAFE_INFO}}
 function sxSetLock(uid){try{if(uid)localStorage.setItem("gm-safe-lock",uid);else localStorage.removeItem("gm-safe-lock")}catch(e){}if(uid&&!SAFE)setSafe(true,true);else updSafe()}
@@ -1578,7 +1591,7 @@ const gname=(g,i)=>(g.title||"").trim()||"Untitled gallery"+(GALS.length>1?" "+(
 const rname=(g,k)=>(g.rooms[k]&&g.rooms[k].name)||"Room "+(k+1);
 function newRoomIn(g){g.rooms.push({name:"Room "+ORD[g.rooms.length],c:g.rooms.length%COLORS.length,items:[]});return g.rooms.length-1}
 function syncInputs(){$("gAbout").value=G.about||"";$("gDed").value=G.ded||"";$("gTitle").value=G.title||"";$("gFor").value=G.forN||"";$("gFrom").value=G.fromN||""}
-function renderGalSw(){$("gSel").innerHTML=GALS.map((g,i)=>`<option value="${i}">${esc(gname(g,i))} (${gcnt(g)} painting${gcnt(g)===1?"":"s"})</option>`).join("");$("gSel").value=AI;$("gDel").disabled=GALS.length<=1&&isEmptyG(G);$("gbName").textContent=gname(G,AI);
+function renderGalSw(){$("gSel").innerHTML=GALS.map((g,i)=>`<option value="${i}">${esc(gname(g,i))} (${gcnt(g)} painting${gcnt(g)===1?"":"s"})</option>`).join("");$("gSel").value=AI;$("gDel").disabled=GALS.length<=1&&isEmptyG(G);$("gbName").textContent=gname(G,AI);$("gTitle").placeholder=gname(G,AI);
  $("gSel").closest("label").hidden=GALS.length<2;$("gClose").disabled=false;if(GALHOME)renderGalHome()}
 // "closed" means the list of galleries is showing instead of one gallery; nothing is lost, every change is saved as you go
 function galHomeSet(on){if(GALHOME===on)return;GALHOME=on;document.body.classList.toggle("galHome",on);$("galHome").hidden=!on;if(on)renderGalHome()}
@@ -1679,11 +1692,25 @@ function renderStyles(){
 function renderMusPick(){const cur=$("musSel").value;
  $("musGrid").innerHTML=TRACKS.map(t=>`<button data-mus="${t[0]}" aria-pressed="${cur===t[0]}" title="${esc(t[2])}"><i class="mg">${t[3]}</i><span>${esc(t[1])}</span><small>${esc(t[2])}</small></button>`).join("");
  const tr=TRACKS.find(t=>t[0]===cur);$("pkMusV").textContent=tr?tr[1].split(":")[0]:"Off"}
-const POPS=[["pkPre","popPre"],["pkSty","popSty"],["pkHang","popHang"],["pkMus","popMus"]];
+const POPS=[["pkPre","popPre"],["pkBase","popBase"],["pkSty","popSty"],["pkHang","popHang"],["pkMus","popMus"]];
 function closePops(except){for(const [b,p] of POPS){if(p===except)continue;$(p).hidden=true;$(b).setAttribute("aria-expanded","false")}document.body.classList.toggle("popOpen",!!except&&!$(except).hidden)}
 for(const [b,p] of POPS)$(b).onclick=e=>{e.stopPropagation();const open=$(p).hidden;closePops(open?p:null);$(p).hidden=!open;$(b).setAttribute("aria-expanded",open);document.body.classList.toggle("popOpen",open)};
 document.addEventListener("click",e=>{if(!e.target.closest(".pkw"))closePops(null)});
 document.addEventListener("keydown",e=>{if(e.key==="Escape")closePops(null)});
+// "Start from a gallery": open one of your own galleries, or a ready-made one, and use it as the base for a new gallery (a "save as"). The original is never changed.
+function baseTitle(t){t=(t||"").trim()||"Untitled gallery";const have=new Set(GALS.map(g=>g&&(g.title||"").trim())),cut=x=>("Copy of "+t).slice(0,70-x.length)+x;let n=cut(""),k=2;while(have.has(n))n=cut(" ("+k+++")");return n}
+function renderBase(){const q=$("baseQ").value.trim().toLowerCase(),hit=t=>!q||t.toLowerCase().includes(q);
+ const row=(attr,title,ids,rooms,note)=>{const th3=[0,1,2].map(k=>ids[Math.floor(k*ids.length/3)]).filter(Boolean);return `<button type="button" class="bsr" ${attr}><span class="st">${th3.map(id=>`<span style="background-image:url('${th(id)}')"></span>`).join("")}</span><b>${esc(title)}</b><small>${ids.length} picture${ids.length===1?"":"s"} · ${rooms} room${rooms===1?"":"s"}${note||""}</small></button>`};
+ GALS[AI]=G;const mine=GALS.map((g,i)=>[g,i]).filter(([g,i])=>g&&gcnt(g)>0&&hit(gname(g,i))).map(([g,i])=>row(`data-bown="${i}"`,gname(g,i),g.rooms.flatMap(r=>r.items).filter(id=>BY[id]),g.rooms.length,i===AI?" · open now":"")),
+  pub=STARTERS.map((g,i)=>[g,i]).filter(([g])=>hit(g.title+" "+(g.cat||""))).map(([g,i])=>row(`data-bpub="${i}"`,g.title,g.rooms.flatMap(r=>r.items).filter(id=>BY[id]&&sxOK(id)),g.rooms.length,window.GMMembership&&GMMembership.isLocked&&GMMembership.isLocked(g.title)?" · 🔒 members":""));
+ $("baseList").innerHTML=(mine.length?`<h4>Your galleries</h4><div class="bsg">${mine.join("")}</div>`:"")+(pub.length?`<h4>Galleries to visit</h4><div class="bsg">${pub.join("")}</div>`:"")||`<p class="popnote">No gallery matches that.</p>`}
+function useBase(src,note){if(GALS.length>=12){toast("That is the most galleries you can keep. Delete one first.");return}
+ const c=JSON.parse(JSON.stringify(src)),from=(src.title||"").trim()||"Untitled gallery";GALS[AI]=G;
+ const g={gid:newGid(),title:baseTitle(src.title),forN:"",fromN:"",about:c.about||"",ded:"",style:c.style||"ng",hang:c.hang||"classic",rooms:c.rooms.map(R=>Object.assign(R,{items:R.items.filter(id=>(BY[id]&&sxOK(id))||UIDRE.test(id))}))};if(c.tpl)g.tpl=c.tpl;
+ const e=GALS.findIndex(isEmptyG);if(e>=0){GALS[e]=g;if(e===AI)G=g}else GALS.push(g);closePops(null);setActive(e>=0?e:GALS.length-1);$("plan").scrollTop=0;toast(`“${from}” is saved as a new gallery, “${g.title}”. Click the name to change it.`);setTimeout(()=>{try{$("gTitle").focus();$("gTitle").select()}catch(_){}},60)}
+$("pkBase").addEventListener("click",()=>{if(!$("popBase").hidden){$("baseQ").value="";renderBase()}});
+$("baseQ").oninput=renderBase;
+$("baseList").onclick=e=>{const b=e.target.closest(".bsr");if(!b)return;if(b.dataset.bown!==undefined){GALS[AI]=G;useBase(GALS[+b.dataset.bown])}else{const s=STARTERS[+b.dataset.bpub];if(!s||(window.GMMembership&&GMMembership.blocks&&GMMembership.blocks(s.title)))return;useBase(s)}};
 $("startMoreB").onclick=()=>{const h=$("startMore").hidden;$("startMore").hidden=!h;$("startMoreB").setAttribute("aria-expanded",h)};
 $("musGrid").onclick=e=>{const b=e.target.closest("[data-mus]");if(!b)return;$("musSel").value=b.dataset.mus;$("musSel").onchange();renderMusPick()};
 $("musOff").onclick=()=>{$("musSel").value="off";$("musSel").onchange();renderMusPick()};
@@ -2345,9 +2372,19 @@ $("wFavG").onclick=()=>{const k=galKey();if(!k)return;if(FAVG.has(k)){FAVG.delet
 
 window.onRoomChange=k=>{};
 function setLabelsUI(){const v=LABV;$("wLab").setAttribute("aria-pressed",v);$("wLab").textContent=v?"🏷 Labels on":"🏷 Labels off"}
-let LABV=true,NOTV=true;try{LABV=localStorage.getItem("gm-labels")!=="off";NOTV=localStorage.getItem("gm-notes")!=="off"}catch(e){}
-$("wLab").onclick=()=>{LABV=!LABV;try{localStorage.setItem("gm-labels",LABV?"on":"off")}catch(e){}setLabelsUI();if(W3)W3.vis(LABV,NOTV)};
-setLabelsUI();NOTV=true;window.getVis=()=>[LABV,NOTV];
+/* How a painting tells you what it is, so that only one thing speaks at a time:
+   the information box opens when you step up to a painting (on unless switched off); the small wall labels are a separate switch (off unless switched on);
+   pointing at a painting shows only a one-line name tag, and never while the information box is open. */
+let LABV=false,NOTV=true,INFOV=true;try{LABV=localStorage.getItem("gm-labels2")==="on";INFOV=localStorage.getItem("gm-infobox")!=="off"}catch(e){}
+$("wLab").onclick=()=>{LABV=!LABV;try{localStorage.setItem("gm-labels2",LABV?"on":"off")}catch(e){}setLabelsUI();if(W3)W3.vis(LABV,NOTV)};
+function setInfoUI(){$("wInfo").setAttribute("aria-pressed",INFOV);$("wInfo").textContent=INFOV?"ⓘ Info box on":"ⓘ Info box off"}
+$("wInfo").onclick=()=>{INFOV=!INFOV;try{localStorage.setItem("gm-infobox",INFOV?"on":"off")}catch(e){}setInfoUI();hideTip();if(W3)W3.info(INFOV)};
+setLabelsUI();setInfoUI();NOTV=true;window.getVis=()=>[LABV,NOTV];window.getInfo=()=>INFOV;
+/* The controls can be put away, to enjoy the room on its own. They always come back when a gallery is opened. */
+function setBare(v){const w=$("walk"),b=$("wCtl");w.classList.toggle("bare",!!v);b.setAttribute("aria-pressed",!!v);b.textContent=v?"☰ Show controls":"✕ Hide controls";if(v&&$("wTop").classList.contains("open"))$("wOpts").click()}
+$("wCtl").onclick=()=>setBare(!$("walk").classList.contains("bare"));
+addEventListener("keydown",e=>{if((e.key==="h"||e.key==="H")&&$("walk").classList.contains("show")&&!$("walk").classList.contains("intro")&&!e.ctrlKey&&!e.metaKey&&!e.altKey&&!/INPUT|SELECT|TEXTAREA/.test(e.target.tagName)&&!document.querySelector(".modal.show")&&!$("lc").classList.contains("show")){e.preventDefault();$("wCtl").click()}});
+$("wTakeT").onclick=()=>{const shut=$("wTake").classList.toggle("shut");$("wTakeT").setAttribute("aria-expanded",!shut)};
 let EYE_M=1.6;function setEye(){if(W3)W3.eye()}
 window.onEyeChange=v=>{const e=$("wHtV");if(e)e.textContent=v.toFixed(1)+" m"};
 {const pad=$("wPad");let cur=null;const rel=()=>{if(cur)cur.classList.remove("on");cur=null;if(W3)W3.pad(null)};
@@ -2363,7 +2400,7 @@ window.onEyeChange=v=>{const e=$("wHtV");if(e)e.textContent=v.toFixed(1)+" m"};
  $("wExit").addEventListener("click",()=>{if(fs())tog()})}
 $("wHtUp").onclick=()=>{if(W3)W3.eyeBy(.1)};$("wHtDn").onclick=()=>{if(W3)W3.eyeBy(-.1)};
 function setArrMode(v){if(!v){TSEL=null;TTXT=null}if(W3)W3.arrange(!!v);$("walk").classList.toggle("arranging",!!v);$("wEditP").hidden=!v;if(v){takeUI();takeHangUI()}takeBarSync()}
-function takeBarSync(){const on=$("walk").classList.contains("arranging");$("wTake").hidden=!TAKE;$("wEdit").setAttribute("aria-pressed",on);$("wEdit").textContent=on?"✓ Done changing":"✎ Change things";$("wTake").querySelector(".wtn").hidden=on}
+function takeBarSync(){const on=$("walk").classList.contains("arranging");$("wTake").hidden=!TAKE;$("walk").classList.toggle("take",!!TAKE);$("wEdit").setAttribute("aria-pressed",on);$("wEdit").textContent=on?"✓ Done changing":"✎ Change things";$("wTake").querySelector(".wtn").hidden=on}
 let TTXT=null,HIST=[],HBASE=null;
 function takeUI(){const r=TSEL&&BY[TSEL.id];$("wTakeS").textContent=r?(r.t||"This picture"):TTXT?"Text box chosen. Drag it to move it, or pull a gold corner dot to change its size.":"Drag a picture or a text box to move it, even onto another wall. Tap one to choose it.";$("wTakeDn").hidden=!r;$("wTakeTx").hidden=!TTXT;hUI()}
 const hSnap=()=>JSON.stringify(WR||[]);
@@ -2448,7 +2485,7 @@ function openWalk(gal,visitor){if(!NOTESOK){whenNotes().then(()=>openWalk(gal,vi
  const rooms=gal.rooms.filter(R=>R.items.length);if(!rooms.length)return;
  {// preview: ?preview-style=glade (or snowglade, rainglade, oldhall, cloister, powerplant, metro) shows any gallery in an open-air or photo-hall style without changing it
   let ps=null;try{ps=new URLSearchParams(location.search).get("preview-style")}catch(e){}if(ps&&STY[ps]&&STY[ps].outdoor)gal=Object.assign({},gal,{style:ps})}
- WG=gal;WR=rooms;WV=visitor;if(W3)W3.vis(LABV,NOTV);
+ WG=gal;WR=rooms;WV=visitor;if(W3)W3.vis(LABV,NOTV);setBare(false);$("wTake").classList.remove("shut");$("wTakeT").setAttribute("aria-expanded","true");
  $("walk").classList.add("show");$("wIntro").classList.remove("gone");$("wZIn").onclick=()=>W3&&W3.zoom(1.5);$("wZOut").onclick=()=>W3&&W3.zoom(1/1.5);$("wZoomR").onclick=()=>W3&&W3.zoom(-1);
  $("wTitle").textContent=gal.title||"A gallery";
  $("wAbout").textContent=gal.about||gallerySummary(gal,rooms);$("walk").classList.add("intro");$("walk").classList.remove("entering","opening");
@@ -3351,7 +3388,8 @@ function floorTex(kind,hex){if(kind==="brickherring")kind="herring";if(kind==="t
  function showSum(i){const it=placed[i];if(!it)return;const r=it.r,life=(r.ab||r.ad)?` (${esc(r.ab||"?")}\u2013${esc(r.ad||"?")})`:"";const c=$("wCard");
   $("wDet").innerHTML=`<h3>${esc(r.t)}${r.d?` <span class="dt">(${esc(r.d)})</span>`:""}</h3><div class="who">${esc(r.a||"Unknown artist")}${life}</div><div class="about sum"><p>${esc(summaryOf(r))}</p></div>${cardTools(r,it,-1)}`;
   c.classList.remove("min");c.classList.add("show");cardFor=i;shownSpot=null;syncSigns();wireTools(i,-1)}
- function syncSigns(){placed.forEach((it,i)=>{if(it.sg){const v=i!==cardFor;for(const m of it.sg)m.visible=v}})}
+ function syncSigns(){placed.forEach(it=>{if(it.sg)for(const m of it.sg)m.visible=VIS.l})}
+ const infoOn=()=>!window.getInfo||getInfo();
  let shownSpot=null;function hideCard(){$("wCard").classList.remove("show");cardFor=-1;shownSpot=null;syncSigns()}
  $("wCardX").onclick=hideCard;$("wNext").onclick=()=>go(cur+1);$("wPrev").onclick=()=>go(cur<0?stops.length-1:cur-1);
  const ray=new THREE.Raycaster(),ndc=new THREE.Vector2();let down=null;
@@ -3360,7 +3398,7 @@ function floorTex(kind,hex){if(kind==="brickherring")kind="herring";if(kind==="t
   const u=h.uv.x,v=1-h.uv.y,m=Math.min(it.w,it.h);let best=-1,bd=1e9;n.spots.forEach((sp,i)=>{const d=Math.hypot((u-sp.x)*it.w,(v-sp.y)*it.h);if(d<Math.max(sp.r*m,.06)&&d<bd){bd=d;best=i}});return best}
  function pick(e){const r=cv.getBoundingClientRect();ndc.set((e.clientX-r.left)/r.width*2-1,-(e.clientY-r.top)/r.height*2+1);ray.setFromCamera(ndc,cam);return ray.intersectObjects([...signs.filter(x=>x.visible),...arts,...walls,...floors])[0]}
 
- const VIS={l:true,n:true};function applyVis(){for(const x of signs){if(x.userData.sign!==undefined)x.visible=VIS.l;if(x.userData.intro!==undefined)x.visible=VIS.n||arranging}for(const a of TBS)a.g.visible=VIS.n||arranging;if(!VIS.n&&cardFor===-2)$("wCard").classList.remove("show")}
+ const VIS={l:true,n:true};function applyVis(){for(const x of signs){if(x.userData.sign!==undefined)x.visible=VIS.l;if(x.userData.intro!==undefined)x.visible=VIS.n||arranging}for(const a of TBS)a.g.visible=VIS.n||arranging;syncSigns();if(!VIS.n&&cardFor===-2)$("wCard").classList.remove("show")}
  let arranging=false,adrag=null,eyeT=EYE,FALL=null;const CEILS={};const ceilVis=(k,v)=>{(CEILS[k]||[]).forEach(o=>o.visible=v)};
  function roomH(){const k=roomOfCam();return RS[k]?RS[k].H:ST.H}
  function setEyeT(v){eyeT=Math.max(.9,Math.min(roomH()-.35,v));if(window.onEyeChange)onEyeChange(eyeT)}
@@ -3405,8 +3443,8 @@ function floorTex(kind,hex){if(kind==="brickherring")kind="herring";if(kind==="t
   const sg=h&&(h.object.userData.sign!==undefined||h.object.userData.intro!==undefined),pt=h&&h.object.userData.idx!==undefined,si=pt?spotAt(h):-1;
   cv.classList.toggle("hot",!!(sg||pt||(h&&!sg&&!pt&&doorAt(e,h.distance))));if(!h){hideTip();return}
   if(si>=0&&shownSpot&&shownSpot.i===h.object.userData.idx&&shownSpot.si===si){hideTip()}
-  else if(si>=0){const it=placed[h.object.userData.idx];showSpotTip(it.r,NOTES[it.r.id].spots[si],e.clientX,e.clientY,screenRect(h.object.userData.idx))}
-  else if(pt&&(!placed[h.object.userData.idx].lab||!VIS.l)&&h.distance<9){const i=h.object.userData.idx;showTip(placed[i].r,e.clientX,e.clientY,screenRect(i))}
+  else if(si>=0){const it=placed[h.object.userData.idx],sp=NOTES[it.r.id].spots[si];if($("wCard").classList.contains("show"))showSpotName(sp,e.clientX,e.clientY);else showSpotTip(it.r,sp,e.clientX,e.clientY,screenRect(h.object.userData.idx))}
+  else if(pt&&!$("wCard").classList.contains("show")&&(!placed[h.object.userData.idx].lab||!VIS.l)&&h.distance<9){const i=h.object.userData.idx;showNameTip(placed[i].r,e.clientX,e.clientY,screenRect(i))}
   else if(h.object.userData.intro!==undefined){hideTip()}
   else hideTip()});
  cv.addEventListener("pointerleave",()=>{hideTip();if(MAG.on&&MAG.el)MAG.el.classList.remove("show")});{const b=$("wMag");if(b)b.onclick=()=>setMag(!MAG.on)}{const r=$("wMagSz");if(r){r.value=MAG.s;r.oninput=()=>magSize(+r.value);$("wMagMinus").onclick=()=>magSize(MAG.s-40);$("wMagPlus").onclick=()=>magSize(MAG.s+40)}}
@@ -3447,11 +3485,11 @@ function floorTex(kind,hex){if(kind==="brickherring")kind="herring";if(kind==="t
   if(path&&path.tm){const m=path.tm,p=cam.position;m.t=Math.min(1,m.t+dt/m.dur);const e=m.t*m.t*m.t*(m.t*(m.t*6-15)+10),d=e*m.L;let i=1;while(i<m.P.length-1&&m.cum[i]<d)i++;const a=m.P[i-1],b=m.P[i],sl=(m.cum[i]-m.cum[i-1])||1e-6,u=Math.max(0,Math.min(1,(d-m.cum[i-1])/sl));p.x=a.x+(b.x-a.x)*u;p.z=a.z+(b.z-a.z)*u;
    const ey=Math.min(1,m.t*1.25),ee=ey*ey*(3-2*ey);yaw=m.y0+angD(m.y0,m.ye)*ee;pitch+=(0-pitch)*Math.min(1,dt*4);
    bob=Math.sin(m.t*Math.PI*2*Math.max(1,Math.min(5,m.L/1.6)))*.018*Math.sin(m.t*Math.PI);
-   if(m.t>=1){p.x=m.P[m.P.length-1].x;p.z=m.P[m.P.length-1].z;yaw=m.ye;if(path.stop&&!path.stop.noCard){if(LK&&LK.pi===path.stop.idx)lookStart();else showSum(path.stop.idx)}path=null}}
+   if(m.t>=1){p.x=m.P[m.P.length-1].x;p.z=m.P[m.P.length-1].z;yaw=m.ye;if(path.stop&&!path.stop.noCard){if(LK&&LK.pi===path.stop.idx)lookStart();else if(infoOn())showSum(path.stop.idx)}path=null}}
   else if(path){const tgt=path.pts[0],p=cam.position,v=new THREE.Vector3(tgt.x-p.x,0,tgt.z-p.z),d=v.length(),fin=path.pts.length===1,sp=Math.min(6,1+d*2.2)*dt;
    let wy=yaw,wp=0;if(fin&&path.stop){wy=path.stop.yaw}else if(d>.3)wy=Math.atan2(-v.x,-v.z);
    yaw+=angD(yaw,wy)*Math.min(1,dt*(fin?3.2:5));pitch+=(wp-pitch)*Math.min(1,dt*3);
-   if(d<=sp){p.x=tgt.x;p.z=tgt.z;if(!fin)path.pts.shift();else if(Math.abs(angD(yaw,wy))<.02){if(path.stop&&!path.stop.noCard){if(LK&&LK.pi===path.stop.idx)lookStart();else showSum(path.stop.idx)}path=null}}else{p.x+=v.x/d*sp;p.z+=v.z/d*sp}
+   if(d<=sp){p.x=tgt.x;p.z=tgt.z;if(!fin)path.pts.shift();else if(Math.abs(angD(yaw,wy))<.02){if(path.stop&&!path.stop.noCard){if(LK&&LK.pi===path.stop.idx)lookStart();else if(infoOn())showSum(path.stop.idx)}path=null}}else{p.x+=v.x/d*sp;p.z+=v.z/d*sp}
    for(const o of OBST){const dx=p.x-o.x,dz=p.z-o.z,dd=Math.hypot(dx,dz);if(dd<o.r){const ux=dd>1e-3?dx/dd:(tgt.x>=o.x?1:-1)*(Math.abs(dz)<.05?1:0)+(dd>1e-3?0:0),uz=dd>1e-3?dz/dd:0,n=Math.hypot(ux,uz)||1;p.x=o.x+ux/n*o.r;p.z=o.z+uz/n*o.r;const sx=(p.x>=o.x?1:-1);p.x+=sx*sp*.6}}}
   if(cardFor>=0&&stops[cardFor]&&cam.position.distanceTo(stops[cardFor].pos)>3.2)hideCard();
   if(cardFor>=0&&innerWidth>700&&(chk>.38)){const sr=screenRect(cardFor);if(sr){const c=$("wCard"),lf=(sr.left+sr.right)/2>innerWidth*.55;if(c.classList.contains("left")!==lf)c.classList.toggle("left",lf)}}
@@ -3461,7 +3499,7 @@ function floorTex(kind,hex){if(kind==="brickherring")kind="herring";if(kind==="t
   if(FALL){FALL.t=Math.min(1,FALL.t+dt/2.4);const t=FALL.t,e=t*t*(3-2*t),ty=Math.min(eyeT,roomH()-.35),u=Math.max(0,Math.min(1,(t-.5)/.5));cam.position.y=FALL.y0+(ty-FALL.y0)*e;pitch=-.35+(.95+.35)*u*u*(3-2*u);if(t>=1){ceilVis(FALL.k,true);FALL=null}}
   else{const ty=Math.min(eyeT,roomH()-.35);cam.position.y+=(ty+bob-cam.position.y)*Math.min(1,dt*(bob?12:3))}
   cam.rotation.set(pitch,yaw,0);if(OUT)OUT.tick(cam,dt);R.render(scene,cam)}
- return{tbDbg(){return TBS.map(t=>{const f=(x,y,z)=>{const v=new THREE.Vector3(x,y,z);t.g.localToWorld(v);v.project(cam);return[Math.round((v.x+1)/2*innerWidth),Math.round((1-v.y)/2*innerHeight)]};return{c:f(0,0,0),br:f(t.w/2,-t.h/2,0),w:t.w,h:t.h,sel:tbSel}})},tbKey(k,i){tbKey=k==null?null:{k,i}},look,nextRoom(){const k=roomOfCam(),n=(k+1)%roomsC.length,i=placed.findIndex(x=>x.k===n&&!x.sculpt);if(i>=0)go(i,true)},viewing(){let best=-1,bs=-1e9;const fw=new THREE.Vector3(-Math.sin(yaw),0,-Math.cos(yaw)),v=new THREE.Vector3();placed.forEach((it,i)=>{if(it.sculpt)return;v.copy(it.world).sub(cam.position);v.y=0;const d=v.length();if(d>9||d<.2)return;v.normalize();const sc=v.dot(fw)*3-d*.1;if(v.dot(fw)>.6&&sc>bs){bs=sc;best=i}});return best>=0?placed[best].r.id:(cur>=0&&placed[cur]?placed[cur].r.id:null)},fall(k,x,z,y){const [X,Z]=toW(k,x,z),H=RS[k]?RS[k].H:3;cam.position.set(X,H+6,Z);yaw=y+phiOf(k);pitch=-.35;path=null;LK=null;FALL={t:0,y0:H+6,k};ceilVis(k,false)},tp(k,x,z,y){const [X,Z]=toW(k,x,z);cam.position.set(X,EYE,Z);yaw=y+phiOf(k);path=null},camInfo(){return[+cam.position.x.toFixed(2),+cam.position.z.toFixed(2),+yaw.toFixed(2),roomOfCam(),TURNS]},build,stop,vis(l,n){VIS.l=l;VIS.n=n;applyVis()},centre:centreMe,pad(d){padDir=d||null},eye(v){setEyeT(v===undefined?EYE:v)},eyeBy(d){setEyeT(eyeT+d)},eyeH(){return eyeT},magOff(){if(MAG.on)setMag(false)},dbg(x,y){const e={clientX:x,clientY:y};const h=pick(e);return{x:cam.position.x,yaw,pts:path&&path.pts.map(p=>[+p.x.toFixed(2),+p.z.toFixed(2)]),intro:h&&h.object.userData.intro,z:cam.position.z,b:bounds.slice(),h:h&&{d:h.distance,o:h.object.type,w:walls.includes(h.object),f:floors.includes(h.object)},door:doorAt(e,h&&h.distance),path:!!path}},arrange(v){if(MAG.on)setMag(false);arranging=v;adrag=null;tdrag=null;if(!v){tbSelect(-1);tbKey=null}applyVis();hideTip();hideCard();path=null},room(){return roomOf(cam.position.z)},zoom(v){if(MAG.on){MAG.z=v<0?3:Math.max(1.5,Math.min(10,MAG.z*v));return}if(v<0)resetView();else zoomT=Math.max(1,Math.min(6,zoomT*v))},entered(dolly){inside=true;shownRoom=-1;if(dolly&&!TURNS){path=null;cam.position.set(0,EYE,-.32);yaw=0;travel(new THREE.Vector3(0,EYE,-2.1),{yaw:0,noCard:true})}},refreshSpots(){upgrade()}}
+ return{tbDbg(){return TBS.map(t=>{const f=(x,y,z)=>{const v=new THREE.Vector3(x,y,z);t.g.localToWorld(v);v.project(cam);return[Math.round((v.x+1)/2*innerWidth),Math.round((1-v.y)/2*innerHeight)]};return{c:f(0,0,0),br:f(t.w/2,-t.h/2,0),w:t.w,h:t.h,sel:tbSel}})},tbKey(k,i){tbKey=k==null?null:{k,i}},look,nextRoom(){const k=roomOfCam(),n=(k+1)%roomsC.length,i=placed.findIndex(x=>x.k===n&&!x.sculpt);if(i>=0)go(i,true)},viewing(){let best=-1,bs=-1e9;const fw=new THREE.Vector3(-Math.sin(yaw),0,-Math.cos(yaw)),v=new THREE.Vector3();placed.forEach((it,i)=>{if(it.sculpt)return;v.copy(it.world).sub(cam.position);v.y=0;const d=v.length();if(d>9||d<.2)return;v.normalize();const sc=v.dot(fw)*3-d*.1;if(v.dot(fw)>.6&&sc>bs){bs=sc;best=i}});return best>=0?placed[best].r.id:(cur>=0&&placed[cur]?placed[cur].r.id:null)},fall(k,x,z,y){const [X,Z]=toW(k,x,z),H=RS[k]?RS[k].H:3;cam.position.set(X,H+6,Z);yaw=y+phiOf(k);pitch=-.35;path=null;LK=null;FALL={t:0,y0:H+6,k};ceilVis(k,false)},tp(k,x,z,y){const [X,Z]=toW(k,x,z);cam.position.set(X,EYE,Z);yaw=y+phiOf(k);path=null},camInfo(){return[+cam.position.x.toFixed(2),+cam.position.z.toFixed(2),+yaw.toFixed(2),roomOfCam(),TURNS]},build,stop,info(v){if(!v&&cardFor>=0)hideCard()},vis(l,n){VIS.l=l;VIS.n=n;applyVis()},centre:centreMe,pad(d){padDir=d||null},eye(v){setEyeT(v===undefined?EYE:v)},eyeBy(d){setEyeT(eyeT+d)},eyeH(){return eyeT},magOff(){if(MAG.on)setMag(false)},dbg(x,y){const e={clientX:x,clientY:y};const h=pick(e);return{x:cam.position.x,yaw,pts:path&&path.pts.map(p=>[+p.x.toFixed(2),+p.z.toFixed(2)]),intro:h&&h.object.userData.intro,z:cam.position.z,b:bounds.slice(),h:h&&{d:h.distance,o:h.object.type,w:walls.includes(h.object),f:floors.includes(h.object)},door:doorAt(e,h&&h.distance),path:!!path}},arrange(v){if(MAG.on)setMag(false);arranging=v;adrag=null;tdrag=null;if(!v){tbSelect(-1);tbKey=null}applyVis();hideTip();hideCard();path=null},room(){return roomOf(cam.position.z)},zoom(v){if(MAG.on){MAG.z=v<0?3:Math.max(1.5,Math.min(10,MAG.z*v));return}if(v<0)resetView();else zoomT=Math.max(1,Math.min(6,zoomT*v))},entered(dolly){inside=true;shownRoom=-1;if(dolly&&!TURNS){path=null;cam.position.set(0,EYE,-.32);yaw=0;travel(new THREE.Vector3(0,EYE,-2.1),{yaw:0,noCard:true})}},refreshSpots(){upgrade()}}
 }
 
 // ---------- start ----------
@@ -3470,138 +3508,233 @@ function renderGames(){if(GACT&&GACT.stop)GACT.stop();GACT=null;$("gHome").hidde
  $("gList").innerHTML=GAMES.map(g=>`<button type="button" class="gcard" data-g="${g.id}"><span class="gi">${g.icon}</span><b>${esc(g.title)}</b><small>${esc(g.blurb)}</small></button>`).join("")+`<div class="gcard soon"><span class="gi">✨</span><b>More games to come</b><small>New games will appear here.</small></div>`}
 function openGame(id,preset){if(!NOTESOK){whenNotes().then(()=>openGame(id,preset));return}const g=GAMES.find(x=>x.id===id);if(!g)return;if(GACT&&GACT.stop)GACT.stop();$("gHome").hidden=true;$("gPlay").hidden=false;GACT=g.open($("gPlay"),preset)||g}
 $("gList").addEventListener("click",e=>{const b=e.target.closest("[data-g]");if(b)openGame(b.dataset.g)});
+// ----- jigsaw -----
+const JCOUNTS=[12,24,48,100,150,200,300,500,750,1000],JKEY="gm-jig-v1";
+const jigLoad=()=>{try{return JSON.parse(localStorage.getItem(JKEY)||"{}")||{}}catch(e){return{}}};
+function jigSaveAll(o){try{const ks=Object.keys(o).sort((a,b)=>o[b].ts-o[a].ts).slice(0,6),n={};for(const k of ks)n[k]=o[k];localStorage.setItem(JKEY,JSON.stringify(n))}catch(e){}}
+const mulb=a=>()=>{a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
+const fmtT=ms=>{const s=Math.floor(ms/1000),h=Math.floor(s/3600),m=Math.floor(s%3600/60),x=s%60;return(h?h+":"+String(m).padStart(2,"0"):m)+":"+String(x).padStart(2,"0")};
+let JIG=null;
+function jigStop(){if(JIG){JIG.stop();JIG=null}}
+GAMES.push({id:"jigsaw",icon:"🧩",title:"Jigsaw",blurb:"Pick any painting and up to 1000 pieces, then put it back together by dragging.",open:jigSetup});
+function jigSetup(host,preset){
+ const S={id:preset&&gOK(BY[preset])?preset:null,ni:3,q:"",mine:false},saved=jigLoad();
+ host.innerHTML=`<div class="jg"><button type="button" class="btn" id="jBack">← All games</button><h2>🧩 Jigsaw</h2><div id="jSaved"></div>
+ <h3>1. Choose a painting</h3>
+ <div class="jrow"><input id="jq" type="search" placeholder="Search by title, artist or subject…" aria-label="Search paintings"><label class="umck"><input type="checkbox" id="jMine"> Only my uploads</label><button type="button" class="btn" id="jRand">🎲 Surprise me</button></div>
+ <div id="jRes"></div><div id="jPick" class="jpick">No painting chosen yet.</div>
+ <h3>2. How many pieces?</h3><div class="jrow"><input type="range" id="jN" min="0" max="${JCOUNTS.length-1}" step="1" value="3" aria-label="Number of pieces"><b id="jNv"></b></div>
+ <label class="umck"><input type="checkbox" id="jHelp" checked> Helpful snapping: pieces click into the board when close, and a faint outline shows where the picture goes</label>
+ <div class="row" style="justify-content:flex-start"><button type="button" class="btn main" id="jGo" disabled>Start the puzzle</button></div>
+ <p class="edhint">Drag a piece to move it. Pieces that fit together join up. Scroll or pinch to zoom and drag the table to pan. Use “Reference” to compare against the original. Your progress is saved in this browser.</p></div>`;
+ const resList=()=>{const t=norm(S.q).split(/\s+/).filter(Boolean);let l=LIB.filter(r=>gOK(r)&&(!S.mine||r.u)&&t.every(w=>norm(r.s).includes(w)));if(!t.length&&!S.mine){const st=Math.max(1,Math.floor(l.length/30));l=l.filter((r,i)=>i%st===0)}return l.slice(0,30)};
+ const showRes=()=>{const l=resList();$("jRes").innerHTML=l.length?l.map(r=>`<button type="button" class="jt${S.id===r.id?" on":""}" data-id="${esc(r.id)}" title="${esc(r.t)}"><img src="${th(r.id)}" alt=""><span>${esc(r.t)}</span></button>`).join(""):`<p class="edhint">Nothing matches. Try another word.</p>`};
+ const showPick=()=>{const r=BY[S.id];$("jPick").innerHTML=r?`<img src="${th(r.id)}" alt=""><div><b>${esc(r.t)}</b><br><small>${esc(r.a||"")}</small></div>`:"No painting chosen yet.";$("jGo").disabled=!r};
+ const showN=()=>{const r=BY[S.id],n=JCOUNTS[S.ni];let t=`${n} pieces`;if(r&&r.ar){const c=Math.max(2,Math.round(Math.sqrt(n*r.ar))),rw=Math.max(2,Math.round(n/c));t=`${c*rw} pieces (${c} × ${rw})`}$("jNv").textContent=t};
+ const showSaved=()=>{const ks=Object.keys(saved).filter(k=>gOK(BY[saved[k].id])).sort((a,b)=>saved[b].ts-saved[a].ts);$("jSaved").innerHTML=ks.length?`<h3>Continue a puzzle</h3><div class="jsv">${ks.map(k=>{const s=saved[k];return`<button type="button" class="btn" data-cont="${esc(k)}">${esc(BY[s.id].t)} · ${s.pc.length} pieces · ${Math.round(100*(s.best||0)/s.pc.length)}% joined · ${fmtT(s.el)}</button>`}).join("")}</div>`:""};
+ host.onclick=e=>{const t=e.target;if(t.closest("#jBack")){renderGames();return}
+  const jt=t.closest(".jt");if(jt){S.id=jt.dataset.id;showRes();showPick();showN();return}
+  if(t.closest("#jRand")){const l=LIB.filter(r=>gOK(r)&&(!S.mine||r.u));if(l.length){S.id=l[Math.floor(Math.random()*l.length)].id;S.q="";$("jq").value="";showRes();showPick();showN()}return}
+  if(t.closest("#jGo")&&S.id){jigStart(S.id,JCOUNTS[S.ni],$("jHelp").checked);return}
+  const c=t.closest("[data-cont]");if(c){const s=saved[c.dataset.cont];if(s)jigStart(s.id,s.pc.length,s.helper,s)}};
+ $("jq").oninput=e=>{S.q=e.target.value;showRes()};$("jMine").onchange=e=>{S.mine=e.target.checked;showRes()};$("jN").oninput=e=>{S.ni=+e.target.value;showN()};
+ showSaved();showRes();showPick();showN();return{stop(){},pause(){}}}
+async function jigStart(id,n,helper,sv){
+ jigStop();const r=BY[id],host=$("gPlay");
+ host.innerHTML=`<div id="jPlay"><div id="jBar"><button type="button" class="btn" id="jBack2">← New puzzle</button><b id="jTitle">${esc(r.t)}</b><span id="jTime">0:00</span><span id="jProg"></span><span class="jgap"></span>
+ <button type="button" class="btn" id="jRefB" aria-pressed="true">Reference</button><button type="button" class="btn" id="jGhost">Ghost: off</button><button type="button" class="btn" id="jEdge" aria-pressed="false">Edge pieces only</button><button type="button" class="btn" id="jFitB">Zoom to board</button><button type="button" class="btn" id="jFitA">All pieces</button><button type="button" class="btn" id="jSpread">Spread out</button></div>
+ <div id="jStage"><canvas id="jCv"></canvas><div id="jRef"><img alt="The original painting" src="${th(id)}"></div><div id="jMsg">Cutting the pieces…</div></div></div>`;
+ let img;try{const u=await imgURL(id);if(!u)throw 0;img=await new Promise((ok,no)=>{const i=new Image();i.onload=()=>ok(i);i.onerror=no;i.src=u})}catch(e){$("jMsg").innerHTML=`<p>The picture could not be loaded.</p><button type="button" class="btn" id="jBack2b">Back</button>`;$("jMsg").onclick=()=>jigSetup(host);return}
+ await new Promise(r=>setTimeout(r,30));
+ const ar=img.naturalWidth/img.naturalHeight,cols=Math.max(2,Math.round(Math.sqrt(n*ar))),rows=Math.max(2,Math.round(n/cols)),N=cols*rows;
+ let sc=Math.min(1,2400/Math.max(img.naturalWidth,img.naturalHeight));sc=Math.max(sc,48*cols/img.naturalWidth);
+ const bw=Math.round(img.naturalWidth*sc),bh=Math.round(img.naturalHeight*sc),cw=bw/cols,ch=bh/rows,m=Math.ceil(.3*Math.min(cw,ch)),tol=.22*Math.min(cw,ch);
+ const seed=sv?sv.seed:Date.now()%2147483647,rnd=mulb(seed),lock=helper?0:-1;
+ const ed=()=>({s:rnd()<.5?-1:1,a:(rnd()-.5)*.08,b:(rnd()-.5)*.08,c:(rnd()-.5)*.08,d:(rnd()-.5)*.08,e:(rnd()-.5)*.08});
+ const Hh=[],Vv=[];for(let i=0;i<=rows;i++){Hh.push([]);for(let j=0;j<cols;j++)Hh[i].push(i===0||i===rows?null:ed())}
+ for(let i=0;i<rows;i++){Vv.push([]);for(let j=0;j<=cols;j++)Vv[i].push(j===0||j===cols?null:ed())}
+ const T=.1;
+ const epts=(x0,y0,ux,uy,vx,vy,L,e)=>{const l=[0,.2,.5+e.b+e.d,.5-T+e.b,.5-2*T+e.b-e.d,.5+2*T+e.b-e.d,.5+T+e.b,.5+e.b+e.d,.8,1],w=[0,e.a,-T+e.c,T+e.c,3*T+e.c,3*T+e.c,T+e.c,-T+e.c,e.e,0];return l.map((li,k)=>[x0+ux*li*L+vx*w[k]*L*e.s,y0+uy*li*L+vy*w[k]*L*e.s])};
+ const add=(path,e,x0,y0,ux,uy,vx,vy,L,rev,x1,y1)=>{if(!e){path.lineTo(x1+m,y1+m);return}let p=epts(x0,y0,ux,uy,vx,vy,L,e);if(rev)p=p.reverse();for(let k=1;k<10;k+=3)path.bezierCurveTo(p[k][0]+m,p[k][1]+m,p[k+1][0]+m,p[k+1][1]+m,p[k+2][0]+m,p[k+2][1]+m)};
+ const P=[];
+ for(let rr=0;rr<rows;rr++)for(let cc=0;cc<cols;cc++){const path=new Path2D();path.moveTo(m,m);
+  add(path,Hh[rr][cc],0,0,1,0,0,1,cw,false,cw,0);add(path,Vv[rr][cc+1],cw,0,0,1,1,0,ch,false,cw,ch);add(path,Hh[rr+1]&&Hh[rr+1][cc],0,ch,1,0,0,1,cw,true,0,ch);add(path,Vv[rr][cc],0,0,0,1,1,0,ch,true,0,0);path.closePath();
+  const bmp=document.createElement("canvas");bmp.width=Math.ceil(cw+2*m);bmp.height=Math.ceil(ch+2*m);const x=bmp.getContext("2d");x.save();x.clip(path);x.drawImage(img,-cc*cw+m,-rr*ch+m,bw,bh);x.restore();
+  x.lineJoin="round";x.strokeStyle="rgba(0,0,0,.45)";x.lineWidth=1.4;x.stroke(path);x.save();x.clip(path);x.translate(.8,.8);x.strokeStyle="rgba(255,255,255,.28)";x.lineWidth=1;x.stroke(path);x.restore();
+  P.push({r:rr,c:cc,x:0,y:0,g:0,path,bmp,edge:rr===0||cc===0||rr===rows-1||cc===cols-1})}
+ // state
+ const gm=new Map(),zorder=[];if(helper){gm.set(0,[]);zorder.push(0)}
+ const TB={x:-.5*bw,y:-.5*bh,w:2*bw,h:2*bh};
+ const place=p=>{let x,y,k=0;do{x=TB.x+rnd()*(TB.w-cw);y=TB.y+rnd()*(TB.h-ch);k++}while(k<40&&x>-cw&&x<bw&&y>-ch&&y<bh);p.x=x;p.y=y};
+ P.forEach((p,i)=>{if(sv&&sv.pc[i]){p.x=sv.pc[i][0];p.y=sv.pc[i][1];p.g=sv.pc[i][2]}else{place(p);p.g=helper?i+1:i+1}});
+ if(sv&&!helper)P.forEach(p=>{if(p.g===0)p.g=1000000+1});
+ P.forEach((p,i)=>{if(!gm.has(p.g)){gm.set(p.g,[]);if(p.g!==lock)zorder.push(p.g)}gm.get(p.g).push(i)});
+ const cv=$("jCv"),ctx=cv.getContext("2d"),hc=document.createElement("canvas").getContext("2d"),stage=$("jStage");
+ let V={s:1,ox:0,oy:0},dpr=1,dirty=true,ghost=0,edgeOnly=false,done=false,drag=null,pan=null,pinch=null,running=true,tAcc=sv?sv.el:0,t0=performance.now(),lastSave=0;const ptrs=new Map();
+ const size=()=>{dpr=Math.min(2,devicePixelRatio||1);cv.width=Math.max(1,Math.round(stage.clientWidth*dpr));cv.height=Math.max(1,Math.round(stage.clientHeight*dpr));req()};
+ const fit=(R,pad=.94)=>{const w=stage.clientWidth,h=stage.clientHeight;V.s=Math.min(w/R.w,h/R.h)*pad;V.ox=(w-R.w*V.s)/2-R.x*V.s;V.oy=(h-R.h*V.s)/2-R.y*V.s;req()};
+ const toW=(x,y)=>({x:(x-V.ox)/V.s,y:(y-V.oy)/V.s});
+ function req(){if(!dirty||1){dirty=true;if(!req.p){req.p=true;requestAnimationFrame(()=>{req.p=false;draw()})}}}
+ function draw(){if(!cv.isConnected)return;ctx.setTransform(1,0,0,1,0,0);ctx.fillStyle="#2a251c";ctx.fillRect(0,0,cv.width,cv.height);const k=dpr*V.s;ctx.setTransform(k,0,0,k,V.ox*dpr,V.oy*dpr);
+  ctx.fillStyle="#17140f";ctx.fillRect(0,0,bw,bh);if(ghost>0){ctx.globalAlpha=ghost;ctx.drawImage(img,0,0,bw,bh);ctx.globalAlpha=1}
+  ctx.strokeStyle=helper?"rgba(212,171,85,.8)":"rgba(255,255,255,.15)";ctx.lineWidth=2/V.s;ctx.strokeRect(0,0,bw,bh);
+  const x0=-V.ox/V.s-m,y0=-V.oy/V.s-m,x1=x0+stage.clientWidth/V.s+2*m,y1=y0+stage.clientHeight/V.s+2*m;
+  for(const gid of zorder){const l=gm.get(gid);if(!l)continue;for(const i of l){const p=P[i];if(p.x>x1||p.y>y1||p.x+cw<x0||p.y+ch<y0)continue;const dim=edgeOnly&&!p.edge&&gid!==lock;if(dim)ctx.globalAlpha=.1;ctx.drawImage(p.bmp,p.x-m,p.y-m);if(dim)ctx.globalAlpha=1}}}
+ const pick=(wx,wy)=>{for(let zi=zorder.length-1;zi>=0;zi--){const gid=zorder[zi];if(gid===lock)continue;for(const i of gm.get(gid)){const p=P[i],lx=wx-p.x,ly=wy-p.y;if(lx<-m||ly<-m||lx>cw+m||ly>ch+m)continue;if(edgeOnly&&!p.edge)continue;if(hc.isPointInPath(p.path,lx+m,ly+m))return gid}}return -2};
+ const shift=(g,dx,dy)=>{for(const i of gm.get(g)){P[i].x+=dx;P[i].y+=dy}};
+ const top=g=>{const i=zorder.indexOf(g);if(i>=0&&g!==lock){zorder.splice(i,1);zorder.push(g)}};
+ const merge=(a,b)=>{let keep=a,drop=b;if(b===lock||(a!==lock&&gm.get(b).length>gm.get(a).length)){keep=b;drop=a}const ma=gm.get(keep);for(const i of gm.get(drop)){P[i].g=keep;ma.push(i)}gm.delete(drop);zorder.splice(zorder.indexOf(drop),1);if(keep!==lock){zorder.splice(zorder.indexOf(keep),1);zorder.push(keep)}return keep};
+ const D4=[[0,1],[0,-1],[1,0],[-1,0]];
+ function settle(gid){let cur=gid,first=true,again=true;while(again){again=false;
+   if(helper&&cur!==lock){for(const i of gm.get(cur)){const p=P[i],hx=p.c*cw,hy=p.r*ch;if(Math.hypot(p.x-hx,p.y-hy)<tol){shift(cur,hx-p.x,hy-p.y);cur=merge(cur,lock);again=true;first=false;break}}if(again)continue}
+   scan:for(const i of gm.get(cur)){const p=P[i];for(const [dr,dc] of D4){const rr=p.r+dr,cc=p.c+dc;if(rr<0||cc<0||rr>=rows||cc>=cols)continue;const q=P[rr*cols+cc];if(q.g===cur)continue;const ex=p.x+dc*cw,ey=p.y+dr*ch;
+     if(Math.hypot(q.x-ex,q.y-ey)<tol){const o=q.g;if(o===lock)shift(cur,q.x-ex,q.y-ey);else if(cur===lock)shift(o,ex-q.x,ey-q.y);else if(first)shift(cur,q.x-ex,q.y-ey);else shift(o,ex-q.x,ey-q.y);cur=merge(cur,o);first=false;again=true;break scan}}}}
+  return cur}
+ const best=()=>{let b=0;for(const [g,l] of gm)b=Math.max(b,l.length);return b};
+ const elapsed=()=>tAcc+(running?performance.now()-t0:0);
+ const key=id+"|"+N;
+ function save(){if(done)return;const o=jigLoad();o[key]={id,seed,helper,el:Math.round(elapsed()),ts:Date.now(),best:best(),pc:P.map(p=>[Math.round(p.x),Math.round(p.y),p.g])};jigSaveAll(o);lastSave=Date.now()}
+ function upd(){const b=best();$("jProg").textContent=`${b} of ${N} pieces joined`;$("jTime").textContent=fmtT(elapsed())}
+ function finish(){done=true;const o=jigLoad();delete o[key];jigSaveAll(o);running=false;tAcc=elapsed();upd();fit({x:0,y:0,w:bw,h:bh});ghost=0;edgeOnly=false;req();
+  $("jMsg").innerHTML=`<h3>🎉 Finished!</h3><p>${esc(r.t)} · ${N} pieces · ${fmtT(tAcc)}</p><div class="row" style="justify-content:center"><button type="button" class="btn main" id="jAgain">Play again</button><button type="button" class="btn" id="jLook">Look closer at the painting</button><button type="button" class="btn" id="jOther">Choose another</button></div>`;$("jMsg").className="show done"}
+ function onDrop(g){const cur=settle(g);upd();req();if(helper?gm.get(0).length===N:gm.size===1){finish();return}save()}
+ // input
+ cv.style.touchAction="none";
+ const zoomAt=(cx,cy,f)=>{const w=toW(cx,cy);V.s=Math.max(.03,Math.min(8,V.s*f));V.ox=cx-w.x*V.s;V.oy=cy-w.y*V.s;req()};
+ cv.addEventListener("pointerdown",e=>{if(done)return;cv.setPointerCapture(e.pointerId);ptrs.set(e.pointerId,{x:e.offsetX,y:e.offsetY});
+  if(ptrs.size===2){if(drag){const g=drag.g;drag=null;onDrop(g)}pan=null;const [a,b]=[...ptrs.values()];pinch={d:Math.hypot(a.x-b.x,a.y-b.y)||1,cx:(a.x+b.x)/2,cy:(a.y+b.y)/2};return}
+  if(ptrs.size>2)return;const w=toW(e.offsetX,e.offsetY),g=pick(w.x,w.y);if(g!==-2){drag={g,x:w.x,y:w.y};top(g);cv.style.cursor="grabbing";req()}else pan={x:e.offsetX,y:e.offsetY,ox:V.ox,oy:V.oy}});
+ cv.addEventListener("pointermove",e=>{const pp=ptrs.get(e.pointerId);if(!pp){cv.style.cursor=done?"default":pick(...Object.values(toW(e.offsetX,e.offsetY)))!==-2?"grab":"default";return}pp.x=e.offsetX;pp.y=e.offsetY;
+  if(pinch&&ptrs.size>=2){const [a,b]=[...ptrs.values()],d=Math.hypot(a.x-b.x,a.y-b.y)||1,cx=(a.x+b.x)/2,cy=(a.y+b.y)/2;V.ox+=cx-pinch.cx;V.oy+=cy-pinch.cy;zoomAt(cx,cy,d/pinch.d);pinch.d=d;pinch.cx=cx;pinch.cy=cy;return}
+  if(drag){const w=toW(e.offsetX,e.offsetY);shift(drag.g,w.x-drag.x,w.y-drag.y);drag.x=w.x;drag.y=w.y;req()}else if(pan){V.ox=pan.ox+e.offsetX-pan.x;V.oy=pan.oy+e.offsetY-pan.y;req()}});
+ const up=e=>{if(!ptrs.has(e.pointerId))return;ptrs.delete(e.pointerId);if(ptrs.size<2)pinch=null;if(drag&&ptrs.size===0){const g=drag.g;drag=null;cv.style.cursor="grab";onDrop(g)}pan=null;if(ptrs.size===1){const [a]=[...ptrs.values()];pan={x:a.x,y:a.y,ox:V.ox,oy:V.oy}}};
+ cv.addEventListener("pointerup",up);cv.addEventListener("pointercancel",up);
+ cv.addEventListener("wheel",e=>{e.preventDefault();zoomAt(e.offsetX,e.offsetY,e.deltaY<0?1.15:1/1.15)},{passive:false});
+ // controls
+ const spread=()=>{for(const [g,l] of gm){if(g===lock)continue;const dx=0;if(l.length===1)place(P[l[0]])}req();save()};
+ $("jBar").onclick=e=>{const t=e.target.closest("button");if(!t)return;
+  if(t.id==="jBack2"){jigStop();renderGames();openGame("jigsaw");return}
+  if(t.id==="jRefB"){const on=t.getAttribute("aria-pressed")!=="true";t.setAttribute("aria-pressed",on);$("jRef").style.display=on?"":"none"}
+  if(t.id==="jGhost"){ghost=ghost===0?.25:ghost===.25?.55:0;t.textContent="Ghost: "+(ghost===0?"off":ghost<.4?"light":"strong");req()}
+  if(t.id==="jEdge"){edgeOnly=!edgeOnly;t.setAttribute("aria-pressed",edgeOnly);req()}
+  if(t.id==="jFitB")fit({x:0,y:0,w:bw,h:bh});if(t.id==="jFitA")fit(TB);if(t.id==="jSpread"&&!done)spread()};
+ $("jRef").onclick=()=>$("jRef").classList.toggle("big");
+ $("jMsg").onclick=e=>{const t=e.target;if(t.id==="jAgain")jigStart(id,n,helper);else if(t.id==="jOther"){jigStop();renderGames();openGame("jigsaw")}else if(t.id==="jLook"){setTab("lib");openLC(id,-1)}};
+ const ro=new ResizeObserver(size);ro.observe(stage);
+ const vis=()=>{if(document.hidden){if(running){tAcc+=performance.now()-t0;running=false;save()}}else if(!done&&!running){running=true;t0=performance.now()}};
+ document.addEventListener("visibilitychange",vis);
+ const iv=setInterval(()=>{if(!cv.isConnected)return;if(!done)upd();if(!done&&Date.now()-lastSave>20000)save()},1000);
+ JIG={st:()=>({P:P.map(p=>({x:p.x,y:p.y,r:p.r,c:p.c,g:p.g})),V,cw,ch,m,cols,rows,done}),stop(){clearInterval(iv);ro.disconnect();document.removeEventListener("visibilitychange",vis);if(!done)save()},pause(){if(running){tAcc+=performance.now()-t0;running=false}save()}};
+ GACT=JIG;
+ if(innerWidth<600){$("jRef").style.display="none";$("jRefB").setAttribute("aria-pressed","false")}$("jMsg").innerHTML="";$("jMsg").className="";size();fit(TB);upd();
+ if(!sv)toast("Drag the pieces onto the board. Turn on the reference to compare.");
+ if(helper&&gm.get(0).length===N)finish();
+}
 // ----- shared helpers for the quiz-style games -----
 const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
-const gPool=()=>{const l=LIB.filter(r=>sxOK(r.id)&&!r.sc&&!r.u&&r.a&&r.a!=="Unknown artist"&&TH[r.id]),n=l.filter(r=>NOTES[r.id]&&!(r.g||[]).includes("botanical illustration"));return n.length>300?n:l};
+// a named individual artist: not "Unknown Indian artist", "Attributed to …", "Workshop of …", an author, or a partnership
+const gArtOK=a=>!!a&&!/^(unknown|anonymous|various|unidentified)\b|\b(workshop|follower|circle|school|studio|manner|style|after|attributed|copy|imitator|possibly|probably)\b|\(author\)| and |&/i.test(a);
+// the works the quiz games draw on: gOK leaves out every Safe search work and the sample school's pupil pictures; no sculptures, uploads or unnamed artists
+const gPool=()=>LIB.filter(r=>gOK(r)&&!r.sc&&!r.u&&r.ty!=="Sculpture"&&gArtOK(r.a)&&TH[r.id]&&!(r.g||[]).includes("botanical illustration"));
 const gLoad=async id=>{const u=await imgURL(id);if(!u)throw new Error("no image");return new Promise((ok,no)=>{const i=new Image();i.onload=()=>ok(i);i.onerror=()=>no(new Error("image"));i.src=u})};
 const gBestGet=()=>{try{return JSON.parse(localStorage.getItem("gm-games-best")||"{}")||{}}catch(e){return{}}};
 const lifeOf=a=>{const b=BY_ARTIST[a];return b&&(b.ab||b.ad)?` (${b.ab||"?"}–${b.ad||"?"})`:""};
+function gVar(img,x,y,w,h){const c=gVar.c||(gVar.c=document.createElement("canvas"));c.width=c.height=16;const k=c.getContext("2d",{willReadFrequently:true});k.drawImage(img,x,y,w,h,0,0,16,16);const d=k.getImageData(0,0,16,16).data;let s=0,s2=0;for(let i=0;i<d.length;i+=4){const l=.3*d[i]+.59*d[i+1]+.11*d[i+2];s+=l;s2+=l*l}const n=d.length/4,m=s/n;return s2/n-m*m}
+// how alike two works are on paper: same kind of object, medium, era, movement, genre and subject. Used to pick look-alikes.
+const gMed=r=>r._gm||(r._gm=(m=>/photograph|daguerreotype|albumen|gelatin/.test(m)?"photo":/woodblock|woodcut|engraving|etching|lithograph|mezzotint|aquatint|print/.test(m)?"print":/watercolou?r|gouache/.test(m)?"water":/pastel|chalk|pencil|graphite|charcoal|crayon/.test(m)?"draw":/tempera|fresco|gold/.test(m)?"tempera":/ink/.test(m)?"ink":/oil/.test(m)?"oil":"other")((r.md||[]).join(" ").toLowerCase()));
+const gShape=r=>r.ar>1.15?1:r.ar<.87?-1:0;
+const gCommon=(a,b)=>{if(!a||!b||!a.length||!b.length)return 0;let n=0;for(const x of a)if(b.includes(x))n++;return n};
+// a rough subject for a work, from its genre, keywords and title: "" when it cannot be told
+const gKind=r=>{if(r._gk!==undefined)return r._gk;const g=(r.g||[]).join(" ").toLowerCase(),k=r.k||[],has=(...w)=>w.some(x=>k.includes(x)),ppl=has("woman","man","children","family","couple","portrait","self-portrait");
+ return r._gk=/portrait/.test(g)||has("portrait","self-portrait")||/\bportrait\b/i.test(r.t)?"portrait":/still life|floral/.test(g)||has("still life")||(!ppl&&has("fruit","vase","flowers","bottle"))?"still":/religious|buddhist/.test(g)||has("religion")?"religion":/mytholog/.test(g)||has("myth")?"myth":/landscape|cityscape|marine|veduta|meisho/.test(g)||/\b(landscape|view (of|from|near))\b/i.test(r.t)||(!ppl&&has("tree","mountain","river","sea","lake","field","forest","road","bridge","village","harbour","beach","clouds","street","snow","boat"))?"land":/animal/.test(g)||(!ppl&&has("horse","dog","cow","bird","cat","fish"))?"animal":/history|battle/.test(g)||has("history")?"history":ppl?"people":""};
+function gSim(a,b){let s=0;if(a.ty!==b.ty)s-=8;{const x=gKind(a),y=gKind(b);if(x&&y)s+=x===y?4:-4}if(gMed(a)===gMed(b))s+=3;if(a.p===b.p)s+=2;s+=3*Math.max(0,1-Math.abs(a.yr-b.yr)/40);
+ s+=2*Math.min(1,gCommon(a.mv,b.mv)+gCommon(a.m,b.m));s+=3*Math.min(1,gCommon(a.g,b.g));s+=1.2*Math.min(3,gCommon(a.k,b.k));s+=.6*Math.min(4,gCommon(a.dp,b.dp));if(gShape(a)===gShape(b))s+=1;return s}
+// a tiny picture of a thumbnail (8 × 8 colours), to compare how two works look: composition, light and palette
+const gSigC={};
+const gSig=id=>gSigC[id]||(gSigC[id]=new Promise(ok=>{const i=new Image();i.onload=()=>{try{const c=gSig.c||(gSig.c=document.createElement("canvas"));c.width=c.height=8;const k=c.getContext("2d",{willReadFrequently:true});k.drawImage(i,0,0,8,8);ok(k.getImageData(0,0,8,8).data)}catch(e){ok(null)}};i.onerror=()=>ok(null);i.src=TH[id]}));
+const gSigD=(a,b)=>{if(!a||!b)return 90;let s=0;for(let i=0;i<256;i+=4)s+=Math.abs(a[i]-b[i])+Math.abs(a[i+1]-b[i+1])+Math.abs(a[i+2]-b[i+2]);return s/192};
+const gLook=async(a,b)=>gSigD(await gSig(a.id),await gSig(b.id))+25*Math.abs(Math.log(a.ar/b.ar));
+const gCap=r=>`${esc(r.t)}, ${esc(r.a)}${r.d?" ("+esc(r.d)+")":""}`;
 // runs a game of several rounds; each round fills `body` and calls finish(points,maxPoints,message) once, and may return a clean-up function
-function gameRun(host,o){let n=0,score=0,max=0,clean=null,alive=true;
+function gameRun(host,o){let n=0,score=0,max=0,clean=null,alive=true;const unit=o.unit||"Round";
  host.innerHTML=`<div class="jg gg"><div class="jrow"><button type="button" class="btn" data-gback>← All games</button><h2>${o.title}</h2><span class="jgap"></span><b id="gScore"></b></div><p class="edhint" id="gIntro">${o.intro||""}</p><div id="gBody"></div><div id="gRes" hidden></div></div>`;
  const body=$("gBody"),res=$("gRes"),stopClean=()=>{if(clean){try{clean()}catch(e){}clean=null}};
- const upd=()=>{$("gScore").textContent=`Round ${Math.min(n,o.rounds)} of ${o.rounds} · ${score} points`};
+ const upd=()=>{$("gScore").textContent=`${unit} ${Math.min(n,o.rounds)} of ${o.rounds} · ${score} point${score===1?"":"s"}`};
  async function next(){stopClean();res.hidden=true;if(n>=o.rounds){end();return}n++;upd();body.innerHTML=`<p class="edhint">Loading…</p>`;
-  try{let done=false,c=null;for(let tr=0;tr<3;tr++){try{c=await o.round(body,(pts,mx,msg)=>{if(done||!alive)return;done=true;score+=pts;max+=mx;upd();res.hidden=false;res.innerHTML=`<p>${msg}</p><button type="button" class="btn main" data-gnext>${n>=o.rounds?"See my score":"Next round →"}</button>`});break}catch(er){if(tr===2)throw er;body.innerHTML=`<p class="edhint">Loading…</p>`}}clean=c||null}
+  try{let done=false,c=null;for(let tr=0;tr<3;tr++){try{c=await o.round(body,(pts,mx,msg)=>{if(done||!alive)return;done=true;score+=pts;max+=mx;upd();res.hidden=false;res.innerHTML=`<p>${msg}</p><button type="button" class="btn main" data-gnext>${n>=o.rounds?"See my score":"Next "+unit.toLowerCase()+" →"}</button>`;res.scrollIntoView({block:"nearest",behavior:"smooth"})});break}catch(er){if(tr===2)throw er;body.innerHTML=`<p class="edhint">Loading…</p>`}}if(alive)clean=c||null;else if(c)c()}
   catch(e){console.warn("game round failed",e);body.innerHTML=`<p>Something went wrong loading a picture.</p><button type="button" class="btn" data-gnext>Try another</button>`;n--}}
  function end(){const b=gBestGet(),prev=b[o.id]||0,nb=score>prev;if(nb){b[o.id]=score;try{localStorage.setItem("gm-games-best",JSON.stringify(b))}catch(e){}}
-  body.innerHTML=`<div class="gend"><h3>🎉 ${score} points</h3><p>out of a possible ${max}.${nb?" That is your best so far.":prev?` Your best is ${prev}.`:""}</p><button type="button" class="btn main" data-gagain>Play again</button></div>`}
- host.onclick=e=>{const t=e.target;if(t.closest("[data-gback]")){alive=false;stopClean();renderGames();return}if(t.closest("[data-gnext]")){next();return}if(t.closest("[data-gagain]")){n=0;score=0;max=0;next()}};
+  body.innerHTML=`<div class="gend"><h3>🎉 ${score} points</h3><p>out of a possible ${max}.${nb?" That is your best so far"+(o.bestOf?" on "+o.bestOf:"")+".":prev?` Your best${o.bestOf?" on "+o.bestOf:""} is ${prev}.`:""}</p><div class="row" style="justify-content:center"><button type="button" class="btn main" data-gagain>Play again</button>${o.onLevel?`<button type="button" class="btn" data-glevel>Change level</button>`:""}</div></div>`}
+ host.onclick=e=>{const t=e.target;if(t.closest("[data-gback]")){alive=false;stopClean();renderGames();return}if(t.closest("[data-glevel]")){alive=false;stopClean();o.onLevel();return}if(t.closest("[data-gnext]")){next();return}if(t.closest("[data-gagain]")){n=0;score=0;max=0;next()}};
  next();return{stop(){alive=false;stopClean()},pause(){}}}
-// ----- game: pick the artist's works -----
-GAMES.push({id:"artist",icon:"🎨",title:"Pick the artist's works",blurb:"Tap every painting in the grid that was made by the named artist.",open:h=>gameRun(h,{id:"artist",title:"🎨 Pick the artist's works",rounds:5,intro:"Tap every painting you think is by the artist, then press Check. Each right pick scores a point and each wrong pick loses one.",round:roundArtist})});
-async function roundArtist(body,finish){
+// ----- game: odd one out -----
+GAMES.push({id:"odd",icon:"🕵️",title:"Odd one out",blurb:"Four pictures: three by one artist and one look-alike by somebody else. Spot the impostor.",open:h=>gameRun(h,{id:"odd",title:"🕵️ Odd one out",rounds:5,intro:"Three of the four pictures are by the same artist. The fourth is by someone else, chosen because it is from the same time and looks alike. Tap the one you think is the odd one out, say why if you like, then lock in your answer. One point for each one you catch.",round:roundOdd})});
+async function roundOdd(body,finish){
  const P=gPool(),by={};for(const r of P)(by[r.a]=by[r.a]||[]).push(r);
- const arts=Object.keys(by).filter(a=>by[a].length>=6),a=arts[Math.floor(Math.random()*arts.length)],k=Math.min(by[a].length,5+Math.floor(Math.random()*6));
- const mine=shuf(by[a]).slice(0,k),others=shuf(P.filter(r=>r.a!==a)).slice(0,25-k),tiles=shuf([...mine,...others]),sel=new Set();let checked=false;
- body.innerHTML=`<h3>Find the ${k} paintings by ${esc(artLabel(a).split(", ").reverse().join(" "))}${esc(lifeOf(a))}</h3><p class="edhint">They are hidden among these ${tiles.length}. <span id="gPicked">0 picked</span></p>
- <div class="gpick">${tiles.map((r,i)=>`<button type="button" class="gt" data-i="${i}" aria-pressed="false" aria-label="Painting ${i+1}"><img src="${th(r.id)}" alt=""><span class="gcap" hidden>${esc(r.t)}<br><small>${esc(r.a)}</small></span></button>`).join("")}</div>
- <div class="row" style="justify-content:flex-start"><button type="button" class="btn main" id="gCheck" disabled>Check my answers</button></div>`;
- body.onclick=e=>{const t=e.target.closest(".gt");if(t&&!checked){const i=+t.dataset.i;sel.has(i)?sel.delete(i):sel.add(i);t.setAttribute("aria-pressed",sel.has(i));t.classList.toggle("sel",sel.has(i));$("gPicked").textContent=sel.size+" picked";$("gCheck").disabled=!sel.size;return}
-  if(e.target.closest("#gCheck")&&!checked){checked=true;$("gCheck").hidden=true;let ok=0,bad=0,miss=0;body.querySelectorAll(".gt").forEach((b,i)=>{const isM=tiles[i].a===a,p=sel.has(i);b.classList.remove("sel");b.querySelector(".gcap").hidden=false;
-    if(isM&&p){ok++;b.classList.add("ok")}else if(!isM&&p){bad++;b.classList.add("bad")}else if(isM){miss++;b.classList.add("miss")}});
-   finish(Math.max(0,ok-bad),k,`You found ${ok} of ${k}${bad?`, with ${bad} wrong pick${bad>1?"s":""}`:""}${miss?` and missed ${miss} (outlined in amber)`:""}. Score: ${Math.max(0,ok-bad)}.`)}}}
-// ----- game: spot the missing piece -----
-GAMES.push({id:"missing",icon:"🕳️",title:"Spot the missing piece",blurb:"A piece is cut out of a famous painting. Drag the right fragment back into the hole.",open:h=>gameRun(h,{id:"missing",title:"🕳️ Spot the missing piece",rounds:5,intro:"Drag the fragment that belongs in the hole (or tap it). 3 points for the first try, 2 for the second, 1 for the third.",round:roundMissing})});
-function gVar(img,x,y,w,h){const c=gVar.c||(gVar.c=document.createElement("canvas"));c.width=c.height=16;const k=c.getContext("2d",{willReadFrequently:true});k.drawImage(img,x,y,w,h,0,0,16,16);const d=k.getImageData(0,0,16,16).data;let s=0,s2=0;for(let i=0;i<d.length;i+=4){const l=.3*d[i]+.59*d[i+1]+.11*d[i+2];s+=l;s2+=l*l}const n=d.length/4,m=s/n;return s2/n-m*m}
-async function roundMissing(body,finish){
- const P=gPool(),r=P[Math.floor(Math.random()*P.length)],img=await gLoad(r.id),W=img.naturalWidth,H=img.naturalHeight;
- const fw=Math.round(Math.min(W,H*1.1)*.2),fh=Math.round(fw*(.85+Math.random()*.3)),c=[];
- for(let i=0;i<60;i++){const x=Math.floor(Math.random()*(W-fw)),y=Math.floor(Math.random()*(H-fh));c.push({x,y,v:gVar(img,x,y,fw,fh)})}
- c.sort((a,b)=>b.v-a.v);const pool=c.slice(0,Math.max(8,c.length>>1)),right=pool[Math.floor(Math.random()*pool.length)],opts=[right];
- const ov=(a,b)=>Math.max(0,Math.min(a.x+fw,b.x+fw)-Math.max(a.x,b.x))*Math.max(0,Math.min(a.y+fh,b.y+fh)-Math.max(a.y,b.y))/(fw*fh);
- for(const q of shuf(pool)){if(opts.length>=4)break;if(opts.every(o=>ov(o,q)<.15))opts.push(q)}
- const order=shuf(opts),dw=Math.max(240,Math.min(body.clientWidth||760,820,innerHeight*.5*W/H)),cs=dw/W,dh=Math.round(H*cs);
- body.innerHTML=`<h3>Which fragment fills the hole?</h3><canvas id="mCv" width="${Math.round(dw*1.5)}" height="${Math.round(dh*1.5)}" style="width:${dw}px;height:${dh}px;max-width:100%;border-radius:8px;touch-action:none"></canvas>
- <div class="mfr">${order.map((o,i)=>`<canvas class="mf" data-i="${i}" width="${Math.round(fw*cs*1.5)}" height="${Math.round(fh*cs*1.5)}" style="width:${fw*cs}px;height:${fh*cs}px;touch-action:none"></canvas>`).join("")}</div>`;
- const cv=$("mCv"),k=cv.getContext("2d"),f=cv.width/W;let tries=0,over=false;
- const paint=(reveal)=>{k.setTransform(f,0,0,f,0,0);k.drawImage(img,0,0,W,H);if(!reveal){k.fillStyle="#15120d";k.fillRect(right.x,right.y,fw,fh);k.strokeStyle="#d4ab55";k.lineWidth=3/f;k.setLineDash([10/f,7/f]);k.strokeRect(right.x,right.y,fw,fh);k.setLineDash([])}};
- paint(false);
- body.querySelectorAll(".mf").forEach((el,i)=>{const o=order[i],x=el.getContext("2d");x.drawImage(img,o.x,o.y,fw,fh,0,0,el.width,el.height);x.strokeStyle="rgba(0,0,0,.6)";x.lineWidth=2;x.strokeRect(0,0,el.width,el.height)});
- const answer=(el)=>{if(over||el.classList.contains("used"))return;const o=order[+el.dataset.i];
-  if(o===right){over=true;paint(true);el.classList.add("used");const pts=3-tries;finish(pts,3,`Yes, that is the one. ${esc(r.t)}, ${esc(r.a)}${r.d?" ("+esc(r.d)+")":""}. Score: ${pts}.`)}
-  else{tries++;el.classList.add("used","shake");if(tries>=3){over=true;paint(true);k.setTransform(f,0,0,f,0,0);k.strokeStyle="#58b368";k.lineWidth=5/f;k.strokeRect(right.x,right.y,fw,fh);finish(0,3,`Not this time. The piece is outlined in green. ${esc(r.t)}, ${esc(r.a)}. Score: 0.`)}}};
- let fl=null,st=null;
- body.onpointerdown=e=>{const el=e.target.closest(".mf");if(!el||over||el.classList.contains("used"))return;e.preventDefault();el.setPointerCapture(e.pointerId);const b=el.getBoundingClientRect();
-  fl=el.cloneNode(true);fl.className="mfloat";fl.getContext("2d").drawImage(el,0,0);fl.style.cssText=`position:fixed;left:${b.left}px;top:${b.top}px;width:${b.width}px;height:${b.height}px;pointer-events:none;z-index:60;box-shadow:0 8px 24px rgba(0,0,0,.6)`;document.body.appendChild(fl);st={el,x:e.clientX,y:e.clientY,l:b.left,t:b.top,mv:0}};
- body.onpointermove=e=>{if(!st)return;st.mv=Math.max(st.mv,Math.hypot(e.clientX-st.x,e.clientY-st.y));fl.style.left=st.l+e.clientX-st.x+"px";fl.style.top=st.t+e.clientY-st.y+"px"};
- const end=e=>{if(!st)return;const {el,mv}=st,b=fl.getBoundingClientRect(),h=cv.getBoundingClientRect(),hx=h.left+right.x*cs,hy=h.top+right.y*cs,cx=b.left+b.width/2,cy=b.top+b.height/2;fl.remove();fl=null;st=null;
-  const inHole=cx>hx-fw*cs*.25&&cx<hx+fw*cs*1.25&&cy>hy-fh*cs*.25&&cy<hy+fh*cs*1.25,onPic=cx>h.left&&cx<h.right&&cy>h.top&&cy<h.bottom;
-  if(mv<8||onPic)answer(el)};
- body.onpointerup=end;body.onpointercancel=end;
- return()=>{if(fl)fl.remove()}}
-// ----- game: spot the difference -----
-GAMES.push({id:"diff",icon:"🔍",title:"Spot the difference",blurb:"The right-hand copy of a painting has been altered in five places. Click what changed.",open:h=>gameRun(h,{id:"diff",title:"🔍 Spot the difference",rounds:3,intro:"Five things differ between the two pictures. Click the place on either picture where you see a change. Wrong clicks and hints cost points.",round:roundDiff})});
-async function roundDiff(body,finish){
- const P=gPool(),r=P[Math.floor(Math.random()*P.length)],img=await gLoad(r.id),sc=Math.min(1,900/Math.max(img.naturalWidth,img.naturalHeight)),Wc=Math.round(img.naturalWidth*sc),Hc=Math.round(img.naturalHeight*sc),R=Math.round(Math.min(Wc,Hc)*.065);
- const mk=()=>{const c=document.createElement("canvas");c.width=Wc;c.height=Hc;return c},A=mk(),B=mk();A.getContext("2d").drawImage(img,0,0,Wc,Hc);const bx=B.getContext("2d",{willReadFrequently:true});bx.drawImage(A,0,0);
- const mask=(t,tx)=>{const g=tx.createRadialGradient(R,R,R*.55,R,R,R);g.addColorStop(0,"rgba(0,0,0,1)");g.addColorStop(1,"rgba(0,0,0,0)");tx.globalCompositeOperation="destination-in";tx.fillStyle=g;tx.fillRect(0,0,2*R,2*R);tx.globalCompositeOperation="source-over"};
- const modes=shuf(["tint","bright","swap","clone","flip"]),diffs=[];
- for(const mode of modes){let x,y,k=0;do{x=R*1.7+Math.random()*(Wc-3.4*R);y=R*1.7+Math.random()*(Hc-3.4*R);k++}while(k<80&&(diffs.some(d=>Math.hypot(d.x-x,d.y-y)<3.2*R)||gVar(A,x-R,y-R,2*R,2*R)<(mode==="clone"||mode==="flip"?260:60)));
-  x=Math.round(x);y=Math.round(y);
-  if(mode==="clone"||mode==="flip"){const t=document.createElement("canvas");t.width=t.height=2*R;const tx=t.getContext("2d");
-   if(mode==="clone"){const sx=Math.max(0,Math.min(Wc-2*R,x-R+(Math.random()<.5?-1:1)*Math.round(2.3*R))),sy=Math.max(0,Math.min(Hc-2*R,y-R+(Math.random()<.5?-1:1)*Math.round(R)));tx.drawImage(A,sx,sy,2*R,2*R,0,0,2*R,2*R)}
-   else{tx.translate(2*R,0);tx.scale(-1,1);tx.drawImage(A,x-R,y-R,2*R,2*R,0,0,2*R,2*R)}
-   mask(t,tx);bx.drawImage(t,x-R,y-R)}
-  else{const id=bx.getImageData(x-R,y-R,2*R,2*R),d=id.data,sg=Math.random()<.5?1:-1;
-   for(let j=0;j<2*R;j++)for(let i=0;i<2*R;i++){const dd=Math.hypot(i-R,j-R);if(dd>=R)continue;const w=Math.min(1,(1-dd/R)/.45),o=(j*2*R+i)*4;
-    if(mode==="tint"){d[o]+=sg*80*w;d[o+2]-=sg*80*w}else if(mode==="bright"){const f=1+sg*.5*w;d[o]*=f;d[o+1]*=f;d[o+2]*=f}else{const a=d[o],b=d[o+2];d[o]=a*(1-w)+b*w;d[o+2]=b*(1-w)+a*w}}
-   bx.putImageData(id,x-R,y-R)}
-  diffs.push({x,y,mode,found:false})}
- const dw=Math.max(220,Math.min(innerWidth>=760?(body.clientWidth-16)/2:body.clientWidth,560,innerHeight*.6*Wc/Hc)),pc=R/Wc*100;
- body.innerHTML=`<h3><span id="dFound">Found 0 of 5</span> · <span id="dMiss">0 misses</span></h3><div class="dpair"><div class="dw" data-w><span class="dl">Original</span></div><div class="dw" data-w><span class="dl">Altered</span></div></div>
- <div class="row" style="justify-content:flex-start"><button type="button" class="btn" id="dHint">💡 Hint (−2)</button><button type="button" class="btn" id="dShow">Show me the differences</button></div>`;
- const ws=body.querySelectorAll("[data-w]");[A,B].forEach((c,i)=>{c.style.cssText=`width:${dw}px;height:${dw*Hc/Wc}px;display:block;border-radius:6px;cursor:crosshair;max-width:100%`;ws[i].prepend(c)});
- let found=0,miss=0,hints=0,over=false;const t0=Date.now();
- const ring=(d,cls)=>{for(const w of ws){const e=document.createElement("i");e.className="dring "+(cls||"");e.style.cssText=`left:${d.x/Wc*100}%;top:${d.y/Hc*100}%;width:${pc*2.5}%;aspect-ratio:1`;w.appendChild(e);if(cls==="hint")setTimeout(()=>e.remove(),2200)}};
- const end=(ok)=>{over=true;const secs=Math.round((Date.now()-t0)/1000),pts=ok?Math.max(1,10-miss-2*hints):0;finish(pts,10,ok?`All five found in ${secs} s, with ${miss} wrong click${miss===1?"":"s"} and ${hints} hint${hints===1?"":"s"}. The painting is ${esc(r.t)} by ${esc(r.a)}. Score: ${pts}.`:`Here are all five changes. The painting is ${esc(r.t)} by ${esc(r.a)}. Score: 0.`)};
- body.addEventListener("click",e=>{const cvEl=e.target.closest("canvas");if(over)return;if(e.target.closest("#dHint")){const d=diffs.find(x=>!x.found);if(d){hints++;ring(d,"hint")}return}
-  if(e.target.closest("#dShow")){for(const d of diffs)if(!d.found){d.found=true;ring(d,"show")}end(false);return}
-  if(!cvEl)return;const b=cvEl.getBoundingClientRect(),x=(e.clientX-b.left)/b.width*Wc,y=(e.clientY-b.top)/b.height*Hc,d=diffs.find(q=>!q.found&&Math.hypot(q.x-x,q.y-y)<R*1.3);
-  if(d){d.found=true;found++;ring(d,"ok");$("dFound").textContent=`Found ${found} of 5`;if(found===5)end(true)}else{miss++;$("dMiss").textContent=`${miss} miss${miss===1?"":"es"}`;const m=document.createElement("i");m.className="dring bad";m.style.cssText=`left:${(e.clientX-b.left)/b.width*100}%;top:${(e.clientY-b.top)/b.height*100}%;width:6%;aspect-ratio:1`;cvEl.parentNode.appendChild(m);setTimeout(()=>m.remove(),600)}});
-}
+ const arts=Object.keys(by).filter(a=>by[a].length>=3),tot=arts.reduce((s,a)=>s+Math.sqrt(by[a].length),0);
+ let pick=Math.random()*tot,A=arts[0];for(const a of arts){pick-=Math.sqrt(by[a].length);if(pick<=0){A=a;break}}
+ // three works by the artist that sit well together: a random one, and from the others most like it on paper, the two that look most like it
+ const seed=by[A][Math.floor(Math.random()*by[A].length)],rest=by[A].filter(r=>r!==seed&&r.t!==seed.t).map(r=>({r,s:gSim(seed,r)})).sort((a,b)=>b.s-a.s).slice(0,8);
+ if(rest.length<2)throw new Error("too few works");
+ for(const x of rest)x.v=await gLook(seed,x.r)+Math.random()*12;rest.sort((a,b)=>a.v-b.v);
+ const trio=[seed,rest[0].r,rest[1].r];
+ // the impostor: from the 30 works by anyone else most like all three on paper (same kind of object, medium, years, movement, subject), one of the three that look most like them
+ const sur=norm(nameParts(A)[0]);let cand=[];
+ for(const r of P){if(r.a===A||r.ty!==seed.ty||(sur.length>3&&norm(r.a).includes(sur)))continue;cand.push({r,s:gSim(r,trio[0])+gSim(r,trio[1])+gSim(r,trio[2])})}
+ cand=cand.sort((a,b)=>b.s-a.s).slice(0,30);if(!cand.length)throw new Error("no look-alike");
+ for(const x of cand)x.v=(await gLook(trio[0],x.r))+(await gLook(trio[1],x.r))+(await gLook(trio[2],x.r))-3*x.s;cand.sort((a,b)=>a.v-b.v);
+ const odd=cand[Math.floor(Math.random()*Math.min(3,cand.length))].r,tiles=shuf([...trio,odd]),oi=tiles.indexOf(odd);let sel=-1,over=false;
+ body.innerHTML=`<h3>Which one is by a different artist?</h3>
+ <div class="oo4">${tiles.map((r,i)=>`<figure class="of"><button type="button" class="ot" data-i="${i}" aria-pressed="false" aria-label="Picture ${"ABCD"[i]}"><img src="${th(r.id)}" alt=""><i>${"ABCD"[i]}</i></button><figcaption hidden>${esc(r.t)}<small>${esc(r.a)}${r.d?", "+esc(r.d):""}</small></figcaption></figure>`).join("")}</div>
+ <label class="owhy"><span>Why? <small>(optional: what gave it away?)</small></span><textarea id="oWhy" rows="2" maxlength="300" placeholder="For example: the brushwork is looser, the faces are different, the colours are colder…"></textarea></label>
+ <div class="row" style="justify-content:flex-start"><button type="button" class="btn main" id="oGo" disabled>Lock in my answer</button></div>`;
+ // sharper pictures once they arrive; the thumbnails show straight away
+ tiles.forEach((r,i)=>imgURL(r.id).then(u=>{if(!u)return;const im=new Image();im.onload=()=>{const el=body.querySelector(`.ot[data-i="${i}"] img`);if(el)el.src=u};im.src=u}).catch(()=>{}));
+ body.onclick=e=>{const t=e.target.closest(".ot");if(over)return;
+  if(t){sel=+t.dataset.i;body.querySelectorAll(".ot").forEach((b,i)=>{b.classList.toggle("sel",i===sel);b.setAttribute("aria-pressed",i===sel)});$("oGo").disabled=false;return}
+  if(e.target.closest("#oGo")&&sel>=0){over=true;const why=$("oWhy").value.trim(),ok=sel===oi;$("oGo").hidden=true;$("oWhy").disabled=true;if(!why)body.querySelector(".owhy").hidden=true;
+   body.querySelectorAll(".of").forEach((f,i)=>{const b=f.querySelector(".ot");b.classList.remove("sel");b.disabled=true;f.querySelector("figcaption").hidden=false;if(i===oi)b.classList.add("ok");else if(i===sel)b.classList.add("bad")});
+   const who=esc(artLabel(A).split(", ").reverse().join(" "))+esc(lifeOf(A));
+   finish(ok?1:0,1,`${ok?"Well spotted.":"Not this time."} Picture ${"ABCD"[oi]} is the odd one out: ${gCap(odd)}. The other three are by ${who}.${why?` You said: “${esc(why)}”`:""}`)}}}
 // ----- game: zoom guess -----
-GAMES.push({id:"zoom",icon:"🔭",title:"Zoom guess",blurb:"A tiny crop slowly zooms out. Name the painting before it gives itself away.",open:h=>gameRun(h,{id:"zoom",title:"🔭 Zoom guess",rounds:5,intro:"The picture zooms out slowly. Pick the right title as early as you can: up to 10 points, falling as it zooms out. A wrong answer costs 2 points.",round:roundZoom})});
-async function roundZoom(body,finish){
- const P=gPool(),famous=P.filter(r=>NOTES[r.id]),r=famous[Math.floor(Math.random()*famous.length)],img=await gLoad(r.id),W=img.naturalWidth,H=img.naturalHeight;
- const near=shuf(P.filter(x=>x.id!==r.id&&x.t!==r.t&&Math.abs(x.yr-r.yr)<120)),opts=shuf([r,...near.slice(0,3)]);
- let best=null;for(let i=0;i<14;i++){const w=W*.12,h=H*.12,x=Math.random()*(W-w),y=Math.random()*(H-h),v=gVar(img,x,y,w,h);if(!best||v>best.v)best={x,y,v}}
- const cx=best.x+W*.06,cy=best.y+H*.06,dw=Math.max(240,Math.min(body.clientWidth||640,640,innerHeight*.5*W/H)),dh=Math.round(dw*H/W);
- body.innerHTML=`<h3>Which painting is this?</h3><canvas id="zCv" width="${Math.round(dw*1.5)}" height="${Math.round(dh*1.5)}" style="width:${dw}px;height:${dh}px;max-width:100%;border-radius:8px;background:#111"></canvas><div class="zbar"><i id="zBar"></i></div>
- <div class="zopt">${opts.map((o,i)=>`<button type="button" class="btn" data-i="${i}">${esc(o.t)}<small>${esc(o.a||"")}</small></button>`).join("")}</div>`;
- const cv=$("zCv"),k=cv.getContext("2d");k.imageSmoothingQuality="high";const DUR=32000,t0=performance.now();let raf=0,over=false,wrong=0,prog=0;
- const frame=()=>{prog=Math.min(1,(performance.now()-t0)/DUR);const e=Math.pow(prog,1.7),w=W*(.04+.96*e),h=w*H/W,x=Math.max(0,Math.min(W-w,cx-w/2)),y=Math.max(0,Math.min(H-h,cy-h/2));k.clearRect(0,0,cv.width,cv.height);k.drawImage(img,x,y,w,h,0,0,cv.width,cv.height);$("zBar").style.width=(100*(1-prog))+"%";if(!over&&prog<1)raf=requestAnimationFrame(frame)};
- frame();
- body.onclick=e=>{const b=e.target.closest("[data-i]");if(!b||over||b.disabled)return;const o=opts[+b.dataset.i];
-  if(o===r){over=true;cancelAnimationFrame(raf);const base=Math.max(1,Math.round(10*(1-prog))),pts=Math.max(0,base-2*wrong);k.clearRect(0,0,cv.width,cv.height);k.drawImage(img,0,0,W,H,0,0,cv.width,cv.height);$("zBar").style.width="0";b.classList.add("zok");
-   finish(pts,10,`Correct: ${esc(r.t)}, ${esc(r.a)}${r.d?" ("+esc(r.d)+")":""}. Score: ${pts}${wrong?` (${base} for the speed, minus ${2*wrong} for wrong answers)`:""}.`)}
-  else{wrong++;b.disabled=true;b.classList.add("zbad")}};
- return()=>{over=true;cancelAnimationFrame(raf)}}
-// ----- game: colour palette quiz -----
-GAMES.push({id:"palette",icon:"🌈",title:"Colour palette quiz",blurb:"Match a palette of colours to the painting, or to the artist who painted it.",open:h=>gameRun(h,{id:"palette",title:"🌈 Colour palette quiz",rounds:6,intro:"Each round shows five colours taken from a painting. In one round you pick the painting, in the next you name the artist. 2 points for a right first answer, 1 for the second.",round:roundPalette})});
-const gDist=(a,b)=>Math.hypot(a[0]-b[0],a[1]-b[1],a[2]-b[2]);
-const palCache={};
-async function palOf(id){if(palCache[id])return palCache[id];
- const im=await new Promise((ok,no)=>{const i=new Image();i.onload=()=>ok(i);i.onerror=no;i.src=TH[id]}),c=document.createElement("canvas");c.width=c.height=40;const k=c.getContext("2d",{willReadFrequently:true});k.drawImage(im,0,0,40,40);
- const d=k.getImageData(0,0,40,40).data,m=new Map();let ar=0,ag=0,ab=0;
- for(let i=0;i<d.length;i+=4){const key=(d[i]>>4)<<8|(d[i+1]>>4)<<4|(d[i+2]>>4),e=m.get(key)||[0,0,0,0];e[0]++;e[1]+=d[i];e[2]+=d[i+1];e[3]+=d[i+2];m.set(key,e);ar+=d[i];ag+=d[i+1];ab+=d[i+2]}
- const all=[...m.values()].sort((a,b)=>b[0]-a[0]).map(e=>[Math.round(e[1]/e[0]),Math.round(e[2]/e[0]),Math.round(e[3]/e[0])]),pal=[];
- for(const col of all){if(pal.every(p=>gDist(p,col)>50))pal.push(col);if(pal.length>=5)break}
- for(const col of all){if(pal.length>=5)break;if(!pal.includes(col))pal.push(col)}
- const n=d.length/4;return palCache[id]={pal,avg:[ar/n,ag/n,ab/n]}}
-async function roundPalette(body,finish,roundNo){
- const P=gPool().filter(r=>NOTES[r.id]&&!r.m.includes("Photography")),r=P[Math.floor(Math.random()*P.length)],pr=await palOf(r.id),hex=c=>"#"+c.map(v=>v.toString(16).padStart(2,"0")).join("");
- roundPalette.n=(roundPalette.n||0)+1;const byArtist=roundPalette.n%2===0;
- const sw=`<div class="pal">${pr.pal.map(c=>`<span style="background:${hex(c)}" title="${hex(c)}"></span>`).join("")}</div>`;let opts,right,label;
- if(!byArtist){const cand=shuf(P.filter(x=>x.id!==r.id&&x.t!==r.t)).slice(0,14),dec=[];for(const x of cand){const px=await palOf(x.id);if(gDist(px.avg,pr.avg)>35&&dec.length<3)dec.push(x)}
-  opts=shuf([r,...dec]);right=opts.indexOf(r);label="Which painting do these colours come from?"}
- else{const by={};for(const x of P)(by[x.a]=by[x.a]||[]).push(x);const others=shuf(Object.keys(by).filter(a=>a!==r.a&&by[a].length>=4)).slice(0,3);opts=shuf([r.a,...others]);right=opts.indexOf(r.a);label="Which artist painted the work these colours come from?"}
- body.innerHTML=`<h3>${label}</h3>${sw}<div class="${byArtist?"zopt":"gpick pq"}">${opts.map((o,i)=>byArtist?`<button type="button" class="btn" data-i="${i}">${esc(o)}</button>`:`<button type="button" class="gt" data-i="${i}" aria-label="Painting ${i+1}"><img src="${th(o.id)}" alt=""><span class="gcap" hidden>${esc(o.t)}<br><small>${esc(o.a)}</small></span></button>`).join("")}</div>`;
- let tries=0,over=false;
- body.onclick=e=>{const b=e.target.closest("[data-i]");if(!b||over||b.dataset.used)return;const i=+b.dataset.i;
-  if(i===right){over=true;b.classList.add(byArtist?"zok":"ok");body.querySelectorAll(".gcap").forEach(x=>x.hidden=false);const pts=Math.max(0,2-tries);
-   finish(pts,2,`Right. The palette is from ${esc(r.t)} by ${esc(r.a)}${r.d?" ("+esc(r.d)+")":""}. Score: ${pts}.`)}
-  else{tries++;b.dataset.used=1;b.classList.add(byArtist?"zbad":"bad");if(tries>=2){over=true;const c=body.querySelector(`[data-i="${right}"]`);c.classList.add(byArtist?"zok":"ok");body.querySelectorAll(".gcap").forEach(x=>x.hidden=false);finish(0,2,`Not this time. The palette is from ${esc(r.t)} by ${esc(r.a)}. Score: 0.`)}}}}
+const ZLV={easy:{n:"Easy",d:"Famous paintings by famous artists, a generous first view, and four very different answers.",z0:.3,z1:1},
+ medium:{n:"Medium",d:"Well-known paintings from a closer start. The four answers come from the same era.",z0:.14,z1:1},
+ hard:{n:"Hard",d:"Any painting in the library, starting from a small detail. It never zooms all the way out.",z0:.08,z1:.5},
+ super:{n:"Super-hard",d:"A tiny detail that hardly widens, and four answers of the same kind from the same years.",z0:.045,z1:.2}};
+GAMES.push({id:"zoom",icon:"🔭",title:"Zoom guess",blurb:"A close-up zooms out while the points fall from 100 to 0. Pick the painting, at four levels from Easy to Super-hard.",open:zoomSetup});
+function zoomSetup(host){const b=gBestGet();
+ host.innerHTML=`<div class="jg gg"><div class="jrow"><button type="button" class="btn" data-gback>← All games</button><h2>🔭 Zoom guess</h2></div>
+ <p class="edhint">A close-up of a painting zooms out for 10 seconds while the points column falls evenly from 100 to 0. Click the right title out of four to bank the points showing. You get one click: a wrong answer, or no answer in time, scores 0. Five pictures, 500 points to play for.</p>
+ <h3>Choose a level</h3><div class="zlv">${Object.keys(ZLV).map(k=>`<button type="button" class="gcard" data-lv="${k}"><b>${ZLV[k].n}</b><small>${ZLV[k].d}</small><small class="zbest">${b["zoom-"+k]?`Your best: ${b["zoom-"+k]} of 500`:"Not played yet"}</small></button>`).join("")}</div></div>`;
+ host.onclick=e=>{if(e.target.closest("[data-gback]")){renderGames();return}const c=e.target.closest("[data-lv]");if(!c)return;const lv=c.dataset.lv;
+  GACT=gameRun(host,{id:"zoom-"+lv,title:"🔭 Zoom guess · "+ZLV[lv].n,rounds:5,unit:"Picture",bestOf:ZLV[lv].n,onLevel:()=>{GACT=zoomSetup(host)},round:(bd,fin)=>roundZoom(bd,fin,lv)})};
+ return{stop(){},pause(){}}}
+function zoomPick(lv){const P=gPool().filter(r=>r.ty==="Paintings"),wk=P.filter(r=>r.wk),fam=wk.filter(r=>r.fk<1e5),easy=fam.length>=60?fam:wk;
+ const pool=lv==="easy"?easy:lv==="medium"?wk:P,r=pool[Math.floor(Math.random()*pool.length)],diff=x=>x.id!==r.id&&x.t!==r.t;let dec;
+ if(lv==="easy"){dec=[];for(const x of shuf(easy.filter(diff))){if(x.p!==r.p&&x.a!==r.a&&dec.every(d=>d.a!==x.a&&d.t!==x.t))dec.push(x);if(dec.length>=3)break}}
+ else if(lv==="medium"){dec=[];for(const x of shuf(wk.filter(x=>diff(x)&&x.p===r.p))){if(dec.every(d=>d.t!==x.t))dec.push(x);if(dec.length>=3)break}}
+ else{const top=P.filter(diff).map(x=>({x,s:gSim(r,x)})).sort((a,b)=>b.s-a.s).slice(0,lv==="super"?6:40);dec=[];for(const {x} of shuf(top)){if(dec.every(d=>d.t!==x.t))dec.push(x);if(dec.length>=3)break}}
+ if(dec.length<3)for(const x of shuf(P.filter(diff))){if(!dec.includes(x)&&dec.every(d=>d.t!==x.t))dec.push(x);if(dec.length>=3)break}
+ return{r,opts:shuf([r,...dec])}}
+async function roundZoom(body,finish,lv){
+ const L=ZLV[lv],{r,opts}=zoomPick(lv),img=await gLoad(r.id),W=img.naturalWidth,H=img.naturalHeight;
+ // start on a busy part of the picture, not a patch of plain sky or background
+ let best=null;for(let i=0;i<16;i++){const w=W*Math.max(.1,L.z0),h=H*Math.max(.1,L.z0),x=W*.08+Math.random()*(W*.84-w),y=H*.08+Math.random()*(H*.84-h),v=gVar(img,x,y,w,h);if(!best||v>best.v)best={x:x+w/2,y:y+h/2,v}}
+ const cx=best.x,cy=best.y,ph=innerWidth<=600,colW=ph?46:64,dw=Math.max(180,Math.min((body.clientWidth||640)-colW-12,640,innerHeight*(ph?.33:.5)*W/H)),dh=Math.round(dw*H/W);
+ body.innerHTML=`<h3>Which painting is this?</h3><div class="zwrap"><div class="zpic" style="width:${dw}px;height:${dh}px"><canvas id="zCv" width="${Math.round(dw*1.5)}" height="${Math.round(dh*1.5)}"></canvas><div id="zReady">Get ready…</div></div>
+ <div class="zcol" style="width:${colW}px" role="timer" aria-label="Points left"><b id="zPts">100</b><div class="ztrack"><i id="zFill"></i></div></div></div>
+ <div class="zopt">${opts.map((o,i)=>`<button type="button" class="btn" data-i="${i}" disabled>${esc(o.t)}<small>${esc(o.a||"")}</small></button>`).join("")}</div>`;
+ const cv=$("zCv"),k=cv.getContext("2d");k.imageSmoothingQuality="high";const DUR=10000;let raf=0,over=false,t0=0,tm=0;
+ const draw=f=>{const w=W*f,h=H*f,x=Math.max(0,Math.min(W-w,cx-w/2)),y=Math.max(0,Math.min(H-h,cy-h/2));k.clearRect(0,0,cv.width,cv.height);k.drawImage(img,x,y,w,h,0,0,cv.width,cv.height)};
+ const ptsAt=p=>Math.max(0,Math.round(100*(1-p))),show=p=>{$("zPts").textContent=p;$("zFill").style.height=p+"%"};
+ const reveal=()=>{over=true;cancelAnimationFrame(raf);draw(1);body.querySelectorAll(".zopt .btn").forEach((b,i)=>{b.disabled=true;if(opts[i]===r)b.classList.add("zok")})};
+ const frame=()=>{if(over||!cv.isConnected)return;const p=Math.min(1,(performance.now()-t0)/DUR);draw(L.z0*Math.pow(L.z1/L.z0,p));show(ptsAt(p));
+  if(p>=1){reveal();finish(0,100,`Time is up, so no points. It was ${gCap(r)}.`);return}raf=requestAnimationFrame(frame)};
+ // the clock starts only when the picture is on screen
+ tm=setTimeout(()=>{if(over||!cv.isConnected)return;$("zReady").remove();body.querySelectorAll(".zopt .btn").forEach(b=>b.disabled=false);t0=performance.now();frame()},1100);
+ body.onclick=e=>{const b=e.target.closest(".zopt [data-i]");if(!b||over||b.disabled)return;const pts=ptsAt(Math.min(1,(performance.now()-t0)/DUR)),ok=opts[+b.dataset.i]===r;reveal();
+  if(ok){show(pts);finish(pts,100,`Correct, ${pts} points. ${gCap(r)}.`)}else{b.classList.add("zbad");show(0);finish(0,100,`Wrong answer, so no points. It was ${gCap(r)}.`)}};
+ return()=>{over=true;clearTimeout(tm);cancelAnimationFrame(raf)}}
 // ---------- my uploads: pictures a signed-in member uploaded to their account and a person approved ----------
 // They are private to the member. The page asks Supabase for short-lived links to the pictures, so nothing here is public.
 const MY_MAX=100,UIDRE=/^U[0-9a-z]{6,16}$/,MTH={};
@@ -3849,7 +3982,6 @@ body.pegok .pegghost{background:#1f8a4c}
 .bpht{display:inline-flex;align-items:center;gap:6px;margin-left:auto;margin-right:10px;padding:2px 8px;border:1.5px solid #23364f;border-radius:999px;background:#fff;font:700 13px Nunito,sans-serif;color:#23364f}
 .bpht button{width:24px;height:24px;border-radius:50%;border:0;background:#1f5fbf;color:#fff;font:800 16px/1 Nunito,sans-serif;cursor:pointer}.bpht b{min-width:48px;text-align:center}.bpht small{font-weight:600;color:#4f6683;font-size:11px}
 @media(max-width:700px){.bpht small{display:none}.bpht{margin-right:4px}}
-#wTake{position:absolute;left:50%;top:64px;transform:translateX(-50%);z-index:7;display:flex;align-items:center;gap:10px;padding:8px 14px;max-width:calc(100% - 24px);font-size:14px}#wTake[hidden]{display:none}#wTake b{color:var(--gilt)}#wTake .btn{min-height:36px;padding:0 12px}
 .rwarn{margin:6px 0 0;padding:8px 12px;border-radius:8px;font:700 14px/1.35 Nunito,sans-serif}.rwarn.bad{background:#fde8e4;color:#8a1f10;border:1.5px solid #c0392b}.rwarn.info{background:#fff4d6;color:#6b4a00;border:1.5px solid #d9a21b}
 
 /* round 7: one gallery bar, two-column room controls, no arrange popup */
@@ -3921,10 +4053,6 @@ body.galHome #secStart,body.galHome #secAbout,body.galHome #secRooms,body.galHom
 #portal{position:absolute;inset:0;z-index:60;pointer-events:none;opacity:0;background:radial-gradient(circle at 50% 50%,#fff 0,#ffe9b0 14%,#7d5fd6 38%,#1c1240 70%,#07040f 100%)}
 #portal.in{opacity:1;transition:opacity .35s}
 #portal.out{opacity:0;transform:scale(2.6);transition:opacity .8s ease-in,transform .9s ease-in}
-#wTake{display:grid;gap:8px;width:min(720px,calc(100% - 24px))}#wTake[hidden]{display:none}
-#wTake .wtr{display:flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:center}#wTake .wtn{font-size:14px;opacity:.85}#wTake .wtn[hidden]{display:none}
-#wTake .wtl{font-weight:700;font-size:14px}#wTake .wth{display:flex;gap:6px;flex-wrap:wrap;justify-content:center}
-#wTake .wth .chip{min-height:30px;padding:3px 11px;font-size:13px;border:1.5px solid #ffffff88;background:#0006;color:#fff}#wTake .wth .chip[aria-pressed=true]{background:#ffd47a;color:#1a140a;border-color:#ffd47a}
 #wEdit[aria-pressed=true]{background:var(--gilt);color:#1a140a}
 
 /* round 8: the room panel is one light palette */
@@ -4009,6 +4137,66 @@ body.galHome #secStart,body.galHome #secAbout,body.galHome #secRooms,body.galHom
 .gbsv{display:block;font-size:12.5px;font-weight:700;color:#1d8a5a;margin-top:2px}.gbsv.bad{color:#b4501f}
 /* The pictures in a room sit straight under the room itself, above the size, colour and text settings, so they are easy to see and change. */
 #plan #rp .top{order:0}#plan #rp .rwalls{order:1}#plan #rp .picsec{order:2}#plan #rp .palette{order:3}
+
+/* round 10: design strip, bigger arrows, controls that close, the drawing board */
+/* the gallery name is typed straight into the "You are working on" row, so the strip below is five equal choices */
+#galBar .gbn{display:flex;align-items:center;gap:8px;min-width:0;max-width:620px;border-bottom:2px dashed #9db4cc;cursor:text}
+#galBar .gbn:hover,#galBar .gbn:focus-within{border-bottom-color:#1f5fbf}
+#galBar #gTitle{flex:1 1 auto;min-width:0;width:100%;border:0;background:transparent;padding:0;min-height:36px;font:800 22px Nunito,sans-serif;color:#16273d;box-shadow:none;outline:0;text-overflow:ellipsis}
+#galBar #gTitle::placeholder{color:#16273d;opacity:.75}
+#galBar .gbpen{flex:none;color:#1f5fbf;font-size:20px;line-height:1}
+#secStart .strip{display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+#secStart .pkw{min-width:0}
+#secStart .pkw:has(#pkBase){--tc:#0e7c86}#secStart #pkBase::before{content:"📂"}
+@media(max-width:1000px){#secStart .strip{grid-template-columns:repeat(6,minmax(0,1fr))}#secStart .pkw{grid-column:span 2}#secStart .pkw:nth-child(-n+2){grid-column:span 3}}
+@media(max-width:700px){#secStart .strip{grid-template-columns:repeat(2,minmax(0,1fr))}#secStart .pkw{grid-column:auto}#secStart .pkw:nth-child(-n+2),#secStart .pkw:last-of-type{grid-column:1/-1}}
+#popBase{width:min(640px,92vw)}.popnote{margin:0 0 8px;font-size:15px;color:var(--mute);line-height:1.3}
+#baseQ{width:100%;min-height:42px;border:1.5px solid var(--ink);border-radius:6px;padding:0 10px;font-size:16px;background:#fff;color:var(--ink);margin-bottom:6px}
+#baseList{max-height:min(52vh,430px);overflow-y:auto;padding-right:2px}#baseList h4{margin:8px 0 6px;font:800 13px Nunito,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#0e7c86}
+.bsg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.bsr{display:grid;grid-template-columns:96px minmax(0,1fr);grid-template-rows:auto auto;column-gap:10px;align-items:center;text-align:left;padding:6px;border:2px solid #9db4cc;border-radius:8px;background:#fff;color:var(--ink);cursor:pointer}
+.bsr:hover,.bsr:focus-visible{border-color:#0e7c86;background:#eef8f9}
+.bsr .st{grid-row:1/3;display:grid;grid-template-columns:repeat(3,1fr);gap:2px;height:48px}.bsr .st span{background:#dfe9f2 center/cover no-repeat;border-radius:3px}
+.bsr b{font-size:15.5px;line-height:1.15;align-self:end;overflow:hidden;text-overflow:ellipsis;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}.bsr small{font-size:12.5px;color:var(--mute);align-self:start}
+@media(max-width:700px){.bsg{grid-template-columns:1fr}#baseList{max-height:none}}
+/* the arrows that open a box are large enough to see and to hit */
+.pk .car,#secStart .pk .car{font-size:34px;line-height:.8;font-style:normal}
+.pk[aria-expanded=true] .car,.wtt[aria-expanded=true] .car{transform:rotate(180deg)}.pk .car,.wtt .car{transition:transform .15s;display:inline-block}
+#secAbout summary::before{font-size:28px;line-height:.8;color:#1f5fbf;align-self:center}
+.g-intro summary::before{font-size:26px;line-height:.8;color:#1f5fbf;align-self:center}
+#gset>summary::after,.igms summary::after{font-size:24px;line-height:.8}
+@media(max-width:700px){.pk .car,#secStart .pk .car{font-size:28px}}
+/* walk-through: the controls can be put away to enjoy the room */
+#wCtl{position:absolute;z-index:8;left:14px;top:134px;min-height:40px;padding:0 14px;font-size:14px;font-weight:600;color:inherit;cursor:pointer;white-space:nowrap}
+#wCtl:hover{background:rgba(60,48,28,.92)}
+@media(min-width:701px){#wCtl{left:258px;top:14px}}
+#walk.bare #wCtl{left:14px;top:14px;border-color:#d4ab55}
+#walk.intro #wCtl,#walk.entering #wCtl{display:none}
+#walk.bare #wLeft,#walk.bare #wRoom,#walk.bare #wBar,#walk.bare #wTop,#walk.bare #wMove,#walk.bare #wHt,#walk.bare #wPad,#walk.bare #wTake,#walk.bare #wZoom,#walk.bare #wHangM{display:none!important}
+#wLeft #wTop #wInfo{grid-column:1/-1}
+/* pointing at a painting gives a one-line name tag, never the full details */
+#tip:has(.ntag){width:auto;max-width:min(300px,calc(100vw - 24px));padding:10px 14px}
+.ntag{display:grid;gap:2px}.ntag b{font-size:15px;font-weight:600;line-height:1.2}.ntag span{font-size:13px;color:var(--gilt)}.ntag small{font-size:12px;color:var(--mute);margin-top:2px}
+/* "The drawing board": the change box sits in its own side column, in blueprint blue, so it never covers the paintings */
+#wTake{position:absolute;z-index:7;right:14px;top:14px;width:264px;max-height:calc(100% - 28px);overflow:auto;display:grid;gap:10px;align-content:start;padding:10px 12px 12px;font-size:14px;color:#eef4ff;
+ background-color:rgba(22,41,74,.94);background-image:linear-gradient(rgba(140,180,235,.13) 1px,transparent 1px),linear-gradient(90deg,rgba(140,180,235,.13) 1px,transparent 1px);background-size:16px 16px;border:1.5px solid #7fa6de;border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,.45);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+#wTake[hidden]{display:none}
+#wTake .wtt{display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;min-height:40px;padding:0;border:0;background:none;color:#fff;font:800 17px Nunito,"Instrument Sans",system-ui,sans-serif;text-align:left;cursor:pointer}
+#wTake .wtt .car{font-size:30px;line-height:.8;color:#9cc2ff}
+#wTake.shut #wTakeB{display:none}#wTake.shut{gap:0;padding-bottom:10px}
+#wTakeB{display:grid;gap:10px}
+#wTake .wtn{margin:0;font-size:13.5px;line-height:1.35;opacity:.9}#wTake .wtn[hidden]{display:none}
+#wTake .btn{min-height:40px;padding:0 12px;font-size:14px;border:1.5px solid #7fa6de;background:rgba(255,255,255,.08);color:#fff;border-radius:8px;justify-content:center}
+#wTake .btn:hover:not(:disabled){background:rgba(127,166,222,.28)}#wTake .btn:disabled{opacity:.45}
+#wTake #wEdit{width:100%;background:#ffd47a;border-color:#ffd47a;color:#1a140a;font-weight:700}
+#wEditP{display:grid;gap:10px;border-top:1px dashed #7fa6de88;padding-top:10px}#wEditP[hidden]{display:none}
+#wTake .wtr{display:grid;gap:6px}#wTake .wtl{font-weight:700;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#9cc2ff}
+#wTake .wth{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+#wTake .wth .chip{min-height:34px;padding:3px 6px;font-size:13px;border:1.5px solid #ffffff77;background:#0004;color:#fff;justify-content:center;text-align:center;border-radius:8px}#wTake .wth .chip[aria-pressed=true]{background:#ffd47a;color:#1a140a;border-color:#ffd47a;font-weight:700}
+#wTakeS{font-size:13.5px;line-height:1.35}
+#wTake .wundo{grid-template-columns:1fr 1fr}#wTake .wundo .btn{font-size:13px;padding:0 4px;white-space:nowrap}
+@media(min-width:701px){#walk.take #wCard,#walk.take #wCard.left{right:290px}#walk.take #wCard:not(.show),#walk.take #wCard.left:not(.show){transform:translateX(calc(100% + 330px))!important}#walk.take #wHangM{right:290px}}
+@media(max-width:700px){#wTake{right:auto;left:10px;top:auto;bottom:78px;width:min(230px,calc(100% - 176px));max-height:calc(100% - 290px);padding:6px 10px 10px}#walk.arranging #wTake{bottom:20px;max-height:calc(100% - 232px)}#wTake .wtt{font-size:15px;min-height:36px}#wTake.shut{padding-bottom:6px}#wTake .wth{gap:4px}#wTake .wth .chip{min-height:30px;font-size:12px;padding:2px 3px}#wTakeB,#wEditP{gap:7px}#wTake .wundo .btn{font-size:12px;min-height:34px}#wTop:not(.open)>#wMusG{display:none}}
 </style>
 </body>
 </html>
