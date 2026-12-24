@@ -1,0 +1,34 @@
+{
+ "id": "LCM16",
+ "src": "loc",
+ "museum": "Library of Congress",
+ "acc": "G3300 1732 .M6",
+ "url": "https://www.loc.gov/item/gm71005441/",
+ "title": "A New and Exact Map of the Dominions of the King of Great Britain (the Beaver Map)",
+ "catalogue_title": "A new and exact map of the dominions of the King of Great Britain on ye continent of North America, containing Newfoundland, New Scotland, New England, New York, New Jersey, Pensilvania, Maryland, Virginia and Carolina",
+ "date": "c. 1732",
+ "y0": 1732,
+ "y1": 1732,
+ "tech": "hand-coloured printed map, 101 x 61 cm",
+ "dept": "Geography and Map Division",
+ "creators": [
+  {
+   "description": "Moll, Herman, -1732, cartographer"
+  },
+  {
+   "description": "Bowles, Thomas, -1767, publisher"
+  },
+  {
+   "description": "Bowles, John, 1701-1779, publisher"
+  }
+ ],
+ "rights": "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise. Credit Line: Library of Congress, Geography and Map Division. More about Copyright and other Restrictions. For guidance about compiling full citations consult Citing Primary Sources.",
+ "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3300:g3300:ct000232/full/!4000,4000/0/default.jpg",
+ "crop": [
+  0.01,
+  0.005,
+  0.995,
+  0.988
+ ],
+ "retrieved": "2026-12-24"
+}
