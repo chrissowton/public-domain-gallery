@@ -1,0 +1,34 @@
+{
+ "id": "LCM26",
+ "src": "loc",
+ "museum": "Library of Congress",
+ "acc": "G3300 1650 .S3",
+ "url": "https://www.loc.gov/item/2003623388/",
+ "title": "Amérique Septentrionale",
+ "catalogue_title": "Amérique septentrionale",
+ "date": "1650",
+ "y0": 1650,
+ "y1": 1650,
+ "tech": "engraved map, 39 x 55 cm",
+ "dept": "Geography and Map Division",
+ "creators": [
+  {
+   "description": "Sanson, Nicolas, 1600-1667"
+  },
+  {
+   "description": "Peyrounin, A."
+  },
+  {
+   "description": "Mariette, Pierre-Jean, 1694-1774"
+  }
+ ],
+ "rights": "The contents of the Library of Congress Louisiana: European Explorations and the Louisiana Purchase are in the public domain and are free to use and reuse. Credit Line: Library of Congress, Geography and Map Division, Louisiana: European Explorations and the Louisiana Purchase. More about Copyright and other Restrictions For guidance about compiling full citations consult Citing Primary Sources.",
+ "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3300:g3300:ct000705/full/!4000,4000/0/default.jpg",
+ "crop": [
+  0.012,
+  0.01,
+  0.988,
+  0.99
+ ],
+ "retrieved": "2026-12-24"
+}
