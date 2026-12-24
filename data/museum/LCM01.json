@@ -1,0 +1,28 @@
+{
+ "id": "LCM01",
+ "src": "loc",
+ "museum": "Library of Congress",
+ "acc": "G3200 1507 .W3",
+ "url": "https://www.loc.gov/item/2003626426/",
+ "title": "Universalis Cosmographia (the Waldseemüller Map)",
+ "catalogue_title": "Universalis cosmographia secundum Ptholomaei traditionem et Americi Vespucii alioru[m]que lustrationes",
+ "date": "1507",
+ "y0": 1507,
+ "y1": 1507,
+ "tech": "woodcut on twelve sheets, 128 x 233 cm",
+ "dept": "Geography and Map Division",
+ "creators": [
+  {
+   "description": "Waldseemüller, Martin, 1470-1519"
+  }
+ ],
+ "rights": "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise. Credit Line: Library of Congress, Geography and Map Division. More about Copyright and other Restrictions. For guidance about compiling full citations consult Citing Primary Sources.",
+ "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3200:g3200:ct000725C/full/!4000,4000/0/default.jpg",
+ "crop": [
+  0.0,
+  0.0,
+  1.0,
+  1.0
+ ],
+ "retrieved": "2026-12-24"
+}
