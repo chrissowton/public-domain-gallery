@@ -1,0 +1,43 @@
+{
+ "id": "LCM14",
+ "src": "loc",
+ "museum": "Library of Congress",
+ "acc": "G9112.G8 1768 .F7",
+ "url": "https://www.loc.gov/item/88696412/",
+ "title": "Chart of the Gulf Stream",
+ "catalogue_title": "[Franklin-Folger chart of the Gulf Stream]",
+ "date": "1768",
+ "y0": 1768,
+ "y1": 1768,
+ "tech": "printed sea chart with the Gulf Stream overprinted, 87 x 97 cm",
+ "dept": "Geography and Map Division",
+ "creators": [
+  {
+   "description": "Franklin, Benjamin, 1706-1790"
+  },
+  {
+   "description": "Folger, Timothy"
+  },
+  {
+   "description": "Wright, Edward, 1558?-1615"
+  },
+  {
+   "description": "Halley, Edmond, 1656-1742"
+  },
+  {
+   "description": "Moll, Herman, -1732"
+  },
+  {
+   "description": "Jno. Mount and Tho. Page"
+  }
+ ],
+ "rights": "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise. Credit Line: Library of Congress, Geography and Map Division. More about Copyright and other Restrictions. For guidance about compiling full citations consult Citing Primary Sources.",
+ "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd9:g9112:g9112g:ct000753/full/!4000,4000/0/default.jpg",
+ "crop": [
+  0.008,
+  0.01,
+  0.992,
+  0.988
+ ],
+ "retrieved": "2026-12-24"
+}
