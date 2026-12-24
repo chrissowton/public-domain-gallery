@@ -1,0 +1,34 @@
+{
+ "id": "LCM06",
+ "src": "loc",
+ "museum": "Library of Congress",
+ "acc": "G3200 1579 .O7",
+ "url": "https://www.loc.gov/item/2017585794/",
+ "title": "Typus Orbis Terrarum",
+ "catalogue_title": "Typvs orbis terrarvm",
+ "date": "c. 1579",
+ "y0": 1579,
+ "y1": 1579,
+ "tech": "engraved world map from the atlas Theatrum Orbis Terrarum, 25 x 50 cm",
+ "dept": "Geography and Map Division",
+ "creators": [
+  {
+   "description": "Ortelius, Abraham, 1527-1598, cartographer"
+  },
+  {
+   "description": "Hogenberg, Frans, approximately 1539-1590, engraver"
+  },
+  {
+   "description": "Ortelius, Abraham, 1527-1598"
+  }
+ ],
+ "rights": "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise. Credit Line: Library of Congress, Geography and Map Division. More about Copyright and other Restrictions. For guidance about compiling full citations consult Citing Primary Sources.",
+ "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3200:g3200:ct007008/full/!4000,4000/0/default.jpg",
+ "crop": [
+  0.03,
+  0.078,
+  0.945,
+  0.895
+ ],
+ "retrieved": "2026-12-24"
+}
