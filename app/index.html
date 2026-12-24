@@ -582,6 +582,17 @@ body.showVisit #visit{display:flex}
 <style id="uiPhone">
 #lcTog{position:absolute;left:12px;top:12px;z-index:3;min-height:44px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:rgba(20,17,13,.85);color:var(--ink);font-size:14px;font-weight:600}
 #lcTog:hover{border-color:var(--gilt)}
+/* previous / next: steps through the works in the order Browse artworks is showing them (filters, search and sort included) */
+#lcNav{position:absolute;top:12px;left:50%;transform:translateX(-50%);z-index:3;display:flex;align-items:center;gap:2px;padding:3px;border-radius:12px;border:1px solid var(--line);background:rgba(20,17,13,.88);cursor:default}#lcNav[hidden]{display:none}
+#lcNav button{min-height:38px;min-width:40px;padding:0 12px;border:0;border-radius:9px;background:transparent;color:var(--ink);font-size:14px;font-weight:600;white-space:nowrap}#lcNav button:hover:not(:disabled){background:rgba(212,171,85,.18);color:var(--gilt)}#lcNav button:disabled{opacity:.3;cursor:default}
+#lcPos{padding:0 8px;font-size:13px;color:var(--mute);white-space:nowrap;font-variant-numeric:tabular-nums}
+@media(max-width:700px){#lcNav button span{display:none}#lcNav button{padding:0 8px;font-size:20px}#lcPos{padding:0 2px;font-size:12.5px}}
+/* the work hangs in a gilt frame (rings of shadow, so the picture and its markers keep their size); sculptures have none */
+#lcWrap.fr{box-shadow:0 0 0 calc(var(--fr)*.1) #1d1407,0 0 0 calc(var(--fr)*.28) #dcc07a,0 0 0 calc(var(--fr)*.38) #7d5f24,0 0 0 calc(var(--fr)*.78) #b8913f,0 0 0 calc(var(--fr)*.9) #e2c986,0 0 0 var(--fr) #4f3a13,0 calc(var(--fr)*1.4) calc(var(--fr)*3) calc(var(--fr)*.6) rgba(0,0,0,.75)}
+/* tidy: the four actions sit in an even grid, and on small screens the tools are icons so nothing overlaps Hang */
+#lcAct{display:grid;grid-template-columns:1fr 1fr;gap:8px;max-width:440px}#lcAct button{padding:0 8px;white-space:nowrap}#lcAct>button:last-of-type:nth-of-type(odd){grid-column:1/-1}
+@media(max-width:900px){#lc #lcTools{right:auto}#lc #lcTools button,#lc #lcTools button:nth-child(-n+2){flex:0 0 auto;padding:0 12px}}
+@media(max-width:560px){#lc #lcTools #lcReset,#lc #lcTools #lcSpots,#lc #lcTools #lcMag{font-size:0!important;flex:0 0 42px;padding:0!important}#lcReset::before{content:"↺";font-size:19px}#lcSpots::before{content:"✦";font-size:17px}#lcMag::before{content:"🔍";font-size:16px}#lcSpots[aria-pressed="false"]::before{opacity:.35}#lcSpots[aria-pressed="true"],#lcMag[aria-pressed="true"]{border-color:var(--gilt)}}
 #lc.min{grid-template-columns:minmax(0,1fr)!important;grid-template-rows:minmax(0,1fr)!important}
 #lc.min #lcSide{display:none}
 @media(max-width:900px){#lcTools{left:8px;right:8px;gap:4px}#lcTools button{flex:1 1 auto;white-space:nowrap;font-size:13px;padding:0 6px;min-width:40px}#lcTools button:nth-child(-n+2){flex:0 0 42px;font-size:18px}}
@@ -667,6 +678,8 @@ header{flex-wrap:nowrap}
 #langW #langCode{font-size:14px;font-weight:600;color:var(--c)}
 #langW select{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;font-size:16px;border:0;background:transparent;min-height:0}
 #langW:focus-within{outline:2px solid var(--gilt);outline-offset:2px}
+/* reset symbol on the language button: shown while the page is translated, one press goes back to English */
+#langReset{position:relative;z-index:1;flex:none;width:24px;height:24px;min-height:0;padding:0;border:0;border-radius:50%;background:var(--c);color:#06212b;font-size:15px;font-weight:700;line-height:1;display:grid;place-items:center;cursor:pointer}#langReset[hidden]{display:none}#langReset:hover{background:#fff}#langW.tr{padding-left:7px}
 /* second row: search, filters, sort, reset, timeline at the far right */
 #fwTy{--c:#4fb3a9}#fwMv{--c:#a58ae0}#fwAr{--c:#e8847a}#ordW{--c:#e0b84f}#fTl{--c:#7b93ee}#qw{--c:#d4ab55}
 .fw .msb::before{display:inline-block;margin-right:7px;color:var(--c)}
@@ -716,13 +729,15 @@ header .btn{white-space:nowrap}#tabs{flex:none}
  #acctBtn{font-size:0!important;padding:0 10px!important;min-height:40px}#acctBtn::before{content:"👤";font-size:16px}
  body.showPlan header{flex-wrap:wrap}
 }
-/* gallery badge: the tile is in a gallery the visitor has made; a number inside shows how many */
-.tile .gbadge{position:absolute;top:6px;left:6px;width:30px;height:30px;display:block;filter:drop-shadow(0 1px 2px rgba(0,0,0,.6));pointer-events:auto}
+/* My account is the last control in the header. Where the header wraps (Design on narrower screens), Share and Walk through
+   drop to the next row so that My account stays at the top right. */
+@media(max-width:1179px){#shareBtn,#walkBtn{order:2}}
+/* gallery badge: the tile is in a gallery the visitor has made; the number inside always says how many (the room is not shown) */
+.tile .gbadge{position:absolute;top:6px;left:6px;width:34px;height:34px;display:block;filter:drop-shadow(0 1px 2px rgba(0,0,0,.6));pointer-events:auto}
 .tile .gbadge svg{width:100%;height:100%;display:block}
 .tile .gbadge .gr{fill:#d4ab55}.tile .gbadge .gb{fill:#1b1812;stroke:#d4ab55;stroke-width:1.6}.tile .gbadge .gc{stroke:#d4ab55;stroke-width:2.6;stroke-linecap:round;fill:none}
-.tile .gbadge text{fill:#f6e6b4;font:700 13px/1 "Instrument Sans",system-ui,sans-serif}
-.tile .gbadge~.badge{left:42px}
-.tile .gbadge~.mineb{top:40px}
+.tile .gbadge text{fill:#f6e6b4;font:700 14px/1 "Instrument Sans",system-ui,sans-serif}
+.tile .gbadge~.mineb{top:44px}
 </style>
 <div id="app">
  <header>
@@ -731,7 +746,7 @@ header .btn{white-space:nowrap}#tabs{flex:none}
   <div class="sp"></div>
   <button class="btn hbtn" id="fAddMy" type="button" title="Upload a picture of your own to your account. A person checks it first and it is private to you."><span aria-hidden="true">⬆</span> <span class="hl">Upload</span></button>
   <button class="btn hbtn" id="fSafe" type="button" aria-pressed="false" title="Safe search hides nude and explicit works.">🛡</button>
-  <label class="btn hbtn" id="langW" title="Language: translate the page"><span aria-hidden="true">🌐</span> <span id="langCode">Eng</span><select id="langSel" aria-label="Language"></select></label>
+  <label class="btn hbtn notranslate" id="langW" translate="no" title="Language: translate the page"><span id="langIco" aria-hidden="true">🌐</span><button type="button" id="langReset" class="notranslate" hidden title="Back to English" aria-label="Back to English">↺</button> <span id="langCode">Eng</span><select id="langSel" aria-label="Language"></select></label>
   <button class="btn" id="shareBtn" disabled>Share</button>
   <button class="btn main" id="walkBtn" disabled>Walk through ›</button>
  </header>
@@ -855,7 +870,7 @@ header .btn{white-space:nowrap}#tabs{flex:none}
 
 <div id="lc" role="dialog" aria-modal="true" aria-label="Look closer">
  <div id="lcStage"><div id="lcWrap"><img id="lcImg" alt=""><div id="lcRing" class="ring"></div><div id="lcMk"></div></div>
-  <svg id="lcLines" aria-hidden="true"></svg><div id="lcLab"></div><div id="lcHang"><button id="lcOff" hidden>− Take down</button><button id="lcAdd" hidden></button></div><div id="lcMagG"><button id="lcMagOff" type="button" style="width:auto;border-radius:999px;padding:0 14px;font-size:14px;background:var(--gilt);color:#1a140c;border-color:var(--gilt)">✕ Turn magnifier off</button><span>Size</span><button id="lcMagMinus" aria-label="Smaller magnifier">−</button><input id="lcMagSz" type="range" min="90" max="500" step="5" aria-label="Magnifier size"><button id="lcMagPlus" aria-label="Larger magnifier">+</button><span>Strength</span><button id="lcStrMinus" aria-label="Weaker">−</button><input id="lcMagZ" type="range" min="1.5" max="10" step="0.1" aria-label="Magnifier strength"><button id="lcStrPlus" aria-label="Stronger">+</button></div><button type="button" id="lcTog" aria-pressed="false" aria-controls="lcSide">▾ Hide text</button><div id="lcTools"><button id="lcIn" aria-label="Zoom in">+</button><button id="lcOut" aria-label="Zoom out">−</button><button id="lcReset" aria-label="Back to the default view" title="Back to the default view: whole painting, markers on, magnifier off" style="font-size:14px;padding:0 12px">↺ Reset</button><button id="lcSpots" aria-pressed="true" style="font-size:14px;padding:0 12px">✦ Markers on</button><button id="lcMag" aria-pressed="false" style="font-size:14px;padding:0 12px" title="Magnifying glass: move it over the painting. Scroll to change the strength.">🔍 Magnify</button></div></div>
+  <svg id="lcLines" aria-hidden="true"></svg><div id="lcLab"></div><div id="lcHang"><button id="lcOff" hidden>− Take down</button><button id="lcAdd" hidden></button></div><div id="lcMagG"><button id="lcMagOff" type="button" style="width:auto;border-radius:999px;padding:0 14px;font-size:14px;background:var(--gilt);color:#1a140c;border-color:var(--gilt)">✕ Turn magnifier off</button><span>Size</span><button id="lcMagMinus" aria-label="Smaller magnifier">−</button><input id="lcMagSz" type="range" min="90" max="500" step="5" aria-label="Magnifier size"><button id="lcMagPlus" aria-label="Larger magnifier">+</button><span>Strength</span><button id="lcStrMinus" aria-label="Weaker">−</button><input id="lcMagZ" type="range" min="1.5" max="10" step="0.1" aria-label="Magnifier strength"><button id="lcStrPlus" aria-label="Stronger">+</button></div><button type="button" id="lcTog" aria-pressed="false" aria-controls="lcSide">▾ Hide text</button><div id="lcNav" hidden><button type="button" id="lcPrev" title="Previous work, in the order of Browse artworks (Page Up)" aria-label="Previous work">‹<span> Previous</span></button><span id="lcPos" aria-live="polite"></span><button type="button" id="lcNext" title="Next work, in the order of Browse artworks (Page Down)" aria-label="Next work"><span>Next </span>›</button></div><div id="lcTools"><button id="lcIn" aria-label="Zoom in">+</button><button id="lcOut" aria-label="Zoom out">−</button><button id="lcReset" aria-label="Back to the default view" title="Back to the default view: whole painting, markers on, magnifier off" style="font-size:14px;padding:0 12px">↺ Reset</button><button id="lcSpots" aria-pressed="true" style="font-size:14px;padding:0 12px">✦ Markers on</button><button id="lcMag" aria-pressed="false" style="font-size:14px;padding:0 12px" title="Magnifying glass: move it over the painting. Scroll to change the strength.">🔍 Magnify</button></div></div>
  <div id="lcLoupe" aria-hidden="true"></div>
  <aside id="lcSide"><button id="lcX" aria-label="Close">×</button><div id="lcInfo"></div></aside>
 </div>
@@ -1095,7 +1110,7 @@ document.addEventListener("click",e=>{const b=e.target.closest("[data-lcgo]");if
 // ---------- look closer viewer ----------
 const LC={id:null,k:1,X:0,Y:0,bw:0,bh:0,sel:-1},LM={on:false,z:3,size:230};
 const lcLW=()=>Math.round(Math.min(210,Math.max(160,$("lcStage").clientWidth*.19)));
-function lcLayout(){const st=$("lcStage"),SW=st.clientWidth,SH=st.clientHeight-(innerWidth<=900?116:0),r=BY[LC.id],ar=r.ar||1;const res=(NOTES[LC.id]&&NOTES[LC.id].spots.length&&innerWidth>900)?2*(lcLW()+26):0;let bw=Math.min(SW*.92,SW-res),bh=bw/ar;if(bh>SH*.9){bh=SH*.9;bw=bh*ar}LC.bw=bw;LC.bh=bh;LC.SW=SW;LC.SH=SH;LC.T=innerWidth<=900?52:0;const w=$("lcWrap");w.style.width=bw+"px";w.style.height=bh+"px"}
+function lcLayout(){const st=$("lcStage"),SW=st.clientWidth,SH=st.clientHeight-(innerWidth<=900?116:0),r=BY[LC.id],ar=r.ar||1;const res=(NOTES[LC.id]&&NOTES[LC.id].spots.length&&innerWidth>900)?2*(lcLW()+26):0;const F=r.sc?0:Math.round(Math.max(9,Math.min(22,Math.min(SW,SH)*.028))),mh=(innerWidth<=900?SH*.94:SH-132)-2*F;let bw=Math.min(SW*.92,SW-res)-2*F,bh=bw/ar;if(bh>mh){bh=mh;bw=bh*ar}LC.bw=bw;LC.bh=bh;LC.SW=SW;LC.SH=SH;LC.T=innerWidth<=900?52:0;const w=$("lcWrap");w.style.width=bw+"px";w.style.height=bh+"px";w.classList.toggle("fr",F>0);w.style.setProperty("--fr",F+"px")}
 function lcHi(){const r=BY[LC.id];if(LC.hi||!r||!r.f||(LC.k<2.2&&!LM.on))return;LC.hi=true;const id=LC.id,im=new Image();im.referrerPolicy="no-referrer";im.onload=()=>{if(LC.id===id&&im.naturalWidth>1900)$("lcImg").src=im.src};im.onerror=()=>{};try{im.src=hiURL(r)}catch(e){}}
 let lcT;
 function lcLabels(){
@@ -1106,7 +1121,7 @@ function lcLabels(){
  const vis=pts.map(m=>m.x>=-20&&m.y>=-20&&m.x<=SW+20&&m.y<=SH+20);els.forEach((e,i)=>{e.style.display=vis[i]?"":"none"});
  for(const side of [0,1]){
   const idx=els.map((e,i)=>i).filter(i=>vis[i]&&(pts[i].x<SW/2?0:1)===side).sort((a,b)=>pts[a].y-pts[b].y);
-  const hs=idx.map(i=>els[i].offsetHeight),ys=idx.map((i,k)=>Math.max(12,Math.min(SH-78-hs[k],pts[i].y-Math.min(hs[k],44)/2)));
+  const hs=idx.map(i=>els[i].offsetHeight),ys=idx.map((i,k)=>Math.max(66,Math.min(SH-78-hs[k],pts[i].y-Math.min(hs[k],44)/2)));
   for(let k=1;k<idx.length;k++)ys[k]=Math.max(ys[k],ys[k-1]+hs[k-1]+8);
   for(let k=idx.length-2;k>=0;k--)ys[k]=Math.min(ys[k],ys[k+1]-hs[k]-8);
   idx.forEach((i,k)=>{const e=els[i];e.style.top=ys[k]+"px";e.style.left=side?"auto":"14px";e.style.right=side?"14px":"auto";pos[i]={side,y:ys[k]}})}
@@ -1179,10 +1194,16 @@ function lcInfoHTML(id){const r=BY[id],n=NOTES[id],life=(r.ab||r.ad)?` (${esc(r.
 function lcMarkers(){const n=NOTES[LC.id];
  $("lcMk").innerHTML=n?n.spots.map((sp,i)=>`<button class="mk" data-i="${i}" style="left:${sp.x*100}%;top:${sp.y*100}%" aria-label="${esc(sp.t)}">${i+1}</button>`).join(""):"";
  $("lcLab").innerHTML=(n&&innerWidth>900)?n.spots.map((sp,i)=>`<button class="lclab" data-i="${i}"><i>${i+1}</i><b>${esc(sp.t||"Hotspot "+(i+1))}</b><span>${esc(sp.d)}${nxBtn(i,n.spots.length)}</span></button>`).join(""):"";$("lcLines").innerHTML=""}
-function lcRender(){$("lcInfo").innerHTML=lcInfoHTML(LC.id);lcMarkers();updFavBtn();if($("lc").classList.contains("show")){lcLayout()}}
+/* Previous / Next follow the list Browse artworks is showing (gridList: its filters, search and sort). A work opened from
+   somewhere else that is not in that list has no neighbours, so the buttons are hidden; they are also hidden while editing notes. */
+const lcIdx=()=>LC.id?gridList.findIndex(r=>r.id===LC.id):-1;
+function lcNavUpd(){const i=lcIdx(),N=gridList.length,on=i>=0&&N>1&&!EDIT;$("lcNav").hidden=!on;if(!on)return;$("lcPrev").disabled=i<=0;$("lcNext").disabled=i>=N-1;$("lcPos").textContent=`${(i+1).toLocaleString("en")} of ${N.toLocaleString("en")}`}
+function lcGo(d){if(EDIT)return;const i=lcIdx(),r=i<0?null:gridList[i+d];if(!r)return;openLC(r.id,-1);const b=$(d>0?"lcNext":"lcPrev");(b.disabled?$(d>0?"lcPrev":"lcNext"):b).focus()}
+$("lcPrev").onclick=()=>lcGo(-1);$("lcNext").onclick=()=>lcGo(1);
+function lcRender(){$("lcInfo").innerHTML=lcInfoHTML(LC.id);lcMarkers();updFavBtn();lcNavUpd();if($("lc").classList.contains("show")){lcLayout()}}
 function openLC(id,spot){const r=BY[id];if(!r)return;if(!NOTESOK){whenNotes().then(()=>openLC(id,spot));return}$("lc").classList.add("show");if(LM.on)lcMagSet(false);if(EDIT&&EDIT.id!==id)EDIT=null;PLACE=-1;LC.id=id;LC.hi=false;syncNote(id);hideTip();
  $("lcImg").src=TH[id]||"";const big=new Image();big.onload=()=>{if(LC.id===id)$("lcImg").src=big.src};imgURL(id).then(u=>{if(u)big.src=u});
- $("lcInfo").innerHTML=lcInfoHTML(id);lcMarkers();
+ $("lcInfo").innerHTML=lcInfoHTML(id);lcMarkers();lcNavUpd();
  $("lc").classList.add("show");setSpots(SPOTS);lcLayout();lcFit(false);$("lcRing").classList.remove("show");if(spot>=0)setTimeout(()=>lcSel(spot),60);else LC.sel=-1;$("lcX").focus()}
 function lcEditorHTML(){const d=EDIT.draft;
  return `<div class="edit"><div class="studt">Studio: your own version</div><p>Your changes are saved in this browser. The standard notes are never changed.</p>
@@ -1214,7 +1235,7 @@ $("lcInfo").addEventListener("click",e=>{const t=e.target;
  if(t.closest("#edSave")){const id=EDIT.id,o=cleanStudio(d);try{localStorage.setItem("gm-studio-name",(d.author||"").slice(0,40))}catch(x){}
   if(!o){toast("Add some text or a hotspot first.");return}STUDIO[id]=o;saveStudio();VIEWSTD.delete(id);lcEdEnd();toast("Saved to your studio");renderGrid()}});
 {let dn=null;const st=$("lcStage");st.addEventListener("pointerdown",e=>{dn={x:e.clientX,y:e.clientY}},true);
- st.addEventListener("click",e=>{if(!EDIT||PLACE<0||!dn||Math.hypot(e.clientX-dn.x,e.clientY-dn.y)>6||e.target.closest("#lcTools,#lcHang,#lcMagG,#lcTog,.lclab"))return;
+ st.addEventListener("click",e=>{if(!EDIT||PLACE<0||!dn||Math.hypot(e.clientX-dn.x,e.clientY-dn.y)>6||e.target.closest("#lcTools,#lcHang,#lcMagG,#lcTog,#lcNav,.lclab"))return;
   const r=$("lcImg").getBoundingClientRect(),sp=EDIT.draft.spots[PLACE];if(!sp)return;if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)return;
   sp.x=+((e.clientX-r.left)/r.width).toFixed(4);sp.y=+((e.clientY-r.top)/r.height).toFixed(4);const i=PLACE;PLACE=-1;lcEdRefresh(true);lcSel(i,false)})}
 function closeLC(){EDIT=null;PLACE=-1;$("lc").classList.remove("placing");$("lcRing").classList.remove("show");if(LM.on)lcMagSet(false);$("lc").classList.remove("show");LC.id=null;$("lcLab").innerHTML="";$("lcLines").innerHTML=""}
@@ -1280,10 +1301,10 @@ $("lcMagSz").oninput=()=>{LM.size=+$("lcMagSz").value};$("lcMagZ").oninput=()=>{
 $("lcMagMinus").onclick=()=>{LM.size=Math.max(90,LM.size-30);lcMagUI()};$("lcMagPlus").onclick=()=>{LM.size=Math.min(500,LM.size+30);lcMagUI()};
 $("lcStrMinus").onclick=()=>{LM.z=Math.max(1.5,+(LM.z-.5).toFixed(1));lcMagUI()};$("lcStrPlus").onclick=()=>{LM.z=Math.min(10,+(LM.z+.5).toFixed(1));lcMagUI()};
 {const st=$("lcStage"),pts=new Map();let last=null,pinch=null;
- st.addEventListener("pointermove",e=>{if(LM.on){if(e.target.closest("#lcMagG,#lcTools,#lcHang,#lcTog"))$("lcLoupe").classList.remove("show");else lcLoupeAt(e.clientX,e.clientY,e.pointerType!=="mouse")}});st.addEventListener("pointerdown",e=>{if(LM.on&&!e.target.closest("#lcTools,#lcMagG,#lcHang,#lcTog")&&!e.target.closest(".mk"))lcLoupeAt(e.clientX,e.clientY,e.pointerType!=="mouse")});
+ st.addEventListener("pointermove",e=>{if(LM.on){if(e.target.closest("#lcMagG,#lcTools,#lcHang,#lcTog,#lcNav"))$("lcLoupe").classList.remove("show");else lcLoupeAt(e.clientX,e.clientY,e.pointerType!=="mouse")}});st.addEventListener("pointerdown",e=>{if(LM.on&&!e.target.closest("#lcTools,#lcMagG,#lcHang,#lcTog,#lcNav")&&!e.target.closest(".mk"))lcLoupeAt(e.clientX,e.clientY,e.pointerType!=="mouse")});
  st.addEventListener("pointerleave",()=>$("lcLoupe").classList.remove("show"));st.addEventListener("pointerup",e=>{if(LM.on&&e.pointerType!=="mouse")$("lcLoupe").classList.remove("show")});
  st.addEventListener("wheel",e=>{e.preventDefault();if(LM.on){if(e.shiftKey)LM.size=Math.max(110,Math.min(480,LM.size-e.deltaY*.4));else LM.z=Math.max(1.5,Math.min(10,LM.z*Math.exp(-e.deltaY*.0015)));lcLoupeAt(e.clientX,e.clientY);lcMagUI();return}const b=st.getBoundingClientRect();lcZoom(Math.exp(-e.deltaY*.0015),e.clientX-b.left,e.clientY-b.top)},{passive:false});
- st.addEventListener("pointerdown",e=>{if(LM.on||e.target.closest(".mk")||e.target.closest("#lcTools,#lcHang,#lcMagG,#lcTog")||e.target.closest(".lclab"))return;st.setPointerCapture(e.pointerId);pts.set(e.pointerId,{x:e.clientX,y:e.clientY});st.classList.add("drag");$("lcWrap").classList.remove("anim");
+ st.addEventListener("pointerdown",e=>{if(LM.on||e.target.closest(".mk")||e.target.closest("#lcTools,#lcHang,#lcMagG,#lcTog,#lcNav")||e.target.closest(".lclab"))return;st.setPointerCapture(e.pointerId);pts.set(e.pointerId,{x:e.clientX,y:e.clientY});st.classList.add("drag");$("lcWrap").classList.remove("anim");
   if(pts.size===2){const [a,b]=[...pts.values()];pinch={d:Math.hypot(a.x-b.x,a.y-b.y)}}});
  st.addEventListener("pointermove",e=>{if(!pts.has(e.pointerId))return;const p=pts.get(e.pointerId),dx=e.clientX-p.x,dy=e.clientY-p.y;pts.set(e.pointerId,{x:e.clientX,y:e.clientY});
   if(pts.size===2&&pinch){const [a,b]=[...pts.values()],d=Math.hypot(a.x-b.x,a.y-b.y),r=st.getBoundingClientRect();lcZoom(d/pinch.d,(a.x+b.x)/2-r.left,(a.y+b.y)/2-r.top);pinch.d=d}
@@ -1293,6 +1314,7 @@ $("lcStrMinus").onclick=()=>{LM.z=Math.max(1.5,+(LM.z-.5).toFixed(1));lcMagUI()}
 addEventListener("resize",()=>{if(LC.id){lcLayout();lcSel(LC.sel,false)}});
 addEventListener("keydown",e=>{if(!LC.id)return;const n=NOTES[LC.id],hmOpen=$("hm").classList.contains("show");if(e.key==="Escape"){if(hmOpen)closeHM();else if(LM.on)lcMagSet(false);else closeLC();e.stopPropagation()}
  else if(hmOpen||e.target.closest&&e.target.closest("input,select,textarea")){}
+ else if(e.key==="PageDown"||e.key==="PageUp"){e.preventDefault();lcGo(e.key==="PageDown"?1:-1)}
  else if(n&&n.spots.length&&(e.key==="ArrowRight"||e.key==="ArrowDown")){e.preventDefault();lcSel((LC.sel+1)%n.spots.length)}
  else if(n&&n.spots.length&&(e.key==="ArrowLeft"||e.key==="ArrowUp")){e.preventDefault();lcSel(LC.sel<=0?n.spots.length-1:LC.sel-1)}},true);
 
@@ -1382,22 +1404,22 @@ addEventListener("resize",()=>{if($("tlBox").clientWidth)renderTimeline()});
 $("tlReset").onclick=()=>{F.y0=F.y1=null;refresh()};
 // selects, toggles
 // multi-select dropdowns: ticking several values in one list matches any of them; different lists are combined
-const MSKEYS={ty:["def","az","n"],mv:["def","az","n"],ar:["az","n"],kw:["az","n"]},MSKL={def:"Default order",az:"A–Z",n:"Number of works"},MSS={};
+const MSKEYS={ty:["n","az"],mv:["n","az"],ar:["n","az"],kw:["n","az"]},MSKL={az:"A–Z",n:"Number of works"},MSS={};   // every list opens on Count, largest first
 for(const k in MSKEYS)MSS[k]={key:MSKEYS[k][0],dir:1};
 function msSortUI(k){const S=MSS[k],P=$(MSK[k][1]);let h=P.querySelector(".mshead");if(!h){const q=P.querySelector(".msq");h=document.createElement("div");h.className="mshead";q.replaceWith(h);h.appendChild(q);
   const a=document.createElement("button");a.type="button";a.className="mss key";const d=document.createElement("button");d.type="button";d.className="mss dir";h.append(a,d);
   a.onclick=()=>{const K=MSKEYS[k];S.key=K[(K.indexOf(S.key)+1)%K.length];S.dir=1;msSortUI(k);msList(k)};
   d.onclick=()=>{S.dir=-S.dir;msSortUI(k);msList(k)}}
  const a=h.querySelector(".key"),d=h.querySelector(".dir"),num=S.key==="n";
- a.textContent=S.key==="n"?"Count":S.key==="az"?"A–Z":"Default";a.title="Sort this list by: "+MSKL[S.key]+". Press to change.";a.setAttribute("aria-label","Sort this list by "+MSKL[S.key]+". Press to change.");
- d.textContent=S.dir>0?"↓":"↑";const t=S.key==="n"?(S.dir>0?"Largest first":"Smallest first"):S.key==="az"?(S.dir>0?"A to Z":"Z to A"):(S.dir>0?"Normal direction":"Reversed");d.title=t+". Press to reverse.";d.setAttribute("aria-label",t+". Press to reverse.")}
+ a.textContent=S.key==="n"?"Count":"A–Z";a.title="Sort this list by: "+MSKL[S.key]+". Press to change.";a.setAttribute("aria-label","Sort this list by "+MSKL[S.key]+". Press to change.");
+ d.textContent=S.dir>0?"↓":"↑";const t=S.key==="n"?(S.dir>0?"Largest first":"Smallest first"):(S.dir>0?"A to Z":"Z to A");d.title=t+". Press to reverse.";d.setAttribute("aria-label",t+". Press to reverse.")}
 const MSK={ty:["fTy","pTy","fwTy"],mv:["fMv","pMv","fwMv"],ar:["fAr","pAr","fwAr"],kw:["fKw","pKw","fwKw"]},MSI={},MSALL={};
 function msLabel(k){const v=F[k];return !v.length?MSALL[k]:(k==="ar"?artLabel(v[0]):k==="mv"?mvName(v[0]):v[0])+(v.length>1?` +${v.length-1}`:"")}
 function setMS(k,all,items){MSALL[k]=all;MSI[k]=items;const b=$(MSK[k][0]);b.textContent=msLabel(k);b.classList.toggle("on",F[k].length>0);b.title=F[k].length>1?F[k].map(v=>k==="ar"?artLabel(v):k==="mv"?mvName(v):v).join(", "):"";if(!$(MSK[k][1]).hidden)msList(k)}
 function msList(k){const P=$(MSK[k][1]),q=P.querySelector(".msq").value.trim().toLowerCase(),L=P.querySelector(".msl"),st=L.scrollTop;
  let rows=(MSI[k]||[]).filter(([v,l])=>!q||l.toLowerCase().includes(q));
  {const S=MSS[k],cmp=(a,b)=>a[1].localeCompare(b[1],"en",{sensitivity:"base"});
-  if(S.key==="az")rows=rows.slice().sort(cmp);else if(S.key==="n")rows=rows.slice().sort((a,b)=>b[2]-a[2]||cmp(a,b));
+  if(S.key==="az")rows=rows.slice().sort(cmp);else rows=rows.slice().sort((a,b)=>b[2]-a[2]||cmp(a,b));
   if(S.dir<0)rows=rows.slice().reverse()}
  L.innerHTML=(F[k].length?`<div class="msh">${F[k].length} selected. Tick more to add to them.</div>`:`<div class="msh">Tick one or more.</div>`)+rows.map(([v,l,n])=>`<label class="mso${n?"":" zero"}"><input type="checkbox" value="${esc(v)}"${F[k].includes(v)?" checked":""}><span>${esc(l)}</span><em>${n}</em></label>`).join("")||`<div class="msh">Nothing matches.</div>`;L.scrollTop=st}
 function msOpen(k,on){for(const j in MSK){const P=$(MSK[j][1]);const o=j===k&&on;P.hidden=!o;$(MSK[j][0]).setAttribute("aria-expanded",o)}if(on){msList(k);const q=$(MSK[k][1]).querySelector(".msq");if(innerWidth>700)q.focus()}}
@@ -1484,8 +1506,8 @@ function renderChips(){}
 /* which of the visitor's own galleries each painting hangs in (for the badge at the top left of a tile) */
 let GMAP=new Map();
 function galMap(){GMAP=new Map();GALS.forEach((g,i)=>{if(!g||!g.rooms)return;const seen=new Set();for(const R of g.rooms)for(const id of R.items||[])if(!seen.has(id)){seen.add(id);(GMAP.get(id)||GMAP.set(id,[]).get(id)).push(gname(g,i))}})}
-function galBadge(id){const L=GMAP.get(id);if(!L)return"";const n=L.length,t=(n===1?"In your gallery: ":"In "+n+" of your galleries: ")+L.join(", ");return `<span class="gbadge" role="img" aria-label="${esc(t)}" title="${esc(t)}"><svg viewBox="0 0 32 32" aria-hidden="true"><path class="gr" d="M16 2.5 30 11.5H2z"/><rect class="gb" x="3.5" y="13" width="25" height="16.5" rx="2"/>${n>1?`<text x="16" y="25.6" text-anchor="middle">${n>99?"99+":n}</text>`:`<path class="gc" d="M9.5 17v8M16 17v8M22.5 17v8"/>`}</svg></span>`}
-function tileHTML(r){const k=roomOfItem(r.id);return `<button class="tile${k>=0?" on":""}" data-id="${r.id}" aria-label="${esc(r.t)} by ${esc(r.a||"unknown artist")}${k>=0?", in room "+(k+1):""}"><div class="im"><img src="${th(r.id)}" alt="" loading="lazy" decoding="async"></div>${r.u?`<span class="mineb">Mine</span>`:""}${galBadge(r.id)}${k>=0?`<span class="badge">Room ${k+1}</span>`:""}<span class="fav${isFav(r.id)?" on":""}" data-fav="1" role="button" aria-pressed="${isFav(r.id)}" aria-label="${isFav(r.id)?"Remove from favourites":"Add to favourites"}" title="${isFav(r.id)?"Remove from favourites":"Add to favourites"}">${isFav(r.id)?"♥":"♡"}</span><span class="add" data-add="1" role="button" title="${k>=0?"Take down":"Hang in the selected room"}">${k>=0?"−":"+"}</span><span class="inf" data-inf="1" aria-hidden="true">i</span>${NOTES[r.id]?`<span class="lcb" data-lc="1" role="button" aria-label="Look closer">✦ ${NOTES[r.id].spots.length}</span>`:""}<b>${esc(r.t)}</b><small>${esc(r.a||"Unknown artist")}${r.yr<0?" · "+yrText(r.yr):r.y?" · "+esc(r.y):""}</small>${RECINFO.has(r.id)?`<small class="why">Matches: ${esc(RECINFO.get(r.id).join(", "))}</small>`:""}</button>`}
+function galBadge(id){const L=GMAP.get(id);if(!L)return"";const n=L.length,t=(n===1?"In 1 of your galleries: ":"In "+n+" of your galleries: ")+L.join(", ");return `<span class="gbadge" role="img" aria-label="${esc(t)}" title="${esc(t)}"><svg viewBox="0 0 32 32" aria-hidden="true"><path class="gr" d="M16 2.5 30 11.5H2z"/><rect class="gb" x="3.5" y="13" width="25" height="16.5" rx="2"/><text x="16" y="25.6" text-anchor="middle">${n>99?"99+":n}</text></svg></span>`}
+function tileHTML(r){const k=roomOfItem(r.id);return `<button class="tile${k>=0?" on":""}" data-id="${r.id}" aria-label="${esc(r.t)} by ${esc(r.a||"unknown artist")}${k>=0?", in the gallery you are designing":""}"><div class="im"><img src="${th(r.id)}" alt="" loading="lazy" decoding="async"></div>${r.u?`<span class="mineb">Mine</span>`:""}${galBadge(r.id)}<span class="fav${isFav(r.id)?" on":""}" data-fav="1" role="button" aria-pressed="${isFav(r.id)}" aria-label="${isFav(r.id)?"Remove from favourites":"Add to favourites"}" title="${isFav(r.id)?"Remove from favourites":"Add to favourites"}">${isFav(r.id)?"♥":"♡"}</span><span class="add" data-add="1" role="button" title="${k>=0?"Take down":"Hang in the selected room"}">${k>=0?"−":"+"}</span><span class="inf" data-inf="1" aria-hidden="true">i</span>${NOTES[r.id]?`<span class="lcb" data-lc="1" role="button" aria-label="Look closer">✦ ${NOTES[r.id].spots.length}</span>`:""}<b>${esc(r.t)}</b><small>${esc(r.a||"Unknown artist")}${r.yr<0?" · "+yrText(r.yr):r.y?" · "+esc(r.y):""}</small>${RECINFO.has(r.id)?`<small class="why">Matches: ${esc(RECINFO.get(r.id).join(", "))}</small>`:""}</button>`}
 // ---------- find by words ----------
 const norm=t=>String(t||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
 function corpus(r){if(r._c)return r._c;const n=NOTES[r.id]||{spots:[]};
@@ -2396,7 +2418,14 @@ $("wMus").onclick=()=>{if(MUS.mode==="off"){MUS.mode="goldberg-aria";musSync();t
 const LANGS=[["en","English"],["fr","Français"],["de","Deutsch"],["es","Español"],["it","Italiano"],["pt","Português"],["nl","Nederlands"],["ru","Русский"],["uk","Українська"],["pl","Polski"],["tr","Türkçe"],["ar","العربية"],["hi","हिन्दी"],["zh-CN","中文 (简体)"],["zh-TW","中文 (繁體)"],["ja","日本語"],["ko","한국어"],["el","Ελληνικά"],["sv","Svenska"],["cy","Cymraeg"]];
 let LANG="en",gtLoaded=false;
 $("langSel").innerHTML=`<option value="en">English</option>`+LANGS.slice(1).map(([c,n])=>`<option value="${c}">${n}</option>`).join("");
-function gtApply(force){const cb=document.querySelector(".goog-te-combo");if(!cb){setTimeout(()=>gtApply(force),300);return}
+/* Back to English means showing the original page again, not asking the widget to translate the translation into English
+   (that garbled names and titles). The widget's own "Show original" button does it; if it cannot be found, forget the
+   translation and load the page afresh. */
+function gtRestore(){try{const f=document.getElementById(":1.container")||document.querySelector("iframe.skiptranslate"),b=f&&f.contentDocument.getElementById(":1.restore");if(b){b.click();return true}}catch(e){}
+ if(/\btranslated-(ltr|rtl)\b/.test(document.documentElement.className)){for(const d of ["",";domain="+location.hostname,";domain=."+location.hostname.split(".").slice(-2).join(".")])document.cookie="googtrans=;expires=Thu, 01 Jan 1970 00:00:00 GMT;path=/"+d;location.reload()}return false}
+function gtApply(force,tries=0){if(LANG==="en"){gtRestore();return}const cb=document.querySelector(".goog-te-combo"),want=LANG;
+ // the widget's list of languages arrives a moment after the widget itself: wait for it, or the choice is silently dropped
+ if(!cb||![...cb.options].some(o=>o.value===want)){if(tries<100)setTimeout(()=>{if(LANG===want)gtApply(force,tries+1)},300);return}
  if(force&&cb.value===LANG){cb.value="";cb.dispatchEvent(new Event("change"));setTimeout(()=>{cb.value=LANG;cb.dispatchEvent(new Event("change"))},120);return}
  cb.value=LANG;cb.dispatchEvent(new Event("change"))}
 // Text that the app writes after the page was translated (painting pages, hotspot notes, tooltips) is sometimes missed by the
@@ -2404,7 +2433,8 @@ function gtApply(force){const cb=document.querySelector(".goog-te-combo");if(!cb
 function gtNudge(el){if(LANG==="en"||!gtLoaded)return;clearTimeout(gtNudge.t);gtNudge.t=setTimeout(()=>{if(LANG==="en")return;const miss=[...document.querySelectorAll("#lcInfo,#lcLab,#tip,#wDet,#lcMk")].some(e=>e.getClientRects().length>0&&e.textContent.trim().length>20&&!e.querySelector("font"));if(miss)gtApply(true)},1100)}
 {const mo=new MutationObserver(m=>gtNudge(m[0].target));for(const id of ["lcInfo","lcLab","tip","wDet"])mo.observe($(id),{childList:true})}
 const LCODE={en:"Eng",fr:"Fra",de:"Deu",es:"Esp",it:"Ita",pt:"Por",nl:"Ned",ru:"Rus",uk:"Ukr",pl:"Pol",tr:"Tür",ar:"عربي",hi:"हिन्दी","zh-CN":"中文","zh-TW":"繁體",ja:"日本語",ko:"한국어",el:"Ελλ",sv:"Sve",cy:"Cym"};
-function langLbl(){$("langCode").textContent=LCODE[LANG]||LANG}
+function langLbl(){$("langCode").textContent=LCODE[LANG]||LANG;const tr=LANG!=="en";$("langReset").hidden=!tr;$("langIco").hidden=tr;$("langW").classList.toggle("tr",tr)}
+$("langReset").onclick=e=>{e.preventDefault();e.stopPropagation();setLang("en")};
 function setLang(c){LANG=c;langLbl();$("langSel").value=c;$("wLangSel").value=c;document.documentElement.lang=c;if(c==="en"&&!gtLoaded)return;
  if(!gtLoaded){gtLoaded=true;const d=document.createElement("div");d.id="gt_el";document.body.appendChild(d);window.gtInit=()=>{new google.translate.TranslateElement({pageLanguage:"en",autoDisplay:false},"gt_el");gtApply()};const sc=document.createElement("script");sc.src="https://translate.google.com/translate_a/element.js?cb=gtInit";sc.onerror=()=>toast("Translation could not be loaded");document.head.appendChild(sc)}else gtApply()}
 $("langSel").onchange=()=>setLang($("langSel").value);$("wLangSel").innerHTML=$("langSel").innerHTML;$("wLangSel").value=LANG;$("wLangSel").onchange=()=>setLang($("wLangSel").value);
