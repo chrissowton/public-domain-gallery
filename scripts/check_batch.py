@@ -24,7 +24,7 @@ new = [p for p in cur if p["id"] not in oldids]
 errs, warns = [], []
 
 def year(s):
-    m = re.findall(r"\d{4}", str(s or ""))
+    m = re.findall(r"\d{3,4}", str(s or ""))  # three digits too, for first-millennium dates such as "c. 700"
     return int(m[0]) if m else None
 
 BAD = re.compile(r"wikipedia|pubhist|wikidata|\bAIC\b|\bI (was|am|have|think|see|saw|will|can|would)\b|\bwe\b|\blet's|catalogue says|according to the (museum|article)", re.I)
