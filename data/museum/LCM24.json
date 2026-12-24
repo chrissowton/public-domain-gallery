@@ -1,0 +1,31 @@
+{
+ "id": "LCM24",
+ "src": "loc",
+ "museum": "Library of Congress",
+ "acc": "G3201.S12 1595 .H6",
+ "url": "https://www.loc.gov/item/92680608/",
+ "title": "Vera Totius Expeditionis Nauticae (the Drake Broadside Map)",
+ "catalogue_title": "Vera totius expeditionis nauticæ : descriptio D. Franc. Draci",
+ "date": "c. 1595",
+ "y0": 1595,
+ "y1": 1595,
+ "tech": "hand-coloured engraved map, two hemispheres on a sheet 41 x 56 cm",
+ "dept": "Geography and Map Division",
+ "creators": [
+  {
+   "description": "Hondius, Jodocus, 1563-1612"
+  },
+  {
+   "description": "Power, Robert H."
+  }
+ ],
+ "rights": "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise. Credit Line: Library of Congress, Geography and Map Division. More about Copyright and other Restrictions. For guidance about compiling full citations consult Citing Primary Sources.",
+ "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3201:g3201s:ct000130/full/!4000,4000/0/default.jpg",
+ "crop": [
+  0,
+  0,
+  1,
+  1
+ ],
+ "retrieved": "2026-12-24"
+}

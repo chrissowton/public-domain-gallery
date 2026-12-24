@@ -1,0 +1,43 @@
+{
+ "id": "LCM28",
+ "src": "loc",
+ "museum": "Library of Congress",
+ "acc": "G9101.C842 1851 .M2",
+ "url": "https://www.loc.gov/item/2009575918/",
+ "title": "Trade Wind Chart of the Atlantic Ocean",
+ "catalogue_title": "Trade wind chart of the Atlantic Ocean",
+ "date": "1851",
+ "y0": 1851,
+ "y1": 1851,
+ "tech": "colour printed chart, 60 x 91 cm",
+ "dept": "Geography and Map Division",
+ "creators": [
+  {
+   "description": "Maury, Matthew Fontaine, 1806-1873"
+  },
+  {
+   "description": "Dehaven, E. J."
+  },
+  {
+   "description": "Morris, Charles, 1784-1856"
+  },
+  {
+   "description": "United States. Bureau of Ordnance and Hydrography"
+  },
+  {
+   "description": "United States. Hydrographic Office"
+  },
+  {
+   "description": "United States Naval Observatory"
+  }
+ ],
+ "rights": "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise. Credit Line: Library of Congress, Geography and Map Division. More about Copyright and other Restrictions. For guidance about compiling full citations consult Citing Primary Sources.",
+ "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd9:g9101:g9101c:ct009511/full/!4000,4000/0/default.jpg",
+ "crop": [
+  0.005,
+  0.015,
+  0.995,
+  0.985
+ ],
+ "retrieved": "2026-12-24"
+}

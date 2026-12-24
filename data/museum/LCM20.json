@@ -1,0 +1,31 @@
+{
+ "id": "LCM20",
+ "src": "loc",
+ "museum": "Library of Congress",
+ "acc": "G3804.N4:2M3 1811 .B7",
+ "url": "https://www.loc.gov/item/2005625335/",
+ "title": "Map of the City of New York and Island of Manhattan (the Commissioners' Plan)",
+ "catalogue_title": "This map of the city of New York and island of Manhattan, as laid out by the commissioners appointed by the legislature, April 3d, 1807 is respectfully dedicated to the mayor, aldermen and commonalty thereof",
+ "date": "1811",
+ "y0": 1811,
+ "y1": 1811,
+ "tech": "hand-coloured engraved map on six sheets, 58 x 228 cm",
+ "dept": "Geography and Map Division",
+ "creators": [
+  {
+   "description": "Bridges, William, -1814"
+  },
+  {
+   "description": "Maverick, Peter, 1780-1831"
+  }
+ ],
+ "rights": "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise. Credit Line: Library of Congress, Geography and Map Division. More about Copyright and other Restrictions. For guidance about compiling full citations consult Citing Primary Sources.",
+ "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd380:g3804:g3804n:ct000812/full/!4000,4000/0/default.jpg",
+ "crop": [
+  0.005,
+  0.02,
+  0.995,
+  0.98
+ ],
+ "retrieved": "2026-12-24"
+}
