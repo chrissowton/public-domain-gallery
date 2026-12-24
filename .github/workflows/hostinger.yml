@@ -43,17 +43,23 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install pillow
-      - name: Check the FTP login works (fail in the first minute, not after the build)
+      - name: Check the FTP login works (fail in the first minutes, not after the build)
         if: ${{ !inputs.zip_only }}
-        timeout-minutes: 3
+        timeout-minutes: 10
         env:
           H: ${{ secrets.HOSTINGER_FTP_HOST }}
           U: ${{ secrets.HOSTINGER_FTP_USER }}
           P: ${{ secrets.HOSTINGER_FTP_PASSWORD }}
         run: |
           sudo apt-get install -y lftp >/dev/null
-          timeout 120 lftp -u "$U","$P" -e "set ftp:ssl-force true; set ssl:check-hostname no; set net:max-retries 2; set net:timeout 20; set cmd:fail-exit true; cls -1; bye" "$H" >/dev/null || { echo "::error::Could not log in to the Hostinger FTP account (host, user or password secret wrong, or the host is down)."; exit 1; }
-          echo "FTP login works"
+          # The runner often cannot reach Hostinger for a minute or two, so try up to 5 times, 30 s apart.
+          for attempt in 1 2 3 4 5; do
+            if timeout 100 lftp -u "$U","$P" -e "set ftp:ssl-force true; set ssl:check-hostname no; set net:max-retries 2; set net:timeout 20; set cmd:fail-exit true; cls -1; bye" "$H" >/dev/null; then
+              echo "FTP login works (attempt $attempt)"; exit 0
+            fi
+            echo "FTP login attempt $attempt failed"; [ "$attempt" -lt 5 ] && sleep 30
+          done
+          echo "::error::Could not log in to the Hostinger FTP account after 5 tries (host, user or password secret wrong, or the host is down)."; exit 1
       - run: python scripts/build_pages.py
       - run: python scripts/check_site.py _site
       - name: Build search-engine pages (artists, paintings, sitemap, robots)
