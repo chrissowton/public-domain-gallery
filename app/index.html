@@ -296,7 +296,7 @@ body>*:not(#printSheet){display:none!important}
 #printSheet .ph{border-bottom:1.5pt solid #b08d3c;padding-bottom:2.5mm;margin-bottom:3mm}#printSheet h1{font:400 20pt/1.1 Georgia,serif;margin:0 0 1mm;color:#111}
 #printSheet .pw{font-size:11.5pt;color:#6b5320;font-weight:700}#printSheet .pme{font-size:9pt;color:#555}
 #printSheet .pimg{position:relative;width:max-content;max-width:100%;margin:0 auto 3.5mm}#printSheet .pimg img{display:block;max-width:100%;max-height:100mm}
-#printSheet .pk{position:absolute;width:5mm;height:5mm;margin:-2.5mm 0 0 -2.5mm;border-radius:50%;background:#b08d3c;color:#fff;border:.4mm solid #fff;font:700 7pt/4.2mm Arial,sans-serif;text-align:center}
+#printSheet .pmk{position:absolute;box-sizing:border-box;width:5mm;height:5mm;margin:-2.5mm 0 0 -2.5mm;border-radius:50%;background:#b08d3c;color:#fff;border:.4mm solid #fff;font:700 7pt/4.2mm Arial,sans-serif;text-align:center}
 #printSheet .pab{column-count:2;column-gap:7mm;margin-bottom:3mm}#printSheet .pab p{margin:0 0 1.6mm;text-align:justify;hyphens:auto}
 #printSheet .pn{list-style:none;margin:0;padding:2.5mm 0 0;border-top:.5pt solid #bbb;column-count:2;column-gap:7mm;font-size:.9em}
 #printSheet .pn li{display:grid;grid-template-columns:5mm 1fr;gap:1.5mm;break-inside:avoid;margin-bottom:1.8mm}#printSheet .pn i{font:700 7pt/4.4mm Arial,sans-serif;width:4.4mm;height:4.4mm;border-radius:50%;background:#b08d3c;color:#fff;text-align:center;font-style:normal;margin-top:.3mm}
@@ -535,8 +535,9 @@ body.showAcct #lib,body.showAcct #plan,body.showAcct #visit,body.showAcct #games
 body.showVisit #visit{display:flex}
 #vHero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;align-items:center;padding:34px max(3vw,18px) 26px;max-width:1500px;margin:0 auto;width:100%}
 .vk{font:600 13px/1 system-ui;letter-spacing:.18em;text-transform:uppercase;color:var(--gilt)}
-.vsur{min-height:58px;padding:0 38px;font-size:20px;font-weight:700;margin:0 0 18px;box-shadow:0 8px 24px rgba(0,0,0,.25)}
-#ig{max-width:1500px;margin:0 auto 26px;padding:20px max(3vw,18px);width:100%;box-sizing:border-box}#ig h3{font:400 clamp(24px,3vw,32px)/1.1 Georgia,"Iowan Old Style",serif;margin:0 0 8px}#ig .igp{color:var(--mute);margin:0 0 16px;max-width:70ch;line-height:1.5}
+#ig{max-width:1500px;margin:0 auto 26px;padding:8px max(3vw,18px);width:100%;box-sizing:border-box}#ig h3{font:400 clamp(24px,3vw,32px)/1.1 Georgia,"Iowan Old Style",serif;margin:0 0 12px}#ig .igp{color:var(--mute);margin:0 0 16px;max-width:70ch;line-height:1.5}
+.igbar{display:flex;gap:10px 12px;flex-wrap:wrap;align-items:center}#ig .igbar .igp{margin:0;flex:1 1 300px;font-size:14.5px}#igMore[aria-expanded=true]{border-color:var(--gilt)}#igMore[aria-expanded=true] .car{display:inline-block;transform:rotate(180deg)}#igMore.set{border-color:var(--gilt)}
+#igBox{margin-top:14px;padding:16px;border:1px solid var(--line);border-radius:12px;background:rgba(255,255,255,.03)}#igBox[hidden]{display:none}
 #vCatsWrap{max-width:1500px;margin:0 auto;padding:6px max(3vw,18px) 14px;width:100%;box-sizing:border-box}#vCatsWrap h3{font:400 clamp(22px,2.6vw,28px)/1.1 Georgia,"Iowan Old Style",serif;margin:0 0 12px}
 .igrow{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px}.igrow label{display:grid;gap:5px;font-size:13px;color:var(--mute)}.igrow select{min-height:46px;border-radius:10px;border:1px solid var(--line);background:var(--bg2);color:var(--ink);padding:0 10px;font-size:15px;min-width:0;width:100%}.igrow select.set{border-color:var(--gilt)}
 .igf{display:grid;gap:5px;font-size:13px;color:var(--mute);align-content:start;position:relative}.igms{position:relative}.igms summary{list-style:none;cursor:pointer;min-height:46px;display:flex;align-items:center;justify-content:space-between;gap:8px;border-radius:10px;border:1px solid var(--line);background:var(--bg2);color:var(--ink);padding:0 12px;font-size:15px}.igms summary::-webkit-details-marker{display:none}.igms summary::after{content:"▾";color:var(--mute)}.igms.set summary{border-color:var(--gilt)}.igms[open] summary{border-color:var(--gilt)}
@@ -752,11 +753,13 @@ header .btn{white-space:nowrap}#tabs{flex:none}
  </header>
  <main>
   <section id="visit" aria-label="Visit galleries">
-   <div id="vHero"><div class="vtxt"><span class="vk">makeyourown.gallery presents</span><h2>Step inside a gallery</h2><p>Thirty imaginary galleries, each hung with real public-domain paintings at their true sizes. Walk through one, or copy it into the designer and make it your own.</p><button class="btn main vsur" id="vSurprise" type="button">Surprise Me!</button></div><div class="vmos" id="vMos" aria-hidden="true"></div></div>
-   <section id="ig" aria-labelledby="igT"><h3 id="igT">Create an instant gallery</h3><p class="igp">Open any list and tick as many choices as you like, or leave it on Surprise Me! and a gallery is made for you from the whole collection. Each list only offers what still fits your other choices.</p>
+   <div id="vHero"><div class="vtxt"><span class="vk">makeyourown.gallery presents</span><h2>Step inside a gallery</h2><p>Thirty imaginary galleries, each hung with real public-domain paintings at their true sizes. Walk through one, or have a new one made for you below.</p></div><div class="vmos" id="vMos" aria-hidden="true"></div></div>
+   <section id="ig" aria-labelledby="igT"><h3 id="igT">Create an instant gallery</h3>
+    <div class="igbar"><button class="btn" id="vSurprise" type="button"><span aria-hidden="true">🎲</span> Surprise me</button><button class="btn" id="igMore" type="button" aria-expanded="false" aria-controls="igBox"><span id="igMoreL">Choose filters</span> <span class="car" aria-hidden="true">▾</span></button><p class="igp">Surprise me makes a random gallery from the whole collection and walks you in. Or choose filters to decide what goes in it.</p></div>
+    <div id="igBox" hidden><p class="igp">Open any list and tick as many choices as you like. Any list left on Surprise Me! is chosen for you. Each list only offers what still fits your other choices.</p>
     <div class="igrow" id="igRow"></div>
     <div class="igcount"><label for="igN">How many paintings?</label><select id="igN"><option>12</option><option selected>24</option><option>36</option><option>48</option><option>72</option><option>96</option></select><small>Up to 96, hung in up to 8 rooms. If fewer match your choices, you get all of those.</small></div>
-    <div class="igbtn"><button class="btn main" type="button" id="igGo">Create and walk through ›</button><button class="btn" type="button" id="igDes">Create and open in my designer</button></div><p class="igmsg" id="igMsg" role="status" aria-live="polite"></p></section>
+    <div class="igbtn"><button class="btn main" type="button" id="igGo">Create and walk through ›</button><button class="btn" type="button" id="igDes">Create and open in my designer</button></div></div><p class="igmsg" id="igMsg" role="status" aria-live="polite"></p></section>
    <section id="vCatsWrap" aria-labelledby="vCatsT"><h3 id="vCatsT">Or step inside one of our ready-made galleries</h3><div class="vcats" id="vCats" role="group" aria-label="Kinds of gallery"></div></section>
    <div id="vGrid"></div>
    <p class="vnote">Every gallery here is imaginary. The paintings come from Wikimedia Commons and are in the public domain.</p>
@@ -795,7 +798,7 @@ header .btn{white-space:nowrap}#tabs{flex:none}
    <div id="planBar"><div><h2>Design your gallery</h2><span id="planSub">Everything here is about your own gallery. The paintings are on the other tab.</span></div><div class="sp"></div><button class="btn" id="planFull" type="button" aria-pressed="false"><span id="planFullT">⤢ Full screen</span></button></div>
    <div id="planIn">
     <section class="nbs" id="galBar" aria-label="Your galleries">
-     <div class="gbw"><small>You are working on</small><b id="gbName"></b><span id="gbSaved" class="gbsv" role="status" aria-live="polite"></span></div>
+     <div class="gbw"><small>You are working on</small><label class="gbn" title="Click the name to change it"><input id="gTitle" maxlength="70" placeholder="Untitled gallery" aria-label="Gallery name: click to change it"><span class="gbpen" aria-hidden="true">✎</span></label><b id="gbName" hidden></b><span id="gbSaved" class="gbsv" role="status" aria-live="polite"></span></div>
      <label class="gbsel"><span>Switch to another saved gallery</span><select id="gSel" aria-label="Switch to another of your saved galleries"></select></label>
      <div class="gbb"><button class="btn main" id="gNew" type="button">＋ Start a new gallery</button><button class="btn" id="gClose" type="button" title="Saves this gallery and shows all your galleries">✕ Close this gallery</button><button class="btn" id="gDel" type="button" title="Delete this gallery" aria-label="Delete this gallery">🗑</button></div>
     </section>
@@ -805,8 +808,8 @@ header .btn{white-space:nowrap}#tabs{flex:none}
     </section>
     <section class="nbs" id="secStart">
      <div class="strip">
-      <div class="field nm"><label for="gTitle">Gallery name</label><input id="gTitle" maxlength="70" placeholder="My gallery"></div>
       <div class="pkw"><button class="pk" id="pkPre" type="button" aria-haspopup="true" aria-expanded="false"><small>Start from a preset</small><b id="pkPreV">Choose a gallery…</b><span class="car">▾</span></button><div class="pop" id="popPre" hidden><div class="pophd">Start from a preset gallery</div><div class="pgrid" id="tplGrid"></div></div></div>
+      <div class="pkw"><button class="pk" id="pkBase" type="button" aria-haspopup="true" aria-expanded="false"><small>Start from a gallery</small><b id="pkBaseV">Choose one…</b><span class="car">▾</span></button><div class="pop" id="popBase" hidden><div class="pophd">Use an existing gallery as your base</div><p class="popnote">This saves a copy under a new name for you to change. The gallery you copy stays exactly as it is.</p><input type="search" id="baseQ" placeholder="Find a gallery…" aria-label="Find a gallery" autocomplete="off"><div id="baseList"></div></div></div>
       <div class="pkw"><button class="pk" id="pkSty" type="button" aria-haspopup="true" aria-expanded="false"><small>Building</small><b id="pkStyV"></b><span class="car">▾</span></button><div class="pop" id="popSty" hidden><div class="pophd">Choose a building style</div><div class="pgrid" id="stys"></div></div></div>
       <div class="pkw"><button class="pk" id="pkHang" type="button" aria-haspopup="true" aria-expanded="false"><small>Hanging</small><b id="pkHangV"></b><span class="car">▾</span></button><div class="pop" id="popHang" hidden><div class="pophd">Choose how pictures are hung</div><div class="pgrid g2" id="hangs"></div></div></div>
       <div class="pkw"><button class="pk" id="pkMus" type="button" aria-haspopup="true" aria-expanded="false"><small>Music</small><b id="pkMusV"></b><span class="car">▾</span></button><div class="pop" id="popMus" hidden><div class="pophd">Choose the music</div><div class="pgrid" id="musGrid"></div><div class="pfoot"><button class="btn" id="musOff" type="button">No music</button><label class="vol">Volume <input id="musVol" type="range" min="0" max="100" step="5"></label></div><select id="musSel" hidden aria-label="Background music"></select></div></div>
@@ -998,11 +1001,12 @@ header .btn{white-space:nowrap}#tabs{flex:none}
  <canvas id="cv"></canvas>
  <div id="wFx"></div>
  <div id="portal" aria-hidden="true"></div>
- <div id="wTake" class="panel" hidden><div class="wtr"><b>Taking a look</b><span class="wtn">Click a picture to go up to it, just like a visit.</span><button type="button" id="wEdit" class="btn" aria-pressed="false">✎ Change things</button></div><div id="wEditP" hidden><div class="wtr"><span class="wtl">Hanging in this room</span><span id="wTakeH" class="wth"></span></div><div class="wtr"><span id="wTakeS"></span><button type="button" id="wTakeDn" class="btn" hidden>✕ Take it down</button><button type="button" id="wTakeTx" class="btn" hidden>🗑 Delete this text</button></div><div class="wtr wundo"><button type="button" id="wUndo" class="btn" disabled title="Go back one change. Click again to keep going back.">↶ Undo</button><button type="button" id="wReset" class="btn" disabled title="Back to how this room was when you came in">⟲ Reset room</button></div></div></div>
+ <aside id="wTake" hidden aria-label="The drawing board"><button type="button" id="wTakeT" class="wtt" aria-expanded="true" aria-controls="wTakeB" title="Open or close the drawing board"><span>📐 The drawing board</span><i class="car" aria-hidden="true">▾</i></button><div id="wTakeB"><p class="wtn">You are taking a look. Click a picture to go up to it, just like a visit.</p><button type="button" id="wEdit" class="btn" aria-pressed="false">✎ Change things</button><div id="wEditP" hidden><div class="wtr"><span class="wtl">Hanging in this room</span><span id="wTakeH" class="wth"></span></div><div class="wtr"><span id="wTakeS"></span><button type="button" id="wTakeDn" class="btn" hidden>✕ Take it down</button><button type="button" id="wTakeTx" class="btn" hidden>🗑 Delete this text</button></div><div class="wtr wundo"><button type="button" id="wUndo" class="btn" disabled title="Go back one change. Click again to keep going back.">↶ Undo</button><button type="button" id="wReset" class="btn" disabled title="Back to how this room was when you came in">⟲ Reset room</button></div></div></div></aside>
+ <button type="button" id="wCtl" class="panel" aria-pressed="false" title="Hide or show the controls (H)">✕ Hide controls</button>
 <div id="wLeft">
  <div id="wRoom" class="panel"><small id="wRoomNo"></small><b id="wRoomName"></b></div>
  <div id="wBar" class="panel"><button id="wPrev" aria-label="Previous painting">‹</button><div id="wNow">Start the tour →</div><button id="wNext" aria-label="Next painting">›</button></div>
- <div id="wTop"><button id="wOpts" class="btn panel" aria-expanded="false">☰ Options</button><div id="wZoomG" class="panel" role="group" aria-label="Zoom"><button id="wZOut" aria-label="Zoom out" title="Zoom out (−)">−</button><button id="wZIn" aria-label="Zoom in" title="Zoom in (+)">+</button></div><button id="wFs" class="btn panel" aria-pressed="false" title="Full screen (F). Esc to leave.">⛶ Full screen</button><select id="wLangSel" class="btn panel" aria-label="Language" title="Translate the page"></select><button id="wLab" class="btn panel" aria-pressed="true" title="Show or hide the wall labels beside the paintings">🏷 Labels on</button><button id="wSpots" class="btn panel" aria-pressed="true">✦ Details on</button><div id="wMusG" class="panel" role="group" aria-label="Music"><button id="wMus" class="btn panel" aria-pressed="false" title="Music on or off">♪ Music</button><select id="wMusSel" aria-label="Choose the music"></select><label class="wvol">Volume<input id="wMusVol" type="range" min="0" max="100" step="5" aria-label="Music volume"></label></div><div id="wFavs" role="group" aria-label="Favourites"><span>Favourite</span><button id="wFavP" class="btn panel" aria-pressed="false" title="Add the painting in front of you to your favourites">♡ Painting</button><button id="wFavG" class="btn panel" aria-pressed="false" title="Add this gallery to your favourites">♡ Gallery</button></div><button id="wBlue" class="btn panel" title="Open the gallery plan in a separate window">▦ Gallery blueprint ↗</button><button id="wExit" class="btn panel">✕ Leave gallery</button><button id="wNextRoom" class="btn panel" title="Walk to the next room">Next room ›</button></div>
+ <div id="wTop"><button id="wOpts" class="btn panel" aria-expanded="false">☰ Options</button><div id="wZoomG" class="panel" role="group" aria-label="Zoom"><button id="wZOut" aria-label="Zoom out" title="Zoom out (−)">−</button><button id="wZIn" aria-label="Zoom in" title="Zoom in (+)">+</button></div><button id="wFs" class="btn panel" aria-pressed="false" title="Full screen (F). Esc to leave.">⛶ Full screen</button><select id="wLangSel" class="btn panel" aria-label="Language" title="Translate the page"></select><button id="wInfo" class="btn panel" aria-pressed="true" title="The information box opens when you step up to a painting. Switch it off to walk round without it.">ⓘ Info box on</button><button id="wLab" class="btn panel" aria-pressed="false" title="Show or hide the small wall labels beside the paintings">🏷 Labels off</button><button id="wSpots" class="btn panel" aria-pressed="true">✦ Details on</button><div id="wMusG" class="panel" role="group" aria-label="Music"><button id="wMus" class="btn panel" aria-pressed="false" title="Music on or off">♪ Music</button><select id="wMusSel" aria-label="Choose the music"></select><label class="wvol">Volume<input id="wMusVol" type="range" min="0" max="100" step="5" aria-label="Music volume"></label></div><div id="wFavs" role="group" aria-label="Favourites"><span>Favourite</span><button id="wFavP" class="btn panel" aria-pressed="false" title="Add the painting in front of you to your favourites">♡ Painting</button><button id="wFavG" class="btn panel" aria-pressed="false" title="Add this gallery to your favourites">♡ Gallery</button></div><button id="wBlue" class="btn panel" title="Open the gallery plan in a separate window">▦ Gallery blueprint ↗</button><button id="wExit" class="btn panel">✕ Leave gallery</button><button id="wNextRoom" class="btn panel" title="Walk to the next room">Next room ›</button></div>
  <div id="wMove">
  <div id="wHt" class="panel" role="group" aria-label="Eye height"><button id="wHtUp" aria-label="Raise your view" title="Raise your view (↑)">▲</button><span id="wHtV">1.6 m</span><button id="wHtDn" aria-label="Lower your view" title="Lower your view (↓)">▼</button></div>
  <div id="wPad" class="panel" role="group" aria-label="Move around the room"><button data-pd="N" class="n" aria-label="Walk north, towards the far end" title="Walk towards the far end (hold)">N</button><button data-pd="W" class="w" aria-label="Walk west, to the left" title="Walk to the left (hold)">W</button><button id="wCentre" class="c" aria-label="Centre me in this room" title="Stand in the centre of this room">⌖</button><button data-pd="E" class="e" aria-label="Walk east, to the right" title="Walk to the right (hold)">E</button><button data-pd="S" class="s" aria-label="Walk south, back towards the entrance" title="Walk back towards the entrance (hold)">S</button></div>
@@ -1104,6 +1108,8 @@ function placeTip(x,y,av,an){const w=tip.offsetWidth,h=tip.offsetHeight,W=innerW
  tip.style.left=best[0]+"px";tip.style.top=best[1]+"px"}
 function showTip(r,x,y,av,an){tip.innerHTML=detailsHTML(r,false);tip.classList.add("show");placeTip(x,y,av,an)}
 function hideTip(){tip.classList.remove("show")}
+function showNameTip(r,x,y,av){tip.innerHTML=`<div class="ntag"><b>${esc(r.t||"Untitled")}</b><span>${esc(r.a||"Unknown artist")}${r.d?" · "+esc(r.d):""}</span><small>Click to step up to it</small></div>`;tip.classList.add("show");placeTip(x,y,av)}
+function showSpotName(sp,x,y){tip.innerHTML=`<div class="ntag"><b>✦ ${esc(sp.t)}</b><small>Click to read about it</small></div>`;tip.classList.add("show");placeTip(x,y,{left:x-60,right:x+60,top:y-60,bottom:y+60})}
 function showSpotTip(r,sp,x,y,av){tip.innerHTML=`<h3>${esc(sp.t)}</h3><div class="about"><p>${esc(sp.d)}</p></div><div class="hasd">Click to look closer</div>`;tip.classList.add("show");placeTip(x,y,av&&{left:x-60,right:x+60,top:y-60,bottom:y+60})}
 document.addEventListener("click",e=>{const b=e.target.closest("[data-lcgo]");if(!b)return;if($("walk").classList.contains("show")&&W3){W3.look(b.dataset.lcgo,b.dataset.spot?+b.dataset.spot:-1);return}openLC(b.dataset.lcgo,b.dataset.spot?+b.dataset.spot:-1)});
 
@@ -1250,7 +1256,7 @@ function printSheet(id){const r=BY[id],n=NOTES[id];if(!r)return;let el=$("printS
  imgURL(id).then(u=>{const src=u||"img/"+id+".jpg";
   el.style.setProperty("--fs",fs+"pt");
   el.innerHTML=`<div class="ph"><h1>${esc(r.t)}</h1><div class="pw">${esc(r.a||"Unknown artist")}${life}</div><div class="pme">${esc(meta)}</div></div>
-   <div class="pimg"><img src="${esc(src)}" alt="">${spots.map((x,i)=>`<span class="pk" style="left:${x.x*100}%;top:${x.y*100}%">${i+1}</span>`).join("")}</div>
+   <div class="pimg"><img src="${esc(src)}" alt="">${spots.map((x,i)=>`<span class="pmk" style="left:${x.x*100}%;top:${x.y*100}%">${i+1}</span>`).join("")}</div>
    ${about?`<div class="pab">${about}</div>`:""}
    ${spots.length?`<ol class="pn">${spots.map((x,i)=>`<li><i>${i+1}</i><div><b>${esc(x.t)}</b> ${esc(x.d)}</div></li>`).join("")}</ol>`:""}
    <div class="pf">${srcs?`Sources: ${srcs}. `:""}${r.sch?"Image: made for the sample school gallery (an imaginary pupil).":r.u?"Image: the owner’s own picture.":"Images: Wikimedia Commons (public domain)."} makeyourown.gallery, ${esc(BASE_URL)}</div>`;
@@ -1575,7 +1581,7 @@ const gname=(g,i)=>(g.title||"").trim()||"Untitled gallery"+(GALS.length>1?" "+(
 const rname=(g,k)=>(g.rooms[k]&&g.rooms[k].name)||"Room "+(k+1);
 function newRoomIn(g){g.rooms.push({name:"Room "+ORD[g.rooms.length],c:g.rooms.length%COLORS.length,items:[]});return g.rooms.length-1}
 function syncInputs(){$("gAbout").value=G.about||"";$("gDed").value=G.ded||"";$("gTitle").value=G.title||"";$("gFor").value=G.forN||"";$("gFrom").value=G.fromN||""}
-function renderGalSw(){$("gSel").innerHTML=GALS.map((g,i)=>`<option value="${i}">${esc(gname(g,i))} (${gcnt(g)} painting${gcnt(g)===1?"":"s"})</option>`).join("");$("gSel").value=AI;$("gDel").disabled=GALS.length<=1&&isEmptyG(G);$("gbName").textContent=gname(G,AI);
+function renderGalSw(){$("gSel").innerHTML=GALS.map((g,i)=>`<option value="${i}">${esc(gname(g,i))} (${gcnt(g)} painting${gcnt(g)===1?"":"s"})</option>`).join("");$("gSel").value=AI;$("gDel").disabled=GALS.length<=1&&isEmptyG(G);$("gbName").textContent=gname(G,AI);$("gTitle").placeholder=gname(G,AI);
  $("gSel").closest("label").hidden=GALS.length<2;$("gClose").disabled=false;if(GALHOME)renderGalHome()}
 // "closed" means the list of galleries is showing instead of one gallery; nothing is lost, every change is saved as you go
 function galHomeSet(on){if(GALHOME===on)return;GALHOME=on;document.body.classList.toggle("galHome",on);$("galHome").hidden=!on;if(on)renderGalHome()}
@@ -1676,11 +1682,25 @@ function renderStyles(){
 function renderMusPick(){const cur=$("musSel").value;
  $("musGrid").innerHTML=TRACKS.map(t=>`<button data-mus="${t[0]}" aria-pressed="${cur===t[0]}" title="${esc(t[2])}"><i class="mg">${t[3]}</i><span>${esc(t[1])}</span><small>${esc(t[2])}</small></button>`).join("");
  const tr=TRACKS.find(t=>t[0]===cur);$("pkMusV").textContent=tr?tr[1].split(":")[0]:"Off"}
-const POPS=[["pkPre","popPre"],["pkSty","popSty"],["pkHang","popHang"],["pkMus","popMus"]];
+const POPS=[["pkPre","popPre"],["pkBase","popBase"],["pkSty","popSty"],["pkHang","popHang"],["pkMus","popMus"]];
 function closePops(except){for(const [b,p] of POPS){if(p===except)continue;$(p).hidden=true;$(b).setAttribute("aria-expanded","false")}document.body.classList.toggle("popOpen",!!except&&!$(except).hidden)}
 for(const [b,p] of POPS)$(b).onclick=e=>{e.stopPropagation();const open=$(p).hidden;closePops(open?p:null);$(p).hidden=!open;$(b).setAttribute("aria-expanded",open);document.body.classList.toggle("popOpen",open)};
 document.addEventListener("click",e=>{if(!e.target.closest(".pkw"))closePops(null)});
 document.addEventListener("keydown",e=>{if(e.key==="Escape")closePops(null)});
+// "Start from a gallery": open one of your own galleries, or a ready-made one, and use it as the base for a new gallery (a "save as"). The original is never changed.
+function baseTitle(t){t=(t||"").trim()||"Untitled gallery";const have=new Set(GALS.map(g=>g&&(g.title||"").trim())),cut=x=>("Copy of "+t).slice(0,70-x.length)+x;let n=cut(""),k=2;while(have.has(n))n=cut(" ("+k+++")");return n}
+function renderBase(){const q=$("baseQ").value.trim().toLowerCase(),hit=t=>!q||t.toLowerCase().includes(q);
+ const row=(attr,title,ids,rooms,note)=>{const th3=[0,1,2].map(k=>ids[Math.floor(k*ids.length/3)]).filter(Boolean);return `<button type="button" class="bsr" ${attr}><span class="st">${th3.map(id=>`<span style="background-image:url('${th(id)}')"></span>`).join("")}</span><b>${esc(title)}</b><small>${ids.length} picture${ids.length===1?"":"s"} · ${rooms} room${rooms===1?"":"s"}${note||""}</small></button>`};
+ GALS[AI]=G;const mine=GALS.map((g,i)=>[g,i]).filter(([g,i])=>g&&gcnt(g)>0&&hit(gname(g,i))).map(([g,i])=>row(`data-bown="${i}"`,gname(g,i),g.rooms.flatMap(r=>r.items).filter(id=>BY[id]),g.rooms.length,i===AI?" · open now":"")),
+  pub=STARTERS.map((g,i)=>[g,i]).filter(([g])=>hit(g.title+" "+(g.cat||""))).map(([g,i])=>row(`data-bpub="${i}"`,g.title,g.rooms.flatMap(r=>r.items).filter(id=>BY[id]&&sxOK(id)),g.rooms.length,window.GMMembership&&GMMembership.isLocked&&GMMembership.isLocked(g.title)?" · 🔒 members":""));
+ $("baseList").innerHTML=(mine.length?`<h4>Your galleries</h4><div class="bsg">${mine.join("")}</div>`:"")+(pub.length?`<h4>Galleries to visit</h4><div class="bsg">${pub.join("")}</div>`:"")||`<p class="popnote">No gallery matches that.</p>`}
+function useBase(src,note){if(GALS.length>=12){toast("That is the most galleries you can keep. Delete one first.");return}
+ const c=JSON.parse(JSON.stringify(src)),from=(src.title||"").trim()||"Untitled gallery";GALS[AI]=G;
+ const g={gid:newGid(),title:baseTitle(src.title),forN:"",fromN:"",about:c.about||"",ded:"",style:c.style||"ng",hang:c.hang||"classic",rooms:c.rooms.map(R=>Object.assign(R,{items:R.items.filter(id=>(BY[id]&&sxOK(id))||UIDRE.test(id))}))};if(c.tpl)g.tpl=c.tpl;
+ const e=GALS.findIndex(isEmptyG);if(e>=0){GALS[e]=g;if(e===AI)G=g}else GALS.push(g);closePops(null);setActive(e>=0?e:GALS.length-1);$("plan").scrollTop=0;toast(`“${from}” is saved as a new gallery, “${g.title}”. Click the name to change it.`);setTimeout(()=>{try{$("gTitle").focus();$("gTitle").select()}catch(_){}},60)}
+$("pkBase").addEventListener("click",()=>{if(!$("popBase").hidden){$("baseQ").value="";renderBase()}});
+$("baseQ").oninput=renderBase;
+$("baseList").onclick=e=>{const b=e.target.closest(".bsr");if(!b)return;if(b.dataset.bown!==undefined){GALS[AI]=G;useBase(GALS[+b.dataset.bown])}else{const s=STARTERS[+b.dataset.bpub];if(!s||(window.GMMembership&&GMMembership.blocks&&GMMembership.blocks(s.title)))return;useBase(s)}};
 $("startMoreB").onclick=()=>{const h=$("startMore").hidden;$("startMore").hidden=!h;$("startMoreB").setAttribute("aria-expanded",h)};
 $("musGrid").onclick=e=>{const b=e.target.closest("[data-mus]");if(!b)return;$("musSel").value=b.dataset.mus;$("musSel").onchange();renderMusPick()};
 $("musOff").onclick=()=>{$("musSel").value="off";$("musSel").onchange();renderMusPick()};
@@ -1756,12 +1776,11 @@ const gvSlug=t=>(String(t||"").normalize("NFKD").replace(/[\u0300-\u036f]/g,"").
 const gvURL=g=>BASE_URL+"gallery/"+gvSlug(g.title)+"/";
 function openGV(i){const g=STARTERS[i];if(!g)return;if(window.GMMembership&&GMMembership.blocks&&GMMembership.blocks(g.title))return;const ids=g.rooms.flatMap(r=>r.items).filter(id=>BY[id]&&sxOK(id));
  $("gvBox").style.setProperty("--ac",g.accent||"#8a5a2b");
- $("gvBox").innerHTML=`<div class="gvh"><button class="gvx" type="button" id="gvX" aria-label="Close">✕</button><span class="vk">${esc(g.cat||"Gallery")}</span><h2 id="gvT">${esc(g.title)}</h2><p class="st">${esc(g.strap||"")}</p><p class="bl">${esc(g.blurb||"")}</p><div class="gvbtn"><button class="btn main" type="button" id="gvWalk">Walk through ›</button><button class="btn" type="button" id="gvCopy">Copy into my designer</button><button class="btn" type="button" id="gvLink">Copy link</button></div></div><div class="gvrooms">${g.rooms.map((R,k)=>`<div class="gvr"><h3>${k+1}. ${esc(R.name)} <small>${R.items.filter(id=>BY[id]).length} paintings</small></h3><div class="gvt">${R.items.filter(id=>BY[id]).map(thSp).join("")}</div></div>`).join("")}</div>`;
+ $("gvBox").innerHTML=`<div class="gvh"><button class="gvx" type="button" id="gvX" aria-label="Close">✕</button><span class="vk">${esc(g.cat||"Gallery")}</span><h2 id="gvT">${esc(g.title)}</h2><p class="st">${esc(g.strap||"")}</p><p class="bl">${esc(g.blurb||"")}</p><div class="gvbtn"><button class="btn main" type="button" id="gvWalk">Walk through ›</button><button class="btn" type="button" id="gvLink">Copy link</button></div></div><div class="gvrooms">${g.rooms.map((R,k)=>`<div class="gvr"><h3>${k+1}. ${esc(R.name)} <small>${R.items.filter(id=>BY[id]).length} paintings</small></h3><div class="gvt">${R.items.filter(id=>BY[id]).map(thSp).join("")}</div></div>`).join("")}</div>`;
  $("gv").classList.add("show");
  $("gvX").onclick=()=>$("gv").classList.remove("show");
  $("gvWalk").onclick=()=>{$("gv").classList.remove("show");const c=JSON.parse(JSON.stringify(g));c.rooms=c.rooms.map(R=>Object.assign(R,{items:R.items.filter(id=>BY[id])}));openWalk(c,"visit");try{sessionStorage.removeItem("gm-walk")}catch(e){}if(MUS.mode!=="off")musStart()};
- $("gvLink").onclick=async()=>{const u=gvURL(g);try{await navigator.clipboard.writeText(u);toast("Link copied")}catch(e){try{window.prompt("Copy this link",u)}catch(_){}}try{window.gmTrack&&window.gmTrack("Gallery link copied")}catch(e){}};
- $("gvCopy").onclick=()=>{$("gv").classList.remove("show");useGallery(g,true)}}
+ $("gvLink").onclick=async()=>{const u=gvURL(g);try{await navigator.clipboard.writeText(u);toast("Link copied")}catch(e){try{window.prompt("Copy this link",u)}catch(_){}}try{window.gmTrack&&window.gmTrack("Gallery link copied")}catch(e){}};}
 
 // ---------- instant gallery: pick from any list, or leave it on Surprise Me! ----------
 const IGF=[["ty","Type","type"],["mv","Movement","movement"],["ar","Artist","artist"],["co","Collection","collection"],["kw","Keyword","keyword"],["yr","Period","period"]];
@@ -1784,7 +1803,9 @@ function renderIG(skip){const row=$("igRow");if(!row||!LIB.length)return;
  for(const [k,label] of IGF){let d=$("ig_"+k);if(!d){const f=document.createElement("div");f.className="igf";f.innerHTML=`<span>${label}</span><details class="igms" id="ig_${k}" data-k="${k}"><summary></summary><div class="igpanel"></div></details>`;row.appendChild(f);d=$("ig_"+k)}
   const opts=igOptions(k,IGS);if(Array.isArray(IGS[k])){IGS[k]=IGS[k].filter(v=>opts.some(o=>o[0]===v));if(!IGS[k].length)IGS[k]="~"}
   if(k!==skip)d.querySelector(".igpanel").innerHTML=d.open?igPanel(k,opts):"";
-  igSync(k,opts)}}
+  igSync(k,opts)}
+ const ns=IGF.filter(([k])=>IGS[k]!=="~").length;$("igMoreL").textContent=ns?`Filters (${ns} set)`:"Choose filters";$("igMore").classList.toggle("set",ns>0)}
+$("igMore").onclick=()=>{const b=$("igBox"),o=b.hidden;b.hidden=!o;$("igMore").setAttribute("aria-expanded",o);if(!o)document.querySelectorAll("details.igms[open]").forEach(d=>d.open=false)};
 $("igRow").addEventListener("toggle",e=>{const d=e.target;if(!d.matches||!d.matches("details.igms"))return;if(d.open){document.querySelectorAll("details.igms[open]").forEach(o=>{if(o!==d)o.open=false});d.querySelector(".igpanel").innerHTML=igPanel(d.dataset.k,igOptions(d.dataset.k,IGS))}},true);
 document.addEventListener("click",e=>{if(!e.target.closest("details.igms"))document.querySelectorAll("details.igms[open]").forEach(o=>o.open=false)});
 $("igRow").addEventListener("change",e=>{const i=e.target.closest("input[type=checkbox]"),d=e.target.closest("details.igms");if(!i||!d)return;const k=d.dataset.k;
@@ -2341,9 +2362,19 @@ $("wFavG").onclick=()=>{const k=galKey();if(!k)return;if(FAVG.has(k)){FAVG.delet
 
 window.onRoomChange=k=>{};
 function setLabelsUI(){const v=LABV;$("wLab").setAttribute("aria-pressed",v);$("wLab").textContent=v?"🏷 Labels on":"🏷 Labels off"}
-let LABV=true,NOTV=true;try{LABV=localStorage.getItem("gm-labels")!=="off";NOTV=localStorage.getItem("gm-notes")!=="off"}catch(e){}
-$("wLab").onclick=()=>{LABV=!LABV;try{localStorage.setItem("gm-labels",LABV?"on":"off")}catch(e){}setLabelsUI();if(W3)W3.vis(LABV,NOTV)};
-setLabelsUI();NOTV=true;window.getVis=()=>[LABV,NOTV];
+/* How a painting tells you what it is, so that only one thing speaks at a time:
+   the information box opens when you step up to a painting (on unless switched off); the small wall labels are a separate switch (off unless switched on);
+   pointing at a painting shows only a one-line name tag, and never while the information box is open. */
+let LABV=false,NOTV=true,INFOV=true;try{LABV=localStorage.getItem("gm-labels2")==="on";INFOV=localStorage.getItem("gm-infobox")!=="off"}catch(e){}
+$("wLab").onclick=()=>{LABV=!LABV;try{localStorage.setItem("gm-labels2",LABV?"on":"off")}catch(e){}setLabelsUI();if(W3)W3.vis(LABV,NOTV)};
+function setInfoUI(){$("wInfo").setAttribute("aria-pressed",INFOV);$("wInfo").textContent=INFOV?"ⓘ Info box on":"ⓘ Info box off"}
+$("wInfo").onclick=()=>{INFOV=!INFOV;try{localStorage.setItem("gm-infobox",INFOV?"on":"off")}catch(e){}setInfoUI();hideTip();if(W3)W3.info(INFOV)};
+setLabelsUI();setInfoUI();NOTV=true;window.getVis=()=>[LABV,NOTV];window.getInfo=()=>INFOV;
+/* The controls can be put away, to enjoy the room on its own. They always come back when a gallery is opened. */
+function setBare(v){const w=$("walk"),b=$("wCtl");w.classList.toggle("bare",!!v);b.setAttribute("aria-pressed",!!v);b.textContent=v?"☰ Show controls":"✕ Hide controls";if(v&&$("wTop").classList.contains("open"))$("wOpts").click()}
+$("wCtl").onclick=()=>setBare(!$("walk").classList.contains("bare"));
+addEventListener("keydown",e=>{if((e.key==="h"||e.key==="H")&&$("walk").classList.contains("show")&&!$("walk").classList.contains("intro")&&!e.ctrlKey&&!e.metaKey&&!e.altKey&&!/INPUT|SELECT|TEXTAREA/.test(e.target.tagName)&&!document.querySelector(".modal.show")&&!$("lc").classList.contains("show")){e.preventDefault();$("wCtl").click()}});
+$("wTakeT").onclick=()=>{const shut=$("wTake").classList.toggle("shut");$("wTakeT").setAttribute("aria-expanded",!shut)};
 let EYE_M=1.6;function setEye(){if(W3)W3.eye()}
 window.onEyeChange=v=>{const e=$("wHtV");if(e)e.textContent=v.toFixed(1)+" m"};
 {const pad=$("wPad");let cur=null;const rel=()=>{if(cur)cur.classList.remove("on");cur=null;if(W3)W3.pad(null)};
@@ -2359,7 +2390,7 @@ window.onEyeChange=v=>{const e=$("wHtV");if(e)e.textContent=v.toFixed(1)+" m"};
  $("wExit").addEventListener("click",()=>{if(fs())tog()})}
 $("wHtUp").onclick=()=>{if(W3)W3.eyeBy(.1)};$("wHtDn").onclick=()=>{if(W3)W3.eyeBy(-.1)};
 function setArrMode(v){if(!v){TSEL=null;TTXT=null}if(W3)W3.arrange(!!v);$("walk").classList.toggle("arranging",!!v);$("wEditP").hidden=!v;if(v){takeUI();takeHangUI()}takeBarSync()}
-function takeBarSync(){const on=$("walk").classList.contains("arranging");$("wTake").hidden=!TAKE;$("wEdit").setAttribute("aria-pressed",on);$("wEdit").textContent=on?"✓ Done changing":"✎ Change things";$("wTake").querySelector(".wtn").hidden=on}
+function takeBarSync(){const on=$("walk").classList.contains("arranging");$("wTake").hidden=!TAKE;$("walk").classList.toggle("take",!!TAKE);$("wEdit").setAttribute("aria-pressed",on);$("wEdit").textContent=on?"✓ Done changing":"✎ Change things";$("wTake").querySelector(".wtn").hidden=on}
 let TTXT=null,HIST=[],HBASE=null;
 function takeUI(){const r=TSEL&&BY[TSEL.id];$("wTakeS").textContent=r?(r.t||"This picture"):TTXT?"Text box chosen. Drag it to move it, or pull a gold corner dot to change its size.":"Drag a picture or a text box to move it, even onto another wall. Tap one to choose it.";$("wTakeDn").hidden=!r;$("wTakeTx").hidden=!TTXT;hUI()}
 const hSnap=()=>JSON.stringify(WR||[]);
@@ -2444,7 +2475,7 @@ function openWalk(gal,visitor){if(!NOTESOK){whenNotes().then(()=>openWalk(gal,vi
  const rooms=gal.rooms.filter(R=>R.items.length);if(!rooms.length)return;
  {// preview: ?preview-style=glade (or snowglade, rainglade, oldhall, cloister, powerplant, metro) shows any gallery in an open-air or photo-hall style without changing it
   let ps=null;try{ps=new URLSearchParams(location.search).get("preview-style")}catch(e){}if(ps&&STY[ps]&&STY[ps].outdoor)gal=Object.assign({},gal,{style:ps})}
- WG=gal;WR=rooms;WV=visitor;if(W3)W3.vis(LABV,NOTV);
+ WG=gal;WR=rooms;WV=visitor;if(W3)W3.vis(LABV,NOTV);setBare(false);$("wTake").classList.remove("shut");$("wTakeT").setAttribute("aria-expanded","true");
  $("walk").classList.add("show");$("wIntro").classList.remove("gone");$("wZIn").onclick=()=>W3&&W3.zoom(1.5);$("wZOut").onclick=()=>W3&&W3.zoom(1/1.5);$("wZoomR").onclick=()=>W3&&W3.zoom(-1);
  $("wTitle").textContent=gal.title||"A gallery";
  $("wAbout").textContent=gal.about||gallerySummary(gal,rooms);$("walk").classList.add("intro");$("walk").classList.remove("entering","opening");
@@ -3347,7 +3378,8 @@ function floorTex(kind,hex){if(kind==="brickherring")kind="herring";if(kind==="t
  function showSum(i){const it=placed[i];if(!it)return;const r=it.r,life=(r.ab||r.ad)?` (${esc(r.ab||"?")}\u2013${esc(r.ad||"?")})`:"";const c=$("wCard");
   $("wDet").innerHTML=`<h3>${esc(r.t)}${r.d?` <span class="dt">(${esc(r.d)})</span>`:""}</h3><div class="who">${esc(r.a||"Unknown artist")}${life}</div><div class="about sum"><p>${esc(summaryOf(r))}</p></div>${cardTools(r,it,-1)}`;
   c.classList.remove("min");c.classList.add("show");cardFor=i;shownSpot=null;syncSigns();wireTools(i,-1)}
- function syncSigns(){placed.forEach((it,i)=>{if(it.sg){const v=i!==cardFor;for(const m of it.sg)m.visible=v}})}
+ function syncSigns(){placed.forEach(it=>{if(it.sg)for(const m of it.sg)m.visible=VIS.l})}
+ const infoOn=()=>!window.getInfo||getInfo();
  let shownSpot=null;function hideCard(){$("wCard").classList.remove("show");cardFor=-1;shownSpot=null;syncSigns()}
  $("wCardX").onclick=hideCard;$("wNext").onclick=()=>go(cur+1);$("wPrev").onclick=()=>go(cur<0?stops.length-1:cur-1);
  const ray=new THREE.Raycaster(),ndc=new THREE.Vector2();let down=null;
@@ -3356,7 +3388,7 @@ function floorTex(kind,hex){if(kind==="brickherring")kind="herring";if(kind==="t
   const u=h.uv.x,v=1-h.uv.y,m=Math.min(it.w,it.h);let best=-1,bd=1e9;n.spots.forEach((sp,i)=>{const d=Math.hypot((u-sp.x)*it.w,(v-sp.y)*it.h);if(d<Math.max(sp.r*m,.06)&&d<bd){bd=d;best=i}});return best}
  function pick(e){const r=cv.getBoundingClientRect();ndc.set((e.clientX-r.left)/r.width*2-1,-(e.clientY-r.top)/r.height*2+1);ray.setFromCamera(ndc,cam);return ray.intersectObjects([...signs.filter(x=>x.visible),...arts,...walls,...floors])[0]}
 
- const VIS={l:true,n:true};function applyVis(){for(const x of signs){if(x.userData.sign!==undefined)x.visible=VIS.l;if(x.userData.intro!==undefined)x.visible=VIS.n||arranging}for(const a of TBS)a.g.visible=VIS.n||arranging;if(!VIS.n&&cardFor===-2)$("wCard").classList.remove("show")}
+ const VIS={l:true,n:true};function applyVis(){for(const x of signs){if(x.userData.sign!==undefined)x.visible=VIS.l;if(x.userData.intro!==undefined)x.visible=VIS.n||arranging}for(const a of TBS)a.g.visible=VIS.n||arranging;syncSigns();if(!VIS.n&&cardFor===-2)$("wCard").classList.remove("show")}
  let arranging=false,adrag=null,eyeT=EYE,FALL=null;const CEILS={};const ceilVis=(k,v)=>{(CEILS[k]||[]).forEach(o=>o.visible=v)};
  function roomH(){const k=roomOfCam();return RS[k]?RS[k].H:ST.H}
  function setEyeT(v){eyeT=Math.max(.9,Math.min(roomH()-.35,v));if(window.onEyeChange)onEyeChange(eyeT)}
@@ -3401,8 +3433,8 @@ function floorTex(kind,hex){if(kind==="brickherring")kind="herring";if(kind==="t
   const sg=h&&(h.object.userData.sign!==undefined||h.object.userData.intro!==undefined),pt=h&&h.object.userData.idx!==undefined,si=pt?spotAt(h):-1;
   cv.classList.toggle("hot",!!(sg||pt||(h&&!sg&&!pt&&doorAt(e,h.distance))));if(!h){hideTip();return}
   if(si>=0&&shownSpot&&shownSpot.i===h.object.userData.idx&&shownSpot.si===si){hideTip()}
-  else if(si>=0){const it=placed[h.object.userData.idx];showSpotTip(it.r,NOTES[it.r.id].spots[si],e.clientX,e.clientY,screenRect(h.object.userData.idx))}
-  else if(pt&&(!placed[h.object.userData.idx].lab||!VIS.l)&&h.distance<9){const i=h.object.userData.idx;showTip(placed[i].r,e.clientX,e.clientY,screenRect(i))}
+  else if(si>=0){const it=placed[h.object.userData.idx],sp=NOTES[it.r.id].spots[si];if($("wCard").classList.contains("show"))showSpotName(sp,e.clientX,e.clientY);else showSpotTip(it.r,sp,e.clientX,e.clientY,screenRect(h.object.userData.idx))}
+  else if(pt&&!$("wCard").classList.contains("show")&&(!placed[h.object.userData.idx].lab||!VIS.l)&&h.distance<9){const i=h.object.userData.idx;showNameTip(placed[i].r,e.clientX,e.clientY,screenRect(i))}
   else if(h.object.userData.intro!==undefined){hideTip()}
   else hideTip()});
  cv.addEventListener("pointerleave",()=>{hideTip();if(MAG.on&&MAG.el)MAG.el.classList.remove("show")});{const b=$("wMag");if(b)b.onclick=()=>setMag(!MAG.on)}{const r=$("wMagSz");if(r){r.value=MAG.s;r.oninput=()=>magSize(+r.value);$("wMagMinus").onclick=()=>magSize(MAG.s-40);$("wMagPlus").onclick=()=>magSize(MAG.s+40)}}
@@ -3443,11 +3475,11 @@ function floorTex(kind,hex){if(kind==="brickherring")kind="herring";if(kind==="t
   if(path&&path.tm){const m=path.tm,p=cam.position;m.t=Math.min(1,m.t+dt/m.dur);const e=m.t*m.t*m.t*(m.t*(m.t*6-15)+10),d=e*m.L;let i=1;while(i<m.P.length-1&&m.cum[i]<d)i++;const a=m.P[i-1],b=m.P[i],sl=(m.cum[i]-m.cum[i-1])||1e-6,u=Math.max(0,Math.min(1,(d-m.cum[i-1])/sl));p.x=a.x+(b.x-a.x)*u;p.z=a.z+(b.z-a.z)*u;
    const ey=Math.min(1,m.t*1.25),ee=ey*ey*(3-2*ey);yaw=m.y0+angD(m.y0,m.ye)*ee;pitch+=(0-pitch)*Math.min(1,dt*4);
    bob=Math.sin(m.t*Math.PI*2*Math.max(1,Math.min(5,m.L/1.6)))*.018*Math.sin(m.t*Math.PI);
-   if(m.t>=1){p.x=m.P[m.P.length-1].x;p.z=m.P[m.P.length-1].z;yaw=m.ye;if(path.stop&&!path.stop.noCard){if(LK&&LK.pi===path.stop.idx)lookStart();else showSum(path.stop.idx)}path=null}}
+   if(m.t>=1){p.x=m.P[m.P.length-1].x;p.z=m.P[m.P.length-1].z;yaw=m.ye;if(path.stop&&!path.stop.noCard){if(LK&&LK.pi===path.stop.idx)lookStart();else if(infoOn())showSum(path.stop.idx)}path=null}}
   else if(path){const tgt=path.pts[0],p=cam.position,v=new THREE.Vector3(tgt.x-p.x,0,tgt.z-p.z),d=v.length(),fin=path.pts.length===1,sp=Math.min(6,1+d*2.2)*dt;
    let wy=yaw,wp=0;if(fin&&path.stop){wy=path.stop.yaw}else if(d>.3)wy=Math.atan2(-v.x,-v.z);
    yaw+=angD(yaw,wy)*Math.min(1,dt*(fin?3.2:5));pitch+=(wp-pitch)*Math.min(1,dt*3);
-   if(d<=sp){p.x=tgt.x;p.z=tgt.z;if(!fin)path.pts.shift();else if(Math.abs(angD(yaw,wy))<.02){if(path.stop&&!path.stop.noCard){if(LK&&LK.pi===path.stop.idx)lookStart();else showSum(path.stop.idx)}path=null}}else{p.x+=v.x/d*sp;p.z+=v.z/d*sp}
+   if(d<=sp){p.x=tgt.x;p.z=tgt.z;if(!fin)path.pts.shift();else if(Math.abs(angD(yaw,wy))<.02){if(path.stop&&!path.stop.noCard){if(LK&&LK.pi===path.stop.idx)lookStart();else if(infoOn())showSum(path.stop.idx)}path=null}}else{p.x+=v.x/d*sp;p.z+=v.z/d*sp}
    for(const o of OBST){const dx=p.x-o.x,dz=p.z-o.z,dd=Math.hypot(dx,dz);if(dd<o.r){const ux=dd>1e-3?dx/dd:(tgt.x>=o.x?1:-1)*(Math.abs(dz)<.05?1:0)+(dd>1e-3?0:0),uz=dd>1e-3?dz/dd:0,n=Math.hypot(ux,uz)||1;p.x=o.x+ux/n*o.r;p.z=o.z+uz/n*o.r;const sx=(p.x>=o.x?1:-1);p.x+=sx*sp*.6}}}
   if(cardFor>=0&&stops[cardFor]&&cam.position.distanceTo(stops[cardFor].pos)>3.2)hideCard();
   if(cardFor>=0&&innerWidth>700&&(chk>.38)){const sr=screenRect(cardFor);if(sr){const c=$("wCard"),lf=(sr.left+sr.right)/2>innerWidth*.55;if(c.classList.contains("left")!==lf)c.classList.toggle("left",lf)}}
@@ -3457,7 +3489,7 @@ function floorTex(kind,hex){if(kind==="brickherring")kind="herring";if(kind==="t
   if(FALL){FALL.t=Math.min(1,FALL.t+dt/2.4);const t=FALL.t,e=t*t*(3-2*t),ty=Math.min(eyeT,roomH()-.35),u=Math.max(0,Math.min(1,(t-.5)/.5));cam.position.y=FALL.y0+(ty-FALL.y0)*e;pitch=-.35+(.95+.35)*u*u*(3-2*u);if(t>=1){ceilVis(FALL.k,true);FALL=null}}
   else{const ty=Math.min(eyeT,roomH()-.35);cam.position.y+=(ty+bob-cam.position.y)*Math.min(1,dt*(bob?12:3))}
   cam.rotation.set(pitch,yaw,0);if(OUT)OUT.tick(cam,dt);R.render(scene,cam)}
- return{tbDbg(){return TBS.map(t=>{const f=(x,y,z)=>{const v=new THREE.Vector3(x,y,z);t.g.localToWorld(v);v.project(cam);return[Math.round((v.x+1)/2*innerWidth),Math.round((1-v.y)/2*innerHeight)]};return{c:f(0,0,0),br:f(t.w/2,-t.h/2,0),w:t.w,h:t.h,sel:tbSel}})},tbKey(k,i){tbKey=k==null?null:{k,i}},look,nextRoom(){const k=roomOfCam(),n=(k+1)%roomsC.length,i=placed.findIndex(x=>x.k===n&&!x.sculpt);if(i>=0)go(i,true)},viewing(){let best=-1,bs=-1e9;const fw=new THREE.Vector3(-Math.sin(yaw),0,-Math.cos(yaw)),v=new THREE.Vector3();placed.forEach((it,i)=>{if(it.sculpt)return;v.copy(it.world).sub(cam.position);v.y=0;const d=v.length();if(d>9||d<.2)return;v.normalize();const sc=v.dot(fw)*3-d*.1;if(v.dot(fw)>.6&&sc>bs){bs=sc;best=i}});return best>=0?placed[best].r.id:(cur>=0&&placed[cur]?placed[cur].r.id:null)},fall(k,x,z,y){const [X,Z]=toW(k,x,z),H=RS[k]?RS[k].H:3;cam.position.set(X,H+6,Z);yaw=y+phiOf(k);pitch=-.35;path=null;LK=null;FALL={t:0,y0:H+6,k};ceilVis(k,false)},tp(k,x,z,y){const [X,Z]=toW(k,x,z);cam.position.set(X,EYE,Z);yaw=y+phiOf(k);path=null},camInfo(){return[+cam.position.x.toFixed(2),+cam.position.z.toFixed(2),+yaw.toFixed(2),roomOfCam(),TURNS]},build,stop,vis(l,n){VIS.l=l;VIS.n=n;applyVis()},centre:centreMe,pad(d){padDir=d||null},eye(v){setEyeT(v===undefined?EYE:v)},eyeBy(d){setEyeT(eyeT+d)},eyeH(){return eyeT},magOff(){if(MAG.on)setMag(false)},dbg(x,y){const e={clientX:x,clientY:y};const h=pick(e);return{x:cam.position.x,yaw,pts:path&&path.pts.map(p=>[+p.x.toFixed(2),+p.z.toFixed(2)]),intro:h&&h.object.userData.intro,z:cam.position.z,b:bounds.slice(),h:h&&{d:h.distance,o:h.object.type,w:walls.includes(h.object),f:floors.includes(h.object)},door:doorAt(e,h&&h.distance),path:!!path}},arrange(v){if(MAG.on)setMag(false);arranging=v;adrag=null;tdrag=null;if(!v){tbSelect(-1);tbKey=null}applyVis();hideTip();hideCard();path=null},room(){return roomOf(cam.position.z)},zoom(v){if(MAG.on){MAG.z=v<0?3:Math.max(1.5,Math.min(10,MAG.z*v));return}if(v<0)resetView();else zoomT=Math.max(1,Math.min(6,zoomT*v))},entered(dolly){inside=true;shownRoom=-1;if(dolly&&!TURNS){path=null;cam.position.set(0,EYE,-.32);yaw=0;travel(new THREE.Vector3(0,EYE,-2.1),{yaw:0,noCard:true})}},refreshSpots(){upgrade()}}
+ return{tbDbg(){return TBS.map(t=>{const f=(x,y,z)=>{const v=new THREE.Vector3(x,y,z);t.g.localToWorld(v);v.project(cam);return[Math.round((v.x+1)/2*innerWidth),Math.round((1-v.y)/2*innerHeight)]};return{c:f(0,0,0),br:f(t.w/2,-t.h/2,0),w:t.w,h:t.h,sel:tbSel}})},tbKey(k,i){tbKey=k==null?null:{k,i}},look,nextRoom(){const k=roomOfCam(),n=(k+1)%roomsC.length,i=placed.findIndex(x=>x.k===n&&!x.sculpt);if(i>=0)go(i,true)},viewing(){let best=-1,bs=-1e9;const fw=new THREE.Vector3(-Math.sin(yaw),0,-Math.cos(yaw)),v=new THREE.Vector3();placed.forEach((it,i)=>{if(it.sculpt)return;v.copy(it.world).sub(cam.position);v.y=0;const d=v.length();if(d>9||d<.2)return;v.normalize();const sc=v.dot(fw)*3-d*.1;if(v.dot(fw)>.6&&sc>bs){bs=sc;best=i}});return best>=0?placed[best].r.id:(cur>=0&&placed[cur]?placed[cur].r.id:null)},fall(k,x,z,y){const [X,Z]=toW(k,x,z),H=RS[k]?RS[k].H:3;cam.position.set(X,H+6,Z);yaw=y+phiOf(k);pitch=-.35;path=null;LK=null;FALL={t:0,y0:H+6,k};ceilVis(k,false)},tp(k,x,z,y){const [X,Z]=toW(k,x,z);cam.position.set(X,EYE,Z);yaw=y+phiOf(k);path=null},camInfo(){return[+cam.position.x.toFixed(2),+cam.position.z.toFixed(2),+yaw.toFixed(2),roomOfCam(),TURNS]},build,stop,info(v){if(!v&&cardFor>=0)hideCard()},vis(l,n){VIS.l=l;VIS.n=n;applyVis()},centre:centreMe,pad(d){padDir=d||null},eye(v){setEyeT(v===undefined?EYE:v)},eyeBy(d){setEyeT(eyeT+d)},eyeH(){return eyeT},magOff(){if(MAG.on)setMag(false)},dbg(x,y){const e={clientX:x,clientY:y};const h=pick(e);return{x:cam.position.x,yaw,pts:path&&path.pts.map(p=>[+p.x.toFixed(2),+p.z.toFixed(2)]),intro:h&&h.object.userData.intro,z:cam.position.z,b:bounds.slice(),h:h&&{d:h.distance,o:h.object.type,w:walls.includes(h.object),f:floors.includes(h.object)},door:doorAt(e,h&&h.distance),path:!!path}},arrange(v){if(MAG.on)setMag(false);arranging=v;adrag=null;tdrag=null;if(!v){tbSelect(-1);tbKey=null}applyVis();hideTip();hideCard();path=null},room(){return roomOf(cam.position.z)},zoom(v){if(MAG.on){MAG.z=v<0?3:Math.max(1.5,Math.min(10,MAG.z*v));return}if(v<0)resetView();else zoomT=Math.max(1,Math.min(6,zoomT*v))},entered(dolly){inside=true;shownRoom=-1;if(dolly&&!TURNS){path=null;cam.position.set(0,EYE,-.32);yaw=0;travel(new THREE.Vector3(0,EYE,-2.1),{yaw:0,noCard:true})}},refreshSpots(){upgrade()}}
 }
 
 // ---------- start ----------
@@ -3845,7 +3877,6 @@ body.pegok .pegghost{background:#1f8a4c}
 .bpht{display:inline-flex;align-items:center;gap:6px;margin-left:auto;margin-right:10px;padding:2px 8px;border:1.5px solid #23364f;border-radius:999px;background:#fff;font:700 13px Nunito,sans-serif;color:#23364f}
 .bpht button{width:24px;height:24px;border-radius:50%;border:0;background:#1f5fbf;color:#fff;font:800 16px/1 Nunito,sans-serif;cursor:pointer}.bpht b{min-width:48px;text-align:center}.bpht small{font-weight:600;color:#4f6683;font-size:11px}
 @media(max-width:700px){.bpht small{display:none}.bpht{margin-right:4px}}
-#wTake{position:absolute;left:50%;top:64px;transform:translateX(-50%);z-index:7;display:flex;align-items:center;gap:10px;padding:8px 14px;max-width:calc(100% - 24px);font-size:14px}#wTake[hidden]{display:none}#wTake b{color:var(--gilt)}#wTake .btn{min-height:36px;padding:0 12px}
 .rwarn{margin:6px 0 0;padding:8px 12px;border-radius:8px;font:700 14px/1.35 Nunito,sans-serif}.rwarn.bad{background:#fde8e4;color:#8a1f10;border:1.5px solid #c0392b}.rwarn.info{background:#fff4d6;color:#6b4a00;border:1.5px solid #d9a21b}
 
 /* round 7: one gallery bar, two-column room controls, no arrange popup */
@@ -3917,10 +3948,6 @@ body.galHome #secStart,body.galHome #secAbout,body.galHome #secRooms,body.galHom
 #portal{position:absolute;inset:0;z-index:60;pointer-events:none;opacity:0;background:radial-gradient(circle at 50% 50%,#fff 0,#ffe9b0 14%,#7d5fd6 38%,#1c1240 70%,#07040f 100%)}
 #portal.in{opacity:1;transition:opacity .35s}
 #portal.out{opacity:0;transform:scale(2.6);transition:opacity .8s ease-in,transform .9s ease-in}
-#wTake{display:grid;gap:8px;width:min(720px,calc(100% - 24px))}#wTake[hidden]{display:none}
-#wTake .wtr{display:flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:center}#wTake .wtn{font-size:14px;opacity:.85}#wTake .wtn[hidden]{display:none}
-#wTake .wtl{font-weight:700;font-size:14px}#wTake .wth{display:flex;gap:6px;flex-wrap:wrap;justify-content:center}
-#wTake .wth .chip{min-height:30px;padding:3px 11px;font-size:13px;border:1.5px solid #ffffff88;background:#0006;color:#fff}#wTake .wth .chip[aria-pressed=true]{background:#ffd47a;color:#1a140a;border-color:#ffd47a}
 #wEdit[aria-pressed=true]{background:var(--gilt);color:#1a140a}
 
 /* round 8: the room panel is one light palette */
@@ -4005,6 +4032,66 @@ body.galHome #secStart,body.galHome #secAbout,body.galHome #secRooms,body.galHom
 .gbsv{display:block;font-size:12.5px;font-weight:700;color:#1d8a5a;margin-top:2px}.gbsv.bad{color:#b4501f}
 /* The pictures in a room sit straight under the room itself, above the size, colour and text settings, so they are easy to see and change. */
 #plan #rp .top{order:0}#plan #rp .rwalls{order:1}#plan #rp .picsec{order:2}#plan #rp .palette{order:3}
+
+/* round 10: design strip, bigger arrows, controls that close, the drawing board */
+/* the gallery name is typed straight into the "You are working on" row, so the strip below is five equal choices */
+#galBar .gbn{display:flex;align-items:center;gap:8px;min-width:0;max-width:620px;border-bottom:2px dashed #9db4cc;cursor:text}
+#galBar .gbn:hover,#galBar .gbn:focus-within{border-bottom-color:#1f5fbf}
+#galBar #gTitle{flex:1 1 auto;min-width:0;width:100%;border:0;background:transparent;padding:0;min-height:36px;font:800 22px Nunito,sans-serif;color:#16273d;box-shadow:none;outline:0;text-overflow:ellipsis}
+#galBar #gTitle::placeholder{color:#16273d;opacity:.75}
+#galBar .gbpen{flex:none;color:#1f5fbf;font-size:20px;line-height:1}
+#secStart .strip{display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+#secStart .pkw{min-width:0}
+#secStart .pkw:has(#pkBase){--tc:#0e7c86}#secStart #pkBase::before{content:"📂"}
+@media(max-width:1000px){#secStart .strip{grid-template-columns:repeat(6,minmax(0,1fr))}#secStart .pkw{grid-column:span 2}#secStart .pkw:nth-child(-n+2){grid-column:span 3}}
+@media(max-width:700px){#secStart .strip{grid-template-columns:repeat(2,minmax(0,1fr))}#secStart .pkw{grid-column:auto}#secStart .pkw:nth-child(-n+2),#secStart .pkw:last-of-type{grid-column:1/-1}}
+#popBase{width:min(640px,92vw)}.popnote{margin:0 0 8px;font-size:15px;color:var(--mute);line-height:1.3}
+#baseQ{width:100%;min-height:42px;border:1.5px solid var(--ink);border-radius:6px;padding:0 10px;font-size:16px;background:#fff;color:var(--ink);margin-bottom:6px}
+#baseList{max-height:min(52vh,430px);overflow-y:auto;padding-right:2px}#baseList h4{margin:8px 0 6px;font:800 13px Nunito,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#0e7c86}
+.bsg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.bsr{display:grid;grid-template-columns:96px minmax(0,1fr);grid-template-rows:auto auto;column-gap:10px;align-items:center;text-align:left;padding:6px;border:2px solid #9db4cc;border-radius:8px;background:#fff;color:var(--ink);cursor:pointer}
+.bsr:hover,.bsr:focus-visible{border-color:#0e7c86;background:#eef8f9}
+.bsr .st{grid-row:1/3;display:grid;grid-template-columns:repeat(3,1fr);gap:2px;height:48px}.bsr .st span{background:#dfe9f2 center/cover no-repeat;border-radius:3px}
+.bsr b{font-size:15.5px;line-height:1.15;align-self:end;overflow:hidden;text-overflow:ellipsis;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}.bsr small{font-size:12.5px;color:var(--mute);align-self:start}
+@media(max-width:700px){.bsg{grid-template-columns:1fr}#baseList{max-height:none}}
+/* the arrows that open a box are large enough to see and to hit */
+.pk .car,#secStart .pk .car{font-size:34px;line-height:.8;font-style:normal}
+.pk[aria-expanded=true] .car,.wtt[aria-expanded=true] .car{transform:rotate(180deg)}.pk .car,.wtt .car{transition:transform .15s;display:inline-block}
+#secAbout summary::before{font-size:28px;line-height:.8;color:#1f5fbf;align-self:center}
+.g-intro summary::before{font-size:26px;line-height:.8;color:#1f5fbf;align-self:center}
+#gset>summary::after,.igms summary::after{font-size:24px;line-height:.8}
+@media(max-width:700px){.pk .car,#secStart .pk .car{font-size:28px}}
+/* walk-through: the controls can be put away to enjoy the room */
+#wCtl{position:absolute;z-index:8;left:14px;top:134px;min-height:40px;padding:0 14px;font-size:14px;font-weight:600;color:inherit;cursor:pointer;white-space:nowrap}
+#wCtl:hover{background:rgba(60,48,28,.92)}
+@media(min-width:701px){#wCtl{left:258px;top:14px}}
+#walk.bare #wCtl{left:14px;top:14px;border-color:#d4ab55}
+#walk.intro #wCtl,#walk.entering #wCtl{display:none}
+#walk.bare #wLeft,#walk.bare #wRoom,#walk.bare #wBar,#walk.bare #wTop,#walk.bare #wMove,#walk.bare #wHt,#walk.bare #wPad,#walk.bare #wTake,#walk.bare #wZoom,#walk.bare #wHangM{display:none!important}
+#wLeft #wTop #wInfo{grid-column:1/-1}
+/* pointing at a painting gives a one-line name tag, never the full details */
+#tip:has(.ntag){width:auto;max-width:min(300px,calc(100vw - 24px));padding:10px 14px}
+.ntag{display:grid;gap:2px}.ntag b{font-size:15px;font-weight:600;line-height:1.2}.ntag span{font-size:13px;color:var(--gilt)}.ntag small{font-size:12px;color:var(--mute);margin-top:2px}
+/* "The drawing board": the change box sits in its own side column, in blueprint blue, so it never covers the paintings */
+#wTake{position:absolute;z-index:7;right:14px;top:14px;width:264px;max-height:calc(100% - 28px);overflow:auto;display:grid;gap:10px;align-content:start;padding:10px 12px 12px;font-size:14px;color:#eef4ff;
+ background-color:rgba(22,41,74,.94);background-image:linear-gradient(rgba(140,180,235,.13) 1px,transparent 1px),linear-gradient(90deg,rgba(140,180,235,.13) 1px,transparent 1px);background-size:16px 16px;border:1.5px solid #7fa6de;border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,.45);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+#wTake[hidden]{display:none}
+#wTake .wtt{display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;min-height:40px;padding:0;border:0;background:none;color:#fff;font:800 17px Nunito,"Instrument Sans",system-ui,sans-serif;text-align:left;cursor:pointer}
+#wTake .wtt .car{font-size:30px;line-height:.8;color:#9cc2ff}
+#wTake.shut #wTakeB{display:none}#wTake.shut{gap:0;padding-bottom:10px}
+#wTakeB{display:grid;gap:10px}
+#wTake .wtn{margin:0;font-size:13.5px;line-height:1.35;opacity:.9}#wTake .wtn[hidden]{display:none}
+#wTake .btn{min-height:40px;padding:0 12px;font-size:14px;border:1.5px solid #7fa6de;background:rgba(255,255,255,.08);color:#fff;border-radius:8px;justify-content:center}
+#wTake .btn:hover:not(:disabled){background:rgba(127,166,222,.28)}#wTake .btn:disabled{opacity:.45}
+#wTake #wEdit{width:100%;background:#ffd47a;border-color:#ffd47a;color:#1a140a;font-weight:700}
+#wEditP{display:grid;gap:10px;border-top:1px dashed #7fa6de88;padding-top:10px}#wEditP[hidden]{display:none}
+#wTake .wtr{display:grid;gap:6px}#wTake .wtl{font-weight:700;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#9cc2ff}
+#wTake .wth{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+#wTake .wth .chip{min-height:34px;padding:3px 6px;font-size:13px;border:1.5px solid #ffffff77;background:#0004;color:#fff;justify-content:center;text-align:center;border-radius:8px}#wTake .wth .chip[aria-pressed=true]{background:#ffd47a;color:#1a140a;border-color:#ffd47a;font-weight:700}
+#wTakeS{font-size:13.5px;line-height:1.35}
+#wTake .wundo{grid-template-columns:1fr 1fr}#wTake .wundo .btn{font-size:13px;padding:0 4px;white-space:nowrap}
+@media(min-width:701px){#walk.take #wCard,#walk.take #wCard.left{right:290px}#walk.take #wCard:not(.show),#walk.take #wCard.left:not(.show){transform:translateX(calc(100% + 330px))!important}#walk.take #wHangM{right:290px}}
+@media(max-width:700px){#wTake{right:auto;left:10px;top:auto;bottom:78px;width:min(230px,calc(100% - 176px));max-height:calc(100% - 290px);padding:6px 10px 10px}#walk.arranging #wTake{bottom:20px;max-height:calc(100% - 232px)}#wTake .wtt{font-size:15px;min-height:36px}#wTake.shut{padding-bottom:6px}#wTake .wth{gap:4px}#wTake .wth .chip{min-height:30px;font-size:12px;padding:2px 3px}#wTakeB,#wEditP{gap:7px}#wTake .wundo .btn{font-size:12px;min-height:34px}#wTop:not(.open)>#wMusG{display:none}}
 </style>
 </body>
 </html>

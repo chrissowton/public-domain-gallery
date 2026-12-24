@@ -1,0 +1,29 @@
+{
+ "id": "LCP20",
+ "src": "loc",
+ "museum": "Library of Congress",
+ "acc": "PH - Stieglitz (A.), no. 1 (B size) [P&P]",
+ "url": "https://www.loc.gov/pictures/item/2005679101/",
+ "title": "The Terminal",
+ "catalogue_title": "The terminal",
+ "date": "1892 or 1893",
+ "y0": 1893,
+ "y1": 1893,
+ "tech": "photogravure, 25.4 x 33.4 cm",
+ "dept": "Photography",
+ "creators": [
+  {
+   "description": "Alfred Stieglitz (1864-1946)"
+  }
+ ],
+ "rights": "No known restrictions on publication. For information see \"Alfred Stieglitz Collection,\" https://hdl.loc.gov/loc.pnp/res.146.stie",
+ "reproduction_number": "LC-USZ62-135600 (b&w film copy neg.)",
+ "image_url": "https://tile.loc.gov/storage-services/master/pnp/cph/3c30000/3c35000/3c35600/3c35600u.tif",
+ "crop": [
+  0.052,
+  0.068,
+  0.964,
+  0.922
+ ],
+ "retrieved": "2026-12-24"
+}
