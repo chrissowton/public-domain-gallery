@@ -1,0 +1,34 @@
+{
+ "id": "LCM02",
+ "src": "loc",
+ "museum": "Library of Congress",
+ "acc": "G3290 1562 .G7",
+ "url": "https://www.loc.gov/item/map49000970/",
+ "title": "Map of America, or the Fourth Part of the World",
+ "catalogue_title": "Americae sive qvartae orbis partis nova et exactissima descriptio",
+ "date": "1562",
+ "y0": 1562,
+ "y1": 1562,
+ "tech": "engraving, originally printed on six sheets, 83 x 86 cm",
+ "dept": "Geography and Map Division",
+ "creators": [
+  {
+   "description": "Gutiérrez, Diego, active 1554-1569"
+  },
+  {
+   "description": "Cock, Hieronymus, approximately 1510-1570"
+  },
+  {
+   "description": "Lessing J. Rosenwald Collection (Library of Congress)"
+  }
+ ],
+ "rights": "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise. Credit Line: Library of Congress, Geography and Map Division. More about Copyright and other Restrictions. For guidance about compiling full citations consult Citing Primary Sources.",
+ "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3290:g3290:ct000342/full/!4000,4000/0/default.jpg",
+ "crop": [
+  0.012,
+  0.028,
+  0.928,
+  0.965
+ ],
+ "retrieved": "2026-12-24"
+}
