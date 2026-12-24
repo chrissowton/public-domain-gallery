@@ -1,0 +1,37 @@
+{
+ "id": "LCM10",
+ "src": "loc",
+ "museum": "Library of Congress",
+ "acc": "G4126.S12 1814 .L4",
+ "url": "https://www.loc.gov/item/79692907/",
+ "title": "A Map of Lewis and Clark's Track",
+ "catalogue_title": "A map of Lewis and Clark's track, across the western portion of North America from the Mississippi to the Pacific Ocean : by order of the executive of the United States in 1804, 5 & 6",
+ "date": "1814",
+ "y0": 1814,
+ "y1": 1814,
+ "tech": "printed map, 30 x 70 cm, copied by Samuel Lewis from Clark's drawing",
+ "dept": "Geography and Map Division",
+ "creators": [
+  {
+   "description": "Lewis, Samuel, 1753 or 1754-1822"
+  },
+  {
+   "description": "Clark, William, 1770-1838"
+  },
+  {
+   "description": "Harrison, Samuel, 1789-1818"
+  },
+  {
+   "description": "Bradford and Inskeep"
+  }
+ ],
+ "rights": "The contents of the Library of Congress Louisiana: European Explorations and the Louisiana Purchase are in the public domain and are free to use and reuse. Credit Line: Library of Congress, Geography and Map Division, Louisiana: European Explorations and the Louisiana Purchase. More about Copyright and other Restrictions For guidance about compiling full citations consult Citing Primary Sources.",
+ "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd412:g4126:g4126s:ct000028/full/!4000,4000/0/default.jpg",
+ "crop": [
+  0.03,
+  0.05,
+  0.972,
+  0.91
+ ],
+ "retrieved": "2026-12-24"
+}
