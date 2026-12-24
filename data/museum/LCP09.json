@@ -1,0 +1,29 @@
+{
+ "id": "LCP09",
+ "src": "loc",
+ "museum": "Library of Congress",
+ "acc": "DAG no. 1255 (Cabinet A)",
+ "url": "https://www.loc.gov/pictures/item/2004664436/",
+ "title": "Self-Portrait",
+ "catalogue_title": "[Robert Cornelius, self-portrait; believed to be the earliest extant American portrait photo]",
+ "date": "1839",
+ "y0": 1839,
+ "y1": 1839,
+ "tech": "daguerreotype, approximate quarter plate",
+ "dept": "Photography",
+ "creators": [
+  {
+   "description": "Robert Cornelius (1809-1893)"
+  }
+ ],
+ "rights": "No known restrictions on publication.",
+ "reproduction_number": "LC-DIG-ppmsca-40464 (digital file from original item)",
+ "image_url": "https://tile.loc.gov/storage-services/master/pnp/ppmsca/40400/40464u.tif",
+ "crop": [
+  0.22,
+  0.19,
+  0.775,
+  0.81
+ ],
+ "retrieved": "2026-12-24"
+}
