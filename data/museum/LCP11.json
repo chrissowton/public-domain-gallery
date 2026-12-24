@@ -1,0 +1,29 @@
+{
+ "id": "LCP11",
+ "src": "loc",
+ "museum": "Library of Congress",
+ "acc": "LOT 15020, p. 49 [P&P]",
+ "url": "https://www.loc.gov/pictures/item/2018645050/",
+ "title": "Harriet Tubman",
+ "catalogue_title": "[Portrait of Harriet Tubman]",
+ "date": "c. 1868–69",
+ "y0": 1868,
+ "y1": 1868,
+ "tech": "albumen print, carte de visite",
+ "dept": "Photography",
+ "creators": [
+  {
+   "description": "Benjamin F. Powelson (1823-1885)"
+  }
+ ],
+ "rights": "No known restrictions on publication.",
+ "reproduction_number": "LC-DIG-ppmsca-54230 (digital file from original item, front)",
+ "image_url": "https://tile.loc.gov/storage-services/master/pnp/ppmsca/54200/54230u.tif",
+ "crop": [
+  0.075,
+  0.045,
+  0.955,
+  0.945
+ ],
+ "retrieved": "2026-12-24"
+}
