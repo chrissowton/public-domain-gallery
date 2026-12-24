@@ -92,5 +92,5 @@ jobs:
           git add -A data
           if [ -d library ]; then git add -A library; fi
           git diff --cached --quiet || git commit -m "Update painting library [skip ci]"
-          git pull --rebase origin main || true
-          git push origin HEAD:main
+          git pull --rebase origin "$GITHUB_REF_NAME" || true
+          git push origin HEAD:"$GITHUB_REF_NAME"
