@@ -1,0 +1,28 @@
+{
+ "id": "LCM09",
+ "src": "loc",
+ "museum": "Library of Congress",
+ "acc": "G3715 169- .V5 TIL",
+ "url": "https://www.loc.gov/item/97683561/",
+ "title": "Novi Belgii Novaeque Angliae nec non Partis Virginiae Tabula",
+ "catalogue_title": "Novi Belgii Novaeque Angliae : nec non partis Virginiae tabula multis in locis emendata",
+ "date": "c. 1685",
+ "y0": 1685,
+ "y1": 1685,
+ "tech": "hand-coloured printed map with a view of New Amsterdam, 46 x 55 cm",
+ "dept": "Geography and Map Division",
+ "creators": [
+  {
+   "description": "Visscher, Nicolaes, 1649-1702"
+  }
+ ],
+ "rights": "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise. Credit Line: Library of Congress, Geography and Map Division. More about Copyright and other Restrictions. For guidance about compiling full citations consult Citing Primary Sources.",
+ "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd371:g3715:g3715:ct000001/full/!4000,4000/0/default.jpg",
+ "crop": [
+  0.035,
+  0.02,
+  0.972,
+  0.948
+ ],
+ "retrieved": "2026-12-24"
+}
