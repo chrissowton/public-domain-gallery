@@ -1,0 +1,29 @@
+{
+ "id": "LCP16",
+ "src": "loc",
+ "museum": "Library of Congress",
+ "acc": "LOT 12017, box 1 [item] [P&P]",
+ "url": "https://www.loc.gov/pictures/item/99406018/",
+ "title": "Walt Whitman",
+ "catalogue_title": "[Walt Whitman, half-length portrait, seated in chair, facing left]",
+ "date": "c. 1862",
+ "y0": 1862,
+ "y1": 1862,
+ "tech": "albumen print on a carte de visite mount, 8.9 x 5.5 cm",
+ "dept": "Photography",
+ "creators": [
+  {
+   "description": "Mathew Brady studio"
+  }
+ ],
+ "rights": "No known restrictions on publication.",
+ "reproduction_number": "LC-DIG-ppmsca-08541 (digital file from original print, recto)",
+ "image_url": "https://tile.loc.gov/storage-services/master/pnp/ppmsca/08500/08541u.tif",
+ "crop": [
+  0.105,
+  0.055,
+  0.905,
+  0.878
+ ],
+ "retrieved": "2026-12-24"
+}

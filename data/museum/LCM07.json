@@ -1,0 +1,34 @@
+{
+ "id": "LCM07",
+ "src": "loc",
+ "museum": "Library of Congress",
+ "acc": "G3300 1755 .M51",
+ "url": "https://www.loc.gov/item/74693173/",
+ "title": "A Map of the British and French Dominions in North America",
+ "catalogue_title": "A map of the British and French dominions in North America, with the roads, distances, limits, and extent of the settlements, humbly inscribed to the Right Honourable the Earl of Halifax, and the other Right Honourable the Lords Commissioners for Trade & Plantations,",
+ "date": "1755",
+ "y0": 1755,
+ "y1": 1755,
+ "tech": "hand-coloured wall map printed on eight sheets, 136 x 195 cm",
+ "dept": "Geography and Map Division",
+ "creators": [
+  {
+   "description": "Mitchell, John, 1711-1768"
+  },
+  {
+   "description": "Kitchin, Thomas, -1784"
+  },
+  {
+   "description": "Millar, Andrew, 1705-1768"
+  }
+ ],
+ "rights": "The contents of the Library of Congress Louisiana: European Explorations and the Louisiana Purchase are in the public domain and are free to use and reuse. Credit Line: Library of Congress, Geography and Map Division, Louisiana: European Explorations and the Louisiana Purchase. More about Copyright and other Restrictions For guidance about compiling full citations consult Citing Primary Sources.",
+ "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3300:g3300:np000009/full/!4000,4000/0/default.jpg",
+ "crop": [
+  0.01,
+  0.01,
+  0.995,
+  0.99
+ ],
+ "retrieved": "2026-12-24"
+}
