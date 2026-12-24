@@ -296,7 +296,7 @@ body>*:not(#printSheet){display:none!important}
 #printSheet .ph{border-bottom:1.5pt solid #b08d3c;padding-bottom:2.5mm;margin-bottom:3mm}#printSheet h1{font:400 20pt/1.1 Georgia,serif;margin:0 0 1mm;color:#111}
 #printSheet .pw{font-size:11.5pt;color:#6b5320;font-weight:700}#printSheet .pme{font-size:9pt;color:#555}
 #printSheet .pimg{position:relative;width:max-content;max-width:100%;margin:0 auto 3.5mm}#printSheet .pimg img{display:block;max-width:100%;max-height:100mm}
-#printSheet .pk{position:absolute;width:5mm;height:5mm;margin:-2.5mm 0 0 -2.5mm;border-radius:50%;background:#b08d3c;color:#fff;border:.4mm solid #fff;font:700 7pt/4.2mm Arial,sans-serif;text-align:center}
+#printSheet .pmk{position:absolute;box-sizing:border-box;width:5mm;height:5mm;margin:-2.5mm 0 0 -2.5mm;border-radius:50%;background:#b08d3c;color:#fff;border:.4mm solid #fff;font:700 7pt/4.2mm Arial,sans-serif;text-align:center}
 #printSheet .pab{column-count:2;column-gap:7mm;margin-bottom:3mm}#printSheet .pab p{margin:0 0 1.6mm;text-align:justify;hyphens:auto}
 #printSheet .pn{list-style:none;margin:0;padding:2.5mm 0 0;border-top:.5pt solid #bbb;column-count:2;column-gap:7mm;font-size:.9em}
 #printSheet .pn li{display:grid;grid-template-columns:5mm 1fr;gap:1.5mm;break-inside:avoid;margin-bottom:1.8mm}#printSheet .pn i{font:700 7pt/4.4mm Arial,sans-serif;width:4.4mm;height:4.4mm;border-radius:50%;background:#b08d3c;color:#fff;text-align:center;font-style:normal;margin-top:.3mm}
@@ -535,8 +535,9 @@ body.showAcct #lib,body.showAcct #plan,body.showAcct #visit,body.showAcct #games
 body.showVisit #visit{display:flex}
 #vHero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;align-items:center;padding:34px max(3vw,18px) 26px;max-width:1500px;margin:0 auto;width:100%}
 .vk{font:600 13px/1 system-ui;letter-spacing:.18em;text-transform:uppercase;color:var(--gilt)}
-.vsur{min-height:58px;padding:0 38px;font-size:20px;font-weight:700;margin:0 0 18px;box-shadow:0 8px 24px rgba(0,0,0,.25)}
-#ig{max-width:1500px;margin:0 auto 26px;padding:20px max(3vw,18px);width:100%;box-sizing:border-box}#ig h3{font:400 clamp(24px,3vw,32px)/1.1 Georgia,"Iowan Old Style",serif;margin:0 0 8px}#ig .igp{color:var(--mute);margin:0 0 16px;max-width:70ch;line-height:1.5}
+#ig{max-width:1500px;margin:0 auto 26px;padding:8px max(3vw,18px);width:100%;box-sizing:border-box}#ig h3{font:400 clamp(24px,3vw,32px)/1.1 Georgia,"Iowan Old Style",serif;margin:0 0 12px}#ig .igp{color:var(--mute);margin:0 0 16px;max-width:70ch;line-height:1.5}
+.igbar{display:flex;gap:10px 12px;flex-wrap:wrap;align-items:center}#ig .igbar .igp{margin:0;flex:1 1 300px;font-size:14.5px}#igMore[aria-expanded=true]{border-color:var(--gilt)}#igMore[aria-expanded=true] .car{display:inline-block;transform:rotate(180deg)}#igMore.set{border-color:var(--gilt)}
+#igBox{margin-top:14px;padding:16px;border:1px solid var(--line);border-radius:12px;background:rgba(255,255,255,.03)}#igBox[hidden]{display:none}
 #vCatsWrap{max-width:1500px;margin:0 auto;padding:6px max(3vw,18px) 14px;width:100%;box-sizing:border-box}#vCatsWrap h3{font:400 clamp(22px,2.6vw,28px)/1.1 Georgia,"Iowan Old Style",serif;margin:0 0 12px}
 .igrow{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px}.igrow label{display:grid;gap:5px;font-size:13px;color:var(--mute)}.igrow select{min-height:46px;border-radius:10px;border:1px solid var(--line);background:var(--bg2);color:var(--ink);padding:0 10px;font-size:15px;min-width:0;width:100%}.igrow select.set{border-color:var(--gilt)}
 .igf{display:grid;gap:5px;font-size:13px;color:var(--mute);align-content:start;position:relative}.igms{position:relative}.igms summary{list-style:none;cursor:pointer;min-height:46px;display:flex;align-items:center;justify-content:space-between;gap:8px;border-radius:10px;border:1px solid var(--line);background:var(--bg2);color:var(--ink);padding:0 12px;font-size:15px}.igms summary::-webkit-details-marker{display:none}.igms summary::after{content:"▾";color:var(--mute)}.igms.set summary{border-color:var(--gilt)}.igms[open] summary{border-color:var(--gilt)}
@@ -752,11 +753,13 @@ header .btn{white-space:nowrap}#tabs{flex:none}
  </header>
  <main>
   <section id="visit" aria-label="Visit galleries">
-   <div id="vHero"><div class="vtxt"><span class="vk">makeyourown.gallery presents</span><h2>Step inside a gallery</h2><p>Thirty imaginary galleries, each hung with real public-domain paintings at their true sizes. Walk through one, or copy it into the designer and make it your own.</p><button class="btn main vsur" id="vSurprise" type="button">Surprise Me!</button></div><div class="vmos" id="vMos" aria-hidden="true"></div></div>
-   <section id="ig" aria-labelledby="igT"><h3 id="igT">Create an instant gallery</h3><p class="igp">Open any list and tick as many choices as you like, or leave it on Surprise Me! and a gallery is made for you from the whole collection. Each list only offers what still fits your other choices.</p>
+   <div id="vHero"><div class="vtxt"><span class="vk">makeyourown.gallery presents</span><h2>Step inside a gallery</h2><p>Thirty imaginary galleries, each hung with real public-domain paintings at their true sizes. Walk through one, or have a new one made for you below.</p></div><div class="vmos" id="vMos" aria-hidden="true"></div></div>
+   <section id="ig" aria-labelledby="igT"><h3 id="igT">Create an instant gallery</h3>
+    <div class="igbar"><button class="btn" id="vSurprise" type="button"><span aria-hidden="true">🎲</span> Surprise me</button><button class="btn" id="igMore" type="button" aria-expanded="false" aria-controls="igBox"><span id="igMoreL">Choose filters</span> <span class="car" aria-hidden="true">▾</span></button><p class="igp">Surprise me makes a random gallery from the whole collection and walks you in. Or choose filters to decide what goes in it.</p></div>
+    <div id="igBox" hidden><p class="igp">Open any list and tick as many choices as you like. Any list left on Surprise Me! is chosen for you. Each list only offers what still fits your other choices.</p>
     <div class="igrow" id="igRow"></div>
     <div class="igcount"><label for="igN">How many paintings?</label><select id="igN"><option>12</option><option selected>24</option><option>36</option><option>48</option><option>72</option><option>96</option></select><small>Up to 96, hung in up to 8 rooms. If fewer match your choices, you get all of those.</small></div>
-    <div class="igbtn"><button class="btn main" type="button" id="igGo">Create and walk through ›</button><button class="btn" type="button" id="igDes">Create and open in my designer</button></div><p class="igmsg" id="igMsg" role="status" aria-live="polite"></p></section>
+    <div class="igbtn"><button class="btn main" type="button" id="igGo">Create and walk through ›</button><button class="btn" type="button" id="igDes">Create and open in my designer</button></div></div><p class="igmsg" id="igMsg" role="status" aria-live="polite"></p></section>
    <section id="vCatsWrap" aria-labelledby="vCatsT"><h3 id="vCatsT">Or step inside one of our ready-made galleries</h3><div class="vcats" id="vCats" role="group" aria-label="Kinds of gallery"></div></section>
    <div id="vGrid"></div>
    <p class="vnote">Every gallery here is imaginary. The paintings come from Wikimedia Commons and are in the public domain.</p>
@@ -1250,7 +1253,7 @@ function printSheet(id){const r=BY[id],n=NOTES[id];if(!r)return;let el=$("printS
  imgURL(id).then(u=>{const src=u||"img/"+id+".jpg";
   el.style.setProperty("--fs",fs+"pt");
   el.innerHTML=`<div class="ph"><h1>${esc(r.t)}</h1><div class="pw">${esc(r.a||"Unknown artist")}${life}</div><div class="pme">${esc(meta)}</div></div>
-   <div class="pimg"><img src="${esc(src)}" alt="">${spots.map((x,i)=>`<span class="pk" style="left:${x.x*100}%;top:${x.y*100}%">${i+1}</span>`).join("")}</div>
+   <div class="pimg"><img src="${esc(src)}" alt="">${spots.map((x,i)=>`<span class="pmk" style="left:${x.x*100}%;top:${x.y*100}%">${i+1}</span>`).join("")}</div>
    ${about?`<div class="pab">${about}</div>`:""}
    ${spots.length?`<ol class="pn">${spots.map((x,i)=>`<li><i>${i+1}</i><div><b>${esc(x.t)}</b> ${esc(x.d)}</div></li>`).join("")}</ol>`:""}
    <div class="pf">${srcs?`Sources: ${srcs}. `:""}${r.sch?"Image: made for the sample school gallery (an imaginary pupil).":r.u?"Image: the owner’s own picture.":"Images: Wikimedia Commons (public domain)."} makeyourown.gallery, ${esc(BASE_URL)}</div>`;
@@ -1756,12 +1759,11 @@ const gvSlug=t=>(String(t||"").normalize("NFKD").replace(/[\u0300-\u036f]/g,"").
 const gvURL=g=>BASE_URL+"gallery/"+gvSlug(g.title)+"/";
 function openGV(i){const g=STARTERS[i];if(!g)return;if(window.GMMembership&&GMMembership.blocks&&GMMembership.blocks(g.title))return;const ids=g.rooms.flatMap(r=>r.items).filter(id=>BY[id]&&sxOK(id));
  $("gvBox").style.setProperty("--ac",g.accent||"#8a5a2b");
- $("gvBox").innerHTML=`<div class="gvh"><button class="gvx" type="button" id="gvX" aria-label="Close">✕</button><span class="vk">${esc(g.cat||"Gallery")}</span><h2 id="gvT">${esc(g.title)}</h2><p class="st">${esc(g.strap||"")}</p><p class="bl">${esc(g.blurb||"")}</p><div class="gvbtn"><button class="btn main" type="button" id="gvWalk">Walk through ›</button><button class="btn" type="button" id="gvCopy">Copy into my designer</button><button class="btn" type="button" id="gvLink">Copy link</button></div></div><div class="gvrooms">${g.rooms.map((R,k)=>`<div class="gvr"><h3>${k+1}. ${esc(R.name)} <small>${R.items.filter(id=>BY[id]).length} paintings</small></h3><div class="gvt">${R.items.filter(id=>BY[id]).map(thSp).join("")}</div></div>`).join("")}</div>`;
+ $("gvBox").innerHTML=`<div class="gvh"><button class="gvx" type="button" id="gvX" aria-label="Close">✕</button><span class="vk">${esc(g.cat||"Gallery")}</span><h2 id="gvT">${esc(g.title)}</h2><p class="st">${esc(g.strap||"")}</p><p class="bl">${esc(g.blurb||"")}</p><div class="gvbtn"><button class="btn main" type="button" id="gvWalk">Walk through ›</button><button class="btn" type="button" id="gvLink">Copy link</button></div></div><div class="gvrooms">${g.rooms.map((R,k)=>`<div class="gvr"><h3>${k+1}. ${esc(R.name)} <small>${R.items.filter(id=>BY[id]).length} paintings</small></h3><div class="gvt">${R.items.filter(id=>BY[id]).map(thSp).join("")}</div></div>`).join("")}</div>`;
  $("gv").classList.add("show");
  $("gvX").onclick=()=>$("gv").classList.remove("show");
  $("gvWalk").onclick=()=>{$("gv").classList.remove("show");const c=JSON.parse(JSON.stringify(g));c.rooms=c.rooms.map(R=>Object.assign(R,{items:R.items.filter(id=>BY[id])}));openWalk(c,"visit");try{sessionStorage.removeItem("gm-walk")}catch(e){}if(MUS.mode!=="off")musStart()};
- $("gvLink").onclick=async()=>{const u=gvURL(g);try{await navigator.clipboard.writeText(u);toast("Link copied")}catch(e){try{window.prompt("Copy this link",u)}catch(_){}}try{window.gmTrack&&window.gmTrack("Gallery link copied")}catch(e){}};
- $("gvCopy").onclick=()=>{$("gv").classList.remove("show");useGallery(g,true)}}
+ $("gvLink").onclick=async()=>{const u=gvURL(g);try{await navigator.clipboard.writeText(u);toast("Link copied")}catch(e){try{window.prompt("Copy this link",u)}catch(_){}}try{window.gmTrack&&window.gmTrack("Gallery link copied")}catch(e){}};}
 
 // ---------- instant gallery: pick from any list, or leave it on Surprise Me! ----------
 const IGF=[["ty","Type","type"],["mv","Movement","movement"],["ar","Artist","artist"],["co","Collection","collection"],["kw","Keyword","keyword"],["yr","Period","period"]];
@@ -1784,7 +1786,9 @@ function renderIG(skip){const row=$("igRow");if(!row||!LIB.length)return;
  for(const [k,label] of IGF){let d=$("ig_"+k);if(!d){const f=document.createElement("div");f.className="igf";f.innerHTML=`<span>${label}</span><details class="igms" id="ig_${k}" data-k="${k}"><summary></summary><div class="igpanel"></div></details>`;row.appendChild(f);d=$("ig_"+k)}
   const opts=igOptions(k,IGS);if(Array.isArray(IGS[k])){IGS[k]=IGS[k].filter(v=>opts.some(o=>o[0]===v));if(!IGS[k].length)IGS[k]="~"}
   if(k!==skip)d.querySelector(".igpanel").innerHTML=d.open?igPanel(k,opts):"";
-  igSync(k,opts)}}
+  igSync(k,opts)}
+ const ns=IGF.filter(([k])=>IGS[k]!=="~").length;$("igMoreL").textContent=ns?`Filters (${ns} set)`:"Choose filters";$("igMore").classList.toggle("set",ns>0)}
+$("igMore").onclick=()=>{const b=$("igBox"),o=b.hidden;b.hidden=!o;$("igMore").setAttribute("aria-expanded",o);if(!o)document.querySelectorAll("details.igms[open]").forEach(d=>d.open=false)};
 $("igRow").addEventListener("toggle",e=>{const d=e.target;if(!d.matches||!d.matches("details.igms"))return;if(d.open){document.querySelectorAll("details.igms[open]").forEach(o=>{if(o!==d)o.open=false});d.querySelector(".igpanel").innerHTML=igPanel(d.dataset.k,igOptions(d.dataset.k,IGS))}},true);
 document.addEventListener("click",e=>{if(!e.target.closest("details.igms"))document.querySelectorAll("details.igms[open]").forEach(o=>o.open=false)});
 $("igRow").addEventListener("change",e=>{const i=e.target.closest("input[type=checkbox]"),d=e.target.closest("details.igms");if(!i||!d)return;const k=d.dataset.k;
