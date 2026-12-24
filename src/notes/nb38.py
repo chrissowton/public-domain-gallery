@@ -2,7 +2,7 @@ N={}
 def sp(x,y,r,t,d): return dict(x=x,y=y,r=r,t=t,d=d)
 
 N['Q28801629']=dict(src=[["Wikipedia: The Eve of the Battle of Edgehill", "https://en.wikipedia.org/wiki/The_Eve_of_the_Battle_of_Edgehill"], ["Wikimedia Commons: Charles Landseer - The Eve of the Battle of Edge Hill, 1642 - Google Art Project.jpg", "https://commons.wikimedia.org/wiki/File:Charles_Landseer_-_The_Eve_of_the_Battle_of_Edge_Hill,_1642_-_Google_Art_Project.jpg"]],about="Under a great tree outside a farmhouse, officers in buff coats and armour gather round a table spread with a map. It is the evening before the Battle of Edgehill in Warwickshire, fought on 23 October 1642 in the early stages of the English Civil War, and the Royalist commanders are holding a council of war.\nKing Charles I stands at the centre. Seated beside him is Prince Rupert of the Rhine, later a noted cavalry commander, and behind are the King's two eldest sons, both future kings. Charles Landseer, elder brother of the better-known Edwin, painted the scene in 1845. The Walker Art Gallery in Liverpool bought it in 1885.",spots=[
-sp(0.57,0.64,0.06,"Map","Lord Lindsey gestures at the map with his baton. The battle next day was a Royalist victory, a high point of the King's cause."),
+sp(0.57,0.64,0.06,"Map","Lord Lindsey gestures at the map with his baton. The battle next day, the first great clash of the war, ended without a clear winner."),
 sp(0.52,0.54,0.04,"Blue sash","The King wears the blue sash of the Order of the Garter. Seven years later, defeated in the war, he was executed in London."),
 sp(0.64,0.25,0.07,"Royal standard","The standard bearer standing behind the King is Edmund Verney. The painter later made a companion subject, Cromwell at the Battle of Naseby.")])
 
