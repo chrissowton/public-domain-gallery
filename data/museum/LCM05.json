@@ -1,0 +1,31 @@
+{
+ "id": "LCM05",
+ "src": "loc",
+ "museum": "Library of Congress",
+ "acc": "G3880 1624 .S541",
+ "url": "https://www.loc.gov/item/99446115/",
+ "title": "Map of Virginia",
+ "catalogue_title": "Virginia",
+ "date": "1624",
+ "y0": 1624,
+ "y1": 1624,
+ "tech": "engraving by William Hole, sixth state, 32 x 41 cm",
+ "dept": "Geography and Map Division",
+ "creators": [
+  {
+   "description": "Smith, John, 1580-1631"
+  },
+  {
+   "description": "Hole, William, -1624"
+  }
+ ],
+ "rights": "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise. Credit Line: Library of Congress, Geography and Map Division. More about Copyright and other Restrictions. For guidance about compiling full citations consult Citing Primary Sources.",
+ "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd388:g3880:g3880:ct000377/full/!4000,4000/0/default.jpg",
+ "crop": [
+  0.0,
+  0.0,
+  1.0,
+  1.0
+ ],
+ "retrieved": "2026-12-24"
+}

@@ -1,0 +1,31 @@
+{
+ "id": "LCM04",
+ "src": "loc",
+ "museum": "Library of Congress",
+ "acc": "G3200 1606 .B6",
+ "url": "https://www.loc.gov/item/87690702/",
+ "title": "Nova Totius Terrarum Orbis Geographica ac Hydrographica Tabula",
+ "catalogue_title": "Nova totius terrarum orbis geographica ac hydrographica tabula",
+ "date": "1606",
+ "y0": 1606,
+ "y1": 1606,
+ "tech": "engraved world map, 30 x 45 cm",
+ "dept": "Geography and Map Division",
+ "creators": [
+  {
+   "description": "Blaeu, Willem Janszoon, 1571-1638"
+  },
+  {
+   "description": "Ende, Josua van den, approximately 1584-approximately 1634"
+  }
+ ],
+ "rights": "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise. Credit Line: Library of Congress, Geography and Map Division. More about Copyright and other Restrictions. For guidance about compiling full citations consult Citing Primary Sources.",
+ "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3200:g3200:ct001217r/full/!4000,4000/0/default.jpg",
+ "crop": [
+  0.025,
+  0.028,
+  0.98,
+  0.968
+ ],
+ "retrieved": "2026-12-24"
+}
