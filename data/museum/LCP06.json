@@ -1,0 +1,29 @@
+{
+ "id": "LCP06",
+ "src": "loc",
+ "museum": "Library of Congress",
+ "acc": "LOT 12311 [item] [P&P]",
+ "url": "https://www.loc.gov/pictures/item/96514482/",
+ "title": "Canyon de Chelly, Navajo",
+ "catalogue_title": "[Navajo riders in Canyon de Chelly]",
+ "date": "1904",
+ "y0": 1904,
+ "y1": 1904,
+ "tech": "photographic print",
+ "dept": "Photography",
+ "creators": [
+  {
+   "description": "Edward S. Curtis (1868-1952)"
+  }
+ ],
+ "rights": "No known restrictions on publication.",
+ "reproduction_number": "LC-DIG-ds-17342 (digital file from original)",
+ "image_url": "https://tile.loc.gov/storage-services/master/pnp/ds/17300/17342u.tif",
+ "crop": [
+  0.042,
+  0.045,
+  0.962,
+  0.948
+ ],
+ "retrieved": "2026-12-24"
+}
