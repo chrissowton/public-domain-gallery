@@ -538,6 +538,8 @@ body.showAcct #lib,body.showAcct #plan,body.showAcct #visit,body.showAcct #games
 .zwrap{display:flex;gap:12px;align-items:stretch}.zpic{position:relative;flex:none;border-radius:8px;overflow:hidden;background:#111}.zpic canvas{width:100%;height:100%;display:block}#zReady{position:absolute;inset:0;display:grid;place-items:center;background:#15120d;color:var(--gilt);font-weight:700;font-size:20px}
 .zcol{display:flex;flex-direction:column;gap:6px;flex:none}.zcol b{text-align:center;font-size:22px;line-height:1.5;font-variant-numeric:tabular-nums;color:var(--gilt);background:#0d0b08;border:1px solid var(--gilt);border-radius:8px}.ztrack{flex:1;min-height:110px;position:relative;background:#0d0b08;border:1px solid var(--line);border-radius:8px;overflow:hidden}.ztrack i{position:absolute;left:0;right:0;bottom:0;height:100%;background:repeating-linear-gradient(to top,#d4ab55 0 7px,#7a5c22 7px 9px)}
 #gRes{display:flex;gap:14px;align-items:center;flex-wrap:wrap;background:var(--bg2);border:1px solid var(--gilt);border-radius:12px;padding:12px 16px}#gRes[hidden]{display:none}#gRes p{margin:0;flex:1;min-width:200px}.zopt{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;max-width:716px}.zopt .btn{display:grid;align-content:center;text-align:left;gap:2px;border-radius:12px;padding:10px 14px}.zopt .btn small{color:var(--mute)}.zopt .btn:disabled{opacity:.5}.zopt .btn.zok{border-color:#58b368;background:rgba(88,179,104,.25);opacity:1}.zopt .btn.zbad{border-color:#e8607a;opacity:.8}@media(max-width:600px){.zcol b{font-size:17px}.zopt{gap:6px;grid-template-columns:1fr}.zopt .btn{padding:6px 12px;min-height:0;font-size:14.5px}}.gend{text-align:center;display:grid;gap:10px;justify-items:center;padding:24px}
+.tlrow{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:8px 0}.tlc{position:relative;display:grid;gap:5px;align-content:start;min-width:0;padding:0;border:3px solid var(--line);border-radius:10px;background:var(--bg2);color:var(--ink);font:inherit;text-align:left;cursor:pointer;overflow:hidden}.tlc:disabled{cursor:default}.tlc .tp{aspect-ratio:1;background:#0d0b08;display:block}.tlc img{width:100%;height:100%;object-fit:contain;display:block}.tlc .tn{position:absolute;left:6px;top:6px;width:26px;height:26px;display:grid;place-items:center;border-radius:50%;background:rgba(10,8,5,.85);color:#fff;font:600 13px system-ui}.tlc .tc{display:block;padding:0 8px 8px;font-size:12.5px;line-height:1.3;overflow-wrap:anywhere}.tlc .tc b{display:block;color:var(--gilt);font-size:15px}.tlc .tc small{display:block;color:var(--mute)}.tlc.sel{border-color:var(--gilt);box-shadow:0 0 0 2px var(--gilt)}.tlc.ok{border-color:#58b368;box-shadow:0 0 0 2px #58b368}.tlc.bad{border-color:#e8607a}.tlax{display:flex;justify-content:space-between;color:var(--mute);font-size:13px;gap:8px}
+@media(max-width:700px){.tlrow{grid-template-columns:1fr;gap:8px}.tlc{grid-template-columns:96px 1fr;align-items:center;gap:0}.tlc .tp{width:96px;height:96px}.tlc .tc{padding:6px 10px;font-size:13px}.tlc .tc b{font-size:16px}}
 #visit{display:none;overflow-y:auto;flex-direction:column;background:radial-gradient(1200px 500px at 70% -10%,#2a2114 0,transparent 70%),var(--bg)}
 body.showVisit #visit{display:flex}
 #vHero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;align-items:center;padding:34px max(3vw,18px) 26px;max-width:1500px;margin:0 auto;width:100%}
@@ -3735,6 +3737,27 @@ async function roundZoom(body,finish,lv){
  body.onclick=e=>{const b=e.target.closest(".zopt [data-i]");if(!b||over||b.disabled)return;const pts=ptsAt(Math.min(1,(performance.now()-t0)/DUR)),ok=opts[+b.dataset.i]===r;reveal();
   if(ok){show(pts);finish(pts,100,`Correct, ${pts} points. ${gCap(r)}.`)}else{b.classList.add("zbad");show(0);finish(0,100,`Wrong answer, so no points. It was ${gCap(r)}.`)}};
  return()=>{over=true;clearTimeout(tm);cancelAnimationFrame(raf)}}
+// ----- game: timeline -----
+GAMES.push({id:"timeline",icon:"⏳",title:"Timeline",blurb:"Five paintings jumbled up. Put them in order, oldest first.",open:h=>gameRun(h,{id:"timeline",title:"⏳ Timeline",rounds:3,intro:"Five paintings are in the wrong order. Tap one picture, then tap another to swap them, until the oldest is first and the newest last. Then press Check. One point for each painting in the right place.",round:roundTimeline})});
+function tlPick(){const P=gPool().filter(r=>/^\d{4}$/.test(r.y)&&+r.y>=1250&&+r.y<=1950);if(P.length<20)throw new Error("too few dated works");
+ for(let t=0;t<60;t++){const seed=P[Math.floor(Math.random()*P.length)],pick=[seed];
+  for(const x of shuf(P)){if(pick.length>=5)break;if(pick.every(q=>Math.abs(+q.y-+x.y)>=12&&q.t!==x.t&&q.a!==x.a))pick.push(x)}
+  const ys=pick.map(r=>+r.y);if(pick.length===5&&Math.max(...ys)-Math.min(...ys)>=80)return pick}
+ throw new Error("no spread of dates")}
+async function roundTimeline(body,finish){
+ const set=tlPick().sort((a,b)=>+a.y-+b.y);let cur=shuf(set);if(cur.every((r,i)=>r===set[i]))cur=set.slice().reverse();let sel=-1,over=false;
+ const draw=()=>{body.innerHTML=`<h3>Put these five in order, oldest first</h3><div class="tlax"><span>⬅ Oldest</span><span>Newest ➡</span></div>
+ <div class="tlrow">${cur.map((r,i)=>`<button type="button" class="tlc${i===sel?" sel":""}" data-i="${i}" aria-pressed="${i===sel}" aria-label="Place ${i+1}"><span class="tp"><img src="${th(r.id)}" alt=""></span><span class="tn">${i+1}</span><span class="tc"><small>${i===sel?"Now tap another to swap":"Tap to pick up"}</small></span></button>`).join("")}</div>
+ <div class="row" style="justify-content:flex-start"><button type="button" class="btn main" id="tCheck">Check my order</button></div>`;
+  cur.forEach((r,i)=>imgURL(r.id).then(u=>{if(!u||over)return;const im=new Image();im.onload=()=>{const el=body.querySelector(`.tlc[data-i="${i}"] img`);if(el&&cur[i]===r)el.src=u};im.src=u}).catch(()=>{}))};
+ draw();
+ body.onclick=e=>{if(over)return;const t=e.target.closest(".tlc");
+  if(t){const i=+t.dataset.i;if(sel<0)sel=i;else if(sel===i)sel=-1;else{[cur[sel],cur[i]]=[cur[i],cur[sel]];sel=-1}draw();return}
+  if(e.target.closest("#tCheck")){over=true;sel=-1;let ok=0;
+   body.querySelectorAll(".tlc").forEach((b,i)=>{const r=cur[i],right=r===set[i];if(right)ok++;b.disabled=true;b.classList.add(right?"ok":"bad");b.querySelector(".tc").innerHTML=`<b>${esc(r.y)}</b>${esc(r.t)}<small>${esc(r.a)}${r.d&&r.d!==r.y?", "+esc(r.d):""}</small>`});
+   $("tCheck").hidden=true;
+   finish(ok,5,ok===5?"Perfect: all five in the right order.":`${ok} of 5 in the right place. The right order, oldest first, is ${set.map(r=>esc(r.y)).join(", ")}.`)}};
+ return()=>{over=true}}
 // ---------- my uploads: pictures a signed-in member uploaded to their account and a person approved ----------
 // They are private to the member. The page asks Supabase for short-lived links to the pictures, so nothing here is public.
 const MY_MAX=100,UIDRE=/^U[0-9a-z]{6,16}$/,MTH={};
