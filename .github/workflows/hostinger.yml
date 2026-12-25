@@ -132,7 +132,11 @@ jobs:
         # The manifest is uploaded last, so an unfinished deploy is simply redone.
         run: |
           python scripts/deploy_plan.py _site changed.txt ${{ inputs.skip_images && '--skip-images' || '' }} ${{ inputs.marker_only && '--marker-only' || '' }}
-          bash scripts/ftp_upload.sh _site changed.txt
+          # Fast path: send the changed files as a few big zips and unzip them on the host (one login per zip).
+          # Anything that could not be unzipped there is left in remaining.txt and goes up one by one as before.
+          cp changed.txt remaining.txt
+          timeout 120m python scripts/zip_upload.py _site changed.txt remaining.txt || cp changed.txt remaining.txt
+          bash scripts/ftp_upload.sh _site remaining.txt
       - name: Verify the live site matches this build
         if: steps.check.outputs.skip != 'true' && !inputs.diagnose && !inputs.zip_only
         run: |
