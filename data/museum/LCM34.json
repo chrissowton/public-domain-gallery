@@ -1,0 +1,40 @@
+{
+ "id": "LCM34",
+ "src": "loc",
+ "museum": "Library of Congress",
+ "acc": "G4262.Y4 1871 .U5 TIL",
+ "url": "https://www.loc.gov/item/97683567/",
+ "title": "Yellowstone National Park",
+ "catalogue_title": "Yellowstone National Park : 1871",
+ "date": "1871",
+ "y0": 1871,
+ "y1": 1871,
+ "tech": "photolithographed map, 28 x 26 cm",
+ "dept": "Geography and Map Division",
+ "creators": [
+  {
+   "description": "United States. Department of the Interior"
+  },
+  {
+   "description": "Hayden, F.V. (Ferdinand Vandeveer), 1829-1887"
+  },
+  {
+   "description": "Hergesheimer, E. (Edwin)"
+  },
+  {
+   "description": "Bien, Julius, 1826-1909"
+  },
+  {
+   "description": "Geological Survey of the Territories (U.S.)"
+  }
+ ],
+ "rights": "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise. Credit Line: Library of Congress, Geography and Map Division. More about Copyright and other Restrictions. For guidance about compiling full citations consult Citing Primary Sources.",
+ "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd426:g4262:g4262y:ye000023/full/!4000,4000/0/default.jpg",
+ "crop": [
+  0.04,
+  0.072,
+  0.96,
+  0.915
+ ],
+ "retrieved": "2026-12-24"
+}
