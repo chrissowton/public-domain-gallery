@@ -1,0 +1,31 @@
+{
+ "id": "LCM50",
+ "src": "loc",
+ "museum": "Library of Congress",
+ "acc": "G3200 1729 .M6",
+ "url": "https://www.loc.gov/item/2017585657/",
+ "title": "A New Map of the Whole World with the Trade Winds",
+ "catalogue_title": "A new map of the whole world with the trade winds according to ye latest and most exact observations",
+ "date": "1729",
+ "y0": 1729,
+ "y1": 1729,
+ "tech": "engraved map, two hemispheres on a sheet 24 x 33 cm",
+ "dept": "Geography and Map Division",
+ "creators": [
+  {
+   "description": "Moll, Herman, -1732, cartographer"
+  },
+  {
+   "description": "Moll, Herman, -1732"
+  }
+ ],
+ "rights": "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise. Credit Line: Library of Congress, Geography and Map Division. More about Copyright and other Restrictions. For guidance about compiling full citations consult Citing Primary Sources.",
+ "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3200:g3200:ct009340/full/!4000,4000/0/default.jpg",
+ "crop": [
+  0.135,
+  0.085,
+  0.869,
+  0.835
+ ],
+ "retrieved": "2026-12-25"
+}
