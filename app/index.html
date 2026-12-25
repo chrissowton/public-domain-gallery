@@ -521,7 +521,7 @@ body.showAcct #lib,body.showAcct #plan,body.showAcct #visit,body.showAcct #games
 #gList{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px;max-width:1100px;margin:0 auto;padding:18px;width:100%}
 .gcard{display:grid;gap:6px;align-content:start;text-align:left;background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:20px;color:var(--ink);font:inherit;cursor:pointer}.gcard:hover:not(.soon){border-color:var(--gilt)}.gcard.soon{opacity:.55;cursor:default}.gcard .gi{font-size:34px}.gcard b{font-size:19px}.gcard small{color:var(--mute);font-size:14px;line-height:1.4}
 .jg{max-width:900px;margin:0 auto;padding:18px;display:grid;gap:12px;width:100%}.jg h2{margin:0}.jg h3{margin:10px 0 0;font-size:16px;color:var(--gilt)}.jrow{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.jrow input[type=search]{flex:1;min-width:200px;background:var(--bg2);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font:inherit}.jrow input[type=range]{flex:1;min-width:200px}
-#jMore{grid-column:1/-1}#jRes{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:8px;max-height:340px;overflow-y:auto}.jt{display:grid;gap:4px;background:var(--bg2);border:2px solid transparent;border-radius:10px;padding:4px;color:var(--ink);font:inherit;font-size:12px;cursor:pointer;text-align:left}.jt.on{border-color:var(--gilt)}.jt img{width:100%;height:84px;object-fit:cover;border-radius:6px;background:#111}.jt span{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+#jMore{grid-column:1/-1}#jRes{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}.jt{display:grid;gap:4px;align-content:start;background:var(--bg2);border:2px solid transparent;border-radius:10px;padding:4px;color:var(--ink);font:inherit;font-size:12px;cursor:pointer;text-align:left}.jt.on{border-color:var(--gilt)}.jt img{width:100%;height:130px;object-fit:contain;border-radius:6px;background:#111}.jt span{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
 .jpick{display:flex;gap:12px;align-items:center;color:var(--mute)}.jpick img{height:64px;border-radius:6px}.jsv{display:grid;gap:8px;justify-items:start}
 #gPlay:not([hidden]){flex:1;min-height:0;display:flex;overflow-y:auto}#jPlay{display:flex;flex-direction:column;height:100%;min-height:0;width:100%}#jBar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding:8px 12px;border-bottom:1px solid var(--line);background:var(--bg2)}#jBar .btn{padding:6px 12px;font-size:14px;min-height:0}#jBar .btn[aria-pressed=true]{border-color:var(--gilt);color:var(--gilt)}.jgap{flex:1}#jTitle{max-width:28ch;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}#jProg{color:var(--mute);font-size:14px;font-variant-numeric:tabular-nums}
 @media(max-width:700px){#jBar{flex-wrap:nowrap;overflow-x:auto;padding:6px 8px;gap:6px}#jBar>*{flex:none;white-space:nowrap}#jBar .btn{padding:5px 10px;font-size:13px}#jTitle{max-width:16ch}}
@@ -3563,7 +3563,7 @@ GAMES.push({id:"jigsaw",icon:"🧩",title:"Jigsaw",blurb:"Any painting in the li
 // pieces per puzzle for a picture's shape: roughly square pieces, whatever the proportions
 function jigGrid(n,ar){ar=Math.max(.05,Math.min(20,ar||1));let cols=Math.max(2,Math.round(Math.sqrt(n*ar))),rows=Math.max(2,Math.round(n/cols));return{cols,rows}}
 function jigSetup(host,preset){
- const S={id:preset&&jOK(BY[preset])?preset:null,ni:3,q:"",mine:false,lim:30},saved=jigLoad();
+ const S={id:preset&&jOK(BY[preset])?preset:null,ni:3,q:"",mine:false,lim:50},saved=jigLoad();
  host.innerHTML=`<div class="jg"><button type="button" class="btn" id="jBack">← All games</button><h2>🧩 Jigsaw</h2><div id="jSaved"></div>
  <h3>1. Choose a painting</h3>
  <div class="jrow"><input id="jq" type="search" placeholder="Search by title, artist or subject…" aria-label="Search paintings"><label class="umck"><input type="checkbox" id="jMine"> Only my uploads</label><button type="button" class="btn" id="jRand">🎲 Surprise me</button></div>
@@ -3572,19 +3572,20 @@ function jigSetup(host,preset){
  <label class="umck"><input type="checkbox" id="jHelp" checked> Helpful snapping: pieces click into the frame when close, and a faint outline shows where the picture goes</label>
  <div class="row" style="justify-content:flex-start"><button type="button" class="btn main" id="jGo" disabled>Start the puzzle</button></div>
  <p class="edhint">Loose pieces wait on the left. Drag them into the frame in the middle. The picture you are building is at the top right, and the space under it is a store for pieces you want to set aside, such as the edges. There is no timer, and your progress is saved in this browser.</p></div>`;
- const resAll=()=>{const t=norm(S.q).split(/\s+/).filter(Boolean);return LIB.filter(r=>jOK(r)&&(!S.mine||r.u)&&t.every(w=>norm(r.s).includes(w)))};
- const showRes=()=>{const all=resAll(),l=all.slice(0,S.lim);$("jCount").textContent=all.length?`${all.length} painting${all.length===1?"":"s"}${all.length>l.length?`, showing the first ${l.length}`:""}`:"";
+ // no search: the best-known paintings first (the site's own fame order, paintings only); with a search: every matching work, best known first
+ const resAll=()=>{const t=norm(S.q).split(/\s+/).filter(Boolean);return LIB.filter(r=>jOK(r)&&(!S.mine||r.u)&&(t.length||S.mine||r.ty==="Paintings")&&t.every(w=>norm(r.s).includes(w))).sort((a,b)=>(a.fk??9e5)-(b.fk??9e5))};
+ const showRes=()=>{const all=resAll(),l=all.slice(0,S.lim);$("jCount").textContent=all.length?`${S.q||S.mine?`${all.length} match${all.length===1?"":"es"}`:"The best-known paintings first"}${all.length>l.length?` · showing ${l.length} of ${all.length}`:""}`:"";
   $("jRes").innerHTML=l.length?l.map(r=>`<button type="button" class="jt${S.id===r.id?" on":""}" data-id="${esc(r.id)}" title="${esc(r.t)}"><img src="${th(r.id)}" alt="" loading="lazy"><span>${esc(r.t)}</span></button>`).join("")+(all.length>l.length?`<button type="button" class="btn" id="jMore">Show more</button>`:""):`<p class="edhint">Nothing matches. Try another word.</p>`};
  const showPick=()=>{const r=BY[S.id];$("jPick").innerHTML=r?`<img src="${th(r.id)}" alt=""><div><b>${esc(r.t)}</b><br><small>${esc(r.a||"")}</small></div>`:"No painting chosen yet.";$("jGo").disabled=!r};
  const showN=()=>{const r=BY[S.id],n=JCOUNTS[S.ni];let t=`${n} pieces`;if(r&&r.ar){const g=jigGrid(n,r.ar);t=`${g.cols*g.rows} pieces (${g.cols} × ${g.rows})`}$("jNv").textContent=t};
  const showSaved=()=>{const ks=Object.keys(saved).filter(k=>jOK(BY[saved[k].id])).sort((a,b)=>saved[b].ts-saved[a].ts);$("jSaved").innerHTML=ks.length?`<h3>Continue a puzzle</h3><div class="jsv">${ks.map(k=>{const s=saved[k];return`<button type="button" class="btn" data-cont="${esc(k)}">${esc(BY[s.id].t)} · ${s.pc.length} pieces · ${Math.round(100*(s.best||0)/s.pc.length)}% joined</button>`}).join("")}</div>`:""};
  host.onclick=e=>{const t=e.target;if(t.closest("#jBack")){renderGames();return}
-  if(t.closest("#jMore")){S.lim+=60;showRes();return}
-  const jt=t.closest(".jt");if(jt){S.id=jt.dataset.id;showRes();showPick();showN();return}
+  if(t.closest("#jMore")){S.lim+=50;showRes();return}
+  const jt=t.closest(".jt");if(jt){S.id=jt.dataset.id;showRes();showPick();showN();$("jPick").scrollIntoView({block:"center",behavior:"smooth"});return}
   if(t.closest("#jRand")){const l=LIB.filter(r=>jOK(r)&&(!S.mine||r.u));if(l.length){S.id=l[Math.floor(Math.random()*l.length)].id;S.q="";$("jq").value="";showRes();showPick();showN()}return}
   if(t.closest("#jGo")&&S.id){jigStart(S.id,JCOUNTS[S.ni],$("jHelp").checked);return}
   const c=t.closest("[data-cont]");if(c){const s=saved[c.dataset.cont];if(s)jigStart(s.id,s.pc.length,s.helper,s)}};
- $("jq").oninput=e=>{S.q=e.target.value;S.lim=30;showRes()};$("jMine").onchange=e=>{S.mine=e.target.checked;S.lim=30;showRes()};$("jN").oninput=e=>{S.ni=+e.target.value;showN()};
+ $("jq").oninput=e=>{S.q=e.target.value;S.lim=50;showRes()};$("jMine").onchange=e=>{S.mine=e.target.checked;S.lim=50;showRes()};$("jN").oninput=e=>{S.ni=+e.target.value;showN()};
  showSaved();showRes();showPick();showN();return{stop(){},pause(){}}}
 async function jigStart(id,n,helper,sv){
  jigStop();const r=BY[id],host=$("gPlay");
