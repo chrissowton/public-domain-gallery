@@ -1,0 +1,31 @@
+{
+ "id": "LCM32",
+ "src": "loc",
+ "museum": "Library of Congress",
+ "acc": "G3804.N4A3 1876 .P3",
+ "url": "https://www.loc.gov/item/75694810/",
+ "title": "The City of New York",
+ "catalogue_title": "The city of New York",
+ "date": "1876",
+ "y0": 1876,
+ "y1": 1876,
+ "tech": "colour lithographed bird's-eye view, 54 x 86 cm",
+ "dept": "Geography and Map Division",
+ "creators": [
+  {
+   "description": "Parsons & Atwater"
+  },
+  {
+   "description": "Currier & Ives"
+  }
+ ],
+ "rights": "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise. Credit Line: Library of Congress, Geography and Map Division. More about Copyright and other Restrictions. For guidance about compiling full citations consult Citing Primary Sources.",
+ "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd380:g3804:g3804n:pm005970/full/!4000,4000/0/default.jpg",
+ "crop": [
+  0.045,
+  0.06,
+  0.958,
+  0.965
+ ],
+ "retrieved": "2026-12-24"
+}
