@@ -74,7 +74,7 @@ A('Q20870755', 'jacob-van-ruisdael-a-bleaching-ground-in-a-hollow-by-a-cottage',
     sp(0.7, 0.45, 0.1, 'The cottage', 'The steep roof rises above the dunes and overlooks the hidden works below.'),
 ])
 A('Q21121934', 'arent-arentsz-fishermen-near-muiden-castle', 'Fishermen near Muiden Castle', 'On a river bank, a fisherman with his rod over his shoulder looks round as a boy and an older man handle their tiny catch. Across the misty water stands a castle.\nArent Arentsz painted this around 1630. The figures are lined up across the front, sharp against a flat, hazy distance. He felt free to rearrange the landscape to balance his design.', [
-    sp(0.11, 0.43, 0.09, 'Muiden Castle', 'At this time the castle was a meeting place for a circle of writers and scholars.'),
+    sp(0.2, 0.42, 0.07, 'Muiden Castle', 'At this time the castle was a meeting place for a circle of writers and scholars.'),
     sp(0.83, 0.7, 0.11, 'Sorting the catch', 'The boy and the old man work with bowls and small fish, an everyday task observed with care.'),
 ])
 A('Q26705919', 'melchior-d-hondecoeter-a-cock-hens-and-chicks', 'A Cock, Hens and Chicks', "A splendid red cockerel struts before his hens while chicks peck at the ground. A pigeon sits on a wooden yoke above an upturned basket.\nMelchior d'Hondecoeter painted this around 1668 to 1670. He specialised in birds and gave them the presence of people in a drama. The fine plumage shows prized breeds, an idealised farmyard that suited the walls of wealthy town and country houses.", [
