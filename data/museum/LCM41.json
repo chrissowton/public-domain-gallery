@@ -1,0 +1,34 @@
+{
+ "id": "LCM41",
+ "src": "loc",
+ "museum": "Library of Congress",
+ "acc": "G4042.M5G46 1858 .P4",
+ "url": "https://www.loc.gov/item/78692178/",
+ "title": "Norman's Chart of the Lower Mississippi River",
+ "catalogue_title": "Norman's chart of the lower Mississippi River,",
+ "date": "1858",
+ "y0": 1858,
+ "y1": 1858,
+ "tech": "hand-coloured lithographed map, 160 x 75 cm",
+ "dept": "Geography and Map Division",
+ "creators": [
+  {
+   "description": "Persac, Marie Adrien, 1823-1873"
+  },
+  {
+   "description": "Norman, Benjamin Moore, 1809-1860"
+  },
+  {
+   "description": "J.H. Colton & Co"
+  }
+ ],
+ "rights": "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise. Credit Line: Library of Congress, Geography and Map Division. More about Copyright and other Restrictions. For guidance about compiling full citations consult Citing Primary Sources.",
+ "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd404:g4042:g4042m:ct000765/full/!4000,4000/0/default.jpg",
+ "crop": [
+  0.03,
+  0.005,
+  0.975,
+  0.995
+ ],
+ "retrieved": "2026-12-24"
+}
