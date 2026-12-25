@@ -10,7 +10,7 @@ sp(0.15,0.85,0.08,"A grander version","A year later Reinagle painted the group a
 A('Q28548207', """Hounds stream across open grassland in a long line, running hard to the left. A rider in a red coat gallops after them on a grey horse, and three more horsemen follow close behind. Trees in autumn leaf stand at the right, and a wide plain with blue hills fills the distance.
 
 John Nost Sartorius signed and dated this canvas 1804. It is one of four scenes of a single hunt led by the Earl of Darlington, who is the most prominent figure in each. The Earl kept his hounds at Raby Castle and hunted an enormous stretch of northern England for almost fifty years.""", [
-sp(0.38,0.47,0.06,"A landmark","The cone-shaped hill on the skyline is Roseberry Topping, which appears in all four pictures. The setting is probably Teesdale."),
+sp(0.2,0.46,0.06,"A landmark","The cone-shaped hill on the skyline is Roseberry Topping, which appears in all four pictures. The setting is probably Teesdale."),
 sp(0.55,0.75,0.08,"His own huntsman","The Earl did not leave the work to a servant. He acted as huntsman himself and was said to be out six days a week."),
 sp(0.2,0.78,0.08,"Copied early","Another painter made copies of all four scenes within a few years. Two of the copies are dated 1811."),
 ])
