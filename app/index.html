@@ -513,7 +513,7 @@ body.planFull #app{grid-template-rows:1fr}
 #qw.set #q{padding-right:34px}
 #q::-webkit-search-cancel-button{display:none}
 .fw select{padding-right:48px!important}.fw.set .msb{padding-right:54px}.fw.set select{border-color:var(--gilt)}
-body:not(.showPlan) #shareBtn,body:not(.showPlan) #walkBtn{display:none}
+body:not(.showPlan) #shareBtn{display:none}
 body.showVisit #lib,body.showVisit #plan,body.showGames #lib,body.showGames #plan,body.showGames #visit{display:none}
 body.showAcct #lib,body.showAcct #plan,body.showAcct #visit,body.showAcct #games{display:none}
 #games{display:none;overflow-y:auto;flex-direction:column;background:radial-gradient(1200px 500px at 70% -10%,#2a2114 0,transparent 70%),var(--bg);min-height:0}body.showGames #games{display:flex}
@@ -521,12 +521,13 @@ body.showAcct #lib,body.showAcct #plan,body.showAcct #visit,body.showAcct #games
 #gList{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px;max-width:1100px;margin:0 auto;padding:18px;width:100%}
 .gcard{display:grid;gap:6px;align-content:start;text-align:left;background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:20px;color:var(--ink);font:inherit;cursor:pointer}.gcard:hover:not(.soon){border-color:var(--gilt)}.gcard.soon{opacity:.55;cursor:default}.gcard .gi{font-size:34px}.gcard b{font-size:19px}.gcard small{color:var(--mute);font-size:14px;line-height:1.4}
 .jg{max-width:900px;margin:0 auto;padding:18px;display:grid;gap:12px;width:100%}.jg h2{margin:0}.jg h3{margin:10px 0 0;font-size:16px;color:var(--gilt)}.jrow{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.jrow input[type=search]{flex:1;min-width:200px;background:var(--bg2);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font:inherit}.jrow input[type=range]{flex:1;min-width:200px}
-#jRes{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:8px;max-height:340px;overflow-y:auto}.jt{display:grid;gap:4px;background:var(--bg2);border:2px solid transparent;border-radius:10px;padding:4px;color:var(--ink);font:inherit;font-size:12px;cursor:pointer;text-align:left}.jt.on{border-color:var(--gilt)}.jt img{width:100%;height:84px;object-fit:cover;border-radius:6px;background:#111}.jt span{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+#jMore{grid-column:1/-1}#jRes{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:8px;max-height:340px;overflow-y:auto}.jt{display:grid;gap:4px;background:var(--bg2);border:2px solid transparent;border-radius:10px;padding:4px;color:var(--ink);font:inherit;font-size:12px;cursor:pointer;text-align:left}.jt.on{border-color:var(--gilt)}.jt img{width:100%;height:84px;object-fit:cover;border-radius:6px;background:#111}.jt span{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
 .jpick{display:flex;gap:12px;align-items:center;color:var(--mute)}.jpick img{height:64px;border-radius:6px}.jsv{display:grid;gap:8px;justify-items:start}
-#gPlay:not([hidden]){flex:1;min-height:0;display:flex;overflow-y:auto}#jPlay{display:flex;flex-direction:column;height:100%;min-height:0;width:100%}#jBar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding:8px 12px;border-bottom:1px solid var(--line);background:var(--bg2)}#jBar .btn{padding:6px 12px;font-size:14px;min-height:0}#jBar .btn[aria-pressed=true]{border-color:var(--gilt);color:var(--gilt)}.jgap{flex:1}#jTitle{max-width:28ch;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}#jTime,#jProg{color:var(--mute);font-size:14px;font-variant-numeric:tabular-nums}
-#jStage{position:relative;flex:1;min-height:0}#jCv{position:absolute;inset:0;width:100%;height:100%;cursor:grab}#jRef{position:absolute;right:10px;top:10px;width:200px;background:#000;border:2px solid var(--gilt);border-radius:8px;overflow:hidden;cursor:zoom-in;box-shadow:0 8px 24px rgba(0,0,0,.5)}#jRef.big{width:min(70%,640px);cursor:zoom-out}#jRef img{width:100%;display:block}
+#gPlay:not([hidden]){flex:1;min-height:0;display:flex;overflow-y:auto}#jPlay{display:flex;flex-direction:column;height:100%;min-height:0;width:100%}#jBar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding:8px 12px;border-bottom:1px solid var(--line);background:var(--bg2)}#jBar .btn{padding:6px 12px;font-size:14px;min-height:0}#jBar .btn[aria-pressed=true]{border-color:var(--gilt);color:var(--gilt)}.jgap{flex:1}#jTitle{max-width:28ch;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}#jProg{color:var(--mute);font-size:14px;font-variant-numeric:tabular-nums}
+@media(max-width:700px){#jBar{flex-wrap:nowrap;overflow-x:auto;padding:6px 8px;gap:6px}#jBar>*{flex:none;white-space:nowrap}#jBar .btn{padding:5px 10px;font-size:13px}#jTitle{max-width:16ch}}
+#jBar,#jStage{user-select:none;-webkit-user-select:none}#jStage{position:relative;flex:1;min-height:0}#jCv{position:absolute;inset:0;width:100%;height:100%;cursor:grab}
 #jMsg{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:16px 22px;text-align:center;color:var(--ink)}#jMsg:empty{display:none}#jMsg.done{border-color:var(--gilt)}
-@media(max-width:600px){#jRef{width:120px}}
+
 .gg{align-content:start;max-width:1040px}#gIntro:empty{display:none}.gg h3{margin:0}
 .oo4{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.of{margin:0;display:grid;gap:5px;align-content:start;min-width:0}
 .ot{position:relative;aspect-ratio:1;width:100%;padding:0;border:3px solid var(--line);border-radius:10px;overflow:hidden;background:#0d0b08;cursor:pointer}.ot:disabled{cursor:default}.ot img{width:100%;height:100%;object-fit:contain;display:block}.ot i{position:absolute;left:6px;top:6px;width:26px;height:26px;display:grid;place-items:center;border-radius:50%;background:rgba(10,8,5,.8);color:#fff;font:600 13px system-ui}
@@ -748,7 +749,7 @@ header .btn{white-space:nowrap}#tabs{flex:none}
 }
 /* My account is the last control in the header. Where the header wraps (Design on narrower screens), Share and Walk through
    drop to the next row so that My account stays at the top right. */
-@media(max-width:1179px){#shareBtn,#walkBtn{order:2}}
+@media(max-width:1179px){#shareBtn{order:2}}
 /* gallery badge: the tile is in a gallery the visitor has made; the number inside always says how many (the room is not shown) */
 .tile .gbadge{position:absolute;top:6px;left:6px;width:34px;height:34px;display:block;filter:drop-shadow(0 1px 2px rgba(0,0,0,.6));pointer-events:auto}
 .tile .gbadge svg{width:100%;height:100%;display:block}
@@ -765,7 +766,6 @@ header .btn{white-space:nowrap}#tabs{flex:none}
   <button class="btn hbtn" id="fSafe" type="button" aria-pressed="false" title="Safe search hides nude and explicit works.">🛡</button>
   <label class="btn hbtn notranslate" id="langW" translate="no" title="Language: translate the page"><span id="langIco" aria-hidden="true">🌐</span><button type="button" id="langReset" class="notranslate" hidden title="Back to English" aria-label="Back to English">↺</button> <span id="langCode">Eng</span><select id="langSel" aria-label="Language"></select></label>
   <button class="btn" id="shareBtn" disabled>Share</button>
-  <button class="btn main" id="walkBtn" disabled>Walk through ›</button>
  </header>
  <main>
   <section id="visit" aria-label="Visit galleries">
@@ -824,8 +824,8 @@ header .btn{white-space:nowrap}#tabs{flex:none}
     </section>
     <section class="nbs" id="secStart">
      <div class="strip">
-      <div class="pkw"><button class="pk" id="pkPre" type="button" aria-haspopup="true" aria-expanded="false"><small>Start from a preset</small><b id="pkPreV">Choose a gallery…</b><span class="car">▾</span></button><div class="pop" id="popPre" hidden><div class="pophd">Start from a preset gallery</div><div class="pgrid" id="tplGrid"></div></div></div>
       <div class="pkw"><button class="pk" id="pkBase" type="button" aria-haspopup="true" aria-expanded="false"><small>Start from a gallery</small><b id="pkBaseV">Choose one…</b><span class="car">▾</span></button><div class="pop" id="popBase" hidden><div class="pophd">Use an existing gallery as your base</div><p class="popnote">This saves a copy under a new name for you to change. The gallery you copy stays exactly as it is.</p><input type="search" id="baseQ" placeholder="Find a gallery…" aria-label="Find a gallery" autocomplete="off"><div id="baseList"></div></div></div>
+      <div class="pkw"><button class="pk" id="pkPre" type="button" aria-haspopup="true" aria-expanded="false"><small>Start from a preset</small><b id="pkPreV">Choose a gallery…</b><span class="car">▾</span></button><div class="pop" id="popPre" hidden><div id="preMain"><div class="pophd">Start from a preset gallery</div><div class="pgrid" id="tplGrid"></div></div><div id="preAlt" hidden><button type="button" class="preBack" id="preBack">‹ Back to presets</button><div class="pophd">Alternative galleries</div><p class="popnote">Unusual places to hang your pictures. Your rooms stay as they are; only the look changes.</p><div id="altList"></div></div></div></div>
       <div class="pkw"><button class="pk" id="pkSty" type="button" aria-haspopup="true" aria-expanded="false"><small>Building</small><b id="pkStyV"></b><span class="car">▾</span></button><div class="pop" id="popSty" hidden><div class="pophd">Choose a building style</div><div class="pgrid" id="stys"></div></div></div>
       <div class="pkw"><button class="pk" id="pkHang" type="button" aria-haspopup="true" aria-expanded="false"><small>Hanging</small><b id="pkHangV"></b><span class="car">▾</span></button><div class="pop" id="popHang" hidden><div class="pophd">Choose how pictures are hung</div><div class="pgrid g2" id="hangs"></div></div></div>
       <div class="pkw"><button class="pk" id="pkMus" type="button" aria-haspopup="true" aria-expanded="false"><small>Music</small><b id="pkMusV"></b><span class="car">▾</span></button><div class="pop" id="popMus" hidden><div class="pophd">Choose the music</div><div class="pgrid" id="musGrid"></div><div class="pfoot"><button class="btn" id="musOff" type="button">No music</button><label class="vol">Volume <input id="musVol" type="range" min="0" max="100" step="5"></label></div><select id="musSel" hidden aria-label="Background music"></select></div></div>
@@ -1017,7 +1017,7 @@ header .btn{white-space:nowrap}#tabs{flex:none}
  <canvas id="cv"></canvas>
  <div id="wFx"></div>
  <div id="portal" aria-hidden="true"></div>
- <aside id="wTake" hidden aria-label="The drawing board"><button type="button" id="wTakeT" class="wtt" aria-expanded="true" aria-controls="wTakeB" title="Open or close the drawing board"><span>📐 The drawing board</span><i class="car" aria-hidden="true">▾</i></button><div id="wTakeB"><p class="wtn">You are taking a look. Click a picture to go up to it, just like a visit.</p><button type="button" id="wEdit" class="btn" aria-pressed="false">✎ Change things</button><div id="wEditP" hidden><div class="wtr"><span class="wtl">Hanging in this room</span><span id="wTakeH" class="wth"></span></div><div class="wtr"><span id="wTakeS"></span><button type="button" id="wTakeDn" class="btn" hidden>✕ Take it down</button><button type="button" id="wTakeTx" class="btn" hidden>🗑 Delete this text</button></div><div class="wtr wundo"><button type="button" id="wUndo" class="btn" disabled title="Go back one change. Click again to keep going back.">↶ Undo</button><button type="button" id="wReset" class="btn" disabled title="Back to how this room was when you came in">⟲ Reset room</button></div></div></div></aside>
+ <aside id="wTake" hidden aria-label="The drawing board"><button type="button" id="wTakeT" class="wtt" aria-expanded="true" aria-controls="wTakeB" title="Open or close the drawing board"><span>📐 The drawing board</span><i class="car" aria-hidden="true">▾</i></button><div id="wTakeB"><p class="wtn">You are taking a look. Click a picture to go up to it, just like a visit.</p><button type="button" id="wEdit" class="btn" aria-pressed="false">✎ Change things</button><div id="wEditP" hidden><div class="wtr"><label class="wtl" for="wTakePre">Floor plan (preset)</label><select id="wTakePre" class="wsel"></select><div id="wTakePc" class="wpc" hidden><span id="wTakePcT"></span><div class="wtr2"><button type="button" class="btn" id="wTakePcY">Use this plan</button><button type="button" class="btn" id="wTakePcN">Cancel</button></div></div></div><div class="wtr"><label class="wtl" for="wTakeSty">Building</label><select id="wTakeSty" class="wsel"></select></div><div class="wtr"><span class="wtl">Hanging in this room</span><span id="wTakeH" class="wth"></span></div><div class="wtr"><span class="wtl">Layout: size of this room</span><div id="wTakeDim" class="wdim"></div></div><div class="wtr"><span id="wTakeS"></span><button type="button" id="wTakeDn" class="btn" hidden>✕ Take it down</button><button type="button" id="wTakeTx" class="btn" hidden>🗑 Delete this text</button></div><div class="wtr wundo"><button type="button" id="wUndo" class="btn" disabled title="Go back one change. Click again to keep going back.">↶ Undo</button><button type="button" id="wReset" class="btn" disabled title="Back to how this room was when you came in">⟲ Reset room</button></div></div></div></aside>
  <button type="button" id="wCtl" class="panel" aria-pressed="false" title="Hide or show the controls (H)">✕ Hide controls</button>
 <div id="wLeft">
  <div id="wRoom" class="panel"><small id="wRoomNo"></small><b id="wRoomName"></b></div>
@@ -1208,7 +1208,7 @@ function noteFor(id){if(EDIT&&EDIT.id===id)return EDIT.draft;if(SHARED&&SHARED.i
 function syncNote(id){QN.q=null;if(BY[id])delete BY[id]._c;const n=noteFor(id);if(n)NOTES[id]=n;else delete NOTES[id]}
 function lcInfoHTML(id){const r=BY[id],n=NOTES[id],life=(r.ab||r.ad)?` (${esc(r.ab||"?")}–${esc(r.ad||"?")})`:"";
  const mine=!!STUDIO[id],shared=SHARED&&SHARED.id===id,showing=n&&n.studio&&!EDIT;
- const head=`<h2>${esc(r.t)}</h2><div class="who">${esc(r.a||"Unknown artist")}${life}</div><div class="meta">${esc([r.d,(r.c||[])[0]].filter(Boolean).join(" · "))}</div><div id="lcAct"><button type="button" id="lcFav" aria-pressed="false">♡ Favourite</button><button type="button" id="lcStudio">✎ ${r.u?"Edit notes":mine?"Edit in studio":"Studio"}</button>${r.u?`<button type="button" id="lcMyEdit">🖼 Details</button>`:""}${gOK(r)?`<button type="button" id="lcJig">🧩 Jigsaw</button>`:""}<button type="button" id="lcPrint">🖨 Print</button><button type="button" id="lcShare" aria-haspopup="true">↗ Share</button><div id="shMenu" role="menu"></div></div>`;
+ const head=`<h2>${esc(r.t)}</h2><div class="who">${esc(r.a||"Unknown artist")}${life}</div><div class="meta">${esc([r.d,(r.c||[])[0]].filter(Boolean).join(" · "))}</div><div id="lcAct"><button type="button" id="lcFav" aria-pressed="false">♡ Favourite</button><button type="button" id="lcStudio">✎ ${r.u?"Edit notes":mine?"Edit in studio":"Studio"}</button>${r.u?`<button type="button" id="lcMyEdit">🖼 Details</button>`:""}${jOK(r)?`<button type="button" id="lcJig">🧩 Jigsaw</button>`:""}<button type="button" id="lcPrint">🖨 Print</button><button type="button" id="lcShare" aria-haspopup="true">↗ Share</button><div id="shMenu" role="menu"></div></div>`;
  if(EDIT)return head+lcEditorHTML();
  const stud=r.u?"":(mine||shared)?`<div class="stud"><div class="studt">${shared&&!VIEWSTD.has(id)?`Shared studio version${SHARED.note.author?" by "+esc(SHARED.note.author):""}`:mine?"Your studio version":"Standard notes"}</div><p>${shared&&!VIEWSTD.has(id)?"Written by someone else, not the standard notes.":showing?"Written by you. Only you see it unless you share it.":"The standard notes are showing."}</p><div class="seg2"><button type="button" data-view="std" aria-pressed="${!showing}">Standard notes</button><button type="button" data-view="mine" aria-pressed="${!!showing}">${shared&&!mine?"Shared version":"Your version"}</button></div>${shared&&!mine&&showing?`<button type="button" class="stbtn" data-savesh="1">Save a copy to my studio</button>`:""}</div>`:"";
  const scn=r.u?`<p class="scn">🖼 One of your uploads. Only you can see it, and a link to your gallery does not carry it.</p>`:r.sc?`<p class="scn">🗿 A sculpture, shown from the front. The markers point to features of the figure as seen from this side; in a gallery room you can walk all the way round it in 3D.</p>`:"";
@@ -1382,6 +1382,8 @@ const sxHide=id=>SAFE&&SX.has(id);
 const sxOK=id=>!(SAFE&&SX.has(id));
 /* Games leave out every Safe search work, whether Safe search is on or off, and the sample school's pupil pictures. */
 const gOK=r=>!!r&&!SX.has(r.id)&&!r.sch;
+/* The Jigsaw can use every painting; it only honours Safe search when that is switched on (and still leaves out the sample school's pupil pictures). */
+const jOK=r=>!!r&&!r.sch&&sxOK(r.id);
 function sxGal(g){if(!SAFE||!g)return g;const c=JSON.parse(JSON.stringify(g));c.rooms=(c.rooms||[]).map(R=>Object.assign(R,{items:R.items.filter(sxOK),off:R.off?R.off.filter(sxOK):R.off}));return c}
 function updSafe(){const b=$("fSafe");if(b){const L=!!sxLockOwner();b.setAttribute("aria-pressed",SAFE);b.setAttribute("aria-disabled",L);b.textContent=L?"🔒":"🛡";b.classList.toggle("on",SAFE||L);b.setAttribute("aria-label","Safe search: "+(SAFE?"on":"off")+(L?", locked":"")+". "+SAFE_INFO);b.title="Safe search is "+(SAFE?"on":"off")+". "+(L?"It is locked on for this device by an account (open My account to change it, if it is yours). ":"")+SAFE_INFO}}
 function sxSetLock(uid){try{if(uid)localStorage.setItem("gm-safe-lock",uid);else localStorage.removeItem("gm-safe-lock")}catch(e){}if(uid&&!SAFE)setSafe(true,true);else updSafe()}
@@ -1690,7 +1692,17 @@ function applyTpl(id){const t=TPLS.find(x=>x[0]===id);if(!t)return;const all=G.r
  G.tpl=t[0];{const TM={soane:"chopin-mazurka",uffizi:"goldberg-aria",grande:"beethoven-andante",tate:"frosini-1916",lshape:"chopin-waltz-op69",orsay:"hungarian-rhapsody-1913",rijks:"goldberg-aria",guggen:"rachmaninoff-prelude-1919",frick:"chopin-waltz-a-minor"};if(TM[t[0]]&&TRACKS.some(x=>x[0]===TM[t[0]])){MUS.mode=TM[t[0]];$("musSel").value=MUS.mode;try{localStorage.setItem("gm-music",MUS.mode)}catch(e){}}}
  const ht0=(G.rooms.find(r=>r.ht)||{}).ht;G.style=t[3];G.hang=t[5];G.rooms=t[4].map(([name,len,wd,f],i)=>{const R={name,c:i%COLORS.length,len,items:all.slice(i*per,(i+1)*per)};if(wd!==WD)R.wd=wd;if(f.sky)R.sky=1;if(f.turn)R.turn=f.turn;if(ht0)R.ht=ht0;return R});act=0;changed();toast("“"+t[1]+"” floor plan applied"+(all.length?"; your pictures are spread across the rooms":""))}
 $("tplGrid").onclick=e=>{const b=e.target.closest("[data-tpl]");if(b)pvOpen("tpl",b.dataset.tpl)};
-function renderTpl(){$("tplGrid").innerHTML=TPLS.map(t=>`<button data-tpl="${t[0]}" title="${esc(t[2])}">${tplThumb(t)}<span>${t[1]}</span><small>${esc(t[2].split(":")[0])}</small></button>`).join("")}
+/* the eight everyday presets; the railway hall lives under "Alternative galleries" (it stays in TPLS so saved galleries that used it still show its name) */
+const ALT_TPL=["orsay"];
+/* Alternative galleries: add a heading or a card here and it appears in the box. ["sty",key] sets the building look, ["tpl",key] starts from a floor plan */
+const ALT_GROUPS=[["Outdoors",[["sty","glade"],["sty","snowglade"],["sty","rainglade"]]],["Historic halls",[["sty","cloister"],["sty","oldhall"],["tpl","orsay"]]],["Industrial and modern",[["sty","powerplant"],["sty","metro"]]]];
+function altInfo(kind,k){if(kind==="tpl"){const t=TPLS.find(x=>x[0]===k);return t&&{t:t[1].replace(/^An? /,m=>"").replace(/^./,c=>c.toUpperCase()),d:t[2].split(":")[0],img:"designer/tpl-"+k+".jpg"}}const x=STYLES.find(y=>y[0]===k);return x&&{t:x[1].replace(/ · (new|trial)$/,""),d:x[2],img:"designer/sty-"+k+".jpg"}}
+function renderTpl(){const L=TPLS.filter(t=>!ALT_TPL.includes(t[0])),mos=[["sty","glade"],["sty","cloister"],["tpl","orsay"],["sty","metro"]].map(([a,k])=>`<img class="ph" src="${altInfo(a,k).img}" alt="" loading="lazy" decoding="async">`).join("");
+ $("tplGrid").innerHTML=L.map(t=>`<button data-tpl="${t[0]}" title="${esc(t[2])}">${tplThumb(t)}<span>${t[1]}</span><small>${esc(t[2].split(":")[0])}</small></button>`).join("")+`<button data-alt="1" class="altb" title="Forest, cloister, railway hall and more"><span class="altm">${mos}</span><span>Alternative galleries ›</span><small>Forest, cloister, railway hall and more</small></button>`;
+ $("altList").innerHTML=ALT_GROUPS.map(([h,l])=>`<h4 class="altH">${esc(h)}</h4><div class="pgrid">`+l.map(([a,k])=>{const i=altInfo(a,k);return i?`<button data-alta="${a}" data-altk="${k}" title="${esc(i.d)}"><img class="ph" src="${i.img}" alt="" loading="lazy" decoding="async"><span>${esc(i.t)}</span></button>`:""}).join("")+`</div>`).join("")}
+function preView(alt){$("preMain").hidden=alt;$("preAlt").hidden=!alt;$("popPre").scrollTop=0}
+$("popPre").addEventListener("click",e=>{if(e.target.closest("[data-alt]")){e.stopPropagation();preView(true)}else if(e.target.closest("#preBack")){e.stopPropagation();preView(false)}else{const b=e.target.closest("[data-alta]");if(b)pvOpen(b.dataset.alta,b.dataset.altk)}});
+$("pkPre").addEventListener("click",()=>preView(false));
 function renderStyles(){
  const hg=G.hang||"classic",st=G.style||"ng";
  $("hangs").innerHTML=HANG_LIST.map(([k,t,d])=>`<button data-hg="${k}" aria-pressed="${hg===k}" title="${esc(d)}">${hangThumb(k)}<span>${t}</span></button>`).join("");
@@ -2148,7 +2160,7 @@ $("roomTabs").addEventListener("dragleave",()=>{for(const x of $("roomTabs").que
 $("roomTabs").addEventListener("drop",e=>{const g=e.target.closest("[data-rt]");for(const x of $("roomTabs").querySelectorAll(".rt"))x.classList.remove("dropon");if(!g)return;e.preventDefault();const d=(e.dataTransfer.getData("text/plain")||"").split(":");if(d[0]!=="mv")return;moveItem(+d[1],d[2],+g.dataset.rt)});
 function renderPlan(){
  const n=total();renderStyles();renderGalSw();$("tCount").textContent=n?`(${n})`:"";
- $("walkBtn").disabled=$("shareBtn").disabled=n===0;
+ $("shareBtn").disabled=n===0;
  if(act>=G.rooms.length)act=G.rooms.length-1;
  $("rN").textContent=G.rooms.length+(G.rooms.length>1?" rooms":" room");
  $("rMinus").disabled=G.rooms.length<=1;$("rPlus").disabled=G.rooms.length>=MAXR;
@@ -2328,7 +2340,6 @@ $("lcAdd").onclick=()=>{if(LC.id)openHang([LC.id])};
 $("lcOff").onclick=()=>{if(LC.id){toggle(LC.id);updLcAdd()}};
 // ---------- walk-through ----------
 let W3=null;
-$("walkBtn").onclick=()=>openWalk(G,false);
 $("wNoGl").onclick=()=>$("wExit").click();
 $("wExit").onclick=()=>{try{sessionStorage.removeItem("gm-walk")}catch(e){}musStop();TAKE=false;setArrMode(false);$("walk").classList.remove("show");renderPlan();if(W3)W3.stop();hideTip();try{if(location.hash.startsWith("#g-"))history.replaceState(null,"",location.pathname+location.search)}catch(e){}};
 let WG=null,WR=null,WV=false;
@@ -2408,7 +2419,7 @@ window.onEyeChange=v=>{const e=$("wHtV");if(e)e.textContent=v.toFixed(1)+" m"};
  addEventListener("keydown",e=>{if((e.key==="f"||e.key==="F")&&can&&w.classList.contains("show")&&!e.ctrlKey&&!e.metaKey&&!e.altKey&&!/INPUT|SELECT|TEXTAREA/.test(e.target.tagName)&&!document.querySelector(".modal.show")){e.preventDefault();tog()}});
  $("wExit").addEventListener("click",()=>{if(fs())tog()})}
 $("wHtUp").onclick=()=>{if(W3)W3.eyeBy(.1)};$("wHtDn").onclick=()=>{if(W3)W3.eyeBy(-.1)};
-function setArrMode(v){if(!v){TSEL=null;TTXT=null}if(W3)W3.arrange(!!v);$("walk").classList.toggle("arranging",!!v);$("wEditP").hidden=!v;if(v){takeUI();takeHangUI()}takeBarSync()}
+function setArrMode(v){if(!v){TSEL=null;TTXT=null}if(W3)W3.arrange(!!v);$("walk").classList.toggle("arranging",!!v);$("wEditP").hidden=!v;if(v){takePickUI();takeUI();takeHangUI()}takeBarSync()}
 function takeBarSync(){const on=$("walk").classList.contains("arranging");$("wTake").hidden=!TAKE;$("walk").classList.toggle("take",!!TAKE);$("wEdit").setAttribute("aria-pressed",on);$("wEdit").textContent=on?"✓ Done changing":"✎ Change things";$("wTake").querySelector(".wtn").hidden=on}
 let TTXT=null,HIST=[],HBASE=null;
 function takeUI(){const r=TSEL&&BY[TSEL.id];$("wTakeS").textContent=r?(r.t||"This picture"):TTXT?"Text box chosen. Drag it to move it, or pull a gold corner dot to change its size.":"Drag a picture or a text box to move it, even onto another wall. Tap one to choose it.";$("wTakeDn").hidden=!r;$("wTakeTx").hidden=!TTXT;hUI()}
@@ -2419,12 +2430,23 @@ function hPush(){const x=hSnap();if(x!==HIST[HIST.length-1]){HIST.push(x);if(HIS
 function hRestore(x){const a=JSON.parse(x);(WR||[]).forEach((R,i)=>{if(!a[i])return;for(const k of Object.keys(R))delete R[k];Object.assign(R,a[i])});TSEL=null;TTXT=null;if(W3)W3.tbKey(null);save();if(W3)W3.build(WR,WG,true);takeUI();takeHangUI()}
 function hDo(back){if(HIST.length<2)return;if(back){HIST.pop();hRestore(HIST[HIST.length-1])}else{HIST=[HBASE];hRestore(HBASE)}hUI()}
 function takeIdx(){try{return W3.camInfo()[3]}catch(e){return 0}}
-function takeHangUI(){const R=WR&&WR[takeIdx()];if(!R)return;const h=roomHang(R,WG);$("wTakeH").innerHTML=HANG_LIST.map(([v,t,d])=>`<button type="button" class="chip" data-wth="${v}" aria-pressed="${h===v}" title="${esc(d)}">${t}</button>`).join("")}
+function takeDimUI(){const R=WR&&WR[takeIdx()];if(!R)return;const k=G.rooms.indexOf(R);if(k<0)return;const lay=layoutRoom(R,G,isLastRoom(R)||k===G.rooms.length-1);
+ $("wTakeDim").innerHTML=`<div><span>Length</span><button type="button" data-wd="len:-1" aria-label="Shorter">−</button><b>${lay.D.toFixed(1)} m</b><button type="button" data-wd="len:1" aria-label="Longer">+</button></div><div><span>Width</span><button type="button" data-wd="wd:-0.5" aria-label="Narrower">−</button><b>${lay.W.toFixed(1)} m</b><button type="button" data-wd="wd:0.5" aria-label="Wider">+</button></div>`}
+function takePickUI(){const st=WG.style||"ng";$("wTakeSty").innerHTML=STYLES.map(([k,t])=>`<option value="${k}"${k===st?" selected":""}>${esc(t)}</option>`).join("");
+ $("wTakePre").innerHTML=`<option value="">${G.tpl?"Change floor plan…":"Choose a floor plan…"}</option>`+TPLS.map(t=>`<option value="${t[0]}"${t[0]===G.tpl?" selected":""}>${esc(t[1])}</option>`).join("");$("wTakePc").hidden=true}
+function takeHangUI(){const R=WR&&WR[takeIdx()];if(!R)return;takeDimUI();const h=roomHang(R,WG);$("wTakeH").innerHTML=HANG_LIST.map(([v,t,d])=>`<button type="button" class="chip" data-wth="${v}" aria-pressed="${h===v}" title="${esc(d)}">${t}</button>`).join("")}
 $("wUndo").onclick=()=>hDo(true);$("wReset").onclick=()=>{if(HIST.length>1)hDo(false)};
 $("wTakeTx").onclick=()=>{if(!TTXT||!WR)return;const R=WR[TTXT.k];if(!R)return;const ix=tbIdx(R,TTXT.i);R.tb.splice(ix,1);TTXT=null;if(W3)W3.tbKey(null);save();hPush();if(W3)W3.build(WR,WG,true);takeUI();toast("Text removed.")};
 window.onTbPick=(k,i)=>{TSEL=null;TTXT={k,i};takeUI()};
 window.onTbChange=(k,i,v)=>{const R=WR&&WR[k];if(!R)return;const lay=layoutRoom(R,WG,isLastRoom(R)),ix=tbIdx(R,i),b=R.tb[ix];if(!b)return;const len=wallLen(lay,v.wall),w=Math.min(v.w,len-.1);b.wl=v.wall;b.w=+w.toFixed(2);b.h=+v.h;b.u=+Math.max(w/2+.05,Math.min(len-w/2-.05,v.u)).toFixed(3);b.y=+Math.max(v.h/2+.05,Math.min(lay.ST.H-v.h/2-.05,v.y)).toFixed(3);TSEL=null;TTXT={k,i:ix};if(W3)W3.tbKey(k,ix);save();hPush();if(W3)W3.build(WR,WG,true);takeUI()};
 $("wEdit").onclick=()=>setArrMode(!$("walk").classList.contains("arranging"));
+let TPRE=null;
+$("wTakeSty").onchange=e=>{if(!WG||!WR)return;WG.style=e.target.value;delete WG.tpl;save();if(W3)W3.build(WR,WG,true);takePickUI();takeHangUI()};
+$("wTakePre").onchange=e=>{const t=TPLS.find(x=>x[0]===e.target.value);TPRE=t?t[0]:null;if(!t){$("wTakePc").hidden=true;return}$("wTakePcT").textContent="“"+t[1]+"” replaces this gallery's rooms. Your pictures are spread across the new rooms, and room-by-room hanging starts again.";$("wTakePc").hidden=false};
+$("wTakePcN").onclick=()=>{TPRE=null;takePickUI()};
+$("wTakePcY").onclick=()=>{if(!TPRE||!WG||!WR)return;const id=TPRE;TPRE=null;applyTpl(id);if(G.tpl!==id){takePickUI();return}
+ WR=G.rooms.filter(R=>R.items.length);TSEL=null;TTXT=null;if(W3)W3.build(WR,WG,false);hBase();takePickUI();takeUI();takeHangUI()};
+$("wTakeDim").onclick=e=>{const b=e.target.closest("[data-wd]");if(!b||!WR)return;const R=WR[takeIdx()],k=G.rooms.indexOf(R);if(k<0)return;const [kd,dv]=b.dataset.wd.split(":");stepDim(k,kd,+dv);hPush();if(W3)W3.build(WR,WG,true);takeHangUI()};
 $("wTakeH").onclick=e=>{const b=e.target.closest("[data-wth]");if(!b||!WR)return;const R=WR[takeIdx()];if(!R)return;const v=b.dataset.wth;if(v===(WG.hang||"classic"))delete R.hang;else R.hang=v;delete R.wh;delete R.pos;delete R.len;delete R.lab;save();hPush();if(W3)W3.build(WR,WG,true);takeHangUI()};
 window.onArrPick=(id,k)=>{TSEL={id,k};TTXT=null;takeUI()};
 $("wTakeDn").onclick=()=>{if(!TSEL||!WR)return;const R=WR[TSEL.k];if(!R)return;R.off=(R.off||[]).filter(x=>x!==TSEL.id).concat(TSEL.id);if(R.pos)delete R.pos[TSEL.id];TSEL=null;save();hPush();if(W3)W3.build(WR,WG,true);takeUI();toast("Picture taken down. It waits in the room's picture tray to hang again.")};
@@ -3518,46 +3540,52 @@ function renderGames(){if(GACT&&GACT.stop)GACT.stop();GACT=null;$("gHome").hidde
 function openGame(id,preset){if(!NOTESOK){whenNotes().then(()=>openGame(id,preset));return}const g=GAMES.find(x=>x.id===id);if(!g)return;if(GACT&&GACT.stop)GACT.stop();$("gHome").hidden=true;$("gPlay").hidden=false;GACT=g.open($("gPlay"),preset)||g}
 $("gList").addEventListener("click",e=>{const b=e.target.closest("[data-g]");if(b)openGame(b.dataset.g)});
 // ----- jigsaw -----
-const JCOUNTS=[12,24,48,100,150,200,300,500,750,1000],JKEY="gm-jig-v1";
+// Every painting in the library can be played (the only exclusions are Safe search works while Safe search is on, and the sample school's pupil pictures).
+const JCOUNTS=[12,24,48,100,150,200,300,500,750,1000],JKEY="gm-jig-v2";
 const jigLoad=()=>{try{return JSON.parse(localStorage.getItem(JKEY)||"{}")||{}}catch(e){return{}}};
 function jigSaveAll(o){try{const ks=Object.keys(o).sort((a,b)=>o[b].ts-o[a].ts).slice(0,6),n={};for(const k of ks)n[k]=o[k];localStorage.setItem(JKEY,JSON.stringify(n))}catch(e){}}
 const mulb=a=>()=>{a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
-const fmtT=ms=>{const s=Math.floor(ms/1000),h=Math.floor(s/3600),m=Math.floor(s%3600/60),x=s%60;return(h?h+":"+String(m).padStart(2,"0"):m)+":"+String(x).padStart(2,"0")};
 let JIG=null;
 function jigStop(){if(JIG){JIG.stop();JIG=null}}
-GAMES.push({id:"jigsaw",icon:"🧩",title:"Jigsaw",blurb:"Pick any painting and up to 1000 pieces, then put it back together by dragging.",open:jigSetup});
+GAMES.push({id:"jigsaw",icon:"🧩",title:"Jigsaw",blurb:"Any painting in the library, up to 1000 pieces. No timer: take your time.",open:jigSetup});
+// pieces per puzzle for a picture's shape: roughly square pieces, whatever the proportions
+function jigGrid(n,ar){ar=Math.max(.05,Math.min(20,ar||1));let cols=Math.max(2,Math.round(Math.sqrt(n*ar))),rows=Math.max(2,Math.round(n/cols));return{cols,rows}}
 function jigSetup(host,preset){
- const S={id:preset&&gOK(BY[preset])?preset:null,ni:3,q:"",mine:false},saved=jigLoad();
+ const S={id:preset&&jOK(BY[preset])?preset:null,ni:3,q:"",mine:false,lim:30},saved=jigLoad();
  host.innerHTML=`<div class="jg"><button type="button" class="btn" id="jBack">← All games</button><h2>🧩 Jigsaw</h2><div id="jSaved"></div>
  <h3>1. Choose a painting</h3>
  <div class="jrow"><input id="jq" type="search" placeholder="Search by title, artist or subject…" aria-label="Search paintings"><label class="umck"><input type="checkbox" id="jMine"> Only my uploads</label><button type="button" class="btn" id="jRand">🎲 Surprise me</button></div>
- <div id="jRes"></div><div id="jPick" class="jpick">No painting chosen yet.</div>
+ <div id="jCount" class="edhint"></div><div id="jRes"></div><div id="jPick" class="jpick">No painting chosen yet.</div>
  <h3>2. How many pieces?</h3><div class="jrow"><input type="range" id="jN" min="0" max="${JCOUNTS.length-1}" step="1" value="3" aria-label="Number of pieces"><b id="jNv"></b></div>
- <label class="umck"><input type="checkbox" id="jHelp" checked> Helpful snapping: pieces click into the board when close, and a faint outline shows where the picture goes</label>
+ <label class="umck"><input type="checkbox" id="jHelp" checked> Helpful snapping: pieces click into the frame when close, and a faint outline shows where the picture goes</label>
  <div class="row" style="justify-content:flex-start"><button type="button" class="btn main" id="jGo" disabled>Start the puzzle</button></div>
- <p class="edhint">Drag a piece to move it. Pieces that fit together join up. Scroll or pinch to zoom and drag the table to pan. Use “Reference” to compare against the original. Your progress is saved in this browser.</p></div>`;
- const resList=()=>{const t=norm(S.q).split(/\s+/).filter(Boolean);let l=LIB.filter(r=>gOK(r)&&(!S.mine||r.u)&&t.every(w=>norm(r.s).includes(w)));if(!t.length&&!S.mine){const st=Math.max(1,Math.floor(l.length/30));l=l.filter((r,i)=>i%st===0)}return l.slice(0,30)};
- const showRes=()=>{const l=resList();$("jRes").innerHTML=l.length?l.map(r=>`<button type="button" class="jt${S.id===r.id?" on":""}" data-id="${esc(r.id)}" title="${esc(r.t)}"><img src="${th(r.id)}" alt=""><span>${esc(r.t)}</span></button>`).join(""):`<p class="edhint">Nothing matches. Try another word.</p>`};
+ <p class="edhint">Loose pieces wait on the left. Drag them into the frame in the middle. The picture you are building is at the top right, and the space under it is a store for pieces you want to set aside, such as the edges. There is no timer, and your progress is saved in this browser.</p></div>`;
+ const resAll=()=>{const t=norm(S.q).split(/\s+/).filter(Boolean);return LIB.filter(r=>jOK(r)&&(!S.mine||r.u)&&t.every(w=>norm(r.s).includes(w)))};
+ const showRes=()=>{const all=resAll(),l=all.slice(0,S.lim);$("jCount").textContent=all.length?`${all.length} painting${all.length===1?"":"s"}${all.length>l.length?`, showing the first ${l.length}`:""}`:"";
+  $("jRes").innerHTML=l.length?l.map(r=>`<button type="button" class="jt${S.id===r.id?" on":""}" data-id="${esc(r.id)}" title="${esc(r.t)}"><img src="${th(r.id)}" alt="" loading="lazy"><span>${esc(r.t)}</span></button>`).join("")+(all.length>l.length?`<button type="button" class="btn" id="jMore">Show more</button>`:""):`<p class="edhint">Nothing matches. Try another word.</p>`};
  const showPick=()=>{const r=BY[S.id];$("jPick").innerHTML=r?`<img src="${th(r.id)}" alt=""><div><b>${esc(r.t)}</b><br><small>${esc(r.a||"")}</small></div>`:"No painting chosen yet.";$("jGo").disabled=!r};
- const showN=()=>{const r=BY[S.id],n=JCOUNTS[S.ni];let t=`${n} pieces`;if(r&&r.ar){const c=Math.max(2,Math.round(Math.sqrt(n*r.ar))),rw=Math.max(2,Math.round(n/c));t=`${c*rw} pieces (${c} × ${rw})`}$("jNv").textContent=t};
- const showSaved=()=>{const ks=Object.keys(saved).filter(k=>gOK(BY[saved[k].id])).sort((a,b)=>saved[b].ts-saved[a].ts);$("jSaved").innerHTML=ks.length?`<h3>Continue a puzzle</h3><div class="jsv">${ks.map(k=>{const s=saved[k];return`<button type="button" class="btn" data-cont="${esc(k)}">${esc(BY[s.id].t)} · ${s.pc.length} pieces · ${Math.round(100*(s.best||0)/s.pc.length)}% joined · ${fmtT(s.el)}</button>`}).join("")}</div>`:""};
+ const showN=()=>{const r=BY[S.id],n=JCOUNTS[S.ni];let t=`${n} pieces`;if(r&&r.ar){const g=jigGrid(n,r.ar);t=`${g.cols*g.rows} pieces (${g.cols} × ${g.rows})`}$("jNv").textContent=t};
+ const showSaved=()=>{const ks=Object.keys(saved).filter(k=>jOK(BY[saved[k].id])).sort((a,b)=>saved[b].ts-saved[a].ts);$("jSaved").innerHTML=ks.length?`<h3>Continue a puzzle</h3><div class="jsv">${ks.map(k=>{const s=saved[k];return`<button type="button" class="btn" data-cont="${esc(k)}">${esc(BY[s.id].t)} · ${s.pc.length} pieces · ${Math.round(100*(s.best||0)/s.pc.length)}% joined</button>`}).join("")}</div>`:""};
  host.onclick=e=>{const t=e.target;if(t.closest("#jBack")){renderGames();return}
+  if(t.closest("#jMore")){S.lim+=60;showRes();return}
   const jt=t.closest(".jt");if(jt){S.id=jt.dataset.id;showRes();showPick();showN();return}
-  if(t.closest("#jRand")){const l=LIB.filter(r=>gOK(r)&&(!S.mine||r.u));if(l.length){S.id=l[Math.floor(Math.random()*l.length)].id;S.q="";$("jq").value="";showRes();showPick();showN()}return}
+  if(t.closest("#jRand")){const l=LIB.filter(r=>jOK(r)&&(!S.mine||r.u));if(l.length){S.id=l[Math.floor(Math.random()*l.length)].id;S.q="";$("jq").value="";showRes();showPick();showN()}return}
   if(t.closest("#jGo")&&S.id){jigStart(S.id,JCOUNTS[S.ni],$("jHelp").checked);return}
   const c=t.closest("[data-cont]");if(c){const s=saved[c.dataset.cont];if(s)jigStart(s.id,s.pc.length,s.helper,s)}};
- $("jq").oninput=e=>{S.q=e.target.value;showRes()};$("jMine").onchange=e=>{S.mine=e.target.checked;showRes()};$("jN").oninput=e=>{S.ni=+e.target.value;showN()};
+ $("jq").oninput=e=>{S.q=e.target.value;S.lim=30;showRes()};$("jMine").onchange=e=>{S.mine=e.target.checked;S.lim=30;showRes()};$("jN").oninput=e=>{S.ni=+e.target.value;showN()};
  showSaved();showRes();showPick();showN();return{stop(){},pause(){}}}
 async function jigStart(id,n,helper,sv){
  jigStop();const r=BY[id],host=$("gPlay");
- host.innerHTML=`<div id="jPlay"><div id="jBar"><button type="button" class="btn" id="jBack2">← New puzzle</button><b id="jTitle">${esc(r.t)}</b><span id="jTime">0:00</span><span id="jProg"></span><span class="jgap"></span>
- <button type="button" class="btn" id="jRefB" aria-pressed="true">Reference</button><button type="button" class="btn" id="jGhost">Ghost: off</button><button type="button" class="btn" id="jEdge" aria-pressed="false">Edge pieces only</button><button type="button" class="btn" id="jFitB">Zoom to board</button><button type="button" class="btn" id="jFitA">All pieces</button><button type="button" class="btn" id="jSpread">Spread out</button></div>
- <div id="jStage"><canvas id="jCv"></canvas><div id="jRef"><img alt="The original painting" src="${th(id)}"></div><div id="jMsg">Cutting the pieces…</div></div></div>`;
- let img;try{const u=await imgURL(id);if(!u)throw 0;img=await new Promise((ok,no)=>{const i=new Image();i.onload=()=>ok(i);i.onerror=no;i.src=u})}catch(e){$("jMsg").innerHTML=`<p>The picture could not be loaded.</p><button type="button" class="btn" id="jBack2b">Back</button>`;$("jMsg").onclick=()=>jigSetup(host);return}
+ host.innerHTML=`<div id="jPlay"><div id="jBar"><button type="button" class="btn" id="jBack2">← New puzzle</button><b id="jTitle">${esc(r.t)}</b><span id="jProg"></span><span class="jgap"></span>
+ <button type="button" class="btn" id="jVFrame">Frame</button><button type="button" class="btn" id="jVLoose">Loose pieces</button><button type="button" class="btn" id="jVStore">Storage</button><button type="button" class="btn" id="jVAll">Everything</button>
+ <button type="button" class="btn" id="jGhost">Ghost: off</button><button type="button" class="btn" id="jEdge" aria-pressed="false">Edge pieces only</button><button type="button" class="btn" id="jToStore">Edges to storage</button><button type="button" class="btn" id="jTidy">Tidy loose pieces</button></div>
+ <div id="jStage"><canvas id="jCv"></canvas><div id="jMsg">Cutting the pieces…</div></div></div>`;
+ let img;try{const u=await imgURL(id);if(!u)throw 0;img=await new Promise((ok,no)=>{const i=new Image();i.onload=()=>ok(i);i.onerror=no;i.src=u})}catch(e){$("jMsg").innerHTML=`<p>The picture could not be loaded.</p><button type="button" class="btn" id="jBack2b">Back</button>`;$("jMsg").onclick=()=>{renderGames();openGame("jigsaw")};return}
  await new Promise(r=>setTimeout(r,30));
- const ar=img.naturalWidth/img.naturalHeight,cols=Math.max(2,Math.round(Math.sqrt(n*ar))),rows=Math.max(2,Math.round(n/cols)),N=cols*rows;
- let sc=Math.min(1,2400/Math.max(img.naturalWidth,img.naturalHeight));sc=Math.max(sc,48*cols/img.naturalWidth);
- const bw=Math.round(img.naturalWidth*sc),bh=Math.round(img.naturalHeight*sc),cw=bw/cols,ch=bh/rows,m=Math.ceil(.3*Math.min(cw,ch)),tol=.22*Math.min(cw,ch);
+ const iw=img.naturalWidth||1,ih=img.naturalHeight||1,ar=iw/ih,{cols,rows}=jigGrid(n,ar),N=cols*rows;
+ // working size: never bigger than 2400 on the long side (memory), never so small that a piece is under 48 px (tiny pictures are enlarged)
+ let sc=Math.min(1,2400/Math.max(iw,ih));sc=Math.max(sc,48*cols/iw,48*rows/ih);
+ const bw=Math.round(iw*sc),bh=Math.round(ih*sc),cw=bw/cols,ch=bh/rows,m=Math.ceil(.3*Math.min(cw,ch)),tol=.22*Math.min(cw,ch);
  const seed=sv?sv.seed:Date.now()%2147483647,rnd=mulb(seed),lock=helper?0:-1;
  const ed=()=>({s:rnd()<.5?-1:1,a:(rnd()-.5)*.08,b:(rnd()-.5)*.08,c:(rnd()-.5)*.08,d:(rnd()-.5)*.08,e:(rnd()-.5)*.08});
  const Hh=[],Vv=[];for(let i=0;i<=rows;i++){Hh.push([]);for(let j=0;j<cols;j++)Hh[i].push(i===0||i===rows?null:ed())}
@@ -3566,27 +3594,54 @@ async function jigStart(id,n,helper,sv){
  const epts=(x0,y0,ux,uy,vx,vy,L,e)=>{const l=[0,.2,.5+e.b+e.d,.5-T+e.b,.5-2*T+e.b-e.d,.5+2*T+e.b-e.d,.5+T+e.b,.5+e.b+e.d,.8,1],w=[0,e.a,-T+e.c,T+e.c,3*T+e.c,3*T+e.c,T+e.c,-T+e.c,e.e,0];return l.map((li,k)=>[x0+ux*li*L+vx*w[k]*L*e.s,y0+uy*li*L+vy*w[k]*L*e.s])};
  const add=(path,e,x0,y0,ux,uy,vx,vy,L,rev,x1,y1)=>{if(!e){path.lineTo(x1+m,y1+m);return}let p=epts(x0,y0,ux,uy,vx,vy,L,e);if(rev)p=p.reverse();for(let k=1;k<10;k+=3)path.bezierCurveTo(p[k][0]+m,p[k][1]+m,p[k+1][0]+m,p[k+1][1]+m,p[k+2][0]+m,p[k+2][1]+m)};
  const P=[];
- for(let rr=0;rr<rows;rr++)for(let cc=0;cc<cols;cc++){const path=new Path2D();path.moveTo(m,m);
+ for(let rr=0;rr<rows;rr++){for(let cc=0;cc<cols;cc++){const path=new Path2D();path.moveTo(m,m);
   add(path,Hh[rr][cc],0,0,1,0,0,1,cw,false,cw,0);add(path,Vv[rr][cc+1],cw,0,0,1,1,0,ch,false,cw,ch);add(path,Hh[rr+1]&&Hh[rr+1][cc],0,ch,1,0,0,1,cw,true,0,ch);add(path,Vv[rr][cc],0,0,0,1,1,0,ch,true,0,0);path.closePath();
   const bmp=document.createElement("canvas");bmp.width=Math.ceil(cw+2*m);bmp.height=Math.ceil(ch+2*m);const x=bmp.getContext("2d");x.save();x.clip(path);x.drawImage(img,-cc*cw+m,-rr*ch+m,bw,bh);x.restore();
-  x.lineJoin="round";x.strokeStyle="rgba(0,0,0,.45)";x.lineWidth=1.4;x.stroke(path);x.save();x.clip(path);x.translate(.8,.8);x.strokeStyle="rgba(255,255,255,.28)";x.lineWidth=1;x.stroke(path);x.restore();
+  // a pale outline outside and a dark line inside, so a piece shows up on any background, however dark the painting
+  x.lineJoin="round";x.strokeStyle="rgba(255,244,214,.75)";x.lineWidth=3;x.stroke(path);x.save();x.clip(path);x.strokeStyle="rgba(0,0,0,.5)";x.lineWidth=2;x.stroke(path);x.restore();
   P.push({r:rr,c:cc,x:0,y:0,g:0,path,bmp,edge:rr===0||cc===0||rr===rows-1||cc===cols-1})}
- // state
+  if(N>150&&rr%2===1){$("jMsg").textContent=`Cutting the pieces… ${Math.round(100*(rr+1)/rows)}%`;await new Promise(r=>setTimeout(r,0))}}
+ const cv=$("jCv"),ctx=cv.getContext("2d"),hc=document.createElement("canvas").getContext("2d"),stage=$("jStage");
+ // ----- the table: loose pieces on the left, the frame in the middle, the picture at the top right with a store under it -----
+ const narrow=stage.clientWidth<stage.clientHeight*1.05||ar>2.2,sw=cw*1.3,sh=ch*1.3,G=Math.max(cw,ch)*.7,PD=sw*.12,lh=Math.max(bw*.035,sh*.4),E=P.filter(p=>p.edge).length;
+ let FX,FY,tray,stor,refR,world;
+ if(!narrow){
+  const rf=Math.max(2,Math.floor((bh-2*PD)/sh)),tc=Math.ceil(N/rf),trW=tc*sw+2*PD,trH=Math.max(bh,Math.ceil(N/tc)*sh+2*PD);
+  tray={x:0,y:0,w:trW,h:trH,cols:tc};FX=trW+G;FY=0;
+  const sdW=Math.max(.6*bw,4*sw+2*PD),rh=Math.min(sdW/ar,.5*bh),rw=rh*ar,sx=FX+bw+G;
+  refR={x:sx+sdW-rw,y:0,w:rw,h:rh};
+  const pr=Math.max(1,Math.floor((sdW-2*PD)/sw)),sH=Math.max(bh-rh-G,Math.ceil(E/pr)*sh+2*PD);
+  stor={x:sx,y:rh+G,w:sdW,h:sH,cols:pr};
+  world={x:0,y:-lh*1.4,w:sx+sdW,h:Math.max(trH,stor.y+sH)+lh*1.4};
+ }else{
+  const rw=.45*bw,rh=Math.min(rw/ar,.4*bh),rw2=rh*ar,pr=Math.max(2,Math.floor((bw-2*PD)/(cw*1.15))),sH=Math.ceil(E/pr)*sh+2*PD;
+  refR={x:bw-rw2,y:0,w:rw2,h:rh};stor={x:0,y:rh+G+lh*1.4,w:bw,h:sH,cols:pr,sx:(bw-2*PD)/pr};
+  FX=0;FY=stor.y+sH+G+lh*1.4;
+  const tc=Math.max(2,Math.floor((bw-2*PD)/(cw*1.15)));
+  tray={x:0,y:FY+bh+G+lh*1.4,w:bw,h:Math.ceil(N/tc)*sh+2*PD,cols:tc,sx:(bw-2*PD)/tc};
+  world={x:0,y:-lh*1.4,w:bw,h:tray.y+tray.h+lh*1.4};
+ }
+ const slot=(z,k)=>({x:z.x+PD+(k%z.cols)*(z.sx||sw)+((z.sx||sw)-cw)/2,y:z.y+PD+Math.floor(k/z.cols)*sh+(sh-ch)/2});
+ // ----- state -----
  const gm=new Map(),zorder=[];if(helper){gm.set(0,[]);zorder.push(0)}
- const TB={x:-.5*bw,y:-.5*bh,w:2*bw,h:2*bh};
- const place=p=>{let x,y,k=0;do{x=TB.x+rnd()*(TB.w-cw);y=TB.y+rnd()*(TB.h-ch);k++}while(k<40&&x>-cw&&x<bw&&y>-ch&&y<bh);p.x=x;p.y=y};
- P.forEach((p,i)=>{if(sv&&sv.pc[i]){p.x=sv.pc[i][0];p.y=sv.pc[i][1];p.g=sv.pc[i][2]}else{place(p);p.g=helper?i+1:i+1}});
+ const order=P.map((_,i)=>i);for(let i=N-1;i>0;i--){const j=Math.floor(rnd()*(i+1));[order[i],order[j]]=[order[j],order[i]]}
+ P.forEach((p,i)=>{if(sv&&sv.pc[i]){p.x=sv.pc[i][0]+FX;p.y=sv.pc[i][1]+FY;p.g=sv.pc[i][2]}else{const s=slot(tray,order.indexOf(i));p.x=s.x;p.y=s.y;p.g=i+1}});
  if(sv&&!helper)P.forEach(p=>{if(p.g===0)p.g=1000000+1});
  P.forEach((p,i)=>{if(!gm.has(p.g)){gm.set(p.g,[]);if(p.g!==lock)zorder.push(p.g)}gm.get(p.g).push(i)});
- const cv=$("jCv"),ctx=cv.getContext("2d"),hc=document.createElement("canvas").getContext("2d"),stage=$("jStage");
- let V={s:1,ox:0,oy:0},dpr=1,dirty=true,ghost=0,edgeOnly=false,done=false,drag=null,pan=null,pinch=null,running=true,tAcc=sv?sv.el:0,t0=performance.now(),lastSave=0;const ptrs=new Map();
+ let V={s:1,ox:0,oy:0},dpr=1,ghost=0,edgeOnly=false,done=false,drag=null,pan=null,pinch=null,lastSave=0,ptr=null;const ptrs=new Map();
  const size=()=>{dpr=Math.min(2,devicePixelRatio||1);cv.width=Math.max(1,Math.round(stage.clientWidth*dpr));cv.height=Math.max(1,Math.round(stage.clientHeight*dpr));req()};
- const fit=(R,pad=.94)=>{const w=stage.clientWidth,h=stage.clientHeight;V.s=Math.min(w/R.w,h/R.h)*pad;V.ox=(w-R.w*V.s)/2-R.x*V.s;V.oy=(h-R.h*V.s)/2-R.y*V.s;req()};
+ const fit=(R,pad=.96,top)=>{const w=stage.clientWidth,h=stage.clientHeight;V.s=Math.min(w/R.w,h/R.h)*pad;V.ox=(w-R.w*V.s)/2-R.x*V.s;V.oy=top?-R.y*V.s+8:(h-R.h*V.s)/2-R.y*V.s;req()};
+ const zoneR=z=>({x:z.x,y:z.y-lh*1.2,w:z.w,h:z.h+lh*1.2});
+ const view={frame:()=>fit({x:FX,y:FY,w:bw,h:bh}),loose:()=>narrow?fit(zoneR(tray),.96,true):fit(zoneR(tray)),store:()=>fit(zoneR(stor)),all:()=>fit(world)};
  const toW=(x,y)=>({x:(x-V.ox)/V.s,y:(y-V.oy)/V.s});
- function req(){if(!dirty||1){dirty=true;if(!req.p){req.p=true;requestAnimationFrame(()=>{req.p=false;draw()})}}}
- function draw(){if(!cv.isConnected)return;ctx.setTransform(1,0,0,1,0,0);ctx.fillStyle="#2a251c";ctx.fillRect(0,0,cv.width,cv.height);const k=dpr*V.s;ctx.setTransform(k,0,0,k,V.ox*dpr,V.oy*dpr);
-  ctx.fillStyle="#17140f";ctx.fillRect(0,0,bw,bh);if(ghost>0){ctx.globalAlpha=ghost;ctx.drawImage(img,0,0,bw,bh);ctx.globalAlpha=1}
-  ctx.strokeStyle=helper?"rgba(212,171,85,.8)":"rgba(255,255,255,.15)";ctx.lineWidth=2/V.s;ctx.strokeRect(0,0,bw,bh);
+ function req(){if(!req.p){req.p=true;requestAnimationFrame(()=>{req.p=false;draw()})}}
+ function panel(z,fill,label){ctx.fillStyle=fill;ctx.fillRect(z.x,z.y,z.w,z.h);ctx.strokeStyle="rgba(212,171,85,.45)";ctx.lineWidth=2/V.s;ctx.strokeRect(z.x,z.y,z.w,z.h);ctx.fillStyle="#d4ab55";ctx.font=`600 ${lh*.7}px system-ui,sans-serif`;ctx.textBaseline="alphabetic";ctx.fillText(label,z.x,z.y-lh*.3)}
+ function draw(){if(!cv.isConnected)return;ctx.setTransform(1,0,0,1,0,0);ctx.fillStyle="#1c1812";ctx.fillRect(0,0,cv.width,cv.height);const k=dpr*V.s;ctx.setTransform(k,0,0,k,V.ox*dpr,V.oy*dpr);
+  panel(tray,"#4b4332","Loose pieces");panel(stor,"#34403b","Storage (edges, set aside)");
+  ctx.fillStyle="#17140f";ctx.fillRect(FX,FY,bw,bh);if(ghost>0){ctx.globalAlpha=ghost;ctx.drawImage(img,FX,FY,bw,bh);ctx.globalAlpha=1}
+  ctx.strokeStyle=helper?"rgba(212,171,85,.9)":"rgba(255,255,255,.25)";ctx.lineWidth=4/V.s;ctx.strokeRect(FX-2/V.s,FY-2/V.s,bw+4/V.s,bh+4/V.s);
+  ctx.fillStyle="#d4ab55";ctx.font=`600 ${lh*.7}px system-ui,sans-serif`;ctx.fillText("Frame",FX,FY-lh*.3);
+  ctx.drawImage(img,refR.x,refR.y,refR.w,refR.h);ctx.strokeStyle="#d4ab55";ctx.lineWidth=3/V.s;ctx.strokeRect(refR.x,refR.y,refR.w,refR.h);ctx.fillStyle="#d4ab55";ctx.fillText("The picture",refR.x,refR.y-lh*.3);
   const x0=-V.ox/V.s-m,y0=-V.oy/V.s-m,x1=x0+stage.clientWidth/V.s+2*m,y1=y0+stage.clientHeight/V.s+2*m;
   for(const gid of zorder){const l=gm.get(gid);if(!l)continue;for(const i of l){const p=P[i];if(p.x>x1||p.y>y1||p.x+cw<x0||p.y+ch<y0)continue;const dim=edgeOnly&&!p.edge&&gid!==lock;if(dim)ctx.globalAlpha=.1;ctx.drawImage(p.bmp,p.x-m,p.y-m);if(dim)ctx.globalAlpha=1}}}
  const pick=(wx,wy)=>{for(let zi=zorder.length-1;zi>=0;zi--){const gid=zorder[zi];if(gid===lock)continue;for(const i of gm.get(gid)){const p=P[i],lx=wx-p.x,ly=wy-p.y;if(lx<-m||ly<-m||lx>cw+m||ly>ch+m)continue;if(edgeOnly&&!p.edge)continue;if(hc.isPointInPath(p.path,lx+m,ly+m))return gid}}return -2};
@@ -3595,48 +3650,53 @@ async function jigStart(id,n,helper,sv){
  const merge=(a,b)=>{let keep=a,drop=b;if(b===lock||(a!==lock&&gm.get(b).length>gm.get(a).length)){keep=b;drop=a}const ma=gm.get(keep);for(const i of gm.get(drop)){P[i].g=keep;ma.push(i)}gm.delete(drop);zorder.splice(zorder.indexOf(drop),1);if(keep!==lock){zorder.splice(zorder.indexOf(keep),1);zorder.push(keep)}return keep};
  const D4=[[0,1],[0,-1],[1,0],[-1,0]];
  function settle(gid){let cur=gid,first=true,again=true;while(again){again=false;
-   if(helper&&cur!==lock){for(const i of gm.get(cur)){const p=P[i],hx=p.c*cw,hy=p.r*ch;if(Math.hypot(p.x-hx,p.y-hy)<tol){shift(cur,hx-p.x,hy-p.y);cur=merge(cur,lock);again=true;first=false;break}}if(again)continue}
+   if(helper&&cur!==lock){for(const i of gm.get(cur)){const p=P[i],hx=FX+p.c*cw,hy=FY+p.r*ch;if(Math.hypot(p.x-hx,p.y-hy)<tol){shift(cur,hx-p.x,hy-p.y);cur=merge(cur,lock);again=true;first=false;break}}if(again)continue}
    scan:for(const i of gm.get(cur)){const p=P[i];for(const [dr,dc] of D4){const rr=p.r+dr,cc=p.c+dc;if(rr<0||cc<0||rr>=rows||cc>=cols)continue;const q=P[rr*cols+cc];if(q.g===cur)continue;const ex=p.x+dc*cw,ey=p.y+dr*ch;
      if(Math.hypot(q.x-ex,q.y-ey)<tol){const o=q.g;if(o===lock)shift(cur,q.x-ex,q.y-ey);else if(cur===lock)shift(o,ex-q.x,ey-q.y);else if(first)shift(cur,q.x-ex,q.y-ey);else shift(o,ex-q.x,ey-q.y);cur=merge(cur,o);first=false;again=true;break scan}}}}
   return cur}
  const best=()=>{let b=0;for(const [g,l] of gm)b=Math.max(b,l.length);return b};
- const elapsed=()=>tAcc+(running?performance.now()-t0:0);
  const key=id+"|"+N;
- function save(){if(done)return;const o=jigLoad();o[key]={id,seed,helper,el:Math.round(elapsed()),ts:Date.now(),best:best(),pc:P.map(p=>[Math.round(p.x),Math.round(p.y),p.g])};jigSaveAll(o);lastSave=Date.now()}
- function upd(){const b=best();$("jProg").textContent=`${b} of ${N} pieces joined`;$("jTime").textContent=fmtT(elapsed())}
- function finish(){done=true;const o=jigLoad();delete o[key];jigSaveAll(o);running=false;tAcc=elapsed();upd();fit({x:0,y:0,w:bw,h:bh});ghost=0;edgeOnly=false;req();
-  $("jMsg").innerHTML=`<h3>🎉 Finished!</h3><p>${esc(r.t)} · ${N} pieces · ${fmtT(tAcc)}</p><div class="row" style="justify-content:center"><button type="button" class="btn main" id="jAgain">Play again</button><button type="button" class="btn" id="jLook">Look closer at the painting</button><button type="button" class="btn" id="jOther">Choose another</button></div>`;$("jMsg").className="show done"}
- function onDrop(g){const cur=settle(g);upd();req();if(helper?gm.get(0).length===N:gm.size===1){finish();return}save()}
+ function save(){if(done)return;const o=jigLoad();o[key]={id,seed,helper,ts:Date.now(),best:best(),pc:P.map(p=>[Math.round(p.x-FX),Math.round(p.y-FY),p.g])};jigSaveAll(o);lastSave=Date.now()}
+ function upd(){$("jProg").textContent=`${best()} of ${N} pieces joined`}
+ function finish(){done=true;const o=jigLoad();delete o[key];jigSaveAll(o);upd();view.frame();ghost=0;edgeOnly=false;req();
+  $("jMsg").innerHTML=`<h3>🎉 Finished!</h3><p>${esc(r.t)} · ${N} pieces</p><div class="row" style="justify-content:center"><button type="button" class="btn main" id="jAgain">Play again</button><button type="button" class="btn" id="jLook">Look closer at the painting</button><button type="button" class="btn" id="jOther">Choose another</button></div>`;$("jMsg").className="show done"}
+ function onDrop(g){settle(g);upd();req();if(helper?gm.get(0).length===N:gm.size===1){finish();return}save()}
+ // loose single pieces (not joined to anything and not locked in the frame) can be tidied back to the tray or sent to the store
+ const loose=f=>{const o=[];for(const [g,l] of gm){if(g===lock||l.length!==1)continue;const p=P[l[0]];if(f(p))o.push(p)}return o};
+ const sendTo=(ps,z,startAt)=>{ps.forEach((p,k)=>{const s=slot(z,startAt+k);p.x=s.x;p.y=s.y});req();save()};
+ const occupied=z=>P.filter(p=>p.x+cw/2>z.x&&p.x+cw/2<z.x+z.w&&p.y+ch/2>z.y&&p.y+ch/2<z.y+z.h).length;
  // input
  cv.style.touchAction="none";
  const zoomAt=(cx,cy,f)=>{const w=toW(cx,cy);V.s=Math.max(.03,Math.min(8,V.s*f));V.ox=cx-w.x*V.s;V.oy=cy-w.y*V.s;req()};
- cv.addEventListener("pointerdown",e=>{if(done)return;cv.setPointerCapture(e.pointerId);ptrs.set(e.pointerId,{x:e.offsetX,y:e.offsetY});
+ cv.addEventListener("pointerdown",e=>{if(done)return;cv.setPointerCapture(e.pointerId);ptrs.set(e.pointerId,{x:e.offsetX,y:e.offsetY});ptr={x:e.offsetX,y:e.offsetY};
   if(ptrs.size===2){if(drag){const g=drag.g;drag=null;onDrop(g)}pan=null;const [a,b]=[...ptrs.values()];pinch={d:Math.hypot(a.x-b.x,a.y-b.y)||1,cx:(a.x+b.x)/2,cy:(a.y+b.y)/2};return}
   if(ptrs.size>2)return;const w=toW(e.offsetX,e.offsetY),g=pick(w.x,w.y);if(g!==-2){drag={g,x:w.x,y:w.y};top(g);cv.style.cursor="grabbing";req()}else pan={x:e.offsetX,y:e.offsetY,ox:V.ox,oy:V.oy}});
- cv.addEventListener("pointermove",e=>{const pp=ptrs.get(e.pointerId);if(!pp){cv.style.cursor=done?"default":pick(...Object.values(toW(e.offsetX,e.offsetY)))!==-2?"grab":"default";return}pp.x=e.offsetX;pp.y=e.offsetY;
+ cv.addEventListener("pointermove",e=>{const pp=ptrs.get(e.pointerId);if(!pp){cv.style.cursor=done?"default":pick(...Object.values(toW(e.offsetX,e.offsetY)))!==-2?"grab":"default";return}pp.x=e.offsetX;pp.y=e.offsetY;ptr={x:e.offsetX,y:e.offsetY};
   if(pinch&&ptrs.size>=2){const [a,b]=[...ptrs.values()],d=Math.hypot(a.x-b.x,a.y-b.y)||1,cx=(a.x+b.x)/2,cy=(a.y+b.y)/2;V.ox+=cx-pinch.cx;V.oy+=cy-pinch.cy;zoomAt(cx,cy,d/pinch.d);pinch.d=d;pinch.cx=cx;pinch.cy=cy;return}
   if(drag){const w=toW(e.offsetX,e.offsetY);shift(drag.g,w.x-drag.x,w.y-drag.y);drag.x=w.x;drag.y=w.y;req()}else if(pan){V.ox=pan.ox+e.offsetX-pan.x;V.oy=pan.oy+e.offsetY-pan.y;req()}});
  const up=e=>{if(!ptrs.has(e.pointerId))return;ptrs.delete(e.pointerId);if(ptrs.size<2)pinch=null;if(drag&&ptrs.size===0){const g=drag.g;drag=null;cv.style.cursor="grab";onDrop(g)}pan=null;if(ptrs.size===1){const [a]=[...ptrs.values()];pan={x:a.x,y:a.y,ox:V.ox,oy:V.oy}}};
  cv.addEventListener("pointerup",up);cv.addEventListener("pointercancel",up);
  cv.addEventListener("wheel",e=>{e.preventDefault();zoomAt(e.offsetX,e.offsetY,e.deltaY<0?1.15:1/1.15)},{passive:false});
+ // holding a piece near the edge of the table scrolls it, so it can be carried a long way on a small screen
+ const auto=setInterval(()=>{if(!drag||!ptr||!cv.isConnected)return;const w=stage.clientWidth,h=stage.clientHeight,ed=44,sp=14;let dx=0,dy=0;if(ptr.x<ed)dx=sp;else if(ptr.x>w-ed)dx=-sp;if(ptr.y<ed)dy=sp;else if(ptr.y>h-ed)dy=-sp;if(!dx&&!dy)return;V.ox+=dx;V.oy+=dy;const q=toW(ptr.x,ptr.y);shift(drag.g,q.x-drag.x,q.y-drag.y);drag.x=q.x;drag.y=q.y;req()},30);
  // controls
- const spread=()=>{for(const [g,l] of gm){if(g===lock)continue;const dx=0;if(l.length===1)place(P[l[0]])}req();save()};
  $("jBar").onclick=e=>{const t=e.target.closest("button");if(!t)return;
   if(t.id==="jBack2"){jigStop();renderGames();openGame("jigsaw");return}
-  if(t.id==="jRefB"){const on=t.getAttribute("aria-pressed")!=="true";t.setAttribute("aria-pressed",on);$("jRef").style.display=on?"":"none"}
   if(t.id==="jGhost"){ghost=ghost===0?.25:ghost===.25?.55:0;t.textContent="Ghost: "+(ghost===0?"off":ghost<.4?"light":"strong");req()}
   if(t.id==="jEdge"){edgeOnly=!edgeOnly;t.setAttribute("aria-pressed",edgeOnly);req()}
-  if(t.id==="jFitB")fit({x:0,y:0,w:bw,h:bh});if(t.id==="jFitA")fit(TB);if(t.id==="jSpread"&&!done)spread()};
- $("jRef").onclick=()=>$("jRef").classList.toggle("big");
+  if(t.id==="jVFrame")view.frame();if(t.id==="jVLoose")view.loose();if(t.id==="jVStore")view.store();if(t.id==="jVAll")view.all();
+  if(done)return;
+  if(t.id==="jToStore"){const ps=loose(p=>p.edge&&!(p.x+cw/2>stor.x&&p.x+cw/2<stor.x+stor.w&&p.y+ch/2>stor.y&&p.y+ch/2<stor.y+stor.h));if(!ps.length){toast("No loose edge pieces left to move.");return}sendTo(ps,stor,occupied(stor));view.store()}
+  if(t.id==="jTidy"){const ps=loose(p=>!(p.x+cw/2>stor.x&&p.x+cw/2<stor.x+stor.w&&p.y+ch/2>stor.y&&p.y+ch/2<stor.y+stor.h));if(!ps.length){toast("Nothing to tidy.");return}sendTo(ps,tray,0)}};
  $("jMsg").onclick=e=>{const t=e.target;if(t.id==="jAgain")jigStart(id,n,helper);else if(t.id==="jOther"){jigStop();renderGames();openGame("jigsaw")}else if(t.id==="jLook"){setTab("lib");openLC(id,-1)}};
  const ro=new ResizeObserver(size);ro.observe(stage);
- const vis=()=>{if(document.hidden){if(running){tAcc+=performance.now()-t0;running=false;save()}}else if(!done&&!running){running=true;t0=performance.now()}};
+ const vis=()=>{if(document.hidden&&!done)save()};
  document.addEventListener("visibilitychange",vis);
- const iv=setInterval(()=>{if(!cv.isConnected)return;if(!done)upd();if(!done&&Date.now()-lastSave>20000)save()},1000);
- JIG={st:()=>({P:P.map(p=>({x:p.x,y:p.y,r:p.r,c:p.c,g:p.g})),V,cw,ch,m,cols,rows,done}),stop(){clearInterval(iv);ro.disconnect();document.removeEventListener("visibilitychange",vis);if(!done)save()},pause(){if(running){tAcc+=performance.now()-t0;running=false}save()}};
+ const iv=setInterval(()=>{if(!cv.isConnected)return;if(!done&&Date.now()-lastSave>20000)save()},2000);
+ JIG={st:()=>({P:P.map(p=>({x:p.x,y:p.y,r:p.r,c:p.c,g:p.g})),V,cw,ch,m,cols,rows,done,FX,FY,tray,stor,refR,world,narrow}),stop(){clearInterval(iv);clearInterval(auto);ro.disconnect();document.removeEventListener("visibilitychange",vis);if(!done)save()},pause(){save()}};
  GACT=JIG;
- if(innerWidth<600){$("jRef").style.display="none";$("jRefB").setAttribute("aria-pressed","false")}$("jMsg").innerHTML="";$("jMsg").className="";size();fit(TB);upd();
- if(!sv)toast("Drag the pieces onto the board. Turn on the reference to compare.");
+ $("jMsg").innerHTML="";$("jMsg").className="";size();if(narrow){fit({x:0,y:FY+bh*.55,w:bw,h:bh*.45+G+lh*1.4+Math.min(tray.h,bh*.7)},.96,true)}else view.all();upd();
+ if(!sv)toast(narrow?"Loose pieces are below the frame. Drag them up into it.":"Loose pieces are on the left. Drag them into the frame.");
  if(helper&&gm.get(0).length===N)finish();
 }
 // ----- shared helpers for the quiz-style games -----
@@ -3927,7 +3987,7 @@ renderPlan();
 .pgrid button:hover{border-color:var(--gilt)}.pgrid button[aria-pressed=true]{border-color:var(--gilt);box-shadow:0 0 0 2px var(--gilt);background:#e3edff}
 .pgrid .mg{display:grid;place-items:center;height:56px;font-size:30px;font-style:normal;background:#e3edff;border-radius:3px}
 .pgrid small{font-size:13px;color:var(--mute);line-height:1.1}#musGrid button{align-content:start}.pfoot{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:8px}
-.tpl{display:grid;gap:6px}#tplGrid{max-width:620px}#tplGrid button{border:2px solid #9db4cc;border-radius:6px;background:#fff;padding:4px;display:grid;gap:3px;font-size:15px;text-align:center}#tplGrid button:hover{border-color:var(--gilt)}#tplGrid svg{width:100%;height:auto;border-radius:3px}#tplGrid small{font-size:12.5px;color:var(--mute)}
+.tpl{display:grid;gap:6px}#tplGrid{max-width:620px}.altb{border-color:#0e7c86!important;background:#e6f5f6!important}.altb>span:nth-child(2){color:#0e7c86;font-weight:700}.altm{display:grid;grid-template-columns:1fr 1fr;gap:2px}.altm img.ph{aspect-ratio:25/16}.altH{margin:12px 0 6px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#0e7c86}.preBack{border:0;background:none;color:#0e7c86;font-weight:700;font-size:15px;padding:4px 0;margin-bottom:4px}#popPre{max-height:80vh;overflow-y:auto}#popPre .pgrid button img.ph{margin-bottom:2px}#tplGrid button{border:2px solid #9db4cc;border-radius:6px;background:#fff;padding:4px;display:grid;gap:3px;font-size:15px;text-align:center}#tplGrid button:hover{border-color:var(--gilt)}#tplGrid svg{width:100%;height:auto;border-radius:3px}#tplGrid small{font-size:12.5px;color:var(--mute)}
 #startMore{display:grid;gap:10px;margin-top:10px;padding-top:10px;border-top:1.5px dashed #9db4cc}#startMore[hidden]{display:none}
 /* folder tabs */
 #roomTabs{display:flex;gap:3px;align-items:flex-end;overflow-x:auto;padding:6px 4px 0;scrollbar-width:thin}
@@ -4259,6 +4319,9 @@ body.galHome #secStart,body.galHome #secAbout,body.galHome #secRooms,body.galHom
 #wTake .wth{display:grid;grid-template-columns:1fr 1fr;gap:6px}
 #wTake .wth .chip{min-height:34px;padding:3px 6px;font-size:13px;border:1.5px solid #ffffff77;background:#0004;color:#fff;justify-content:center;text-align:center;border-radius:8px}#wTake .wth .chip[aria-pressed=true]{background:#ffd47a;color:#1a140a;border-color:#ffd47a;font-weight:700}
 #wTakeS{font-size:13.5px;line-height:1.35}
+#wTake .wsel{width:100%;min-height:38px;padding:0 8px;font-size:14px;border:1.5px solid #7fa6de;border-radius:8px;background:rgba(0,0,0,.28);color:#fff}#wTake .wsel option{color:#111;background:#fff}
+#wTake .wpc{display:grid;gap:6px;font-size:13px;line-height:1.35;background:rgba(255,212,122,.14);border:1px solid #ffd47a99;border-radius:8px;padding:8px}#wTake .wpc[hidden]{display:none}#wTake .wtr2{display:grid;grid-template-columns:1fr 1fr;gap:6px}#wTake .wtr2 .btn{min-height:34px;font-size:13px;padding:0 4px}#wTake .wtr2 .btn:first-child{background:#ffd47a;border-color:#ffd47a;color:#1a140a;font-weight:700}
+#wTake .wdim{display:grid;gap:6px}#wTake .wdim>div{display:grid;grid-template-columns:1fr 38px auto 38px;align-items:center;gap:4px;font-size:13.5px}#wTake .wdim b{min-width:52px;text-align:center}#wTake .wdim button{min-height:34px;border:1.5px solid #7fa6de;border-radius:8px;background:rgba(255,255,255,.08);color:#fff;font-size:18px}
 #wTake .wundo{grid-template-columns:1fr 1fr}#wTake .wundo .btn{font-size:13px;padding:0 4px;white-space:nowrap}
 @media(min-width:701px){#walk.take #wCard,#walk.take #wCard.left{right:290px}#walk.take #wCard:not(.show),#walk.take #wCard.left:not(.show){transform:translateX(calc(100% + 330px))!important}#walk.take #wHangM{right:290px}}
 @media(max-width:700px){#wTake{right:auto;left:10px;top:auto;bottom:78px;width:min(230px,calc(100% - 176px));max-height:calc(100% - 290px);padding:6px 10px 10px}#walk.arranging #wTake{bottom:20px;max-height:calc(100% - 232px)}#wTake .wtt{font-size:15px;min-height:36px}#wTake.shut{padding-bottom:6px}#wTake .wth{gap:4px}#wTake .wth .chip{min-height:30px;font-size:12px;padding:2px 3px}#wTakeB,#wEditP{gap:7px}#wTake .wundo .btn{font-size:12px;min-height:34px}#wTop:not(.open)>#wMusG{display:none}}
