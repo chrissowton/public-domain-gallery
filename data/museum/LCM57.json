@@ -1,0 +1,34 @@
+{
+ "id": "LCM57",
+ "src": "loc",
+ "museum": "Library of Congress",
+ "acc": "G8200 1640 .H6",
+ "url": "https://www.loc.gov/item/87690705/",
+ "title": "Africae Nova Tabula",
+ "catalogue_title": "Africae nova tabula",
+ "date": "1640",
+ "y0": 1640,
+ "y1": 1640,
+ "tech": "engraved map, 37 x 49 cm",
+ "dept": "Geography and Map Division",
+ "creators": [
+  {
+   "description": "Hondius, Jodocus, 1563-1612"
+  },
+  {
+   "description": "Picart, H. (Hugues), 1587-1662 or 1664"
+  },
+  {
+   "description": "Boisseau, Jean, active 1637-1658"
+  }
+ ],
+ "rights": "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise. Credit Line: Library of Congress, Geography and Map Division. More about Copyright and other Restrictions. For guidance about compiling full citations consult Citing Primary Sources.",
+ "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd8:g8200:g8200:ct002076/full/!4000,4000/0/default.jpg",
+ "crop": [
+  0.068,
+  0.052,
+  0.937,
+  0.94
+ ],
+ "retrieved": "2026-12-25"
+}
