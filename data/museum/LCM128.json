@@ -1,0 +1,34 @@
+{
+ "id": "LCM128",
+ "src": "loc",
+ "museum": "Library of Congress",
+ "acc": "G3200 1630 .E3",
+ "url": "https://www.loc.gov/item/2006627265/",
+ "title": "Nova Orbis Terrarum Delineatio (World Map for the Rudolphine Tables)",
+ "catalogue_title": "Noua orbis terrarum delineatio singulari ratione accommodata meridiano tabb. Rudolphi astronomicarum",
+ "date": "1630, printed after 1658",
+ "y0": 1658,
+ "y1": 1658,
+ "tech": "engraved map, 44 x 72 cm",
+ "dept": "Geography and Map Division",
+ "creators": [
+  {
+   "description": "Eckebrecht, Philipp, 1594-1667"
+  },
+  {
+   "description": "Kepler, Johannes, 1571-1630"
+  },
+  {
+   "description": "Walch, J. P. (Johann Philipp)"
+  }
+ ],
+ "rights": "The Library of Congress is unaware of any copyright or other restrictions in the World Digital Library Collection. Absent any such restrictions, these materials are free to use and reuse. Researchers are encouraged to review the source information attached to each item. For information on contacting WDL partner organizations, see this archived list of partners The Library asks that researchers approach the materials in this collection with respect for the culture and sensibilities of the people whose lives, ideas, and creativity are documented here. Credit Line: [Original Source citation], World Digital Library More about Copyright and other Restrictions For additional information and contact information for many of the partner organizations, see this archived capture of the World Digital Library site from 2021. For guidance about compiling full citations consult Citing Primary Sources.",
+ "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3200:g3200:ct001471/full/!4000,4000/0/default.jpg",
+ "crop": [
+  0.012,
+  0.012,
+  0.99,
+  0.945
+ ],
+ "retrieved": "2026-12-25"
+}
