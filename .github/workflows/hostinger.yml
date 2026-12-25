@@ -45,21 +45,22 @@ jobs:
       - run: pip install pillow
       - name: Check the FTP login works (fail in the first minutes, not after the build)
         if: ${{ !inputs.zip_only }}
-        timeout-minutes: 10
+        timeout-minutes: 20
         env:
           H: ${{ secrets.HOSTINGER_FTP_HOST }}
           U: ${{ secrets.HOSTINGER_FTP_USER }}
           P: ${{ secrets.HOSTINGER_FTP_PASSWORD }}
         run: |
           sudo apt-get install -y lftp >/dev/null
-          # The runner often cannot reach Hostinger for a minute or two, so try up to 5 times, 30 s apart.
-          for attempt in 1 2 3 4 5; do
+          # The host refuses logins for several minutes after a busy run (stale sessions / login rate limit),
+          # so back off: 30, 60, 90, 120, 150, 180, 210 s (about 14 min in all) before giving up.
+          for attempt in 1 2 3 4 5 6 7 8; do
             if timeout 100 lftp -u "$U","$P" -e "set ftp:ssl-force true; set ssl:check-hostname no; set net:max-retries 2; set net:timeout 20; set cmd:fail-exit true; cls -1; bye" "$H" >/dev/null; then
               echo "FTP login works (attempt $attempt)"; exit 0
             fi
-            echo "FTP login attempt $attempt failed"; [ "$attempt" -lt 5 ] && sleep 30
+            echo "FTP login attempt $attempt failed"; [ "$attempt" -lt 8 ] && sleep $((attempt * 30))
           done
-          echo "::error::Could not log in to the Hostinger FTP account after 5 tries (host, user or password secret wrong, or the host is down)."; exit 1
+          echo "::error::The Hostinger FTP login was refused 8 times over about 14 minutes. If the secrets are right, the host is rate-limiting logins after a recent run: wait 15 minutes and run again."; exit 1
       - run: python scripts/build_pages.py
       - run: python scripts/check_site.py _site
       - name: Build search-engine pages (artists, paintings, sitemap, robots)
@@ -136,7 +137,8 @@ jobs:
           # Anything that could not be unzipped there is left in remaining.txt and goes up one by one as before.
           cp changed.txt remaining.txt
           timeout 120m python scripts/zip_upload.py _site changed.txt remaining.txt || cp changed.txt remaining.txt
-          bash scripts/ftp_upload.sh _site remaining.txt
+          # Nothing left means the zip path already published the manifest and version marker.
+          if [ -s remaining.txt ] || [ ! -e remaining.txt ] || ! grep -q . changed.txt; then bash scripts/ftp_upload.sh _site remaining.txt; fi
       - name: Verify the live site matches this build
         if: steps.check.outputs.skip != 'true' && !inputs.diagnose && !inputs.zip_only
         run: |
