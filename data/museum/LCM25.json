@@ -1,0 +1,37 @@
+{
+ "id": "LCM25",
+ "src": "loc",
+ "museum": "Library of Congress",
+ "acc": "G4104.C6A3 1857 .P3",
+ "url": "https://www.loc.gov/item/75693204/",
+ "title": "Chicago",
+ "catalogue_title": "Chicago",
+ "date": "1857",
+ "y0": 1857,
+ "y1": 1857,
+ "tech": "colour lithographed bird's-eye view on two sheets, 115 x 207 cm",
+ "dept": "Geography and Map Division",
+ "creators": [
+  {
+   "description": "Palmatary, J. T. (James T.)"
+  },
+  {
+   "description": "Inger, Christian"
+  },
+  {
+   "description": "Herline & Hensel"
+  },
+  {
+   "description": "Braunhold & Sonne"
+  }
+ ],
+ "rights": "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise. Credit Line: Library of Congress, Geography and Map Division. More about Copyright and other Restrictions. For guidance about compiling full citations consult Citing Primary Sources.",
+ "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd410:g4104:g4104c:pm001460/full/!4000,4000/0/default.jpg",
+ "crop": [
+  0.005,
+  0.05,
+  0.995,
+  0.985
+ ],
+ "retrieved": "2026-12-24"
+}
