@@ -1,0 +1,40 @@
+{
+ "id": "LCM154",
+ "src": "loc",
+ "museum": "Library of Congress",
+ "acc": "G3290 1584 .O7",
+ "url": "https://www.loc.gov/item/84696980/",
+ "title": "Peruviae Auriferae Regionis Typus, La Florida and Guastecan (Three Maps of Peru, Florida and the Huasteca)",
+ "catalogue_title": "Pervviae avriferae regionis typvs / La Florida / auctore Hieron. Chiaues ; Gvastecan reg",
+ "date": "c. 1584",
+ "y0": 1584,
+ "y1": 1584,
+ "tech": "three engraved maps on one sheet with hand colour, 44 x 56 cm",
+ "dept": "Geography and Map Division",
+ "creators": [
+  {
+   "description": "Ortelius, Abraham, 1527-1598, cartographer"
+  },
+  {
+   "description": "Chaves, Geronimo, 1523-1574, contributor"
+  },
+  {
+   "description": "Hurtado de Mendoza, Diego, 1503-1575, contributor"
+  },
+  {
+   "description": "Plantin, Christophe, approximately 1520-1589, publisher"
+  },
+  {
+   "description": "Ortelius, Abraham, 1527-1598"
+  }
+ ],
+ "rights": "The contents of the Library of Congress Louisiana: European Explorations and the Louisiana Purchase are in the public domain and are free to use and reuse. Credit Line: Library of Congress, Geography and Map Division, Louisiana: European Explorations and the Louisiana Purchase. More about Copyright and other Restrictions For guidance about compiling full citations consult Citing Primary Sources.",
+ "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3290:g3290:ct001038r/full/!4000,4000/0/default.jpg",
+ "crop": [
+  0.093,
+  0.077,
+  0.925,
+  0.838
+ ],
+ "retrieved": "2026-12-25"
+}
