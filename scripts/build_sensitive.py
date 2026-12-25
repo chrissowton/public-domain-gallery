@@ -22,6 +22,7 @@ ADD = {"Q28004357", "Q6782867", "Q19895125", "Q19960344", "Q1211651", "Q20178241
 KEEP_TITLES = {"The Death of Marat","La Grenouillère","Children's Games","A Sunday Afternoon on the Island of La Grande Jatte",
   "Bathers at Asnières","Girl Reading a Letter at an Open Window","Lady Writing a Letter with her Maid",
   "A Young Woman Standing at a Virginal","The Anatomy Lesson of Dr. Nicolaes Tulp","The Colossus","Bonaparte Visiting the Plague Victims at Jaffa"}
+ADD |= {"MET354228", "MET391757"}   # Gillray, Ci-devant Occupations: women shown nude behind a sheer screen; Gillray, Alecto and Her Train: racialised caricature
 out = []
 for r in lib:
     g, dp = r.get("g") or [], r.get("dp") or []
