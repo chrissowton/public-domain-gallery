@@ -3,13 +3,34 @@ import json
 lib={p['id']:p for p in json.load(open('app/library.json'))['paintings']}
 tags=json.load(open('app/tags.json'))
 NOTES=json.load(open('app/notes.json'))
+import re
+_RE={}
+def _re(k):
+    """Whole-word match (plurals allowed); proper nouns such as Paris or Japan match with their capital letter only."""
+    if k not in _RE: _RE[k]=re.compile(r'\b'+re.escape(k)+r'(?:s|es)?\b',0 if k[:1].isupper() else re.I)
+    return _RE[k]
+# A keyword can name something else entirely (Paris the Trojan prince, a spring of water, the Horse Guards, the Garden of Gethsemane).
+# When a work's title or the opening of its notes matches the pattern for a keyword, that keyword does not count for the work.
+WRONG_SENSE={
+ 'Paris':r'\b(Helen|Hector|Priam|Menelaus|Troy|Trojan|Judgment of Paris|Aphrodite|Venus|Achilles|Hecuba)\b',
+ 'spring':r'\b(sacred spring|a spring|hot spring|spring water|fountain)\b',
+ 'horse':r'\b(Horse Guards|Trojan Horse|seahorse)\b',
+ 'garden':r'\b(Agony in the Garden|Gethsemane|Garden of Eden|Eden)\b',
+ 'Japan':r'\b(Outline Map|map of)\b',
+ 'bull':r'\b(Papal Bull|Bull Ring)\b',
+ 'cat':r'\b(catalogue|Cat Mummy)\b',
+}
 def _text(i):
     n=NOTES.get(i) or {}
-    return ((n.get('about') or '')+' '+' '.join(sp.get('t','') for sp in n.get('spots',[]))).lower()
+    return (n.get('about') or '')+' '+' '.join(sp.get('t','') for sp in n.get('spots',[]))
 def _rel(i,p,t,kw):
-    """How well a work fits the keywords: a hit in the title counts most, then mentions in its notes, then the loose tags."""
-    ti=(p['t'] or '').lower();tx=_text(i);tk=set(t['k'])
-    return sum((4 if k.lower() in ti else 0)+min(3,tx.count(k.lower()))+(2 if k in tk else 0) for k in kw)
+    """How well a work fits the keywords: a hit in the title counts most, then mentions in its notes, then the loose tags.
+    Whole words only, and a keyword used in another sense (WRONG_SENSE) scores nothing for that work."""
+    ti=p['t'] or '';tx=_text(i);head=ti+' '+tx[:400];tk=set(t['k']);r=0
+    for k in kw:
+        if k in WRONG_SENSE and re.search(WRONG_SENSE[k],head,re.I if k[:1].islower() else 0): continue
+        rx=_re(k);r+=(4 if rx.search(ti) else 0)+min(3,len(rx.findall(tx)))+(2 if k in tk else 0)
+    return r
 def pick(n,skip,mv=None,kw=None,art=None,y0=-9999,y1=9999,cut=False,need=2):
     out=[]
     for i,p in lib.items():
@@ -91,7 +112,7 @@ G("The Still Life Gallery",T,"Fruit, flowers and the objects of daily life","Tab
 G("The Paris Nights Gallery",T,"Cafés, theatres and the electric city","After-dark Paris and its entertainments: dancers, musicians, lamplight and crowds.","#6a2a4a","ng","centre",
  ("Cafés and streets",0,dict(n=8,kw=["Paris","café","street","night"])),("On stage",1,dict(n=8,kw=["theatre","dancer","dance","musician","music"]))),
 G("The Hall of Myth and Faith",T,"Gods, saints and allegories","Altarpieces, Madonnas, mythological scenes and allegories from the Middle Ages to the 1900s.","#8a2a2a","louvre","centre",
- ("Sacred pictures",0,dict(n=10,kw=["religion","Christ","Madonna","saint","angel"],y1=1700)),("Myths and legends",1,dict(n=10,kw=["myth","Venus","Apollo","goddess","nymph"])),("Allegories",2,dict(n=8,kw=["allegory","history"]))),
+ ("Sacred pictures",0,dict(n=10,kw=["religion","Christ","Madonna","angel"],y1=1700)),("Myths and legends",1,dict(n=10,kw=["myth","Venus","Apollo","goddess","nymph"])),("Allegories",2,dict(n=8,kw=["allegory","history"]))),
 G("The Country Life Gallery",T,"Fields, farms and the people who worked them","Fields, farm workers, wheat and village roads: the countryside as painters from the Dutch to the Impressionists saw it.","#8a8a3a","ng","classic",
  ("Fields and harvests",0,dict(n=8,kw=["wheat","harvest","peasant","cow","farm","hay","plough"])),("Villages and roads",1,dict(n=8,kw=["village","road","church","orchard","avenue"]))),
 G("The Children's Gallery",T,"Childhood, family and play","Mothers and children, young sitters and family scenes from across five centuries.","#d08a8a","scandinavian","centre",
