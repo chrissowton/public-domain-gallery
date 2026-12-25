@@ -1,0 +1,32 @@
+N={}
+def sp(x,y,r,t,d): return dict(x=x,y=y,r=r,t=t,d=d)
+
+N['Q21729759']=dict(src=[["Wikipedia: Isaac Blessing Jacob (Murillo)", "https://en.wikipedia.org/wiki/Isaac_Blessing_Jacob_(Murillo)"], ["Wikimedia Commons: Murillo-Isaac bendice a Jacob.jpg", "https://commons.wikimedia.org/wiki/File:Murillo-Isaac_bendice_a_Jacob.jpg"]],about="Bartolom\u00e9 Esteban Murillo painted Isaac Blessing Jacob in oil on canvas between 1665 and 1670. It forms a pair with his Jacob's Dream.\nBoth paintings were acquired through Dominique Vivant Denon in Paris in 1811 for the Hermitage Museum in Saint Petersburg, where they still hang with 26 other works by the artist and his studio. The blessing takes place inside an arched room opened to view on the right, while most of the canvas is given to the house wall, a tree and a wide landscape.",spots=[
+sp(0.37,0.21,0.06,"The doves","Two birds perch on a pole beside the wooden dovecote, and others fly above."),
+sp(0.24,0.77,0.05,"The water jug","A woman walks away towards the river with a clay jug on her hip."),
+sp(0.49,0.925,0.05,"Pots by the wall","A brass basin and an earthenware jar stand on the ground beside the house.")])
+
+N['Q18736736']=dict(src=[["Wikipedia: Young Woman at a Fountain", "https://en.wikipedia.org/wiki/Young_Woman_at_a_Fountain"], ["Wikimedia Commons: Jeune fille \u00e0 la fontaine by Fleury Fran\u00e7ois Richard.jpg", "https://commons.wikimedia.org/wiki/File:Jeune_fille_%C3%A0_la_fontaine_by_Fleury_Fran%C3%A7ois_Richard.jpg"]],about="Fleury Fran\u00e7ois Richard painted Young Woman at a Fountain in oil on canvas in 1824. It is held in the Museum of Fine Arts of Lyon.\nHe painted it from one of his studies of monuments on the \u00cele Barbe. A young woman fills a vessel at a fountain whose basin is an ancient Roman sarcophagus, reused when the island's abbey was built in 400. She stands barefoot in a red dress under a vine-covered pergola that frames a valley and hills.",spots=[
+sp(0.21,0.62,0.06,"The copper jug","A thin stream of water falls from the spout into a copper jug."),
+sp(0.45,0.72,0.08,"The stone basin","The long trough of the fountain is the reused Roman sarcophagus."),
+sp(0.2,0.85,0.06,"The straw hat","Her wide straw hat lies on the ground where she dropped it.")])
+
+N['Q25569472']=dict(src=[["Wikipedia: Judith (Vouet, Munich)", "https://en.wikipedia.org/wiki/Judith_(Vouet,_Munich)"], ["Wikimedia Commons: Vouet - Judith.JPG", "https://commons.wikimedia.org/wiki/File:Vouet_-_Judith.JPG"]],about="Simon Vouet painted Judith in oil on canvas about 1620 to 1625. It shows the heroine of the Book of Judith with the severed head of Holofernes.\nShe is finely dressed in blue silk and a dark turban. She holds her sword in her right hand and rests her left on the head beside her, while she looks calmly out at the viewer. The painting is held at the Alte Pinakothek in Munich.",spots=[
+sp(0.68,0.155,0.05,"The cameo brooch","A round jewel with a small carved figure is pinned to her dark turban."),
+sp(0.23,0.86,0.08,"The sword hilt","Her right fist closes around the red, curling guard of the sword."),
+sp(0.72,0.73,0.06,"The lace cuff","A white cuff edged with patterned braid falls back from her left wrist.")])
+
+N['Q3937532']=dict(src=[["Wikipedia: Portrait of Francesco Maria della Rovere (Giorgione)", "https://en.wikipedia.org/wiki/Portrait_of_Francesco_Maria_della_Rovere_(Giorgione)"], ["Wikimedia Commons: Giorgione - Bildnis des Francesco Maria I. della Rovere, um 1502.jpg", "https://commons.wikimedia.org/wiki/File:Giorgione_-_Bildnis_des_Francesco_Maria_I._della_Rovere,_um_1502.jpg"]],about="This Portrait of Francesco Maria della Rovere is attributed to Giorgione and was painted about 1502. It was painted in oil on panel and later transferred to canvas, and it is now in the Kunsthistorisches Museum in Vienna.\nThe sitter is Francesco Maria I della Rovere, later Duke of Urbino, at about the age of 13. He stands beside a ledge in a dark patterned coat with a red lining and rests both hands on a polished steel helmet far too large for him.",spots=[
+sp(0.75,0.78,0.09,"Golden oak leaves","A wreath of gilded oak leaves and acorns runs around the steel helmet."),
+sp(0.3,0.65,0.08,"The slashed sleeve","His white shirt puffs out through the long slits in the dark sleeve."),
+sp(0.84,0.55,0.05,"Fingers on the crown","His fingertips rest lightly on the top of the helmet.")])
+
+N['Q16567200']=dict(src=[["Wikipedia: Portrait of Ferdinand VI as a Boy", "https://en.wikipedia.org/wiki/Portrait_of_Ferdinand_VI_as_a_Boy"], ["Wikimedia Commons: Fernando6.jpg", "https://commons.wikimedia.org/wiki/File:Fernando6.jpg"]],about="Jean Ranc, a French painter, made this Portrait of Ferdinand VI as a Boy about 1723. It measures 144 by 116 centimetres and is held in the Museo del Prado in Madrid.\nIt shows the future Ferdinand VI of Spain at the age of 10, wearing the insignia of the Order of the Golden Fleece and of a knight of the Order of the Holy Spirit. He stands in a garden in a coat heavy with silver embroidery, with a blue sash across his chest, and points to the left.",spots=[
+sp(0.2,0.66,0.08,"The greyhound","A greyhound with a dark head and a green collar leaps up at his side."),
+sp(0.86,0.43,0.07,"The fountain","A jet of water rises from a stone fountain in the dark garden."),
+sp(0.48,0.94,0.06,"Red heels","He wears black shoes with red heels and red tongues over coral stockings.")])
+
+N['Q105346934']=dict(src=[["Wikipedia: Deer by Water", "https://en.wikipedia.org/wiki/Deer_by_Water"], ["Wikimedia Commons: The Stag at the Water or The Cornered Stag (Gustave Courbet)-WUS-08736 (cropped).jpg", "https://commons.wikimedia.org/wiki/File:The_Stag_at_the_Water_or_The_Cornered_Stag_(Gustave_Courbet)-WUS-08736_(cropped).jpg"]],about="Gustave Courbet painted Deer by Water, also called The Cornered Deer, in oil on canvas in 1861. It shows a deer pursued by a pack of hounds.\nThe stag reaches the water's edge at dusk and throws back its head, mouth open. The painting was exhibited at the Paris Salon of 1861. It was bought for the city of Marseille four years later and has hung in the Mus\u00e9e des Beaux-Arts de Marseille ever since.",spots=[
+sp(0.52,0.27,0.08,"The antlers","The wide antlers are thrown back and stand out against the last light in the sky."),
+sp(0.72,0.35,0.06,"The sunset","A thin band of orange light lies along the horizon under heavy cloud."),
+sp(0.94,0.95,0.04,"Courbet's signature","He signed in red paint at the lower right corner, by the water.")])
