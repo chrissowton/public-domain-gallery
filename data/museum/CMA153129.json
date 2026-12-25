@@ -1,0 +1,48 @@
+{
+ "id": "CMA153129",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1986.136",
+ "url": "https://clevelandart.org/art/1986.136",
+ "title": "Sculptress",
+ "date": "1897",
+ "y0": 1897,
+ "y1": 1897,
+ "culture": [
+  "France"
+ ],
+ "tech": "lithograph with watercolor added by hand",
+ "dept": "Prints",
+ "creators": [
+  {
+   "description": "Eugène Grasset (French, 1841–1917)",
+   "birth_year": "1841",
+   "death_year": "1917"
+  }
+ ],
+ "dims": {
+  "sheet": {
+   "height": 0.645,
+   "height_inch": 25,
+   "height_inch_fraction": 0.375,
+   "width": 0.495,
+   "width_inch": 19,
+   "width_inch_fraction": 0.5
+  },
+  "image": {
+   "height": 0.531,
+   "height_inch": 20,
+   "height_inch_fraction": 0.875,
+   "width": 0.37,
+   "width_inch": 14,
+   "width_inch_fraction": 0.5625
+  }
+ },
+ "dim": "Sheet: 64.5 x 49.5 cm (25 3/8 x 19 1/2 in.); Image: 53.1 x 37 cm (20 7/8 x 14 9/16 in.)",
+ "credit": "Gift of Henry H. Hawley",
+ "img": "https://openaccess-cdn.clevelandart.org/1986.136/1986.136_print.jpg",
+ "desc": "Grasset, greatly influenced by the art of Japan, Persia, and Egypt, created designs for stained glass windows, furniture, tapestries, and fabrics. This female allegory of Sculpture was meant for an 1898 exhibition poster. Only the black areas and lines were printed. Rather than using a separate stone to print each color, watercolor was applied with the aid of a stencil.",
+ "prov": [],
+ "ins": [],
+ "exh": []
+}

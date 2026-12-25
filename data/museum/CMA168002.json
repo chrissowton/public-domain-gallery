@@ -1,0 +1,48 @@
+{
+ "id": "CMA168002",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "2009.581",
+ "url": "https://clevelandart.org/art/2009.581",
+ "title": "Masters of the Poster: Poster for Exhibition of Artistic Posters of Wilhelm Söborg ",
+ "date": "c. 1895",
+ "y0": 1890,
+ "y1": 1900,
+ "culture": [
+  "France"
+ ],
+ "tech": "color lithograph",
+ "dept": "Prints",
+ "creators": [
+  {
+   "description": "Paul Gustav Fischer (Danish, 1860–1934)",
+   "birth_year": "1860",
+   "death_year": "1934"
+  }
+ ],
+ "dims": {
+  "sheet": {
+   "height": 0.399,
+   "height_inch": 15,
+   "height_inch_fraction": 0.6875,
+   "width": 0.289,
+   "width_inch": 11,
+   "width_inch_fraction": 0.375
+  },
+  "image": {
+   "height": 0.276,
+   "height_inch": 10,
+   "height_inch_fraction": 0.875,
+   "width": 0.2,
+   "width_inch": 7,
+   "width_inch_fraction": 0.875
+  }
+ },
+ "dim": "Sheet: 39.9 x 28.9 cm (15 11/16 x 11 3/8 in.); Image: 27.6 x 20 cm (10 7/8 x 7 7/8 in.)",
+ "credit": "Gift of John Bonebrake",
+ "img": "https://openaccess-cdn.clevelandart.org/2009.581/2009.581_print.jpg",
+ "desc": "",
+ "prov": [],
+ "ins": [],
+ "exh": []
+}
