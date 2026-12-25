@@ -7,7 +7,7 @@ def A(i, title, about, spots, url):
 A('Q2911543', 'Esther', 'A woman with long red hair stands in profile before a deep blue curtain, her yellow robe trailing across the floor.\nJohn Everett Millais painted this in 1865. Esther is about to go uninvited to the Persian king to save her people, at the risk of death, and pauses to gather herself before she steps through.', [
     sp(0.462, 0.188, 0.1, 'Arranging her hair', 'She raises a hand to her pearls and hair before putting on her crown.'),
     sp(0.64, 0.563, 0.11, 'The yellow robe', 'A Chinese jacket, turned inside out, becomes a garment from no particular place.'),
-    sp(0.283, 0.292, 0.12, 'The curtain', 'Its heavy blue folds separate her from the king she must face.'),
+    sp(0.62, 0.09, 0.08, 'The curtain', 'Its heavy blue folds separate her from the king she must face.'),
 ], 'https://en.wikipedia.org/wiki/Esther_(Millais)')
 A('Q29346625', 'Ligeia Siren', "A nude siren stands among leaves, holding a long stringed instrument and gazing away to one side, with a ship far out at sea.\nDante Gabriel Rossetti drew this in coloured chalks in 1873, using Alexa Wilding's face. His siren is calm and unhurried, quite unlike the usual temptress luring sailors onto the rocks.", [
     sp(0.527, 0.173, 0.09, 'Her profile', 'The face, taken from the model Alexa Wilding, is turned from the viewer.'),
