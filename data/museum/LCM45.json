@@ -1,0 +1,31 @@
+{
+ "id": "LCM45",
+ "src": "loc",
+ "museum": "Library of Congress",
+ "acc": "G7504.J4 1835 .C3",
+ "url": "https://www.loc.gov/item/2009579461/",
+ "title": "Plan of Jerusalem",
+ "catalogue_title": "Plan of Jerusalem",
+ "date": "1835",
+ "y0": 1835,
+ "y1": 1835,
+ "tech": "engraved map, 27 x 22 cm",
+ "dept": "Geography and Map Division",
+ "creators": [
+  {
+   "description": "Catherwood, Frederick"
+  },
+  {
+   "description": "Bellin, Samuel, 1799-1893"
+  }
+ ],
+ "rights": "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise. Credit Line: Library of Congress, Geography and Map Division. More about Copyright and other Restrictions. For guidance about compiling full citations consult Citing Primary Sources.",
+ "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7504:g7504j:ct002404/full/!4000,4000/0/default.jpg",
+ "crop": [
+  0.065,
+  0.055,
+  0.94,
+  0.93
+ ],
+ "retrieved": "2026-12-24"
+}
