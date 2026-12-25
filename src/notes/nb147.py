@@ -70,9 +70,9 @@ A('Q119763382', 'The Death of Romeo and Juliet', "In a dim vault, a crowd bends 
     sp(0.224, 0.416, 0.09, 'Green cloak', 'A tall man with red stockings stands with his back to us.'),
 ], 'https://en.wikipedia.org/wiki/The_Death_of_Romeo_and_Juliet')
 A('Q120497813', 'Customers Conversing in a Tavern', 'Men sit drinking and talking in a high, shadowy tavern, while others gather by the bright window.\nAdriaen van Ostade painted this in 1671. It was looted under the Nazis, recovered from the salt mine at Altaussee, and after a settlement with the heirs of its Jewish former owners went to the Museum of Fine Arts in Boston.', [
-    sp(0.398, 0.501, 0.1, 'The talkers', 'One drinker leans back while a standing companion bends in to speak.'),
-    sp(0.349, 0.23, 0.09, 'The curtain', 'A heavy blue cloth hangs from the beams and divides the room.'),
-    sp(0.743, 0.513, 0.07, 'By the window', 'Further figures sit in the daylight, busy with their own affairs.'),
+    sp(0.395, 0.501, 0.1, 'The talkers', 'One drinker leans back while a standing companion bends in to speak.'),
+    sp(0.345, 0.223, 0.09, 'The curtain', 'A heavy blue cloth hangs from the beams and divides the room.'),
+    sp(0.75, 0.513, 0.07, 'By the window', 'Further figures sit in the daylight, busy with their own affairs.'),
 ], 'https://en.wikipedia.org/wiki/Customers_Conversing_in_a_Tavern')
 A('Q104155887', 'Grotto Landscape with a Hermitage', 'A huge rocky arch frames a green valley and a distant church, with walkers passing through.\nJan Brueghel the Younger worked with Joos de Momper on this around 1625. An old hermit reads beside a small shrine, while well-dressed couples stroll past carrying baskets, looking more like day-trippers than pilgrims.', [
     sp(0.169, 0.867, 0.07, 'The hermit', 'He stands absorbed in his book outside a rough wooden shelter.'),
