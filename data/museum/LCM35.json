@@ -1,0 +1,34 @@
+{
+ "id": "LCM35",
+ "src": "loc",
+ "museum": "Library of Congress",
+ "acc": "G3880 1590 .W4",
+ "url": "https://www.loc.gov/item/78694920/",
+ "title": "Americae Pars, Nunc Virginia Dicta (Map of Virginia)",
+ "catalogue_title": "Americæ pars, nunc Virginia dicta : primum ab Anglis inuenta, sumtibus Dn. Walteri Raleigh, Equestris ordinis Viri, Anno Dn̄i. MDLXXXV regni Vero Sereniss. nostræ Reginæ Elisabethæ XXVII, hujus vero Historia peculiari Libro descripta est, additis etiam Indigenarum Iconibus",
+ "date": "1590",
+ "y0": 1590,
+ "y1": 1590,
+ "tech": "engraved map, 31 x 42 cm",
+ "dept": "Geography and Map Division",
+ "creators": [
+  {
+   "description": "White, John, active 1585-1593"
+  },
+  {
+   "description": "Bry, Theodor de, 1528-1598"
+  },
+  {
+   "description": "Harriot, Thomas, 1560-1621"
+  }
+ ],
+ "rights": "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise. Credit Line: Library of Congress, Geography and Map Division. More about Copyright and other Restrictions. For guidance about compiling full citations consult Citing Primary Sources.",
+ "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd388:g3880:g3880:ct000777/full/!4000,4000/0/default.jpg",
+ "crop": [
+  0.028,
+  0.02,
+  0.975,
+  0.93
+ ],
+ "retrieved": "2026-12-24"
+}
