@@ -129,7 +129,7 @@ A('Q12899116', 'The Murder of Caesar', 'Senators in white togas press around Jul
 A('Q21668586', 'Shulamite and Mary', 'Under a painted arch, one woman nurses a child in a sunny Italian garden while another combs her hair in a quiet northern room.\nFranz Pforr, a founder of the Nazarene brotherhood, painted this for his friend Friedrich Overbeck. The two women stand for the ideal brides of their art, one Italian and one German.', [
     sp(0.194, 0.689, 0.08, 'Southern bride', 'Bathed in daylight with her child, she recalls an Italian Madonna.'),
     sp(0.731, 0.626, 0.08, 'Northern bride', 'Alone in a panelled chamber, she evokes old German painting.'),
-    sp(0.498, 0.094, 0.07, 'The painter above', 'A small seated figure at the top watches over both scenes.'),
+    sp(0.498, 0.094, 0.07, 'The figure above', 'A small seated writer, usually identified as Saint John the Evangelist, presides over both scenes.'),
 ])
 A('Q30005101', 'The Hussite Sermon', 'A preacher on a rocky mound raises a chalice high while soldiers and families kneel around him in a forest.\nKarl Friedrich Lessing painted this in 1836. The Hussites were Czech followers of Jan Hus who demanded that lay people receive the cup at communion. Viewers of the time read the scene in the light of their own religious quarrels.', [
     sp(0.428, 0.143, 0.07, 'The raised cup', 'The chalice is the sign of the movement and the highest point of the group.'),
