@@ -1,0 +1,37 @@
+{
+ "id": "LCM36",
+ "src": "loc",
+ "museum": "Library of Congress",
+ "acc": "G3290 1626 .S6",
+ "url": "https://www.loc.gov/item/76690846/",
+ "title": "America with Those Known Parts in That Unknowne Worlde",
+ "catalogue_title": "America with those known parts in that unknowne worlde both people and manner of buildings",
+ "date": "1626",
+ "y0": 1626,
+ "y1": 1626,
+ "tech": "hand-coloured engraved map, 40 x 51 cm",
+ "dept": "Geography and Map Division",
+ "creators": [
+  {
+   "description": "Speed, John, 1552?-1629"
+  },
+  {
+   "description": "Goos, Abraham"
+  },
+  {
+   "description": "Bassett, Thomas (Bookseller)"
+  },
+  {
+   "description": "Chiswell, Richard"
+  }
+ ],
+ "rights": "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise. Credit Line: Library of Congress, Geography and Map Division. More about Copyright and other Restrictions. For guidance about compiling full citations consult Citing Primary Sources.",
+ "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3290:g3290:ct007271/full/!4000,4000/0/default.jpg",
+ "crop": [
+  0.033,
+  0.018,
+  0.978,
+  0.968
+ ],
+ "retrieved": "2026-12-24"
+}
