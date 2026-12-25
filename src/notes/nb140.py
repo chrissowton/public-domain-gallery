@@ -50,7 +50,7 @@ A('Q26708400', 'georgius-jacobus-johannes-van-os-fruit-flowers-and-game', 'Fruit
     sp(0.41, 0.75, 0.09, 'Split pomegranate', 'Its glistening seeds are one of the richest touches among the fruit.'),
 ])
 A('Q26708433', 'pieter-codde-portrait-of-a-man-a-woman-and-a-boy-in-a-room', 'A Family in a Room', "A father gestures in welcome, a mother rises holding her skirt and their son takes off his hat, as though a visitor has just walked in.\nPainted in 1640, the portrait displays the family's comfort through fine clothes, bed hangings, a painting over the fireplace and a carpet on the table. The sitters are not known for certain. Codde, from Amsterdam, favoured muted brown and grey colours.", [
-    sp(0.22, 0.52, 0.11, "The boy's greeting", 'With his hat in his hand, the child politely acknowledges the visitor.'),
+    sp(0.35, 0.6, 0.1, "The boy's greeting", 'With his hat in his hand, the child politely acknowledges the visitor.'),
     sp(0.74, 0.39, 0.1, 'The mother', 'Her white collar and cap stand out crisply against the dark fireplace.'),
 ])
 A('Q26708437', 'nicolaes-maes-portrait-of-jan-de-reus', 'Jan de Reus', 'An old man looks out from a dark background, his lined face framed by long curls. His deep-set eyes are alert and shrewd.\nDe Reus was a leading citizen of Rotterdam, several times its mayor and for some years a director of the Dutch East India Company. Maes combines frank observation learned from Rembrandt with an easy elegance that recalls Van Dyck.', [
