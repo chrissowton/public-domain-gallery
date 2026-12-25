@@ -27,6 +27,6 @@ sp(0.27,0.6,0.08,"The white horse","A pale horse, head down, walks in the middle
 sp(0.85,0.16,0.09,"The stormy sky","A strip of pale light breaks under heavy dark cloud.")])
 
 N['Q56883846']=dict(src=[["Wikipedia: The Odalisques", "https://en.wikipedia.org/wiki/The_Odalisques"], ["Wikimedia Commons: Les Odalisques-Jacqueline Marval.jpg", "https://commons.wikimedia.org/wiki/File:Les_Odalisques-Jacqueline_Marval.jpg"]],about="Jacqueline Marval painted The Odalisques in oil on canvas in 1902 and 1903. It shows five odalisques in an interior: three seated nude, one dressed and leaning on her elbow, and one standing with a tray.\nIt was exhibited at the Salon des Ind\u00e9pendants in 1903. In 1912 Guillaume Apollinaire wrote that with it Marval \"has achieved a work of importance for modern painting\". The artist's sister gave it to the Museum of Grenoble in 1933. Some argue that it inspired Picasso's Demoiselles d'Avignon.",spots=[
-sp(0.22,0.31,0.05,"The coffee pot","A tall pot with a gilded lid stands on the tray held by the servant."),
+sp(0.27,0.49,0.05,"The coffee pot","A tall pot with a gilded lid stands on the tray held by the servant."),
 sp(0.74,0.2,0.09,"The striped curtains","Long curtains in stripes of blue and green are drawn back over a red wall."),
 sp(0.92,0.97,0.03,"Marval's signature","The painter signed and dated the canvas in the lower right corner.")])
