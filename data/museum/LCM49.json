@@ -1,0 +1,31 @@
+{
+ "id": "LCM49",
+ "src": "loc",
+ "museum": "Library of Congress",
+ "acc": "G7960 1864 .S4",
+ "url": "https://www.loc.gov/item/gm71005209/",
+ "title": "Dai Nihon Kairiku Zenzu (Complete Map of the Lands and Seas of Great Japan)",
+ "catalogue_title": "Dai Nihon kairiku zenzu",
+ "date": "1864",
+ "y0": 1864,
+ "y1": 1864,
+ "tech": "colour woodblock-printed map, sheet 73 x 100 cm",
+ "dept": "Geography and Map Division",
+ "creators": [
+  {
+   "description": "Baisotei, Gengyo, 1817-1880"
+  },
+  {
+   "description": "Nagakubo, Sekisui, 1717-1801"
+  }
+ ],
+ "rights": "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise. Credit Line: Library of Congress, Geography and Map Division. More about Copyright and other Restrictions. For guidance about compiling full citations consult Citing Primary Sources.",
+ "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7960:g7960:ct011921/full/!4000,4000/0/default.jpg",
+ "crop": [
+  0.004,
+  0.004,
+  0.996,
+  0.996
+ ],
+ "retrieved": "2026-12-25"
+}

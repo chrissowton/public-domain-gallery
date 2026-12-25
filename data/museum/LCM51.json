@@ -1,0 +1,31 @@
+{
+ "id": "LCM51",
+ "src": "loc",
+ "museum": "Library of Congress",
+ "acc": "G3300 1759 .H6",
+ "url": "https://www.loc.gov/item/74690812/",
+ "title": "Regni Mexicani seu Novae Hispaniae (Mexico, Florida and the West Indies)",
+ "catalogue_title": "Regni Mexicani seu Novæ Hispaniæ, Floridæ, Novæ Angliæ, Carolinæ, Virginiæ, et Pennsylvaniæ, nec non insvlarvm archipelagi Mexicani in America septentrionali",
+ "date": "1759",
+ "y0": 1759,
+ "y1": 1759,
+ "tech": "hand-coloured engraved map, 48 x 58 cm",
+ "dept": "Geography and Map Division",
+ "creators": [
+  {
+   "description": "Homann, Johann Baptist, 1663-1724"
+  },
+  {
+   "description": "Homann Erben (Firm)"
+  }
+ ],
+ "rights": "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise. Credit Line: Library of Congress, Geography and Map Division. More about Copyright and other Restrictions. For guidance about compiling full citations consult Citing Primary Sources.",
+ "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3300:g3300:ar008200/full/!4000,4000/0/default.jpg",
+ "crop": [
+  0.02,
+  0.033,
+  0.987,
+  0.953
+ ],
+ "retrieved": "2026-12-25"
+}
