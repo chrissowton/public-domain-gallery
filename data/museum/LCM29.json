@@ -1,0 +1,28 @@
+{
+ "id": "LCM29",
+ "src": "loc",
+ "museum": "Library of Congress",
+ "acc": "G3861.E9 1860 .H4",
+ "url": "https://www.loc.gov/item/99447026/",
+ "title": "Map Showing the Distribution of the Slave Population of the Southern States",
+ "catalogue_title": "Map showing the distribution of the slave population of the southern states of the United States. Compiled from the census of 1860",
+ "date": "1861",
+ "y0": 1861,
+ "y1": 1861,
+ "tech": "printed map with shaded counties, 69 x 86 cm",
+ "dept": "Geography and Map Division",
+ "creators": [
+  {
+   "description": "Hergesheimer, E. (Edwin)"
+  }
+ ],
+ "rights": "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise. Credit Line: Library of Congress, Geography and Map Division. More about Copyright and other Restrictions. For guidance about compiling full citations consult Citing Primary Sources.",
+ "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd386:g3861:g3861e:cw0013200/full/!4000,4000/0/default.jpg",
+ "crop": [
+  0.022,
+  0.01,
+  0.985,
+  0.985
+ ],
+ "retrieved": "2026-12-24"
+}
