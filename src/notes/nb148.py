@@ -6,7 +6,7 @@ def A(i, title, about, spots, url):
 
 A('Q119065457', 'Seaford, Sussex', 'Three children rest among the dunes above a long curving beach and a blue bay.\nWilliam Collins painted this view from Seaford Head in 1844. One child is carving a toy boat beside a Sussex trug. The harbour works at Newhaven soon changed this shore, stripping much of its sand and leaving shingle behind.', [
     sp(0.295, 0.826, 0.1, 'The children', 'Sprawled on the warm ground, they are busy with their own small tasks.'),
-    sp(0.559, 0.509, 0.08, 'The headland', 'Pale cliffs run out to sea at the far end of the bay.'),
+    sp(0.42, 0.46, 0.08, 'The headland', 'Pale cliffs run out to sea at the far end of the bay.'),
     sp(0.671, 0.702, 0.09, 'On the beach', 'Tiny figures and carts show people at work far below.'),
 ], 'https://en.wikipedia.org/wiki/Seaford,_Sussex_(painting)')
 A('Q119076763', 'Thomas Combe', "An elderly man in a dark coat sits with a tabby cat stretched across his lap.\nJohn Everett Millais painted Combe, printer to Oxford University Press, in 1850, in about eight hours over four sittings. Combe had once sent the young artist and a friend a hamper of food. The arms above belong to a namesake who was Shakespeare's friend.", [
@@ -157,7 +157,7 @@ A('Q18589381', 'Portrait of a Man Holding Gloves', "A man in a broad black hat a
 A('Q18655609', 'Self-Portrait in a Gorget', "A curly-haired young man turns from the shadows with a piece of armour at his throat.\nRembrandt painted himself like this around 1629, when he was in his early twenties and still in Leiden. The gorget, a metal neck guard, was a soldier's accessory he borrowed for effect. The effect is moody.", [
     sp(0.527, 0.397, 0.12, 'The face', 'Half lit and half lost in shadow, he studies the viewer.'),
     sp(0.36, 0.616, 0.09, 'The gorget', 'A small glint of steel shows just below the pale white collar.'),
-    sp(0.347, 0.198, 0.11, 'Curls', 'Scratched and dragged wet paint suggests the soft, unruly head of hair.'),
+    sp(0.38, 0.3, 0.1, 'Curls', 'Scratched and dragged wet paint suggests the soft, unruly head of hair.'),
 ], 'https://en.wikipedia.org/wiki/Self-Portrait_in_a_Gorget')
 A('Q18683180', 'Portrait of a Man with a Carnation', 'A man with a lined face and a great fur hat holds up a few small flowers.\nThis panel of about 1436 is usually given to Jan van Eyck or his workshop. The sitter is unknown. He wears the medal of the Order of Saint Anthony, and carnations stood for love and marriage.', [
     sp(0.494, 0.355, 0.13, 'The face', 'Every crease and the large ears are recorded with close attention.'),
