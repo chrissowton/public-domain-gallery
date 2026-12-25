@@ -1,0 +1,32 @@
+N={}
+def sp(x,y,r,t,d): return dict(x=x,y=y,r=r,t=t,d=d)
+
+N['Q3807741']=dict(src=[["Wikipedia: Portrait of Jeanne Samary", "https://en.wikipedia.org/wiki/Portrait_of_Jeanne_Samary"], ["Wikimedia Commons: Jeanna Samary-Renoir.png", "https://commons.wikimedia.org/wiki/File:Jeanna_Samary-Renoir.png"]],about="Renoir painted this full-length portrait of the actress Jeanne Samary in oil on canvas in 1878. It was shown at the Paris Salon of 1879 and was meant to make good the critical failure of his previous portrait of her, The Day Dream, but it made little impression on the critics.\nThe picture belonged to the Moscow collector Ivan Morozov. It was taken by the Soviet state after the October Revolution, when his collection was seized, and it is now in the Hermitage Museum in Saint Petersburg.",spots=[
+sp(0.46,0.46,0.07,"White gloves","Her hands are clasped in front of her in long white evening gloves."),
+sp(0.74,0.4,0.07,"A bronze urn","A large dark metal vessel holding a palm stands in the shadows behind her."),
+sp(0.09,0.33,0.08,"The painted screen","A golden panel decorated with trailing plants fills the edge of the room.")])
+
+N['Q22965268']=dict(src=[["Wikipedia: Woman Playing a Guitar", "https://en.wikipedia.org/wiki/Woman_Playing_a_Guitar"], ["Wikimedia Commons: Pierre-Auguste Renoir - Joueuse de guitare.jpg", "https://commons.wikimedia.org/wiki/File:Pierre-Auguste_Renoir_-_Joueuse_de_guitare.jpg"]],about="Renoir painted Woman Playing a Guitar in 1897, during his late period of 1892 to 1919. He made several pictures of guitar players that borrow classical motifs; here he was influenced by Corot, Titian and Rubens.\nThe work was one of the first paintings acquired by the dealer Paul Durand-Ruel. The Museum of Fine Arts of Lyon bought it in 1901 and still holds it.",spots=[
+sp(0.46,0.4,0.07,"The sound hole","The round opening of the guitar is ringed in grey against the glowing orange wood."),
+sp(0.15,0.63,0.07,"Coral ribbons","Bows of bright coral pink trim the white dress at the sleeve and waist."),
+sp(0.92,0.955,0.04,"Renoir's signature","The painter's name is written small in the lower right corner.")])
+
+N['Q17491966']=dict(src=[["Wikipedia: Woman with a Cat (Bonnard)", "https://en.wikipedia.org/wiki/Woman_with_a_Cat_(Bonnard)"], ["Wikimedia Commons: Pierre Bonnard Woman with a Cat 1912.jpg", "https://commons.wikimedia.org/wiki/File:Pierre_Bonnard_Woman_with_a_Cat_1912.jpg"]],about="Pierre Bonnard painted Woman with a Cat, also called The Demanding Cat, in oil on canvas in 1912. It shows Marthe Bonnard seated at a table laid for a meal, while a cat climbs up onto it. The influence of Japanese prints is apparent, as it often is in the work of Bonnard and the other Nabis.\nBaroness Eva Gebhard-Gourgaud gave the painting to the Mus\u00e9e National d'Art Moderne in 1965. It was assigned to the Mus\u00e9e d'Orsay in 1977.",spots=[
+sp(0.25,0.42,0.1,"The white cat","The cat stretches up tall from the table edge, staring with narrowed eyes."),
+sp(0.54,0.66,0.09,"The plate","A dish with the remains of a fish sits on the pale cloth in front of her."),
+sp(0.92,0.05,0.045,"Bonnard's signature","The name is brushed in pale paint on the red wall in the top corner.")])
+
+N['Q18177773']=dict(src=[["Wikipedia: The Church of Marissel", "https://en.wikipedia.org/wiki/The_Church_of_Marissel"], ["Wikimedia Commons: Jean-Baptiste-Camille Corot - The Church of Marissel, near Beauvais - WGA5294.jpg", "https://commons.wikimedia.org/wiki/File:Jean-Baptiste-Camille_Corot_-_The_Church_of_Marissel,_near_Beauvais_-_WGA5294.jpg"]],about="Corot painted The Church of Marissel in oil on canvas in 1866. It is a view of the village of Marissel, near Beauvais in the department of Oise, where he had already painted The Willows of Marissel in 1857.\nThe picture was shown at the Salon of 1867 at the Palace of Industry in Paris. It has belonged to the Louvre since 1906.",spots=[
+sp(0.6,0.55,0.07,"The church","The pale church with its pointed spire closes the view at the top of the lane."),
+sp(0.57,0.75,0.06,"Two walkers","A pair of figures in dark clothes come down the path side by side."),
+sp(0.5,0.89,0.1,"Sky in the pond","Still water at the foot of the lane mirrors the bright clouds and the bare trunks.")])
+
+N['Q893162']=dict(src=[["Wikipedia: La Paloma (painting)", "https://en.wikipedia.org/wiki/La_Paloma_(painting)"], ["Wikimedia Commons: Isidre Nonell 1904 -- La Paloma.jpg", "https://commons.wikimedia.org/wiki/File:Isidre_Nonell_1904_--_La_Paloma.jpg"]],about="The Catalan painter Isidre Nonell painted La Paloma in oil on canvas in 1904. The woman, wrapped in a warm-coloured shawl against a dark greenish ground, faces away from the viewer as if deep in thought. Nonell sharply accentuates her features and defines her with bold strokes.\nThe figure is placed off centre and nearly fills the canvas. Mostly in shadow, she turns toward a muted light. The painting is exhibited at the National Art Museum of Catalonia in Barcelona.",spots=[
+sp(0.2,0.955,0.04,"Signed and dated","Nonell wrote his name and the year in dark paint at the lower left."),
+sp(0.28,0.66,0.12,"The shawl","Short slabs of red and orange paint build up the heavy cloth around her shoulders."),
+sp(0.24,0.2,0.1,"The green ground","Loose strokes of grey-green are scrubbed in around the dark mass of her hair.")])
+
+N['Q29654799']=dict(src=[["Wikipedia: The Road in Front of Saint-Simeon Farm in Winter", "https://en.wikipedia.org/wiki/The_Road_in_Front_of_Saint-Simeon_Farm_in_Winter"], ["Wikimedia Commons: 1867 The Road in front of Saint-Simeon Farm in Winter.jpg", "https://commons.wikimedia.org/wiki/File:1867_The_Road_in_front_of_Saint-Simeon_Farm_in_Winter.jpg"]],about="Claude Monet painted The Road in Front of Saint-Simeon Farm in Winter in oil on canvas in 1867. It shows a snow-covered road in front of a barn, marked by the tracks of a horse cart and by footsteps.\nThe painting is one of four related works from the winter of 1867 that make up Monet's earliest series. The others include Road to the Farm, Saint-Sim\u00e9on, Honfleur and Cart on a Snowy Road at Honfleur. This canvas belongs to the Louvre.",spots=[
+sp(0.88,0.64,0.07,"The barn","Low buildings with thick snow on their roofs sit at the end of the road."),
+sp(0.25,0.44,0.1,"Snow on the branches","Dark boughs carry lines of white along their upper sides."),
+sp(0.1,0.975,0.02,"Monet's signature","The painter signed in dark paint on the snow at the lower left.")])
