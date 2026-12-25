@@ -7,7 +7,7 @@ def A(i, title, about, spots, url):
 A('Q18763358', 'Maritge Claesdr. Vooght', 'An older woman in black, with a broad white ruff and cap, looks calmly out while holding a small bound book.\nFrans Hals painted her in 1639. She was the wife of Pieter Jacobsz Olycan, a leading Haarlem citizen. Her black silk and fur-trimmed cloak are sober, but plainly costly.', [
     sp(0.476, 0.282, 0.11, 'Her face', 'A steady, shrewd gaze meets the viewer from under the white cap.'),
     sp(0.501, 0.449, 0.13, 'The ruff', 'The great pleated collar is painted as a single bright wheel.'),
-    sp(0.276, 0.939, 0.09, 'The book', 'Her hand holds a small volume fitted with metal clasps.'),
+    sp(0.276, 0.92, 0.075, 'The book', 'Her hand holds a small volume fitted with metal clasps.'),
 ], 'https://en.wikipedia.org/wiki/Maritge_Claesdr._Voogt')
 A('Q19857342', 'Julia, Lady Peel', 'A dark-haired woman in white satin and fur looks out from beneath a huge hat with red plumes.\nThomas Lawrence showed this portrait at the Royal Academy in 1827. Julia Peel was married to Sir Robert Peel, later prime minister, and was in her early thirties when she sat. The effect is bold.', [
     sp(0.504, 0.146, 0.12, 'The hat', 'Red feathers tumble from the dark brim and frame her face.'),
@@ -55,9 +55,9 @@ A('Q28047589', 'Flora MacDonald', 'A young woman in a blue gown sits with folded
     sp(0.497, 0.73, 0.09, 'Folded hands', 'They rest quietly in the lap of the blue silk.'),
 ], 'https://en.wikipedia.org/wiki/Portrait_of_Flora_MacDonald')
 A('Q28048380', 'Sir Francis Burdett', "A slim young man in black stands full length beside a column under a dark sky.\nThomas Lawrence began this in 1793, around Burdett's marriage to Sophia Coutts, and it was probably finished by another painter. Burdett became a long-serving radical MP who spoke up for traditional British rights. The setting is grand and theatrical.", [
-    sp(0.366, 0.219, 0.14, 'The young radical', 'He turns his head toward the viewer with an intent expression.'),
+    sp(0.56, 0.22, 0.12, 'The young radical', 'He turns his head toward the viewer with an intent expression.'),
     sp(0.86, 0.323, 0.14, 'Scroll', 'His hand rests on a sheaf of papers spread over the column.'),
-    sp(0.988, 0.209, 0.13, 'Carved head', 'A bearded king in stone looks down beside the curtain.'),
+    sp(0.9, 0.16, 0.1, 'Carved head', 'A bearded king in stone looks down beside the curtain.'),
 ], 'https://en.wikipedia.org/wiki/Portrait_of_Sir_Francis_Burdett_(Lawrence)')
 A('Q28048408', 'Lord Hawkesbury', 'A young man with powdered hair stands before a blazing red curtain.\nThomas Lawrence painted him in 1796, when he was in his mid-twenties. As Earl of Liverpool he later became prime minister. His combative stance may echo the Athenian orator Demosthenes. The colour behind him adds to the sense of energy.', [
     sp(0.494, 0.23, 0.11, 'The stare', 'A hard, direct look suggests a young and very confident debater.'),
@@ -87,11 +87,11 @@ A('Q3842690', 'Madonna della Vallicella', 'Angels and cherubs crowd round an ova
 A('Q3937596', 'Lucas Cranach the Elder', "An old man with a long white beard frowns slightly from a blue background.\nLucas Cranach the Younger painted his father in 1550, aged seventy-seven according to the lettering. The panel entered the Uffizi as the old painter's self-portrait, and was only later given to his son. The plain ground keeps all attention on him.", [
     sp(0.438, 0.209, 0.1, 'The gaze', 'A sharp, deeply lined face dominates the whole of the picture.'),
     sp(0.438, 0.397, 0.12, 'The beard', 'Fine strokes pick out the white hair almost one by one.'),
-    sp(0.74, 0.038, 0.06, 'Lettering', "The painted inscription records the sitter's age and the year."),
+    sp(0.74, 0.05, 0.045, 'Lettering', "The painted inscription records the sitter's age and the year."),
 ], 'https://en.wikipedia.org/wiki/Portrait_of_Lucas_Cranach_the_Elder')
 A('Q29654644', 'Louis Philippe I', "A king in uniform stands full length in a splendid palace gallery, one hand on a plan.\nFranz Xaver Winterhalter painted this in 1841 to mark the king's restoration of Versailles as a museum of history. The statuette of Joan of Arc beside him was made by his daughter Marie.", [
     sp(0.532, 0.23, 0.11, 'The king', 'He stands at ease in the uniform of a major general.'),
-    sp(0.919, 0.449, 0.09, 'Joan of Arc', 'A small white marble statue honours the work of his daughter.'),
+    sp(0.91, 0.449, 0.08, 'Joan of Arc', 'A small white marble statue honours the work of his daughter.'),
     sp(0.774, 0.689, 0.11, 'The plans', 'His hand rests on large drawings for the new history museum.'),
 ], 'https://en.wikipedia.org/wiki/Portrait_of_Louis_Philippe_I_(Winterhalter)')
 A('Q30057367', 'Syon House from Kew', "The Thames curves through parkland under a wide evening sky.\nRichard Wilson painted this around 1761, seen from Kew Gardens, with the Duke of Northumberland's Syon House across the water. The warm light and calm composition owe much to Claude Lorrain and give the river an Italian air. It is a calm scene.", [
@@ -124,7 +124,7 @@ A('Q6106766', 'Nicholas Kratzer', 'A man in a black cap works among scientific i
     sp(0.757, 0.789, 0.09, 'The sundial', 'Lines for telling the hour are marked on each face.'),
     sp(0.85, 0.146, 0.1, 'Instruments', 'Fine measuring tools hang on the wall, painted with great precision.'),
 ], 'https://en.wikipedia.org/wiki/Portrait_of_Nicolaus_Kratzer')
-A('Q6494684', 'Last Supper', "Men in sixteenth-century dress sit round a table in a grand coffered hall.\nLucas Cranach the Younger painted this altarpiece for Dessau in 1565. Christ's apostles are shown as leaders of the Reformation, with the Elector of Saxony kneeling in front and Judas left out. The hall is drawn in deep perspective.", [
+A('Q6494684', 'Last Supper', "Men in sixteenth-century dress sit round a table in a grand coffered hall.\nLucas Cranach the Younger painted this altarpiece for Dessau in 1565. Christ's apostles are shown as leaders of the Reformation, with Prince Joachim of Anhalt kneeling in front and Judas in yellow on the near side. The hall is drawn in deep perspective.", [
     sp(0.515, 0.543, 0.08, 'Christ', 'He sits at the very centre of the long, crowded supper table.'),
     sp(0.172, 0.835, 0.11, 'The kneeling prince', 'A bearded man in black clothes kneels and prays in the foreground.'),
     sp(0.819, 0.793, 0.09, 'The cup bearer', 'A finely dressed young man pours and serves the wine to guests.'),
