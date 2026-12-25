@@ -513,7 +513,7 @@ body.planFull #app{grid-template-rows:1fr}
 #qw.set #q{padding-right:34px}
 #q::-webkit-search-cancel-button{display:none}
 .fw select{padding-right:48px!important}.fw.set .msb{padding-right:54px}.fw.set select{border-color:var(--gilt)}
-body:not(.showPlan) #shareBtn,body:not(.showPlan) #walkBtn{display:none}
+body:not(.showPlan) #shareBtn{display:none}
 body.showVisit #lib,body.showVisit #plan,body.showGames #lib,body.showGames #plan,body.showGames #visit{display:none}
 body.showAcct #lib,body.showAcct #plan,body.showAcct #visit,body.showAcct #games{display:none}
 #games{display:none;overflow-y:auto;flex-direction:column;background:radial-gradient(1200px 500px at 70% -10%,#2a2114 0,transparent 70%),var(--bg);min-height:0}body.showGames #games{display:flex}
@@ -741,7 +741,7 @@ header .btn{white-space:nowrap}#tabs{flex:none}
 }
 /* My account is the last control in the header. Where the header wraps (Design on narrower screens), Share and Walk through
    drop to the next row so that My account stays at the top right. */
-@media(max-width:1179px){#shareBtn,#walkBtn{order:2}}
+@media(max-width:1179px){#shareBtn{order:2}}
 /* gallery badge: the tile is in a gallery the visitor has made; the number inside always says how many (the room is not shown) */
 .tile .gbadge{position:absolute;top:6px;left:6px;width:34px;height:34px;display:block;filter:drop-shadow(0 1px 2px rgba(0,0,0,.6));pointer-events:auto}
 .tile .gbadge svg{width:100%;height:100%;display:block}
@@ -758,7 +758,6 @@ header .btn{white-space:nowrap}#tabs{flex:none}
   <button class="btn hbtn" id="fSafe" type="button" aria-pressed="false" title="Safe search hides nude and explicit works.">🛡</button>
   <label class="btn hbtn notranslate" id="langW" translate="no" title="Language: translate the page"><span id="langIco" aria-hidden="true">🌐</span><button type="button" id="langReset" class="notranslate" hidden title="Back to English" aria-label="Back to English">↺</button> <span id="langCode">Eng</span><select id="langSel" aria-label="Language"></select></label>
   <button class="btn" id="shareBtn" disabled>Share</button>
-  <button class="btn main" id="walkBtn" disabled>Walk through ›</button>
  </header>
  <main>
   <section id="visit" aria-label="Visit galleries">
@@ -817,8 +816,8 @@ header .btn{white-space:nowrap}#tabs{flex:none}
     </section>
     <section class="nbs" id="secStart">
      <div class="strip">
-      <div class="pkw"><button class="pk" id="pkPre" type="button" aria-haspopup="true" aria-expanded="false"><small>Start from a preset</small><b id="pkPreV">Choose a gallery…</b><span class="car">▾</span></button><div class="pop" id="popPre" hidden><div class="pophd">Start from a preset gallery</div><div class="pgrid" id="tplGrid"></div></div></div>
       <div class="pkw"><button class="pk" id="pkBase" type="button" aria-haspopup="true" aria-expanded="false"><small>Start from a gallery</small><b id="pkBaseV">Choose one…</b><span class="car">▾</span></button><div class="pop" id="popBase" hidden><div class="pophd">Use an existing gallery as your base</div><p class="popnote">This saves a copy under a new name for you to change. The gallery you copy stays exactly as it is.</p><input type="search" id="baseQ" placeholder="Find a gallery…" aria-label="Find a gallery" autocomplete="off"><div id="baseList"></div></div></div>
+      <div class="pkw"><button class="pk" id="pkPre" type="button" aria-haspopup="true" aria-expanded="false"><small>Start from a preset</small><b id="pkPreV">Choose a gallery…</b><span class="car">▾</span></button><div class="pop" id="popPre" hidden><div class="pophd">Start from a preset gallery</div><div class="pgrid" id="tplGrid"></div></div></div>
       <div class="pkw"><button class="pk" id="pkSty" type="button" aria-haspopup="true" aria-expanded="false"><small>Building</small><b id="pkStyV"></b><span class="car">▾</span></button><div class="pop" id="popSty" hidden><div class="pophd">Choose a building style</div><div class="pgrid" id="stys"></div></div></div>
       <div class="pkw"><button class="pk" id="pkHang" type="button" aria-haspopup="true" aria-expanded="false"><small>Hanging</small><b id="pkHangV"></b><span class="car">▾</span></button><div class="pop" id="popHang" hidden><div class="pophd">Choose how pictures are hung</div><div class="pgrid g2" id="hangs"></div></div></div>
       <div class="pkw"><button class="pk" id="pkMus" type="button" aria-haspopup="true" aria-expanded="false"><small>Music</small><b id="pkMusV"></b><span class="car">▾</span></button><div class="pop" id="popMus" hidden><div class="pophd">Choose the music</div><div class="pgrid" id="musGrid"></div><div class="pfoot"><button class="btn" id="musOff" type="button">No music</button><label class="vol">Volume <input id="musVol" type="range" min="0" max="100" step="5"></label></div><select id="musSel" hidden aria-label="Background music"></select></div></div>
@@ -1010,7 +1009,7 @@ header .btn{white-space:nowrap}#tabs{flex:none}
  <canvas id="cv"></canvas>
  <div id="wFx"></div>
  <div id="portal" aria-hidden="true"></div>
- <aside id="wTake" hidden aria-label="The drawing board"><button type="button" id="wTakeT" class="wtt" aria-expanded="true" aria-controls="wTakeB" title="Open or close the drawing board"><span>📐 The drawing board</span><i class="car" aria-hidden="true">▾</i></button><div id="wTakeB"><p class="wtn">You are taking a look. Click a picture to go up to it, just like a visit.</p><button type="button" id="wEdit" class="btn" aria-pressed="false">✎ Change things</button><div id="wEditP" hidden><div class="wtr"><span class="wtl">Hanging in this room</span><span id="wTakeH" class="wth"></span></div><div class="wtr"><span id="wTakeS"></span><button type="button" id="wTakeDn" class="btn" hidden>✕ Take it down</button><button type="button" id="wTakeTx" class="btn" hidden>🗑 Delete this text</button></div><div class="wtr wundo"><button type="button" id="wUndo" class="btn" disabled title="Go back one change. Click again to keep going back.">↶ Undo</button><button type="button" id="wReset" class="btn" disabled title="Back to how this room was when you came in">⟲ Reset room</button></div></div></div></aside>
+ <aside id="wTake" hidden aria-label="The drawing board"><button type="button" id="wTakeT" class="wtt" aria-expanded="true" aria-controls="wTakeB" title="Open or close the drawing board"><span>📐 The drawing board</span><i class="car" aria-hidden="true">▾</i></button><div id="wTakeB"><p class="wtn">You are taking a look. Click a picture to go up to it, just like a visit.</p><button type="button" id="wEdit" class="btn" aria-pressed="false">✎ Change things</button><div id="wEditP" hidden><div class="wtr"><label class="wtl" for="wTakePre">Floor plan (preset)</label><select id="wTakePre" class="wsel"></select><div id="wTakePc" class="wpc" hidden><span id="wTakePcT"></span><div class="wtr2"><button type="button" class="btn" id="wTakePcY">Use this plan</button><button type="button" class="btn" id="wTakePcN">Cancel</button></div></div></div><div class="wtr"><label class="wtl" for="wTakeSty">Building</label><select id="wTakeSty" class="wsel"></select></div><div class="wtr"><span class="wtl">Hanging in this room</span><span id="wTakeH" class="wth"></span></div><div class="wtr"><span class="wtl">Layout: size of this room</span><div id="wTakeDim" class="wdim"></div></div><div class="wtr"><span id="wTakeS"></span><button type="button" id="wTakeDn" class="btn" hidden>✕ Take it down</button><button type="button" id="wTakeTx" class="btn" hidden>🗑 Delete this text</button></div><div class="wtr wundo"><button type="button" id="wUndo" class="btn" disabled title="Go back one change. Click again to keep going back.">↶ Undo</button><button type="button" id="wReset" class="btn" disabled title="Back to how this room was when you came in">⟲ Reset room</button></div></div></div></aside>
  <button type="button" id="wCtl" class="panel" aria-pressed="false" title="Hide or show the controls (H)">✕ Hide controls</button>
 <div id="wLeft">
  <div id="wRoom" class="panel"><small id="wRoomNo"></small><b id="wRoomName"></b></div>
@@ -2141,7 +2140,7 @@ $("roomTabs").addEventListener("dragleave",()=>{for(const x of $("roomTabs").que
 $("roomTabs").addEventListener("drop",e=>{const g=e.target.closest("[data-rt]");for(const x of $("roomTabs").querySelectorAll(".rt"))x.classList.remove("dropon");if(!g)return;e.preventDefault();const d=(e.dataTransfer.getData("text/plain")||"").split(":");if(d[0]!=="mv")return;moveItem(+d[1],d[2],+g.dataset.rt)});
 function renderPlan(){
  const n=total();renderStyles();renderGalSw();$("tCount").textContent=n?`(${n})`:"";
- $("walkBtn").disabled=$("shareBtn").disabled=n===0;
+ $("shareBtn").disabled=n===0;
  if(act>=G.rooms.length)act=G.rooms.length-1;
  $("rN").textContent=G.rooms.length+(G.rooms.length>1?" rooms":" room");
  $("rMinus").disabled=G.rooms.length<=1;$("rPlus").disabled=G.rooms.length>=MAXR;
@@ -2321,7 +2320,6 @@ $("lcAdd").onclick=()=>{if(LC.id)openHang([LC.id])};
 $("lcOff").onclick=()=>{if(LC.id){toggle(LC.id);updLcAdd()}};
 // ---------- walk-through ----------
 let W3=null;
-$("walkBtn").onclick=()=>openWalk(G,false);
 $("wNoGl").onclick=()=>$("wExit").click();
 $("wExit").onclick=()=>{try{sessionStorage.removeItem("gm-walk")}catch(e){}musStop();TAKE=false;setArrMode(false);$("walk").classList.remove("show");renderPlan();if(W3)W3.stop();hideTip();try{if(location.hash.startsWith("#g-"))history.replaceState(null,"",location.pathname+location.search)}catch(e){}};
 let WG=null,WR=null,WV=false;
@@ -2401,7 +2399,7 @@ window.onEyeChange=v=>{const e=$("wHtV");if(e)e.textContent=v.toFixed(1)+" m"};
  addEventListener("keydown",e=>{if((e.key==="f"||e.key==="F")&&can&&w.classList.contains("show")&&!e.ctrlKey&&!e.metaKey&&!e.altKey&&!/INPUT|SELECT|TEXTAREA/.test(e.target.tagName)&&!document.querySelector(".modal.show")){e.preventDefault();tog()}});
  $("wExit").addEventListener("click",()=>{if(fs())tog()})}
 $("wHtUp").onclick=()=>{if(W3)W3.eyeBy(.1)};$("wHtDn").onclick=()=>{if(W3)W3.eyeBy(-.1)};
-function setArrMode(v){if(!v){TSEL=null;TTXT=null}if(W3)W3.arrange(!!v);$("walk").classList.toggle("arranging",!!v);$("wEditP").hidden=!v;if(v){takeUI();takeHangUI()}takeBarSync()}
+function setArrMode(v){if(!v){TSEL=null;TTXT=null}if(W3)W3.arrange(!!v);$("walk").classList.toggle("arranging",!!v);$("wEditP").hidden=!v;if(v){takePickUI();takeUI();takeHangUI()}takeBarSync()}
 function takeBarSync(){const on=$("walk").classList.contains("arranging");$("wTake").hidden=!TAKE;$("walk").classList.toggle("take",!!TAKE);$("wEdit").setAttribute("aria-pressed",on);$("wEdit").textContent=on?"✓ Done changing":"✎ Change things";$("wTake").querySelector(".wtn").hidden=on}
 let TTXT=null,HIST=[],HBASE=null;
 function takeUI(){const r=TSEL&&BY[TSEL.id];$("wTakeS").textContent=r?(r.t||"This picture"):TTXT?"Text box chosen. Drag it to move it, or pull a gold corner dot to change its size.":"Drag a picture or a text box to move it, even onto another wall. Tap one to choose it.";$("wTakeDn").hidden=!r;$("wTakeTx").hidden=!TTXT;hUI()}
@@ -2412,12 +2410,23 @@ function hPush(){const x=hSnap();if(x!==HIST[HIST.length-1]){HIST.push(x);if(HIS
 function hRestore(x){const a=JSON.parse(x);(WR||[]).forEach((R,i)=>{if(!a[i])return;for(const k of Object.keys(R))delete R[k];Object.assign(R,a[i])});TSEL=null;TTXT=null;if(W3)W3.tbKey(null);save();if(W3)W3.build(WR,WG,true);takeUI();takeHangUI()}
 function hDo(back){if(HIST.length<2)return;if(back){HIST.pop();hRestore(HIST[HIST.length-1])}else{HIST=[HBASE];hRestore(HBASE)}hUI()}
 function takeIdx(){try{return W3.camInfo()[3]}catch(e){return 0}}
-function takeHangUI(){const R=WR&&WR[takeIdx()];if(!R)return;const h=roomHang(R,WG);$("wTakeH").innerHTML=HANG_LIST.map(([v,t,d])=>`<button type="button" class="chip" data-wth="${v}" aria-pressed="${h===v}" title="${esc(d)}">${t}</button>`).join("")}
+function takeDimUI(){const R=WR&&WR[takeIdx()];if(!R)return;const k=G.rooms.indexOf(R);if(k<0)return;const lay=layoutRoom(R,G,isLastRoom(R)||k===G.rooms.length-1);
+ $("wTakeDim").innerHTML=`<div><span>Length</span><button type="button" data-wd="len:-1" aria-label="Shorter">−</button><b>${lay.D.toFixed(1)} m</b><button type="button" data-wd="len:1" aria-label="Longer">+</button></div><div><span>Width</span><button type="button" data-wd="wd:-0.5" aria-label="Narrower">−</button><b>${lay.W.toFixed(1)} m</b><button type="button" data-wd="wd:0.5" aria-label="Wider">+</button></div>`}
+function takePickUI(){const st=WG.style||"ng";$("wTakeSty").innerHTML=STYLES.map(([k,t])=>`<option value="${k}"${k===st?" selected":""}>${esc(t)}</option>`).join("");
+ $("wTakePre").innerHTML=`<option value="">${G.tpl?"Change floor plan…":"Choose a floor plan…"}</option>`+TPLS.map(t=>`<option value="${t[0]}"${t[0]===G.tpl?" selected":""}>${esc(t[1])}</option>`).join("");$("wTakePc").hidden=true}
+function takeHangUI(){const R=WR&&WR[takeIdx()];if(!R)return;takeDimUI();const h=roomHang(R,WG);$("wTakeH").innerHTML=HANG_LIST.map(([v,t,d])=>`<button type="button" class="chip" data-wth="${v}" aria-pressed="${h===v}" title="${esc(d)}">${t}</button>`).join("")}
 $("wUndo").onclick=()=>hDo(true);$("wReset").onclick=()=>{if(HIST.length>1)hDo(false)};
 $("wTakeTx").onclick=()=>{if(!TTXT||!WR)return;const R=WR[TTXT.k];if(!R)return;const ix=tbIdx(R,TTXT.i);R.tb.splice(ix,1);TTXT=null;if(W3)W3.tbKey(null);save();hPush();if(W3)W3.build(WR,WG,true);takeUI();toast("Text removed.")};
 window.onTbPick=(k,i)=>{TSEL=null;TTXT={k,i};takeUI()};
 window.onTbChange=(k,i,v)=>{const R=WR&&WR[k];if(!R)return;const lay=layoutRoom(R,WG,isLastRoom(R)),ix=tbIdx(R,i),b=R.tb[ix];if(!b)return;const len=wallLen(lay,v.wall),w=Math.min(v.w,len-.1);b.wl=v.wall;b.w=+w.toFixed(2);b.h=+v.h;b.u=+Math.max(w/2+.05,Math.min(len-w/2-.05,v.u)).toFixed(3);b.y=+Math.max(v.h/2+.05,Math.min(lay.ST.H-v.h/2-.05,v.y)).toFixed(3);TSEL=null;TTXT={k,i:ix};if(W3)W3.tbKey(k,ix);save();hPush();if(W3)W3.build(WR,WG,true);takeUI()};
 $("wEdit").onclick=()=>setArrMode(!$("walk").classList.contains("arranging"));
+let TPRE=null;
+$("wTakeSty").onchange=e=>{if(!WG||!WR)return;WG.style=e.target.value;delete WG.tpl;save();if(W3)W3.build(WR,WG,true);takePickUI();takeHangUI()};
+$("wTakePre").onchange=e=>{const t=TPLS.find(x=>x[0]===e.target.value);TPRE=t?t[0]:null;if(!t){$("wTakePc").hidden=true;return}$("wTakePcT").textContent="“"+t[1]+"” replaces this gallery's rooms. Your pictures are spread across the new rooms, and room-by-room hanging starts again.";$("wTakePc").hidden=false};
+$("wTakePcN").onclick=()=>{TPRE=null;takePickUI()};
+$("wTakePcY").onclick=()=>{if(!TPRE||!WG||!WR)return;const id=TPRE;TPRE=null;applyTpl(id);if(G.tpl!==id){takePickUI();return}
+ WR=G.rooms.filter(R=>R.items.length);TSEL=null;TTXT=null;if(W3)W3.build(WR,WG,false);hBase();takePickUI();takeUI();takeHangUI()};
+$("wTakeDim").onclick=e=>{const b=e.target.closest("[data-wd]");if(!b||!WR)return;const R=WR[takeIdx()],k=G.rooms.indexOf(R);if(k<0)return;const [kd,dv]=b.dataset.wd.split(":");stepDim(k,kd,+dv);hPush();if(W3)W3.build(WR,WG,true);takeHangUI()};
 $("wTakeH").onclick=e=>{const b=e.target.closest("[data-wth]");if(!b||!WR)return;const R=WR[takeIdx()];if(!R)return;const v=b.dataset.wth;if(v===(WG.hang||"classic"))delete R.hang;else R.hang=v;delete R.wh;delete R.pos;delete R.len;delete R.lab;save();hPush();if(W3)W3.build(WR,WG,true);takeHangUI()};
 window.onArrPick=(id,k)=>{TSEL={id,k};TTXT=null;takeUI()};
 $("wTakeDn").onclick=()=>{if(!TSEL||!WR)return;const R=WR[TSEL.k];if(!R)return;R.off=(R.off||[]).filter(x=>x!==TSEL.id).concat(TSEL.id);if(R.pos)delete R.pos[TSEL.id];TSEL=null;save();hPush();if(W3)W3.build(WR,WG,true);takeUI();toast("Picture taken down. It waits in the room's picture tray to hang again.")};
@@ -4217,6 +4226,9 @@ body.galHome #secStart,body.galHome #secAbout,body.galHome #secRooms,body.galHom
 #wTake .wth{display:grid;grid-template-columns:1fr 1fr;gap:6px}
 #wTake .wth .chip{min-height:34px;padding:3px 6px;font-size:13px;border:1.5px solid #ffffff77;background:#0004;color:#fff;justify-content:center;text-align:center;border-radius:8px}#wTake .wth .chip[aria-pressed=true]{background:#ffd47a;color:#1a140a;border-color:#ffd47a;font-weight:700}
 #wTakeS{font-size:13.5px;line-height:1.35}
+#wTake .wsel{width:100%;min-height:38px;padding:0 8px;font-size:14px;border:1.5px solid #7fa6de;border-radius:8px;background:rgba(0,0,0,.28);color:#fff}#wTake .wsel option{color:#111;background:#fff}
+#wTake .wpc{display:grid;gap:6px;font-size:13px;line-height:1.35;background:rgba(255,212,122,.14);border:1px solid #ffd47a99;border-radius:8px;padding:8px}#wTake .wpc[hidden]{display:none}#wTake .wtr2{display:grid;grid-template-columns:1fr 1fr;gap:6px}#wTake .wtr2 .btn{min-height:34px;font-size:13px;padding:0 4px}#wTake .wtr2 .btn:first-child{background:#ffd47a;border-color:#ffd47a;color:#1a140a;font-weight:700}
+#wTake .wdim{display:grid;gap:6px}#wTake .wdim>div{display:grid;grid-template-columns:1fr 38px auto 38px;align-items:center;gap:4px;font-size:13.5px}#wTake .wdim b{min-width:52px;text-align:center}#wTake .wdim button{min-height:34px;border:1.5px solid #7fa6de;border-radius:8px;background:rgba(255,255,255,.08);color:#fff;font-size:18px}
 #wTake .wundo{grid-template-columns:1fr 1fr}#wTake .wundo .btn{font-size:13px;padding:0 4px;white-space:nowrap}
 @media(min-width:701px){#walk.take #wCard,#walk.take #wCard.left{right:290px}#walk.take #wCard:not(.show),#walk.take #wCard.left:not(.show){transform:translateX(calc(100% + 330px))!important}#walk.take #wHangM{right:290px}}
 @media(max-width:700px){#wTake{right:auto;left:10px;top:auto;bottom:78px;width:min(230px,calc(100% - 176px));max-height:calc(100% - 290px);padding:6px 10px 10px}#walk.arranging #wTake{bottom:20px;max-height:calc(100% - 232px)}#wTake .wtt{font-size:15px;min-height:36px}#wTake.shut{padding-bottom:6px}#wTake .wth{gap:4px}#wTake .wth .chip{min-height:30px;font-size:12px;padding:2px 3px}#wTakeB,#wEditP{gap:7px}#wTake .wundo .btn{font-size:12px;min-height:34px}#wTop:not(.open)>#wMusG{display:none}}
