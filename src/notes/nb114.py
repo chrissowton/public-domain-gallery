@@ -17,7 +17,7 @@ A('Q18685351', """A black crag rises from a raging sea under a sky torn by rain.
 
 Francis Danby exhibited this vast canvas in London in 1840. It is the largest picture he ever painted and the last of his epic subjects. It shows the flood sent by God in the book of Genesis. Danby had spent eleven years abroad and hoped the picture would restore his reputation at home.""", [
 sp(0.78,0.3,0.09,"The ark","Noah's ark floats calm and alone in the background, lit by a beam of moonlight. A blood-red sun sets at the far left."),
-sp(0.88,0.85,0.07,"The weeping angel","In this corner an angel weeps over the dead. Danby also set a serpent beside a drowning lion as a sign of destruction."),
+sp(0.8,0.75,0.07,"The weeping angel","In this corner an angel weeps over the dead. Danby also set a serpent beside a drowning lion as a sign of destruction."),
 sp(0.4,0.3,0.1,"A rival's subject","Danby may have chosen the theme to compete with his old rival John Martin, who showed flood pictures the same year. The novelist Thackeray ranked Danby's version above Martin's and Turner's."),
 ])
 A('Q28532706', """A fishing boat with a tall brown sail lies beached at the left on a wide, flat shore. Children play around it and paddle at the water's edge. The sea and sky melt together in a soft golden haze, and a sailing ship shows faintly on the low horizon.
