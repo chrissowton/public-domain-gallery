@@ -7,7 +7,7 @@ sp(0.2,0.5,0.1,"The horse's bowed head","The black horse lowers its head, with a
 sp(0.55,0.17,0.07,"The sword","The angel's sword rises straight up, far above the halo, into the night sky.")])
 
 N['Q20020054']=dict(src=[["Wikipedia: Interior of the Port of Marseille", "https://en.wikipedia.org/wiki/Interior_of_the_Port_of_Marseille"], ["Wikimedia Commons: L'Int\u00e9rieur du Port de Marseille.jpg", "https://commons.wikimedia.org/wiki/File:L'Int%C3%A9rieur_du_Port_de_Marseille.jpg"]],about="Claude-Joseph Vernet painted Interior of the Port of Marseille in oil on canvas in 1754. It belongs to his Views of the Ports of France, a series commissioned by Louis XV at the suggestion of the Marquis de Marigny, and was shown at the Salon of 1755.\nNobles, clergymen, dockworkers, merchants and beggars crowd the quay. Two ships lie moored in the basin, one French and one flying a Dutch flag, a sign of the port's international trade. The painting belongs to the Louvre and is displayed at the Mus\u00e9e national de la Marine in Paris.",spots=[
-sp(0.7,0.62,0.09,"The northern ship","The tall three-masted ship on the right is the one the article describes as Dutch."),
+sp(0.7,0.62,0.09,"The northern ship","The tall three-masted ship on the right is the Dutch one, come from the north to trade."),
 sp(0.49,0.72,0.05,"The red stern","The ship in the centre of the basin shows a stern painted bright vermilion."),
 sp(0.44,0.93,0.06,"Bales on the quay","Dockworkers heave great sacks and wooden crates about in the foreground of the quay.")])
 
