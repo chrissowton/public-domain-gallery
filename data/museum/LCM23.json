@@ -1,0 +1,28 @@
+{
+ "id": "LCM23",
+ "src": "loc",
+ "museum": "Library of Congress",
+ "acc": "G3300 1688 .C6",
+ "url": "https://www.loc.gov/item/2014588597/",
+ "title": "America Settentrionale",
+ "catalogue_title": "America Settentrionale colle nuoue scoperte fin al'anno 1688, diuisa nelle sue parti secundo lo stato",
+ "date": "1688",
+ "y0": 1688,
+ "y1": 1688,
+ "tech": "engraved map on two sheets",
+ "dept": "Geography and Map Division",
+ "creators": [
+  {
+   "description": "Coronelli, Vincenzo, 1650-1718"
+  }
+ ],
+ "rights": "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise. Credit Line: Library of Congress, Geography and Map Division. More about Copyright and other Restrictions. For guidance about compiling full citations consult Citing Primary Sources.",
+ "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3300:g3300:ct004091/full/!4000,4000/0/default.jpg",
+ "crop": [
+  0.01,
+  0.02,
+  0.99,
+  0.975
+ ],
+ "retrieved": "2026-12-24"
+}
