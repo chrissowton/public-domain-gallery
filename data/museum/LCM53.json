@@ -1,0 +1,28 @@
+{
+ "id": "LCM53",
+ "src": "loc",
+ "museum": "Library of Congress",
+ "acc": "G3200 1664 .B5 TIL",
+ "url": "https://www.loc.gov/item/98687202/",
+ "title": "Nova et Accuratissima Totius Terrarum Orbis Tabula",
+ "catalogue_title": "[Nova et accuratissima totius terrarum orbis tabula]",
+ "date": "1664",
+ "y0": 1664,
+ "y1": 1664,
+ "tech": "hand-coloured engraved map, two hemispheres on a sheet 51 x 77 cm",
+ "dept": "Geography and Map Division",
+ "creators": [
+  {
+   "description": "Blaeu, Joan, 1596-1673"
+  }
+ ],
+ "rights": "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise. Credit Line: Library of Congress, Geography and Map Division. More about Copyright and other Restrictions. For guidance about compiling full citations consult Citing Primary Sources.",
+ "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3200:g3200:ct000270/full/!4000,4000/0/default.jpg",
+ "crop": [
+  0.022,
+  0.03,
+  0.968,
+  0.95
+ ],
+ "retrieved": "2026-12-25"
+}
