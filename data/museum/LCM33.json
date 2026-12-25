@@ -1,0 +1,31 @@
+{
+ "id": "LCM33",
+ "src": "loc",
+ "museum": "Library of Congress",
+ "acc": "G4364.S5A3 1878 .P3",
+ "url": "https://www.loc.gov/item/75693104/",
+ "title": "The City of San Francisco: Bird's-Eye View from the Bay",
+ "catalogue_title": "The city of San Francisco. Birds eye view from the bay looking south-west",
+ "date": "1878",
+ "y0": 1878,
+ "y1": 1878,
+ "tech": "colour lithographed bird's-eye view, 53 x 84 cm",
+ "dept": "Geography and Map Division",
+ "creators": [
+  {
+   "description": "Parsons, Charles R. (Charles Richard), 1844-1918?"
+  },
+  {
+   "description": "Currier & Ives"
+  }
+ ],
+ "rights": "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise. Credit Line: Library of Congress, Geography and Map Division. More about Copyright and other Restrictions. For guidance about compiling full citations consult Citing Primary Sources.",
+ "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436:g4364:g4364s:pm000371/full/!4000,4000/0/default.jpg",
+ "crop": [
+  0.062,
+  0.075,
+  0.94,
+  0.95
+ ],
+ "retrieved": "2026-12-24"
+}
