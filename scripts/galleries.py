@@ -111,5 +111,6 @@ for r in _rooms: r.pop('_m',None)
 GAL=[g for g in GAL if sum(len(r['items']) for r in g['rooms'])>=6]
 for i,g in enumerate(GAL): g['id']=i
 json.dump(GAL,open('app/galleries.json','w'),ensure_ascii=False,separators=(',',':'))
+import subprocess,sys;subprocess.run([sys.executable,'scripts/room_boards.py'],check=True)  # re-attach the room information boards
 for g in GAL:print(g['id'],g['title'],[len(r['items']) for r in g['rooms']])
 print(len(GAL))
