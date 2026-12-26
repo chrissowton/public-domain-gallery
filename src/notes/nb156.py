@@ -162,5 +162,5 @@ A('Q27699461', 'Flemish Market and Washing Place', 'A busy village market stands
 A('Q9191516', 'Christ Blessing the Children', 'Mothers crowd around Christ, holding up their babies to be blessed.\nLucas Cranach the Elder and his workshop painted this subject many times from the 1530s. It was favoured by Lutherans, who used the words of Christ about little children to defend the baptism of infants. The figures fill the panel to its edges.', [
     sp(0.478, 0.192, 0.07, 'Christ', 'He cradles a baby tenderly so that its face touches his cheek.'),
     sp(0.051, 0.32, 0.078, 'The disciples', 'Frowning men at the left seem to think the children should be kept away.'),
-    sp(0.61, 0.8, 0.07, 'Small child', 'A little girl in white holds a doll near the front.'),
+    sp(0.74, 0.84, 0.08, 'Small child', 'A little girl in white holds a doll near the front.'),
 ], ['Wikidata: Christ Blessing the Children', 'https://www.wikidata.org/wiki/Q9191516'])
