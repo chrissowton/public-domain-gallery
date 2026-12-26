@@ -1,0 +1,56 @@
+{
+ "id": "CMA79376",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "2016.243",
+ "url": "https://clevelandart.org/art/2016.243",
+ "title": "Paris by Night (Paris La Nuit)",
+ "date": "1903",
+ "y0": 1903,
+ "y1": 1903,
+ "culture": [
+  "Switzerland"
+ ],
+ "tech": "lithograph",
+ "cls": "Print",
+ "dept": "Prints",
+ "tomb": "Paris by Night (Paris La Nuit), 1903. Théophile Alexandre Steinlen (Swiss, 1859–1923). Lithograph; sheet: 28.1 x 38.1 cm (11 1/16 x 15 in.); matted: 32.4 x 50.2 cm (12 3/4 x 19 3/4 in.). The Cleveland Museum of Art, Bequest of Elizabeth Carroll Shearer, 2016.243",
+ "dim": "Sheet: 28.1 x 38.1 cm (11 1/16 x 15 in.); Matted: 32.4 x 50.2 cm (12 3/4 x 19 3/4 in.)",
+ "dims": {
+  "sheet": {
+   "height": 0.281,
+   "height_inch": 11,
+   "height_inch_fraction": 0.0625,
+   "width": 0.381,
+   "width_inch": 15,
+   "width_inch_fraction": 0.0
+  },
+  "matted": {
+   "height": 0.324,
+   "height_inch": 12,
+   "height_inch_fraction": 0.75,
+   "width": 0.502,
+   "width_inch": 19,
+   "width_inch_fraction": 0.75
+  }
+ },
+ "desc": "",
+ "prov": [],
+ "ins": [],
+ "exh": [],
+ "bib": [
+  "Crauzat"
+ ],
+ "dyk": "",
+ "credit": "Bequest of Elizabeth Carroll Shearer",
+ "creators": [
+  {
+   "description": "Théophile Alexandre Steinlen (Swiss, 1859–1923)",
+   "role": "artist",
+   "birth_year": "1859",
+   "death_year": "1923"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/2016.243/2016.243_print.jpg",
+ "state": ""
+}
