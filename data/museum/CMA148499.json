@@ -1,0 +1,56 @@
+{
+ "id": "CMA148499",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1976.1071",
+ "url": "https://clevelandart.org/art/1976.1071",
+ "title": "Andalusia at the Time of the Moors",
+ "date": "c. 1900",
+ "y0": 1895,
+ "y1": 1905,
+ "culture": [
+  "France, Paris"
+ ],
+ "tech": "color lithograph",
+ "cls": "Print",
+ "dept": "Prints",
+ "tomb": "Andalusia at the Time of the Moors, c. 1900. Eugène Grasset (French, 1841–1917). Color lithograph; sheet: 133.2 x 88 cm (52 7/16 x 34 5/8 in.); image: 124.7 x 84.7 cm (49 1/8 x 33 3/8 in.). The Cleveland Museum of Art, The Harold T. Clark Educational Extension Fund, 1976.1071",
+ "dim": "Sheet: 133.2 x 88 cm (52 7/16 x 34 5/8 in.); Image: 124.7 x 84.7 cm (49 1/8 x 33 3/8 in.)",
+ "dims": {
+  "sheet": {
+   "height": 1.332,
+   "height_inch": 52,
+   "height_inch_fraction": 0.4375,
+   "width": 0.88,
+   "width_inch": 34,
+   "width_inch_fraction": 0.625
+  },
+  "image": {
+   "height": 1.247,
+   "height_inch": 49,
+   "height_inch_fraction": 0.125,
+   "width": 0.847,
+   "width_inch": 33,
+   "width_inch_fraction": 0.375
+  }
+ },
+ "desc": "",
+ "prov": [
+  "(Lords Gallery)"
+ ],
+ "ins": [],
+ "exh": [],
+ "bib": [],
+ "dyk": "",
+ "credit": "The Harold T. Clark Educational Extension Fund",
+ "creators": [
+  {
+   "description": "Eugène Grasset (French, 1841–1917)",
+   "role": "artist",
+   "birth_year": "1841",
+   "death_year": "1917"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1976.1071/1976.1071_print.jpg",
+ "state": ""
+}

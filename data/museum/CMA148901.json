@@ -1,0 +1,56 @@
+{
+ "id": "CMA148901",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1977.1018",
+ "url": "https://clevelandart.org/art/1977.1018",
+ "title": "Ilsee, Princesse de Tripoli",
+ "date": "1897",
+ "y0": 1897,
+ "y1": 1897,
+ "culture": [
+  "Czechoslovakia, 19th century"
+ ],
+ "tech": "color lithograph",
+ "cls": "Print",
+ "dept": "Prints",
+ "tomb": "Ilsee, Princesse de Tripoli, 1897. Alphonse Mucha (Czech, 1860–1939), by Robert de Lfers, published by H. Piazza. Color lithograph; sheet: 32 x 50 cm (12 5/8 x 19 11/16 in.); image: 20.1 x 14.9 cm (7 15/16 x 5 7/8 in.). The Cleveland Museum of Art, The Harold T. Clark Educational Extension Fund, 1977.1018",
+ "dim": "Sheet: 32 x 50 cm (12 5/8 x 19 11/16 in.); Image: 20.1 x 14.9 cm (7 15/16 x 5 7/8 in.)",
+ "dims": {
+  "sheet": {
+   "height": 0.32,
+   "height_inch": 12,
+   "height_inch_fraction": 0.625,
+   "width": 0.5,
+   "width_inch": 19,
+   "width_inch_fraction": 0.6875
+  },
+  "image": {
+   "height": 0.201,
+   "height_inch": 7,
+   "height_inch_fraction": 0.9375,
+   "width": 0.149,
+   "width_inch": 5,
+   "width_inch_fraction": 0.875
+  }
+ },
+ "desc": "",
+ "prov": [
+  "(Harlow Gallery, Inc., NY)"
+ ],
+ "ins": [],
+ "exh": [],
+ "bib": [],
+ "dyk": "",
+ "credit": "The Harold T. Clark Educational Extension Fund",
+ "creators": [
+  {
+   "description": "Alphonse Mucha (Czech, 1860–1939)",
+   "role": "artist",
+   "birth_year": "1860",
+   "death_year": "1939"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1977.1018/1977.1018_print.jpg",
+ "state": ""
+}

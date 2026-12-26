@@ -1,0 +1,61 @@
+{
+ "id": "CMA125921",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1948.156.12",
+ "url": "https://clevelandart.org/art/1948.156.12",
+ "title": "The Arc de Triomphe",
+ "date": "1899",
+ "y0": 1899,
+ "y1": 1899,
+ "culture": [
+  "France"
+ ],
+ "tech": "lithograph",
+ "cls": "Print",
+ "dept": "Prints",
+ "tomb": "Some Scenes of Parisian Life: The Arc de Triomphe, 1899. Pierre Bonnard (French, 1867–1947), Published by Ambroise Vollard; Printed by Auguste Clot. Lithograph; sheet: 40.7 x 53 cm (16 x 20 7/8 in.); image: 31 x 46.5 cm (12 3/16 x 18 5/16 in.). The Cleveland Museum of Art, Gift of the Hanna Fund, 1948.156.12",
+ "dim": "Sheet: 40.7 x 53 cm (16 x 20 7/8 in.); Image: 31 x 46.5 cm (12 3/16 x 18 5/16 in.)",
+ "dims": {
+  "sheet": {
+   "height": 0.407,
+   "height_inch": 16,
+   "height_inch_fraction": 0.0,
+   "width": 0.53,
+   "width_inch": 20,
+   "width_inch_fraction": 0.875
+  },
+  "image": {
+   "height": 0.31,
+   "height_inch": 12,
+   "height_inch_fraction": 0.1875,
+   "width": 0.465,
+   "width_inch": 18,
+   "width_inch_fraction": 0.3125
+  }
+ },
+ "desc": "This suite of color lithographs collected Pierre Bonnard’s observations of city life, ranging from animated street scenes to distant observations glimpsed from the artist’s Montmartre studio window. Rather than memorializing the famous monuments of Paris, Bonnard preferred to depict small neighborhood scenes populated by urbanites shopping and strolling and by vendors selling their wares. The setting for one of the prints is the second-largest public park in Paris, the Bois de Boulogne, which was a popular place for families to relax, stroll, and enjoy carriage rides around the lakes. Two prints are nocturnal scenes in which gaslight emanating from shop windows is reflected on the wet streets, creating passages of bright yellow in the otherwise dark compositions. Bonnard’s favorite subjects, such as the Parisienne—a young, fashionable, modern woman—as well as children and dogs, appear repeatedly throughout the prints in the suite.",
+ "prov": [
+  "The Art Institute of Chicago"
+ ],
+ "ins": [],
+ "exh": [
+  "Prints by Toulouse-Lautrec and Bonnard. The Cleveland Museum of Art, Cleveland, OH (organizer) (December 3, 1985-March 2, 1986).",
+  "Private Lives: Home and Family in the Art of the Nabis, Paris, 1889–1900. The Cleveland Museum of Art, Cleveland, OH (organizer) (co-organizer) (July 1-September 19, 2021); Portland Art Museum, Portland, OR (co-organizer) (October 23, 2021-January 23, 2022)."
+ ],
+ "bib": [
+  "Bouvet 69"
+ ],
+ "dyk": "",
+ "credit": "Gift of the Hanna Fund",
+ "creators": [
+  {
+   "description": "Pierre Bonnard (French, 1867–1947)",
+   "role": "artist",
+   "birth_year": "1867",
+   "death_year": "1947"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1948.156.12/1948.156.12_print.jpg",
+ "state": ""
+}

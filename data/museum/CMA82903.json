@@ -1,0 +1,67 @@
+{
+ "id": "CMA82903",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "2020.150",
+ "url": "https://clevelandart.org/art/2020.150",
+ "title": "Family Scene",
+ "date": "1893",
+ "y0": 1893,
+ "y1": 1893,
+ "culture": [
+  "France"
+ ],
+ "tech": "color lithograph on beige wove paper",
+ "cls": "Print",
+ "dept": "Prints",
+ "tomb": "Family Scene, 1893. Pierre Bonnard (French, 1867–1947). Color lithograph on beige wove paper; image: 28.8 x 19.8 cm (11 5/16 x 7 13/16 in.); sheet: 56.5 x 43.5 cm (22 1/4 x 17 1/8 in.). The Cleveland Museum of Art, Nancy F. and Joseph P. Keithley Collection Gift, 2020.150",
+ "dim": "Image: 28.8 x 19.8 cm (11 5/16 x 7 13/16 in.); Sheet: 56.5 x 43.5 cm (22 1/4 x 17 1/8 in.)",
+ "dims": {
+  "sheet": {
+   "height": 0.565,
+   "height_inch": 22,
+   "height_inch_fraction": 0.25,
+   "width": 0.435,
+   "width_inch": 17,
+   "width_inch_fraction": 0.125
+  },
+  "image": {
+   "height": 0.288,
+   "height_inch": 11,
+   "height_inch_fraction": 0.3125,
+   "width": 0.198,
+   "width_inch": 7,
+   "width_inch_fraction": 0.8125
+  }
+ },
+ "desc": "Pierre Bonnard favored domestic scenes, often focusing on the intimacy of family life. This early lithograph is one of several that he made depicting his sister Andrée and her infant son Jean, born the year before. Bonnard included himself in the image at lower right, gazing at his nephew. The awkward cropping of the figures of the artist and his sister, along with the flat planes of color throughout the image, suggest the influence of Japanese woodblock prints on Bonnard during this period.",
+ "prov": [
+  "(Mark Rosen Fine Art, New York, NY, sold to Nancy F. and Joseph P. Keithley, Shaker Heights, OH)",
+  "Nancy F. and Joseph P. Keithley, Shaker Heights, OH, given to the Cleveland Museum of Art, Cleveland, OH",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [
+  "signed and inscribed, lower right, in graphite: no. 22 / P. Bonnard",
+  "at lower left: blind stamp of L’Estampe Originale",
+  "in pencil on recto, lower right: \"No. 6 (?)/P. Bonnard (signed)\""
+ ],
+ "exh": [
+  "Private Lives: Home and Family in the Art of the Nabis, Paris, 1889–1900. The Cleveland Museum of Art, Cleveland, OH (organizer) (co-organizer) (July 1-September 19, 2021); Portland Art Museum, Portland, OR (co-organizer) (October 23, 2021-January 23, 2022).",
+  "Impressionism to Modernism: The Keithley Collection. The Cleveland Museum of Art, Cleveland, OH (organizer) (September 11, 2022-January 8, 2023)."
+ ],
+ "bib": [
+  "Bouvet 4"
+ ],
+ "dyk": "The embossed mark below the lower left corner of this print indicates that it was included in <em>L'Estampe Originale</em>, a monthly luxury publication during the 1890s that featured original prints.",
+ "credit": "Nancy F. and Joseph P. Keithley Collection Gift",
+ "creators": [
+  {
+   "description": "Pierre Bonnard (French, 1867–1947)",
+   "role": "artist",
+   "birth_year": "1867",
+   "death_year": "1947"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/2020.150/2020.150_print.jpg",
+ "state": ""
+}

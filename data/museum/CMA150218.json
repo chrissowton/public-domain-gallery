@@ -1,0 +1,56 @@
+{
+ "id": "CMA150218",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1981.1025",
+ "url": "https://clevelandart.org/art/1981.1025",
+ "title": "Summer Concert",
+ "date": "c. 1895–1900",
+ "y0": 1895,
+ "y1": 1900,
+ "culture": [
+  "France"
+ ],
+ "tech": "lithograph printed in colors ",
+ "cls": "Print",
+ "dept": "Prints",
+ "tomb": "Summer Concert, c. 1895–1900. Jules Chéret (French, 1836–1932), Chaix. Lithograph printed in colors ; sheet: 40 x 29.1 cm (15 3/4 x 11 7/16 in.); image: 23.6 x 18.8 cm (9 5/16 x 7 3/8 in.). The Cleveland Museum of Art, Bequest of Janet L. Mack, 1981.1025",
+ "dim": "Sheet: 40 x 29.1 cm (15 3/4 x 11 7/16 in.); Image: 23.6 x 18.8 cm (9 5/16 x 7 3/8 in.)",
+ "dims": {
+  "sheet": {
+   "height": 0.4,
+   "height_inch": 15,
+   "height_inch_fraction": 0.75,
+   "width": 0.291,
+   "width_inch": 11,
+   "width_inch_fraction": 0.4375
+  },
+  "image": {
+   "height": 0.236,
+   "height_inch": 9,
+   "height_inch_fraction": 0.3125,
+   "width": 0.188,
+   "width_inch": 7,
+   "width_inch_fraction": 0.375
+  }
+ },
+ "desc": "",
+ "prov": [],
+ "ins": [
+  "lower left, printed (in sanguine): \"Imprimerie Chaix (Encres Lorilleux)/\"; lower right, printed (in sanguine): Les Maitres de l'Affiche\""
+ ],
+ "exh": [],
+ "bib": [],
+ "dyk": "",
+ "credit": "Bequest of Janet L. Mack",
+ "creators": [
+  {
+   "description": "Jules Chéret (French, 1836–1932)",
+   "role": "artist",
+   "birth_year": "1836",
+   "death_year": "1932"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1981.1025/1981.1025_print.jpg",
+ "state": ""
+}

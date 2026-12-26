@@ -1,0 +1,56 @@
+{
+ "id": "CMA167961",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "2009.544",
+ "url": "https://clevelandart.org/art/2009.544",
+ "title": "The Aura of Noon ",
+ "date": "1893",
+ "y0": 1893,
+ "y1": 1893,
+ "culture": [
+  "France"
+ ],
+ "tech": "color lithograph",
+ "cls": "Print",
+ "dept": "Prints",
+ "tomb": "The Aura of Noon , 1893. Jules Chéret (French, 1836–1932), Encres Lorilleux & Co.. Color lithograph; sheet: 39.1 x 28.9 cm (15 3/8 x 11 3/8 in.); image: 30.3 x 19.8 cm (11 15/16 x 7 13/16 in.). The Cleveland Museum of Art, Gift of John Bonebrake, 2009.544",
+ "dim": "Sheet: 39.1 x 28.9 cm (15 3/8 x 11 3/8 in.); Image: 30.3 x 19.8 cm (11 15/16 x 7 13/16 in.)",
+ "dims": {
+  "sheet": {
+   "height": 0.391,
+   "height_inch": 15,
+   "height_inch_fraction": 0.375,
+   "width": 0.289,
+   "width_inch": 11,
+   "width_inch_fraction": 0.375
+  },
+  "image": {
+   "height": 0.303,
+   "height_inch": 11,
+   "height_inch_fraction": 0.9375,
+   "width": 0.198,
+   "width_inch": 7,
+   "width_inch_fraction": 0.8125
+  }
+ },
+ "desc": "",
+ "prov": [],
+ "ins": [],
+ "exh": [],
+ "bib": [
+  "Broido, p. 48, no. 975, repr. Pl. 44; Fonds Français vol. IV, p. 501, no. 714 (reduction)"
+ ],
+ "dyk": "",
+ "credit": "Gift of John Bonebrake",
+ "creators": [
+  {
+   "description": "Jules Chéret (French, 1836–1932)",
+   "role": "artist",
+   "birth_year": "1836",
+   "death_year": "1932"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/2009.544/2009.544_print.jpg",
+ "state": ""
+}
