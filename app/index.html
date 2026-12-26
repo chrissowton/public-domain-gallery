@@ -891,11 +891,16 @@ header .btn{white-space:nowrap}#tabs{flex:none}
 <div class="modal" id="credits" role="dialog" aria-modal="true" aria-labelledby="crT"><div class="box crbox"><h2 id="crT">Sources and credits</h2><p>Facts: Wikidata. Images: Wikimedia Commons (public domain). Notes and close-up details: written by Claude and checked against museum and scholarly sources, listed with each painting. Room introductions: written by Claude. Music: Kimiko Ishizaka (Goldberg Aria, CC0), Karine Gilanyan, Luke Faulkner and Musopen performers (public domain), and Edison disc recordings from 1913 to 1919 (Edison Sound Recordings Project, public domain), all via the Internet Archive. Door sound: "Heavy Door Unlocking" by Dragon Studio, from <a href="https://pixabay.com/service/license-summary/" target="_blank" rel="noopener">Pixabay</a> (Pixabay Content Licence, free to use).</p><button class="bpb main" id="crX" type="button">Close</button></div></div>
 <div class="modal" id="pv" role="dialog" aria-modal="true" aria-labelledby="pvT"><div class="box pvbox"><button class="pvx" id="pvX" type="button" aria-label="Close">✕</button><div class="pvim"><button class="pvn" id="pvPrev" type="button" aria-label="Previous">‹</button><img id="pvImg" alt=""><button class="pvn" id="pvNext" type="button" aria-label="Next">›</button></div><div class="pvtx"><h3 id="pvT"></h3><p id="pvD"></p><div class="pvb"><button class="bpb main" id="pvUse" type="button"></button><button class="bpb" id="pvNo" type="button">Back to the list</button></div></div></div></div>
 <div class="modal" id="addp" role="dialog" aria-modal="true" aria-labelledby="addpT"><div class="box addbox">
- <div class="arrhead"><h2 id="addpT">Add pictures to <span id="addpRoom"></span></h2><span id="apCount"></span><button class="btn main" id="addpX" type="button">Done</button></div>
- <div class="seg" role="group" aria-label="Where to choose from"><button type="button" id="apTabS" aria-pressed="true">Search paintings</button><button type="button" id="apTabK" aria-pressed="false">Ready-made sets</button></div>
- <input id="apQ" type="search" aria-label="Search" autocomplete="off">
- <div id="apF" class="apf"></div>
+ <div class="aph"><h2 id="addpT">Add pictures to <span id="addpRoom"></span></h2><div class="apmeter"><div class="apbar" aria-hidden="true"><i id="apBarI"></i></div><span id="apCount" role="status"></span></div><button class="chip" id="apTabK" type="button" aria-pressed="false">Ready-made sets</button><button class="btn main" id="addpX" type="button">Done</button></div>
+ <div id="apBar">
+  <div id="apQw"><input id="apQ" type="search" aria-label="Search" autocomplete="off"></div>
+  <button class="chip" id="apFo" type="button" aria-expanded="false">⚙ Filters <i id="apFoN"></i></button>
+  <span id="apMs"></span>
+  <button class="chip" id="apReset" type="button" disabled>↺ Reset</button>
+ </div>
+ <div id="apRow"><div id="apN"></div><button id="apAll" class="chip" type="button" hidden></button><label class="colw"><span class="cl">Show</span><select id="apShow" aria-label="Show"></select></label><label class="colw"><span class="cl">Sort by</span><select id="apOrd" aria-label="Sort by"><option value="fame">Best known</option><option value="old">Oldest</option><option value="new">Most recent</option><option value="added">Newest to site</option></select></label></div>
  <div id="apGrid"></div>
+ <div id="apTray"></div>
 </div></div>
 <div class="modal" id="sm" role="dialog" aria-modal="true" aria-labelledby="smT"><div class="box" id="smBox"></div></div>
 <div class="modal" id="hm" role="dialog" aria-modal="true" aria-labelledby="hmT"><div class="box" id="hmBox"></div></div>
@@ -2072,36 +2077,91 @@ $("rp").addEventListener("click",e=>{const R=G.rooms[act];if(!R)return;let t;
  if(t=e.target.closest("[data-mvx]")){ARRI.mv=null;renderRoom();return}
  if(t=e.target.closest("[data-mvto]")){const id=ARRI.mv;ARRI.mv=null;let to=t.dataset.mvto;if(to==="new"){addRoomQuiet();to=G.rooms.length-1}else to=+to;moveItem(act,id,to);return}},true);
 
-// ----- add pictures from inside the designer -----
-const AP={tab:"s",q:"",f:{ty:[],fav:false,my:false,notes:false,mine:false,mv:"",co:"",ar:"",y0:"",y1:""}};
-let APL=null;function apLists(){if(APL)return APL;const mv=new Map,co=new Map,ar=new Map;for(const r of LIB){for(const m of r.m||[])mv.set(m,(mv.get(m)||0)+1);if(r.co)co.set(r.co,(co.get(r.co)||0)+1);if(r.a)ar.set(r.a,(ar.get(r.a)||0)+1)}const top=(m,n)=>[...m.entries()].sort((a,b)=>b[1]-a[1]).slice(0,n).map(x=>x[0]).sort((a,b)=>a.localeCompare(b));return APL={mv:top(mv,80),co:top(co,80),ar:top(ar,400)}}
-function apPass(r){const f=AP.f,q=AP.q.trim().toLowerCase();if(!sxOK(r.id))return false;if(f.ty.length&&!f.ty.includes(r.ty))return false;if(f.fav&&!FAVS.has(r.id))return false;if(f.my&&!r.u)return false;if(f.notes&&!NOTES[r.id])return false;if(f.mine&&roomOfItem(r.id)<0)return false;if(f.mv&&!(r.m||[]).includes(f.mv))return false;if(f.co&&(r.co||"")!==f.co)return false;if(f.ar&&r.a!==f.ar)return false;if(f.y0!==""&&!(r.yr>=+f.y0))return false;if(f.y1!==""&&!(r.yr<=+f.y1))return false;if(q&&!q.split(/\s+/).every(w=>(r.s||(r.t+" "+(r.a||""))).toLowerCase().includes(w)))return false;return true}
-function apAny(){const f=AP.f;return !!(AP.q.trim()||f.ty.length||f.fav||f.my||f.notes||f.mine||f.mv||f.co||f.ar||f.y0!==""||f.y1!=="")}
-function apFilters(){const f=AP.f,L=apLists(),chip=(k,t,on)=>`<button type="button" class="apc" data-apc="${k}" aria-pressed="${on}">${t}</button>`;
- $("apF").innerHTML=(AP.tab==="s"?`<div class="apr">${TYORDER.filter(t=>LIB.some(r=>r.ty===t)).map(t=>chip("ty:"+t,t,f.ty.includes(t))).join("")}${chip("fav","♥ Favourites",f.fav)}${chip("my","⬆ My uploads",f.my)}${chip("notes","✎ With notes",f.notes)}${chip("mine","In my gallery",f.mine)}</div><div class="apr"><select data-apsel="mv" aria-label="Movement"><option value="">Any movement</option>${L.mv.map(x=>`<option${f.mv===x?" selected":""}>${esc(x)}</option>`).join("")}</select><select data-apsel="co" aria-label="Collection"><option value="">Any collection</option>${L.co.map(x=>`<option${f.co===x?" selected":""}>${esc(x)}</option>`).join("")}</select><select data-apsel="ar" aria-label="Artist"><option value="">Any artist</option>${L.ar.map(x=>`<option${f.ar===x?" selected":""}>${esc(x)}</option>`).join("")}</select><input data-apy="y0" type="number" placeholder="From year" value="${esc(f.y0)}" aria-label="From year"><input data-apy="y1" type="number" placeholder="To year" value="${esc(f.y1)}" aria-label="To year">${apAny()?`<button type="button" class="apc" data-apc="reset">Clear filters</button>`:""}</div>`:"")}
-
-function apOpen(tab){AP.tab=tab;AP.q="";$("apQ").value="";$("addp").classList.add("show");apRender();setTimeout(()=>$("apQ").focus(),60)}
-function apRender(keep){const R=G.rooms[act];if(!R)return;const g=$("apGrid"),st=keep?g.scrollTop:0;
- $("addpRoom").textContent=R.name||"room "+(act+1);$("apCount").textContent=`${R.items.length} of ${MAXP} in this room`;
- $("apTabS").setAttribute("aria-pressed",AP.tab==="s");$("apTabK").setAttribute("aria-pressed",AP.tab==="k");
- if(!keep||!$("apF").firstChild)apFilters();$("apF").hidden=AP.tab!=="s";
- $("apQ").placeholder=AP.tab==="s"?"Search by title, artist, subject or date…":"Search sets: artist, subject, gallery…";
- const q=AP.q.trim().toLowerCase(),ws=q.split(/\s+/).filter(Boolean);
- g.className=AP.tab==="s"?"apg":"aps";
- if(AP.tab==="s"){let l=LIB.filter(apPass);if(!apAny())l=l.filter(r=>NOTES[r.id]&&TH[r.id]&&r.ty==="Paintings"&&!r.u);
-  const n=l.length;l=l.slice(0,120);
-  g.innerHTML=(apAny()?`<p class="apn">${n} found${n>120?", showing the first 120":""}</p>`:`<p class="apn">Well-known paintings with notes. Search or filter to see all ${LIB.length}.</p>`)+l.map(r=>{const k=roomOfItem(r.id);return `<button type="button" class="apt${k>=0?" on":""}" data-ap="${r.id}"><img src="${th(r.id)}" alt="" loading="lazy"><b>${esc(r.t)}</b><small>${esc(r.a||"Unknown artist")}</small><i>${k>=0?(k===act?"✓ In this room":"In room "+(k+1)):"＋ Add"}</i></button>`}).join("")}
- else{const out=PRESETS().filter(p=>!ws.length||ws.every(w=>(p.R.name+" "+p.label+" "+p.R.items.map(id=>BY[id]?BY[id].a||"":"").join(" ")).toLowerCase().includes(w)));
-  g.innerHTML=`<p class="apn">${out.length} ready-made rooms. Choosing one replaces what is hung in this room.</p>`+out.map(p=>{const ids=p.R.items.filter(id=>BY[id]&&sxOK(id));return `<button type="button" class="apk" data-aps="${p.k}"><span class="apm">${ids.slice(0,6).map(id=>`<img src="${th(id)}" alt="" loading="lazy">`).join("")}</span><b>${esc(p.R.name)}</b><small>${esc(p.label.replace(/^.*\((.*)\)$/,"$1"))} · ${ids.length} pictures</small></button>`}).join("")}
+// ----- add pictures from inside the designer: the Browse filters and cards, aimed at one room -----
+const AP={tab:"s",q:"",show:"",ord:"fame",f:{ty:[],mv:[],ar:[],co:[],kw:[]},shown:60,pend:null,open:null};
+const AP_MS=[["ty","All types","🖼","#4fb3a9"],["mv","All movements","🎨","#a58ae0"],["ar","All artists","👤","#e8847a"],["co","All collections","🏛","#7b93ee"],["kw","All keywords","🏷","#e0b84f"]];
+let APL=null;
+function apLists(){if(APL)return APL;const T={ty:new Map,mv:new Map,ar:new Map,co:new Map,kw:new Map},add=(k,v)=>T[k].set(v,(T[k].get(v)||0)+1);
+ for(const r of LIB){if(r.ty)add("ty",r.ty);for(const m of r.m||[])add("mv",m);if(r.a)add("ar",r.a);add("co",r.co||"Unknown");for(const w of r.k||[])add("kw",w)}
+ const lab={ty:x=>x,mv:mvName,ar:artLabel,co:x=>x,kw:x=>x},out={};
+ for(const k in T)out[k]=[...T[k].entries()].map(([v,n])=>[v,lab[k](v),n]).sort(k==="ty"?(x,y)=>TYORDER.indexOf(x[0])-TYORDER.indexOf(y[0]):(x,y)=>y[2]-x[2]||x[1].localeCompare(y[1],"en",{sensitivity:"base"}));
+ return APL=out}
+function apDirs(){try{const d=window.GMFolders?GMFolders.read():{};return GMFolders.order(d).map(k=>({k,name:d[k].name,ids:d[k].ids.filter(id=>BY[id])}))}catch(e){return[]}}
+function apShowPass(r){const v=AP.show;if(!v)return true;if(v==="fav")return FAVS.has(r.id);if(v==="up")return !!r.u;if(v==="notes")return hasS(r.id);if(v==="gal")return roomOfItem(r.id)>=0;
+ if(v.startsWith("dir:")){const d=apDirs().find(x=>x.k===v.slice(4));return !!d&&d.ids.includes(r.id)}return true}
+function apPass(r){const f=AP.f,q=AP.q.trim();if(!sxOK(r.id))return false;
+ if(f.ty.length&&!f.ty.includes(r.ty))return false;if(f.mv.length&&!f.mv.some(m=>(r.m||[]).includes(m)))return false;if(f.ar.length&&!f.ar.includes(r.a))return false;
+ if(f.co.length&&!f.co.includes(r.co||"Unknown"))return false;if(f.kw.length&&!f.kw.some(k=>(r.k||[]).includes(k)))return false;
+ if(!apShowPass(r))return false;
+ if(q&&!q.split(/[,\s]+/).filter(Boolean).every(w=>sn(r).includes(norm(w))))return false;return true}
+function apOrder(l){const o=AP.ord;if(o==="added")return l.slice().sort((a,b)=>(b.ix??0)-(a.ix??0));if(o==="old")return l.slice().sort((a,b)=>a.yr-b.yr);if(o==="new")return l.slice().sort((a,b)=>b.yr-a.yr);return l.slice().sort((a,b)=>(a.fk??1e5)-(b.fk??1e5)||a.yr-b.yr)}
+function apAny(){const f=AP.f;return !!(AP.q.trim()||AP.show||f.ty.length||f.mv.length||f.ar.length||f.co.length||f.kw.length)}
+function apMsLabel(k){const v=AP.f[k],L=apLists()[k],all=AP_MS.find(x=>x[0]===k)[1];if(!v.length)return all;const e=L.find(x=>x[0]===v[0]);return (e?e[1]:v[0])+(v.length>1?` +${v.length-1}`:"")}
+function apMsBuild(){$("apMs").innerHTML=AP_MS.map(([k,all,ic,c])=>`<span class="fw ms apms" data-k="${k}" style="--c:${c}"><button type="button" class="msb" aria-haspopup="true" aria-expanded="false"><span aria-hidden="true">${ic}</span> <span class="apml"></span></button><div class="msp" hidden><input class="msq" type="search" placeholder="Find…" aria-label="Find in list"><div class="msl"></div></div></span>`).join("");apMsLabels()}
+function apMsLabels(){for(const w of $("apMs").children){const k=w.dataset.k,b=w.querySelector(".msb");w.querySelector(".apml").textContent=apMsLabel(k);b.classList.toggle("on",AP.f[k].length>0)}
+ const n=Object.values(AP.f).reduce((a,v)=>a+v.length,0)+(AP.show?1:0),i=$("apFoN");i.textContent=n;i.classList.toggle("on",n>0);$("apReset").disabled=!apAny()}
+function apMsList(w){const k=w.dataset.k,P=w.querySelector(".msp"),q=P.querySelector(".msq").value.trim().toLowerCase(),L=P.querySelector(".msl"),st=L.scrollTop,sel=AP.f[k];
+ const rows=apLists()[k].filter(([v,l])=>!q||l.toLowerCase().includes(q)).slice(0,300);
+ L.innerHTML=(sel.length?`<div class="msh">${sel.length} selected. Tick more to add to them.</div>`:`<div class="msh">Tick one or more.</div>`)+rows.map(([v,l,n])=>`<label class="mso"><input type="checkbox" value="${esc(v)}"${sel.includes(v)?" checked":""}><span>${esc(l)}</span><em>${n}</em></label>`).join("")||`<div class="msh">Nothing matches.</div>`;L.scrollTop=st}
+function apMsOpen(w){for(const x of $("apMs").children){const o=x===w&&x.querySelector(".msp").hidden;x.querySelector(".msp").hidden=!o;x.querySelector(".msb").setAttribute("aria-expanded",o);if(o){apMsList(x);if(innerWidth>700)x.querySelector(".msq").focus()}}}
+function apShowOpts(){const sel=$("apShow"),fav=[...FAVS].filter(id=>BY[id]).length,dirs=apDirs(),nN=LIB.reduce((n,r)=>n+(hasS(r.id)?1:0),0),nG=LIB.reduce((n,r)=>n+(roomOfItem(r.id)>=0?1:0),0);
+ const sig=JSON.stringify([fav,dirs.map(d=>[d.k,d.name,d.ids.length]),nN,nG,myCount(),AP.show]);if(sel.dataset.sig===sig)return;sel.dataset.sig=sig;
+ const o=(v,t)=>`<option value="${esc(v)}"${AP.show===v?" selected":""}>${esc(t)}</option>`;
+ sel.innerHTML=o("","All works")+o("fav",`♥ My favourites (${fav})`)+(dirs.length?`<optgroup label="My favourites folders">${dirs.map(d=>o("dir:"+d.k,`📁 ${d.name} (${d.ids.length})`)).join("")}</optgroup>`:"")+`<optgroup label="Show only mine">${o("up",`⬆ My uploads (${myCount()})`)}${o("notes",`✎ Works with my notes (${nN})`)}${o("gal",`Already hung in my gallery (${nG})`)}</optgroup>`;
+ sel.classList.toggle("set",!!AP.show)}
+function apOpen(tab){AP.tab=tab==="k"?"k":"s";AP.pend=null;AP.shown=60;APL=null;if(!$("apMs").firstChild)apMsBuild();$("addp").classList.add("show");apRender();if(AP.tab==="s"&&innerWidth>700)setTimeout(()=>$("apQ").focus(),60)}
+function apRoomName(R){return R.name||"room "+(act+1)}
+function apTile(r,R){const k=roomOfItem(r.id),here=k===act,other=k>=0&&!here,fav=FAVS.has(r.id);
+ return `<button class="tile${here?" on":""}" type="button" data-ap="${r.id}" aria-pressed="${here}" aria-label="${esc(r.t)} by ${esc(r.a||"unknown artist")}${here?", in this room. Press to take it down":other?", in room "+(k+1)+". Press to move it here":". Press to hang it here"}"><div class="im"><img src="${th(r.id)}" alt="" loading="lazy" decoding="async"></div>${here?`<span class="badge">In this room</span>`:other?`<span class="badge o">Room ${k+1}</span>`:""}${r.u?`<span class="mineb">Mine</span>`:""}<span class="add" aria-hidden="true">${here?"−":"+"}</span><b>${esc(r.t)}</b><small>${esc(r.a||"Unknown artist")}${r.yr<0?" · "+yrText(r.yr):r.y?" · "+esc(r.y):""}${fav?" · ♥":""}</small></button>`}
+function apRender(keep){const R=G.rooms[act];if(!R)return;const g=$("apGrid"),st=keep?g.scrollTop:0,room=apRoomName(R),n=R.items.length;
+ $("addpRoom").textContent=room;$("apCount").textContent=`${n} of ${MAXP} hung`;$("apBarI").style.width=Math.min(100,n/MAXP*100)+"%";
+ const sets=AP.tab==="k";$("apTabK").setAttribute("aria-pressed",sets);$("apTabK").textContent=sets?"← Back to pictures":"Ready-made sets";
+ for(const id of ["apBar","apRow"])$(id).hidden=sets;
+ $("apQ").placeholder="Search… or several words, separated by commas";if($("apQ").value!==AP.q)$("apQ").value=AP.q;
+ if(!sets){apShowOpts();$("apOrd")&&($("apOrd").value=AP.ord);apMsLabels();
+  const all=LIB.filter(apPass),l=apOrder(all),space=MAXP-n,free=l.filter(r=>roomOfItem(r.id)<0),add=Math.min(free.length,Math.max(0,space)),inRoom=l.filter(r=>roomOfItem(r.id)===act).length;
+  $("apN").textContent=`${all.length} ${all.length===1?"work":"works"}`;
+  const b=$("apAll");b.hidden=!all.length;b.disabled=false;b.classList.remove("on");
+  if(add>0){b.textContent=add===all.length?`＋ Add all ${add} to ${room}`:free.length>space?`＋ Add ${add} (room has space for ${space})`:`＋ Add the ${add} not yet hung`;b.dataset.mode="add"}
+  else if(free.length&&space<=0){b.textContent="This room is full";b.disabled=true}
+  else if(inRoom===all.length){b.textContent=`✓ All ${all.length} hung here`;b.disabled=true;b.classList.add("on")}
+  else{b.textContent="All hung in other rooms";b.disabled=true}
+  b.title=add>0&&add<all.length?(free.length>space?`Only ${space} more fit in this room`:`${all.length-free.length} are already hung in a room and are left where they are`):"";
+  const part=l.slice(0,AP.shown);
+  g.className="apg";g.innerHTML=(all.length?part.map(r=>apTile(r,R)).join(""):`<p class="apn">${AP.show&&!apAny2()?"Nothing here yet. Tap the ♡ on a picture in Browse to collect favourites, then add them here.":"No works match. Try fewer filters."}</p>`)+(l.length>part.length?`<button type="button" class="chip apmore" data-apmore="1">Show ${Math.min(60,l.length-part.length)} more (${l.length-part.length} left)</button>`:"")}
+ else{const ws=AP.q.trim().toLowerCase().split(/\s+/).filter(Boolean),out=PRESETS().filter(p=>!ws.length||ws.every(w=>(p.R.name+" "+p.label+" "+p.R.items.map(id=>BY[id]?BY[id].a||"":"").join(" ")).toLowerCase().includes(w)));
+  g.className="aps";g.innerHTML=(AP.pend?(()=>{const p=PRESETS().find(x=>x.k===AP.pend);return p?`<div class="apn warn" role="alert">Replace the ${n} ${n===1?"picture":"pictures"} hung in ${esc(room)} with “${esc(p.R.name)}”? <button type="button" class="btn main" data-apsok="1">Replace</button><button type="button" class="btn" data-apsno="1">Cancel</button></div>`:""})():`<p class="apn">${out.length} ready-made rooms. Choosing one replaces what is hung in this room.</p>`)+out.map(p=>{const ids=p.R.items.filter(id=>BY[id]&&sxOK(id));return `<button type="button" class="apk" data-aps="${p.k}"><span class="apm">${ids.slice(0,6).map(id=>`<img src="${th(id)}" alt="" loading="lazy">`).join("")}</span><b>${esc(p.R.name)}</b><small>${esc(p.label.replace(/^.*\((.*)\)$/,"$1"))} · ${ids.length} pictures</small></button>`}).join("")}
+ $("apTray").innerHTML=`<div class="aptl"><b>${esc(room)}</b><span>${n} of ${MAXP}</span></div><div class="aptr">${n?R.items.map(id=>`<span class="apth" title="${esc(BY[id]?BY[id].t:"")}"><img src="${th(id)}" alt="${esc(BY[id]?BY[id].t:"")}"><button type="button" data-aprm="${id}" aria-label="Take down ${esc(BY[id]?BY[id].t:"")}">✕</button></span>`).join(""):`<span class="apmt">Nothing hung in this room yet. Tap a picture above to hang it.</span>`}</div>`;
  g.scrollTop=st}
-$("apTabS").onclick=()=>{AP.tab="s";AP.q="";$("apQ").value="";apRender()};$("apTabK").onclick=()=>{AP.tab="k";AP.q="";$("apQ").value="";apRender()};
-let apT=0;$("apQ").oninput=e=>{AP.q=e.target.value;clearTimeout(apT);apT=setTimeout(()=>apRender(),180)};
+function apAny2(){return !!(AP.q.trim()||Object.values(AP.f).some(v=>v.length))}
+function apAddAll(){const R=G.rooms[act];if(!R)return;const l=apOrder(LIB.filter(apPass)).filter(r=>roomOfItem(r.id)<0),take=l.slice(0,Math.max(0,MAXP-R.items.length));if(!take.length)return;for(const r of take)R.items.push(r.id);changed();toast(`Hung ${take.length} ${take.length===1?"picture":"pictures"} in ${apRoomName(R)}`);apRender(true)}
+function apPick(id){const R=G.rooms[act],k=roomOfItem(id);if(!R)return;
+ if(k===act){R.items.splice(R.items.indexOf(id),1);toast("Taken down from "+apRoomName(R))}
+ else{if(R.items.length>=MAXP){toast("This room is full. Add a new room for more.");return}
+  if(k>=0){G.rooms[k].items.splice(G.rooms[k].items.indexOf(id),1);toast("Moved from "+(G.rooms[k].name||"room "+(k+1))+" to "+apRoomName(R))}else toast("Hung in "+apRoomName(R));
+  R.items.push(id)}
+ changed();apRender(true)}
+$("apTabK").onclick=()=>{AP.tab=AP.tab==="k"?"s":"k";AP.pend=null;AP.q="";apRender()};
+let apT=0;$("apQ").oninput=e=>{AP.q=e.target.value;AP.shown=60;clearTimeout(apT);apT=setTimeout(()=>apRender(),180)};
+$("apShow").onchange=e=>{AP.show=e.target.value;AP.shown=60;apRender()};$("apOrd").onchange=e=>{AP.ord=e.target.value;apRender()};
+$("apAll").onclick=()=>apAddAll();
+$("apReset").onclick=()=>{AP.f={ty:[],mv:[],ar:[],co:[],kw:[]};AP.q="";AP.show="";AP.shown=60;$("apShow").dataset.sig="";apRender()};
+$("apFo").onclick=()=>{const o=!$("addp").classList.contains("apfo");$("addp").classList.toggle("apfo",o);$("apFo").setAttribute("aria-expanded",o)};
+$("apMs").addEventListener("click",e=>{const b=e.target.closest(".msb");if(b)apMsOpen(b.closest(".apms"))});
+$("apMs").addEventListener("input",e=>{if(e.target.classList.contains("msq"))apMsList(e.target.closest(".apms"))});
+$("apMs").addEventListener("change",e=>{const c=e.target;if(!c.matches("input[type=checkbox]"))return;const k=c.closest(".apms").dataset.k,v=AP.f[k],i=v.indexOf(c.value);if(c.checked&&i<0)v.push(c.value);else if(!c.checked&&i>=0)v.splice(i,1);AP.shown=60;apRender(true);apMsList(c.closest(".apms"))});
+document.addEventListener("pointerdown",e=>{if(!e.target.closest(".apms"))for(const x of $("apMs").children){x.querySelector(".msp").hidden=true;x.querySelector(".msb").setAttribute("aria-expanded","false")}});
 $("addpX").onclick=()=>$("addp").classList.remove("show");$("addp").addEventListener("click",e=>{if(e.target===$("addp"))$("addp").classList.remove("show")});
-$("apF").addEventListener("click",e=>{const b=e.target.closest("[data-apc]");if(!b)return;const k=b.dataset.apc,f=AP.f;if(k.startsWith("ty:")){const t=k.slice(3),i=f.ty.indexOf(t);i>=0?f.ty.splice(i,1):f.ty.push(t)}else if(k==="reset")Object.assign(f,{ty:[],fav:false,my:false,notes:false,mine:false,mv:"",co:"",ar:"",y0:"",y1:""}),AP.q="",$("apQ").value="";else f[k]=!f[k];apFilters();apRender()});
-$("apF").addEventListener("change",e=>{const t=e.target;if(t.dataset.apsel){AP.f[t.dataset.apsel]=t.value;apFilters();apRender()}else if(t.dataset.apy){AP.f[t.dataset.apy]=t.value;apFilters();apRender()}});
+addEventListener("keydown",e=>{if(e.key==="Escape"&&$("addp").classList.contains("show")&&!document.querySelector("#apMs .msp:not([hidden])"))$("addp").classList.remove("show")});
+$("apTray").onclick=e=>{const b=e.target.closest("[data-aprm]");if(!b)return;const R=G.rooms[act],id=b.dataset.aprm;if(R&&R.items.includes(id)){R.items.splice(R.items.indexOf(id),1);toast("Taken down from "+apRoomName(R));changed();apRender(true)}};
 $("apGrid").onclick=e=>{let t;
- if(t=e.target.closest("[data-ap]")){toggle(t.dataset.ap);apRender(true);return}
- if(t=e.target.closest("[data-aps]")){const p=PRESETS().find(x=>x.k===t.dataset.aps);if(!p)return;const S=p.R,items=setItems(S,act);G.rooms[act]=Object.assign({},S,{items});if(items.some(id=>!S.items.includes(id))){delete G.rooms[act].pos;delete G.rooms[act].len;delete G.rooms[act].lab}changed();toast(`“${S.name}” hung in room ${act+1}`);$("addp").classList.remove("show")}};
+ if(t=e.target.closest("[data-apmore]")){AP.shown+=60;apRender(true);return}
+ if(t=e.target.closest("[data-ap]")){apPick(t.dataset.ap);return}
+ if(e.target.closest("[data-apsno]")){AP.pend=null;apRender();return}
+ const ok=e.target.closest("[data-apsok]");
+ if((t=e.target.closest("[data-aps]"))||ok){const key=ok?AP.pend:t.dataset.aps,p=PRESETS().find(x=>x.k===key);if(!p)return;
+  if(!ok&&G.rooms[act].items.length){AP.pend=key;apRender();$("apGrid").scrollTop=0;return}
+  AP.pend=null;const S=p.R,items=setItems(S,act);G.rooms[act]=Object.assign({},S,{items});if(items.some(id=>!S.items.includes(id))){delete G.rooms[act].pos;delete G.rooms[act].len;delete G.rooms[act].lab}changed();toast(`“${S.name}” hung in room ${act+1}`);$("addp").classList.remove("show")}};
 
 // ----- interactive floor plan: add rooms, drag walls to resize, drag a room round a corner -----
 let BPG=null,BPX=null,BPD=null,BPFZ=null,BPZ=1,BPC=null,ARW=null;
@@ -4084,17 +4144,30 @@ renderPlan();
 #popPre{width:min(620px,92vw)}
 #wIntro .wabout{max-width:36em;margin:6px auto 0;font-size:clamp(16px,2.2vw,20px);line-height:1.55;color:#eadfca;opacity:1;white-space:pre-line}#wIntro .wabout:empty{display:none}
 @media(max-width:700px){.strip .nm{flex:1 1 100%}#secAbout .two{grid-template-columns:1fr}}
-.addbox{background:#fbfdff!important;color:#23364f;width:min(1080px,100%)!important;max-height:calc(100vh - 32px);grid-template-rows:auto auto auto 1fr;font-family:"Nunito",ui-rounded,system-ui,sans-serif;border:2px solid #23364f!important;border-radius:6px!important}
-.addbox h2{margin:0;font-size:24px;color:#23364f}.addbox .arrhead{display:flex;align-items:center;gap:12px}.addbox .arrhead h2{flex:1}#apCount{font-size:14px;color:#4f6683}
-.addbox .seg{display:flex;gap:0;border:1.5px solid #23364f;border-radius:6px;overflow:hidden;width:max-content;max-width:100%}.addbox .seg button{padding:9px 16px;background:#fff;border:0;font:700 15px Nunito,sans-serif;color:#23364f}.addbox .seg button[aria-pressed=true]{background:#1f5fbf;color:#fff}
-#apQ{width:100%;padding:11px 12px;font:16px Nunito,sans-serif;border:1.5px solid #23364f;border-radius:6px;background:#fff;color:#23364f}
-#apGrid{overflow:auto;min-height:0;display:grid;gap:10px;align-content:start;padding:2px}
-#apGrid.apg{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}#apGrid.aps{grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
-#apGrid .apn{grid-column:1/-1;margin:0;font-size:14px;color:#4f6683}
-.apt{display:grid;gap:3px;text-align:left;padding:6px;border:2px solid #9db4cc;border-radius:6px;background:#fff;color:#23364f;cursor:pointer;grid-template-rows:140px auto auto auto}.apt img{width:100%;height:140px;object-fit:contain;background:#eef3fa;border-radius:3px}.apt b{font-size:13px;line-height:1.2;max-height:2.4em;overflow:hidden}.apt small{font-size:12px;color:#4f6683;max-height:1.2em;overflow:hidden}.apt i{font-style:normal;font-size:13px;font-weight:700;color:#1f5fbf}.apt.on{border-color:#1f5fbf;background:#e3edff}.apt:hover{border-color:#1f5fbf}
-.apk{display:grid;gap:4px;text-align:left;padding:8px;border:2px solid #9db4cc;border-radius:6px;background:#fff;color:#23364f;cursor:pointer}.apk:hover{border-color:#1f5fbf}.apm{display:grid;grid-template-columns:repeat(3,1fr);gap:3px}.apm img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:3px;background:#eef3fa}.apk b{font-size:15px}.apk small{font-size:12px;color:#4f6683}
+/* Add pictures: the same dark look, filters and cards as Browse */
+.addbox{width:min(1180px,100%)!important;height:min(880px,calc(100vh - 32px));padding:0!important;gap:0!important;display:flex!important;flex-direction:column;overflow:visible;border:1px solid var(--gilt)!important;border-radius:16px!important;background:var(--bg)!important;color:var(--ink)}
+body:has(#addp.show) #toast{top:84px;bottom:auto}
+.addbox .aph{display:flex;align-items:center;gap:14px;padding:16px 22px 8px;flex-wrap:wrap}.addbox h2{margin:0;font-size:22px;flex:1 1 auto}.addbox h2 span{color:var(--gilt)}
+.apmeter{display:flex;align-items:center;gap:10px;color:var(--mute);font-size:14px}.apbar{width:160px;height:8px;border-radius:6px;background:var(--bg3);overflow:hidden}.apbar i{display:block;height:100%;width:0;background:var(--gilt);transition:width .2s}
+#apBar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:6px 22px;position:relative;z-index:3}#apBar[hidden],#apRow[hidden]{display:none}
+#apQw{flex:1 1 240px;max-width:380px}#apQ{width:100%;min-height:42px;border-radius:10px;border:1px solid var(--line);background:var(--bg2);color:var(--ink);padding:0 12px;font-size:15px}
+#apFo{display:none}#apFoN{font-style:normal;font-size:12px;opacity:.8}#apFoN:not(.on){display:none}
+#apMs{display:contents}.apms .msb{max-width:210px}
+#apRow{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:6px 22px 10px;font-size:14px;color:var(--mute);position:relative;z-index:2}#apN{margin-right:auto}
+#apAll{min-height:40px;font-size:14.5px;padding:0 14px;cursor:pointer;border:1.5px solid var(--gilt);color:#1a140a;background:var(--gilt);border-radius:999px;white-space:nowrap;font-weight:600}#apAll[hidden]{display:none}#apAll:disabled{background:transparent;color:var(--mute);border-color:var(--line);cursor:default}#apAll.on:disabled{color:var(--gilt);border-color:var(--gilt)}
+#apRow .colw{display:inline-flex;align-items:center;gap:6px}#apRow select{min-height:40px;border-radius:10px;border:1px solid var(--line);background:var(--bg2);color:var(--ink);padding:0 10px;font-size:14px;max-width:260px}#apShow.set{border-color:var(--gilt);color:var(--gilt)}
+#apGrid{flex:1;min-height:0;overflow:auto;display:grid;gap:18px 16px;align-content:start;padding:6px 22px 14px}#apGrid.apg{grid-template-columns:repeat(auto-fill,minmax(210px,1fr))}#apGrid.aps{grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
+#apGrid .tile{cursor:pointer;color:var(--ink);font:inherit}#apGrid .tile .im{height:170px;cursor:pointer}#apGrid .tile .add{opacity:1;width:34px;height:34px;border:1.5px solid rgba(255,255,255,.6);font-weight:600}#apGrid .tile:hover .add{background:var(--gilt);color:#1a140c;border-color:var(--gilt)}#apGrid .tile.on .add{border-color:var(--gilt);color:var(--gilt)}
+#apGrid .tile .badge.o{background:rgba(21,19,15,.85);color:var(--gilt);border:1px solid var(--gilt)}
+#apGrid .apn{grid-column:1/-1;margin:0;font-size:14px;color:var(--mute)}#apGrid .apn.warn{color:var(--ink);background:rgba(212,171,85,.12);border:1px solid var(--gilt);border-radius:10px;padding:10px 12px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}.apmore{grid-column:1/-1;justify-self:center}
+.apk{display:grid;gap:4px;text-align:left;padding:10px;border:1px solid var(--line);border-radius:12px;background:var(--bg2);color:var(--ink);cursor:pointer;font:inherit}.apk:hover{border-color:var(--gilt)}.apm{display:grid;grid-template-columns:repeat(3,1fr);gap:3px}.apm img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:6px;background:var(--bg3)}.apk b{font-size:15px}.apk small{font-size:12.5px;color:var(--mute)}
+#apTray{display:flex;align-items:center;gap:14px;padding:10px 22px;border-top:1px solid var(--line);background:#100e0b;border-radius:0 0 16px 16px}.aptl{display:grid;font-size:13px;color:var(--mute);min-width:84px}.aptl b{color:var(--ink);font-size:14px}
+.aptr{display:flex;gap:8px;overflow-x:auto;flex:1;padding:4px 2px;align-items:center}.apth{position:relative;flex:none;width:58px;height:46px;border-radius:8px;border:1px solid var(--line);background:var(--bg2)}.apth img{width:100%;height:100%;object-fit:cover;border-radius:7px;display:block}.apth button{position:absolute;top:-6px;right:-6px;width:20px;height:20px;border-radius:50%;border:0;background:#000d;color:#fff;font-size:11px;line-height:20px;padding:0;cursor:pointer}.apth button:hover{background:var(--gilt);color:#1a140c}.apmt{font-size:13px;color:var(--mute)}
+@media(max-width:700px){#addp{padding:0}.addbox{width:100%!important;height:100vh!important;height:100dvh!important;max-height:none;border-radius:0!important}.addbox .aph{padding:12px 14px 6px;gap:8px}.addbox h2{font-size:18px}.addbox .aph .btn.main{order:2}.apmeter{order:3;flex:1 1 60%}.apbar{flex:1;width:auto}#apTabK{order:4}#apRow .cl{display:none}#apTray{border-radius:0}.addbox .aph .chip{min-height:38px;padding:0 12px;font-size:14px}
+ #apBar{padding:6px 14px}#apQw{max-width:none;flex:1 1 140px}#apFo{display:inline-flex;align-items:center;gap:4px}#apMs,#apReset{display:none}#addp.apfo #apMs{display:grid;gap:8px;width:100%}#addp.apfo #apReset{display:inline-flex}#addp.apfo .apms .msb{width:100%;max-width:none;min-height:46px}#addp.apfo .apms .msp{position:static;width:100%;margin-top:6px;box-shadow:none}
+ #apRow{padding:4px 14px 8px;gap:8px}#apRow .colw{flex:1 1 40%}#apRow select{width:100%;max-width:none}#apAll{flex:1 1 100%}#apN{flex-basis:100%}
+ #apGrid{padding:4px 14px 10px;gap:12px 10px}#apGrid.apg{grid-template-columns:repeat(2,minmax(0,1fr))}#apGrid.aps{grid-template-columns:1fr}#apGrid .tile .im{height:130px}#apGrid .tile b{font-size:13.5px}#apTray{padding:8px 14px;border-radius:0}.aptl{min-width:0}.aptl span{display:none}}
 .addbtns{display:flex;gap:8px;flex-wrap:wrap}#rp .setbtn.main{background:#1f5fbf;color:#fff;border-color:#1f5fbf}
-@media(max-width:700px){#addp{padding:0}.addbox{width:100%!important;height:100%;max-height:none;border-radius:0!important;padding:14px!important}#apGrid.apg{grid-template-columns:repeat(2,1fr)}#apGrid.aps{grid-template-columns:1fr}}
 .bph{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.bph h3{margin:0;flex:1}.bphb{display:flex;gap:6px}
 .bpb,.fold{font:700 14px Nunito,sans-serif;padding:6px 10px;border:1.5px solid #23364f;border-radius:6px;background:#fff;color:#23364f;cursor:pointer;min-height:34px}.bpb.main{background:#1f5fbf;color:#fff;border-color:#1f5fbf}.fold{border-color:#9db4cc;color:#4f6683;font-size:13px;min-height:30px;margin-left:auto}
 #arForm{display:grid;gap:8px;padding:10px;margin:6px 0;border:1.5px solid #1f5fbf;border-radius:6px;background:#eef5ff}#arForm[hidden]{display:none}.arg{display:grid;grid-template-columns:1fr 1fr;gap:8px}.arg label{display:grid;gap:2px;font-size:13px;font-weight:700;color:#4f6683}.arg input,.arg select{font:16px Nunito,sans-serif;padding:6px;border:1.5px solid #23364f;border-radius:5px;background:#fff;color:#23364f;min-width:0}.arb{display:flex;gap:8px}
@@ -4132,9 +4205,6 @@ renderPlan();
 .welev{overflow:hidden!important;padding:8px 6px!important}
 .foot{margin:4px 0 0;text-align:right}.crl{background:none;border:0;color:#4f6683;font:600 12px Nunito,sans-serif;text-decoration:underline;cursor:pointer;padding:2px 4px}
 .crbox{background:#fbfdff!important;color:#23364f;max-width:640px;font-family:Nunito,system-ui,sans-serif;border:2px solid #23364f!important;border-radius:6px!important}.crbox h2{margin:0;font-size:22px}.crbox p{margin:0;font-size:15px;line-height:1.5}
-.apf{display:grid;gap:6px}.apr{display:flex;gap:6px;flex-wrap:wrap;align-items:center}.apf[hidden]{display:none}
-.apc{font:700 13px Nunito,sans-serif;padding:6px 10px;border:1.5px solid #9db4cc;border-radius:16px;background:#fff;color:#23364f;cursor:pointer}.apc[aria-pressed=true]{background:#1f5fbf;border-color:#1f5fbf;color:#fff}
-.apr select,.apr input{font:14px Nunito,sans-serif;padding:6px;border:1.5px solid #9db4cc;border-radius:5px;background:#fff;color:#23364f;max-width:170px}.apr input[type=number]{width:104px}
 @media(max-width:1100px){#roomsWrap{grid-template-columns:1fr!important}#bpBox{height:62vh;min-height:300px}}
 @media(max-width:700px){#bpBox{height:56vh}#rp .sec:not(.picsec){grid-template-columns:1fr}.apr select{max-width:48%}}
 @media(max-width:700px){#secAbout summary small{display:none}#secAbout summary{font-size:17px!important}}
