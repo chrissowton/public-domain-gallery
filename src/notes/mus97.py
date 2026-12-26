@@ -2,7 +2,7 @@ N={}
 def sp(x,y,r,t,d): return dict(x=x,y=y,r=r,t=t,d=d)
 
 N['Q7800688']=dict(src=[["Wikipedia: Tickhill Psalter", "https://en.wikipedia.org/wiki/Tickhill_Psalter"], ["Wikimedia Commons: Tickhill Psalter f.26v.jpg", "https://commons.wikimedia.org/wiki/File:Tickhill_Psalter_f.26v.jpg"]],about="An inscription in this psalter asks for prayers for Brother John Tickhill, prior of the Augustinian house of Worksop in Nottinghamshire, who wrote the book with his own hands and gilded it too. He became prior in November 1303 and was removed in March 1314 for financial misconduct, owing in part to what a book of this kind cost. It was left unfinished, with different pages at different stages. Its pictures are biblical, many from the life of King David. About twenty-eight shields of real feudal families appear in its decoration, and since some of those lords died in 1312 and 1314, the work can be dated before then. The New York Public Library bought it in 1932 at the sale of the Marquess of Lothian's library.",spots=[
-sp(0.609,0.1725,0.035,"Shields in the initial","Heraldic shields are worked into the great initial between its four scenes. They belong to real families of the time and help to date the book."),
+sp(0.62,0.34,0.04,"Shields in the initial","Heraldic shields are worked into the great initial between its four scenes. They belong to real families of the time and help to date the book."),
 sp(0.42,0.64,0.07,"Words like jewellery","The opening words of the psalm are spelled out in gold capitals on bands of blue and rose pattern."),
 sp(0.814,0.8,0.04,"Below the text","A strip of small figures runs along the foot of the page, among them an archer aiming at a small crouching creature.")])
 
