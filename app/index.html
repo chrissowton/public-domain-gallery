@@ -283,7 +283,7 @@ main{display:grid;grid-template-columns:minmax(0,2fr) minmax(360px,1fr);min-heig
 #lcAct #lcFav.on{border-color:#e8607a;color:#e8607a}
 .smlist{display:grid;gap:8px;max-height:40vh;overflow-y:auto}.smrow{display:grid;grid-template-columns:1fr auto auto;gap:8px;align-items:center;border:1px solid var(--line);border-radius:10px;padding:8px 10px}.smrow small{display:block;color:var(--mute);font-size:12.5px}.smrow .btn{min-height:38px;padding:0 12px}#sm .box{width:min(620px,100%);max-height:92vh;overflow-y:auto}
 .stud{margin:12px 0 0;padding:10px 12px;border:1px solid var(--gilt);border-radius:10px;background:rgba(212,171,85,.08)}.studt{font-weight:700;color:var(--gilt);font-size:14px}.stud p,.edit>p{margin:4px 0 8px;color:var(--mute);font-size:13px}
-.seg2{display:flex;gap:6px;flex-wrap:wrap}.seg2 button,.stbtn{min-height:38px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--bg2);color:var(--ink);font-size:13.5px}.seg2 button[aria-pressed=true]{background:var(--gilt);color:#1a140c;border-color:var(--gilt)}.stbtn.main{background:var(--gilt);color:#1a140c;border-color:var(--gilt);font-weight:600}.stbtn:disabled{opacity:.4}.stud .stbtn{margin-top:8px}
+.seg2{display:flex;gap:6px;flex-wrap:wrap}.seg2.vers{margin-top:8px}.seg2 button,.stbtn{min-height:38px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--bg2);color:var(--ink);font-size:13.5px}.seg2 button[aria-pressed=true]{background:var(--gilt);color:#1a140c;border-color:var(--gilt)}.stbtn.main{background:var(--gilt);color:#1a140c;border-color:var(--gilt);font-weight:600}.stbtn:disabled{opacity:.4}.stud .stbtn{margin-top:8px}
 .edit{margin-top:12px;display:grid;gap:10px}.ef{display:grid;gap:4px;font-size:13px;color:var(--mute)}.ef textarea,.ef input,.edspot textarea,.edspot input.edt{width:100%;border-radius:8px;border:1px solid var(--line);background:var(--bg2);color:var(--ink);padding:8px 10px;font-size:14px;font-family:inherit}
 .edspot{border:1px solid var(--line);border-radius:10px;padding:8px;display:grid;gap:6px;background:var(--bg2)}.edh{display:flex;gap:6px;align-items:center}.edh i{font-style:normal;flex:none;width:24px;height:24px;border-radius:50%;background:var(--gilt);color:#1a140a;font-weight:700;font-size:12px;display:grid;place-items:center}.edh .edt{flex:1;min-width:0;background:var(--bg)}.edh button{flex:none;min-height:34px;border-radius:8px;border:1px solid var(--line);background:none;color:var(--ink);font-size:13px;padding:0 8px}.edh button.on{background:var(--gilt);color:#1a140c;border-color:var(--gilt)}.edspot textarea{background:var(--bg)}.edr{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--mute)}.edr input{flex:1;accent-color:var(--gilt)}
 .edbar{display:flex;gap:8px;flex-wrap:wrap}.edhint{color:var(--mute);font-size:13px;margin:0}#lc.placing #lcStage{cursor:crosshair}
@@ -552,7 +552,10 @@ body.showAcct #lib,body.showAcct #plan,body.showAcct #visit,body.showAcct #games
 body.showVisit #visit{display:flex}
 #vHero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;align-items:center;padding:34px max(3vw,18px) 26px;max-width:1500px;margin:0 auto;width:100%}
 .vk{font:600 13px/1 system-ui;letter-spacing:.18em;text-transform:uppercase;color:var(--gilt)}
-#ig{max-width:1500px;margin:0 auto 26px;padding:8px max(3vw,18px);width:100%;box-sizing:border-box}#ig h3{font:400 clamp(24px,3vw,32px)/1.1 Georgia,"Iowan Old Style",serif;margin:0 0 12px}#ig .igp{color:var(--mute);margin:0 0 16px;max-width:70ch;line-height:1.5}
+#vBody{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:28px;align-items:start;max-width:1500px;margin:0 auto;padding:0 max(3vw,18px);width:100%;box-sizing:border-box}
+#vMain{min-width:0}#vMain #vCatsWrap{padding:6px 0 14px;max-width:none}#vMain #vGrid{grid-template-columns:repeat(2,minmax(0,1fr));padding:10px 0 20px;max-width:none}
+#ig{margin:8px 0 26px;padding:16px;box-sizing:border-box;border:1px solid var(--gilt);border-radius:14px;background:linear-gradient(160deg,rgba(176,141,60,.16),rgba(255,255,255,.03));box-shadow:0 10px 26px rgba(0,0,0,.35)}#ig .igp{color:var(--mute);margin:0 0 12px;line-height:1.5;font-size:14px}
+#ig .igbar{flex-direction:column;align-items:stretch}#ig .igbar .btn{width:100%;justify-content:center}#ig .igbtn .btn{flex:1 1 100%}#ig .igrow{grid-template-columns:1fr}
 .igbar{display:flex;gap:10px 12px;flex-wrap:wrap;align-items:center}#ig .igbar .igp{margin:0;flex:1 1 300px;font-size:14.5px}#igMore[aria-expanded=true]{border-color:var(--gilt)}#igMore[aria-expanded=true] .car{display:inline-block;transform:rotate(180deg)}#igMore.set{border-color:var(--gilt)}
 #igBox{margin-top:14px;padding:16px;border:1px solid var(--line);border-radius:12px;background:rgba(255,255,255,.03)}#igBox[hidden]{display:none}
 #vCatsWrap{max-width:1500px;margin:0 auto;padding:6px max(3vw,18px) 14px;width:100%;box-sizing:border-box}#vCatsWrap h3{font:400 clamp(22px,2.6vw,28px)/1.1 Georgia,"Iowan Old Style",serif;margin:0 0 12px}
@@ -595,7 +598,9 @@ body.showVisit #visit{display:flex}
 .gvt{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px}
 .gvt span{flex:1 0 82px;max-width:128px;height:84px;border-radius:4px;background:#241f17 center/cover}
 @media(max-width:1100px){#vGrid{grid-template-columns:repeat(2,minmax(0,1fr))}#vHero{grid-template-columns:1fr}.vmos{height:180px}}
-@media(max-width:640px){#vGrid{grid-template-columns:1fr}.gvh,.gvrooms{padding-left:18px;padding-right:18px}}
+@media(max-width:900px){#vBody{grid-template-columns:1fr;gap:0}#ig{order:-1;margin:0 0 14px;padding:12px}#ig .igbar{flex-direction:row}#ig .igbar .btn{flex:1 1 0;min-width:0}}
+#ig .igmsg:empty{display:none}
+@media(max-width:640px){#vGrid,#vMain #vGrid{grid-template-columns:1fr}.gvh,.gvrooms{padding-left:18px;padding-right:18px}}
 </style>
 <style id="uiPhone">
 #lcTog{position:absolute;left:12px;top:12px;z-index:3;min-height:44px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:rgba(20,17,13,.85);color:var(--ink);font-size:14px;font-weight:600}
@@ -756,6 +761,22 @@ header .btn{white-space:nowrap}#tabs{flex:none}
 .tile .gbadge .gr{fill:#d4ab55}.tile .gbadge .gb{fill:#1b1812;stroke:#d4ab55;stroke-width:1.6}.tile .gbadge .gc{stroke:#d4ab55;stroke-width:2.6;stroke-linecap:round;fill:none}
 .tile .gbadge text{fill:#f6e6b4;font:700 14px/1 "Instrument Sans",system-ui,sans-serif}
 .tile .gbadge~.mineb{top:44px}
+
+/* bigger results line, spinning counter, favourite-all */
+#count{font-size:19px;line-height:1.35;color:var(--ink)}
+#count .cnum{font-size:26px;font-weight:700;color:var(--gilt);font-variant-numeric:tabular-nums;display:inline-block;min-width:1ch;margin-right:.25em}
+#favAll{min-height:40px;font-size:16px;padding:0 16px;cursor:pointer;border:1.5px solid var(--gilt);color:var(--gilt);background:transparent;border-radius:999px;white-space:nowrap}
+#favAll[hidden]{display:none}
+#favAll .cnum{font-weight:700;font-variant-numeric:tabular-nums;margin:0 .3em}#favAll{gap:0}
+#favAll:hover,#favAll.on{background:var(--gilt);color:#1a140a}
+.tile b{font-size:16px!important}.tile small{font-size:14.5px}
+@media (max-width:700px){
+ #countRow{flex-wrap:wrap;align-items:center;gap:6px 10px}
+ #countRow #favAll{display:inline-flex!important;align-items:center;font-size:14.5px;min-height:38px;padding:0 12px}
+ #count{font-size:15.5px;white-space:normal!important;overflow:visible!important;text-overflow:clip!important;flex:1 1 100%}
+ #count .cnum{font-size:21px}
+ .tile b{font-size:14.5px!important}.tile small{font-size:13px}
+}
 </style>
 <div id="app">
  <header>
@@ -769,15 +790,18 @@ header .btn{white-space:nowrap}#tabs{flex:none}
  </header>
  <main>
   <section id="visit" aria-label="Visit galleries">
-   <div id="vHero"><div class="vtxt"><span class="vk">makeyourown.gallery presents</span><h2>Step inside a gallery</h2><p>Thirty imaginary galleries, each hung with real public-domain paintings at their true sizes. Walk through one, or have a new one made for you below.</p></div><div class="vmos" id="vMos" aria-hidden="true"></div></div>
-   <section id="ig" aria-labelledby="igT"><h3 id="igT">Create an instant gallery</h3>
-    <div class="igbar"><button class="btn" id="vSurprise" type="button"><span aria-hidden="true">🎲</span> Surprise me</button><button class="btn" id="igMore" type="button" aria-expanded="false" aria-controls="igBox"><span id="igMoreL">Choose filters</span> <span class="car" aria-hidden="true">▾</span></button><p class="igp">Surprise me makes a random gallery from the whole collection and walks you in. Or choose filters to decide what goes in it.</p></div>
+   <div id="vHero"><div class="vtxt"><span class="vk">makeyourown.gallery presents</span><h2>Step inside a gallery</h2><p>Thirty imaginary galleries, each hung with real public-domain paintings at their true sizes. Walk through one, or have a new one made for you.</p></div><div class="vmos" id="vMos" aria-hidden="true"></div></div>
+   <div id="vBody"><div id="vMain">
+   <section id="vCatsWrap" aria-label="Ready-made galleries"><div class="vcats" id="vCats" role="group" aria-label="Kinds of gallery"></div></section>
+   <div id="vGrid"></div>
+   </div>
+   <aside id="ig" aria-label="Instant gallery">
+    <div class="igbar"><button class="btn" id="vSurprise" type="button"><span aria-hidden="true">🎲</span> Surprise me</button><button class="btn" id="igMore" type="button" aria-expanded="false" aria-controls="igBox"><span id="igMoreL">Choose filters</span> <span class="car" aria-hidden="true">▾</span></button></div>
     <div id="igBox" hidden><p class="igp">Open any list and tick as many choices as you like. Any list left on Surprise Me! is chosen for you. Each list only offers what still fits your other choices.</p>
     <div class="igrow" id="igRow"></div>
     <div class="igcount"><label for="igN">How many paintings?</label><select id="igN"><option>12</option><option selected>24</option><option>36</option><option>48</option><option>72</option><option>96</option></select><small>Up to 96, hung in up to 8 rooms. If fewer match your choices, you get all of those.</small></div>
-    <div class="igbtn"><button class="btn main" type="button" id="igGo">Create and walk through ›</button><button class="btn" type="button" id="igDes">Create and open in my designer</button></div></div><p class="igmsg" id="igMsg" role="status" aria-live="polite"></p></section>
-   <section id="vCatsWrap" aria-labelledby="vCatsT"><h3 id="vCatsT">Or step inside one of our ready-made galleries</h3><div class="vcats" id="vCats" role="group" aria-label="Kinds of gallery"></div></section>
-   <div id="vGrid"></div>
+    <div class="igbtn"><button class="btn main" type="button" id="igGo">Create and walk through ›</button><button class="btn" type="button" id="igDes">Create and open in my designer</button></div></div><p class="igmsg" id="igMsg" role="status" aria-live="polite"></p></aside>
+   </div>
    <p class="vnote">Every gallery here is imaginary. The paintings come from Wikimedia Commons and are in the public domain.</p>
   </section>
   <section id="acct" aria-label="My account"></section>
@@ -805,7 +829,7 @@ header .btn{white-space:nowrap}#tabs{flex:none}
      <div id="tlBox"><svg id="tlSvg" viewBox="0 0 280 40" preserveAspectRatio="none" aria-hidden="true"></svg><input type="range" id="tlA" aria-label="From year"><input type="range" id="tlB" aria-label="To year"></div>
      <div id="tlTicks" aria-hidden="true"></div>
     </div>
-    <div id="countRow"><div id="count">Loading the library…</div></div>
+    <div id="countRow"><div id="count">Loading the library…</div><button id="favAll" class="chip" type="button" hidden></button></div>
     <div id="fsFoot"><button type="button" class="btn" id="fsReset">Reset all</button><button type="button" class="btn main" id="fsApply">Show works</button></div>
    </div>
    <div id="grid"></div>
@@ -1165,6 +1189,15 @@ const nxBtn=(i,n)=>n>1?`<em class="nx" role="button" data-nx="${i}">Next<b>›</
 // ---------- studio: the visitor's own notes, kept in this browser ----------
 let STD={},STUDIO={},SHARED=null,EDIT=null,PLACE=-1;const VIEWSTD=new Set();
 try{STUDIO=JSON.parse(localStorage.getItem("gm-studio")||"{}")||{}}catch(e){STUDIO={}}
+/* Several versions of one painting's notes: key "ID" is the first ("TITLE (my edit)"), "ID~2", "ID~3"... are the others.
+   Only people signed in to an account can add more; without an account there is one version, kept in this browser. */
+const baseOf=k=>String(k).split("~")[0],vnum=k=>{const m=/~(\d+)$/.exec(k);return m?+m[1]:1};
+const vkeys=id=>Object.keys(STUDIO).filter(k=>k===id||k.startsWith(id+"~")).sort((a,b)=>vnum(a)-vnum(b));
+const CURV={};const sk=id=>CURV[id]&&STUDIO[CURV[id]]?CURV[id]:(vkeys(id)[0]||id);
+const hasS=id=>!!STUDIO[id]||vkeys(id).length>0;
+const vname=k=>{const r=BY[baseOf(k)],n=vnum(k);return (r?r.t:"")+(n>1?` (my edit ${n})`:" (my edit)")};
+const signedIn=()=>{try{return !!(window.GMAccount&&GMAccount.user&&GMAccount.user())}catch(e){return false}};
+const nextKey=id=>{const v=vkeys(id);return v.length?id+"~"+(Math.max(...v.map(vnum))+1):id};
 const clampN=(v,a,b,d)=>{v=+v;return Number.isFinite(v)?Math.min(b,Math.max(a,v)):d};
 function cleanStudio(o){if(!o||typeof o!=="object")return null;const str=(v,m)=>String(v??"").replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f]/g,"").slice(0,m);
  const spots=(Array.isArray(o.spots)?o.spots:[]).slice(0,12).map(x=>({x:clampN(x&&x.x,0,1,.5),y:clampN(x&&x.y,0,1,.5),r:clampN(x&&x.r,.015,.3,.06),t:str(x&&x.t,70).trim(),d:str(x&&x.d,600).trim()})).filter(x=>x.t||x.d);
@@ -1172,7 +1205,7 @@ function cleanStudio(o){if(!o||typeof o!=="object")return null;const str=(v,m)=>
 const codeOf=async o=>{const j=JSON.stringify({i:o.id,a:o.about,s:o.spots.map(x=>[x.x,x.y,x.r,x.t,x.d]),n:o.author||""}),b=new TextEncoder().encode(j);
  try{return "z"+b32(await pipe(b,CompressionStream))}catch(e){return "p"+b32(b)}};
 const decodeCode=async c=>{let b=unb32(c.slice(1));if(c[0]==="z")b=await pipe(b,DecompressionStream);const o=JSON.parse(new TextDecoder().decode(b));return{id:String(o.i||""),note:cleanStudio({about:o.a,spots:(o.s||[]).map(x=>({x:x[0],y:x[1],r:x[2],t:x[3],d:x[4]})),author:o.n})}};
-const studioURL=async id=>BASE_URL+"#s-"+await codeOf({id,...STUDIO[id]});
+const studioURL=async id=>BASE_URL+"#s-"+await codeOf({id,...STUDIO[sk(id)]});
 function downloadJSON(name,obj){const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([JSON.stringify(obj,null,1)],{type:"application/json"}));a.download=name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},500)}
 const stamp=()=>new Date().toISOString().slice(0,10);
 const b64Of=b=>new Promise((ok,no)=>{const f=new FileReader();f.onload=()=>ok(f.result);f.onerror=()=>no(f.error);f.readAsDataURL(b)});
@@ -1182,14 +1215,14 @@ async function exportStudio(ids){const st={};for(const id of ids||Object.keys(ST
 async function importStudio(text){let o;try{o=JSON.parse(text)}catch(e){return"That file is not a studio file."}
  if(!o||o.app!=="gallery-maker-studio"||typeof o.studio!=="object")return"That file is not a studio file.";
  let pAdded=0,pSkip=0;
- let added=0,newer=0,kept=0,skipped=0;for(const [id,v] of Object.entries(o.studio||{})){if(!BY[id]){skipped++;continue}const c=cleanStudio(v);if(!c){skipped++;continue}
+ let added=0,newer=0,kept=0,skipped=0;for(const [id,v] of Object.entries(o.studio||{})){if(!BY[baseOf(id)]){skipped++;continue}const c=cleanStudio(v);if(!c){skipped++;continue}
   const mine=STUDIO[id];if(!mine){STUDIO[id]=c;added++}else if(c.t>mine.t){STUDIO[id]=c;newer++}else kept++}
  let fv=0;if(Array.isArray(o.favourites))for(const id of o.favourites)if(BY[id]&&!FAVS.has(id)){FAVS.add(id);fv++}
  saveStudio();saveFavs();for(const id in STUDIO)syncNote(id);return`Imported: ${pAdded?pAdded+" of your paintings, ":""}${added} notes new, ${newer} replaced with the newer copy, ${kept} kept because yours was newer`+(fv?`, ${fv} favourites added`:"")+(skipped?`, ${skipped} skipped`:"")+(pSkip?`, ${pSkip} paintings skipped`:"")+"."}
-function renderSM(msg){const ids=Object.keys(STUDIO).filter(id=>BY[id]).sort((a,b)=>STUDIO[b].t-STUDIO[a].t);
+function renderSM(msg){const ids=Object.keys(STUDIO).filter(id=>BY[baseOf(id)]).sort((a,b)=>STUDIO[b].t-STUDIO[a].t);
  $("smBox").innerHTML=`<h2 id="smT">Backup &amp; restore</h2><p>Your own introductions and hotspots, and your favourites. They are kept in this browser on this device. They stay until you clear this browser's site data, so use <b>Export</b> to keep a copy and to move them to another device. There is no account.</p>
  ${msg?`<p class="hmn">${esc(msg)}</p>`:""}
- <div class="smlist">${ids.length?ids.map(id=>`<div class="smrow"><div><b>${esc(BY[id].t)}</b><small>${esc(BY[id].a||"")} · edited ${esc(new Date(STUDIO[id].t).toLocaleDateString())} · ${STUDIO[id].spots.length} hotspot${STUDIO[id].spots.length===1?"":"s"}</small></div><button type="button" class="btn" data-smopen="${esc(id)}">Open</button><button type="button" class="btn" data-smdel="${esc(id)}" aria-label="Delete">🗑</button></div>`).join(""):`<p class="edhint">Nothing here yet. Open a painting and press “✎ Studio”.</p>`}</div>
+ <div class="smlist">${ids.length?ids.map(id=>`<div class="smrow"><div><b>${esc(vname(id))}</b><small>${esc(BY[baseOf(id)].a||"")} · edited ${esc(new Date(STUDIO[id].t).toLocaleDateString())} · ${STUDIO[id].spots.length} hotspot${STUDIO[id].spots.length===1?"":"s"}</small></div><button type="button" class="btn" data-smopen="${esc(id)}">Open</button><button type="button" class="btn" data-smdel="${esc(id)}" aria-label="Delete">🗑</button></div>`).join(""):`<p class="edhint">Nothing here yet. Open a painting and press “✎ Studio”.</p>`}</div>
  <p>${FAVS.size} favourite${FAVS.size===1?"":"s"} saved.</p>
  <div class="row" style="justify-content:flex-start"><button type="button" class="btn" id="smAddMy">＋ Upload a picture</button><button type="button" class="btn main" id="smExp"${ids.length||FAVS.size||myCount()?"":" disabled"}>⬇ Export everything</button><label class="btn" for="smFile" style="display:inline-flex;align-items:center;cursor:pointer">⬆ Import a file</label><input type="file" id="smFile" accept=".json,application/json" hidden><button type="button" class="btn" id="smClose" style="margin-left:auto">Close</button></div>`}
 function openSM(msg){renderSM(msg);$("sm").classList.add("show")}
@@ -1197,20 +1230,20 @@ function openSM(msg){renderSM(msg);$("sm").classList.add("show")}
 $("sm").addEventListener("click",e=>{const t=e.target;if(t===$("sm")||t.closest("#smClose")){$("sm").classList.remove("show");return}
  if(t.closest("#smExp")){exportStudio();return}
  if(t.closest("#smAddMy")){$("sm").classList.remove("show");openMyUploads();return}
- const o=t.closest("[data-smopen]");if(o){$("sm").classList.remove("show");openLC(o.dataset.smopen,-1);return}
- const d=t.closest("[data-smdel]");if(d){if(!d.dataset.sure){d.dataset.sure=1;d.textContent="Sure?";return}delete STUDIO[d.dataset.smdel];syncNote(d.dataset.smdel);saveStudio();renderSM();renderGrid();updStN()}});
+ const o=t.closest("[data-smopen]");if(o){$("sm").classList.remove("show");CURV[baseOf(o.dataset.smopen)]=o.dataset.smopen;openLC(baseOf(o.dataset.smopen),-1);return}
+ const d=t.closest("[data-smdel]");if(d){if(!d.dataset.sure){d.dataset.sure=1;d.textContent="Sure?";return}delete STUDIO[d.dataset.smdel];syncNote(baseOf(d.dataset.smdel));saveStudio();renderSM();renderGrid();updStN()}});
 $("sm").addEventListener("change",e=>{if(e.target.id!=="smFile"||!e.target.files[0])return;const f=e.target.files[0];if(f.size>80e6){renderSM("That file is too large.");return}
  f.text().then(importStudio).then(m=>{renderSM(m);renderGrid();updStN();if(LC.id)lcRender()})});
 function updStN(){updCol()}
 function saveStudio(){try{updStN();localStorage.setItem("gm-studio",JSON.stringify(STUDIO));if(navigator.storage&&navigator.storage.persist)navigator.storage.persist()}catch(e){toast("This browser would not let the studio save. Use Export to keep a copy.")}}
 const asNote=o=>({about:o.about||"",spots:o.spots,studio:true,src:[],author:o.author||""});
-function noteFor(id){if(EDIT&&EDIT.id===id)return EDIT.draft;if(SHARED&&SHARED.id===id&&!VIEWSTD.has(id))return SHARED.note;if(STUDIO[id]&&!VIEWSTD.has(id)&&!(SHARED&&SHARED.id===id))return asNote(STUDIO[id]);return STD[id]||null}
+function noteFor(id){if(EDIT&&EDIT.id===id)return EDIT.draft;if(SHARED&&SHARED.id===id&&!VIEWSTD.has(id))return SHARED.note;if(hasS(id)&&!VIEWSTD.has(id)&&!(SHARED&&SHARED.id===id))return asNote(STUDIO[sk(id)]);return STD[id]||null}
 function syncNote(id){QN.q=null;if(BY[id])delete BY[id]._c;const n=noteFor(id);if(n)NOTES[id]=n;else delete NOTES[id]}
 function lcInfoHTML(id){const r=BY[id],n=NOTES[id],life=(r.ab||r.ad)?` (${esc(r.ab||"?")}–${esc(r.ad||"?")})`:"";
- const mine=!!STUDIO[id],shared=SHARED&&SHARED.id===id,showing=n&&n.studio&&!EDIT;
- const head=`<h2>${esc(r.t)}</h2><div class="who">${esc(r.a||"Unknown artist")}${life}</div><div class="meta">${esc([r.d,(r.c||[])[0]].filter(Boolean).join(" · "))}</div><div id="lcAct"><button type="button" id="lcFav" aria-pressed="false">♡ Favourite</button><button type="button" id="lcStudio">✎ ${r.u?"Edit notes":mine?"Edit in studio":"Studio"}</button>${r.u?`<button type="button" id="lcMyEdit">🖼 Details</button>`:""}${jOK(r)?`<button type="button" id="lcJig">🧩 Jigsaw</button>`:""}<button type="button" id="lcPrint">🖨 Print</button><button type="button" id="lcShare" aria-haspopup="true">↗ Share</button><div id="shMenu" role="menu"></div></div>`;
+ const mine=hasS(id),vk=vkeys(id),shared=SHARED&&SHARED.id===id,showing=n&&n.studio&&!EDIT;
+ const head=`<h2>${esc(r.t)}</h2><div class="who">${esc(r.a||"Unknown artist")}${life}</div><div class="meta">${esc([r.d,(r.c||[])[0]].filter(Boolean).join(" · "))}</div><div id="lcAct"><button type="button" id="lcFav" aria-pressed="false">♡ Favourite</button><button type="button" id="lcStudio">✎ ${r.u?"Edit notes":mine?"Edit in studio":"Studio"}</button>${r.u?`<button type="button" id="lcMyEdit">🖼 Details</button>`:""}<button type="button" id="lcPrint">🖨 Print</button><button type="button" id="lcShare" aria-haspopup="true">↗ Share</button><div id="shMenu" role="menu"></div></div>`;
  if(EDIT)return head+lcEditorHTML();
- const stud=r.u?"":(mine||shared)?`<div class="stud"><div class="studt">${shared&&!VIEWSTD.has(id)?`Shared studio version${SHARED.note.author?" by "+esc(SHARED.note.author):""}`:mine?"Your studio version":"Standard notes"}</div><p>${shared&&!VIEWSTD.has(id)?"Written by someone else, not the standard notes.":showing?"Written by you. Only you see it unless you share it.":"The standard notes are showing."}</p><div class="seg2"><button type="button" data-view="std" aria-pressed="${!showing}">Standard notes</button><button type="button" data-view="mine" aria-pressed="${!!showing}">${shared&&!mine?"Shared version":"Your version"}</button></div>${shared&&!mine&&showing?`<button type="button" class="stbtn" data-savesh="1">Save a copy to my studio</button>`:""}</div>`:"";
+ const stud=r.u?"":(mine||shared)?`<div class="stud"><div class="studt">${shared&&!VIEWSTD.has(id)?`Shared studio version${SHARED.note.author?" by "+esc(SHARED.note.author):""}`:mine?esc(vname(sk(id))):"Standard notes"}</div><p>${shared&&!VIEWSTD.has(id)?"Written by someone else, not the standard notes.":showing?"Written by you. Only you see it unless you share it.":"The standard notes are showing."}</p><div class="seg2"><button type="button" data-view="std" aria-pressed="${!showing}">Standard notes</button><button type="button" data-view="mine" aria-pressed="${!!showing}">${shared&&!mine?"Shared version":"Your version"}</button></div>${vk.length>1?`<div class="seg2 vers">${vk.map(k=>`<button type="button" data-ver="${esc(k)}" aria-pressed="${sk(id)===k}">${vnum(k)>1?"My edit "+vnum(k):"My edit"}</button>`).join("")}</div>`:""}${shared&&!mine&&showing?`<button type="button" class="stbtn" data-savesh="1">Save a copy to my studio</button>`:""}</div>`:"";
  const scn=r.u?`<p class="scn">🖼 One of your uploads. Only you can see it, and a link to your gallery does not carry it.</p>`:r.sc?`<p class="scn">🗿 A sculpture, shown from the front. The markers point to features of the figure as seen from this side; in a gallery room you can walk all the way round it in 3D.</p>`:"";
  return head+scn+stud+(n?(n.about?`<div class="about">${n.about.split("\n").map(p=>`<p>${esc(p)}</p>`).join("")}</div>`:"")+(n.spots.length?`<h3>Details: click one, or a marker on the painting</h3><div class="dl">${n.spots.map((sp,i)=>`<button data-i="${i}"><i>${i+1}</i><div><b>${esc(sp.t||"Hotspot "+(i+1))}</b><span>${esc(sp.d)}${nxBtn(i,n.spots.length)}</span></div></button>`).join("")}</div>`:"")+(n.src&&n.src.length?`<div class="det">${srcBlock(n)}</div>`:""):`<p class="lcnone">Zoom in with the mouse wheel, by pinching, or with the + button, and drag to move around. Press “✎ Studio” to add your own notes and hotspots.</p>`)}
 function lcMarkers(){const n=NOTES[LC.id];
@@ -1228,15 +1261,15 @@ function openLC(id,spot){const r=BY[id];if(!r)return;if(!NOTESOK){whenNotes().th
  $("lcInfo").innerHTML=lcInfoHTML(id);lcMarkers();lcNavUpd();
  $("lc").classList.add("show");setSpots(SPOTS);lcLayout();lcFit(false);$("lcRing").classList.remove("show");if(spot>=0)setTimeout(()=>lcSel(spot),60);else LC.sel=-1;$("lcX").focus()}
 function lcEditorHTML(){const d=EDIT.draft;
- return `<div class="edit"><div class="studt">Studio: your own version</div><p>Your changes are saved in this browser. The standard notes are never changed.</p>
+ return `<div class="edit"><div class="studt">Studio: ${EDIT.key?esc(vname(EDIT.key)):"your own version"}</div><p>${signedIn()?"Your changes are saved to your account (and kept in this browser). The standard notes are never changed.":"Your changes are saved in this browser. Sign in to keep several versions in your account. The standard notes are never changed."}</p>
  <label class="ef">Introduction<textarea id="edAbout" rows="7" maxlength="2500" placeholder="Write your own introduction. A blank line starts a new paragraph.">${esc(d.about)}</textarea></label>
  <h3>Your hotspots</h3><div id="edSpots">${d.spots.map(edSpotHTML).join("")||`<p class="edhint">No hotspots yet.</p>`}</div>
  <button type="button" class="stbtn" id="edAdd"${d.spots.length>=12?" disabled":""}>＋ Add a hotspot</button>
  <label class="ef">Your name, shown if you share this <input id="edAuthor" maxlength="40" value="${esc(d.author)}"></label>
- <div class="edbar"><button type="button" class="stbtn main" id="edSave">Save to my studio</button><button type="button" class="stbtn" id="edCancel">Cancel</button>${STUDIO[EDIT.id]?'<button type="button" class="stbtn" id="edDel">Delete my version</button>':""}</div></div>`}
+ <div class="edbar"><button type="button" class="stbtn main" id="edSave">${EDIT.key?"Save changes":"Save to my studio"}</button>${signedIn()&&EDIT.key?'<button type="button" class="stbtn" id="edSaveNew">Save as a new version</button>':""}<button type="button" class="stbtn" id="edCancel">Cancel</button>${EDIT.key?'<button type="button" class="stbtn" id="edDel">Delete this version</button>':""}</div></div>`}
 function edSpotHTML(sp,i){return `<div class="edspot" data-i="${i}"><div class="edh"><i>${i+1}</i><input class="edt" maxlength="70" placeholder="Title" value="${esc(sp.t)}" aria-label="Hotspot ${i+1} title"><button type="button" data-place="${i}" class="${PLACE===i?"on":""}">${PLACE===i?"Click the painting…":"📍 Place"}</button><button type="button" data-del="${i}" aria-label="Delete hotspot ${i+1}">✕</button></div><textarea class="edd" rows="3" maxlength="600" placeholder="What should visitors know about this spot?">${esc(sp.d)}</textarea><label class="edr">Size <input type="range" class="edrg" min="0.02" max="0.25" step="0.005" value="${sp.r}"></label></div>`}
-function lcEdit(){const id=LC.id,base=STUDIO[id]||STD[id]||{about:"",spots:[]};
- EDIT={id,draft:{about:base.about||"",spots:(base.spots||[]).map(x=>({x:x.x,y:x.y,r:x.r,t:x.t||"",d:x.d||""})),author:(STUDIO[id]&&STUDIO[id].author)||(()=>{try{return localStorage.getItem("gm-studio-name")||""}catch(e){return""}})(),studio:true,src:[]}};
+function lcEdit(){const id=LC.id,ek=hasS(id)?sk(id):null,base=STUDIO[ek]||STD[id]||{about:"",spots:[]};
+ EDIT={id,key:ek,draft:{about:base.about||"",spots:(base.spots||[]).map(x=>({x:x.x,y:x.y,r:x.r,t:x.t||"",d:x.d||""})),author:(STUDIO[ek]&&STUDIO[ek].author)||(()=>{try{return localStorage.getItem("gm-studio-name")||""}catch(e){return""}})(),studio:true,src:[]}};
  PLACE=-1;syncNote(id);lcRender();lcSel(-1)}
 function lcEdRefresh(keepEditor){const sc=$("lcSide").scrollTop;if(keepEditor)lcRender();else lcMarkers();$("lcSide").scrollTop=sc;if(!keepEditor)lcApply(false);$("lc").classList.toggle("placing",PLACE>=0)}
 function lcEdEnd(){EDIT=null;PLACE=-1;$("lc").classList.remove("placing");syncNote(LC.id);lcRender();lcSel(-1)}
@@ -1246,17 +1279,17 @@ $("lcInfo").addEventListener("input",e=>{if(!EDIT)return;const t=e.target,sp=t.c
  if(t.classList.contains("edt")||t.classList.contains("edd"))lcEdRefresh(false)});
 $("lcInfo").addEventListener("click",e=>{const t=e.target;
  if(t.closest("#lcStudio")){lcMin(false);if(!EDIT)lcEdit();return}
- if(t.closest("#lcJig")){const id=LC.id;closeLC();setTab("games");openGame("jigsaw",id);return}
+ const vv=t.closest("[data-ver]");if(vv){const id=LC.id;CURV[id]=vv.dataset.ver;VIEWSTD.delete(id);syncNote(id);lcRender();lcSel(-1);return}
  const v=t.closest("[data-view]");if(v){const id=LC.id;if(v.dataset.view==="std")VIEWSTD.add(id);else VIEWSTD.delete(id);syncNote(id);lcRender();lcSel(-1);return}
- if(t.closest("[data-savesh]")){const id=LC.id,o=cleanStudio(Object.assign({},SHARED.note,{t:Date.now()}));if(o){STUDIO[id]=o;saveStudio();SHARED=null;VIEWSTD.delete(id);syncNote(id);lcRender();toast("Saved to your studio");renderGrid()}return}
+ if(t.closest("[data-savesh]")){const id=LC.id,o=cleanStudio(Object.assign({},SHARED.note,{t:Date.now()}));if(o){const nk=signedIn()?nextKey(id):sk(id);STUDIO[nk]=o;CURV[id]=nk;saveStudio();SHARED=null;VIEWSTD.delete(id);syncNote(id);lcRender();toast("Saved to your studio");renderGrid()}return}
  if(!EDIT)return;const d=EDIT.draft;
  if(t.closest("#edAdd")){if(d.spots.length>=12)return;d.spots.push({x:.5,y:.5,r:.06,t:"",d:""});PLACE=d.spots.length-1;lcEdRefresh(true);lcSel(-1);toast("Click the painting where this hotspot goes");return}
  const pl=t.closest("[data-place]");if(pl){PLACE=PLACE===+pl.dataset.place?-1:+pl.dataset.place;lcEdRefresh(true);if(PLACE>=0)toast("Click the painting where this hotspot goes");return}
  const dl=t.closest("[data-del]");if(dl){d.spots.splice(+dl.dataset.del,1);PLACE=-1;lcEdRefresh(true);return}
  if(t.closest("#edCancel")){lcEdEnd();return}
- if(t.closest("#edDel")){const b=t.closest("#edDel");if(!b.dataset.sure){b.dataset.sure=1;b.textContent="Sure? Press again";return}delete STUDIO[EDIT.id];saveStudio();VIEWSTD.delete(EDIT.id);lcEdEnd();toast("Your version was deleted");renderGrid();return}
- if(t.closest("#edSave")){const id=EDIT.id,o=cleanStudio(d);try{localStorage.setItem("gm-studio-name",(d.author||"").slice(0,40))}catch(x){}
-  if(!o){toast("Add some text or a hotspot first.");return}STUDIO[id]=o;saveStudio();VIEWSTD.delete(id);lcEdEnd();toast("Saved to your studio");renderGrid()}});
+ if(t.closest("#edDel")){const b=t.closest("#edDel");if(!b.dataset.sure){b.dataset.sure=1;b.textContent="Sure? Press again";return}delete STUDIO[EDIT.key];delete CURV[EDIT.id];saveStudio();VIEWSTD.delete(EDIT.id);lcEdEnd();toast("That version was deleted");renderGrid();return}
+ if(t.closest("#edSave,#edSaveNew")){const id=EDIT.id,asNew=!!t.closest("#edSaveNew"),o=cleanStudio(d);try{localStorage.setItem("gm-studio-name",(d.author||"").slice(0,40))}catch(x){}
+  if(!o){toast("Add some text or a hotspot first.");return}const key=asNew?nextKey(id):(EDIT.key||id);STUDIO[key]=o;CURV[id]=key;saveStudio();VIEWSTD.delete(id);lcEdEnd();toast(asNew?"Saved as "+vname(key):"Saved to your studio");renderGrid()}});
 {let dn=null;const st=$("lcStage");st.addEventListener("pointerdown",e=>{dn={x:e.clientX,y:e.clientY}},true);
  st.addEventListener("click",e=>{if(!EDIT||PLACE<0||!dn||Math.hypot(e.clientX-dn.x,e.clientY-dn.y)>6||e.target.closest("#lcTools,#lcHang,#lcMagG,#lcTog,#lcNav,.lclab"))return;
   const r=$("lcImg").getBoundingClientRect(),sp=EDIT.draft.spots[PLACE];if(!sp)return;if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)return;
@@ -1267,7 +1300,7 @@ $("lcX").onclick=closeLC;
 const paintURL=id=>BASE_URL+"#p-"+encodeURIComponent(id);
 function printSheet(id){const r=BY[id],n=NOTES[id];if(!r)return;let el=$("printSheet");if(!el){el=document.createElement("div");el.id="printSheet";document.body.appendChild(el)}
  const life=(r.ab||r.ad)?` (${esc(r.ab||"?")}–${esc(r.ad||"?")})`:"",meta=[r.d,(r.c||[])[0],(r.md||[]).join(", "),size(r)].filter(Boolean).join(" · ");
- const about=n?n.about.split("\n").map(p=>`<p>${esc(p)}</p>`).join(""):"",spots=n?n.spots:[];
+ const about=n?n.about.split("\n").map(p=>`<p>${esc(p)}</p>`).join(""):"",spots=n&&SPOTS?n.spots:[];   // the printout follows the Details/Markers switch: off means no numbered markers and no numbered list
  const chars=(n?n.about.length:0)+spots.reduce((a,x)=>a+x.t.length+x.d.length,0),fs=chars>3600?8.2:chars>2800?9:10;
  const srcs=n&&n.src?n.src.filter(x=>x[1].startsWith("https://")).map(x=>esc(x[0])).join("; "):"";
  imgURL(id).then(u=>{const src=u||"img/"+id+".jpg";
@@ -1280,7 +1313,7 @@ function printSheet(id){const r=BY[id],n=NOTES[id];if(!r)return;let el=$("printS
   const im=el.querySelector("img"),go=()=>{setTimeout(()=>window.print(),150)};if(im.complete)go();else{im.onload=go;im.onerror=go}})}
 function shMenu(id){const r=BY[id],t=`${r.t}, ${r.a||"unknown artist"}`,u=paintURL(id),eu=encodeURIComponent(u),et=encodeURIComponent(t),m=BASE_URL+(r.img||"img/"+id+".jpg");
  if(r.u)return `<p class="shn">Your uploads are private to you for now, so they cannot be shared.</p>`;
- return (STUDIO[id]?`<button type="button" data-sh="studio">Copy link to my studio version</button><button type="button" data-sh="studiofile">Download my studio version (file)</button>`:"")+(navigator.share?`<button type="button" data-sh="native">Share…</button>`:"")+`<button type="button" data-sh="copy">Copy link</button>
+ return (hasS(id)?`<button type="button" data-sh="studio">Copy link to my studio version</button><button type="button" data-sh="studiofile">Download my studio version (file)</button>`:"")+(navigator.share?`<button type="button" data-sh="native">Share…</button>`:"")+`<button type="button" data-sh="copy">Copy link</button>
  <a target="_blank" rel="noopener" href="https://bsky.app/intent/compose?text=${encodeURIComponent(t+" "+u)}">Bluesky</a>
  <a target="_blank" rel="noopener" href="https://twitter.com/intent/tweet?text=${et}&url=${eu}">X (Twitter)</a>
  <a target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u=${eu}">Facebook</a>
@@ -1293,7 +1326,7 @@ $("lcInfo").addEventListener("click",e=>{if(!LC.id)return;const id=LC.id;
  if(e.target.closest("#lcShare")){e.stopPropagation();const m=$("shMenu");if(m.classList.contains("show")){m.classList.remove("show");return}m.innerHTML=shMenu(id);m.classList.add("show");return}
  const b=e.target.closest("[data-sh]");if(b){const r=BY[id],u=paintURL(id);$("shMenu").classList.remove("show");
   if(b.dataset.sh==="studio"){studioURL(id).then(u=>{(navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(()=>toast(u.length>6000?"Link copied, but it is very long. Sharing the file may work better.":"Link to your studio version copied")).catch(()=>prompt("Copy this link",u))});return}
-  if(b.dataset.sh==="studiofile"){exportStudio([id]);return}
+  if(b.dataset.sh==="studiofile"){exportStudio([sk(id)]);return}
   if(b.dataset.sh==="native"){navigator.share({title:r.t,text:`${r.t}, ${r.a||""}`,url:u}).catch(()=>{})}
   else{(navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(()=>toast("Link copied")).catch(()=>{$("shMenu").classList.remove("show");prompt("Copy this link",u)})}}},true);
 document.addEventListener("pointerdown",e=>{if(!e.target.closest("#lcAct")){const m=$("shMenu");if(m)m.classList.remove("show")}});
@@ -1391,7 +1424,7 @@ function sxSetLock(uid){try{if(uid)localStorage.setItem("gm-safe-lock",uid);else
 function sxAdopt(){const A=window.GMAcct,u=A&&A.user;if(!u)return;const on=!!(u.user_metadata&&u.user_metadata.safe_lock),own=sxLockOwner();if(on&&own!==u.id)sxSetLock(u.id);else if(!on&&own===u.id){sxSetLock(null);toast("Safe search is no longer locked")}}
 window.addEventListener("gm-account",sxAdopt);
 function setSafe(v,quiet){if(!v&&sxLockOwner()){toast("Safe search is locked on. The person who set the lock can unlock it in My account.");return}SAFE=!!v;try{localStorage.setItem("gm-safe",SAFE?"on":"off")}catch(e){}updSafe();if(typeof renderFilters==="function"&&LIB.length){renderFilters();renderGrid(true);renderStarters();renderVisit();if(typeof apRender==="function"&&$("apGrid")&&$("addp")&&$("addp").classList.contains("show")){apFilters();apRender()}}if(!quiet)toast(SAFE?"Safe search is on. Nudity and explicit works are hidden.":"Safe search is off.")}
-const pass={sx:r=>sxOK(r.id),notes:r=>!F.notes||!!STUDIO[r.id],my:r=>!F.my||r.u,ty:r=>!F.ty.length||F.ty.includes(r.ty),fav:r=>!F.fav||FAVS.has(r.id),mv:r=>!F.mv.length||F.mv.some(m=>r.m.includes(m)),ar:r=>!F.ar.length||F.ar.includes(r.a),co:r=>!F.co.length||F.co.includes(r.co||"Unknown"),kw:r=>!F.kw.length||F.kw.some(k=>r.k.includes(k)),yr:r=>(F.y0===null||r.yr>=F.y0)&&(F.y1===null||r.yr<=F.y1),det:r=>!F.det||!!NOTES[r.id],mine:r=>!F.mine||roomOfItem(r.id)>=0,q:r=>!F.q||sn(r).includes(norm(F.q))||tyOfQuery(F.q).includes(r.ty)||!!qNote(r)};
+const pass={sx:r=>sxOK(r.id),notes:r=>!F.notes||hasS(r.id),my:r=>!F.my||r.u,ty:r=>!F.ty.length||F.ty.includes(r.ty),fav:r=>!F.fav||FAVS.has(r.id),mv:r=>!F.mv.length||F.mv.some(m=>r.m.includes(m)),ar:r=>!F.ar.length||F.ar.includes(r.a),co:r=>!F.co.length||F.co.includes(r.co||"Unknown"),kw:r=>!F.kw.length||F.kw.some(k=>r.k.includes(k)),yr:r=>(F.y0===null||r.yr>=F.y0)&&(F.y1===null||r.yr<=F.y1),det:r=>!F.det||!!NOTES[r.id],mine:r=>!F.mine||roomOfItem(r.id)>=0,q:r=>!F.q||sn(r).includes(norm(F.q))||tyOfQuery(F.q).includes(r.ty)||!!qNote(r)};
 const PK=Object.keys(pass);
 const matches=r=>PK.every(k=>pass[k](r));
 const listWithout=ex=>LIB.filter(r=>PK.every(k=>k===ex||pass[k](r)));
@@ -1562,13 +1595,37 @@ function recRank(list){const terms=F.rec.terms,res=RECINFO=new Map(),res2=[];
   if(hits.length){sc+=hits.length*hits.length*4;res.set(r.id,hits);res2.push([r,sc])}}
  res2.sort((a,b)=>b[1]-a[1]||a[0].yr-b[0].yr);F.rec.found=res2.length;return res2.slice(0,F.rec.n).map(x=>x[0])}
 let RECINFO=new Map();
+let CNT_RAF=0,CNT_LAST=null;
+function spinTo(n){const els=document.querySelectorAll(".cnum");cancelAnimationFrame(CNT_RAF);
+ const fin=String(n);const still=matchMedia("(prefers-reduced-motion: reduce)").matches;
+ const put=t=>els.forEach(e=>e.textContent=t);
+ if(still||CNT_LAST===null||!els.length){CNT_LAST=n;put(fin);return}
+ CNT_LAST=n;const T=2500,t0=performance.now();
+ const step=now=>{const t=Math.min(1,(now-t0)/T);
+  // digits lock in from the left, one after another; the rest keep spinning
+  const locked=Math.floor(Math.pow(t,.7)*(fin.length+1));
+  let out="";for(let i=0;i<fin.length;i++)out+=i<locked||t>=1?fin[i]:String(Math.floor(Math.random()*10));
+  put(out);if(t<1)CNT_RAF=requestAnimationFrame(step);else put(fin)};
+ CNT_RAF=requestAnimationFrame(step)}
+function setCount(n,rest){const c=$("count");
+ c.innerHTML=`<b class="cnum">${n}</b>${esc(rest)}`;
+ const b=$("favAll");if(b){if(!n){b.hidden=true}else{b.hidden=false;const all=gridList.every(r=>FAVS.has(r.id));
+  b.dataset.mode=all?"un":"add";b.classList.toggle("on",all);
+  b.innerHTML=`${all?"♥ Remove all":"♡ Favourite all"} <b class="cnum">${n}</b> ${n===1?"work":"works"}`}}
+ spinTo(n)}
+function favAllShown(){if(!gridList.length)return;const all=gridList.every(r=>FAVS.has(r.id));let n=0;
+ for(const r of gridList){if(all){if(FAVS.delete(r.id))n++}else if(!FAVS.has(r.id)){FAVS.add(r.id);n++}}
+ saveFavs();toast(all?`Removed ${n} work${n===1?"":"s"} from your favourites`:`Added ${n} work${n===1?"":"s"} to your favourites`);
+ document.querySelectorAll("#grid .tile").forEach(t=>{const on=FAVS.has(t.dataset.id),f=t.querySelector(".fav");if(f){f.classList.toggle("on",on);f.textContent=on?"♥":"♡";f.setAttribute("aria-pressed",on)}});
+ updFavBtn();updCol();if(F.fav)refresh();else{const b=$("favAll"),m=gridList.every(r=>FAVS.has(r.id));if(b){b.dataset.mode=m?"un":"add";b.classList.toggle("on",m);b.innerHTML=`${m?"♥ Remove all":"♡ Favourite all"} <b class="cnum">${gridList.length}</b> ${gridList.length===1?"work":"works"}`;b.querySelector(".cnum").textContent=gridList.length}}}
+document.addEventListener("click",e=>{if(e.target.closest("#favAll"))favAllShown()});
 function renderGrid(reset){updCol();galMap();
  gridList=LIB.filter(matches);if(F.rec)gridList=recRank(gridList);else{RECINFO=new Map();gridList=orderList(gridList);if(F.q&&NOTESOK)gridList=qOrder(gridList)}
  $("recMsg").textContent=F.rec?(gridList.length?`Showing the best ${gridList.length} of ${F.rec.found} painting${F.rec.found===1?"":"s"} that mention ${F.rec.terms.map(t=>"“"+t+"”").join(", ")}. Matching more of your words ranks higher. Clear the commas to search normally.`:"Nothing matches those words with the filters you have set. Try other words or press Reset."):"";const g=$("grid");
  if(reset){gridN=CHUNK;g.scrollTop=0}else gridN=Math.max(gridN,CHUNK);
  gridN=Math.min(gridN,gridList.length);const st=g.scrollTop;
  const bits=[];if(F.notes)bits.push("works you have written notes for");if(F.mine)bits.push("works in your gallery");if(F.my)bits.push("your uploads");if(F.ty.length)bits.push(F.ty.join(" or ").toLowerCase());if(F.fav)bits.push("your favourites");if(F.rec)bits.unshift(`best matches for “${F.rec.terms.join(", ")}”`);if(F.q)bits.push(`matching “${F.q}”`);if(F.mv.length)bits.push(F.mv.map(mvName).join(" or "));if(F.ar.length)bits.push(F.ar.map(artLabel).join(" or "));if(F.co.length)bits.push(F.co.join(" or "));if(F.kw.length)bits.push(F.kw.join(" or "));if(F.y0!==null||F.y1!==null)bits.push($("tlTxt").textContent);
- $("count").textContent=`${gridList.length} work${gridList.length===1?"":"s"}`+(bits.length?" · "+bits.join(" · "):"");
+ setCount(gridList.length,(gridList.length===1?" work":" works")+(bits.length?" · "+bits.join(" · "):""));
  fsUpd();
  g.innerHTML=gridList.slice(0,gridN).map(tileHTML).join("")||`<div class="empty" style="grid-column:1/-1">No works match. Try loosening a filter, or press “All”.</div>`;g.scrollTop=st}
 $("grid").addEventListener("scroll",()=>{const g=$("grid");if(gridN<gridList.length&&g.scrollTop+g.clientHeight>g.scrollHeight-700){const a=gridN;gridN=Math.min(gridList.length,gridN+CHUNK);g.insertAdjacentHTML("beforeend",gridList.slice(a,gridN).map(tileHTML).join(""))}},{passive:true});
@@ -1799,7 +1856,7 @@ function renderVisit(){
  $("vMos").innerHTML=mos.slice(0,8).map(id=>id?thSp(id):"").join("");
  renderIG();
  $("vGrid").innerHTML=STARTERS.map((g,i)=>({g,i})).filter(x=>VCAT==="All"||(VCAT==="♥ Favourites"?FAVG.has(x.g.title):x.g.cat===VCAT)).map(({g,i})=>{const ids=g.rooms.flatMap(r=>r.items).filter(id=>BY[id]&&sxOK(id)),good=ids.filter(mosOK),pool=good.length>=3?good:ids,n=Math.floor(pool.length/3),pick=[pool[0],pool[n],pool[2*n]];
-  return `<button class="vgc" type="button" data-g="${i}" style="--ac:${g.accent||"#8a5a2b"}"><div class="gcimg">${pick.map(thSp).join("")}</div><div class="vgcb"><span class="gck">${FAVG.has(g.title)?"♥ ":""}${esc(g.cat||"")}</span><h3>${esc(g.title)}</h3><p>${esc(g.strap||"")}</p><div class="gcm"><span>${g.rooms.length} room${g.rooms.length>1?"s":""} · ${ids.length} paintings</span><b>Step inside ›</b></div></div></button>`}).join("");
+  return `<button class="vgc" type="button" data-g="${i}" style="--ac:${g.accent||"#8a5a2b"}"><div class="gcimg">${pick.map(thSp).join("")}</div><div class="vgcb"><span class="gck">${FAVG.has(g.title)?"♥ ":""}${esc(g.cat||"")}${window.GMFavs&&GMFavs.count(g.title)?" · ♥ "+GMFavs.count(g.title):""}</span><h3>${esc(g.title)}</h3><p>${esc(g.strap||"")}</p><div class="gcm"><span>${g.rooms.length} room${g.rooms.length>1?"s":""} · ${ids.length} paintings</span><b>Step inside ›</b></div></div></button>`}).join("");
  window.GMMembership&&GMMembership.afterVisit&&GMMembership.afterVisit()}
 $("vCats").onclick=e=>{const b=e.target.closest("[data-vc]");if(!b)return;VCAT=b.dataset.vc;renderVisit()};
 /* Link to a ready-made gallery: /gallery/<slug>/ (a small page that shows a preview card, then opens #v-<slug>). Same slug rule as scripts/build_share_cards.py. */
@@ -1849,18 +1906,6 @@ const IGMIN=14;
 function igResolve(all){const sel=Object.assign({},IGS);if(all)for(const k in sel)sel[k]="~";const free=igShuffle(IGF.map(f=>f[0]).filter(k=>sel[k]==="~")),fixed=IGF.some(([k])=>sel[k]&&sel[k]!=="~"),maxR=fixed?1:3;let used=0;
  for(const k of free){sel[k]="";if(used>=maxR)continue;const o=igOptions(k,Object.assign({},sel,{[k]:""})).filter(x=>x[2]>=IGMIN);if(!o.length)continue;const pick=igRand(o);sel[k]=[pick[0]];used++}
  for(const k in sel)if(sel[k]==="~")sel[k]="";return sel}
-// A short information board for one room of an instant gallery. It is assembled in the browser from the works' own details (dates, artists, movements) and the existing notes, with no AI call: what the room holds, what ties it together and one picture to start with.
-function roomBoard(items,why){const its=items.map(id=>BY[id]).filter(Boolean),n=its.length;if(!n)return"";
- const cnt=f=>{const c={};for(const r of its)for(const k of [].concat(f(r)||[]))if(k)c[k]=(c[k]||0)+1;return Object.entries(c).sort((x,y)=>y[1]-x[1])},words=t=>t.trim().split(/\s+/).length,first=t=>{const m=String(t||"").trim().match(/^.*?[.!?](?=\s+[A-Z"'(‘“]|$)/);return m?m[0]:""};
- const ys=its.map(r=>Math.round(r.yr)).filter(Boolean).sort((a,b)=>a-b),span=!ys.length?"":ys[0]===ys[ys.length-1]?` from ${ys[0]}`:` made between ${ys[0]} and ${ys[ys.length-1]}`;
- const art=cnt(r=>r.a&&r.a!=="Unknown artist"?r.a:null),na=art.length,top=art[0],dom=top&&n>=3&&top[1]>=n*.6;
- let t=`This room holds ${n} work${n>1?"s":""}${span}`+(!na?".":dom&&na>1?`, mostly by ${top[0]}.`:na===1?`, all by ${top[0]}.`:`, by ${na} artists.`);
- t+=why?` They match your choices (${why}) and hang in date order.`:" They were drawn at random and hang in date order.";
- const mv=cnt(r=>(r.m||[]).map(m=>INTROS.alias[m]||m).filter(m=>INTROS.movements[m]))[0],aTxt=dom&&INTROS.artists[top[0]]?first(INTROS.artists[top[0]]):"";
- const ctx=aTxt||(mv&&mv[1]>=n*.5?first(INTROS.movements[mv[0]][1]):"");
- if(ctx&&words(t)+words(ctx)<=60)t+=" "+ctx;
- const area=r=>(+r.w||0)*(+r.h||0),big=its.filter(r=>!r.sc&&area(r)>0).sort((a,b)=>area(b)-area(a))[0],lead=big||its[0],nm=lead.a&&lead.a!=="Unknown artist"?`${lead.a}, `:"";
- return t+"\n\n"+`${big?"The largest picture here is":"Start with"} ${lead.t} (${nm}${lead.y||lead.yr}).`}
 function igBuild(all){const sel=igResolve(all);let L=igList(sel).filter(r=>!r.sc||[].concat(sel.ty).includes("Sculpture"));
  if(L.length<4)return{err:"Too few works match those choices. Try another combination, or set one list back to Surprise Me!."};
  const want=+(($("igN")||{}).value)||24,n=Math.min(L.length,want),per=n>24?12:n>16?8:n>8?Math.ceil(n/2):n;L=igShuffle(L).slice(0,n).sort((a,b)=>a.yr-b.yr);
@@ -1869,10 +1914,12 @@ function igBuild(all){const sel=igResolve(all);let L=igList(sel).filter(r=>!r.sc
  const top=(a,f)=>{const m={};for(const r of a)for(const v of [].concat(f(r)||[]))if(v)m[v]=(m[v]||0)+1;const e=Object.entries(m).sort((x,y)=>y[1]-x[1])[0];return e&&e[1]>=Math.max(2,a.length*.5)?e[0]:null};
  const used=new Set(),names=rooms.map(a=>{let nm=top(a,r=>r.a),q=nm?artLabel(nm).split(",")[0]:null;if(!q||used.has(q)){nm=top(a,r=>r.m[0]);q=nm&&!used.has(nm)?nm:yr(a)}used.add(q);return q});
  const mean=L.reduce((a,r)=>a+r.yr,0)/n,sty=igRand(mean<1750?["ng","louvre","frick"]:mean<1900?["ng","frick","eclectic","louvre"]:["modern","contemporary","scandinavian"]);
- const bits=[];for(const [k,,] of IGF){if(!sel[k])continue;bits.push([].concat(sel[k]).map(v=>k==="yr"?IGERA[+v][0]:v).join(" or "))}
- const title=bits.length?"Instant gallery: "+bits.slice(0,3).join(", "):"Instant gallery: a surprise";
- return{short:L.length<want?L.length:0,g:{title,style:STY[sty]?sty:"ng",hang:"classic",cat:"Instant",accent:"#8a5a2b",blurb:`Made for you just now: ${n} works${bits.length?` chosen from ${bits.slice(0,3).join(", ")}`:" drawn at random from the whole collection"}, hung in date order across ${nr} room${nr>1?"s":""}.`,rooms:rooms.map((a,i)=>({name:names[i],c:i%COLORS.length,items:a.map(r=>r.id),intro:roomBoard(a.map(r=>r.id),bits.filter(b=>b!=="Paintings").slice(0,3).join("; "))}))}}}
-function igRun(mode,all){if(!NOTESOK){whenNotes().then(()=>igRun(mode,all));return}const b=igBuild(all);if(b.err){$("igMsg").textContent=b.err;return}$("igMsg").textContent=b.short?`Only ${b.short} paintings match those choices, so the gallery has all ${b.short}.`:"";
+ // A name only when the choices give a good one (an artist, movement or collection, with the period if one is set). Keywords and types make poor titles, so otherwise the gallery is left unnamed.
+ const one=(k,f)=>{const v=sel[k];return Array.isArray(v)&&v.length&&v.length<=2?v.map(f).join(" and "):""},nmOf=a=>{const [sn,gv]=nameParts(a);return (gv?gv+" ":"")+cap1(sn)};
+ const era=Array.isArray(sel.yr)&&sel.yr.length===1?IGERA[+sel.yr[0]][0].toLowerCase():"",main=one("ar",nmOf)||one("mv",mvName)||one("co",x=>x);
+ const title=main?(era?`${main}, ${era}`:main):"";
+ return{short:L.length<want?L.length:0,g:{title,style:STY[sty]?sty:"ng",hang:"classic",cat:"Instant",accent:"#8a5a2b",blurb:`Made for you just now: ${n} works${main?`, chosen from ${title}`:", drawn from the whole collection"}, hung in date order across ${nr} room${nr>1?"s":""}.`,rooms:rooms.map((a,i)=>({name:names[i],c:i%COLORS.length,items:a.map(r=>r.id)}))}}}
+function igRun(mode,all){if(!NOTESOK){whenNotes().then(()=>igRun(mode,all));return}const b=igBuild(all);if(b.err){$("igMsg").textContent=b.err;return}$("igMsg").textContent="";
  if(all){for(const k in IGS)IGS[k]="~";renderIG()}
  if(mode==="des"){useGallery(b.g,true);return}
  const c=JSON.parse(JSON.stringify(b.g));openWalk(c,"visit");try{sessionStorage.removeItem("gm-walk")}catch(e){}if(MUS.mode!=="off")musStart()}
@@ -2397,7 +2444,7 @@ $("wBlue").onclick=openBlueprint;$("wNextRoom").onclick=()=>{if(W3)W3.nextRoom()
 // favourites from inside the gallery
 const galKey=()=>WG&&(WG.title||"");
 function updWalkFav(){if(!$("walk").classList.contains("show"))return;const id=W3&&W3.viewing&&W3.viewing(),on=!!id&&FAVS.has(id),b=$("wFavP");b.setAttribute("aria-pressed",on);b.textContent=on?"♥ Painting":"♡ Painting";b.dataset.id=id||"";
- const g=$("wFavG"),k=galKey(),gon=!!k&&FAVG.has(k);g.setAttribute("aria-pressed",gon);g.textContent=gon?"♥ Gallery":"♡ Gallery"}
+ const g=$("wFavG"),k=galKey(),gon=!!k&&FAVG.has(k);g.setAttribute("aria-pressed",gon);{const fc=window.GMFavs?GMFavs.count(k):0;g.textContent=(gon?"♥ Gallery":"♡ Gallery")+(fc?" · "+fc:"")}}
 setInterval(updWalkFav,500);
 $("wFavP").onclick=()=>{const id=W3&&W3.viewing&&W3.viewing();if(!id){toast("Face a painting first");return}toggleFav(id);updWalkFav()};
 $("wFavG").onclick=()=>{const k=galKey();if(!k)return;if(FAVG.has(k)){FAVG.delete(k);toast("Removed from your favourite galleries")}else{FAVG.add(k);toast("Added to your favourite galleries")}try{localStorage.setItem("gm-favgal",JSON.stringify([...FAVG]))}catch(e){}updWalkFav();renderVisit()};
@@ -3948,7 +3995,7 @@ window.GMPage={openBackup:()=>openSM(),setTab,starters:()=>STARTERS,by:()=>BY,th
  addUpload:openMyUploads,editUpload(){openMyUploads()},removeUpload(){openMyUploads()},myMax:MY_MAX,
  sent:sentList,sentRemove(i){const l=sentList();l.splice(i,1);sentSave(l)},sentLink:c=>(BASE_URL.startsWith("http")?BASE_URL:"")+"#"+c,
  async sentOpen(c){try{await document.fonts.ready;const g=await unpack(c);if(g.rooms.length)openWalk(g,true)}catch(e){toast("That gallery link could not be opened")}},toast,esc,th,thSp,gname,gcnt,isEmptyG,
- BY:()=>BY,GALS:()=>GALS,AI:()=>AI,STARTERS:()=>STARTERS,FAVS:()=>FAVS,FAVG:()=>FAVG,STUDIO:()=>STUDIO,
+ BY:()=>BY,vname:vname,openNote(k){CURV[baseOf(k)]=k;openLC(baseOf(k),-1)},GALS:()=>GALS,AI:()=>AI,STARTERS:()=>STARTERS,FAVS:()=>FAVS,FAVG:()=>FAVG,STUDIO:()=>STUDIO,
  ready:()=>LIB.length>0&&!!TH[LIB[0].id],
  openGallery(i){setActive(i);setTab("plan")},
  safe:()=>({on:SAFE,owner:sxLockOwner()}),setSafeLock:sxSetLock,showCollection,walkGallery(i){setActive(i);if(!gcnt(G)){toast("Hang a painting in this gallery first.");setTab("plan")}else openWalk(G,false)},
@@ -3958,7 +4005,7 @@ window.GMPage={openBackup:()=>openSM(),setTab,starters:()=>STARTERS,by:()=>BY,th
  openPainting(id){openLC(id,-1)},unfavPainting(id){if(FAVS.has(id))toggleFav(id)},
  openStarter(i){setTab("visit");openGV(i)},openOwnWalk(i){setActive(i);openWalk(G,false)},
  unfavGallery(k){FAVG.delete(k);try{localStorage.setItem("gm-favgal",JSON.stringify([...FAVG]))}catch(e){}renderVisit();toast("Removed from your favourite galleries")},
- deleteNote(id){delete STUDIO[id];syncNote(id);saveStudio();renderGrid();updStN()}};
+ deleteNote(id){delete STUDIO[id];syncNote(baseOf(id));saveStudio();renderGrid();updStN()}};
 renderPlan();
 }
 </script>
@@ -3966,11 +4013,13 @@ renderPlan();
 <script src="account-config.js"></script>
 <script src="account-sync.js"></script>
 <script src="account.js"></script>
+<script src="gallery-favs.js"></script>
 <script src="account-page.js"></script>
 <script src="uploads.js"></script>
 <script src="membership.js"></script>
 <script src="sharenames.js"></script>
 <script src="sharepass.js"></script>
+<script src="my-galleries.js"></script>
 <style id="draft">
 @font-face{font-family:"Nunito";font-style:normal;font-weight:400 800;font-display:swap;src:url(fonts/nunito-latin.woff2) format("woff2")}
 @font-face{font-family:"Patrick Hand";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/patrickhand-latin.woff2) format("woff2")}

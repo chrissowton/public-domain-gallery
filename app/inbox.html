@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Messages | makeyourown.gallery</title>
+<style>
+body{font:16px/1.5 system-ui,sans-serif;max-width:860px;margin:0 auto;padding:20px;background:#12100d;color:#f3ece0}a{color:#d4af57}
+h1{font-size:22px}button{min-height:40px;padding:0 14px;border-radius:8px;border:1px solid #3a342b;background:#1d1a16;color:inherit;font-size:14px;cursor:pointer}
+.m{border:1px solid #3a342b;border-radius:12px;padding:12px 14px;margin:12px 0;background:#1d1a16}.m.done{opacity:.55}
+.sm{font-size:13px;opacity:.7}.k{display:inline-block;padding:1px 10px;border-radius:99px;font-size:12px;font-weight:700;background:#7a5c1a}.k.review{background:#2d5a3a}
+pre{white-space:pre-wrap;font:inherit;margin:8px 0}
+</style></head><body>
+<h1>Messages from the About page</h1>
+<p class="sm">Owner only. Sign in on the <a href="./">main page</a> first. Reviews and messages arrive here; Mark done hides nothing, it only fades the message.</p>
+<div id="app"><p>Loading…</p></div>
+<script src="account-config.js"></script>
+<script>
+"use strict";
+const C = window.GM_ACCOUNT || {}, app = document.getElementById("app");
+const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+let sb;
+(async function () {
+  if (!C.url || !C.anonKey) { app.innerHTML = "<p>Accounts are not configured.</p>"; return; }
+  await new Promise((res, rej) => { const s = document.createElement("script"); s.src = C.lib || "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.0/dist/umd/supabase.js"; s.onload = res; s.onerror = rej; document.head.appendChild(s); });
+  sb = window.supabase.createClient(C.url, C.anonKey, { auth: { flowType: "pkce", persistSession: true, autoRefreshToken: true } });
+  const { data } = await sb.auth.getSession();
+  if (!data.session) { app.innerHTML = '<p>Please <a href="./">sign in on the main page</a> with your owner account, then come back.</p>'; return; }
+  const a = await sb.from("admins").select("user_id").maybeSingle();
+  if (!a.data) { app.innerHTML = "<p>This page is for the site owner only.</p>"; return; }
+  load();
+})();
+async function load() {
+  const q = await sb.from("contact_messages").select("*").order("created_at", { ascending: false }).limit(200);
+  if (q.error) { app.innerHTML = "<p>Could not load: " + esc(q.error.message) + " (has supabase/feedback.sql been run?)</p>"; return; }
+  app.innerHTML = (q.data.length ? "" : "<p>No messages yet.</p>") + q.data.map((m) => `<div class="m ${m.handled_at ? "done" : ""}"><span class="k ${esc(m.kind)}">${esc(m.kind)}</span> <b>${esc(m.name || "No name")}</b> <a href="mailto:${esc(m.email)}">${esc(m.email)}</a><div class="sm">${esc(new Date(m.created_at).toLocaleString())}</div><pre>${esc(m.message)}</pre><button data-id="${m.id}" data-done="${m.handled_at ? 0 : 1}">${m.handled_at ? "Mark not done" : "Mark done"}</button> <button data-del="${m.id}">Delete</button></div>`).join("");
+  app.querySelectorAll("[data-id]").forEach((b) => (b.onclick = async () => { await sb.from("contact_messages").update({ handled_at: b.dataset.done === "1" ? new Date().toISOString() : null }).eq("id", b.dataset.id); load(); }));
+  app.querySelectorAll("[data-del]").forEach((b) => (b.onclick = async () => { if (confirm("Delete this message?")) { await sb.from("contact_messages").delete().eq("id", b.dataset.del); load(); } }));
+}
+</script></body></html>

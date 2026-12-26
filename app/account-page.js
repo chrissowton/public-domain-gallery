@@ -133,7 +133,7 @@
   function notesHTML(ids) {
     const { BY, STUDIO } = D();
     if (!ids.length) return `<div class="ap-empty"><span>No notes yet. Open any painting and press “✎ Studio” to write your own introduction and hotspots.</span><button class="btn" type="button" data-ap="browse">Browse artworks</button></div>`;
-    return `<div class="ap-rows">` + ids.map((id) => `<div class="ap-row"><div><b>${esc(BY[id].t)}</b><small>${esc(BY[id].a || "")} · edited ${esc(new Date(STUDIO[id].t).toLocaleDateString())} · ${plural(STUDIO[id].spots.length, "hotspot")}</small></div><button class="btn sm main" type="button" data-ap="nopen" data-id="${esc(id)}">Open</button><button class="btn sm warn" type="button" data-ap="ndel" data-id="${esc(id)}">Delete</button></div>`).join("") + `</div>`;
+    return `<div class="ap-rows">` + ids.map((id) => `<div class="ap-row"><div><b>${esc(P().vname(id))}</b><small>${esc(BY[id.split("~")[0]].a || "")} · edited ${esc(new Date(STUDIO[id].t).toLocaleDateString())} · ${plural(STUDIO[id].spots.length, "hotspot")}</small></div><button class="btn sm main" type="button" data-ap="nopen" data-id="${esc(id)}">Open</button><button class="btn sm warn" type="button" data-ap="ndel" data-id="${esc(id)}">Delete</button></div>`).join("") + `</div>`;
   }
 
   function uploadsHTML() {
@@ -188,7 +188,7 @@
     const { BY, GALS, FAVS, FAVG, STUDIO } = D();
     const keep = host.scrollTop;
     const favIds = [...FAVS].filter((id) => BY[id]).reverse();
-    const noteIds = Object.keys(STUDIO).filter((id) => BY[id]).sort((x, y) => STUDIO[y].t - STUDIO[x].t);
+    const noteIds = Object.keys(STUDIO).filter((id) => BY[id.split("~")[0]]).sort((x, y) => STUDIO[y].t - STUDIO[x].t);
     const gals = GALS.filter((g) => g && !isEmptyG(g)).length, fg = [...FAVG].length, sentN = P().sent().length;
     const a = A(), lim = a && a.user ? ` of ${a.limit} saved to your account` : "";
     host.innerHTML = `<div class="ap">
@@ -253,7 +253,8 @@ ${backupHTML()}${slotsHTML()}${safeHTML()}${dangerHTML()}</div>`;
       case "rensave": saveRename(i); break;
       case "rencancel": ACC.ren = -1; renderAcctPage(); break;
       case "gdel": if (sure(b)) { p.deleteGallery(i); p.toast("Gallery deleted"); renderAcctPage(); } break;
-      case "fopen": case "nopen": p.openPainting(id); break;
+      case "fopen": p.openPainting(id); break;
+      case "nopen": p.openNote(id); break;
       case "funfav": p.unfavPainting(id); renderAcctPage(); break;
       case "favmore": ACC.favAll = !ACC.favAll; renderAcctPage(); break;
       case "fgopen": {
