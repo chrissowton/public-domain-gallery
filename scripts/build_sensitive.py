@@ -34,3 +34,4 @@ for r in lib:
 out = sorted(set(out) | ADD)
 (root / "app/sensitive.json").write_text(json.dumps(out, separators=(",", ":")))
 print(len(out), "of", len(lib), "works flagged")
+ADD |= {"BEARDI21", "BEARDI31", "BEARDI41", "BEARDI43", "BEARDI27", "BEARDI29", "BEARDI53", "BEARDI44", "BEARDI51", "BEARDI28", "BEARDI24", "BEARDI55", "BEARDI23", "BEARDI18", "BEARDI26", "BEARDI32", "BEARDL16", "BEARDI9", "BEARDI16", "BEARDI17", "BEARDI48", "BEARDL17"}   # Beardsley: nudity, severed heads, flagellation
