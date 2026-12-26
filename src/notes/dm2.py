@@ -12,7 +12,7 @@ sp(0.68,0.35,0.17,"A soldier with a bayonet","He stands over his trophies with h
 sp(0.45,0.82,0.13,"A heap of past regimes","The tags on the pile name 1815, 1830 and 1848. Each stands for a government that ended.")])
 
 N['NGA6395']=dict(src=[["National Gallery of Art: \u00c9quilibre Europ\u00e9en", "https://www.nga.gov/artworks/6395-quilibre-europ-en"]],about="A young woman in a thin, wind-blown dress balances on a large cannonball, arms flung wide and her mouth open in alarm. A fuse trailing from the ball burns with a thread of smoke. The background is a plain horizon, and a handwritten title is below.\nDaumier made the lithograph in 1867, the year of the Paris world fair. Its title is \u00c9quilibre europ\u00e9en, meaning European balance.",spots=[
-sp(0.65,0.15,0.12,"A face in alarm","Her open mouth and streaming hair show her fear. She is drawn in quick, sweeping lines."),
+sp(0.42,0.16,0.12,"A face in alarm","Her open mouth and streaming hair show her fear. She is drawn in quick, sweeping lines."),
 sp(0.45,0.87,0.13,"A cannonball with a lit fuse","The ball under her feet is a bomb about to go off. The balancing figure stands on the most unstable support possible."),
 sp(0.15,0.7,0.1,"A trail of smoke","The smoke from the fuse curls out to the left. It marks the time left before the explosion.")])
 
