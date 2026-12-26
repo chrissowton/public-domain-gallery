@@ -7,7 +7,7 @@ def A(i, title, about, spots, src):
 A('CMA163043', 'Calliope, Muse of Epic Poetry', 'A young woman in white, crowned with laurel, rests an arm on a scroll and holds a trumpet among the clouds.\nCharles Meynier painted Calliope, eldest of the nine Muses, as one of a set of five works for a wealthy patron. Behind her stands a bust of Homer, the poet of the Iliad and the Odyssey, whose verse she is said to inspire.', [
     sp(0.458, 0.177, 0.06, 'Laurel wreath', 'A crown of green leaves marks her as a figure of poetry and fame.'),
     sp(0.785, 0.157, 0.08, 'Bust of Homer', 'The bearded head of the ancient epic poet watches over his muse.'),
-    sp(0.621, 0.397, 0.06, 'Trumpet', 'The long golden instrument suggests the fame that great verse can spread.'),
+    sp(0.643, 0.326, 0.06, 'Trumpet', 'The long golden instrument suggests the fame that great verse can spread.'),
 ], ['Cleveland Museum of Art: Calliope, Muse of Epic Poetry', 'https://clevelandart.org/art/2003.6.4'])
 A('CMA161595', 'René-Charles Dassy and His Brother Jean-Baptiste-Claude-Amédé Dassy', 'Two bearded brothers in dark, fashionable clothes stand close together against a sombre green wall.\nHippolyte Flandrin painted them in 1850. Their careful dress announces social standing: one carries gloves and a stick, the other wears embroidered black velvet in a Greek style made popular by the Greek war of independence.', [
     sp(0.393, 0.25, 0.08, 'Younger brother', 'His level gaze meets the viewer directly from the left of the pair.'),
@@ -21,7 +21,7 @@ A('CMA162322', 'Mater Dolorosa (The Virgin Mary Mourning)', "A figure wrapped in
 ], ['Cleveland Museum of Art: Mater Dolorosa (The Virgin Mary Mourning)', 'https://clevelandart.org/art/2002.54'])
 A('CMA172929', 'George Washington', 'Seen in strict profile, an elderly man with powdered hair wears a uniform with heavy gold epaulettes.\nThis likeness of George Washington was based on an engraving after Joseph Wright, and was once thought to be by Wright himself. Its painter is not known. The crisp side view recalls heads stamped on coins and medals.', [
     sp(0.483, 0.376, 0.1, 'Profile', 'The long nose and firm mouth are drawn as sharply as on a medal.'),
-    sp(0.229, 0.73, 0.09, 'Epaulette', 'Thick gold fringe on the shoulder marks his rank as a general.'),
+    sp(0.123, 0.779, 0.09, 'Epaulette', 'Thick gold fringe on the shoulder marks his rank as a general.'),
     sp(0.483, 0.626, 0.07, 'White stock', 'A ruffled linen neckcloth shines against the dark background and coat.'),
 ], ['Cleveland Museum of Art: George Washington', 'https://clevelandart.org/art/1921.2552'])
 A('CMA112625', 'The Offering', "A dark-dressed mother holds a fair baby, while two boys bring a toy boat and a basket of fish.\nCharles Hawthorne painted this in Provincetown, where he ran a summer art school. He often portrayed the town's Portuguese fishing families, and here a modern household takes on the form of a Madonna and Child receiving gifts.", [
@@ -117,7 +117,7 @@ A('CMA173542', 'Harvest on the Roman Campagna', 'Workers, haystacks and teams of
 A('CMA143769', 'The Continence of Scipio', 'A Roman commander stands on a platform before temple columns as a young woman in white kneels below.\nGiovanni Antonio Pellegrini tells a story of virtuous rule. After taking New Carthage in 209 BCE, Scipio was offered a beautiful captive as his prize, and instead returned her to the man she was to marry.', [
     sp(0.702, 0.292, 0.08, 'Scipio', 'Raised in red cloak and armour, he makes his generous judgment.'),
     sp(0.255, 0.605, 0.08, 'Kneeling captive', 'Dressed in white, the young woman bows before the victorious general.'),
-    sp(0.766, 0.877, 0.07, 'Heaped treasure', 'Gleaming vessels on the ground were brought as ransom or tribute.'),
+    sp(0.602, 0.920, 0.07, 'Heaped treasure', 'Gleaming vessels on the ground were brought as ransom or tribute.'),
 ], ['Cleveland Museum of Art: The Continence of Scipio', 'https://clevelandart.org/art/1968.207'])
 A('CMA99428', 'Hannah Wentworth Atkinson', 'A woman sits very upright in a gown of shimmering silver satin, trimmed with a blue ribbon.\nJoseph Blackburn painted the wife of the richest man in colonial New Hampshire. His skill with glossy fabric suited sitters who wished to display fashionable taste, and here the dress nearly outshines its wearer.', [
     sp(0.496, 0.188, 0.08, 'Composed face', 'Her direct look and faint smile suggest assurance and good sense.'),
@@ -130,9 +130,9 @@ A('CMA128074', 'Café Wepler', 'A great restaurant glows with yellow and pink li
     sp(0.244, 0.809, 0.09, 'Bentwood chairs', 'Dark curved chair backs make a lively rhythm in the foreground.'),
 ], ['Cleveland Museum of Art: Café Wepler', 'https://clevelandart.org/art/1950.90'])
 A('CMA166783', 'The Death of Sophonisba', 'In a dim room a woman in russet drapery slumps over her table, a paper still in her hand.\nPierre Guérin tells the fate of Sophonisba, seized as booty by a Roman general. Urged by her husband to die with dignity, she has taken poison and writes a last message as it begins to work.', [
-    sp(0.279, 0.397, 0.08, 'Bowed head', 'Her face sinks toward the table as strength leaves her.'),
-    sp(0.425, 0.522, 0.07, 'Last letter', 'The sheet slips beneath her arm with the quill nearby.'),
-    sp(0.432, 0.198, 0.05, 'Single lamp', 'A small flame lights the darkness and suggests a life going out.'),
+    sp(0.681, 0.421, 0.08, 'Bowed head', 'Her face sinks toward the table as strength leaves her.'),
+    sp(0.838, 0.551, 0.07, 'Last letter', 'The sheet slips beneath her arm with the quill nearby.'),
+    sp(0.802, 0.371, 0.05, 'Single lamp', 'A small flame lights the darkness and suggests a life going out.'),
 ], ['Cleveland Museum of Art: The Death of Sophonisba', 'https://clevelandart.org/art/2008.71'])
 A('CMA155860', 'The Young Eastern Woman', "A woman in a green turban and patterned robe rests her hand on an open book and looks aside.\nFriedrich Amerling painted this in Vienna's taste for the exotic. The model is plainly a European in Turkish costume, but the glowing light and rich textiles evoke an imagined East that fascinated Western audiences.", [
     sp(0.492, 0.313, 0.09, 'Turban and curls', 'Folds of green silk frame her dark ringlets and steady face.'),
@@ -155,14 +155,14 @@ A('CMA166505', 'Portrait of a Mother and Daughter', 'A young woman in white with
     sp(0.558, 0.689, 0.08, 'Encircling arms', 'Clasped hands bind the two figures into one gentle group.'),
 ], ['Cleveland Museum of Art: Portrait of a Mother and Daughter', 'https://clevelandart.org/art/2008.286'])
 A('CMA170510', 'Head of a Young Woman', 'A girl in a lace cap trimmed with flowers turns her head, her cheeks and lips warmly tinted.\nFrançois Boucher made this oil study early in his career, in the 1730s. It was once catalogued as a later imitation in the manner of Chardin, until a leading Boucher scholar confirmed it as a rare original.', [
-    sp(0.661, 0.303, 0.08, 'Sideways glance', 'Her eyes slide toward something beyond the edge of the picture.'),
+    sp(0.687, 0.433, 0.08, 'Sideways glance', 'Her eyes slide toward something beyond the edge of the picture.'),
     sp(0.6, 0.167, 0.07, 'Flower trim', 'Small pink blooms and lace are touched in with quick strokes.'),
-    sp(0.343, 0.48, 0.05, 'Pearl earring', 'A single pearl drop catches the light beside her warm cheek.'),
+    sp(0.340, 0.531, 0.05, 'Pearl earring', 'A single pearl drop catches the light beside her warm cheek.'),
 ], ['Cleveland Museum of Art: Head of a Young Woman', 'https://clevelandart.org/art/2012.95'])
 A('CMA153389', 'David: "Oh, that I had wings like a Dove!"', "A bearded man in dark robes sits on a terrace, gazing over mountains under a troubled sky.\nFrederic Leighton chose King David's darkest hour, after the death of his rebel son Absalom. His crown lies cast aside on the floor as he longs, in the words of Psalm 55, to fly away and be at rest.", [
     sp(0.275, 0.195, 0.07, 'Grieving king', 'His raised profile looks past the palace toward the open sky.'),
     sp(0.905, 0.859, 0.05, 'Discarded crown', 'The golden ring rests on the floor, its duties set aside.'),
-    sp(0.641, 0.091, 0.05, 'Distant birds', 'A small flight of doves crosses the clouds beyond the hills.'),
+    sp(0.726, 0.086, 0.05, 'Distant birds', 'A small flight of doves crosses the clouds beyond the hills.'),
 ], ['Cleveland Museum of Art: David: "Oh, that I had wings like a Dove!"', 'https://clevelandart.org/art/1986.74'])
 A('CMA95275', 'Willows and Farmhouse at Sainte-Catherine-lès-Arras', 'Silvery willows lean over a still stream beside an old farmhouse under a soft grey sky.\nCamille Corot painted this in 1871 while staying near Arras in northern France. Feathery foliage flecked with light and quiet water show the gentle late manner that won him a wide and devoted public.', [
     sp(0.122, 0.37, 0.1, 'Old farmhouse', 'Steep weathered roofs and walls stand among the greenery at left.'),
@@ -170,7 +170,7 @@ A('CMA95275', 'Willows and Farmhouse at Sainte-Catherine-lès-Arras', 'Silvery w
     sp(0.895, 0.346, 0.11, 'Pollard willow', 'A twisted trunk sends up thin branches dabbed with pale leaves.'),
 ], ['Cleveland Museum of Art: Willows and Farmhouse at Sainte-Catherine-lès-Arras', 'https://clevelandart.org/art/1916.1047'])
 A('CMA137135', 'Portrait of Vincenzo Guarignoni', 'A bearded man in black with a small white collar turns to meet the viewer above an inscribed ledge.\nGiovanni Battista Moroni painted this member of a prominent family of Bergamo around 1572. The Latin lettering gives his name, his age of forty-five and the date, and his grave calm conveys dignity.', [
-    sp(0.409, 0.344, 0.09, 'Thoughtful gaze', 'His dark eyes hold ours with a searching and reserved expression.'),
+    sp(0.407, 0.292, 0.09, 'Thoughtful gaze', 'His dark eyes hold ours with a searching and reserved expression.'),
     sp(0.486, 0.49, 0.07, 'White collar', 'The crisp linen edge separates the face from the black doublet.'),
     sp(0.499, 0.962, 0.04, 'Inscription', 'Carved-looking capitals on the ledge record who he was and when.'),
 ], ['Cleveland Museum of Art: Portrait of Vincenzo Guarignoni', 'https://clevelandart.org/art/1962.1'])
@@ -216,7 +216,7 @@ A('CMA152532', 'An Aqueduct Near a Fortress', 'Tall trees stand before a long li
 ], ['Cleveland Museum of Art: An Aqueduct Near a Fortress', 'https://clevelandart.org/art/1985.35'])
 A('CMA148961', 'Princess Marie d’Orléans in Her Studio', 'A young woman in a grey-blue smock sits beside sculptures and models in a quiet studio.\nAry Scheffer portrayed his favourite pupil, the daughter of King Louis Philippe and a gifted sculptor. She holds a chisel as proof of serious work, and near her stands the model of her figure of Joan of Arc.', [
     sp(0.311, 0.209, 0.07, 'Royal sculptor', 'She pauses and turns a composed face toward her teacher.'),
-    sp(0.328, 0.313, 0.08, 'Small models', 'Maquettes of figures and horses show works she has designed.'),
+    sp(0.575, 0.323, 0.08, 'Small models', 'Maquettes of figures and horses show works she has designed.'),
     sp(0.82, 0.271, 0.09, 'Carved figure', 'A larger pale sculpture stands on the right behind her bench.'),
 ], ['Cleveland Museum of Art: Princess Marie d’Orléans in Her Studio', 'https://clevelandart.org/art/1977.119'])
 A('CMA137331', 'Landscape with a Church by a Torrent', "White water rushes over boulders below a church on a wooded bank and a sky of piled clouds.\nJacob van Ruisdael painted this around 1670. No record says how he meant such views to be read, but the rapids barring the way and the sawn logs may hint at life's passing and the hard road to salvation.", [
@@ -240,7 +240,7 @@ A('CMA117843', 'Boy in a Blue Coat', 'A boy with red lips and dark hair sits wit
     sp(0.388, 0.626, 0.1, 'Blue coat', 'Dark jacket and backdrop are laid in with sweeping wet strokes.'),
 ], ['Cleveland Museum of Art: Boy in a Blue Coat', 'https://clevelandart.org/art/1938.45'])
 A('CMA93234', 'On the Beach, No. 3', 'A holiday crowd in pink, green and blue fills a shore beneath leafy trees, with boats on the water.\nMaurice Prendergast developed a style of rounded, thickly laid patches that reads like a woven tapestry. Ship, horse and donkey cart bring three ways of travelling into one festive seaside scene.', [
-    sp(0.508, 0.308, 0.08, 'Sailing ship', 'Thin masts rise from the bay between the two groups of trees.'),
+    sp(0.523, 0.404, 0.08, 'Sailing ship', 'Thin masts rise from the bay between the two groups of trees.'),
     sp(0.193, 0.536, 0.09, 'Riders', 'Children and animals move along the left side of the gathering.'),
     sp(0.671, 0.576, 0.08, 'Standing woman', 'A figure in pink with a wide hat anchors the busy group.'),
 ], ['Cleveland Museum of Art: On the Beach, No. 3', 'https://clevelandart.org/art/1926.1653'])
