@@ -1241,7 +1241,7 @@ function noteFor(id){if(EDIT&&EDIT.id===id)return EDIT.draft;if(SHARED&&SHARED.i
 function syncNote(id){QN.q=null;if(BY[id])delete BY[id]._c;const n=noteFor(id);if(n)NOTES[id]=n;else delete NOTES[id]}
 function lcInfoHTML(id){const r=BY[id],n=NOTES[id],life=(r.ab||r.ad)?` (${esc(r.ab||"?")}–${esc(r.ad||"?")})`:"";
  const mine=hasS(id),vk=vkeys(id),shared=SHARED&&SHARED.id===id,showing=n&&n.studio&&!EDIT;
- const head=`<h2>${esc(r.t)}</h2><div class="who">${esc(r.a||"Unknown artist")}${life}</div><div class="meta">${esc([r.d,(r.c||[])[0]].filter(Boolean).join(" · "))}</div><div id="lcAct"><button type="button" id="lcFav" aria-pressed="false">♡ Favourite</button><button type="button" id="lcStudio">✎ ${r.u?"Edit notes":mine?"Edit in studio":"Studio"}</button>${r.u?`<button type="button" id="lcMyEdit">🖼 Details</button>`:""}<button type="button" id="lcPrint">🖨 Print</button><button type="button" id="lcShare" aria-haspopup="true">↗ Share</button><div id="shMenu" role="menu"></div></div>`;
+ const head=`<h2>${esc(r.t)}</h2><div class="who">${esc(r.a||"Unknown artist")}${life}</div><div class="meta">${esc([r.d,(r.c||[])[0]].filter(Boolean).join(" · "))}</div><div id="lcAct"><button type="button" id="lcFav" aria-pressed="false">♡ Favourite</button><button type="button" id="lcFolder" aria-haspopup="true">📁 Folder</button><div id="fdMenu" role="menu"></div><button type="button" id="lcStudio">✎ ${r.u?"Edit notes":mine?"Edit in studio":"Studio"}</button>${r.u?`<button type="button" id="lcMyEdit">🖼 Details</button>`:""}<button type="button" id="lcPrint">🖨 Print</button><button type="button" id="lcShare" aria-haspopup="true">↗ Share</button><div id="shMenu" role="menu"></div></div>`;
  if(EDIT)return head+lcEditorHTML();
  const stud=r.u?"":(mine||shared)?`<div class="stud"><div class="studt">${shared&&!VIEWSTD.has(id)?`Shared studio version${SHARED.note.author?" by "+esc(SHARED.note.author):""}`:mine?esc(vname(sk(id))):"Standard notes"}</div><p>${shared&&!VIEWSTD.has(id)?"Written by someone else, not the standard notes.":showing?"Written by you. Only you see it unless you share it.":"The standard notes are showing."}</p><div class="seg2"><button type="button" data-view="std" aria-pressed="${!showing}">Standard notes</button><button type="button" data-view="mine" aria-pressed="${!!showing}">${shared&&!mine?"Shared version":"Your version"}</button></div>${vk.length>1?`<div class="seg2 vers">${vk.map(k=>`<button type="button" data-ver="${esc(k)}" aria-pressed="${sk(id)===k}">${vnum(k)>1?"My edit "+vnum(k):"My edit"}</button>`).join("")}</div>`:""}${shared&&!mine&&showing?`<button type="button" class="stbtn" data-savesh="1">Save a copy to my studio</button>`:""}</div>`:"";
  const scn=r.u?`<p class="scn">🖼 One of your uploads. Only you can see it, and a link to your gallery does not carry it.</p>`:r.sc?`<p class="scn">🗿 A sculpture, shown from the front. The markers point to features of the figure as seen from this side; in a gallery room you can walk all the way round it in 3D.</p>`:"";
@@ -4002,7 +4002,7 @@ window.GMPage={openBackup:()=>openSM(),setTab,starters:()=>STARTERS,by:()=>BY,th
  newGallery(){if(GALS.length>=12){toast("That is the most galleries you can keep. Delete one first.");return}if(!isEmptyG(G)){GALS[AI]=G;GALS.push(blank());setActive(GALS.length-1)}setTab("plan")},
  renameGallery(i,v){if(!GALS[i])return;GALS[i].title=v;if(i===AI){G.title=v;syncInputs()}GALS[AI]=G;changed()},
  deleteGallery(i){GALS[AI]=G;GALS.splice(i,1);if(!GALS.length)GALS.push(blank());if(i<AI)AI--;else if(i===AI)AI=Math.min(AI,GALS.length-1);AI=Math.max(0,Math.min(AI,GALS.length-1));G=GALS[AI];act=0;syncInputs();changed()},
- openPainting(id){openLC(id,-1)},unfavPainting(id){if(FAVS.has(id))toggleFav(id)},
+ openPainting(id){openLC(id,-1)},unfavPainting(id){if(FAVS.has(id))toggleFav(id)},lcId:()=>LC.id,favPainting(id){if(!FAVS.has(id))toggleFav(id)},isFav:(id)=>FAVS.has(id),
  openStarter(i){setTab("visit");openGV(i)},openOwnWalk(i){setActive(i);openWalk(G,false)},
  unfavGallery(k){FAVG.delete(k);try{localStorage.setItem("gm-favgal",JSON.stringify([...FAVG]))}catch(e){}renderVisit();toast("Removed from your favourite galleries")},
  deleteNote(id){delete STUDIO[id];syncNote(baseOf(id));saveStudio();renderGrid();updStN()}};
@@ -4014,6 +4014,7 @@ renderPlan();
 <script src="account-sync.js"></script>
 <script src="account.js"></script>
 <script src="gallery-favs.js"></script>
+<script src="fav-folders.js"></script>
 <script src="account-page.js"></script>
 <script src="uploads.js"></script>
 <script src="membership.js"></script>
