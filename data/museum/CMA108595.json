@@ -1,0 +1,61 @@
+{
+ "id": "CMA108595",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1926.290",
+ "url": "https://clevelandart.org/art/1926.290",
+ "title": "A Princely Idyl, Clara Ward",
+ "date": "1897",
+ "y0": 1897,
+ "y1": 1897,
+ "culture": [
+  "France"
+ ],
+ "tech": "color lithograph",
+ "cls": "Print",
+ "dept": "Prints",
+ "tomb": "A Princely Idyl, Clara Ward, 1897. Henri de Toulouse-Lautrec (French, 1864–1901). Color lithograph; sheet: 37.9 x 27.6 cm (14 15/16 x 10 7/8 in.). The Cleveland Museum of Art, Gift of Mrs. Ralph King, 1926.290",
+ "dim": "Sheet: 37.9 x 27.6 cm (14 15/16 x 10 7/8 in.)",
+ "dims": {
+  "sheet": {
+   "height": 0.379,
+   "height_inch": 14,
+   "height_inch_fraction": 0.9375,
+   "width": 0.276,
+   "width_inch": 10,
+   "width_inch_fraction": 0.875
+  }
+ },
+ "desc": "",
+ "prov": [
+  "(C. W. Kraushaar Art Galleries, sold to Mrs. Ralph King)",
+  "Mrs. Ralph King, given to The Cleveland Museum of Art, Cleveland, OH",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [
+  "On stone, upper left, in monogram: H.T.L.",
+  "In graphite, lower left: \"H. T-Lautrec (signed) No. 6\"",
+  "in graphite, lower left corner: \"No.6, red stamp\""
+ ],
+ "exh": [
+  "French Art Since Eighteen Hundred. The Cleveland Museum of Art, Cleveland, OH (organizer) (November 8-December 8, 1929).",
+  "The Silver Jubilee Exhibition. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 23-September 28, 1941).",
+  "The Artist and the Theater. The Cleveland Museum of Art, Cleveland, OH (organizer) (April 5-September 12, 1960).",
+  "Prints by Toulouse-Lautrec and Bonnard. The Cleveland Museum of Art, Cleveland, OH (organizer) (December 3, 1985-March 2, 1986)."
+ ],
+ "bib": [
+  "Wittrock Vol.II.179 ; Delteil 206"
+ ],
+ "dyk": "",
+ "credit": "Gift of Mrs. Ralph King",
+ "creators": [
+  {
+   "description": "Henri de Toulouse-Lautrec (French, 1864–1901)",
+   "role": "artist",
+   "birth_year": "1864",
+   "death_year": "1901"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1926.290/1926.290_print.jpg",
+ "state": "W. I/I"
+}

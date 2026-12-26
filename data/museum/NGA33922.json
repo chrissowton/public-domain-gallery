@@ -1,0 +1,44 @@
+{
+ "id": "NGA33922",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1947.7.163",
+ "url": "https://www.nga.gov/artworks/33922-jane-avril",
+ "title": "Jane Avril",
+ "date": "1893",
+ "y0": 1893,
+ "y1": 1893,
+ "culture": [
+  "French"
+ ],
+ "tech": "lithograph in black on velin paper",
+ "cls": "Portfolio",
+ "dept": "",
+ "tomb": "",
+ "dim": "image: 26.2 x 20.4 cm (10 5/16 x 8 1/16 in.)",
+ "dims": {},
+ "desc": "The image depicts a person in mid-motion, with one arm raised and legs extended. The person has delicate facial features, wavy hair, and wears an elaborate hat with a bow. They are dressed in a flowing outfit with billowing sleeves and a voluminous skirt, paired with dark shoes. The background has a textured surface with abstract lines and curved shapes.",
+ "prov": [],
+ "ins": [],
+ "exh": [
+  "Toulouse-Lautrec and Montmartre, National Gallery of Art, Washington, D.C., 2005, no. 165l."
+ ],
+ "bib": [
+  "Delteil, Loys. _Le peintre-graveur illustre_. 31 vols. Paris: Published by the author, 1906-1926. Reprint. New York: Collectors Editions, Da Capo Press, 1969. Vol. 30 (Albert Besnard) is by Louis Godefroy.",
+  "Wittrock, Wolfgang, _Toulouse-Lautrec: The Complete Prints_, 2 vols. London and New York, 1985."
+ ],
+ "dyk": "",
+ "credit": "Rosenwald Collection",
+ "creators": [
+  {
+   "description": "Henri de Toulouse-Lautrec (1864–1901)",
+   "role": "artist",
+   "attr": "Henri de Toulouse-Lautrec",
+   "birth_year": "1864",
+   "death_year": "1901"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/83303590-3af7-4160-b894-66799f5077a4/full/!1800,1800/0/default.jpg",
+ "series": "Le cafe concert [Del. 28-38; 1947.7.160-181]",
+ "mat": []
+}

@@ -1,0 +1,52 @@
+{
+ "id": "CMA108869",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1926.539",
+ "url": "https://clevelandart.org/art/1926.539",
+ "title": "Elsa, Dite la Viennoise",
+ "date": "1897",
+ "y0": 1897,
+ "y1": 1897,
+ "culture": [
+  "France"
+ ],
+ "tech": "color lithograph",
+ "cls": "Print",
+ "dept": "Prints",
+ "tomb": "Elsa, Dite la Viennoise, 1897. Henri de Toulouse-Lautrec (French, 1864–1901). Color lithograph; sheet: 56.7 x 38.8 cm (22 5/16 x 15 1/4 in.). The Cleveland Museum of Art, Gift of John F. Kraushaar, in memory of Ralph King, 1926.539",
+ "dim": "Sheet: 56.7 x 38.8 cm (22 5/16 x 15 1/4 in.)",
+ "dims": {
+  "sheet": {
+   "height": 0.567,
+   "height_inch": 22,
+   "height_inch_fraction": 0.3125,
+   "width": 0.388,
+   "width_inch": 15,
+   "width_inch_fraction": 0.25
+  }
+ },
+ "desc": "",
+ "prov": [],
+ "ins": [],
+ "exh": [
+  "French Art Since Eighteen Hundred. The Cleveland Museum of Art, Cleveland, OH (organizer) (November 8-December 8, 1929).",
+  "The Silver Jubilee Exhibition. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 23-September 28, 1941).",
+  "Prints by Toulouse-Lautrec and Bonnard. The Cleveland Museum of Art, Cleveland, OH (organizer) (December 3, 1985-March 2, 1986)."
+ ],
+ "bib": [
+  "Wittrock Vol.II.180 ; Delteil 207"
+ ],
+ "dyk": "",
+ "credit": "Gift of John F. Kraushaar, in memory of Ralph King",
+ "creators": [
+  {
+   "description": "Henri de Toulouse-Lautrec (French, 1864–1901)",
+   "role": "artist",
+   "birth_year": "1864",
+   "death_year": "1901"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1926.539/1926.539_print.jpg",
+ "state": "W. I/I"
+}
