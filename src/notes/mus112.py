@@ -42,7 +42,7 @@ sp(0.39,0.225,0.04,"Keyhole arches","Around all four sides, figures stand under 
 sp(0.14,0.41,0.05,"Notes in the margin","Small blocks of writing in brown ink surround the picture on every side.")])
 
 N['Q785039']=dict(src=[["Wikipedia: Joshua Roll", "https://en.wikipedia.org/wiki/Joshua_Roll"], ["Wikimedia Commons: Joshua and the Israelites.jpg", "https://commons.wikimedia.org/wiki/File:Joshua_and_the_Israelites.jpg"]],about="This is part of a painted scroll about ten metres long and thirty-one centimetres high, a format unique among surviving medieval Christian works. It was probably made in the imperial workshops of Constantinople in the tenth century and tells the story of Joshua's victories as one continuous frieze, at a time when Byzantine armies were winning their own campaigns in the Holy Land. Joshua appears again and again as the story moves along. The pictures came first, and the short Greek text was squeezed in around them. It was painted in tones of grey and brown, with touches of colour added later. The poses, the armour and the small reclining figures who stand for places all come from classical Roman art. The scroll is in the Vatican Library.",spots=[
-sp(0.33,0.32,0.06,"Massed helmets","The army is shown as rows of blue helmets and spears packed behind the leading figures."),
+sp(0.66,0.28,0.07,"Massed helmets","The army is shown as rows of blue helmets and spears packed behind the leading figures."),
 sp(0.785,0.14,0.06,"A hill as a person","A small figure reclines in the sky above its label, standing for a place in the classical manner."),
 sp(0.445,0.825,0.07,"The Greek text","Short extracts from the Book of Joshua run beneath the figures, fitted to the space the pictures leave.")])
 
