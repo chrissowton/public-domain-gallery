@@ -1,0 +1,58 @@
+{
+ "id": "CMA167909",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "2009.498",
+ "url": "https://clevelandart.org/art/2009.498",
+ "title": "Ouvriers Sortant de L'Usine",
+ "date": "1903",
+ "y0": 1903,
+ "y1": 1903,
+ "culture": [
+  "Switzerland"
+ ],
+ "tech": "lithograph",
+ "cls": "Print",
+ "dept": "Prints",
+ "tomb": "published in \"L'art d'Ajourd'hui\": Ouvriers Sortant de L'Usine, 1903. Théophile Alexandre Steinlen (Swiss, 1859–1923). Lithograph; sheet: 24.7 x 32.2 cm (9 3/4 x 12 11/16 in.); image: 21.4 x 30.1 cm (8 7/16 x 11 7/8 in.). The Cleveland Museum of Art, Gift of John Bonebrake, 2009.498",
+ "dim": "Sheet: 24.7 x 32.2 cm (9 3/4 x 12 11/16 in.); Image: 21.4 x 30.1 cm (8 7/16 x 11 7/8 in.)",
+ "dims": {
+  "sheet": {
+   "height": 0.247,
+   "height_inch": 9,
+   "height_inch_fraction": 0.75,
+   "width": 0.322,
+   "width_inch": 12,
+   "width_inch_fraction": 0.6875
+  },
+  "image": {
+   "height": 0.214,
+   "height_inch": 8,
+   "height_inch_fraction": 0.4375,
+   "width": 0.301,
+   "width_inch": 11,
+   "width_inch_fraction": 0.875
+  }
+ },
+ "desc": "",
+ "prov": [],
+ "ins": [
+  "signed lower right in stone: Steinlen"
+ ],
+ "exh": [],
+ "bib": [
+  "Crauzat 254"
+ ],
+ "dyk": "",
+ "credit": "Gift of John Bonebrake",
+ "creators": [
+  {
+   "description": "Théophile Alexandre Steinlen (Swiss, 1859–1923)",
+   "role": "artist",
+   "birth_year": "1859",
+   "death_year": "1923"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/2009.498/2009.498_print.jpg",
+ "state": "only"
+}

@@ -34,3 +34,4 @@ for r in lib:
 out = sorted(set(out) | ADD)
 (root / "app/sensitive.json").write_text(json.dumps(out, separators=(",", ":")))
 print(len(out), "of", len(lib), "works flagged")
+ADD |= {"CMA170046", "MIA54920"}   # Steinlen: severed heads; nude bather

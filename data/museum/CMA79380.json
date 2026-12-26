@@ -1,0 +1,64 @@
+{
+ "id": "CMA79380",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "2016.246",
+ "url": "https://clevelandart.org/art/2016.246",
+ "title": "The Big Sister (La Grande Soeur)",
+ "date": "1913",
+ "y0": 1913,
+ "y1": 1913,
+ "culture": [
+  "Switzerland"
+ ],
+ "tech": "drypoint",
+ "cls": "Print",
+ "dept": "Prints",
+ "tomb": "The Big Sister (La Grande Soeur), 1913. Théophile Alexandre Steinlen (Swiss, 1859–1923). Drypoint; image and plate: 22.2 x 15.6 cm (8 3/4 x 6 1/8 in.); sheet: 27.3 x 19.4 cm (10 3/4 x 7 5/8 in.); matted: 48.9 x 36.2 cm (19 1/4 x 14 1/4 in.). The Cleveland Museum of Art, Bequest of Elizabeth Carroll Shearer, 2016.246",
+ "dim": "Image and Plate: 22.2 x 15.6 cm (8 3/4 x 6 1/8 in.); Sheet: 27.3 x 19.4 cm (10 3/4 x 7 5/8 in.); Matted: 48.9 x 36.2 cm (19 1/4 x 14 1/4 in.)",
+ "dims": {
+  "image and plate": {
+   "height": 0.222,
+   "height_inch": 8,
+   "height_inch_fraction": 0.75,
+   "width": 0.156,
+   "width_inch": 6,
+   "width_inch_fraction": 0.125
+  },
+  "sheet": {
+   "height": 0.273,
+   "height_inch": 10,
+   "height_inch_fraction": 0.75,
+   "width": 0.194,
+   "width_inch": 7,
+   "width_inch_fraction": 0.625
+  },
+  "matted": {
+   "height": 0.489,
+   "height_inch": 19,
+   "height_inch_fraction": 0.25,
+   "width": 0.362,
+   "width_inch": 14,
+   "width_inch_fraction": 0.25
+  }
+ },
+ "desc": "",
+ "prov": [],
+ "ins": [],
+ "exh": [],
+ "bib": [
+  "Crauzat"
+ ],
+ "dyk": "",
+ "credit": "Bequest of Elizabeth Carroll Shearer",
+ "creators": [
+  {
+   "description": "Théophile Alexandre Steinlen (Swiss, 1859–1923)",
+   "role": "artist",
+   "birth_year": "1859",
+   "death_year": "1923"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/2016.246/2016.246_print.jpg",
+ "state": ""
+}

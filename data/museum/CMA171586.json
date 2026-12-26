@@ -1,0 +1,50 @@
+{
+ "id": "CMA171586",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "2014.371",
+ "url": "https://clevelandart.org/art/2014.371",
+ "title": "Gil Blas Illustré: Une Curiosité, par Alexandre Hepp",
+ "date": "1897",
+ "y0": 1897,
+ "y1": 1897,
+ "culture": [
+  "Switzerland"
+ ],
+ "tech": "lithograph",
+ "cls": "Print",
+ "dept": "Prints",
+ "tomb": "Gil Blas Illustré: Une Curiosité, par Alexandre Hepp, 1897. Théophile Alexandre Steinlen (Swiss, 1859–1923). Lithograph; sheet: 35.6 x 25 cm (14 x 9 13/16 in.). The Cleveland Museum of Art, Bequest of John Bonebrake, 2014.371",
+ "dim": "Sheet: 35.6 x 25 cm (14 x 9 13/16 in.)",
+ "dims": {
+  "sheet": {
+   "height": 0.356,
+   "height_inch": 14,
+   "height_inch_fraction": 0.0,
+   "width": 0.25,
+   "width_inch": 9,
+   "width_inch_fraction": 0.8125
+  }
+ },
+ "desc": "",
+ "prov": [
+  "[Caroline Boyle-Turner]"
+ ],
+ "ins": [
+  "Bottom edge, lower left: zig. Sc, lower right: Steinlen, Dessin de Steinlen. Verso: full page of text"
+ ],
+ "exh": [],
+ "bib": [],
+ "dyk": "",
+ "credit": "Bequest of John Bonebrake",
+ "creators": [
+  {
+   "description": "Théophile Alexandre Steinlen (Swiss, 1859–1923)",
+   "role": "artist",
+   "birth_year": "1859",
+   "death_year": "1923"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/2014.371/2014.371_print.jpg",
+ "state": ""
+}
