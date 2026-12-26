@@ -1,0 +1,46 @@
+{
+ "id": "CMA153490",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1987.1064",
+ "url": "https://clevelandart.org/art/1987.1064",
+ "title": "Pastilles Poncelet",
+ "date": "1896",
+ "y0": 1896,
+ "y1": 1896,
+ "culture": [
+  "France"
+ ],
+ "tech": "color lithograph",
+ "cls": "Print",
+ "dept": "Prints",
+ "tomb": "Pastilles Poncelet, 1896. Jules Chéret (French, 1836–1932). Color lithograph; framed: 127.3 x 92.4 cm (50 1/8 x 36 3/8 in.). The Cleveland Museum of Art, Gift of Mrs. Henry Trenkamp Jr., 1987.1064",
+ "dim": "Framed: 127.3 x 92.4 cm (50 1/8 x 36 3/8 in.)",
+ "dims": {
+  "framed": {
+   "height": 1.273,
+   "height_inch": 50,
+   "height_inch_fraction": 0.125,
+   "width": 0.924,
+   "width_inch": 36,
+   "width_inch_fraction": 0.375
+  }
+ },
+ "desc": "",
+ "prov": [],
+ "ins": [],
+ "exh": [],
+ "bib": [],
+ "dyk": "",
+ "credit": "Gift of Mrs. Henry Trenkamp Jr.",
+ "creators": [
+  {
+   "description": "Jules Chéret (French, 1836–1932)",
+   "role": "artist",
+   "birth_year": "1836",
+   "death_year": "1932"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1987.1064/1987.1064_print.jpg",
+ "state": ""
+}

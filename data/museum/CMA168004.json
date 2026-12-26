@@ -1,0 +1,60 @@
+{
+ "id": "CMA168004",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "2009.583",
+ "url": "https://clevelandart.org/art/2009.583",
+ "title": "Donkey Ride",
+ "date": "1893",
+ "y0": 1893,
+ "y1": 1893,
+ "culture": [
+  "France"
+ ],
+ "tech": "lithograph",
+ "cls": "Print",
+ "dept": "Prints",
+ "tomb": "Petites scènes familières: Donkey Ride, 1893. Pierre Bonnard (French, 1867–1947). Lithograph; sheet: 35 x 26.8 cm (13 3/4 x 10 9/16 in.); image: 9 x 23.9 cm (3 9/16 x 9 7/16 in.). The Cleveland Museum of Art, Gift of John Bonebrake, 2009.583",
+ "dim": "Sheet: 35 x 26.8 cm (13 3/4 x 10 9/16 in.); Image: 9 x 23.9 cm (3 9/16 x 9 7/16 in.)",
+ "dims": {
+  "sheet": {
+   "height": 0.35,
+   "height_inch": 13,
+   "height_inch_fraction": 0.75,
+   "width": 0.268,
+   "width_inch": 10,
+   "width_inch_fraction": 0.5625
+  },
+  "image": {
+   "height": 0.09,
+   "height_inch": 3,
+   "height_inch_fraction": 0.5625,
+   "width": 0.239,
+   "width_inch": 9,
+   "width_inch_fraction": 0.4375
+  }
+ },
+ "desc": "This print is among Pierre Bonnard's early experiments in lithography and his first attempt at illustration. Each image accompanies a musical composition by Claude Terrasse, the artist's brother-in-law. Bonnard used simple, sketchy lines to suggest the humor of the album's commentary on daily life in Paris.",
+ "prov": [
+  "(Barbara Davidson Fine Art, Seattle, sold to Mr. John Bonebrake, Cleveland, OH)",
+  "Mr. John Bonebrake, Cleveland, OH, given to the Cleveland Museum of Art, Cleveland, OH",
+  "Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [],
+ "exh": [],
+ "bib": [
+  "Bouvet 16"
+ ],
+ "dyk": "Pierre Bonnard completed these illustrations while visiting his sister and brother-in-law in the coastal town of Arcachon.",
+ "credit": "Gift of John Bonebrake",
+ "creators": [
+  {
+   "description": "Pierre Bonnard (French, 1867–1947)",
+   "role": "artist",
+   "birth_year": "1867",
+   "death_year": "1947"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/2009.583/2009.583_print.jpg",
+ "state": ""
+}

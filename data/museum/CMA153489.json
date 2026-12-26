@@ -1,0 +1,46 @@
+{
+ "id": "CMA153489",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1987.1063",
+ "url": "https://clevelandart.org/art/1987.1063",
+ "title": "Olympia Montagne Russes",
+ "date": "1892",
+ "y0": 1892,
+ "y1": 1892,
+ "culture": [
+  "France"
+ ],
+ "tech": "color lithograph",
+ "cls": "Print",
+ "dept": "Prints",
+ "tomb": "Olympia Montagne Russes, 1892. Jules Chéret (French, 1836–1932). Color lithograph; framed: 124.8 x 90.2 cm (49 1/8 x 35 1/2 in.). The Cleveland Museum of Art, Gift of Mrs. Henry Trenkamp Jr., 1987.1063",
+ "dim": "Framed: 124.8 x 90.2 cm (49 1/8 x 35 1/2 in.)",
+ "dims": {
+  "framed": {
+   "height": 1.248,
+   "height_inch": 49,
+   "height_inch_fraction": 0.125,
+   "width": 0.902,
+   "width_inch": 35,
+   "width_inch_fraction": 0.5
+  }
+ },
+ "desc": "",
+ "prov": [],
+ "ins": [],
+ "exh": [],
+ "bib": [],
+ "dyk": "",
+ "credit": "Gift of Mrs. Henry Trenkamp Jr.",
+ "creators": [
+  {
+   "description": "Jules Chéret (French, 1836–1932)",
+   "role": "artist",
+   "birth_year": "1836",
+   "death_year": "1932"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1987.1063/1987.1063_print.jpg",
+ "state": ""
+}

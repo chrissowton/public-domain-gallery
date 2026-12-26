@@ -1,0 +1,63 @@
+{
+ "id": "CMA147115",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1973.1018",
+ "url": "https://clevelandart.org/art/1973.1018",
+ "title": "Lorenzaccio",
+ "date": "1896–1900",
+ "y0": 1896,
+ "y1": 1900,
+ "culture": [
+  "Czechoslovakia, late 19th-early 20th century"
+ ],
+ "tech": "color lithograph",
+ "cls": "Print",
+ "dept": "Prints",
+ "tomb": "Lorenzaccio, 1896–1900. Alphonse Mucha (Czech, 1860–1939). Color lithograph; sheet: 39.9 x 29 cm (15 11/16 x 11 7/16 in.); image: 32.6 x 11.2 cm (12 13/16 x 4 7/16 in.). The Cleveland Museum of Art, The Harold T. Clark Educational Extension Fund, 1973.1018",
+ "dim": "Sheet: 39.9 x 29 cm (15 11/16 x 11 7/16 in.); Image: 32.6 x 11.2 cm (12 13/16 x 4 7/16 in.)",
+ "dims": {
+  "sheet": {
+   "height": 0.399,
+   "height_inch": 15,
+   "height_inch_fraction": 0.6875,
+   "width": 0.29,
+   "width_inch": 11,
+   "width_inch_fraction": 0.4375
+  },
+  "image": {
+   "height": 0.326,
+   "height_inch": 12,
+   "height_inch_fraction": 0.8125,
+   "width": 0.112,
+   "width_inch": 4,
+   "width_inch_fraction": 0.4375
+  }
+ },
+ "desc": "",
+ "prov": [
+  "(Tomlinson Collection)"
+ ],
+ "ins": [
+  "above:  Lorenzaccio piece en V actes et un epilogue / D'Alfred de Musset Adaptation de M. Armand D'Artois (printed); Arch: Sarah Bernhardt Anno MDCCCXCVI (printed); below: Teatre de la Renaissance / 10 P.F. Champenois, Paris (printed)"
+ ],
+ "exh": [
+  "Selections from the History of the Poster. Flint Institute of Arts, Flint, MI (organizer) (June 21-July 31, 1979).",
+  "Art and the Stage. The Cleveland Museum of Art, Cleveland, OH (organizer) (May 22-August 16, 1981)."
+ ],
+ "bib": [
+  "Bridges L10"
+ ],
+ "dyk": "",
+ "credit": "The Harold T. Clark Educational Extension Fund",
+ "creators": [
+  {
+   "description": "Alphonse Mucha (Czech, 1860–1939)",
+   "role": "artist",
+   "birth_year": "1860",
+   "death_year": "1939"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1973.1018/1973.1018_print.jpg",
+ "state": ""
+}

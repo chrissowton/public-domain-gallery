@@ -1,0 +1,62 @@
+{
+ "id": "CMA312102",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "2018.31",
+ "url": "https://clevelandart.org/art/2018.31",
+ "title": "Morphine Addict",
+ "date": "1897",
+ "y0": 1897,
+ "y1": 1897,
+ "culture": [
+  "France"
+ ],
+ "tech": "color lithograph",
+ "cls": "Print",
+ "dept": "Prints",
+ "tomb": "L'Album d'estampes originales de la Galerie Vollard: Morphine Addict, 1897. Eugène Grasset (French, 1841–1917), printed by Auguste Clot (French, 1858–1936), published by Ambroise Vollard (French, 1867–1939). Color lithograph; image: 41.3 x 31.2 cm (16 1/4 x 12 5/16 in.); sheet: 56.7 x 42.5 cm (22 5/16 x 16 3/4 in.). The Cleveland Museum of Art, Dudley P. Allen Fund, 2018.31",
+ "dim": "Image: 41.3 x 31.2 cm (16 1/4 x 12 5/16 in.); Sheet: 56.7 x 42.5 cm (22 5/16 x 16 3/4 in.)",
+ "dims": {
+  "image": {
+   "height": 0.413,
+   "height_inch": 16,
+   "height_inch_fraction": 0.25,
+   "width": 0.312,
+   "width_inch": 12,
+   "width_inch_fraction": 0.3125
+  },
+  "sheet": {
+   "height": 0.567,
+   "height_inch": 22,
+   "height_inch_fraction": 0.3125,
+   "width": 0.425,
+   "width_inch": 16,
+   "width_inch_fraction": 0.75
+  }
+ },
+ "desc": "Eugène Grasset was best known for idealized and decorative images of women. This lithograph, however, focuses on a darker theme—morphine addiction. A young woman is shown at the height of withdrawal as she injects herself with the drug. The syringe was invented just a few decades prior, and its inclusion was meant to give the image a sense of modernity.",
+ "prov": [
+  "Albin Woldemar von Dietel [1861-1928, L. 2722b]",
+  "(Susan Schulman, New York, NY, sold to the Cleveland Museum of Art, Cleveland, OH)",
+  "Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [
+  "Signed in graphite, lower right: Grasset",
+  "in plate, lower left: monogram of the artist",
+  "collector’s mark, lower right: Dr. Albin Woldemar von Dietel (L. 2772b)"
+ ],
+ "exh": [],
+ "bib": [],
+ "dyk": "",
+ "credit": "Dudley P. Allen Fund",
+ "creators": [
+  {
+   "description": "Eugène Grasset (French, 1841–1917)",
+   "role": "artist",
+   "birth_year": "1841",
+   "death_year": "1917"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/2018.31/2018.31_print.jpg",
+ "state": ""
+}

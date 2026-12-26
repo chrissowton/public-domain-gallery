@@ -1,0 +1,70 @@
+{
+ "id": "CMA153491",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1987.1065",
+ "url": "https://clevelandart.org/art/1987.1065",
+ "title": "Musée Grévin, Black Magic",
+ "date": "1887",
+ "y0": 1887,
+ "y1": 1887,
+ "culture": [
+  "France"
+ ],
+ "tech": "color lithograph",
+ "cls": "Print",
+ "dept": "Prints",
+ "tomb": "Musée Grévin, Black Magic, 1887. Jules Chéret (French, 1836–1932). Color lithograph; image: 106.8 x 76 cm (42 1/16 x 29 15/16 in.); sheet: 112.4 x 80.5 cm (44 1/4 x 31 11/16 in.); support: 116.2 x 84.5 cm (45 3/4 x 33 1/4 in.). The Cleveland Museum of Art, Gift of Mrs. Henry Trenkamp Jr., 1987.1065",
+ "dim": "Image: 106.8 x 76 cm (42 1/16 x 29 15/16 in.); Sheet: 112.4 x 80.5 cm (44 1/4 x 31 11/16 in.); Support: 116.2 x 84.5 cm (45 3/4 x 33 1/4 in.)",
+ "dims": {
+  "framed": {
+   "height": 1.172,
+   "height_inch": 46,
+   "height_inch_fraction": 0.125,
+   "width": 0.908,
+   "width_inch": 35,
+   "width_inch_fraction": 0.75
+  },
+  "image": {
+   "height": 1.068,
+   "height_inch": 42,
+   "height_inch_fraction": 0.0625,
+   "width": 0.76,
+   "width_inch": 29,
+   "width_inch_fraction": 0.9375
+  },
+  "sheet": {
+   "height": 1.124,
+   "height_inch": 44,
+   "height_inch_fraction": 0.25,
+   "width": 0.805,
+   "width_inch": 31,
+   "width_inch_fraction": 0.6875
+  },
+  "support": {
+   "height": 1.162,
+   "height_inch": 45,
+   "height_inch_fraction": 0.75,
+   "width": 0.845,
+   "width_inch": 33,
+   "width_inch_fraction": 0.25
+  }
+ },
+ "desc": "",
+ "prov": [],
+ "ins": [],
+ "exh": [],
+ "bib": [],
+ "dyk": "",
+ "credit": "Gift of Mrs. Henry Trenkamp Jr.",
+ "creators": [
+  {
+   "description": "Jules Chéret (French, 1836–1932)",
+   "role": "artist",
+   "birth_year": "1836",
+   "death_year": "1932"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1987.1065/1987.1065_print.jpg",
+ "state": ""
+}

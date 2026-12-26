@@ -1,0 +1,60 @@
+{
+ "id": "CMA125919",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1948.156.10",
+ "url": "https://clevelandart.org/art/1948.156.10",
+ "title": "At the Theatre",
+ "date": "1899",
+ "y0": 1899,
+ "y1": 1899,
+ "culture": [
+  "France"
+ ],
+ "tech": "lithograph",
+ "cls": "Print",
+ "dept": "Prints",
+ "tomb": "Some Scenes of Parisian Life: At the Theatre, 1899. Pierre Bonnard (French, 1867–1947), Published by Ambroise Vollard; Printed by Auguste Clot. Lithograph; sheet: 40.4 x 53.1 cm (15 7/8 x 20 7/8 in.); image: 21 x 40 cm (8 1/4 x 15 3/4 in.). The Cleveland Museum of Art, Gift of the Hanna Fund, 1948.156.10",
+ "dim": "Sheet: 40.4 x 53.1 cm (15 7/8 x 20 7/8 in.); Image: 21 x 40 cm (8 1/4 x 15 3/4 in.)",
+ "dims": {
+  "sheet": {
+   "height": 0.404,
+   "height_inch": 15,
+   "height_inch_fraction": 0.875,
+   "width": 0.531,
+   "width_inch": 20,
+   "width_inch_fraction": 0.875
+  },
+  "image": {
+   "height": 0.21,
+   "height_inch": 8,
+   "height_inch_fraction": 0.25,
+   "width": 0.4,
+   "width_inch": 15,
+   "width_inch_fraction": 0.75
+  }
+ },
+ "desc": "",
+ "prov": [
+  "THe Art Institute of Chicago"
+ ],
+ "ins": [],
+ "exh": [
+  "Urban Vicissitudes. The Cleveland Museum of Art, Cleveland, OH (organizer) (July 2-September 29, 1985)."
+ ],
+ "bib": [
+  "Bouvet 67"
+ ],
+ "dyk": "",
+ "credit": "Gift of the Hanna Fund",
+ "creators": [
+  {
+   "description": "Pierre Bonnard (French, 1867–1947)",
+   "role": "artist",
+   "birth_year": "1867",
+   "death_year": "1947"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1948.156.10/1948.156.10_print.jpg",
+ "state": ""
+}
