@@ -552,7 +552,10 @@ body.showAcct #lib,body.showAcct #plan,body.showAcct #visit,body.showAcct #games
 body.showVisit #visit{display:flex}
 #vHero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;align-items:center;padding:34px max(3vw,18px) 26px;max-width:1500px;margin:0 auto;width:100%}
 .vk{font:600 13px/1 system-ui;letter-spacing:.18em;text-transform:uppercase;color:var(--gilt)}
-#ig{max-width:1500px;margin:0 auto 26px;padding:8px max(3vw,18px);width:100%;box-sizing:border-box}#ig h3{font:400 clamp(24px,3vw,32px)/1.1 Georgia,"Iowan Old Style",serif;margin:0 0 12px}#ig .igp{color:var(--mute);margin:0 0 16px;max-width:70ch;line-height:1.5}
+#vBody{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:28px;align-items:start;max-width:1500px;margin:0 auto;padding:0 max(3vw,18px);width:100%;box-sizing:border-box}
+#vMain{min-width:0}#vMain #vCatsWrap{padding:6px 0 14px;max-width:none}#vMain #vGrid{grid-template-columns:repeat(2,minmax(0,1fr));padding:10px 0 20px;max-width:none}
+#ig{margin:8px 0 26px;padding:16px;box-sizing:border-box;border:1px solid var(--gilt);border-radius:14px;background:linear-gradient(160deg,rgba(176,141,60,.16),rgba(255,255,255,.03));box-shadow:0 10px 26px rgba(0,0,0,.35)}#ig .igp{color:var(--mute);margin:0 0 12px;line-height:1.5;font-size:14px}
+#ig .igbar{flex-direction:column;align-items:stretch}#ig .igbar .btn{width:100%;justify-content:center}#ig .igbtn .btn{flex:1 1 100%}#ig .igrow{grid-template-columns:1fr}
 .igbar{display:flex;gap:10px 12px;flex-wrap:wrap;align-items:center}#ig .igbar .igp{margin:0;flex:1 1 300px;font-size:14.5px}#igMore[aria-expanded=true]{border-color:var(--gilt)}#igMore[aria-expanded=true] .car{display:inline-block;transform:rotate(180deg)}#igMore.set{border-color:var(--gilt)}
 #igBox{margin-top:14px;padding:16px;border:1px solid var(--line);border-radius:12px;background:rgba(255,255,255,.03)}#igBox[hidden]{display:none}
 #vCatsWrap{max-width:1500px;margin:0 auto;padding:6px max(3vw,18px) 14px;width:100%;box-sizing:border-box}#vCatsWrap h3{font:400 clamp(22px,2.6vw,28px)/1.1 Georgia,"Iowan Old Style",serif;margin:0 0 12px}
@@ -595,7 +598,9 @@ body.showVisit #visit{display:flex}
 .gvt{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px}
 .gvt span{flex:1 0 82px;max-width:128px;height:84px;border-radius:4px;background:#241f17 center/cover}
 @media(max-width:1100px){#vGrid{grid-template-columns:repeat(2,minmax(0,1fr))}#vHero{grid-template-columns:1fr}.vmos{height:180px}}
-@media(max-width:640px){#vGrid{grid-template-columns:1fr}.gvh,.gvrooms{padding-left:18px;padding-right:18px}}
+@media(max-width:900px){#vBody{grid-template-columns:1fr;gap:0}#ig{order:-1;margin:0 0 14px;padding:12px}#ig .igbar{flex-direction:row}#ig .igbar .btn{flex:1 1 0;min-width:0}}
+#ig .igmsg:empty{display:none}
+@media(max-width:640px){#vGrid,#vMain #vGrid{grid-template-columns:1fr}.gvh,.gvrooms{padding-left:18px;padding-right:18px}}
 </style>
 <style id="uiPhone">
 #lcTog{position:absolute;left:12px;top:12px;z-index:3;min-height:44px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:rgba(20,17,13,.85);color:var(--ink);font-size:14px;font-weight:600}
@@ -769,15 +774,18 @@ header .btn{white-space:nowrap}#tabs{flex:none}
  </header>
  <main>
   <section id="visit" aria-label="Visit galleries">
-   <div id="vHero"><div class="vtxt"><span class="vk">makeyourown.gallery presents</span><h2>Step inside a gallery</h2><p>Thirty imaginary galleries, each hung with real public-domain paintings at their true sizes. Walk through one, or have a new one made for you below.</p></div><div class="vmos" id="vMos" aria-hidden="true"></div></div>
-   <section id="ig" aria-labelledby="igT"><h3 id="igT">Create an instant gallery</h3>
-    <div class="igbar"><button class="btn" id="vSurprise" type="button"><span aria-hidden="true">🎲</span> Surprise me</button><button class="btn" id="igMore" type="button" aria-expanded="false" aria-controls="igBox"><span id="igMoreL">Choose filters</span> <span class="car" aria-hidden="true">▾</span></button><p class="igp">Surprise me makes a random gallery from the whole collection and walks you in. Or choose filters to decide what goes in it.</p></div>
+   <div id="vHero"><div class="vtxt"><span class="vk">makeyourown.gallery presents</span><h2>Step inside a gallery</h2><p>Thirty imaginary galleries, each hung with real public-domain paintings at their true sizes. Walk through one, or have a new one made for you.</p></div><div class="vmos" id="vMos" aria-hidden="true"></div></div>
+   <div id="vBody"><div id="vMain">
+   <section id="vCatsWrap" aria-label="Ready-made galleries"><div class="vcats" id="vCats" role="group" aria-label="Kinds of gallery"></div></section>
+   <div id="vGrid"></div>
+   </div>
+   <aside id="ig" aria-label="Instant gallery">
+    <div class="igbar"><button class="btn" id="vSurprise" type="button"><span aria-hidden="true">🎲</span> Surprise me</button><button class="btn" id="igMore" type="button" aria-expanded="false" aria-controls="igBox"><span id="igMoreL">Choose filters</span> <span class="car" aria-hidden="true">▾</span></button></div>
     <div id="igBox" hidden><p class="igp">Open any list and tick as many choices as you like. Any list left on Surprise Me! is chosen for you. Each list only offers what still fits your other choices.</p>
     <div class="igrow" id="igRow"></div>
     <div class="igcount"><label for="igN">How many paintings?</label><select id="igN"><option>12</option><option selected>24</option><option>36</option><option>48</option><option>72</option><option>96</option></select><small>Up to 96, hung in up to 8 rooms. If fewer match your choices, you get all of those.</small></div>
-    <div class="igbtn"><button class="btn main" type="button" id="igGo">Create and walk through ›</button><button class="btn" type="button" id="igDes">Create and open in my designer</button></div></div><p class="igmsg" id="igMsg" role="status" aria-live="polite"></p></section>
-   <section id="vCatsWrap" aria-labelledby="vCatsT"><h3 id="vCatsT">Or step inside one of our ready-made galleries</h3><div class="vcats" id="vCats" role="group" aria-label="Kinds of gallery"></div></section>
-   <div id="vGrid"></div>
+    <div class="igbtn"><button class="btn main" type="button" id="igGo">Create and walk through ›</button><button class="btn" type="button" id="igDes">Create and open in my designer</button></div></div><p class="igmsg" id="igMsg" role="status" aria-live="polite"></p></aside>
+   </div>
    <p class="vnote">Every gallery here is imaginary. The paintings come from Wikimedia Commons and are in the public domain.</p>
   </section>
   <section id="acct" aria-label="My account"></section>
@@ -1208,7 +1216,7 @@ function noteFor(id){if(EDIT&&EDIT.id===id)return EDIT.draft;if(SHARED&&SHARED.i
 function syncNote(id){QN.q=null;if(BY[id])delete BY[id]._c;const n=noteFor(id);if(n)NOTES[id]=n;else delete NOTES[id]}
 function lcInfoHTML(id){const r=BY[id],n=NOTES[id],life=(r.ab||r.ad)?` (${esc(r.ab||"?")}–${esc(r.ad||"?")})`:"";
  const mine=!!STUDIO[id],shared=SHARED&&SHARED.id===id,showing=n&&n.studio&&!EDIT;
- const head=`<h2>${esc(r.t)}</h2><div class="who">${esc(r.a||"Unknown artist")}${life}</div><div class="meta">${esc([r.d,(r.c||[])[0]].filter(Boolean).join(" · "))}</div><div id="lcAct"><button type="button" id="lcFav" aria-pressed="false">♡ Favourite</button><button type="button" id="lcStudio">✎ ${r.u?"Edit notes":mine?"Edit in studio":"Studio"}</button>${r.u?`<button type="button" id="lcMyEdit">🖼 Details</button>`:""}${jOK(r)?`<button type="button" id="lcJig">🧩 Jigsaw</button>`:""}<button type="button" id="lcPrint">🖨 Print</button><button type="button" id="lcShare" aria-haspopup="true">↗ Share</button><div id="shMenu" role="menu"></div></div>`;
+ const head=`<h2>${esc(r.t)}</h2><div class="who">${esc(r.a||"Unknown artist")}${life}</div><div class="meta">${esc([r.d,(r.c||[])[0]].filter(Boolean).join(" · "))}</div><div id="lcAct"><button type="button" id="lcFav" aria-pressed="false">♡ Favourite</button><button type="button" id="lcStudio">✎ ${r.u?"Edit notes":mine?"Edit in studio":"Studio"}</button>${r.u?`<button type="button" id="lcMyEdit">🖼 Details</button>`:""}<button type="button" id="lcPrint">🖨 Print</button><button type="button" id="lcShare" aria-haspopup="true">↗ Share</button><div id="shMenu" role="menu"></div></div>`;
  if(EDIT)return head+lcEditorHTML();
  const stud=r.u?"":(mine||shared)?`<div class="stud"><div class="studt">${shared&&!VIEWSTD.has(id)?`Shared studio version${SHARED.note.author?" by "+esc(SHARED.note.author):""}`:mine?"Your studio version":"Standard notes"}</div><p>${shared&&!VIEWSTD.has(id)?"Written by someone else, not the standard notes.":showing?"Written by you. Only you see it unless you share it.":"The standard notes are showing."}</p><div class="seg2"><button type="button" data-view="std" aria-pressed="${!showing}">Standard notes</button><button type="button" data-view="mine" aria-pressed="${!!showing}">${shared&&!mine?"Shared version":"Your version"}</button></div>${shared&&!mine&&showing?`<button type="button" class="stbtn" data-savesh="1">Save a copy to my studio</button>`:""}</div>`:"";
  const scn=r.u?`<p class="scn">🖼 One of your uploads. Only you can see it, and a link to your gallery does not carry it.</p>`:r.sc?`<p class="scn">🗿 A sculpture, shown from the front. The markers point to features of the figure as seen from this side; in a gallery room you can walk all the way round it in 3D.</p>`:"";
@@ -1246,7 +1254,6 @@ $("lcInfo").addEventListener("input",e=>{if(!EDIT)return;const t=e.target,sp=t.c
  if(t.classList.contains("edt")||t.classList.contains("edd"))lcEdRefresh(false)});
 $("lcInfo").addEventListener("click",e=>{const t=e.target;
  if(t.closest("#lcStudio")){lcMin(false);if(!EDIT)lcEdit();return}
- if(t.closest("#lcJig")){const id=LC.id;closeLC();setTab("games");openGame("jigsaw",id);return}
  const v=t.closest("[data-view]");if(v){const id=LC.id;if(v.dataset.view==="std")VIEWSTD.add(id);else VIEWSTD.delete(id);syncNote(id);lcRender();lcSel(-1);return}
  if(t.closest("[data-savesh]")){const id=LC.id,o=cleanStudio(Object.assign({},SHARED.note,{t:Date.now()}));if(o){STUDIO[id]=o;saveStudio();SHARED=null;VIEWSTD.delete(id);syncNote(id);lcRender();toast("Saved to your studio");renderGrid()}return}
  if(!EDIT)return;const d=EDIT.draft;
@@ -1267,7 +1274,7 @@ $("lcX").onclick=closeLC;
 const paintURL=id=>BASE_URL+"#p-"+encodeURIComponent(id);
 function printSheet(id){const r=BY[id],n=NOTES[id];if(!r)return;let el=$("printSheet");if(!el){el=document.createElement("div");el.id="printSheet";document.body.appendChild(el)}
  const life=(r.ab||r.ad)?` (${esc(r.ab||"?")}–${esc(r.ad||"?")})`:"",meta=[r.d,(r.c||[])[0],(r.md||[]).join(", "),size(r)].filter(Boolean).join(" · ");
- const about=n?n.about.split("\n").map(p=>`<p>${esc(p)}</p>`).join(""):"",spots=n?n.spots:[];
+ const about=n?n.about.split("\n").map(p=>`<p>${esc(p)}</p>`).join(""):"",spots=n&&SPOTS?n.spots:[];   // the printout follows the Details/Markers switch: off means no numbered markers and no numbered list
  const chars=(n?n.about.length:0)+spots.reduce((a,x)=>a+x.t.length+x.d.length,0),fs=chars>3600?8.2:chars>2800?9:10;
  const srcs=n&&n.src?n.src.filter(x=>x[1].startsWith("https://")).map(x=>esc(x[0])).join("; "):"";
  imgURL(id).then(u=>{const src=u||"img/"+id+".jpg";
@@ -1849,18 +1856,6 @@ const IGMIN=14;
 function igResolve(all){const sel=Object.assign({},IGS);if(all)for(const k in sel)sel[k]="~";const free=igShuffle(IGF.map(f=>f[0]).filter(k=>sel[k]==="~")),fixed=IGF.some(([k])=>sel[k]&&sel[k]!=="~"),maxR=fixed?1:3;let used=0;
  for(const k of free){sel[k]="";if(used>=maxR)continue;const o=igOptions(k,Object.assign({},sel,{[k]:""})).filter(x=>x[2]>=IGMIN);if(!o.length)continue;const pick=igRand(o);sel[k]=[pick[0]];used++}
  for(const k in sel)if(sel[k]==="~")sel[k]="";return sel}
-// A short information board for one room of an instant gallery. It is assembled in the browser from the works' own details (dates, artists, movements) and the existing notes, with no AI call: what the room holds, what ties it together and one picture to start with.
-function roomBoard(items,why){const its=items.map(id=>BY[id]).filter(Boolean),n=its.length;if(!n)return"";
- const cnt=f=>{const c={};for(const r of its)for(const k of [].concat(f(r)||[]))if(k)c[k]=(c[k]||0)+1;return Object.entries(c).sort((x,y)=>y[1]-x[1])},words=t=>t.trim().split(/\s+/).length,first=t=>{const m=String(t||"").trim().match(/^.*?[.!?](?=\s+[A-Z"'(‘“]|$)/);return m?m[0]:""};
- const ys=its.map(r=>Math.round(r.yr)).filter(Boolean).sort((a,b)=>a-b),span=!ys.length?"":ys[0]===ys[ys.length-1]?` from ${ys[0]}`:` made between ${ys[0]} and ${ys[ys.length-1]}`;
- const art=cnt(r=>r.a&&r.a!=="Unknown artist"?r.a:null),na=art.length,top=art[0],dom=top&&n>=3&&top[1]>=n*.6;
- let t=`This room holds ${n} work${n>1?"s":""}${span}`+(!na?".":dom&&na>1?`, mostly by ${top[0]}.`:na===1?`, all by ${top[0]}.`:`, by ${na} artists.`);
- t+=why?` They match your choices (${why}) and hang in date order.`:" They were drawn at random and hang in date order.";
- const mv=cnt(r=>(r.m||[]).map(m=>INTROS.alias[m]||m).filter(m=>INTROS.movements[m]))[0],aTxt=dom&&INTROS.artists[top[0]]?first(INTROS.artists[top[0]]):"";
- const ctx=aTxt||(mv&&mv[1]>=n*.5?first(INTROS.movements[mv[0]][1]):"");
- if(ctx&&words(t)+words(ctx)<=60)t+=" "+ctx;
- const area=r=>(+r.w||0)*(+r.h||0),big=its.filter(r=>!r.sc&&area(r)>0).sort((a,b)=>area(b)-area(a))[0],lead=big||its[0],nm=lead.a&&lead.a!=="Unknown artist"?`${lead.a}, `:"";
- return t+"\n\n"+`${big?"The largest picture here is":"Start with"} ${lead.t} (${nm}${lead.y||lead.yr}).`}
 function igBuild(all){const sel=igResolve(all);let L=igList(sel).filter(r=>!r.sc||[].concat(sel.ty).includes("Sculpture"));
  if(L.length<4)return{err:"Too few works match those choices. Try another combination, or set one list back to Surprise Me!."};
  const want=+(($("igN")||{}).value)||24,n=Math.min(L.length,want),per=n>24?12:n>16?8:n>8?Math.ceil(n/2):n;L=igShuffle(L).slice(0,n).sort((a,b)=>a.yr-b.yr);
@@ -1869,10 +1864,12 @@ function igBuild(all){const sel=igResolve(all);let L=igList(sel).filter(r=>!r.sc
  const top=(a,f)=>{const m={};for(const r of a)for(const v of [].concat(f(r)||[]))if(v)m[v]=(m[v]||0)+1;const e=Object.entries(m).sort((x,y)=>y[1]-x[1])[0];return e&&e[1]>=Math.max(2,a.length*.5)?e[0]:null};
  const used=new Set(),names=rooms.map(a=>{let nm=top(a,r=>r.a),q=nm?artLabel(nm).split(",")[0]:null;if(!q||used.has(q)){nm=top(a,r=>r.m[0]);q=nm&&!used.has(nm)?nm:yr(a)}used.add(q);return q});
  const mean=L.reduce((a,r)=>a+r.yr,0)/n,sty=igRand(mean<1750?["ng","louvre","frick"]:mean<1900?["ng","frick","eclectic","louvre"]:["modern","contemporary","scandinavian"]);
- const bits=[];for(const [k,,] of IGF){if(!sel[k])continue;bits.push([].concat(sel[k]).map(v=>k==="yr"?IGERA[+v][0]:v).join(" or "))}
- const title=bits.length?"Instant gallery: "+bits.slice(0,3).join(", "):"Instant gallery: a surprise";
- return{short:L.length<want?L.length:0,g:{title,style:STY[sty]?sty:"ng",hang:"classic",cat:"Instant",accent:"#8a5a2b",blurb:`Made for you just now: ${n} works${bits.length?` chosen from ${bits.slice(0,3).join(", ")}`:" drawn at random from the whole collection"}, hung in date order across ${nr} room${nr>1?"s":""}.`,rooms:rooms.map((a,i)=>({name:names[i],c:i%COLORS.length,items:a.map(r=>r.id),intro:roomBoard(a.map(r=>r.id),bits.filter(b=>b!=="Paintings").slice(0,3).join("; "))}))}}}
-function igRun(mode,all){if(!NOTESOK){whenNotes().then(()=>igRun(mode,all));return}const b=igBuild(all);if(b.err){$("igMsg").textContent=b.err;return}$("igMsg").textContent=b.short?`Only ${b.short} paintings match those choices, so the gallery has all ${b.short}.`:"";
+ // A name only when the choices give a good one (an artist, movement or collection, with the period if one is set). Keywords and types make poor titles, so otherwise the gallery is left unnamed.
+ const one=(k,f)=>{const v=sel[k];return Array.isArray(v)&&v.length&&v.length<=2?v.map(f).join(" and "):""},nmOf=a=>{const [sn,gv]=nameParts(a);return (gv?gv+" ":"")+cap1(sn)};
+ const era=Array.isArray(sel.yr)&&sel.yr.length===1?IGERA[+sel.yr[0]][0].toLowerCase():"",main=one("ar",nmOf)||one("mv",mvName)||one("co",x=>x);
+ const title=main?(era?`${main}, ${era}`:main):"";
+ return{short:L.length<want?L.length:0,g:{title,style:STY[sty]?sty:"ng",hang:"classic",cat:"Instant",accent:"#8a5a2b",blurb:`Made for you just now: ${n} works${main?`, chosen from ${title}`:", drawn from the whole collection"}, hung in date order across ${nr} room${nr>1?"s":""}.`,rooms:rooms.map((a,i)=>({name:names[i],c:i%COLORS.length,items:a.map(r=>r.id)}))}}}
+function igRun(mode,all){if(!NOTESOK){whenNotes().then(()=>igRun(mode,all));return}const b=igBuild(all);if(b.err){$("igMsg").textContent=b.err;return}$("igMsg").textContent="";
  if(all){for(const k in IGS)IGS[k]="~";renderIG()}
  if(mode==="des"){useGallery(b.g,true);return}
  const c=JSON.parse(JSON.stringify(b.g));openWalk(c,"visit");try{sessionStorage.removeItem("gm-walk")}catch(e){}if(MUS.mode!=="off")musStart()}
