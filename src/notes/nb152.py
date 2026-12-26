@@ -27,7 +27,7 @@ A('Q119033391', 'The Fight Interrupted', 'A schoolmaster in black marches into a
 A('Q119038687', 'A Market Boat on the Scheldt', 'A laden rowing boat pitches through rough water beneath a cloudy sky.\nClarkson Stanfield painted this in 1826. It shows people and goods crossing the Scheldt, the great river of Antwerp. Stanfield had been a sailor before becoming a painter, and he knew how boats and waves behave. The wind is brisk.', [
     sp(0.35, 0.487, 0.1, 'Passengers', 'A figure stands to shield their eyes among baskets and bundles.'),
     sp(0.163, 0.494, 0.12, 'Sailing boat', 'A vessel with pale brown sails follows close behind them.'),
-    sp(0.722, 0.848, 0.11, 'Buoy', 'A dark floating shape bobs in the swell near the front.'),
+    sp(0.1, 0.77, 0.09, 'Buoy', 'A dark floating shape bobs in the swell near the front.'),
 ], 'https://collections.vam.ac.uk/')
 A('Q119040172', 'Lifeboat and Manby Apparatus', 'A wild sea breaks on the shore as a lifeboat heads towards a ship in trouble.\nTurner painted this around 1831. The Manby apparatus, invented after a wreck at Great Yarmouth, fired a line to a stranded vessel. Blue lights signal distress, and the architect John Nash once owned the picture.', [
     sp(0.159, 0.324, 0.1, 'Blue light', 'A ghostly flare burns brightly against the dark storm cloud.'),
