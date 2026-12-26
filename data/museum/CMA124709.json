@@ -1,0 +1,48 @@
+{
+ "id": "CMA124709",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1946.194",
+ "url": "https://clevelandart.org/art/1946.194",
+ "title": "Compagnie Française des Chocolate et des Thés",
+ "date": "1895",
+ "y0": 1895,
+ "y1": 1895,
+ "culture": [
+  "Switzerland"
+ ],
+ "tech": "lithograph",
+ "cls": "Print",
+ "dept": "Prints",
+ "tomb": "Compagnie Française des Chocolate et des Thés, 1895. Théophile Alexandre Steinlen (Swiss, 1859–1923). Lithograph; sheet: 30.7 x 23.2 cm (12 1/16 x 9 1/8 in.). The Cleveland Museum of Art, Gift of The Print Club of Cleveland, 1946.194",
+ "dim": "Sheet: 30.7 x 23.2 cm (12 1/16 x 9 1/8 in.)",
+ "dims": {
+  "sheet": {
+   "height": 0.307,
+   "height_inch": 12,
+   "height_inch_fraction": 0.0625,
+   "width": 0.232,
+   "width_inch": 9,
+   "width_inch_fraction": 0.125
+  }
+ },
+ "desc": "",
+ "prov": [],
+ "ins": [],
+ "exh": [],
+ "bib": [
+  "Crauzat 494"
+ ],
+ "dyk": "",
+ "credit": "Gift of The Print Club of Cleveland",
+ "creators": [
+  {
+   "description": "Théophile Alexandre Steinlen (Swiss, 1859–1923)",
+   "role": "artist",
+   "birth_year": "1859",
+   "death_year": "1923"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1946.194/1946.194_print.jpg",
+ "state": "I/I"
+}
