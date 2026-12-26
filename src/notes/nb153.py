@@ -32,7 +32,7 @@ A('Q28551623', 'Harvest Field with Gleaners, Haywood, Herefordshire', 'Stooks of
 ], 'https://www.tate.org.uk/art/artworks/T03234')
 A('Q28551787', 'Tomb and Distant View of Rajmahal Hills', 'A tall slender palm leans across a wide green plain with a river and hills beyond.\nWilliam Hodges painted this in 1782 after travelling in India, where he was among the first British landscape painters to work. A ruined building frames the view on the right. Sheep graze on the slopes below.', [
     sp(0.488, 0.107, 0.1, 'The palm', 'Its crown of fronds sways high above the whole open landscape.'),
-    sp(0.93, 0.382, 0.1, 'The ruin', 'An old domed structure rises in shadow at the right edge.'),
+    sp(0.92, 0.382, 0.07, 'The ruin', 'An old domed structure rises in shadow at the right edge.'),
     sp(0.539, 0.835, 0.07, 'Seated figure', 'A small person rests on the slope and takes in the view.'),
 ], 'https://www.tate.org.uk/art/artworks/T00690')
 A('Q28552004', 'Christopher Nisbet Pringle', 'A young man with a red moustache looks past the viewer against a dark patterned ground.\nJohn Quinton Pringle painted his elder brother in 1890. The small, separate touches of colour in the face show the careful manner that the self-taught Glasgow painter was developing. The dark ground sets off the face.', [
