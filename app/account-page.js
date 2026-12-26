@@ -66,7 +66,7 @@
 @media(max-width:700px){.ap-fx{grid-template-columns:1fr}.ap-tree{grid-auto-flow:column;grid-auto-columns:max-content;overflow-x:auto}.ap-dir{width:auto}}
 @media(max-width:1000px){.ap-gals{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:1000px){.ap-stats{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media(max-width:700px){.ap{padding-top:22px;gap:26px}.ap-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.ap-ups{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.ap-gals{grid-template-columns:1fr}.ap-slots{grid-template-columns:1fr}.ap-favs{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.ap .lede{font-size:16px}.ap-btns .btn{flex:1 1 auto}}`;
+@media(max-width:700px){.ap{padding-top:22px;gap:26px}.ap-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.ap-stats .ap-stat:last-child:nth-child(odd){grid-column:1/-1}.ap-ups{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.ap-gals{grid-template-columns:1fr}.ap-slots{grid-template-columns:1fr}.ap-favs{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.ap .lede{font-size:16px}.ap-btns .btn{flex:1 1 auto}}`;
   document.head.appendChild(css);
 
   const esc = (s) => P().esc(s), th = (id) => P().th(id), thSp = (id) => P().thSp(id);

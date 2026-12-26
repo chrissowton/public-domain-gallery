@@ -4459,5 +4459,33 @@ body.galHome #secStart,body.galHome #secAbout,body.galHome #secRooms,body.galHom
 @media(min-width:701px){#walk.take #wCard,#walk.take #wCard.left{right:290px}#walk.take #wCard:not(.show),#walk.take #wCard.left:not(.show){transform:translateX(calc(100% + 330px))!important}#walk.take #wHangM{right:290px}}
 @media(max-width:700px){#wTake{right:auto;left:10px;top:auto;bottom:78px;width:min(230px,calc(100% - 176px));max-height:calc(100% - 290px);padding:6px 10px 10px}#walk.arranging #wTake{bottom:20px;max-height:calc(100% - 232px)}#wTake .wtt{font-size:15px;min-height:36px}#wTake.shut{padding-bottom:6px}#wTake .wth{gap:4px}#wTake .wth .chip{min-height:30px;font-size:12px;padding:2px 3px}#wTakeB,#wEditP{gap:7px}#wTake .wundo .btn{font-size:12px;min-height:34px}#wTop:not(.open)>#wMusG{display:none}}
 </style>
+<style id="phoneFix">
+/* Phone tidy-ups (375px wide). Everything is inside a phone-width query, so desktop and tablet layouts are untouched. */
+@media(max-width:700px){
+ /* Browse header: the top bar and tools stay on screen, so keep them slim and leave room for the pictures */
+ body:not(.fsOpen) header{padding:8px 12px;row-gap:4px}
+ body:not(.fsOpen) #tabs button,body:not(.fsOpen) #tabs a{min-height:38px!important}
+ body:not(.fsOpen) #tabs .ti{font-size:14px}
+ body:not(.fsOpen) #tools{padding:6px 12px 4px;gap:4px}
+ body:not(.fsOpen) #recMsg:empty{display:none}
+ body:not(.fsOpen) #countRow{flex-wrap:nowrap;gap:8px}
+ body:not(.fsOpen) #count{flex:0 0 auto;font-size:14px}
+ body:not(.fsOpen) #count .cnum{font-size:19px}
+ body:not(.fsOpen) #countRow #favAll{flex:1 1 auto;min-width:0;justify-content:center;font-size:13px;min-height:34px;padding:0 10px;overflow:hidden;text-overflow:ellipsis}
+ /* Design: the Building and Hanging boxes sit side by side, so give the words room and never split a word */
+ #secStart .pkw:not(:only-child) .pk{padding-right:6px;column-gap:6px}
+ #secStart .pk::before{width:30px;height:30px;font-size:16px}
+ #secStart .pk .car{font-size:24px}
+ #pkStyV,#pkHangV{white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis;overflow-wrap:normal!important;min-width:0;font-size:14.5px!important}
+ /* Design: the four wall tabs go in a 2 x 2 block, with the little room plan underneath, so none is cut off */
+ #plan #rp .rwtop{grid-template-columns:1fr;justify-items:start}
+ #plan #rp .wsw{grid-template-columns:repeat(2,1fr);width:100%;box-sizing:border-box}
+ #plan #rp .wsw button{min-height:42px;white-space:nowrap}
+ #plan #rp .wsw button:nth-child(-n+2){border-bottom:1.5px solid #1f5fbf55!important}
+ #plan #rp .wsw button:nth-child(2){border-right:0!important}
+}
+/* Narrow phones: show only the globe on the language button so My account stays on the first row with the other buttons */
+@media(max-width:420px){body:not(.fsOpen) #langCode{display:none}body:not(.fsOpen) #shareBtn{margin-left:auto}}
+</style>
 </body>
 </html>
