@@ -1263,7 +1263,6 @@ $("lcInfo").addEventListener("input",e=>{if(!EDIT)return;const t=e.target,sp=t.c
  if(t.classList.contains("edt")||t.classList.contains("edd"))lcEdRefresh(false)});
 $("lcInfo").addEventListener("click",e=>{const t=e.target;
  if(t.closest("#lcStudio")){lcMin(false);if(!EDIT)lcEdit();return}
- if(t.closest("#lcJig")){const id=LC.id;closeLC();setTab("games");openGame("jigsaw",id);return}
  const vv=t.closest("[data-ver]");if(vv){const id=LC.id;CURV[id]=vv.dataset.ver;VIEWSTD.delete(id);syncNote(id);lcRender();lcSel(-1);return}
  const v=t.closest("[data-view]");if(v){const id=LC.id;if(v.dataset.view==="std")VIEWSTD.add(id);else VIEWSTD.delete(id);syncNote(id);lcRender();lcSel(-1);return}
  if(t.closest("[data-savesh]")){const id=LC.id,o=cleanStudio(Object.assign({},SHARED.note,{t:Date.now()}));if(o){const nk=signedIn()?nextKey(id):sk(id);STUDIO[nk]=o;CURV[id]=nk;saveStudio();SHARED=null;VIEWSTD.delete(id);syncNote(id);lcRender();toast("Saved to your studio");renderGrid()}return}
