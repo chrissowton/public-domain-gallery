@@ -1,0 +1,47 @@
+{
+ "id": "NGA33928",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1947.7.169",
+ "url": "https://www.nga.gov/artworks/33928-aristide-bruant",
+ "title": "Aristide Bruant",
+ "date": "1893",
+ "y0": 1893,
+ "y1": 1893,
+ "culture": [
+  "French"
+ ],
+ "tech": "lithograph in black on velin paper",
+ "cls": "Portfolio",
+ "dept": "",
+ "tomb": "",
+ "dim": "image: 26.6 x 21 cm (10 1/2 x 8 1/4 in.)",
+ "dims": {},
+ "desc": "The image depicts an illustration of a man from the chest up, leaning against a wall with his left arm raised and resting against it. He is positioned slightly angled to the right side of the frame. The man's facial features are sharply defined, with a strong jawline, a pronounced nose, and intense eyes partially shaded by the brim of his wide, dark hat. His hair is mostly hidden under the hat except for a few strands falling on his forehead. He is wearing a buttoned shirt with visible black suspenders and a light-colored scarf wrapped around his neck. The background is sketchy and abstract, with varying shades of gray suggesting a textured, shadowy environment.",
+ "prov": [],
+ "ins": [],
+ "exh": [
+  "Toulouse-Lautrec, Lowe Gallery at the Univerity of Miami, Coral Gables, FL; Columbia Museum of Art, Columbia, SC; Telfair Academy, Savannah, GA, 1954.",
+  "Toulouse-Lautrec Print Exhibition, Atlanta Art Association, 1956.",
+  "Toulouse-Lautrec Lithographs, Southeast Arkansas Arts and Science Center, Pine Bluff, AR, 1970.",
+  "Toulouse-Lautrec and Montmartre, National Gallery of Art, Washington, D.C., 2005, no. 165r."
+ ],
+ "bib": [
+  "Delteil, Loys. _Le peintre-graveur illustre_. 31 vols. Paris: Published by the author, 1906-1926. Reprint. New York: Collectors Editions, Da Capo Press, 1969. Vol. 30 (Albert Besnard) is by Louis Godefroy.",
+  "Wittrock, Wolfgang, _Toulouse-Lautrec: The Complete Prints_, 2 vols. London and New York, 1985."
+ ],
+ "dyk": "",
+ "credit": "Rosenwald Collection",
+ "creators": [
+  {
+   "description": "Henri de Toulouse-Lautrec (1864–1901)",
+   "role": "artist",
+   "attr": "Henri de Toulouse-Lautrec",
+   "birth_year": "1864",
+   "death_year": "1901"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/a4bccccd-45e2-4e8c-8de3-ad01e5f65beb/full/!1800,1800/0/default.jpg",
+ "series": "Le cafe concert [Del. 28-38; 1947.7.160-181]",
+ "mat": []
+}
