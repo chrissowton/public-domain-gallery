@@ -1,0 +1,57 @@
+{
+ "id": "CMA167974",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "2009.556",
+ "url": "https://clevelandart.org/art/2009.556",
+ "title": "La Revue Blanche",
+ "date": "1894",
+ "y0": 1894,
+ "y1": 1894,
+ "culture": [
+  "France"
+ ],
+ "tech": "color lithograph",
+ "cls": "Print",
+ "dept": "Prints",
+ "tomb": "Masters of the Poster: La Revue Blanche, 1894. Pierre Bonnard (French, 1867–1947). Color lithograph. The Cleveland Museum of Art, Gift of John Bonebrake, 2009.556",
+ "dim": "",
+ "dims": {
+  "sheet": {
+   "height": 0.39,
+   "height_inch": 15,
+   "height_inch_fraction": 0.375,
+   "width": 0.285,
+   "width_inch": 11,
+   "width_inch_fraction": 0.25
+  },
+  "image": {
+   "height": 0.257,
+   "height_inch": 10,
+   "height_inch_fraction": 0.125,
+   "width": 0.201,
+   "width_inch": 7,
+   "width_inch_fraction": 0.9375
+  },
+  "mounted": {}
+ },
+ "desc": "",
+ "prov": [],
+ "ins": [],
+ "exh": [],
+ "bib": [
+  "Bouvet 30"
+ ],
+ "dyk": "",
+ "credit": "Gift of John Bonebrake",
+ "creators": [
+  {
+   "description": "Pierre Bonnard (French, 1867–1947)",
+   "role": "artist",
+   "birth_year": "1867",
+   "death_year": "1947"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/2009.556/2009.556_print.jpg",
+ "state": ""
+}

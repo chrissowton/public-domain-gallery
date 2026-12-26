@@ -1,0 +1,61 @@
+{
+ "id": "CMA146361",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1972.1126",
+ "url": "https://clevelandart.org/art/1972.1126",
+ "title": "Viviane",
+ "date": "1886",
+ "y0": 1886,
+ "y1": 1886,
+ "culture": [
+  "France, Paris"
+ ],
+ "tech": "color lithograph",
+ "cls": "Print",
+ "dept": "Prints",
+ "tomb": "Viviane, 1886. Jules Chéret (French, 1836–1932). Color lithograph; sheet: 78.2 x 55.9 cm (30 13/16 x 22 in.); image: 66.5 x 48.8 cm (26 3/16 x 19 3/16 in.). The Cleveland Museum of Art, The Harold T. Clark Educational Extension Fund, 1972.1126",
+ "dim": "Sheet: 78.2 x 55.9 cm (30 13/16 x 22 in.); Image: 66.5 x 48.8 cm (26 3/16 x 19 3/16 in.)",
+ "dims": {
+  "sheet": {
+   "height": 0.782,
+   "height_inch": 30,
+   "height_inch_fraction": 0.8125,
+   "width": 0.559,
+   "width_inch": 22,
+   "width_inch_fraction": 0.0
+  },
+  "image": {
+   "height": 0.665,
+   "height_inch": 26,
+   "height_inch_fraction": 0.1875,
+   "width": 0.488,
+   "width_inch": 19,
+   "width_inch_fraction": 0.1875
+  }
+ },
+ "desc": "",
+ "prov": [
+  "Purchased from Lords Gallery, London."
+ ],
+ "ins": [
+  "Top: Eden Théâtre\r\nBottom: Ballet en 5 actes & 9 Tableaux de N. Edmond Gondinet. Musique de M.M. Raoul Pugno and Clément Lippacher..."
+ ],
+ "exh": [
+  "Selections from the History of the Poster. Flint Institute of Arts, Flint, MI (organizer) (June 21-July 31, 1979).",
+  "Art and the Stage. The Cleveland Museum of Art, Cleveland, OH (organizer) (May 22-August 16, 1981)."
+ ],
+ "bib": [],
+ "dyk": "",
+ "credit": "The Harold T. Clark Educational Extension Fund",
+ "creators": [
+  {
+   "description": "Jules Chéret (French, 1836–1932)",
+   "role": "designed and made by",
+   "birth_year": "1836",
+   "death_year": "1932"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1972.1126/1972.1126_print.jpg",
+ "state": ""
+}

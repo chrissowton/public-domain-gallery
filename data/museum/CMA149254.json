@@ -1,0 +1,64 @@
+{
+ "id": "CMA149254",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1978.1054",
+ "url": "https://clevelandart.org/art/1978.1054",
+ "title": "Ice Skating Rink",
+ "date": "1893",
+ "y0": 1893,
+ "y1": 1893,
+ "culture": [
+  "France, Paris"
+ ],
+ "tech": "lithograph",
+ "cls": "Print",
+ "dept": "Prints",
+ "tomb": "Ice Skating Rink, 1893. Jules Chéret (French, 1836–1932). Lithograph; sheet: 123.7 x 86.9 cm (48 11/16 x 34 3/16 in.); support: 124.5 x 86.8 cm (49 x 34 3/16 in.). The Cleveland Museum of Art, The Harold T. Clark Educational Extension Fund, 1978.1054",
+ "dim": "Sheet: 123.7 x 86.9 cm (48 11/16 x 34 3/16 in.); Support: 124.5 x 86.8 cm (49 x 34 3/16 in.)",
+ "dims": {
+  "sheet": {
+   "height": 1.237,
+   "height_inch": 48,
+   "height_inch_fraction": 0.6875,
+   "width": 0.869,
+   "width_inch": 34,
+   "width_inch_fraction": 0.1875
+  },
+  "image": {
+   "height": 1.244,
+   "height_inch": 49,
+   "height_inch_fraction": 0.0,
+   "width": 0.869,
+   "width_inch": 34,
+   "width_inch_fraction": 0.1875
+  },
+  "support": {
+   "height": 1.245,
+   "height_inch": 49,
+   "height_inch_fraction": 0.0,
+   "width": 0.868,
+   "width_inch": 34,
+   "width_inch_fraction": 0.1875
+  }
+ },
+ "desc": "",
+ "prov": [],
+ "ins": [],
+ "exh": [
+  "Printing in Color. The Cleveland Museum of Art, Cleveland, OH (organizer) (September 10-November 17, 1985)."
+ ],
+ "bib": [],
+ "dyk": "",
+ "credit": "The Harold T. Clark Educational Extension Fund",
+ "creators": [
+  {
+   "description": "Jules Chéret (French, 1836–1932)",
+   "role": "artist",
+   "birth_year": "1836",
+   "death_year": "1932"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1978.1054/1978.1054_print.jpg",
+ "state": ""
+}

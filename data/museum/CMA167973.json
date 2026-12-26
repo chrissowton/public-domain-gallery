@@ -1,0 +1,56 @@
+{
+ "id": "CMA167973",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "2009.555",
+ "url": "https://clevelandart.org/art/2009.555",
+ "title": "Les Maitres de L'Affiche: Pl. 13, Saxoléine",
+ "date": "1895",
+ "y0": 1895,
+ "y1": 1895,
+ "culture": [
+  "France"
+ ],
+ "tech": "color lithograph",
+ "cls": "Print",
+ "dept": "Prints",
+ "tomb": "Les Maitres de L'Affiche: Pl. 13, Saxoléine, 1895. Jules Chéret (French, 1836–1932). Color lithograph; sheet: 39.8 x 29 cm (15 11/16 x 11 7/16 in.); image: 28.1 x 20.6 cm (11 1/16 x 8 1/8 in.). The Cleveland Museum of Art, Gift of John Bonebrake, 2009.555",
+ "dim": "Sheet: 39.8 x 29 cm (15 11/16 x 11 7/16 in.); Image: 28.1 x 20.6 cm (11 1/16 x 8 1/8 in.)",
+ "dims": {
+  "sheet": {
+   "height": 0.398,
+   "height_inch": 15,
+   "height_inch_fraction": 0.6875,
+   "width": 0.29,
+   "width_inch": 11,
+   "width_inch_fraction": 0.4375
+  },
+  "image": {
+   "height": 0.281,
+   "height_inch": 11,
+   "height_inch_fraction": 0.0625,
+   "width": 0.206,
+   "width_inch": 8,
+   "width_inch_fraction": 0.125
+  }
+ },
+ "desc": "",
+ "prov": [],
+ "ins": [],
+ "exh": [],
+ "bib": [
+  "Broido, p. 47, no. 953, Pl. 47"
+ ],
+ "dyk": "",
+ "credit": "Gift of John Bonebrake",
+ "creators": [
+  {
+   "description": "Jules Chéret (French, 1836–1932)",
+   "role": "artist",
+   "birth_year": "1836",
+   "death_year": "1932"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/2009.555/2009.555_print.jpg",
+ "state": ""
+}
