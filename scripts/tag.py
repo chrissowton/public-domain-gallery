@@ -18,6 +18,17 @@ def year(p):
         return y
     m=re.search(r'(\d{1,2})(?:st|nd|rd|th) century',d)
     if m: return (int(m.group(1))-1)*100+50
+    # years before 1000 and uncertain last digits, e.g. "c. 715-720", "960–85", "700s", "165(1)?", "383 AH/993 CE"
+    m=re.search(r'(\d{3})\s*[\(\[]',d)
+    if m: return int(m.group(1))*10
+    m=re.search(r'/\s*(\d{1,3})\s*CE',d)
+    if m: return int(m.group(1))
+    m=re.search(r'(\d{1,3})(s?)(?:\s*[–-]\s*(\d{1,3})(?!\d))?',d)
+    if m:
+        y=int(m.group(1))
+        if m.group(2): return y+(50 if y%100==0 else 5)
+        if m.group(3) and int(m.group(3))>y: y=(y+int(m.group(3)))//2
+        return y
     return None
 def fallback_year(p):
     try:
