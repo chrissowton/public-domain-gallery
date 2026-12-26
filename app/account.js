@@ -1,13 +1,13 @@
 /* Optional accounts (Supabase). Does nothing unless account-config.js holds a project URL and anon key.
-   Syncs four things the page already keeps in localStorage: gm-favs, gm-favgal, gm-gals, gm-studio.
+   Syncs five things the page already keeps in localStorage: gm-favs, gm-favgal, gm-gals, gm-studio, gm-favdirs (favourite folders).
    The page keeps reading and writing localStorage as before; this file mirrors changes to the account. */
 (function () {
   "use strict";
   const C = window.GM_ACCOUNT || {};
   if (!C.url || !C.anonKey || !window.GMSync) return;
   const S = window.GMSync, LS = localStorage, J = JSON.stringify;
-  const K = { favs: "gm-favs", favgal: "gm-favgal", gals: "gm-gals", studio: "gm-studio" };
-  const KINDS = ["favs", "favgal", "gals", "studio"];
+  const K = { favs: "gm-favs", favgal: "gm-favgal", gals: "gm-gals", studio: "gm-studio", favdirs: "gm-favdirs" };
+  const KINDS = ["favs", "favgal", "gals", "studio", "favdirs"];
   const SNAP = "gm-acct-snap";
   const LIMITS = { free: 3, supporter: 50 };
   const LIB = C.lib || "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.0/dist/umd/supabase.js";
@@ -49,12 +49,12 @@
     return {
       favs: S.setToMap(jget(K.favs, [])), favgal: S.setToMap(jget(K.favgal, [])),
       gals: lim.map, protectedGals: lim.protectedKeys, galList: list, ai: gl.ai || 0,
-      galOverflow: real.order.length > max, studio: jget(K.studio, {}) || {}
+      galOverflow: real.order.length > max, studio: jget(K.studio, {}) || {}, favdirs: S.cleanDirs(jget(K.favdirs, {}))
     };
   }
 
   const loadSnap = () => { const s = jget(SNAP, {}); return s.uid === (user && user.id) ? s : {}; };
-  const saveSnap = (res) => { const s = { uid: user.id }; KINDS.forEach((k) => (s[k] = res[k].active)); rawSet.call(LS, SNAP, J(s)); };
+  const saveSnap = (res) => { const s = { uid: user.id }; KINDS.forEach((k) => { if (res[k]) s[k] = res[k].active; }); rawSet.call(LS, SNAP, J(s)); };
 
   /* ---------- sync ---------- */
   async function syncNow() {
@@ -65,15 +65,17 @@
       for (let attempt = 0; attempt < 3; attempt++) {
         const q = await sb.from("user_data").select("*").eq("user_id", user.id).maybeSingle();
         if (q.error) throw q.error;
-        const row = q.data, rems = {};
-        KINDS.forEach((k) => (rems[k] = (row && row[k]) || {}));
-        const loc = readLocal(), snap = loadSnap(), now = Date.now(), res = {};
-        KINDS.forEach((k) => (res[k] = S.plan(loc[k], snap[k] || {}, rems[k], now, k === "gals" ? loc.protectedGals : new Set())));
-        const changed = KINDS.some((k) => J(res[k].rem) !== J(rems[k]));
+        const row = q.data, rems = {}, loc = readLocal();
+        /* folders need the favdirs column (re-run supabase/schema.sql); until it exists, sync everything else */
+        const KS = KINDS.filter((k) => k !== "favdirs" || (row ? "favdirs" in row : Object.keys(loc.favdirs).length > 0));
+        KS.forEach((k) => (rems[k] = (row && row[k]) || {}));
+        const snap = loadSnap(), now = Date.now(), res = {};
+        KS.forEach((k) => (res[k] = S.plan(loc[k], snap[k] || {}, rems[k], now, k === "gals" ? loc.protectedGals : new Set())));
+        const changed = KS.some((k) => J(res[k].rem) !== J(rems[k]));
         let ok = true;
         if (changed) {
           const payload = { user_id: user.id };
-          KINDS.forEach((k) => (payload[k] = res[k].rem));
+          KS.forEach((k) => (payload[k] = res[k].rem));
           if (row) {
             const w = await sb.from("user_data").update(payload).eq("user_id", user.id).eq("updated_at", row.updated_at).select("updated_at");
             if (w.error) throw w.error;
@@ -109,6 +111,7 @@
     if (!same(ids("favs"), Object.keys(loc.favs).sort())) put(K.favs, ids("favs"));
     if (!same(ids("favgal"), Object.keys(loc.favgal).sort())) put(K.favgal, ids("favgal"));
     if (!same(res.studio.active, loc.studio)) put(K.studio, res.studio.active);
+    if (res.favdirs && !same(S.cleanDirs(res.favdirs.active), loc.favdirs)) put(K.favdirs, S.cleanDirs(res.favdirs.active));
     const list = S.mergeGalleryList(loc.galList, res.gals.active, loc.protectedGals, res.gals.rem);
     if (!same(list, loc.galList)) {
       const ai = Math.max(0, Math.min(loc.ai, list.length - 1));
@@ -235,7 +238,7 @@
     clearTimeout(timer);
     try { await sb.auth.signOut(); } catch (e) {}
     rawSet.call(LS, SNAP, "{}");
-    if (clear) { try { if (document.body.classList.contains("showAcct")) sessionStorage.setItem("gm-acct-view", "1"); } catch (e) {} ["gm-favs", "gm-favgal", "gm-gals", "gm-draft", "gm-studio"].forEach((k) => LS.removeItem(k)); location.reload(); return; }
+    if (clear) { try { if (document.body.classList.contains("showAcct")) sessionStorage.setItem("gm-acct-view", "1"); } catch (e) {} ["gm-favs", "gm-favgal", "gm-gals", "gm-draft", "gm-studio", "gm-favdirs"].forEach((k) => LS.removeItem(k)); location.reload(); return; }
     user = null; paintButton(); if (modal) { modal.remove(); modal = null; } say("Signed out"); notify();
   }
 
@@ -264,7 +267,7 @@
 
   /* used by account-page.js (the "My account" view) */
   window.GMAcct = {
-    get user() { return user; }, get plan() { return plan; }, get limit() { return LIMITS[plan] || LIMITS.free; },
+    get user() { return user; }, get plan() { return plan; }, get limit() { return LIMITS[plan] || LIMITS.free; }, get folderLimit() { return S.folderLimit(plan); },
     get status() { return status; }, get ready() { return !!sb || !hasStoredSession(); },
     openSignIn: () => { openModal(); if (!sb) boot().catch(() => {}); },
     syncNow, signOut, downloadData, deleteAccount,

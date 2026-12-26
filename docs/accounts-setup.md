@@ -4,7 +4,7 @@ The code is on the `accounts` branch and does nothing until `app/account-config.
 
 ## 1. Supabase project
 1. Create a free account at supabase.com and a new project. Choose the **London (eu-west-2)** region (it cannot be changed later). Pick a strong database password and keep it in a password manager.
-2. SQL editor > New query > paste all of `supabase/schema.sql` > Run.
+2. SQL editor > New query > paste all of `supabase/schema.sql` > Run. (Run it again after updates: it adds the `favdirs` column for favourite folders and is safe to re-run.)
 3. Project settings > API: copy the **Project URL** and the **anon public** key into `app/account-config.js`. (The anon key is meant to be public; the security rules in the SQL protect the data.)
 
 ## 2. Sign-in methods

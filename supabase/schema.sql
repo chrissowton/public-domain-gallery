@@ -14,8 +14,12 @@ create table if not exists public.user_data (
   favgal     jsonb not null default '{}'::jsonb,   -- favourite galleries
   gals       jsonb not null default '{}'::jsonb,   -- the person's own galleries
   studio     jsonb not null default '{}'::jsonb,   -- the person's own notes on paintings
+  favdirs    jsonb not null default '{}'::jsonb,   -- favourite folders: id -> {v:{name, ids, o}}
   updated_at timestamptz not null default now()
 );
+
+-- For databases created before folders existed (safe to re-run):
+alter table public.user_data add column if not exists favdirs jsonb not null default '{}'::jsonb;
 
 alter table public.profiles  enable row level security;
 alter table public.user_data enable row level security;
@@ -48,13 +52,18 @@ insert into public.profiles (user_id) select id from auth.users on conflict do n
 -- Limits enforced on the server, so the page cannot bypass them: gallery count by plan, and total size.
 create or replace function public.check_user_data() returns trigger
 language plpgsql security definer set search_path = public as $$
-declare p text; lim int; n int;
+declare p text; lim int; n int; nf int;
 begin
   select plan into p from public.profiles where user_id = new.user_id;
   lim := case when coalesce(p, 'free') = 'supporter' then 50 else 3 end;
   select count(*) into n from jsonb_each(new.gals) e where coalesce((e.value ->> 'd')::int, 0) = 0;
   if n > lim then raise exception 'Gallery limit reached (% allowed on this plan)', lim using errcode = 'P0001'; end if;
-  if pg_column_size(new.favs) + pg_column_size(new.favgal) + pg_column_size(new.gals) + pg_column_size(new.studio) > 2000000 then
+  -- favourite folders: 3 on the free plan, unlimited for supporters
+  select count(*) into nf from jsonb_each(new.favdirs) e where coalesce((e.value ->> 'd')::int, 0) = 0;
+  if coalesce(p, 'free') <> 'supporter' and nf > 3 then
+    raise exception 'Folder limit reached (3 allowed on the free plan)' using errcode = 'P0001';
+  end if;
+  if pg_column_size(new.favs) + pg_column_size(new.favgal) + pg_column_size(new.gals) + pg_column_size(new.studio) + pg_column_size(new.favdirs) > 2000000 then
     raise exception 'Saved data is too large' using errcode = 'P0001';
   end if;
   new.updated_at := now();

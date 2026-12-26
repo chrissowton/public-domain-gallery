@@ -37,13 +37,22 @@ footer{margin-top:40px;color:var(--mute);font-size:15px}
 .toc a:hover{border-color:var(--gilt)}
 section.s p,section.s li{max-width:680px}
 h2{scroll-margin-top:12px}
+.btn2{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;border:1px solid var(--gilt);color:var(--gilt);font-weight:700;text-decoration:none;background:transparent;font-size:inherit;cursor:pointer;font-family:inherit}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 0}
+#contact form{display:grid;gap:12px;max-width:560px}
+#contact label{display:grid;gap:4px;font-weight:600;font-size:15px}
+#contact input,#contact textarea,#contact select{font:inherit;color:var(--ink);background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px}
+#contact textarea{min-height:140px;resize:vertical}
+#contact .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+#cMsg{min-height:1.5em}
 </style><script src="analytics-config.js"></script><script src="analytics.js"></script>
 </head>
 <body><main>
 <a class="back" href="./">‹ Back to the galleries</a>
 <h1>About MYOG</h1>
 <p class="lead">MYOG stands for Make Your Own Gallery. It is a small, free place to look at great paintings, hang them the way you would like, and walk through the rooms you have made.</p>
-<ul class="toc"><li><a href="#why">What we are for</a></li><li><a href="#gifts">Galleries as gifts</a></li><li><a href="#artists">For artists</a></li><li><a href="#schools">For children</a></li><li><a href="#membership">Membership</a></li></ul>
+<div class="acts"><a class="btn" id="reviewBtn" href="#contact" data-kind="review">★ Leave a review</a><a class="btn2" href="#contact">✉ Contact us</a></div>
+<ul class="toc"><li><a href="#why">What we are for</a></li><li><a href="#gifts">Galleries as gifts</a></li><li><a href="#artists">For artists</a></li><li><a href="#schools">For children</a></li><li><a href="#membership">Membership</a></li><li><a href="#contact">Contact us</a></li></ul>
 
 <section class="s" id="why"><h2>What this site is for</h2>
 <p>MYOG wants people to enjoy looking at art from around the world, whether or not they can get to a gallery, and to understand a little more of what they see.</p>
@@ -104,6 +113,20 @@ h2{scroll-margin-top:12px}
 </section>
 
 <p style="margin-top:28px"><a class="btn" href="./">Start exploring for free</a></p>
+<section class="s" id="contact"><h2>Contact us, or leave a review</h2>
+<p>Questions, ideas, a problem, or a few words about what you thought of the site: we read everything. If you would like a reply, please leave your email address.</p>
+<div class="acts" style="margin:0 0 16px"><a class="btn" id="reviewBtn2" href="#contact" data-kind="review">★ Leave a review</a></div>
+<form id="cForm" novalidate>
+<label>This is a<select id="cKind"><option value="contact">Message</option><option value="review">Review</option></select></label>
+<label>Your name (optional)<input id="cName" maxlength="80" autocomplete="name"></label>
+<label>Your email<input id="cEmail" type="email" maxlength="200" autocomplete="email" required></label>
+<label>Your message<textarea id="cText" maxlength="3000" required></textarea></label>
+<div class="hp" aria-hidden="true"><label>Website<input id="cWeb" tabindex="-1" autocomplete="off"></label></div>
+<div><button class="btn" id="cSend" type="submit">Send</button></div>
+<p id="cMsg" role="status"></p>
+</form>
+<p style="color:var(--mute);font-size:15px">We use your email only to reply. See the <a href="privacy.html">privacy page</a>.</p></section>
+
 <section class="s" id="rights"><h2>Images and copyright</h2>
 <p>This site is based in the United Kingdom. The works shown here are in the public domain or are openly licensed, and the source of each one is credited with the work. Where a licence asks for credit, we give it.</p>
 <p>If you are a rights holder and believe a work has been included by mistake, please write to <a href="mailto:chris@makeyourown.gallery">chris@makeyourown.gallery</a> and we will remove it promptly.</p>
@@ -116,4 +139,21 @@ h2{scroll-margin-top:12px}
 (function(){var C=window.GM_ACCOUNT;if(!C||!C.url||!C.anonKey||!(window.GM_SHAREPASS||{on:true}).on)return;
 fetch(C.url+"/rest/v1/rpc/share_pass_enabled",{method:"POST",headers:{apikey:C.anonKey,Authorization:"Bearer "+C.anonKey,"Content-Type":"application/json"},body:"{}"})
 .then(function(r){return r.ok?r.json():false}).then(function(v){if(v===true)document.getElementById("passInfo").hidden=false}).catch(function(){})})();</script>
+<script src="feedback-config.js"></script>
+<script>/* contact form and review button: messages go to the site owner's inbox table (supabase/feedback.sql) */
+(function(){var C=window.GM_ACCOUNT||{},F=document.getElementById("cForm"),t0=Date.now(),$=function(i){return document.getElementById(i)};
+function pick(kind){$("cKind").value=kind;if(kind==="review"&&!$("cText").value)$("cText").placeholder="What did you like, and what could be better?"}
+function review(e){if(window.GM_REVIEW_URL){e.preventDefault();window.open(window.GM_REVIEW_URL,"_blank","noopener")}else{pick("review");setTimeout(function(){$("cText").focus()},400)}}
+$("reviewBtn").addEventListener("click",review);$("reviewBtn2").addEventListener("click",review);
+if(!C.url||!C.anonKey){F.innerHTML='<p>The message form is not switched on yet. Please email <a href="mailto:chris@makeyourown.gallery">chris@makeyourown.gallery</a>.</p>';return}
+F.addEventListener("submit",function(e){e.preventDefault();var m=$("cMsg"),b=$("cSend");m.textContent="";
+ if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test($("cEmail").value.trim())){m.textContent="Please check your email address.";return}
+ if($("cText").value.trim().length<5){m.textContent="Please write a little more.";return}
+ b.disabled=true;m.textContent="Sending…";
+ var h={apikey:C.anonKey,Authorization:"Bearer "+C.anonKey,"Content-Type":"application/json"};
+ fetch(C.url+"/rest/v1/rpc/submit_contact",{method:"POST",headers:h,body:JSON.stringify({p_kind:$("cKind").value,p_name:$("cName").value,p_email:$("cEmail").value,p_message:$("cText").value,p_hp:$("cWeb").value,p_ms:Date.now()-t0})})
+ .then(function(r){return r.ok?r.json():Promise.reject()}).then(function(v){if(v==="ok"){F.reset();m.textContent="Thank you. Your message has been sent.";b.disabled=false;t0=Date.now()}else{m.textContent=v;b.disabled=false}})
+ .catch(function(){m.textContent="Sorry, that did not send. Please try again, or email chris@makeyourown.gallery.";b.disabled=false});
+});
+if(location.hash==="#contact"&&/review/.test(location.search))pick("review")})();</script>
 </body></html>
