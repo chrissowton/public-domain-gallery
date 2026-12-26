@@ -2,7 +2,7 @@ N={}
 def sp(x,y,r,t,d): return dict(x=x,y=y,r=r,t=t,d=d)
 
 N['Q12244584']=dict(src=[["Wikipedia: Maqamat al-Hariri", "https://en.wikipedia.org/wiki/Maqamat_al-Hariri"], ["Wikimedia Commons: Turkic guard in Preaching scene at Rayy in maq\u0101ma 21 (fols. 58v\u201359r, douvle-page spread as a unit), Maqamat al-Harari 1237.jpg", "https://commons.wikimedia.org/wiki/File:Turkic_guard_in_Preaching_scene_at_Rayy_in_maq%C4%81ma_21_%28fols._58v%E2%80%9359r%2C_douvle-page_spread_as_a_unit%29%2C_Maqamat_al-Harari_1237.jpg"]],about="This detail comes from the most admired copy of the Maqamat, fifty tales written around 1100 by al-Hariri of Basra. They follow a wandering trickster, Abu Zayd of Saruj, who lives by his dazzling command of Arabic. The stories were hugely popular, and more than a hundred manuscripts survive, only thirteen with pictures. This one was copied and painted by Yahya ibn Mahmud al-Wasiti in 1237, and has 99 miniatures. Here a governor sits among his guards. Officials and men of the sword in these pictures wear Turkic dress, with a fur-trimmed hat, a fitted coat and boots, reflecting the rulers of the day. The book is in the Biblioth\u00e8que nationale de France.",spots=[
-sp(0.93,0.2,0.05,"Drawn swords","The guards hold long pale blades upright against their shoulders."),
+sp(0.2,0.22,0.08,"Drawn swords","The guards hold long pale blades upright against their shoulders."),
 sp(0.455,0.545,0.045,"An arm band","The seated figure's blue coat has a gold band around the upper sleeve, as do the coats of the men around him."),
 sp(0.75,0.86,0.06,"Boots","The standing guards wear tall red and black boots, part of the Turkic military dress shown throughout the book.")])
 
