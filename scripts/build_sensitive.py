@@ -23,6 +23,7 @@ KEEP_TITLES = {"The Death of Marat","La Grenouillère","Children's Games","A Sun
   "Bathers at Asnières","Girl Reading a Letter at an Open Window","Lady Writing a Letter with her Maid",
   "A Young Woman Standing at a Virginal","The Anatomy Lesson of Dr. Nicolaes Tulp","The Colossus","Bonaparte Visiting the Plague Victims at Jaffa"}
 ADD |= {"MET354228", "MET391757"}   # Gillray, Ci-devant Occupations: women shown nude behind a sheer screen; Gillray, Alecto and Her Train: racialised caricature
+ADD |= {"BEARDI21", "BEARDI31", "BEARDI41", "BEARDI43", "BEARDI27", "BEARDI29", "BEARDI53", "BEARDI44", "BEARDI51", "BEARDI28", "BEARDI24", "BEARDI55", "BEARDI23", "BEARDI18", "BEARDI26", "BEARDI32", "BEARDL16", "BEARDI9", "BEARDI16", "BEARDI17", "BEARDI48", "BEARDL17"}   # Beardsley: nudity, severed heads, flagellation
 out = []
 for r in lib:
     g, dp = r.get("g") or [], r.get("dp") or []
@@ -34,4 +35,3 @@ for r in lib:
 out = sorted(set(out) | ADD)
 (root / "app/sensitive.json").write_text(json.dumps(out, separators=(",", ":")))
 print(len(out), "of", len(lib), "works flagged")
-ADD |= {"BEARDI21", "BEARDI31", "BEARDI41", "BEARDI43", "BEARDI27", "BEARDI29", "BEARDI53", "BEARDI44", "BEARDI51", "BEARDI28", "BEARDI24", "BEARDI55", "BEARDI23", "BEARDI18", "BEARDI26", "BEARDI32", "BEARDL16", "BEARDI9", "BEARDI16", "BEARDI17", "BEARDI48", "BEARDL17"}   # Beardsley: nudity, severed heads, flagellation
