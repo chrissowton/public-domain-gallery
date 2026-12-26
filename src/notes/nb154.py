@@ -61,7 +61,7 @@ A('Q28548618', 'Miss Jackson', 'A young woman holds open a book of music and poi
 ], 'https://www.tate.org.uk/art/artworks/T01885')
 A('Q28548701', 'Susannah Lloyd', 'A young woman with dark curls and bright cheeks looks to one side, wrapped in pale muslin.\nJohn Constable painted this portrait around 1806, before landscape became his main work. The broad, quick strokes in the dress and background already show how freely he liked to handle paint. She does not meet the viewer.', [
     sp(0.489, 0.292, 0.12, 'Her face', 'Warm colour in the cheeks and lips makes her seem alert.'),
-    sp(0.476, 0.793, 0.16, 'White dress', 'Thick, loose sweeps of paint describe the light fabric, and it draws the eye.'),
+    sp(0.476, 0.793, 0.16, 'White dress', 'Thick, loose sweeps of white paint describe the light muslin fabric.'),
     sp(0.2, 0.146, 0.12, 'Dark backdrop', 'Restless strokes of green and black suggest foliage behind her.'),
 ], 'https://www.tate.org.uk/art/artworks/T01141')
 A('Q28551483', 'Thomas, 2nd Baron Mansel of Margam with his Blackwood Half-Brothers and Sister', "Four young people pose together, the eldest holding a gun and a bird from the shoot.\nAllan Ramsay, the leading Scottish portrait painter of his day, made this in 1742. It links Lord Mansel with the younger children of his mother's later marriage, and their hands and glances tie the group together.", [
@@ -96,7 +96,7 @@ A('Q28553494', 'Haycocks and Sun', 'Conical stooks stand across a mown field as 
 ], 'https://www.tate.org.uk/art/artworks/T03163')
 A('Q28553725', 'A Fishing Boat in Dieppe Harbour', 'A dark fishing boat rides on green water below the white cliffs and houses of Dieppe.\nChristopher Wood painted this in 1929, a year before his death. He deliberately used a simple, direct manner, with flat colour and firm shapes, and tipped the deck so that nets and gear can all be seen.', [
     sp(0.522, 0.688, 0.12, 'The deck', 'Coiled ropes and fittings are set out clearly along the planks.'),
-    sp(0.168, 0.294, 0.09, 'White cliffs', 'Chalk headlands topped with green close off the harbour, and it draws the eye.'),
+    sp(0.168, 0.294, 0.09, 'White cliffs', 'Chalk headlands topped with green close off the harbour behind the boat.'),
     sp(0.802, 0.355, 0.09, 'Waterfront', 'Tall narrow houses and a spire crowd along the quay.'),
 ], 'https://www.tate.org.uk/art/artworks/T07799')
 A('Q28554693', 'Riders Encountering a Figure of Fate', 'An armoured horseman halts in a dark wood to hear an old figure who raises a hand.\nMarcellus Laroon the Younger, a soldier as well as a painter, made this around 1730. The meeting has the air of a warning or prophecy from a poem or romance, set under a gathering sky.', [
@@ -111,7 +111,7 @@ A('Q28555374', 'The Waterfalls, Pistil Mawddach, North Wales', "White water tumb
 ], 'https://www.tate.org.uk/art/artworks/T01069')
 A('Q28564052', 'Thetis Accepting the Shield of Achilles from Vulcan', 'The sea goddess floats down on a cloud as the smith god lifts a great shield to her.\nJames Thornhill, who decorated the Painted Hall at Greenwich, shows the moment from Homer when Thetis obtains new armour for her son. Workers, cupids and pieces of armour crowd the forge. The colours are warm and bright.', [
     sp(0.539, 0.146, 0.08, 'Thetis', 'Wrapped in blue drapery, she leans from the cloud to receive the gift.'),
-    sp(0.437, 0.303, 0.08, 'The shield', 'Vulcan heaves the gilded disc up with both arms, and it draws the eye.'),
+    sp(0.437, 0.303, 0.08, 'The shield', 'Vulcan heaves the gilded disc up towards her with both arms.'),
     sp(0.712, 0.856, 0.1, 'Armour', 'Helmets, a sword and breastplates lie heaped at the front.'),
 ], 'https://www.tate.org.uk/art/artworks/T00814')
 A('Q28553103', 'The Gardens, Chelsea Embankment', 'A pale path curves past a statue on a plinth beneath bare spring trees.\nPaul Maitland, who painted quiet corners of London and was linked with Whistler and Sickert, made this around 1889. Soft greys, lilacs and greens catch the thin light of a cool day by the river. The path is almost empty.', [
@@ -121,8 +121,8 @@ A('Q28553103', 'The Gardens, Chelsea Embankment', 'A pale path curves past a sta
 ], 'https://www.tate.org.uk/art/artworks/T03625')
 A('Q28555439', 'Study of a Tree', 'One tall, rugged trunk rises almost the full height of a narrow picture.\nJohn Linnell painted this from nature around 1806, when he was a teenager and young artists were being urged to sketch outdoors. Every knot and patch of bark is observed against a cloudy blue sky. The tall canvas suits the subject.', [
     sp(0.511, 0.626, 0.12, 'Knotted bark', 'Lumps and hollows are modelled carefully where the light falls.'),
-    sp(0.213, 0.167, 0.14, 'Foliage', 'Dense dark leaves press in along the left side, and it draws the eye.'),
-    sp(0.83, 0.188, 0.12, 'Open sky', 'White clouds drift across the patch of open blue, and it draws the eye.'),
+    sp(0.213, 0.167, 0.14, 'Foliage', 'Dense dark leaves press in on the trunk along the left side.'),
+    sp(0.83, 0.188, 0.12, 'Open sky', 'White clouds drift across the patch of open blue beside the trunk.'),
 ], 'https://www.tate.org.uk/art/artworks/T01490')
 A('Q28552802', 'Narcissus and Echo', 'In a wide valley, small figures lie beside a pool under a tall tree.\nJ. M. W. Turner exhibited this in 1804, taking the story from Ovid. Narcissus is lost in his own reflection while the nymph Echo pines for him, and the grand landscape owes much to Claude and Poussin.', [
     sp(0.26, 0.88, 0.08, 'By the water', 'The figures of the story are tiny and half hidden in shadow.'),
@@ -131,33 +131,33 @@ A('Q28552802', 'Narcissus and Echo', 'In a wide valley, small figures lie beside
 ], 'https://www.tate.org.uk/art/artworks/turner-narcissus-and-echo-t03869')
 A('Q28553981', 'The Creation of Light', 'A great nude figure soars upwards among billowing clouds as the sun bursts over the sea.\nGeorge Richmond painted this in 1826, while still in his teens and deeply under the spell of William Blake. He was one of the young followers who called themselves the Ancients. The whole design is bold and clear.', [
     sp(0.551, 0.146, 0.07, 'Raised hand', 'The arm reaches high, as if commanding the clouds to part.'),
-    sp(0.862, 0.407, 0.1, 'New light', 'Sharp golden rays spread like petals above the horizon, and it draws the eye.'),
+    sp(0.862, 0.407, 0.1, 'New light', 'Sharp golden rays spread like petals above the dark line of the horizon.'),
     sp(0.862, 0.71, 0.12, 'The waters', 'Dark waves and land stretch away below the rising figure.'),
 ], 'https://www.tate.org.uk/art/artworks/T04164')
 A('Q28554034', 'Moses Indignant at the Golden Calf', 'Moses flings up his arms in anger, the tablets of the law falling at his feet.\nWilliam Blake painted this in tempera around 1799, one of many Bible subjects made for his patron Thomas Butts. The calf stands at the upper left, and the surface has darkened and cracked with age.', [
     sp(0.579, 0.177, 0.11, 'Moses', 'His bearded head turns away as both arms rise in fury.'),
-    sp(0.149, 0.094, 0.09, 'The calf', 'The idol stands on high in the upper corner, and it draws the eye.'),
+    sp(0.149, 0.094, 0.09, 'The calf', 'The golden idol stands on high in the upper left corner.'),
     sp(0.624, 0.95, 0.069, 'Tablets', 'The stone slabs lie tumbled at the bottom of the picture.'),
 ], 'https://www.tate.org.uk/art/artworks/T04134')
 A('Q28554752', 'Study of Buildings', 'A tumbledown gabled shed stands against a clear blue sky.\nJohn Linnell painted this from nature around 1806, as a young student sketching outdoors near London. Broken tiles, patched boards and crumbling plaster are recorded with sharp interest, with no attempt to tidy them up. Such close studies taught him how things are built.', [
     sp(0.468, 0.27, 0.11, 'The gable', 'Plaster has flaked away to show the rough wall beneath.'),
     sp(0.59, 0.635, 0.08, 'Shutter', 'A weathered wooden flap closes the opening under the roof.'),
-    sp(0.092, 0.476, 0.08, 'Chimneys', 'More ruined shapes rise behind on the left side, and it draws the eye.'),
+    sp(0.092, 0.476, 0.08, 'Chimneys', 'More ruined roofs and chimneys rise behind on the left side.'),
 ], 'https://www.tate.org.uk/art/artworks/T00935')
 A('Q28552197', 'Portrait of Lady Tate', 'A woman in white satin and pink silk sits facing the viewer against a deep red wall.\nHubert von Herkomer painted this in 1899. The sitter, Amy Tate, was the second wife of Sir Henry Tate, the sugar refiner whose gift of pictures founded the gallery that bears his name.', [
     sp(0.514, 0.334, 0.08, 'Her face', 'She looks straight out with a calm and thoughtful expression.'),
-    sp(0.541, 0.511, 0.09, 'Lace collar', 'A deep frill of lace encircles her shoulders, and it draws the eye.'),
+    sp(0.541, 0.511, 0.09, 'Lace collar', 'A deep frill of cream lace encircles her shoulders above the satin.'),
     sp(0.189, 0.689, 0.12, 'Pink wrap', 'Glossy silk slides from the chair in broad, shining folds.'),
 ], 'https://www.tate.org.uk/art/artworks/T07477')
 A('Q28552728', 'Portrait of Mary Villiers, Duchess of Richmond, with her Son and Daughter', 'A lady sits between curtain and window, her arm around two children who join hands.\nJohn Michael Wright painted this around 1661. It shows the Duchess of Richmond with her son Esme, who was to die young, and her daughter Mary. A dark landscape with slim trees can be glimpsed through the window at the right.', [
     sp(0.417, 0.224, 0.09, 'The duchess', 'She tilts her head and looks out with a grave expression.'),
     sp(0.508, 0.522, 0.09, 'Young Esme', 'The golden-haired boy stands at the centre of the group.'),
-    sp(0.51, 0.944, 0.054, 'Joined hands', 'Small hands clasp one another, tying the family together, and it draws the eye.'),
+    sp(0.51, 0.944, 0.054, 'Joined hands', 'Small hands clasp one another at the bottom, tying the family together.'),
 ], 'https://www.tate.org.uk/art/artworks/T06455')
 A('Q28564122', 'Priam Pleading with Achilles for the Body of Hector', "The old king of Troy bows low over the hand of the warrior who killed his son.\nGavin Hamilton, a Scottish painter based in Rome, took this from the last book of Homer's Iliad and painted it around 1775. The frieze-like grouping and sober light are early signs of Neoclassicism.", [
     sp(0.519, 0.766, 0.09, 'Priam', 'The king sinks down in grief and humility before his enemy.'),
     sp(0.285, 0.578, 0.09, 'Achilles', 'Seated on his couch, the hero turns his head away.'),
-    sp(0.234, 0.125, 0.07, 'Hanging lamp', 'Small flames light the dark interior of the tent, and it draws the eye.'),
+    sp(0.234, 0.125, 0.07, 'Hanging lamp', 'Small flames in a hanging lamp light the dark interior of the tent.'),
 ], 'https://www.tate.org.uk/art/artworks/T00864')
 A('Q28565566', 'Sir Robert Leighton after Coursing, with a Groom and a Couple of Greyhounds', 'A sportsman on a dark horse pauses on open ground as his groom holds up a hare.\nJohn Ferneley, a Leicestershire painter of horses and hunting, made this around 1816. Coursing means chasing hares with greyhounds, and the dogs now rest under a wide evening sky. A bare tree frames the right edge.', [
     sp(0.72, 0.42, 0.08, 'Sir Robert', 'In top hat and dark coat, he sits easily in the saddle.'),
@@ -167,7 +167,7 @@ A('Q28565566', 'Sir Robert Leighton after Coursing, with a Groom and a Couple of
 A('Q28566667', 'Children at the Burn', 'Two children play beside a stream below a line of rickety fencing.\nJohn Quinton Pringle, a Glasgow optician who painted in his spare time, built the scene from small square touches of colour. Purples, browns and blues shimmer together like a mosaic, with the figures almost woven into the bank.', [
     sp(0.783, 0.624, 0.07, 'Blue smock', 'One child in bright blue bends forward beside the water.'),
     sp(0.102, 0.683, 0.07, 'White collar', 'The other child stands at the left in pale clothes.'),
-    sp(0.386, 0.297, 0.12, 'The fence', 'Uneven palings march across the slope beneath the trees, and it draws the eye.'),
+    sp(0.386, 0.297, 0.12, 'The fence', 'Uneven wooden palings march across the slope beneath the bare trees.'),
 ], 'https://www.tate.org.uk/art/artworks/T02006')
 A('Q28567846', 'The Infant of the Apocalypse Saved from the Dragon', "Saint John, writing on the shore, looks up as angels carry a child to safety.\nJoseph Severn, the friend who nursed John Keats in Rome, painted this vision from the Book of Revelation. Clear colours and smooth outlines show what he had learned from Italian art. An eagle, the saint's symbol, sits nearby.", [
     sp(0.517, 0.157, 0.1, 'The child', 'Angels lift the infant up into a circle of light.'),
@@ -176,7 +176,7 @@ A('Q28567846', 'The Infant of the Apocalypse Saved from the Dragon', "Saint John
 ], 'https://www.tate.org.uk/art/artworks/T03357')
 A('Q28568286', 'Windsor Castle', 'The long outline of the royal castle rises beyond a meadow and a still stretch of the Thames.\nWilliam Havell painted this around 1807, in the years when British artists were taking their oils outdoors. Broad bands of cloud, trees and water give the view a fresh, direct feel. The meadow lies wide and level.', [
     sp(0.407, 0.353, 0.12, 'The castle', 'Towers and battlements form a soft silhouette against the sky.'),
-    sp(0.183, 0.647, 0.08, 'Cattle', 'Cows graze and rest on the flat green meadow, and it draws the eye.'),
+    sp(0.183, 0.647, 0.08, 'Cattle', 'Cows graze and rest on the flat green meadow beside the river.'),
     sp(0.508, 0.901, 0.096, 'Reflections', 'The calm river mirrors the banks and the cloudy light.'),
 ], 'https://www.tate.org.uk/art/artworks/T03394')
 A('Q7775719', 'The Wood of the Self-Murderers: The Harpies and the Suicides', 'Dante and Virgil walk through a grim wood whose trunks hold imprisoned souls.\nWilliam Blake made this watercolour in the 1820s for his series on the Divine Comedy. In the thirteenth canto of the Inferno, those who took their own lives become trees, and Harpies with human faces perch in the branches.', [
