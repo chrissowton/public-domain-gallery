@@ -1,0 +1,36 @@
+{
+ "id": "CMA135141",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1958.174",
+ "url": "https://clevelandart.org/art/1958.174",
+ "title": "A Family Meal",
+ "date": "c. 1645–55 or later",
+ "y0": 1640,
+ "y1": 1660,
+ "culture": [
+  "France"
+ ],
+ "tech": "oil on canvas",
+ "cls": "Painting",
+ "dept": "European Painting and Sculpture",
+ "dim": "Framed: 111.8 x 142.2 x 10.2 cm (44 x 56 x 4 in.); Unframed: 92 x 120.5 cm (36 1/4 x 47 7/16 in.)",
+ "credit": "Gift of Mrs. Salmon P. Halle in memory of Salmon Portland Halle",
+ "creators": [
+  {
+   "description": "Le Nain family (French)",
+   "role": "artist",
+   "qualifier": null,
+   "birth_year": null,
+   "death_year": null
+  },
+  {
+   "description": "Le Maître des Jeux (French)",
+   "role": "artist",
+   "qualifier": "after",
+   "birth_year": null,
+   "death_year": null
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1958.174/1958.174_print.jpg"
+}
