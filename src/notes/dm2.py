@@ -1,0 +1,82 @@
+N={}
+def sp(x,y,r,t,d): return dict(x=x,y=y,r=r,t=t,d=d)
+
+N['NGA6393']=dict(src=[["National Gallery of Art: La paix a tout prix", "https://www.nga.gov/artworks/6393-la-paix-a-tout-prix"]],about="A man in a spiked helmet bends forward under the weight of a pack, a rifle on his shoulder, straining after something out of reach. From the tip of a long feather held by a hand at the edge of the picture hangs a crown with a small dome beneath it, dangling just in front of him. The only setting is a pale horizon line.\nDaumier made the lithograph in 1870. Its title is La paix \u00e0 tout prix, meaning Peace at any price.",spots=[
+sp(0.25,0.7,0.18,"A soldier straining forward","His pack and rifle weigh him down, and his face is twisted with effort. He is drawn in dense dark strokes."),
+sp(0.72,0.45,0.13,"A dangling crown","The crown hangs like bait on the end of a rod. A tiny dome and ribbons are tied beneath it."),
+sp(0.5,0.2,0.1,"A long feather","The feather forms the rod from which the bait hangs. A hand just visible at the corner holds it.")])
+
+N['NGA6394']=dict(src=[["National Gallery of Art: A qui le tour?", "https://www.nga.gov/artworks/6394-a-qui-le-tour"]],about="A soldier in a kepi and a short coat stands on a heap of royal emblems, a bayoneted rifle in his hands and a ragged scrap skewered on the point, which carries the date 1870. The heap at his feet is marked with the years 1815, 1830 and 1848, and holds a fleur-de-lis, a crown and a sack of coins. MUS\u00c9E DES SOUVERAINS is lettered across the top.\nDaumier made the lithograph in 1870. Its title is \u00c0 qui le tour?, meaning Whose turn is it?",spots=[
+sp(0.45,0.05,0.05,"Museum of Sovereigns","The lettering turns the scene into an exhibit. It names the museum of fallen rulers."),
+sp(0.68,0.35,0.17,"A soldier with a bayonet","He stands over his trophies with his rifle held low. The skewered scrap is the latest king."),
+sp(0.45,0.82,0.13,"A heap of past regimes","The tags on the pile name 1815, 1830 and 1848. Each stands for a government that ended.")])
+
+N['NGA6395']=dict(src=[["National Gallery of Art: \u00c9quilibre Europ\u00e9en", "https://www.nga.gov/artworks/6395-quilibre-europ-en"]],about="A young woman in a thin, wind-blown dress balances on a large cannonball, arms flung wide and her mouth open in alarm. A fuse trailing from the ball burns with a thread of smoke. The background is a plain horizon, and a handwritten title is below.\nDaumier made the lithograph in 1867, the year of the Paris world fair. Its title is \u00c9quilibre europ\u00e9en, meaning European balance.",spots=[
+sp(0.65,0.15,0.12,"A face in alarm","Her open mouth and streaming hair show her fear. She is drawn in quick, sweeping lines."),
+sp(0.45,0.87,0.13,"A cannonball with a lit fuse","The ball under her feet is a bomb about to go off. The balancing figure stands on the most unstable support possible."),
+sp(0.15,0.7,0.1,"A trail of smoke","The smoke from the fuse curls out to the left. It marks the time left before the explosion.")])
+
+N['NGA6396']=dict(src=[["National Gallery of Art: Le couronnement de son \u00e9difice", "https://www.nga.gov/artworks/6396-le-couronnement-de-son-difice"]],about="A large cracked military helmet with a spike on top sits on a small round tower like a roof. The tower has a single small arched door at its base, and CAPITULATION DE S\u00c9DAN is lettered across its wall. A ruled border surrounds the scene, and the figure 52 appears at the corner.\nDaumier made the lithograph in 1870. Its title is Le couronnement de son \u00e9difice, meaning The crowning of his edifice.",spots=[
+sp(0.43,0.35,0.17,"A cracked spiked helmet","The helmet's surface is marked with cracks. The spike points straight upward."),
+sp(0.52,0.72,0.1,"Capitulation de Sedan","The lettering names the surrender of the French army at Sedan in September 1870."),
+sp(0.48,0.85,0.07,"A small arched door","The tiny doorway makes the tower look like a toy fort. It is the only entrance to the structure.")])
+
+N['NGA6398']=dict(src=[["National Gallery of Art: Trop \u00e9troit pour deux", "https://www.nga.gov/artworks/6398-trop-troit-pour-deux"]],about="Two men in uniform sit side by side on a throne that is too narrow for both. The one at the left, in a crown, a sash and tall boots, has a bloated face and a huge belly; the one at the right in a papal tiara twists to glare at him and plants a hand on his hip. A plinth supports the chair.\nDaumier made the lithograph in 1870. Its title is Trop \u00e9troit pour deux, meaning Too narrow for two.",spots=[
+sp(0.27,0.2,0.1,"A crowned head","The crowned figure has a swollen face with a heavy jaw. The crown sits tight on his head."),
+sp(0.76,0.2,0.1,"A man in a tiara","The figure at the right wears a tall papal hat and glares sideways. His elbow digs into his neighbour."),
+sp(0.35,0.48,0.15,"A belly in a sash","The diagonal sash and the row of medals stretch across his broad stomach. It is the biggest shape in the picture.")])
+
+N['NGA6389']=dict(src=[["National Gallery of Art: C'est dangereux, la p\u00eache \u00e0 l'\u00e9pervier", "https://www.nga.gov/artworks/6389-c-est-dangereux-la-p-che-l-pervier"]],about="A figure with streaming hair, half hidden in an enormous net, clings to the edge of a boat as it tips over on a flat sea. The name MONARCHIE is lettered on the boat's side. The mesh of the net is drawn with scribbled lines, and the title is written by hand below in a looping script.\nDaumier made the lithograph in 1872. Its title is C'est dangereux, la p\u00eache \u00e0 l'\u00e9pervier, meaning It is dangerous, fishing with a cast net.",spots=[
+sp(0.2,0.7,0.09,"The word Monarchie","The label on the boat names what is being capsized. The plank is tilted as the vessel sinks."),
+sp(0.62,0.35,0.17,"A figure caught in the net","The person's open mouth and tangled hair show distress. The net covers most of the body."),
+sp(0.5,0.94,0.05,"The handwritten title","The caption is written in a loose, looping hand. It gives the joke its punch line.")])
+
+N['NGA6401']=dict(src=[["National Gallery of Art: En Chemin de fer... un voisin agr\u00e9able (On the Railroad... an agreeable neighbor)", "https://www.nga.gov/artworks/6401-en-chemin-de-fer-un-voisin-agr-able-on-the-railroad-an-agreeable-neighbor"]],about="A man in a top hat sits in a railway carriage, arms folded, his heavy moustache and beard bristling as he puffs out a cloud of smoke. A woman in a bonnet and shawl perches stiffly beside him with her hands clasped, and a window shows a sliver of scenery. The title is lettered below and the series name, Souvenirs d'artistes, appears above.\nDaumier made the lithograph in 1862. Its title is En chemin de fer, un voisin agr\u00e9able, meaning On the railway, a pleasant neighbour.",spots=[
+sp(0.35,0.45,0.17,"A smoker with folded arms","The man leans back with a defiant look and fills the carriage with smoke. His hat touches the roof."),
+sp(0.7,0.55,0.13,"A worried neighbour","The woman looks anxiously aside. Her tight posture shows she has no room."),
+sp(0.9,0.3,0.07,"A window with a view","A glimpse of countryside shows through the window. It reminds us that the carriage is moving.")])
+
+N['NGA6403']=dict(src=[["National Gallery of Art: Le Dimanche au Jardin des Plantes", "https://www.nga.gov/artworks/6403-le-dimanche-au-jardin-des-plantes"]],about="A family strolls in a line along a path in a public garden: a father in a top hat, a mother in a bonnet and shawl, a boy and a girl, with more hatted men crowding behind. A cow looks over a railing at the right. The scene is drawn with confident strokes of crayon and a loose shading of trees.\nDaumier made the lithograph in 1862. Its title is Le dimanche au Jardin des Plantes, meaning Sunday at the Jardin des Plantes.",spots=[
+sp(0.45,0.35,0.15,"A father in a top hat","The father walks upright with his hands in front of him. His tall hat is the highest mark in the line."),
+sp(0.21,0.45,0.13,"A woman with a muff","The woman beside him is wrapped in a shawl and carries a muff. Her face looks tired."),
+sp(0.87,0.33,0.08,"A cow behind the railing","The cow looks over the fence at the visitors. It is one of the attractions of the gardens.")])
+
+N['NGA42966']=dict(src=[["National Gallery of Art: Nadar \u00e9levant la Photographie \u00e0 la hauteur de l'Art (Nadar Elevating Photography to Art)", "https://www.nga.gov/artworks/42966-nadar-levant-la-photographie-la-hauteur-de-l-art-nadar-elevating-photography-to-art"]],about="A photographer leans out over the side of a balloon basket marked PHOTOGRAPHIE NADAR, pointing his camera down at the city, while a top hat blows away in the wind. Far below, the rooftops of Paris stretch to the horizon, and some of the roofs carry the word PHOTOGRAPHIE. The series name, Souvenirs d'artistes, appears above.\nDaumier made the lithograph in 1862, and its title is Nadar \u00e9levant la photographie \u00e0 la hauteur de l'art.",spots=[
+sp(0.42,0.3,0.15,"A photographer with a camera","The man bends right over the basket to aim his camera. His coat streams out behind him."),
+sp(0.52,0.5,0.12,"A basket marked Nadar","The lettering names the photographer F\u00e9lix Nadar, who took aerial pictures of Paris from a balloon."),
+sp(0.5,0.9,0.12,"Rooftops lettered Photographie","The buildings below have the word on their roofs. The joke is that the studios multiply across the city.")])
+
+N['NGA45682']=dict(src=[["National Gallery of Art: Les Augures de l'Empire...", "https://www.nga.gov/artworks/45682-les-augures-de-l-empire"]],about="Two men in long togas and masks stand before a building lettered ASSEMBL\u00c9E NATIONALE, which is drawn as a classical temple. At their feet, in a wooden cage, a pair of ducks bear a label with the word CONSTITUTIONNEL. One man has his palms pressed together and the other clasps his hands in a priestly pose.\nDaumier made the lithograph in 1850. Its title is Les augures de l'Empire, meaning The augurs of the Empire.",spots=[
+sp(0.25,0.18,0.1,"The Assembl\u00e9e nationale","The lettering on the pediment turns the building into a Roman temple. It is the place where the augurs look for signs."),
+sp(0.22,0.45,0.17,"A masked augur","The man's long robe and pointed beard make him look like a Roman priest. His mask hides his real features."),
+sp(0.48,0.8,0.1,"Sacred ducks in a cage","The cage is marked Canards sacr\u00e9s. In Roman ritual, sacred birds were read for omens, and canard is also French slang for a false news story.")])
+
+N['NGA45683']=dict(src=[["National Gallery of Art: Lilliputiens essayant de profiter du sommeil...", "https://www.nga.gov/artworks/45683-lilliputiens-essayant-de-profiter-du-sommeil"]],about="A giant lies asleep on a hillside, his body lettered SUFFRAGE UNIVERSEL, while hundreds of tiny men swarm over him with ropes and stakes to tie him down. Behind them rises a classical building and a distant dome. The word Actualit\u00e9s is printed at the top and a long caption below.\nDaumier made the lithograph in 1850. Its title is Lilliputiens essayant de profiter du sommeil d'un nouveau Gulliver, meaning Lilliputians trying to take advantage of a new Gulliver's sleep.",spots=[
+sp(0.6,0.65,0.17,"A sleeping giant","The figure lies on his side with his face hidden. The words Suffrage universel are painted across his body."),
+sp(0.35,0.62,0.12,"Lilliputians with ropes","The tiny figures pull cords tight and drive pegs into the ground. They are drawn as comic little caricatures."),
+sp(0.15,0.35,0.1,"A classical building","The building in the distance recalls the legislature. It shows who the Lilliputians are.")])
+
+N['NGA45685']=dict(src=[["National Gallery of Art: Grandeur et d\u00e9cadence d'O. Barrot", "https://www.nga.gov/artworks/45685-grandeur-et-d-cadence-d-o-barrot"]],about="A winged baby with the large, scowling head of a grown man stands with folded arms and a pouting mouth, wrapped in a scrap of cloth. In the distance a ring of cherubs dances under a dark cloud. The whole scene sits inside an ornate rococo frame.\nDaumier made the lithograph in 1851. Its title is Grandeur et d\u00e9cadence d'O. Barrot, meaning The grandeur and decline of O. Barrot.",spots=[
+sp(0.33,0.4,0.2,"A sulking cherub","The tiny wings and the bare belly contrast with the man's face. His frown gives the image its humour."),
+sp(0.68,0.55,0.1,"Dancing cherubs","A circle of children dances in the distance. They look happy while the main figure sulks."),
+sp(0.6,0.2,0.12,"A dark cloud","A storm cloud hangs over the landscape. It adds to the gloomy mood.")])
+
+N['NGA45686']=dict(src=[["National Gallery of Art: Les Malheurs du chimiste Dumas", "https://www.nga.gov/artworks/45686-les-malheurs-du-chimiste-dumas"]],about="A winged baby with a grown man's head and small wings tumbles out of the air in a decorated rococo frame, close to a wooden enclosure in which a dark animal stands. A giraffe watches from behind a mesh fence and a bird flies above. The scene is lightly shaded.\nDaumier made the lithograph in 1851. Its title is Les malheurs du chimiste Dumas, meaning The misfortunes of the chemist Dumas.",spots=[
+sp(0.44,0.4,0.15,"A cherub with a man's head","The baby's pink body and wings contrast with the portrait head. Daumier used this device in a series of political caricatures."),
+sp(0.33,0.2,0.1,"A giraffe","The tall animal watches from behind the fence. It gives the scene the air of a menagerie."),
+sp(0.7,0.4,0.15,"A wooden enclosure","Tall posts form the pen. Something dark moves behind them.")])
+
+N['NGA45699']=dict(src=[["National Gallery of Art: Hamlet", "https://www.nga.gov/artworks/45699-hamlet"]],about="A crowned woman covers her face with one hand and shrinks back, while a man in a plumed cap and a puffed doublet lunges toward her with a gloved hand holding a covered cup. The two are drawn in loose, flowing lines with only a few touches of shading, in the style of a stage scene.\nDaumier made the lithograph in 1851, and gave it the title Hamlet.",spots=[
+sp(0.2,0.33,0.15,"A crowned woman recoiling","She turns her face away with a hand raised to her cheek. The crown marks her as a queen."),
+sp(0.88,0.28,0.1,"A man with a feathered cap","His long hair and plumed hat give him the look of a stage actor. He leans forward with an intense stare."),
+sp(0.5,0.35,0.1,"A gloved hand with a cup","He holds the covered vessel out in a dark glove. The cup is the object that holds the drama.")])
+
+N['NGA6384']=dict(src=[["National Gallery of Art: Ce que certains journaux appeleraient...", "https://www.nga.gov/artworks/6384-ce-que-certains-journaux-appeleraient"]],about="A woman with long hair, dressed in a draped gown and with her hands behind her back, is pushed forward by a soldier in a spiked helmet who leans in with a bayonet at her back. In front of her stands a plain box lettered URNE \u00c9LECTORALE. The word FRANCE is written above her head.\nDaumier made the lithograph in 1870. Its title begins Ce que certains journaux appelleraient..., meaning What some newspapers would call...",spots=[
+sp(0.5,0.42,0.17,"France with her hands tied","The woman stands with her arms behind her back and a resigned look. Her long gown trails across the floor."),
+sp(0.2,0.45,0.13,"A soldier in a spiked helmet","The figure leans toward her with a bayonet. The helmet's spike marks him as a Prussian soldier."),
+sp(0.88,0.45,0.1,"The electoral ballot box","The urn is a plain dark box on a stand. It is the place she is being forced to vote.")])
+
+N['NGA6392']=dict(src=[["National Gallery of Art: Square Napol\u00e9on", "https://www.nga.gov/artworks/6392-square-napol-on"]],about="A cemetery at night stretches away under a low moon, rows of crosses and tombs fading into the haze. In the foreground four tombstones stand in a row, lettered MORTS \u00c0 S\u00c9DAN 1870, MORTS \u00c0 LAMBESSA, MORTS \u00c0 CAYENNE and MORTS AU BOULEVARD MONTMARTRE DEUX D\u00c9CEMBRE 1851. Skulls are drawn on two of them.\nDaumier made the lithograph in 1870, with the title Square Napol\u00e9on.",spots=[
+sp(0.26,0.68,0.1,"Dead at Sedan","This stone names the French soldiers who died in the defeat of 1870."),
+sp(0.82,0.65,0.13,"Dead on Boulevard Montmartre","The last stone names the people shot on 2 December 1851, on the day of the coup that brought Napoleon III to power."),
+sp(0.5,0.3,0.12,"A cemetery under the moon","The crowd of crosses stretches into the dark. The low moon makes the burial ground look endless.")])
