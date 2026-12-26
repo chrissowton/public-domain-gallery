@@ -1,0 +1,29 @@
+{
+ "id": "CMA122334",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1942.632",
+ "url": "https://clevelandart.org/art/1942.632",
+ "title": "Portrait of a Monk",
+ "date": "early 1500s",
+ "y0": 1500,
+ "y1": 1523,
+ "culture": [
+  "Flanders, Bruges"
+ ],
+ "tech": "oil on wood",
+ "cls": "Painting",
+ "dept": "Medieval Art",
+ "dim": "Framed: 54.5 x 48.5 x 5.5 cm (21 7/16 x 19 1/8 x 2 3/16 in.); Unframed: 36 x 30.4 cm (14 3/16 x 11 15/16 in.)",
+ "credit": "Bequest of John L. Severance",
+ "creators": [
+  {
+   "description": "Gerard David (Netherlandish, 1450/60–1523)",
+   "role": "artist",
+   "qualifier": "circle of",
+   "birth_year": "1450",
+   "death_year": "1523"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1942.632/1942.632_print.jpg"
+}

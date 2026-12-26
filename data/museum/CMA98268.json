@@ -1,0 +1,36 @@
+{
+ "id": "CMA98268",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1917.946",
+ "url": "https://clevelandart.org/art/1917.946",
+ "title": "George Washington at Princeton",
+ "date": "c. 1779",
+ "y0": 1774,
+ "y1": 1784,
+ "culture": [
+  "United States"
+ ],
+ "tech": "oil on canvas",
+ "cls": "Painting",
+ "dept": "American Painting and Sculpture",
+ "dim": "Framed: 153 x 144 x 7 cm (60 1/4 x 56 11/16 x 2 3/4 in.); Unframed: 131 x 121.6 cm (51 9/16 x 47 7/8 in.)",
+ "credit": "Membership Income Fund",
+ "creators": [
+  {
+   "description": "Charles Willson Peale (American, born the thirteen colonies, 1741–1827)",
+   "role": "artist",
+   "qualifier": null,
+   "birth_year": "1741",
+   "death_year": "1827"
+  },
+  {
+   "description": "Workshop",
+   "role": "artist",
+   "qualifier": "and",
+   "birth_year": null,
+   "death_year": null
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1917.946/1917.946_print.jpg"
+}
