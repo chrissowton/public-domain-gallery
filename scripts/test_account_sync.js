@@ -28,4 +28,13 @@ const lim = S.limitGalleries(gm, 3); assert.strictEqual(Object.keys(lim.map).len
 const act = { [list[0].gid]: { title: "a2", gid: list[0].gid }, n: { title: "new", gid: "n" } };
 const out = S.mergeGalleryList(list, act, lim.protectedKeys, { n: { t: 5 } });
 assert.deepStrictEqual(out.map(g => g.title), ["a2", "d", "new"]);
+// favourite folders: free limit 3, unlimited for supporters, a painting sits in one folder only
+let d = {};
+["a", "b", "c"].forEach((n, i) => { d = S.addFolder(d, n, "free", 100 + i, "f" + i); });
+assert.strictEqual(Object.keys(d).length, 3); assert.strictEqual(S.addFolder(d, "d", "free", 200, "f9"), null);
+assert.strictEqual(Object.keys(S.addFolder(d, "d", "supporter", 200, "f9")).length, 4);
+d = S.moveToFolder(d, "p1", "f0"); d = S.moveToFolder(d, "p1", "f1");
+assert.deepStrictEqual(d.f0.ids, []); assert.deepStrictEqual(d.f1.ids, ["p1"]);
+assert.deepStrictEqual(S.dropFavourite(d, "p1").f1.ids, []);
+assert.deepStrictEqual(S.cleanDirs({ x: { name: "x", ids: ["p", "p", 5], o: 1 }, y: { name: "y", ids: ["p", "q"], o: 2 } }), { x: { name: "x", ids: ["p"], o: 1 }, y: { name: "y", ids: ["q"], o: 2 } });
 console.log("account sync tests passed");

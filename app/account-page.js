@@ -8,7 +8,7 @@
   if (!host) return;
   const P = () => window.GMPage;
   const A = () => window.GMAcct || null;
-  const ACC = { ren: -1, copy: -1, favAll: false };
+  const ACC = { ren: -1, copy: -1, favAll: false, dir: "all", dirRen: "", dirNew: false };
   const FAV_SHOW = 12;
 
   const css = document.createElement("style");
@@ -55,6 +55,13 @@
 .ap-sent details{flex:1 1 100%;color:var(--mute);font-size:14px}.ap-sent summary{cursor:pointer;color:var(--gilt);font-size:13.5px;min-height:28px}.ap-sent dl{margin:6px 0 0;display:grid;grid-template-columns:auto 1fr;gap:4px 12px}.ap-sent dt{color:var(--mute)}.ap-sent dd{margin:0;color:var(--ink);overflow-wrap:anywhere}
 .ap-slot{align-content:start;border:1px dashed var(--line);border-radius:14px;padding:18px 20px;display:grid;gap:8px;background:rgba(30,27,22,.6)}.ap-slot .ap-chip{justify-self:start;color:var(--mute);border-color:var(--line)}
 .ap-slot h4{margin:0;font-size:17px}.ap-slot p{margin:0;color:var(--mute);font-size:14.5px;line-height:1.5}
+.ap-fx{display:grid;grid-template-columns:200px minmax(0,1fr);gap:18px;align-items:start}
+.ap-tree{display:grid;gap:4px;background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:8px}
+.ap-dir{display:flex;align-items:center;gap:8px;width:100%;min-height:42px;padding:0 10px;border:1px solid transparent;border-radius:8px;background:transparent;color:var(--ink);font:inherit;font-size:14.5px;text-align:left;cursor:pointer}.ap-dir:hover{background:rgba(255,255,255,.05)}.ap-dir.on{border-color:var(--gilt);background:rgba(212,175,87,.1)}.ap-dir.over{border-color:var(--gilt);background:rgba(212,175,87,.25)}.ap-dir span{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.ap-dir small{color:var(--mute);font-size:12.5px}
+.ap-fx input.rn{min-height:42px;border-radius:8px;border:1px solid var(--gilt);background:var(--bg);color:var(--ink);padding:0 10px;font:inherit;font-size:15px;width:100%;box-sizing:border-box}
+.ap-fbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:0 0 12px}.ap-fbar b{font-size:16px;margin-right:auto}
+.ap-fav select{min-height:36px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;font-size:13px;width:100%}.ap-fav[draggable=true]{cursor:grab}
+@media(max-width:700px){.ap-fx{grid-template-columns:1fr}.ap-tree{grid-auto-flow:column;grid-auto-columns:max-content;overflow-x:auto}.ap-dir{width:auto}}
 @media(max-width:1000px){.ap-gals{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:1000px){.ap-stats{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:700px){.ap{padding-top:22px;gap:26px}.ap-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.ap-ups{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.ap-gals{grid-template-columns:1fr}.ap-slots{grid-template-columns:1fr}.ap-favs{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.ap .lede{font-size:16px}.ap-btns .btn{flex:1 1 auto}}`;
@@ -109,13 +116,40 @@
     }).join("") + `</div>`;
   }
 
+  /* ---- favourite folders (kept in localStorage "gm-favdirs"; account.js syncs them) ---- */
+  const FA = () => window.GMSync;
+  const readDirs = () => { try { return FA().cleanDirs(JSON.parse(localStorage.getItem("gm-favdirs") || "{}")); } catch (e) { return {}; } };
+  const saveDirs = (d) => { try { localStorage.setItem("gm-favdirs", JSON.stringify(d)); } catch (e) {} };
+  const dirLimit = () => { const a = A(); return a && a.user ? a.folderLimit : FA().FOLDERS_FREE; };
+  const dirList = (dirs) => Object.keys(dirs).sort((x, y) => dirs[x].o - dirs[y].o || (x < y ? -1 : 1));
+
+  function favCard(id, dirs, order) {
+    const { BY } = D(), r = BY[id], cur = order.find((k) => dirs[k].ids.includes(id)) || "";
+    const opts = `<option value=""${cur ? "" : " selected"}>Unsorted</option>` + order.map((k) => `<option value="${esc(k)}"${k === cur ? " selected" : ""}>${esc(dirs[k].name)}</option>`).join("");
+    return `<div class="ap-fav" draggable="true" data-fid="${esc(id)}"><button class="pic" type="button" data-ap="fopen" data-id="${esc(id)}" aria-label="Open ${esc(r.t)}"><img src="${th(id)}" alt="" loading="lazy" decoding="async" draggable="false"></button><button class="heart" type="button" data-ap="funfav" data-id="${esc(id)}" aria-label="Remove ${esc(r.t)} from favourites" title="Remove from favourites">♥</button><b>${esc(r.t)}</b><small>${esc(r.a || "Unknown artist")}</small>${order.length ? `<select data-mv="${esc(id)}" aria-label="Move ${esc(r.t)} to a folder">${opts}</select>` : ""}</div>`;
+  }
+
   function favsHTML(ids) {
-    const { BY } = D();
     if (!ids.length) return `<div class="ap-empty"><span>No favourite paintings yet. Press the heart on any painting to keep it here.</span><button class="btn" type="button" data-ap="browse">Browse artworks</button></div>`;
-    const show = ACC.favAll ? ids : ids.slice(0, FAV_SHOW);
-    return `<div class="ap-favs">` + show.map((id) => { const r = BY[id];
-      return `<div class="ap-fav"><button class="pic" type="button" data-ap="fopen" data-id="${esc(id)}" aria-label="Open ${esc(r.t)}"><img src="${th(id)}" alt="" loading="lazy" decoding="async"></button><button class="heart" type="button" data-ap="funfav" data-id="${esc(id)}" aria-label="Remove ${esc(r.t)} from favourites" title="Remove from favourites">♥</button><b>${esc(r.t)}</b><small>${esc(r.a || "Unknown artist")}</small></div>`; }).join("") + `</div>`
-      + (ids.length > FAV_SHOW ? `<div class="ap-btns" style="margin-top:14px"><button class="btn" type="button" data-ap="favmore">${ACC.favAll ? "Show fewer" : "Show all " + ids.length}</button></div>` : "");
+    const dirs = readDirs(), order = dirList(dirs), lim = dirLimit(), have = new Set(ids);
+    const filed = new Set(); order.forEach((k) => dirs[k].ids.forEach((x) => have.has(x) && filed.add(x)));
+    if (ACC.dir !== "all" && ACC.dir !== "un" && !dirs[ACC.dir]) ACC.dir = "all";
+    const view = ACC.dir === "all" ? ids : ACC.dir === "un" ? ids.filter((x) => !filed.has(x)) : ids.filter((x) => dirs[ACC.dir].ids.includes(x));
+    const cnt = (k) => dirs[k].ids.filter((x) => have.has(x)).length;
+    const row = (key, label, n, ico) => `<button class="ap-dir${ACC.dir === key ? " on" : ""}" type="button" data-ap="dirgo" data-k="${esc(key)}" data-drop="${key === "all" ? "" : esc(key)}"><span>${ico} ${esc(label)}</span><small>${n}</small></button>`;
+    let tree = row("all", "All favourites", ids.length, "★") + row("un", "Unsorted", ids.length - filed.size, "▫");
+    order.forEach((k) => { tree += ACC.dirRen === k ? `<input class="rn" id="apDirRn" data-k="${esc(k)}" value="${esc(dirs[k].name)}" maxlength="40" aria-label="Folder name">` : row(k, dirs[k].name, cnt(k), "📁"); });
+    if (ACC.dirNew) tree += `<input class="rn" id="apDirNew" maxlength="40" placeholder="Folder name" aria-label="New folder name">`;
+    const limTxt = lim === Infinity ? plural(order.length, "folder") : order.length + " of " + lim + " folders";
+    const canAdd = order.length < lim, a = A();
+    const note = !canAdd ? `<p class="sub">${a && a.user && a.plan === "supporter" ? "" : "Free accounts can have " + lim + " folders. Members get unlimited folders."}</p>` : "";
+    let bar = "";
+    if (dirs[ACC.dir]) bar = `<div class="ap-fbar"><b>📁 ${esc(dirs[ACC.dir].name)}</b><button class="btn sm" type="button" data-ap="dirren" data-k="${esc(ACC.dir)}">Rename</button><button class="btn sm warn" type="button" data-ap="dirdel" data-k="${esc(ACC.dir)}">Delete folder</button></div>`;
+    const shown = ACC.favAll ? view : view.slice(0, FAV_SHOW);
+    const grid = !view.length ? `<div class="ap-empty"><span>${dirs[ACC.dir] ? "This folder is empty. Drag a painting onto it, or use “Move to” under a painting." : "Nothing here."}</span></div>`
+      : `<div class="ap-favs">` + shown.map((id) => favCard(id, dirs, order)).join("") + `</div>` + (view.length > FAV_SHOW ? `<div class="ap-btns" style="margin-top:14px"><button class="btn" type="button" data-ap="favmore">${ACC.favAll ? "Show fewer" : "Show all " + view.length}</button></div>` : "");
+    return `<div class="ap-fx"><div><div class="ap-tree" role="group" aria-label="Favourite folders">${tree}</div>
+<div class="ap-btns" style="margin-top:10px"><button class="btn sm" type="button" data-ap="dirnew"${canAdd ? "" : " disabled"}>＋ New folder</button></div><p class="sub" style="margin:8px 0 0">${limTxt}</p>${note}</div><div>${bar}${grid}</div></div>`;
   }
 
   function favGalsHTML() {
@@ -133,7 +167,7 @@
   function notesHTML(ids) {
     const { BY, STUDIO } = D();
     if (!ids.length) return `<div class="ap-empty"><span>No notes yet. Open any painting and press “✎ Studio” to write your own introduction and hotspots.</span><button class="btn" type="button" data-ap="browse">Browse artworks</button></div>`;
-    return `<div class="ap-rows">` + ids.map((id) => `<div class="ap-row"><div><b>${esc(BY[id].t)}</b><small>${esc(BY[id].a || "")} · edited ${esc(new Date(STUDIO[id].t).toLocaleDateString())} · ${plural(STUDIO[id].spots.length, "hotspot")}</small></div><button class="btn sm main" type="button" data-ap="nopen" data-id="${esc(id)}">Open</button><button class="btn sm warn" type="button" data-ap="ndel" data-id="${esc(id)}">Delete</button></div>`).join("") + `</div>`;
+    return `<div class="ap-rows">` + ids.map((id) => `<div class="ap-row"><div><b>${esc(P().vname(id))}</b><small>${esc(BY[id.split("~")[0]].a || "")} · edited ${esc(new Date(STUDIO[id].t).toLocaleDateString())} · ${plural(STUDIO[id].spots.length, "hotspot")}</small></div><button class="btn sm main" type="button" data-ap="nopen" data-id="${esc(id)}">Open</button><button class="btn sm warn" type="button" data-ap="ndel" data-id="${esc(id)}">Delete</button></div>`).join("") + `</div>`;
   }
 
   function uploadsHTML() {
@@ -188,7 +222,7 @@
     const { BY, GALS, FAVS, FAVG, STUDIO } = D();
     const keep = host.scrollTop;
     const favIds = [...FAVS].filter((id) => BY[id]).reverse();
-    const noteIds = Object.keys(STUDIO).filter((id) => BY[id]).sort((x, y) => STUDIO[y].t - STUDIO[x].t);
+    const noteIds = Object.keys(STUDIO).filter((id) => BY[id.split("~")[0]]).sort((x, y) => STUDIO[y].t - STUDIO[x].t);
     const gals = GALS.filter((g) => g && !isEmptyG(g)).length, fg = [...FAVG].length, sentN = P().sent().length;
     const a = A(), lim = a && a.user ? ` of ${a.limit} saved to your account` : "";
     host.innerHTML = `<div class="ap">
@@ -213,7 +247,7 @@ ${backupHTML()}${slotsHTML()}${safeHTML()}${dangerHTML()}</div>`;
     host.scrollTop = keep;
     const S = window.GM_ACCT_SLOTS || {};
     try { if (S.membership) S.membership(document.getElementById("apSlotMember"), a); if (S.uploads) S.uploads(document.getElementById("apSlotUploads"), a); } catch (e) { console.warn(e); }
-    const rn = document.getElementById("apRn"); if (rn) { rn.focus(); rn.select(); }
+    const rn = document.getElementById("apRn") || document.getElementById("apDirNew") || document.getElementById("apDirRn"); if (rn) { rn.focus(); rn.select(); }
   };
 
   /* ---------- actions ---------- */
@@ -224,12 +258,44 @@ ${backupHTML()}${slotsHTML()}${safeHTML()}${dangerHTML()}</div>`;
     ACC.ren = -1; renderAcctPage();
   };
 
+  const mkDir = () => {
+    const el = document.getElementById("apDirNew"); if (!el || !ACC.dirNew) return;
+    const name = el.value.trim(); ACC.dirNew = false;
+    if (name) {
+      const id = "f" + Date.now().toString(36) + Math.random().toString(36).slice(2, 5), d = FA().addFolder(readDirs(), name, dirLimit() === Infinity ? "supporter" : "free", Date.now(), id);
+      if (d) { saveDirs(d); ACC.dir = id; ACC.favAll = false; } else P().toast("Free accounts can have " + dirLimit() + " folders");
+    }
+    renderAcctPage();
+  };
+  const renDir = () => {
+    const el = document.getElementById("apDirRn"); if (!el || !ACC.dirRen) return;
+    const d = readDirs(), v = el.value.trim();
+    if (v && d[el.dataset.k]) { d[el.dataset.k].name = v.slice(0, 40); saveDirs(d); }
+    ACC.dirRen = ""; renderAcctPage();
+  };
   host.addEventListener("keydown", (e) => {
+    if (e.target.id === "apDirNew") { if (e.key === "Enter") { e.preventDefault(); mkDir(); } else if (e.key === "Escape") { ACC.dirNew = false; renderAcctPage(); } return; }
+    if (e.target.id === "apDirRn") { if (e.key === "Enter") { e.preventDefault(); renDir(); } else if (e.key === "Escape") { ACC.dirRen = ""; renderAcctPage(); } return; }
     if (e.target.id !== "apRn") return;
     if (e.key === "Enter") { e.preventDefault(); saveRename(+e.target.dataset.i); }
     else if (e.key === "Escape") { ACC.ren = -1; renderAcctPage(); }
   });
 
+  host.addEventListener("focusout", (e) => { if (e.target.id === "apDirNew") mkDir(); else if (e.target.id === "apDirRn") renDir(); });
+  host.addEventListener("change", (e) => {
+    const id = e.target.dataset && e.target.dataset.mv; if (!id) return;
+    saveDirs(FA().moveToFolder(readDirs(), id, e.target.value || null)); renderAcctPage();
+  });
+  /* drag a painting onto a folder (like moving a file in Explorer) */
+  let dragId = "";
+  host.addEventListener("dragstart", (e) => { const c = e.target.closest && e.target.closest("[data-fid]"); if (!c) return; dragId = c.dataset.fid; try { e.dataTransfer.setData("text/plain", dragId); e.dataTransfer.effectAllowed = "move"; } catch (x) {} });
+  host.addEventListener("dragover", (e) => { const t = dragId && e.target.closest("[data-drop]"); if (!t) return; e.preventDefault(); host.querySelectorAll(".ap-dir.over").forEach((n) => n !== t && n.classList.remove("over")); t.classList.add("over"); });
+  host.addEventListener("dragend", () => { dragId = ""; host.querySelectorAll(".ap-dir.over").forEach((n) => n.classList.remove("over")); });
+  host.addEventListener("drop", (e) => {
+    const t = dragId && e.target.closest("[data-drop]"); if (!t) return; e.preventDefault();
+    const dest = t.dataset.drop, id = dragId; dragId = "";
+    saveDirs(FA().moveToFolder(readDirs(), id, dest === "un" ? null : dest || null)); renderAcctPage();
+  });
   host.addEventListener("click", (e) => {
     const j = e.target.closest("[data-jump]");
     if (j) { const t = document.getElementById(j.dataset.jump); if (t) t.scrollIntoView({ behavior: "smooth", block: "start" }); return; }
@@ -253,8 +319,13 @@ ${backupHTML()}${slotsHTML()}${safeHTML()}${dangerHTML()}</div>`;
       case "rensave": saveRename(i); break;
       case "rencancel": ACC.ren = -1; renderAcctPage(); break;
       case "gdel": if (sure(b)) { p.deleteGallery(i); p.toast("Gallery deleted"); renderAcctPage(); } break;
-      case "fopen": case "nopen": p.openPainting(id); break;
-      case "funfav": p.unfavPainting(id); renderAcctPage(); break;
+      case "fopen": p.openPainting(id); break;
+      case "nopen": p.openNote(id); break;
+      case "funfav": p.unfavPainting(id); saveDirs(FA().dropFavourite(readDirs(), id)); renderAcctPage(); break;
+      case "dirgo": ACC.dir = k; ACC.favAll = false; ACC.dirRen = ""; renderAcctPage(); break;
+      case "dirnew": ACC.dirNew = true; renderAcctPage(); break;
+      case "dirren": ACC.dirRen = k; renderAcctPage(); break;
+      case "dirdel": if (sure(b, "Sure? Paintings stay in favourites")) { const d = readDirs(); delete d[k]; saveDirs(d); ACC.dir = "all"; p.toast("Folder deleted"); renderAcctPage(); } break;
       case "favmore": ACC.favAll = !ACC.favAll; renderAcctPage(); break;
       case "fgopen": {
         const si = p.STARTERS().findIndex((s) => s.title === k);
