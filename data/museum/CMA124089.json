@@ -1,0 +1,36 @@
+{
+ "id": "CMA124089",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1944.90",
+ "url": "https://clevelandart.org/art/1944.90",
+ "title": "Portrait of a Woman",
+ "date": "1635 or earlier",
+ "y0": 1630,
+ "y1": 1635,
+ "culture": [
+  "Netherlands"
+ ],
+ "tech": "oil on wood",
+ "cls": "Painting",
+ "dept": "European Painting and Sculpture",
+ "dim": "Framed: 97.8 x 83.8 x 6.4 cm (38 1/2 x 33 x 2 1/2 in.); Unframed: 77.5 x 64.8 cm (30 1/2 x 25 1/2 in.)",
+ "credit": "The Elisabeth Severance Prentiss Collection",
+ "creators": [
+  {
+   "description": "Rembrandt van Rijn (Dutch, 1606–1669)",
+   "role": "artist",
+   "qualifier": null,
+   "birth_year": "1606",
+   "death_year": "1669"
+  },
+  {
+   "description": "Studio",
+   "role": "artist",
+   "qualifier": "and",
+   "birth_year": null,
+   "death_year": null
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1944.90/1944.90_print.jpg"
+}
