@@ -1,0 +1,60 @@
+{
+ "id": "CMA149334",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1978.160",
+ "url": "https://clevelandart.org/art/1978.160",
+ "title": "Illustration for Daphnis and Chloë",
+ "date": "1902",
+ "y0": 1902,
+ "y1": 1902,
+ "culture": [
+  "France"
+ ],
+ "tech": "lithograph",
+ "cls": "Print",
+ "dept": "Prints",
+ "tomb": "Illustration for Daphnis and Chloë, 1902. Pierre Bonnard (French, 1867–1947), Published by Ambroise Vollard; Printed by Auguste Clot. Lithograph; sheet: 29.8 x 22.1 cm (11 3/4 x 8 11/16 in.); image: 15.6 x 14.2 cm (6 1/8 x 5 9/16 in.). The Cleveland Museum of Art, Gift of Rabbi and Mrs. Daniel Jeremy Silver, 1978.160",
+ "dim": "Sheet: 29.8 x 22.1 cm (11 3/4 x 8 11/16 in.); Image: 15.6 x 14.2 cm (6 1/8 x 5 9/16 in.)",
+ "dims": {
+  "sheet": {
+   "height": 0.298,
+   "height_inch": 11,
+   "height_inch_fraction": 0.75,
+   "width": 0.221,
+   "width_inch": 8,
+   "width_inch_fraction": 0.6875
+  },
+  "image": {
+   "height": 0.156,
+   "height_inch": 6,
+   "height_inch_fraction": 0.125,
+   "width": 0.142,
+   "width_inch": 5,
+   "width_inch_fraction": 0.5625
+  }
+ },
+ "desc": "",
+ "prov": [
+  "Mrs. Adele Silver"
+ ],
+ "ins": [],
+ "exh": [
+  "Prints by Toulouse-Lautrec and Bonnard. The Cleveland Museum of Art, Cleveland, OH (organizer) (December 3, 1985-March 2, 1986)."
+ ],
+ "bib": [
+  "Bouvet 75"
+ ],
+ "dyk": "",
+ "credit": "Gift of Rabbi and Mrs. Daniel Jeremy Silver",
+ "creators": [
+  {
+   "description": "Pierre Bonnard (French, 1867–1947)",
+   "role": "artist",
+   "birth_year": "1867",
+   "death_year": "1947"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1978.160/1978.160_print.jpg",
+ "state": "trial proof"
+}

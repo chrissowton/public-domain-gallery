@@ -1,0 +1,62 @@
+{
+ "id": "CMA156640",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1992.338",
+ "url": "https://clevelandart.org/art/1992.338",
+ "title": "Woman with an Umbrella",
+ "date": "1894",
+ "y0": 1894,
+ "y1": 1894,
+ "culture": [
+  "France"
+ ],
+ "tech": "color lithograph",
+ "cls": "Print",
+ "dept": "Prints",
+ "tomb": "Woman with an Umbrella, 1894. Pierre Bonnard (French, 1867–1947), Published by L'Estampeoriginale in the Album de la Revue blanche, 1895. Color lithograph; sheet: 32.1 x 25.1 cm (12 5/8 x 9 7/8 in.); image: 22 x 12.7 cm (8 11/16 x 5 in.). The Cleveland Museum of Art, John L. Severance Fund, 1992.338",
+ "dim": "Sheet: 32.1 x 25.1 cm (12 5/8 x 9 7/8 in.); Image: 22 x 12.7 cm (8 11/16 x 5 in.)",
+ "dims": {
+  "sheet": {
+   "height": 0.321,
+   "height_inch": 12,
+   "height_inch_fraction": 0.625,
+   "width": 0.251,
+   "width_inch": 9,
+   "width_inch_fraction": 0.875
+  },
+  "image": {
+   "height": 0.22,
+   "height_inch": 8,
+   "height_inch_fraction": 0.6875,
+   "width": 0.127,
+   "width_inch": 5,
+   "width_inch_fraction": 0.0
+  }
+ },
+ "desc": "Maria Boursin—known as Marthe—became Bonnard’s romantic companion when they met in 1893 and eventually his wife in 1925. She was the model for this lithograph depicting a woman teetering up a stairway. The composition is devoid of background details; only the cobblestones and umbrella suggest the setting of a city street.",
+ "prov": [
+  "Private Collection, Switzerland"
+ ],
+ "ins": [
+  "signed, upper left, in stone: PB"
+ ],
+ "exh": [
+  "Private Lives: Home and Family in the Art of the Nabis, Paris, 1889–1900. The Cleveland Museum of Art, Cleveland, OH (organizer) (co-organizer) (July 1-September 19, 2021); Portland Art Museum, Portland, OR (co-organizer) (October 23, 2021-January 23, 2022)."
+ ],
+ "bib": [
+  "Bouvet 33"
+ ],
+ "dyk": "",
+ "credit": "John L. Severance Fund",
+ "creators": [
+  {
+   "description": "Pierre Bonnard (French, 1867–1947)",
+   "role": "artist",
+   "birth_year": "1867",
+   "death_year": "1947"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1992.338/1992.338_print.jpg",
+ "state": ""
+}

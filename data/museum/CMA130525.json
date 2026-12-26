@@ -1,0 +1,63 @@
+{
+ "id": "CMA130525",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1953.265",
+ "url": "https://clevelandart.org/art/1953.265",
+ "title": "The Boulevards",
+ "date": "1900",
+ "y0": 1900,
+ "y1": 1900,
+ "culture": [
+  "France, late 19th-early 20th Century"
+ ],
+ "tech": "color lithograph",
+ "cls": "Print",
+ "dept": "Prints",
+ "tomb": "The Boulevards, 1900. Pierre Bonnard (French, 1867–1947), published by Insel Verlag. Color lithograph; sheet: 28 x 36.7 cm (11 x 14 7/16 in.); image: 26.4 x 33.4 cm (10 3/8 x 13 1/8 in.). The Cleveland Museum of Art, Dudley P. Allen Fund, 1953.265",
+ "dim": "Sheet: 28 x 36.7 cm (11 x 14 7/16 in.); Image: 26.4 x 33.4 cm (10 3/8 x 13 1/8 in.)",
+ "dims": {
+  "sheet": {
+   "height": 0.28,
+   "height_inch": 11,
+   "height_inch_fraction": 0.0,
+   "width": 0.367,
+   "width_inch": 14,
+   "width_inch_fraction": 0.4375
+  },
+  "image": {
+   "height": 0.264,
+   "height_inch": 10,
+   "height_inch_fraction": 0.375,
+   "width": 0.334,
+   "width_inch": 13,
+   "width_inch_fraction": 0.125
+  }
+ },
+ "desc": "",
+ "prov": [
+  "(Henri M. Petiet, Paris, sold to the Cleveland Museum of Art, Cleveland, OH)",
+  "Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [
+  "signed, lower right, in graphite: P Bonnard"
+ ],
+ "exh": [
+  "Prints by Toulouse-Lautrec and Bonnard. The Cleveland Museum of Art, Cleveland, OH (organizer) (December 3, 1985-March 2, 1986)."
+ ],
+ "bib": [
+  "Bouvet 72"
+ ],
+ "dyk": "",
+ "credit": "Dudley P. Allen Fund",
+ "creators": [
+  {
+   "description": "Pierre Bonnard (French, 1867–1947)",
+   "role": "artist",
+   "birth_year": "1867",
+   "death_year": "1947"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1953.265/1953.265_print.jpg",
+ "state": ""
+}

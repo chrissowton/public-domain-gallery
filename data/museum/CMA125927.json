@@ -1,0 +1,64 @@
+{
+ "id": "CMA125927",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1948.156.6",
+ "url": "https://clevelandart.org/art/1948.156.6",
+ "title": "Boulevard",
+ "date": "1899",
+ "y0": 1899,
+ "y1": 1899,
+ "culture": [
+  "France"
+ ],
+ "tech": "lithograph",
+ "cls": "Print",
+ "dept": "Prints",
+ "tomb": "Some Scenes of Parisian Life: Boulevard, 1899. Pierre Bonnard (French, 1867–1947), Published by Ambroise Vollard; Printed by Auguste Clot. Lithograph; sheet: 41 x 53 cm (16 1/8 x 20 7/8 in.); image: 17.4 x 43.5 cm (6 7/8 x 17 1/8 in.). The Cleveland Museum of Art, Gift of the Hanna Fund, 1948.156.6",
+ "dim": "Sheet: 41 x 53 cm (16 1/8 x 20 7/8 in.); Image: 17.4 x 43.5 cm (6 7/8 x 17 1/8 in.)",
+ "dims": {
+  "sheet": {
+   "height": 0.41,
+   "height_inch": 16,
+   "height_inch_fraction": 0.125,
+   "width": 0.53,
+   "width_inch": 20,
+   "width_inch_fraction": 0.875
+  },
+  "image": {
+   "height": 0.174,
+   "height_inch": 6,
+   "height_inch_fraction": 0.875,
+   "width": 0.435,
+   "width_inch": 17,
+   "width_inch_fraction": 0.125
+  }
+ },
+ "desc": "This suite of color lithographs collected Pierre Bonnard’s observations of city life, ranging from animated street scenes to distant observations glimpsed from the artist’s Montmartre studio window. Rather than memorializing the famous monuments of Paris, Bonnard preferred to depict small neighborhood scenes populated by urbanites shopping and strolling and by vendors selling their wares. The setting for one of the prints is the second-largest public park in Paris, the Bois de Boulogne, which was a popular place for families to relax, stroll, and enjoy carriage rides around the lakes. Two prints are nocturnal scenes in which gaslight emanating from shop windows is reflected on the wet streets, creating passages of bright yellow in the otherwise dark compositions. Bonnard’s favorite subjects, such as the Parisienne—a young, fashionable, modern woman—as well as children and dogs, appear repeatedly throughout the prints in the suite.",
+ "prov": [
+  "Kleeman Galleries"
+ ],
+ "ins": [
+  "signed, lower right, in graphite: P Bonnard\r\nnumbered, lower right, in graphite: no 13"
+ ],
+ "exh": [
+  "The Pierre Bonnard Memorial Exhibition. The Cleveland Museum of Art, Cleveland, OH (March 3-April 11, 1948).",
+  "Printing in Color. The Cleveland Museum of Art, Cleveland, OH (organizer) (September 10-November 17, 1985).",
+  "Private Lives: Home and Family in the Art of the Nabis, Paris, 1889–1900. The Cleveland Museum of Art, Cleveland, OH (organizer) (co-organizer) (July 1-September 19, 2021); Portland Art Museum, Portland, OR (co-organizer) (October 23, 2021-January 23, 2022)."
+ ],
+ "bib": [
+  "Bouvet 63"
+ ],
+ "dyk": "",
+ "credit": "Gift of the Hanna Fund",
+ "creators": [
+  {
+   "description": "Pierre Bonnard (French, 1867–1947)",
+   "role": "artist",
+   "birth_year": "1867",
+   "death_year": "1947"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1948.156.6/1948.156.6_print.jpg",
+ "state": ""
+}

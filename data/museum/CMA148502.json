@@ -1,0 +1,61 @@
+{
+ "id": "CMA148502",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1976.1072",
+ "url": "https://clevelandart.org/art/1976.1072",
+ "title": "Bookstore Ed. Sagot",
+ "date": "1891",
+ "y0": 1891,
+ "y1": 1891,
+ "culture": [
+  "France, Paris"
+ ],
+ "tech": "color lithograph",
+ "cls": "Print",
+ "dept": "Prints",
+ "tomb": "Bookstore Ed. Sagot, 1891. Jules Chéret (French, 1836–1932). Color lithograph; sheet: 122.5 x 85 cm (48 1/4 x 33 7/16 in.); image: 122.5 x 85 cm (48 1/4 x 33 7/16 in.). The Cleveland Museum of Art, The Harold T. Clark Educational Extension Fund, 1976.1072",
+ "dim": "Sheet: 122.5 x 85 cm (48 1/4 x 33 7/16 in.); Image: 122.5 x 85 cm (48 1/4 x 33 7/16 in.)",
+ "dims": {
+  "sheet": {
+   "height": 1.225,
+   "height_inch": 48,
+   "height_inch_fraction": 0.25,
+   "width": 0.85,
+   "width_inch": 33,
+   "width_inch_fraction": 0.4375
+  },
+  "image": {
+   "height": 1.225,
+   "height_inch": 48,
+   "height_inch_fraction": 0.25,
+   "width": 0.85,
+   "width_inch": 33,
+   "width_inch_fraction": 0.4375
+  }
+ },
+ "desc": "",
+ "prov": [
+  "Purchased from Lords Gallery, London."
+ ],
+ "ins": [
+  "on back of upper sheet, in pencil: Cheret - Ed. Sagot"
+ ],
+ "exh": [
+  "Selections from the History of the Poster. Flint Institute of Arts, Flint, MI (organizer) (June 21-July 31, 1979).",
+  "Art Nouveau in France. The Cleveland Museum of Art, Cleveland, OH (organizer) (July 12-November 27, 1988)."
+ ],
+ "bib": [],
+ "dyk": "",
+ "credit": "The Harold T. Clark Educational Extension Fund",
+ "creators": [
+  {
+   "description": "Jules Chéret (French, 1836–1932)",
+   "role": "designer",
+   "birth_year": "1836",
+   "death_year": "1932"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1976.1072/1976.1072_print.jpg",
+ "state": ""
+}

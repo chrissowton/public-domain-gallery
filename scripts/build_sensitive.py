@@ -23,6 +23,7 @@ KEEP_TITLES = {"The Death of Marat","La Grenouillère","Children's Games","A Sun
   "Bathers at Asnières","Girl Reading a Letter at an Open Window","Lady Writing a Letter with her Maid",
   "A Young Woman Standing at a Virginal","The Anatomy Lesson of Dr. Nicolaes Tulp","The Colossus","Bonaparte Visiting the Plague Victims at Jaffa"}
 ADD |= {"MET354228", "MET391757"}   # Gillray, Ci-devant Occupations: women shown nude behind a sheer screen; Gillray, Alecto and Her Train: racialised caricature
+ADD |= {"CMA312102"}   # Grasset, Morphine Addict: drug use
 ADD |= {"MET354229", "MET389109", "MET365806", "MET388759", "MET355847"}   # Rowlandson: Connoisseurs (nude painting) and The Sculptor (nude model); Daumier, Rue Transnonain (massacre victims); Rowlandson, Kings Place (brothel satire); Daumier, Pygmalion (nude statue)
 ADD |= {"CMA170046", "MIA54920"}   # Steinlen: severed heads; nude bather
 out = []
