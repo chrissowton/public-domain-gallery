@@ -8,7 +8,7 @@
   if (!host) return;
   const P = () => window.GMPage;
   const A = () => window.GMAcct || null;
-  const ACC = { ren: -1, copy: -1, favAll: false, dir: "all", dirRen: "", dirNew: false };
+  const ACC = { ren: -1, copy: -1, favAll: false, dir: "all", dirRen: "", dirNew: false, sel: new Set() };
   const FAV_SHOW = 12;
 
   const css = document.createElement("style");
@@ -61,6 +61,8 @@
 .ap-fx input.rn{min-height:42px;border-radius:8px;border:1px solid var(--gilt);background:var(--bg);color:var(--ink);padding:0 10px;font:inherit;font-size:15px;width:100%;box-sizing:border-box}
 .ap-fbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:0 0 12px}.ap-fbar b{font-size:16px;margin-right:auto}
 .ap-fav select{min-height:36px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;font-size:13px;width:100%}.ap-fav[draggable=true]{cursor:grab}
+.ap-fav .ck{position:absolute;top:6px;left:6px;z-index:2;width:34px;height:34px;border-radius:8px;background:rgba(21,19,15,.88);display:grid;place-items:center;cursor:pointer;margin:0}.ap-fav .ck input{width:20px;height:20px;margin:0;accent-color:var(--gilt);cursor:pointer}.ap-fav.sel .pic{border-color:var(--gilt)}
+.ap-sel{position:sticky;top:0;z-index:3;display:flex;gap:8px;flex-wrap:wrap;align-items:center;background:#241f16;border:1px solid var(--gilt);border-radius:10px;padding:8px 12px;margin:0 0 12px}.ap-sel b{margin-right:auto;font-size:14.5px}.ap-sel select{min-height:38px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;font-size:14px}
 @media(max-width:700px){.ap-fx{grid-template-columns:1fr}.ap-tree{grid-auto-flow:column;grid-auto-columns:max-content;overflow-x:auto}.ap-dir{width:auto}}
 @media(max-width:1000px){.ap-gals{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:1000px){.ap-stats{grid-template-columns:repeat(3,minmax(0,1fr))}}
@@ -118,15 +120,15 @@
 
   /* ---- favourite folders (kept in localStorage "gm-favdirs"; account.js syncs them) ---- */
   const FA = () => window.GMSync;
-  const readDirs = () => { try { return FA().cleanDirs(JSON.parse(localStorage.getItem("gm-favdirs") || "{}")); } catch (e) { return {}; } };
-  const saveDirs = (d) => { try { localStorage.setItem("gm-favdirs", JSON.stringify(d)); } catch (e) {} };
-  const dirLimit = () => { const a = A(); return a && a.user ? a.folderLimit : FA().FOLDERS_FREE; };
+  const readDirs = () => window.GMFolders.read();
+  const saveDirs = (d) => window.GMFolders.save(d);
+  const dirLimit = () => window.GMFolders.limit();
   const dirList = (dirs) => Object.keys(dirs).sort((x, y) => dirs[x].o - dirs[y].o || (x < y ? -1 : 1));
 
   function favCard(id, dirs, order) {
     const { BY } = D(), r = BY[id], cur = order.find((k) => dirs[k].ids.includes(id)) || "";
     const opts = `<option value=""${cur ? "" : " selected"}>Unsorted</option>` + order.map((k) => `<option value="${esc(k)}"${k === cur ? " selected" : ""}>${esc(dirs[k].name)}</option>`).join("");
-    return `<div class="ap-fav" draggable="true" data-fid="${esc(id)}"><button class="pic" type="button" data-ap="fopen" data-id="${esc(id)}" aria-label="Open ${esc(r.t)}"><img src="${th(id)}" alt="" loading="lazy" decoding="async" draggable="false"></button><button class="heart" type="button" data-ap="funfav" data-id="${esc(id)}" aria-label="Remove ${esc(r.t)} from favourites" title="Remove from favourites">♥</button><b>${esc(r.t)}</b><small>${esc(r.a || "Unknown artist")}</small>${order.length ? `<select data-mv="${esc(id)}" aria-label="Move ${esc(r.t)} to a folder">${opts}</select>` : ""}</div>`;
+    return `<div class="ap-fav${ACC.sel.has(id) ? " sel" : ""}" draggable="true" data-fid="${esc(id)}"><label class="ck" title="Select"><input type="checkbox" data-sel="${esc(id)}"${ACC.sel.has(id) ? " checked" : ""} aria-label="Select ${esc(r.t)}"></label><button class="pic" type="button" data-ap="fopen" data-id="${esc(id)}" aria-label="Open ${esc(r.t)}"><img src="${th(id)}" alt="" loading="lazy" decoding="async" draggable="false"></button><button class="heart" type="button" data-ap="funfav" data-id="${esc(id)}" aria-label="Remove ${esc(r.t)} from favourites" title="Remove from favourites">♥</button><b>${esc(r.t)}</b><small>${esc(r.a || "Unknown artist")}</small>${order.length ? `<select data-mv="${esc(id)}" aria-label="Move ${esc(r.t)} to a folder">${opts}</select>` : ""}</div>`;
   }
 
   function favsHTML(ids) {
@@ -146,10 +148,15 @@
     let bar = "";
     if (dirs[ACC.dir]) bar = `<div class="ap-fbar"><b>📁 ${esc(dirs[ACC.dir].name)}</b><button class="btn sm" type="button" data-ap="dirren" data-k="${esc(ACC.dir)}">Rename</button><button class="btn sm warn" type="button" data-ap="dirdel" data-k="${esc(ACC.dir)}">Delete folder</button></div>`;
     const shown = ACC.favAll ? view : view.slice(0, FAV_SHOW);
+    ACC.sel.forEach((x) => { if (!have.has(x)) ACC.sel.delete(x); });
+    const nSel = ACC.sel.size, allOn = shown.length && shown.every((x) => ACC.sel.has(x));
+    const mvOpts = `<option value="">Move to…</option><option value="-">Unsorted</option>` + order.map((k) => `<option value="${esc(k)}">📁 ${esc(dirs[k].name)}</option>`).join("");
+    const selBar = nSel ? `<div class="ap-sel" role="group" aria-label="Selected paintings"><b>${nSel} selected</b><select data-mvsel aria-label="Move selected paintings to a folder">${mvOpts}</select><button class="btn sm" type="button" data-ap="selall">${allOn ? "Unselect shown" : "Select all shown"}</button><button class="btn sm" type="button" data-ap="selclear">Clear</button></div>`
+      : (view.length > 1 ? `<div class="ap-btns" style="margin:0 0 10px"><button class="btn sm" type="button" data-ap="selall">Select all shown</button></div>` : "");
     const grid = !view.length ? `<div class="ap-empty"><span>${dirs[ACC.dir] ? "This folder is empty. Drag a painting onto it, or use “Move to” under a painting." : "Nothing here."}</span></div>`
       : `<div class="ap-favs">` + shown.map((id) => favCard(id, dirs, order)).join("") + `</div>` + (view.length > FAV_SHOW ? `<div class="ap-btns" style="margin-top:14px"><button class="btn" type="button" data-ap="favmore">${ACC.favAll ? "Show fewer" : "Show all " + view.length}</button></div>` : "");
     return `<div class="ap-fx"><div><div class="ap-tree" role="group" aria-label="Favourite folders">${tree}</div>
-<div class="ap-btns" style="margin-top:10px"><button class="btn sm" type="button" data-ap="dirnew"${canAdd ? "" : " disabled"}>＋ New folder</button></div><p class="sub" style="margin:8px 0 0">${limTxt}</p>${note}</div><div>${bar}${grid}</div></div>`;
+<div class="ap-btns" style="margin-top:10px"><button class="btn sm" type="button" data-ap="dirnew"${canAdd ? "" : " disabled"}>＋ New folder</button></div><p class="sub" style="margin:8px 0 0">${limTxt}</p>${note}</div><div>${bar}${selBar}${grid}</div></div>`;
   }
 
   function favGalsHTML() {
@@ -283,6 +290,13 @@ ${backupHTML()}${slotsHTML()}${safeHTML()}${dangerHTML()}</div>`;
 
   host.addEventListener("focusout", (e) => { if (e.target.id === "apDirNew") mkDir(); else if (e.target.id === "apDirRn") renDir(); });
   host.addEventListener("change", (e) => {
+    if (e.target.dataset && e.target.dataset.sel) { const x = e.target.dataset.sel; if (e.target.checked) ACC.sel.add(x); else ACC.sel.delete(x); renderAcctPage(); return; }
+    if (e.target.dataset && "mvsel" in e.target.dataset) {
+      const v = e.target.value; if (!v) return;
+      const n = ACC.sel.size, dest = v === "-" ? "" : v;
+      window.GMFolders.move([...ACC.sel], dest); ACC.sel.clear();
+      P().toast(n + (n === 1 ? " painting" : " paintings") + (dest ? " moved to " + (readDirs()[dest] || {}).name : " moved to Unsorted")); renderAcctPage(); return;
+    }
     const id = e.target.dataset && e.target.dataset.mv; if (!id) return;
     saveDirs(FA().moveToFolder(readDirs(), id, e.target.value || null)); renderAcctPage();
   });
@@ -294,7 +308,7 @@ ${backupHTML()}${slotsHTML()}${safeHTML()}${dangerHTML()}</div>`;
   host.addEventListener("drop", (e) => {
     const t = dragId && e.target.closest("[data-drop]"); if (!t) return; e.preventDefault();
     const dest = t.dataset.drop, id = dragId; dragId = "";
-    saveDirs(FA().moveToFolder(readDirs(), id, dest === "un" ? null : dest || null)); renderAcctPage();
+    window.GMFolders.move(ACC.sel.has(id) ? [...ACC.sel] : [id], dest === "un" ? "" : dest || ""); if (ACC.sel.has(id)) ACC.sel.clear(); renderAcctPage();
   });
   host.addEventListener("click", (e) => {
     const j = e.target.closest("[data-jump]");
@@ -321,7 +335,9 @@ ${backupHTML()}${slotsHTML()}${safeHTML()}${dangerHTML()}</div>`;
       case "gdel": if (sure(b)) { p.deleteGallery(i); p.toast("Gallery deleted"); renderAcctPage(); } break;
       case "fopen": p.openPainting(id); break;
       case "nopen": p.openNote(id); break;
-      case "funfav": p.unfavPainting(id); saveDirs(FA().dropFavourite(readDirs(), id)); renderAcctPage(); break;
+      case "funfav": ACC.sel.delete(id); p.unfavPainting(id); saveDirs(FA().dropFavourite(readDirs(), id)); renderAcctPage(); break;
+      case "selall": { const box = [...host.querySelectorAll("[data-sel]")].map((x) => x.dataset.sel), all = box.length && box.every((x) => ACC.sel.has(x)); box.forEach((x) => (all ? ACC.sel.delete(x) : ACC.sel.add(x))); renderAcctPage(); break; }
+      case "selclear": ACC.sel.clear(); renderAcctPage(); break;
       case "dirgo": ACC.dir = k; ACC.favAll = false; ACC.dirRen = ""; renderAcctPage(); break;
       case "dirnew": ACC.dirNew = true; renderAcctPage(); break;
       case "dirren": ACC.dirRen = k; renderAcctPage(); break;
