@@ -761,6 +761,22 @@ header .btn{white-space:nowrap}#tabs{flex:none}
 .tile .gbadge .gr{fill:#d4ab55}.tile .gbadge .gb{fill:#1b1812;stroke:#d4ab55;stroke-width:1.6}.tile .gbadge .gc{stroke:#d4ab55;stroke-width:2.6;stroke-linecap:round;fill:none}
 .tile .gbadge text{fill:#f6e6b4;font:700 14px/1 "Instrument Sans",system-ui,sans-serif}
 .tile .gbadge~.mineb{top:44px}
+
+/* bigger results line, spinning counter, favourite-all */
+#count{font-size:19px;line-height:1.35;color:var(--ink)}
+#count .cnum{font-size:26px;font-weight:700;color:var(--gilt);font-variant-numeric:tabular-nums;display:inline-block;min-width:1ch;margin-right:.25em}
+#favAll{min-height:40px;font-size:16px;padding:0 16px;cursor:pointer;border:1.5px solid var(--gilt);color:var(--gilt);background:transparent;border-radius:999px;white-space:nowrap}
+#favAll[hidden]{display:none}
+#favAll .cnum{font-weight:700;font-variant-numeric:tabular-nums;margin:0 .3em}#favAll{gap:0}
+#favAll:hover,#favAll.on{background:var(--gilt);color:#1a140a}
+.tile b{font-size:16px!important}.tile small{font-size:14.5px}
+@media (max-width:700px){
+ #countRow{flex-wrap:wrap;align-items:center;gap:6px 10px}
+ #countRow #favAll{display:inline-flex!important;align-items:center;font-size:14.5px;min-height:38px;padding:0 12px}
+ #count{font-size:15.5px;white-space:normal!important;overflow:visible!important;text-overflow:clip!important;flex:1 1 100%}
+ #count .cnum{font-size:21px}
+ .tile b{font-size:14.5px!important}.tile small{font-size:13px}
+}
 </style>
 <div id="app">
  <header>
@@ -813,7 +829,7 @@ header .btn{white-space:nowrap}#tabs{flex:none}
      <div id="tlBox"><svg id="tlSvg" viewBox="0 0 280 40" preserveAspectRatio="none" aria-hidden="true"></svg><input type="range" id="tlA" aria-label="From year"><input type="range" id="tlB" aria-label="To year"></div>
      <div id="tlTicks" aria-hidden="true"></div>
     </div>
-    <div id="countRow"><div id="count">Loading the library…</div></div>
+    <div id="countRow"><div id="count">Loading the library…</div><button id="favAll" class="chip" type="button" hidden></button></div>
     <div id="fsFoot"><button type="button" class="btn" id="fsReset">Reset all</button><button type="button" class="btn main" id="fsApply">Show works</button></div>
    </div>
    <div id="grid"></div>
@@ -1579,13 +1595,37 @@ function recRank(list){const terms=F.rec.terms,res=RECINFO=new Map(),res2=[];
   if(hits.length){sc+=hits.length*hits.length*4;res.set(r.id,hits);res2.push([r,sc])}}
  res2.sort((a,b)=>b[1]-a[1]||a[0].yr-b[0].yr);F.rec.found=res2.length;return res2.slice(0,F.rec.n).map(x=>x[0])}
 let RECINFO=new Map();
+let CNT_RAF=0,CNT_LAST=null;
+function spinTo(n){const els=document.querySelectorAll(".cnum");cancelAnimationFrame(CNT_RAF);
+ const fin=String(n);const still=matchMedia("(prefers-reduced-motion: reduce)").matches;
+ const put=t=>els.forEach(e=>e.textContent=t);
+ if(still||CNT_LAST===null||!els.length){CNT_LAST=n;put(fin);return}
+ CNT_LAST=n;const T=2500,t0=performance.now();
+ const step=now=>{const t=Math.min(1,(now-t0)/T);
+  // digits lock in from the left, one after another; the rest keep spinning
+  const locked=Math.floor(Math.pow(t,.7)*(fin.length+1));
+  let out="";for(let i=0;i<fin.length;i++)out+=i<locked||t>=1?fin[i]:String(Math.floor(Math.random()*10));
+  put(out);if(t<1)CNT_RAF=requestAnimationFrame(step);else put(fin)};
+ CNT_RAF=requestAnimationFrame(step)}
+function setCount(n,rest){const c=$("count");
+ c.innerHTML=`<b class="cnum">${n}</b>${esc(rest)}`;
+ const b=$("favAll");if(b){if(!n){b.hidden=true}else{b.hidden=false;const all=gridList.every(r=>FAVS.has(r.id));
+  b.dataset.mode=all?"un":"add";b.classList.toggle("on",all);
+  b.innerHTML=`${all?"♥ Remove all":"♡ Favourite all"} <b class="cnum">${n}</b> ${n===1?"work":"works"}`}}
+ spinTo(n)}
+function favAllShown(){if(!gridList.length)return;const all=gridList.every(r=>FAVS.has(r.id));let n=0;
+ for(const r of gridList){if(all){if(FAVS.delete(r.id))n++}else if(!FAVS.has(r.id)){FAVS.add(r.id);n++}}
+ saveFavs();toast(all?`Removed ${n} work${n===1?"":"s"} from your favourites`:`Added ${n} work${n===1?"":"s"} to your favourites`);
+ document.querySelectorAll("#grid .tile").forEach(t=>{const on=FAVS.has(t.dataset.id),f=t.querySelector(".fav");if(f){f.classList.toggle("on",on);f.textContent=on?"♥":"♡";f.setAttribute("aria-pressed",on)}});
+ updFavBtn();updCol();if(F.fav)refresh();else{const b=$("favAll"),m=gridList.every(r=>FAVS.has(r.id));if(b){b.dataset.mode=m?"un":"add";b.classList.toggle("on",m);b.innerHTML=`${m?"♥ Remove all":"♡ Favourite all"} <b class="cnum">${gridList.length}</b> ${gridList.length===1?"work":"works"}`;b.querySelector(".cnum").textContent=gridList.length}}}
+document.addEventListener("click",e=>{if(e.target.closest("#favAll"))favAllShown()});
 function renderGrid(reset){updCol();galMap();
  gridList=LIB.filter(matches);if(F.rec)gridList=recRank(gridList);else{RECINFO=new Map();gridList=orderList(gridList);if(F.q&&NOTESOK)gridList=qOrder(gridList)}
  $("recMsg").textContent=F.rec?(gridList.length?`Showing the best ${gridList.length} of ${F.rec.found} painting${F.rec.found===1?"":"s"} that mention ${F.rec.terms.map(t=>"“"+t+"”").join(", ")}. Matching more of your words ranks higher. Clear the commas to search normally.`:"Nothing matches those words with the filters you have set. Try other words or press Reset."):"";const g=$("grid");
  if(reset){gridN=CHUNK;g.scrollTop=0}else gridN=Math.max(gridN,CHUNK);
  gridN=Math.min(gridN,gridList.length);const st=g.scrollTop;
  const bits=[];if(F.notes)bits.push("works you have written notes for");if(F.mine)bits.push("works in your gallery");if(F.my)bits.push("your uploads");if(F.ty.length)bits.push(F.ty.join(" or ").toLowerCase());if(F.fav)bits.push("your favourites");if(F.rec)bits.unshift(`best matches for “${F.rec.terms.join(", ")}”`);if(F.q)bits.push(`matching “${F.q}”`);if(F.mv.length)bits.push(F.mv.map(mvName).join(" or "));if(F.ar.length)bits.push(F.ar.map(artLabel).join(" or "));if(F.co.length)bits.push(F.co.join(" or "));if(F.kw.length)bits.push(F.kw.join(" or "));if(F.y0!==null||F.y1!==null)bits.push($("tlTxt").textContent);
- $("count").textContent=`${gridList.length} work${gridList.length===1?"":"s"}`+(bits.length?" · "+bits.join(" · "):"");
+ setCount(gridList.length,(gridList.length===1?" work":" works")+(bits.length?" · "+bits.join(" · "):""));
  fsUpd();
  g.innerHTML=gridList.slice(0,gridN).map(tileHTML).join("")||`<div class="empty" style="grid-column:1/-1">No works match. Try loosening a filter, or press “All”.</div>`;g.scrollTop=st}
 $("grid").addEventListener("scroll",()=>{const g=$("grid");if(gridN<gridList.length&&g.scrollTop+g.clientHeight>g.scrollHeight-700){const a=gridN;gridN=Math.min(gridList.length,gridN+CHUNK);g.insertAdjacentHTML("beforeend",gridList.slice(a,gridN).map(tileHTML).join(""))}},{passive:true});

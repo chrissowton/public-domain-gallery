@@ -55,6 +55,36 @@
 
   const setToMap = (a) => { const m = {}; (Array.isArray(a) ? a : []).forEach((x) => { if (typeof x === "string") m[x] = 1; }); return m; };
 
-  const api = { plan, galleryMap, limitGalleries, mergeGalleryList, setToMap, TOMB_MS };
+  /* ---- favourite folders: {folderId: {name, ids: [paintingId], o: created ms}}; a painting sits in at most one folder ---- */
+  const FOLDERS_FREE = 3;
+  const folderLimit = (plan) => (plan === "supporter" ? Infinity : FOLDERS_FREE);
+  function cleanDirs(raw) {
+    const out = {};
+    if (!raw || typeof raw !== "object" || Array.isArray(raw)) return out;
+    const seen = new Set();
+    Object.keys(raw).sort((a, b) => ((raw[a] && raw[a].o) || 0) - ((raw[b] && raw[b].o) || 0) || (a < b ? -1 : 1)).forEach((k) => {
+      const f = raw[k]; if (!f || typeof f !== "object") return;
+      const ids = (Array.isArray(f.ids) ? f.ids : []).filter((x) => typeof x === "string" && !seen.has(x) && seen.add(x));
+      out[k] = { name: String(f.name || "Folder").slice(0, 40), ids, o: +f.o || 0 };
+    });
+    return out;
+  }
+  /* put painting id into folder fid (null = back to Unsorted); returns a new object */
+  function moveToFolder(dirs, id, fid) {
+    const out = {};
+    Object.keys(dirs).forEach((k) => { out[k] = Object.assign({}, dirs[k], { ids: dirs[k].ids.filter((x) => x !== id) }); });
+    if (fid && out[fid]) out[fid].ids.push(id);
+    return out;
+  }
+  /* new folder, or null when the plan's limit is reached */
+  function addFolder(dirs, name, plan, now, fid) {
+    if (Object.keys(dirs).length >= folderLimit(plan)) return null;
+    const out = Object.assign({}, dirs);
+    out[fid] = { name: String(name || "New folder").trim().slice(0, 40) || "New folder", ids: [], o: now };
+    return out;
+  }
+  const dropFavourite = (dirs, id) => moveToFolder(dirs, id, null);
+
+  const api = { plan, galleryMap, limitGalleries, mergeGalleryList, setToMap, cleanDirs, moveToFolder, addFolder, dropFavourite, folderLimit, FOLDERS_FREE, TOMB_MS };
   if (typeof module !== "undefined" && module.exports) module.exports = api; else root.GMSync = api;
 })(typeof window !== "undefined" ? window : globalThis);
