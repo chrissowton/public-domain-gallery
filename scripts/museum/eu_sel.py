@@ -10,8 +10,12 @@ have = {p['id'] for p in lib}
 def dup(c):
     if c['id'] in have or c.get('wd') in have: return True
     ca = last(c['creators'][0]['description'].split(' (')[0]); nt = norm(c['title'])
+    cf = norm(c['creators'][0]['description'].split(' (')[0].split()[0]) if c['creators'][0]['description'] else ''
     for p in lib:
-        if last(p.get('a')) == ca and (SequenceMatcher(None, norm(p['t']), nt).ratio() > .8 or nt in norm(p['t']) or norm(p['t']) in nt and len(nt) > 6): return True
+        pt = norm(p['t'])
+        same_artist = last(p.get('a')) == ca or (cf and norm((p.get('a') or '').split()[0] if p.get('a') else '') == cf)
+        if same_artist and (SequenceMatcher(None, pt, nt).ratio() > .8 or nt in pt or pt in nt and len(nt) > 6): return True
+        if len(nt) > 12 and SequenceMatcher(None, pt, nt).ratio() > .92: return True   # same title under a different artist spelling
     return False
 def score(c): return len(c['desc']) + 0.5 * len(c['prov'][0] if c['prov'] else '') + (400 if c['exh'] else 0)
 if sys.argv[1] == 'list':
