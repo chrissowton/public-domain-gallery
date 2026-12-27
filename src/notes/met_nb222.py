@@ -1,4 +1,4 @@
-# Batch 222: paintings and drawings from the Metropolitan Museum of Art (thin sourcing: two hotspots only where there is a real fact to add).
+# Met batch 222: paintings and drawings from the Metropolitan Museum of Art (thin sourcing: two hotspots only where there is a real fact to add).
 def sp(x, y, r, t, d): return dict(x=x, y=y, r=r, t=t, d=d)
 N = {}
 def A(i, title, about, spots, src=None):
