@@ -1,0 +1,80 @@
+{
+ "id": "CMA133056",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1955.479",
+ "url": "https://clevelandart.org/art/1955.479",
+ "title": "Large Flowering Sensitive Plant, Plate 16",
+ "date": "1799",
+ "y0": 1799,
+ "y1": 1799,
+ "culture": [
+  "England, late 18th-early 19th Century"
+ ],
+ "tech": "Etching with printed and hand-applied color, aquatint, stipple, and engraving",
+ "dept": "Prints",
+ "tomb": "The Temple of Flora; or Garden of Nature. Picturesque Botanical Plates of the New Illustration of the Sexual System of Linnaeus: Large Flowering Sensitive Plant, Plate 16, 1799. Joseph Constantine Stadler (German, active 1780–1822), after Philip Reinagle (British, 1749–1833), published by Robert John Thornton (British, 1768–1837). Etching with printed and hand-applied color, aquatint, stipple, and engraving; image: 44.2 x 35.8 cm (17 3/8 x 14 1/8 in.); plate: 47.5 x 36 cm (18 11/16 x 14 3/16 in.); sheet: 53.5 x 43.9 cm (21 1/16 x 17 5/16 in.). The Cleveland Museum of Art, Gift of The Print Club of Cleveland in honor of Mrs. William G. Mather, 1955.479",
+ "dim": "Image: 44.2 x 35.8 cm (17 3/8 x 14 1/8 in.); Plate: 47.5 x 36 cm (18 11/16 x 14 3/16 in.); Sheet: 53.5 x 43.9 cm (21 1/16 x 17 5/16 in.)",
+ "dims": {
+  "image": {
+   "height": 0.442,
+   "height_inch": 17,
+   "height_inch_fraction": 0.375,
+   "width": 0.358,
+   "width_inch": 14,
+   "width_inch_fraction": 0.125
+  },
+  "plate": {
+   "height": 0.475,
+   "height_inch": 18,
+   "height_inch_fraction": 0.6875,
+   "width": 0.36,
+   "width_inch": 14,
+   "width_inch_fraction": 0.1875
+  },
+  "sheet": {
+   "height": 0.535,
+   "height_inch": 21,
+   "height_inch_fraction": 0.0625,
+   "width": 0.439,
+   "width_inch": 17,
+   "width_inch_fraction": 0.3125
+  }
+ },
+ "desc": "Fueled by scientific and colonial expeditions that brought back plant specimens from across the globe, the science of botany blossomed in Enlightenment Europe. This print is from a sumptuously illustrated treatise known as The Temple of Flora . Commissioned and published by Dr. Robert John Thornton, a British medical botanist, the work illustrates the new plant classification system of Swedish scientist Carl Linnaeus. Yet while these prints realistically depict buds, flowers, and leaves, they show them in environments where they did not actually grow. Instead, Thornton had the artists situate specimens in imagined landscapes, often reminiscent of British colonial holdings, which he felt better suited the plants.",
+ "prov": [
+  "(Vixseboxse Art Galleries, Inc., Cleveland, OH, to The Print Club of Cleveland, Cleveland, OH)",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [],
+ "exh": [
+  "Flower and Fruit Prints and Drawings . The Cleveland Museum of Art, Cleveland, OH (organizer) (May 25-October 10, 1960).",
+  "The Perennial Garden: 18th and 19th Century Botanical Prints . The Cleveland Museum of Art, Cleveland, OH (organizer) (May 3-July 31, 1983).",
+  "The Flowering of the Botanical Print . The Cleveland Museum of Art, Cleveland, OH (organizer) (March 26-July 3, 2016).",
+  "Imagination in the Age of Reason . The Cleveland Museum of Art, Cleveland, OH (organizer) (September 28, 2024-March 2, 2025)."
+ ],
+ "dyk": "In The Temple of Flora , this print was accompanied by a scientific description and a poem written by Erasmus Darwin (Charles Darwin’s grandfather).",
+ "credit": "Gift of The Print Club of Cleveland in honor of Mrs. William G. Mather",
+ "creators": [
+  {
+   "description": "Joseph Constantine Stadler (German, active 1780–1822)",
+   "role": "artist",
+   "birth_year": null,
+   "death_year": null
+  },
+  {
+   "description": "Philip Reinagle (British, 1749–1833)",
+   "role": "artist",
+   "birth_year": "1749",
+   "death_year": "1833"
+  },
+  {
+   "description": "Robert John Thornton (British, 1768–1837)",
+   "role": "publisher",
+   "birth_year": "1768",
+   "death_year": "1837"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1955.479/1955.479_print.jpg",
+ "series": "The Temple of Flora; or Garden of Nature. Picturesque Botanical Plates of the New Illustration of the Sexual System of Linnaeus"
+}
