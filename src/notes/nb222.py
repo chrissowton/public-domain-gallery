@@ -155,11 +155,6 @@ A('MET435752', 'Young Mother Gazing at Her Child',
   [sp(0.33, 0.58, 0.12, 'Embroidered lap cloth', 'The colourful woven apron over the dark skirt is painted with careful detail. Bouguereau liked to add folk costume to his scenes of Italian country life.'),
    sp(0.9, 0.42, 0.08, 'Hearth and pot', 'The iron pot and tools by the fire make the setting a simple kitchen. Bouguereau\u2019s peasant settings were studio inventions designed to appeal to prosperous buyers, not records of real poverty.')])
 
-A('MET437512', 'The Banks of the Bi\u00e8vre near Bic\u00eatre',
-  'Tall slender trees arch overhead in a stylised pattern, their pinnate leaves repeated like lace against a pale sky. A fenced path runs through a park, with two tiny figures walking toward the viewer and a pink-roofed arcaded structure peeping through the trees.\nHenri Rousseau, nicknamed Le Douanier, worked as a customs clerk and taught himself to paint. He made this picture around 1908 or 1909 in the Paris suburbs, giving ordinary scenery the same dreamlike clarity as his jungle paintings.',
-  [sp(0.78, 0.46, 0.1, 'Arched structure', 'The row of arches in the background resembles an aqueduct, a feature of the Bi\u00e8vre valley south of Paris. Rousseau would paint such local landmarks into his suburban pictures.'),
-   sp(0.4, 0.25, 0.14, 'Feathery leaves', 'Each leaf is drawn carefully and repeated in a regular pattern. The same habit appears in Rousseau\u2019s jungle pictures, where plants form patterned screens.')])
-
 A('MET437383', 'Pandora',
   'A slender, softly lit nude figure stands in a haze of floating flowers, pinks and oranges, with a bare branch rising against a turquoise sky. The blossoms drift across the tall narrow canvas without any visible ground.\nOdilon Redon painted it around 1914. In Greek myth, Pandora was the first woman, who opened a jar that released the world\u2019s troubles. Redon omits the jar and the story\u2019s warning, turning her into a delicate figure of beauty among imaginary flowers.',
   [sp(0.58, 0.72, 0.1, 'Missing jar', 'In the myth Pandora is identified by a jar or box. Redon leaves it out and gives us only a figure in a garden, a change that shifts the mood from warning to pure imagination.'),
