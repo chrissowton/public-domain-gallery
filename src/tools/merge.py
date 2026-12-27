@@ -12,7 +12,7 @@ for f in sys.argv[1:]:
         wk=lib[k].get('wk')
         w=len(v['about'].split());ds=[len(s['d'].split()) for s in v['spots']]
         ps=len(v['about'].split('\n'))
-        if not(50<=w<=128 and ps in(1,2) and 2<=len(ds)<=12 and min(ds)>=10 and max(ds)<=48): print('flag',k,w,ps,ds)  # a warning: a spot under 18 words may stand if there is little to say
+        if not((50<=w<=128 or (not ds and w>=40)) and ps in(1,2) and (len(ds)==0 or 2<=len(ds)<=12) and min(ds,default=99)>=10 and max(ds,default=0)<=48): print('flag',k,w,ps,ds)  # a warning: a spot under 18 words may stand if there is little to say
         e={'about':v['about'],'spots':v['spots']}
         if v.get('src'): e['src']=v['src']
         elif wk: e['src']=[['Wikipedia: '+wk,'https://en.wikipedia.org/wiki/'+urllib.parse.quote(wk.replace(' ','_'),safe="_(),'.-")]]

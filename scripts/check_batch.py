@@ -43,7 +43,7 @@ for p in new:
     if BAD.search(about): errs.append(f"{tag}: note mentions a source or uses first person: {BAD.search(about).group(0)}")
     sp = n.get("spots") or []
     is_map = any(str(m).lower().startswith("map") for m in (p.get("md") or []))  # maps: 0 to 3 hotspots, never padded
-    lo, hi = (0, 3) if is_map else (2, 3)
+    lo, hi = (0, 3) if (is_map or (not sp and w <= 85)) else (2, 3)  # info-box works (thin sources, Chris 27 Dec 2026): no hotspots, short note
     if not lo <= len(sp) <= hi: errs.append(f"{tag}: {len(sp)} hotspots (use {lo} to {hi}, only ones that add information)")
     for k, s in enumerate(sp):
         x, yy, r = s.get("x"), s.get("y"), s.get("r")
