@@ -1,0 +1,156 @@
+{
+ "id": "CMA131790",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1954.366",
+ "url": "https://clevelandart.org/art/1954.366",
+ "title": "The Conversion of Saul with Horseman and Banner",
+ "date": "c. 1645–47",
+ "y0": 1640,
+ "y1": 1651,
+ "culture": [
+  "Flanders"
+ ],
+ "tech": "Black and red chalk, pen and black and gray ink, brush and brown wash, watercolor, and gouache, heightened with white gouache; framing lines in red chalk and graphite (right edge)",
+ "dept": "Drawings",
+ "tomb": "The Conversion of Saul with Horseman and Banner, c. 1645–47. Jacob Jordaens (Flemish, 1593–1678). Black and red chalk, pen and black and gray ink, brush and brown wash, watercolor, and gouache, heightened with white gouache; framing lines in red chalk and graphite (right edge); sheet: 32.9 x 19.9 cm (12 15/16 x 7 13/16 in.). The Cleveland Museum of Art, Delia E. Holden and L. E. Holden Funds, 1954.366",
+ "dim": "Sheet: 32.9 x 19.9 cm (12 15/16 x 7 13/16 in.)",
+ "dims": {
+  "sheet": {
+   "height": 0.329,
+   "height_inch": 12,
+   "height_inch_fraction": 0.9375,
+   "width": 0.199,
+   "width_inch": 7,
+   "width_inch_fraction": 0.8125
+  }
+ },
+ "desc": "Jacob Jordaens was a prominent artist working in Antwerp in the 17th century. Though influenced in his use of powerful forms and vibrant color by his contemporary, Peter Paul Rubens, Jordaens was notably more realist in his tendencies. This drawing and its companion drawing in the Cleveland Museum of Art's collection (1954.367) are studies for a painting depicting the Conversion of St. Paul that Jordaens made for the the abbey church at Tongerlo, near Antwerp, in around 1647 (now lost). According to the Bible, in the year following the death of Jesus Christ, Saul of Tarsus (who became Saint Paul) was on the road to Damascus. He was suddenly surrounded by a brilliant light from above, heard the voice of Christ, and became a believer. In this work, Jordaens illustrated the climactic moment when Saul is thrown to the ground by the force of Christ's voice and blinding light. Jordaens used a combination of chalks and wet media such as ink and watercolor to create a swirling mass of bodies bathed in light.",
+ "prov": [
+  {
+   "description": "Duke Albert of Sachsen-Teschen (according to cma files). Graphische Sammlung Albertina, Vienna (Lugt 1259-60, not stamped, according to cma files). Otto Burchard (according to cma files). [Heinrich Eisemann, London].",
+   "citations": [],
+   "footnotes": null,
+   "date": null,
+   "sortorder": null
+  }
+ ],
+ "ins": [
+  {
+   "inscription": "lower right, in brown ink: Jordaens",
+   "inscription_translation": null,
+   "inscription_remark": null,
+   "sortorder": null
+  }
+ ],
+ "exh": {
+  "current": [
+   {
+    "id": 301689,
+    "title": "Drawings from the Museum Collection: 15th-17th Centuries",
+    "description": "<i>Drawings from the Museum Collection: 15th-17th Centuries</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (May 18-October 11, 1960).",
+    "opening_date": "1960-05-18T04:00:00"
+   },
+   {
+    "id": 304645,
+    "title": "Drawings",
+    "description": "<i>Drawings</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (January 11-September 10, 1963).",
+    "opening_date": "1963-01-11T05:00:00"
+   },
+   {
+    "id": 304714,
+    "title": "European Watercolors Through the 18th Century",
+    "description": "<i>European Watercolors Through the 18th Century</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (January 14-March 22, 1964).",
+    "opening_date": "1964-01-14T05:00:00"
+   },
+   {
+    "id": 350931,
+    "title": "Drawings: France, Italy, Netherlands",
+    "description": "<i>Drawings: France, Italy, Netherlands</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (January 1-March 24, 1965).",
+    "opening_date": "1965-01-01T05:00:00"
+   },
+   {
+    "id": 350269,
+    "title": "Prints and Drawings from the Cleveland Museum of Art Collection",
+    "description": "<i>Prints and Drawings from the Cleveland Museum of Art Collection</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (May 6-September 9, 1965).",
+    "opening_date": "1965-05-06T04:00:00"
+   },
+   {
+    "id": 361416,
+    "title": "Drawings by Jacob Jordaens (1593-1678)",
+    "description": "<i>Drawings by Jacob Jordaens (1593-1678)</i>. Rubenshuis, Antwerp, Belgium (October 8-December 4, 1966); Museum Boijmans Van Beuningen, Rotterdam, Netherlands (December 17, 1966-February 5, 1967).",
+    "opening_date": "1966-10-08T04:00:00"
+   },
+   {
+    "id": 351065,
+    "title": "Drawings from the Museum Collection",
+    "description": "<i>Drawings from the Museum Collection</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 9, 1967-January 1, 1968).",
+    "opening_date": "1967-06-09T04:00:00"
+   },
+   {
+    "id": 361406,
+    "title": "Old Master Drawings from American Collections",
+    "description": "<i>Old Master Drawings from American Collections</i>. Los Angeles County Museum of Art, Los Angeles, CA (organizer) (April 29-June 13, 1976).",
+    "opening_date": "1976-04-29T04:00:00"
+   },
+   {
+    "id": 309575,
+    "title": "Seventeenth Century Netherlandish Graphics",
+    "description": "<i>Seventeenth Century Netherlandish Graphics</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (April 27-August 1, 1982).",
+    "opening_date": "1982-04-27T04:00:00"
+   },
+   {
+    "id": 309655,
+    "title": "National Schools of Style",
+    "description": "<i>National Schools of Style</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 14-September 18, 1983).",
+    "opening_date": "1983-06-14T04:00:00"
+   },
+   {
+    "id": 311734,
+    "title": "Treasures on Paper",
+    "description": "<i>Treasures on Paper</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (May 10-July 24, 1988).",
+    "opening_date": "1988-05-10T04:00:00"
+   },
+   {
+    "id": 311561,
+    "title": "Flemish Drawings in the Age of Rubens: Selected Works from American Collections",
+    "description": "<i>Flemish Drawings in the Age of Rubens: Selected Works from American Collections</i>. The Cleveland Museum of Art, Cleveland, OH (January 4-February 20, 1994).",
+    "opening_date": "1994-01-04T05:00:00"
+   },
+   {
+    "id": 192019,
+    "title": "Master Drawings from the Cleveland Museum of Art",
+    "description": "<i>Master Drawings from the Cleveland Museum of Art</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (August 27-October 17, 2000); The Morgan Library & Museum, New York, NY (May 23-August 19, 2001); Museum of Fine Arts, Houston, Houston, TX (October 14, 2001-January 6, 2002).",
+    "opening_date": "2000-08-27T00:00:00"
+   }
+  ],
+  "legacy": []
+ },
+ "dyk": "In order to create the arch at the top of this sheet, which is almost a foot high, the artist added an additional sheet of paper.",
+ "credit": "Delia E. Holden and L. E. Holden Funds",
+ "creators": [
+  {
+   "id": 2824,
+   "description": "Jacob Jordaens (Flemish, 1593–1678)",
+   "extent": null,
+   "qualifier": null,
+   "role": "artist",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1,
+   "biography": null,
+   "name_in_original_language": null,
+   "name": "Jacob Jordaens",
+   "origin": "(Flemish, 1593–1678)",
+   "birth_year": "1593",
+   "death_year": "1678",
+   "gender": "male",
+   "last_updated_in_athena": "2022-09-21T17:20:01.513",
+   "alternate_names": [
+    "Jacob Jordaens"
+   ]
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1954.366/1954.366_print.jpg",
+ "series": null
+}

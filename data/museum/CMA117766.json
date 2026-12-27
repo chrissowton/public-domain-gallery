@@ -1,0 +1,201 @@
+{
+ "id": "CMA117766",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1938.387",
+ "url": "https://clevelandart.org/art/1938.387",
+ "title": "A Young Woman Buying a Pink from a Young Man",
+ "date": "c. 1740",
+ "y0": 1735,
+ "y1": 1745,
+ "culture": [
+  "Italy, Venice"
+ ],
+ "tech": "black crayon (wetted and rubbed) heightened with white chalk on faded blue paper",
+ "dept": "Drawings",
+ "tomb": "A Young Woman Buying a Pink from a Young Man, c. 1740. Giovanni Battista Piazzetta (Italian, 1682–1754). Black crayon (wetted and rubbed) heightened with white chalk on faded blue paper; sheet: 42.7 x 54.9 cm (16 13/16 x 21 5/8 in.). The Cleveland Museum of Art, Purchase from the J. H. Wade Fund, 1938.387",
+ "dim": "Sheet: 42.7 x 54.9 cm (16 13/16 x 21 5/8 in.)",
+ "dims": {
+  "sheet": {
+   "height": 0.427,
+   "height_inch": 16,
+   "height_inch_fraction": 0.8125,
+   "width": 0.549,
+   "width_inch": 21,
+   "width_inch_fraction": 0.625
+  }
+ },
+ "desc": "Giovanni Battista Piazzetta was celebrated for his finished drawings of saints, portraits, and teste di carattere (character heads). Cleveland’s sheet belongs to the latter genre, which describes portraits embellished with props to suggest a character type or types. Here, Piazzetta united three independent studies of individuals into a single scene, in which a young woman appears to purchase a pink—a type of flower related to the carnation—from a boy with a second young woman looking on.The image bristles with tantalizing narrative potential, but it is left to the viewer to interpret the scene as they wish. Drawings of this size and quality of finish were displayed on walls like paintings, rather than stored in portfolios, with the unfortunate consequence that the Venetian blue paper often faded to a grayish-tan as here. However, the virtuosity of Piazzetta’s technique endures on this sheet. His method of modeling—wetting and rubbing his black crayon rather than hatching—produces the density of tone and velvety shadow. Textural details are supplied by white chalk, evoking the silky weave of the boy’s shirt and the hard substance of the figures’ fingernails. Piazzetta's drawings were in high demand among affluent foreign visitors and helped to supplement his income.",
+ "prov": [
+  {
+   "description": "(Italico Brass [1870-1943], Venice, sold to The Cleveland Museum of Art, Nov. 1938.)",
+   "citations": [],
+   "footnotes": [],
+   "date": "?-1938",
+   "sortorder": 1
+  },
+  {
+   "description": "The Cleveland Museum of Art, Cleveland, OH.",
+   "citations": [],
+   "footnotes": [],
+   "date": "1938-",
+   "sortorder": 2
+  }
+ ],
+ "ins": [],
+ "exh": {
+  "current": [
+   {
+    "id": 312341,
+    "title": "The Silver Jubilee Exhibition",
+    "description": "<i>The Silver Jubilee Exhibition</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 23-September 28, 1941).",
+    "opening_date": "1941-06-23T04:00:00"
+   },
+   {
+    "id": 356654,
+    "title": "Italian Drawings, 1330-1780",
+    "description": "<i>Italian Drawings, 1330-1780</i>. Smith College Museum of Art, Northampton, MA (organizer) (December 1-20, 1941).",
+    "opening_date": "1941-12-01T05:00:00"
+   },
+   {
+    "id": 347490,
+    "title": "Drawings from the Museum Collection",
+    "description": "<i>Drawings from the Museum Collection</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 17-August 24, 1942).",
+    "opening_date": "1942-06-17T04:00:00"
+   },
+   {
+    "id": 356657,
+    "title": "Life in Eighteenth Century Venice",
+    "description": "<i>Life in Eighteenth Century Venice</i>. Fogg Art Museum/Harvard University, Cambridge, MA (organizer) (April 20-June 15, 1948).",
+    "opening_date": "1948-04-20T05:00:00"
+   },
+   {
+    "id": 356660,
+    "title": "Venice 1700-1800: An Exhibition of the Venetian Eighteenth Century",
+    "description": "<i>Venice 1700-1800: An Exhibition of the Venetian Eighteenth Century</i>. Indianapolis Museum of Art at Newfields; The Detroit Institute of Arts, Detroit, MI (organizer) (September 30-November 2, 1952).",
+    "opening_date": "1952-09-30T05:00:00"
+   },
+   {
+    "id": 361348,
+    "title": "Mozart and the Age of Reason",
+    "description": "<i>Mozart and the Age of Reason</i>. The Nelson-Atkins Museum of Art, Kansas City, MO (organizer) (January 15-February 29, 1956).",
+    "opening_date": "1956-01-15T05:00:00"
+   },
+   {
+    "id": 301184,
+    "title": "Department of Prints and Drawings Opening Exhibition",
+    "description": "<i>Department of Prints and Drawings Opening Exhibition</i>. The Cleveland Museum of Art (organizer) (March 3, 1958-October 11, 1959).",
+    "opening_date": "1958-03-03T05:00:00"
+   },
+   {
+    "id": 301678,
+    "title": "Italian and French Drawings",
+    "description": "<i>Italian and French Drawings</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (October 13, 1959-February 2, 1960).",
+    "opening_date": "1959-10-13T04:00:00"
+   },
+   {
+    "id": 302020,
+    "title": "Aspects of Drawing",
+    "description": "<i>Aspects of Drawing</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (January 10-April 2, 1961).",
+    "opening_date": "1961-01-10T05:00:00"
+   },
+   {
+    "id": 304645,
+    "title": "Drawings",
+    "description": "<i>Drawings</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (January 11-September 10, 1963).",
+    "opening_date": "1963-01-11T05:00:00"
+   },
+   {
+    "id": 350931,
+    "title": "Drawings: France, Italy, Netherlands",
+    "description": "<i>Drawings: France, Italy, Netherlands</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (January 1-March 24, 1965).",
+    "opening_date": "1965-01-01T05:00:00"
+   },
+   {
+    "id": 350269,
+    "title": "Prints and Drawings from the Cleveland Museum of Art Collection",
+    "description": "<i>Prints and Drawings from the Cleveland Museum of Art Collection</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (May 6-September 9, 1965).",
+    "opening_date": "1965-05-06T04:00:00"
+   },
+   {
+    "id": 351103,
+    "title": "Italian Prints and Drawings",
+    "description": "<i>Italian Prints and Drawings</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (January 30-March 26, 1968).",
+    "opening_date": "1968-01-30T05:00:00"
+   },
+   {
+    "id": 304545,
+    "title": "18th Century Master Drawings",
+    "description": "<i>18th Century Master Drawings</i>. The Cleveland Museum of Art (organizer) (October 6-November 22, 1981).",
+    "opening_date": "1981-10-06T04:00:00"
+   },
+   {
+    "id": 356669,
+    "title": "Giovanni Battista Piazzetta: A Tercentenary Exhibition",
+    "description": "<i>Giovanni Battista Piazzetta: A Tercentenary Exhibition</i>. National Gallery of Art, Landover, MD (organizer) (November 20, 1983-February 26, 1984).",
+    "opening_date": "1983-11-20T05:00:00"
+   },
+   {
+    "id": 310010,
+    "title": "Italian Drawings from the Permanent Collection",
+    "description": "<i>Italian Drawings from the Permanent Collection</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (December 16, 1986-March 1, 1987).",
+    "opening_date": "1986-12-16T05:00:00"
+   },
+   {
+    "id": 356672,
+    "title": "The Glory of Venice: Art in the 18th Century",
+    "description": "<i>The Glory of Venice: Art in the 18th Century</i>. Royal Academy of Arts, London, United Kingdom of Great Britain and Northern Ireland (organizer) (September 15-December 14, 1994); National Gallery of Art, Landover, MD (January 29-April 23, 1995).",
+    "opening_date": "1994-09-15T04:00:00"
+   },
+   {
+    "id": 192019,
+    "title": "Master Drawings from the Cleveland Museum of Art",
+    "description": "<i>Master Drawings from the Cleveland Museum of Art</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (August 27-October 17, 2000); The Morgan Library & Museum, New York, NY (May 23-August 19, 2001); Museum of Fine Arts, Houston, Houston, TX (October 14, 2001-January 6, 2002).",
+    "opening_date": "2000-08-27T00:00:00"
+   },
+   {
+    "id": 665048,
+    "title": "Imagination in the Age of Reason",
+    "description": "<i>Imagination in the Age of Reason</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (September 28, 2024-March 2, 2025).",
+    "opening_date": "2024-09-28T04:00:00"
+   }
+  ],
+  "legacy": [
+   {
+    "description": "Exhibition of eighteenth-century Italian Painting held in Venice, 1929 (no. 47).",
+    "opening_date": "1929-01-01T00:00:00"
+   },
+   {
+    "description": "Oberlin, Ohio, Dudley P. Allen Memorial Art Museum, \"Twenty-Four Eighteenth Century French and Italian Drawings,\" Allen Memorial Art Museum Bulletin 8 (Jan. 4-31, 1951).",
+    "opening_date": "1951-01-04T05:00:00Z"
+   }
+  ]
+ },
+ "dyk": "The flower the woman in this drawing plucks from the bouquet—a “pink”—was associated with marriage and love in 18th-century Europe.",
+ "credit": "Purchase from the J. H. Wade Fund",
+ "creators": [
+  {
+   "id": 1198,
+   "description": "Giovanni Battista Piazzetta (Italian, 1682–1754)",
+   "extent": null,
+   "qualifier": null,
+   "role": "artist",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1,
+   "biography": null,
+   "name_in_original_language": null,
+   "name": "Giovanni Battista Piazzetta",
+   "origin": "(Italian, 1682–1754)",
+   "birth_year": "1682",
+   "death_year": "1754",
+   "gender": "male",
+   "last_updated_in_athena": "2022-09-21T17:19:30.913",
+   "alternate_names": [
+    "Giambattista Piazzetta"
+   ]
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1938.387/1938.387_print.jpg",
+ "series": null
+}
