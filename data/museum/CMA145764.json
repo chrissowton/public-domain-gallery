@@ -1,0 +1,121 @@
+{
+ "id": "CMA145764",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1971.12",
+ "url": "https://clevelandart.org/art/1971.12",
+ "title": "La Serpentara near Olevano",
+ "date": "1829",
+ "y0": 1829,
+ "y1": 1829,
+ "culture": [
+  "Germany, 19th century"
+ ],
+ "tech": "pen and brown ink over black chalk",
+ "dept": "Drawings",
+ "tomb": "La Serpentara near Olevano, 1829. Friedrich Preller (German, 1804–1878). Pen and brown ink over black chalk; sheet: 40.8 x 54 cm (16 1/16 x 21 1/4 in.). The Cleveland Museum of Art, Delia E. Holden Fund, 1971.12",
+ "dim": "Sheet: 40.8 x 54 cm (16 1/16 x 21 1/4 in.)",
+ "dims": {
+  "sheet": {
+   "height": 0.408,
+   "height_inch": 16,
+   "height_inch_fraction": 0.0625,
+   "width": 0.54,
+   "width_inch": 21,
+   "width_inch_fraction": 0.25
+  }
+ },
+ "desc": "Friedrich Preller studied in Weimer, Dresden, and Antwerp before winning a stipend from Grand Duke Karl Alexander von Sachsen-Weimar to study in Rome. During his years in Italy (1828-31), he formed important ideas about landscape painting that would develop into a long career in Germany as a landscape painter. Like his teacher in Italy, the painter Joseph Anton Koch, Preller was inspired by the area known as La Serpentara around the picturesque mountain village of Olevano, southeast of Rome. He made numerous trips there and was especially struck by the oak forest depicted in this drawing. He inscribed the drawing with the locale and date (2 June 1829) in its lower left corner. His lively pen work leaves the lightest areas in outline only, so that the white of the paper helps record the fresh and bright atmosphere of the scene, set in relief by darker areas of firm, parallel hatching. Preller later wrote about the area around Olevano: \"Nowhere was the organic coherence in nature so clear as there, and my observation was mainly directed toward that.\"",
+ "prov": [
+  {
+   "description": "with C. G. Boerner, Inc., Dusseldorf.",
+   "citations": [],
+   "footnotes": null,
+   "date": "1971",
+   "sortorder": null
+  },
+  {
+   "description": "The Cleveland Museum of Art, Cleveland, Ohio.",
+   "citations": [],
+   "footnotes": [],
+   "date": "1971-",
+   "sortorder": 2
+  }
+ ],
+ "ins": [
+  {
+   "inscription": "by artist, lower left, in brown ink: Olevano / alla Serpentara il 2 di Guinio / 1829.\r\r\n",
+   "inscription_translation": null,
+   "inscription_remark": null,
+   "sortorder": null
+  }
+ ],
+ "exh": {
+  "current": [
+   {
+    "id": 301427,
+    "title": "Year in Review: 1971",
+    "description": "<i>Year in Review: 1971</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (December 28, 1971-February 6, 1972).",
+    "opening_date": "1971-12-28T05:00:00"
+   },
+   {
+    "id": 304508,
+    "title": "German Drawings of the 18th, 19th, and 20th Centuries",
+    "description": "<i>German Drawings of the 18th, 19th, and 20th Centuries</i>. The Cleveland Museum of Art (April 1-July 13, 1980).",
+    "opening_date": "1980-04-01T05:00:00"
+   },
+   {
+    "id": 309655,
+    "title": "National Schools of Style",
+    "description": "<i>National Schools of Style</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 14-September 18, 1983).",
+    "opening_date": "1983-06-14T04:00:00"
+   },
+   {
+    "id": 311557,
+    "title": "The German Tradition",
+    "description": "<i>The German Tradition</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (April 27-June 27, 1993).",
+    "opening_date": "1993-04-27T04:00:00"
+   },
+   {
+    "id": 192019,
+    "title": "Master Drawings from the Cleveland Museum of Art",
+    "description": "<i>Master Drawings from the Cleveland Museum of Art</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (August 27-October 17, 2000); The Morgan Library & Museum, New York, NY (May 23-August 19, 2001); Museum of Fine Arts, Houston, Houston, TX (October 14, 2001-January 6, 2002).",
+    "opening_date": "2000-08-27T00:00:00"
+   }
+  ],
+  "legacy": [
+   {
+    "description": "<em>C. G. Boerner Graphik-Zeichnungen</em>: Gustav-Siegle-Haus am Leonhardsplatz, Stuttgart; C. G. Boerner Dusseldorf (1971).",
+    "opening_date": "1971-01-01T00:00:00"
+   }
+  ]
+ },
+ "dyk": "Like many of his German contemporaries in the early 19th century, here Friedrich Preller relied on precise pen lines only without use of brushwork or wash.",
+ "credit": "Delia E. Holden Fund",
+ "creators": [
+  {
+   "id": 11958,
+   "description": "Friedrich Preller (German, 1804–1878)",
+   "extent": null,
+   "qualifier": null,
+   "role": "artist",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1,
+   "biography": null,
+   "name_in_original_language": null,
+   "name": "Friedrich Preller",
+   "origin": "(German, 1804–1878)",
+   "birth_year": "1804",
+   "death_year": "1878",
+   "gender": "male",
+   "last_updated_in_athena": "2022-09-21T17:19:01.687",
+   "alternate_names": [
+    "Ernst Christian Johann Freidrich Preller the Elder"
+   ],
+   "creation_age": 25
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1971.12/1971.12_print.jpg",
+ "series": null
+}
