@@ -1,0 +1,81 @@
+{
+ "id": "CMA166634",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "2008.355",
+ "url": "https://clevelandart.org/art/2008.355",
+ "title": "The Moscow Tavern",
+ "date": "c. 1773",
+ "y0": 1768,
+ "y1": 1778,
+ "culture": [
+  "France"
+ ],
+ "tech": "Pen and brown ink and brush and brown and gray wash on white laid paper",
+ "dept": "Drawings",
+ "tomb": "The Moscow Tavern, c. 1773. Jean Baptiste Le Prince (French, 1734–1781). Pen and brown ink and brush and brown and gray wash on white laid paper; sheet: 19.5 x 24.2 cm (7 11/16 x 9 1/2 in.). The Cleveland Museum of Art, Bequest of Muriel Butkin, 2008.355",
+ "dim": "Sheet: 19.5 x 24.2 cm (7 11/16 x 9 1/2 in.)",
+ "dims": {
+  "sheet": {
+   "height": 0.195,
+   "height_inch": 7,
+   "height_inch_fraction": 0.6875,
+   "width": 0.242,
+   "width_inch": 9,
+   "width_inch_fraction": 0.5
+  }
+ },
+ "desc": "French art during the 1700s often reflects an interest in the exotic, especially in imagery of lands then perceived as far away and unusual-such as Turkey and China, places with religions and cultural practices different from those of Western Europe. Le Prince developed his own type of exotic imagery based on the peoples and customs of Russia. But unlike most artists, who fabricated fantastic visions of such places, he based his work on his own observations made in Russia between 1758 and 1763. After returning to Paris, Le Prince continued to rely on his Russian experiences for artistic subject matter. This drawing shows a rustic structure built as an outdoor pleasure garden and drinking establishment. Le Prince, who was an innovative printmaker, developed the medium known as aquatint, which allowed artists to translate the broad tonal washes of ink drawing into a type of etching. Le Prince translated this drawing into an aquatint. For more about this technique, see the exhibition about French printmaking on view nearby in galleries 109 and 110.",
+ "prov": [
+  {
+   "description": "[Christie's, London (9 December 1975), no. 78]; purchased in 1975.",
+   "citations": [],
+   "footnotes": null,
+   "date": null,
+   "sortorder": null
+  }
+ ],
+ "ins": [
+  {
+   "inscription": "on overmount, lower center, in brown ink: vue prise De [la Coup?] [illegible] R[illegible]; verso of secondary support, upper left, in graphite: 836 [underlined]; upper left, in graphite: 603 / xl; lower center, in graphite: 65000 [r?][r underlined] Dessin avec la / gravure; lower left, in graphite: Leprince [underlined]; lower right, in graphite: cl 3419; lower center, in graphite: Cabaret de Moscou",
+   "inscription_translation": null,
+   "inscription_remark": null,
+   "sortorder": null
+  }
+ ],
+ "exh": {
+  "current": [
+   {
+    "id": 187360,
+    "title": "French Master Drawings from the Collection of Muriel Butkin",
+    "description": "<i>French Master Drawings from the Collection of Muriel Butkin</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (August 26-October 28, 2001); Dahesh Museum of Art (February 19-May 18, 2002).",
+    "opening_date": "2001-08-26T00:00:00"
+   }
+  ],
+  "legacy": []
+ },
+ "dyk": "",
+ "credit": "Bequest of Muriel Butkin",
+ "creators": [
+  {
+   "id": 13595,
+   "description": "Jean Baptiste Le Prince (French, 1734–1781)",
+   "extent": null,
+   "qualifier": null,
+   "role": "artist",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1,
+   "biography": null,
+   "name_in_original_language": null,
+   "name": "Jean Baptiste Le Prince",
+   "origin": "(French, 1734–1781)",
+   "birth_year": "1734",
+   "death_year": "1781",
+   "gender": "male",
+   "last_updated_in_athena": "2022-09-21T17:22:27.243"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/2008.355/2008.355_print.jpg",
+ "series": null
+}

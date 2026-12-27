@@ -1,0 +1,106 @@
+{
+ "id": "CMA148774",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1976.30",
+ "url": "https://clevelandart.org/art/1976.30",
+ "title": "Niagara Falls by Moonlight",
+ "date": "probably 1856",
+ "y0": 1851,
+ "y1": 1861,
+ "culture": [
+  "America"
+ ],
+ "tech": "graphite and white gouache",
+ "dept": "Drawings",
+ "tomb": "Niagara Falls by Moonlight, probably 1856. Frederic Edwin Church (American, 1826–1900). Graphite and white gouache; sheet: 11.6 x 16.4 cm (4 9/16 x 6 7/16 in.). The Cleveland Museum of Art, Gift of Robert Arthur Mann, 1976.30",
+ "dim": "Sheet: 11.6 x 16.4 cm (4 9/16 x 6 7/16 in.)",
+ "dims": {
+  "sheet": {
+   "height": 0.116,
+   "height_inch": 4,
+   "height_inch_fraction": 0.5625,
+   "width": 0.164,
+   "width_inch": 6,
+   "width_inch_fraction": 0.4375
+  }
+ },
+ "desc": "By the time Frederic E. Church executed this study of the Canadian side of Horseshoe Falls, Niagara Falls was already an icon of both American art and the American nation. Tourists and artists flocked to the falls in pursuit of a firsthand experience of the sublime, a sensation of elation and terror that portrayals of Niagara Falls had notorious difficulty reproducing. Church’s celebrated oil painting The Great Fall, Niagara (1857) was one of the few depictions believed to capture the fall’s power in pictorial terms. Like many artists of the Hudson River School, Church used drawings made on site to preserve the visual memory of the place he intended to paint in oil. Cleveland’s sheet was possibly executed during one of the four trips he took to the falls in 1856 to prepare for Niagara. As a night scene, this study in light and shadow is unusual among Church’s drawings. The dark brown paper enhances the image’s nocturnal quality and allowed Church to render the atmospheric effects of mist and clouds. He used white gouache not only as a highlight, but also to define the luminous forms of water and vapor, crafting the landscape’s substance out of negative and positive space. On the picture’s left-hand side, Church represented the man-made Terrapin Tower in shadowy miniature, a testament to his interest in site-specific details—and also, perhaps, a reminder of the diminutive status of human creation in the face of awesome natural forces.",
+ "prov": [
+  {
+   "description": "Robert Arthur Mann [1947-2017], Miami, FL, gift to The Cleveland Museum of Art.",
+   "citations": [],
+   "footnotes": null,
+   "date": "?-1976",
+   "sortorder": null
+  },
+  {
+   "description": "The Cleveland Museum of Art, Cleveland, OH.",
+   "citations": [],
+   "footnotes": null,
+   "date": "1976 -",
+   "sortorder": 2
+  }
+ ],
+ "ins": [
+  {
+   "inscription": "signed?, lower left, in graphite: f. church\r\n",
+   "inscription_translation": null,
+   "inscription_remark": null,
+   "sortorder": null
+  }
+ ],
+ "exh": {
+  "current": [
+   {
+    "id": 302374,
+    "title": "Year in Review, 1976",
+    "description": "<i>Year in Review, 1976</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (February 1-March 6, 1977).",
+    "opening_date": "1977-02-01T05:00:00"
+   },
+   {
+    "id": 309860,
+    "title": "America Draws",
+    "description": "<i>America Draws</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (December 28, 1984-March 17, 1985).",
+    "opening_date": "1984-12-28T05:00:00"
+   },
+   {
+    "id": 191183,
+    "title": "American Drawings from the Permanent Collection",
+    "description": "<i>American Drawings from the Permanent Collection</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (April 19-July 12, 1998).",
+    "opening_date": "1998-04-19T00:00:00"
+   },
+   {
+    "id": 192019,
+    "title": "Master Drawings from the Cleveland Museum of Art",
+    "description": "<i>Master Drawings from the Cleveland Museum of Art</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (August 27-October 17, 2000); The Morgan Library & Museum, New York, NY (May 23-August 19, 2001).",
+    "opening_date": "2000-08-27T00:00:00"
+   }
+  ],
+  "legacy": []
+ },
+ "dyk": "In this drawing, Church manipulates negative space—the space around and between his drawn subjects—to suggest the forms of water and smoke.",
+ "credit": "Gift of Robert Arthur Mann",
+ "creators": [
+  {
+   "id": 2697,
+   "description": "Frederic Edwin Church (American, 1826–1900)",
+   "extent": null,
+   "qualifier": null,
+   "role": "artist",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1,
+   "biography": null,
+   "name_in_original_language": null,
+   "name": "Frederic Edwin Church",
+   "origin": "(American, 1826–1900)",
+   "birth_year": "1826",
+   "death_year": "1900",
+   "gender": "male",
+   "last_updated_in_athena": "2022-09-21T17:32:48.407"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1976.30/1976.30_print.jpg",
+ "series": null
+}

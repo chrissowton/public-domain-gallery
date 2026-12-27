@@ -1,0 +1,139 @@
+{
+ "id": "CMA161275",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1999.5",
+ "url": "https://clevelandart.org/art/1999.5",
+ "title": "The Disrobing of Christ",
+ "date": "c. 1785–90",
+ "y0": 1785,
+ "y1": 1790,
+ "culture": [
+  "Italy, Venice"
+ ],
+ "tech": "pen and brown and black ink, brush and black, brown, and red-brown wash, over black chalk; framing lines in pen and brown ink",
+ "dept": "Drawings",
+ "tomb": "The Disrobing of Christ, c. 1785–90. Giovanni Domenico Tiepolo (Italian, 1727–1804). Pen and brown and black ink, brush and black, brown, and red-brown wash, over black chalk; framing lines in pen and brown ink; sheet: 47.9 x 38.2 cm (18 7/8 x 15 1/16 in.); image: 46.1 x 36.2 cm (18 1/8 x 14 1/4 in.). The Cleveland Museum of Art, Purchase from the J. H. Wade Fund, 1999.5",
+ "dim": "Sheet: 47.9 x 38.2 cm (18 7/8 x 15 1/16 in.); Image: 46.1 x 36.2 cm (18 1/8 x 14 1/4 in.)",
+ "dims": {
+  "sheet": {
+   "height": 0.479,
+   "height_inch": 18,
+   "height_inch_fraction": 0.875,
+   "width": 0.382,
+   "width_inch": 15,
+   "width_inch_fraction": 0.0625
+  },
+  "image": {
+   "height": 0.461,
+   "height_inch": 18,
+   "height_inch_fraction": 0.125,
+   "width": 0.362,
+   "width_inch": 14,
+   "width_inch_fraction": 0.25
+  }
+ },
+ "desc": "Giovanni Domenico Tiepolo, an important Venetian fresco painter of the 18th century, is best known today for his highly finished historical drawings that ingeniously incorporate details from daily life. This drawing, from a suite of more than 260 sheets known as the Large Biblical Series , depicts the Disrobing of Christ (the tenth Station of the Cross). A trio of patriarchs watch as Roman soldiers strip Jesus of his robe, a mob brews in the background, and over the lip of the hill, Roman soldiers trumpet the Crucifixion. The figure of Jesus, who glows with the stark white color of Domenico’s exposed paper, emerges simple and luminous from the chaos around him. His hammer-wielding executioner, emphasized with golden-brown wash, kneels before him—an ironic touch that implies the religious significance of Christ’s death. Domenico's signature technique, seen here, includes an underdrawing in black chalk or charcoal, contour lines drawn with a quill pen and brush, and modeling with a range of brown washes. His gestural, agitated lines evoke a strong sense of movement and emotional tension. The artist likely made the series for his own edification rather than for sale, as he kept the drawings during his lifetime and no prints were made.",
+ "prov": [
+  {
+   "description": "Victor Luzarches [1803-1869], Tours, France.",
+   "citations": [],
+   "footnotes": [],
+   "date": "?-1869",
+   "sortorder": null
+  },
+  {
+   "description": "Camille Rogier [1805-1893], Paris.",
+   "citations": [],
+   "footnotes": null,
+   "date": "After 1869-?",
+   "sortorder": 2
+  },
+  {
+   "description": "(Christie's, New York, January 13, 1993, no. 62, sold.)",
+   "citations": [],
+   "footnotes": null,
+   "date": "1993",
+   "sortorder": 3
+  },
+  {
+   "description": "(Stephen Mazoh & Co., Inc., New York.)",
+   "citations": [],
+   "footnotes": null,
+   "date": "1993-?",
+   "sortorder": 4
+  },
+  {
+   "description": "Martin Kline [1961-], Rhinebeck, New York, sold to The Cleveland Museum of Art, Feb. 1999.",
+   "citations": [],
+   "footnotes": null,
+   "date": "?-1999",
+   "sortorder": 5
+  },
+  {
+   "description": "The Cleveland Museum of Art, Cleveland, OH.",
+   "citations": [],
+   "footnotes": [],
+   "date": "1999-",
+   "sortorder": 6
+  }
+ ],
+ "ins": [
+  {
+   "inscription": "signed, lower left, in brown ink: Dom' Tiepolo f",
+   "inscription_translation": null,
+   "inscription_remark": null,
+   "sortorder": null
+  }
+ ],
+ "exh": {
+  "current": [
+   {
+    "id": 192019,
+    "title": "Master Drawings from the Cleveland Museum of Art",
+    "description": "<i>Master Drawings from the Cleveland Museum of Art</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (August 27-October 17, 2000); The Morgan Library & Museum, New York, NY (May 23-August 19, 2001); Museum of Fine Arts, Houston, Houston, TX (October 14, 2001-January 6, 2002).",
+    "opening_date": "2000-08-27T00:00:00"
+   },
+   {
+    "id": 222382,
+    "title": "Domenico Tiepolo: A New Testament",
+    "description": "<i>Domenico Tiepolo: A New Testament</i>. Frick Collection, New York, NY (organizer) (October 24, 2006-January 7, 2007).",
+    "opening_date": "2006-10-24T00:00:00"
+   },
+   {
+    "id": 204986,
+    "title": "Treasures on Paper from the Collection of the Cleveland Museum of Art",
+    "description": "<i>Treasures on Paper from the Collection of the Cleveland Museum of Art</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (March 9-June 8, 2014).",
+    "opening_date": "2014-03-09T00:00:00"
+   }
+  ],
+  "legacy": []
+ },
+ "dyk": "Giovanni Domenico Tiepolo worked on his <em>Large Biblical Series</em>, including this and around 260 other drawings, from five to ten years.",
+ "credit": "Purchase from the J. H. Wade Fund",
+ "creators": [
+  {
+   "id": 1185,
+   "description": "Giovanni Domenico Tiepolo (Italian, 1727–1804)",
+   "extent": null,
+   "qualifier": null,
+   "role": "artist",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1,
+   "biography": null,
+   "name_in_original_language": null,
+   "name": "Giovanni Domenico Tiepolo",
+   "origin": "(Italian, 1727–1804)",
+   "birth_year": "1727",
+   "death_year": "1804",
+   "gender": "male",
+   "last_updated_in_athena": "2022-09-21T17:12:57.113",
+   "alternate_names": [
+    "Giandomenico Tiepolo"
+   ]
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1999.5/1999.5_print.jpg",
+ "series": null
+}

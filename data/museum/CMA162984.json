@@ -1,0 +1,60 @@
+{
+ "id": "CMA162984",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "2003.41",
+ "url": "https://clevelandart.org/art/2003.41",
+ "title": "Portrait of Narcisse Virgile Diaz de la Peña",
+ "date": "1848",
+ "y0": 1848,
+ "y1": 1848,
+ "culture": [
+  "France"
+ ],
+ "tech": "black chalk with heightening in pale green-blue chalk",
+ "dept": "Drawings",
+ "tomb": "Portrait of Narcisse Virgile Diaz de la Peña, 1848. Jean-François Millet (French, 1814–1875). Black chalk with heightening in pale green-blue chalk; sheet: 61.4 x 48.7 cm (24 3/16 x 19 3/16 in.). The Cleveland Museum of Art, John L. Severance Fund, 2003.41",
+ "dim": "Sheet: 61.4 x 48.7 cm (24 3/16 x 19 3/16 in.)",
+ "dims": {
+  "sheet": {
+   "height": 0.614,
+   "height_inch": 24,
+   "height_inch_fraction": 0.1875,
+   "width": 0.487,
+   "width_inch": 19,
+   "width_inch_fraction": 0.1875
+  }
+ },
+ "desc": "Jean-François Millet executed this boldly drawn life-sized portrait at an early point in his career when he had very little money and his paintings would not sell. Another artist had suggested he make drawings to trade for clothing, and this example belongs to a group of four chalk portraits of artist colleagues that Millet sold together for only twenty French francs (about three dollars). The sitter, Narcisse Virgile Diaz de la Peña, became known for his thickly painted, luminous and colorful landscapes. In this impressively large portrait of Diaz, Millet used the black chalk in a broad yet accurate manner to describe the sitter's curly hair, bushy beard, and brows. A few touches of light-colored chalk provide a highlight on the collar, and the shadow across part of the face adds expression to Diaz's slightly furrowed brow and direct gaze.",
+ "prov": [],
+ "ins": [],
+ "exh": {
+  "current": [],
+  "legacy": []
+ },
+ "dyk": "",
+ "credit": "John L. Severance Fund",
+ "creators": [
+  {
+   "id": 1667,
+   "description": "Jean-François Millet (French, 1814–1875)",
+   "extent": null,
+   "qualifier": null,
+   "role": "artist",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1,
+   "biography": "Son of a wealthy farmer, Jean-François Millet studied with a portrait painter from Cherbourg, Bon du Mouchel (1807-1846), himself a student of David (q.v.). Mouchel required his young apprentice to copy paintings in the museum in Cherbourg, where Millet had been sent to enter the studio of Lucien-Théophile Langlois (1803-1845), a former student of Gros (q.v.). Millet received a stipend from the city to move to Paris in 1837, enrolling in the École des Beaux-Arts in the studio of Delaroche (q.v.), where he met Couture (q.v.). Within two years he had left Delaroche, and his stipend was withdrawn. To earn a living, he executed pastels and small paintings in the style of Jean Antoine Watteau (1684-1729) and François Boucher (1703-1770). In 1839 the first painting that Millet sent to the Salon, Saint Anne Instructing the Virgin, was refused. The following year one portrait was accepted at the Salon, and Millet spent the winter in Cherbourg where he could make a living painting portraits. After his marriage to Pauline-Virginie Ono, he returned to Paris, painting various subjects but finding little success. He met Théodore Rousseau (q.v.) and Diaz de la Peña (q.v.) and was introduced to Durand-Ruel, who purchased some of his works, at that point mainly pastoral scenes and nudes. In the late 1840s Millet began to devote himself to painting peasants and rural life, subjects that automatically had political overtones in the light of the 1848 revolutions. In 1849 he settled in Barbizon, continuing his depictions of the peasantry. He achieved some financial security thanks to Alfred Sensier, who supplied him with materials and sold his paintings. At the Salon of 1850-51 Millet exhibited The Sower (Museum of Fine Arts, Boston), which received a great deal of attention. Although the conservatives accused Millet of overemphasizing the poverty of the peasants, the republican and leftist movement hailed the painting as a dignified representation of the working class. Millet claimed to be interested solely in the biblical allusions of his subject, yet he seemed to persist in painting the poorest peasants at the worst tasks. The final ten years of his life were successful ones. A retrospective of his work at the Paris Exposition Universelle in 1867 solidified his reputation, and the following year he received the Legion of Honor. His work was influential for generations of artists.",
+   "name_in_original_language": null,
+   "name": "Jean-François Millet",
+   "origin": "(French, 1814–1875)",
+   "birth_year": "1814",
+   "death_year": "1875",
+   "gender": "male",
+   "last_updated_in_athena": "2022-09-21T17:26:06.497",
+   "creation_age": 34
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/2003.41/2003.41_print.jpg",
+ "series": null
+}
