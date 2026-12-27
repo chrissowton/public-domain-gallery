@@ -33,6 +33,7 @@ ADD |= {"MET437523", "MET437393", "MET436042", "MET435829"}   # Rubens, Atalanta
 ADD |= {"MET437348", "MET437284"}   # Puvis de Chavannes, The River: nude bathers; Piero di Cosimo, Return from the Hunt: nude figures
 ADD |= {"MET437286", "MET437862"}   # Pierre, Death of Harmonia: soldier striking a woman; Valdés Leal, Pieta: bloodied wounds
 ADD |= {"MET435965", "MET441353", "MET834308"}   # nudes: Corot Bacchante, Benjamin-Constant interior, ter Brugghen Roman Charity
+ADD |= {"MET13060", "MET436131"}   # nudes: Vedder Cup of Love, Degas Bather
 ADD |= {"CMA170046", "MIA54920"}   # Steinlen: severed heads; nude bather
 out = []
 for r in lib:
