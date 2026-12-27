@@ -120,16 +120,6 @@ A('MET816791', 'Ingenio, San Martín, Cuba',
   [sp(0.44, 0.7, 0.07, 'Royal palms', 'The slim palms rise from the flat horizon like markers, and they show how large the estate is.'),
    sp(0.87, 0.9, 0.05, 'Figure on the path', 'A tiny walker at the right edge is the only sign of people in the landscape.')])
 
-A('MET436545', 'Manuel Osorio Manrique de Zuñiga (1784–1792)',
-  'A small boy in a bright red suit with a wide silver sash and lace collar holds a string tied to a magpie, while three cats stare at the bird from the shadows. A cage of finches stands at the right, and a line of lettering at the bottom gives the boy\'s name.\nGoya painted this in 1787 to 1788 for a noble family in Madrid. The cats and the bird are often read as hints of danger, though the picture does not explain them.',
-  [sp(0.2, 0.82, 0.07, 'Magpie with a card', 'The magpie holds a small card in its beak, which carries the painter\'s name.'),
-   sp(0.72, 0.72, 0.09, 'Cage of finches', 'The cage is filled with small birds, and it makes a second, cheerful pet beside the magpie that the cats are watching.')])
-
-A('MET436838', 'The Fortune-Teller',
-  'An old woman in a striped robe and a white headdress studies the palm of a young man in a rich olive jerkin and a feathered hat, while three women crowd close around him. Their eyes flick sideways, and a hand moves at his waist.\nGeorges de La Tour painted it probably in the 1630s. The scene is usually read as a trick, in which the women distract a naive young man while they steal from him, and the cool, smooth faces are typical of the artist.',
-  [sp(0.24, 0.77, 0.07, 'Hands at his waist', 'At the left, a woman\'s hand reaches toward the young man\'s belt, and it supports the reading that the group is robbing him.'),
-   sp(0.88, 0.78, 0.09, 'Patterned robe', 'The old woman\'s robe is made of layered stripes and woven flowers in orange, green and grey, painted in detail that is rare in a scene so focused on the faces.')])
-
 A('MET436131', 'Bather Stepping into a Tub',
   'A nude woman seen from behind bends to step over the rim of a shallow tub, one arm resting on its blue edge. The warm orange and peach walls and a white towel at the right are drawn with layers of crossing chalk strokes.\nEdgar Degas made this pastel about 1890. In his late years he returned again and again to women washing and drying themselves, and he drew them from unusual, unposed angles.',
   [sp(0.15, 0.6, 0.1, 'Blue tub edge', 'The cool blue and violet strokes of the tub contrast with the warm skin and give the pastel its main colour accent.'),
