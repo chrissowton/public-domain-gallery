@@ -1,13 +1,6 @@
 N={}
 def sp(x,y,r,t,d): return dict(x=x,y=y,r=r,t=t,d=d)
 
-N['NGA231465']=dict(src=[["National Gallery of Art: Mary Magdalene in Ecstasy", "https://www.nga.gov/artworks/231465"]],about="A woman sits with her hands clasped around her knees and her head thrown back, eyes closed, in a painting traditionally identified as Mary Magdalene in ecstasy. The scene is lit from one side against a dark ground, so face, sleeve and hands stand out sharply.\nIt is by Artemisia Gentileschi and dates to about 1625. It was in a private collection in southern France until it was sold at Sotheby's in Paris in 2014, passed through European private hands, and was bought by the National Gallery of Art in 2025. It appeared in exhibitions in Vienna, Amsterdam, London and Hartford between 2019 and 2022.",spots=[
-sp(0.1,0.17,0.12,"Upturned face","The head tipped back with closed eyes is the emotional centre of the picture. Gentileschi uses a strong side light to model the face against the dark background."),
-sp(0.82,0.6,0.08,"Clasped hands","The clasped hands rest on the raised knee, a gesture of prayer and penitence. They are among the brightest passages, drawing the eye across the canvas."),
-sp(0.45,0.72,0.14,"Ruffled white sleeve","The white blouse slips from the shoulder, and its puffed sleeve gives a showpiece of rendered silk folds in the light."),
-sp(0.8,0.8,0.12,"Purple drape","A heavy purple garment with a yellow border covers the legs and falls behind her, adding colour to a near-monochrome scene."),
-sp(0.08,0.42,0.12,"Flowing hair","Long wavy hair spills over the shoulders and down her back, a traditional attribute of Mary Magdalene.")])
-
 N['NGA43517']=dict(src=[["National Gallery of Art: Girl with a Basket of Fish", "https://www.nga.gov/artworks/43517"]],about="A young woman stands in profile with a broad woven basket of fish resting on her hip, set against a pale beach of dunes and a swirl of blue and pink sky. The very tall, narrow canvas turns her into an elegant column of white blouse and red skirt.\nRenoir painted it about 1889 and sold it in 1891 to the dealer Paul Durand-Ruel in Paris. It later passed through several Parisian dealers and collectors before William Robertson Coe bought it in 1937. His bequest brought it to the National Gallery of Art in 1956.",spots=[
 sp(0.47,0.2,0.1,"Profile of the girl","Her dark hair is gathered in a low bun and her cheeks and lips are touched with pink. The profile pose is a simple one that Renoir often used."),
 sp(0.76,0.43,0.14,"Basket of fish","The large woven basket holds grey and orange fish, painted in thick visible strokes. It is the one note of everyday work in an otherwise gentle picture."),
