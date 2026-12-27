@@ -1,0 +1,81 @@
+{
+ "id": "CMA166620",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "2008.342",
+ "url": "https://clevelandart.org/art/2008.342",
+ "title": "Head of a Young Man",
+ "date": "1715–1717",
+ "y0": 1715,
+ "y1": 1717,
+ "culture": [
+  "France"
+ ],
+ "tech": "red, black, and white chalk with stumping ",
+ "dept": "Drawings",
+ "tomb": "Head of a Young Man, 1715–1717. Antoine Coypel (French, 1661–1722). Red, black, and white chalk with stumping ; sheet: 25.1 x 18.9 cm (9 7/8 x 7 7/16 in.). The Cleveland Museum of Art, Bequest of Muriel Butkin, 2008.342",
+ "dim": "Sheet: 25.1 x 18.9 cm (9 7/8 x 7 7/16 in.)",
+ "dims": {
+  "sheet": {
+   "height": 0.251,
+   "height_inch": 9,
+   "height_inch_fraction": 0.875,
+   "width": 0.189,
+   "width_inch": 7,
+   "width_inch_fraction": 0.4375
+  }
+ },
+ "desc": "The most important French painter of his generation, Antoine Coypel worked during the period of transition from the monarchy of Louis XIV (reigned 1643-1715) through the Regency (1715-1723) and the ascendance of Louis XV (reigned 1715-1774). A beautiful colorist also steeped in the academic tradition of drawing, Coypel used red, black, and white chalk together on this sheet to achieve tonal range. The drawing is connected to Coypel's greatest achievement: the series of large painted decorations for the Gallery of Aeneas in the Palais Royal in Paris. This study of facial expression shows one of the mourners attending the funeral of Pallas, a scene from Virgil's (70-19 bc) Aeneid. Though this painting still exists in the collection of the Louvre Museum, it is in a ruined state. Most of the paintings for the Gallery of Aeneas did not survive at all, but there are numerous drawings for the project.",
+ "prov": [
+  {
+   "description": "Pierre-Jean Mariette (Lugt 1852, lower left, in black ink); [probably lot 1215 in the Mariette sale, Paris, 15 November 1775-30 January 1776; see F. Basan, Catalogue Raisonné des différens objets de curiosités dans les Sciences et Arts qui composoient le Cabinet de feu Mr Mariette (Paris, 1775), 185, no. 1215: \"Coypel (Antoine) / Six Sujets & Têtes diverses, dont Vénus & Enée, Tête au pastel, &c.\"] [lot 1215 sold to Baron de Lunas (annotated copy of catalogue, Musée du Louvre, Département des Arts Graphiques)]. Sir George Leon; The Lady Dunalley; [her sale, Christie's, London (8 December 1976), no. 107, repr.]; purchased in 1976.",
+   "citations": [],
+   "footnotes": null,
+   "date": null,
+   "sortorder": null
+  }
+ ],
+ "ins": [
+  {
+   "inscription": "Mount inscribed \"Barocci\" in graphite",
+   "inscription_translation": null,
+   "inscription_remark": null,
+   "sortorder": null
+  }
+ ],
+ "exh": {
+  "current": [
+   {
+    "id": 187360,
+    "title": "French Master Drawings from the Collection of Muriel Butkin",
+    "description": "<i>French Master Drawings from the Collection of Muriel Butkin</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (August 26-October 28, 2001); Dahesh Museum of Art (February 19-May 18, 2002).",
+    "opening_date": "2001-08-26T00:00:00"
+   }
+  ],
+  "legacy": []
+ },
+ "dyk": "",
+ "credit": "Bequest of Muriel Butkin",
+ "creators": [
+  {
+   "id": 38850,
+   "description": "Antoine Coypel (French, 1661–1722)",
+   "extent": null,
+   "qualifier": null,
+   "role": "artist",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1,
+   "biography": null,
+   "name_in_original_language": null,
+   "name": "Antoine Coypel",
+   "origin": "(French, 1661–1722)",
+   "birth_year": "1661",
+   "death_year": "1722",
+   "gender": "male",
+   "last_updated_in_athena": "2022-09-21T17:24:03.6"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/2008.342/2008.342_print.jpg",
+ "series": null
+}

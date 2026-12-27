@@ -1,0 +1,81 @@
+{
+ "id": "CMA166633",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "2008.354",
+ "url": "https://clevelandart.org/art/2008.354",
+ "title": "Head of a Young Woman",
+ "date": "c. 1785",
+ "y0": 1780,
+ "y1": 1790,
+ "culture": [
+  "France"
+ ],
+ "tech": "red chalk on white laid paper pasted down on heavy-weight gray paper",
+ "dept": "Drawings",
+ "tomb": "Head of a Young Woman, c. 1785. Jean-Baptiste Greuze (French, 1725–1805). Red chalk on white laid paper pasted down on heavy-weight gray paper; sheet: 41 x 31.5 cm (16 1/8 x 12 3/8 in.). The Cleveland Museum of Art, Bequest of Muriel Butkin, 2008.354",
+ "dim": "Sheet: 41 x 31.5 cm (16 1/8 x 12 3/8 in.)",
+ "dims": {
+  "sheet": {
+   "height": 0.41,
+   "height_inch": 16,
+   "height_inch_fraction": 0.125,
+   "width": 0.315,
+   "width_inch": 12,
+   "width_inch_fraction": 0.375
+  }
+ },
+ "desc": "This female head relates to a finished drawing by Greuze called The Reconciliation, which shows the return of a husband to his wife after a domestic argument. The artist specialized in scenes of family life, depicted with high drama and theatrical gestures. From narrative scenes such as this, he would often make large red chalk drawings-close-ups in a sense-of the facial expressions of individual figures in the scene. This sheet relates to the head of the wife in The Reconciliation, who turns toward her husband entering at the right. Greuze created and sold such drawings as finished works of art. Like the drawing by Taraval on view nearby, and the sheets by Antoine Coypel and Edgar Degas also on view in this exhibition, this type of work is called an expressive head (tête d'expression), which has a rich tradition in French art.",
+ "prov": [
+  {
+   "description": "[Sotheby-Parke-Bernet, London (27 April 1977), 16, no. 40, repr. on p. 62]; purchased in 1976.",
+   "citations": [],
+   "footnotes": null,
+   "date": null,
+   "sortorder": null
+  }
+ ],
+ "ins": [
+  {
+   "inscription": "signed, in brown ink, lower right: Greuze",
+   "inscription_translation": null,
+   "inscription_remark": null,
+   "sortorder": null
+  }
+ ],
+ "exh": {
+  "current": [
+   {
+    "id": 187360,
+    "title": "French Master Drawings from the Collection of Muriel Butkin",
+    "description": "<i>French Master Drawings from the Collection of Muriel Butkin</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (August 26-October 28, 2001); Dahesh Museum of Art (February 19-May 18, 2002).",
+    "opening_date": "2001-08-26T00:00:00"
+   }
+  ],
+  "legacy": []
+ },
+ "dyk": "",
+ "credit": "Bequest of Muriel Butkin",
+ "creators": [
+  {
+   "id": 11638,
+   "description": "Jean-Baptiste Greuze (French, 1725–1805)",
+   "extent": null,
+   "qualifier": null,
+   "role": "artist",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1,
+   "biography": null,
+   "name_in_original_language": null,
+   "name": "Jean-Baptiste Greuze",
+   "origin": "(French, 1725–1805)",
+   "birth_year": "1725",
+   "death_year": "1805",
+   "gender": "male",
+   "last_updated_in_athena": "2022-09-21T17:19:00.187"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/2008.354/2008.354_print.jpg",
+ "series": null
+}

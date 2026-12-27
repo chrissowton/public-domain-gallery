@@ -1,0 +1,81 @@
+{
+ "id": "CMA161248",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1999.38",
+ "url": "https://clevelandart.org/art/1999.38",
+ "title": "Smithy, study for \"Das Gericht\"",
+ "date": "c.1883",
+ "y0": 1883,
+ "y1": 1883,
+ "culture": [
+  "America"
+ ],
+ "tech": "charcoal",
+ "dept": "Drawings",
+ "tomb": "Smithy, study for \"Das Gericht\", c.1883. Samuel H. Crone (American, 1858–1913). Charcoal; image: 121.4 x 94.2 cm (47 13/16 x 37 1/16 in.). The Cleveland Museum of Art, In memory of Sarah H. Crone (nee Voegtly), gift of William S. Huff, 1999.38",
+ "dim": "Image: 121.4 x 94.2 cm (47 13/16 x 37 1/16 in.)",
+ "dims": {
+  "image": {
+   "height": 1.214,
+   "height_inch": 47,
+   "height_inch_fraction": 0.8125,
+   "width": 0.942,
+   "width_inch": 37,
+   "width_inch_fraction": 0.0625
+  }
+ },
+ "desc": "Crone made Smithy while still a student at the Academy in Munich, and it reflects the style and subject matter favored there. Although it is a drawing, Smithy has the scale and impact of an oil painting. Crone executed the work in charcoal, which can be easily smudged, smeared, and manipulated. The artist used a brush or some other instrument to create large, painterly strokes, perhaps using water or another liquid to help him create brushy effects. This is especially impressive in the blacksmith's apron. Crone also chose a brown paper that exemplifies the dark tones of the Munich School. The drawing is related to a painting that became Crone's best-known work: The Judgement (Das Gericht). The painting was shown at an important exhibition in 1883 and, though lost today, is known from a reproduction that appeared in the exhibition's catalogue. The work depicted a burly blacksmith considering what to do about a young boy caught stealing apples in his shop. The present drawing clearly shows the same bearded model, though he is in a different pose: seated and holding a pipe. The figure has an impressive monumentality, dignity, and scale. The size of the sheet is unusual for a study drawing, and Crone no doubt intended it to stand as an independent work.",
+ "prov": [
+  {
+   "description": "William S. Huff, Buffalo, NY, given to The Cleveland Museum of Art, Cleveland, OH",
+   "citations": [],
+   "footnotes": null,
+   "date": "?–1999",
+   "sortorder": 1
+  },
+  {
+   "description": "The Cleveland Museum of Art, Cleveland, OH",
+   "citations": [],
+   "footnotes": null,
+   "date": "March 1, 1999–",
+   "sortorder": 2
+  }
+ ],
+ "ins": [],
+ "exh": {
+  "current": [
+   {
+    "id": 187223,
+    "title": "Object in Focus: Smithy, Study for The Judgement (Das Gericht)",
+    "description": "<i>Object in Focus: Smithy, Study for The Judgement (Das Gericht)</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (October 17-December 4, 2000).",
+    "opening_date": "2000-10-17T00:00:00"
+   }
+  ],
+  "legacy": []
+ },
+ "dyk": "",
+ "credit": "In memory of Sarah H. Crone (nee Voegtly), gift of William S. Huff",
+ "creators": [
+  {
+   "id": 23629,
+   "description": "Samuel H. Crone (American, 1858–1913)",
+   "extent": null,
+   "qualifier": null,
+   "role": "artist",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1,
+   "biography": "Samuel Crone was virtually unknown until a 1997 exhibition of his work was held in Memphis, Tennessee, his childhood home. We know almost nothing about his early life and training except that he worked in a Memphis photographic studio. In 1877, while still a teenager, he was listed as an \"artist\" in the city registry. By the end of that same year he had enrolled at the Bavarian Royal Academy of Art in Munich, Germany. Crone spent most of his life in Europe and supported himself and his wife, Sarah (known as Sadie), through the sale of his oil paintings. He showed paintings at major exhibitions in Munich, Paris, and Philadelphia. His major contribution to 19th-century American art, however, lies with his drawings more than his paintings. They show an admirable directness of observation and a technical facility that deserves comparison with the major American artists working at the end of the 19th century.\r\nAmerican Artists and the Munich School\r\nIn the 1860s, 1870s, and 1880s, the Bavarian Royal Academy of Art in Munich developed into an important teaching center and was a magnet for American artists studying abroad. Given that his parents were German, Crone's choice of the school for his artistic training was a natural one. At the time, about 10 percent of the students there were American, and such important painters as William Merrit Chase and Frank Duveneck had been at the Academy just a few years before Crone began his studies. The style of painting that became known as the \"Munich School\" was strongly influenced by the French Barbizon painters, realists like Gustave Courbet, and 17th-century Dutch masters, whose works were on view in the city's important picture gallery. The Munich School style contrasted strongly with the tight, linear academic technique then practiced in Paris. Scenes of everyday life were favorite subjects and the Munich School painters favored loose, expressive brushstrokes and dark, brownish tonalities.",
+   "name_in_original_language": null,
+   "name": "Samuel H. Crone",
+   "origin": "(American, 1858–1913)",
+   "birth_year": "1858",
+   "death_year": "1913",
+   "gender": "male",
+   "last_updated_in_athena": "2022-09-21T17:11:38.003"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1999.38/1999.38_print.jpg",
+ "series": null
+}

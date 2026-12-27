@@ -1,0 +1,78 @@
+{
+ "id": "CMA160180",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1998.108",
+ "url": "https://clevelandart.org/art/1998.108",
+ "title": "The Unrepentant Thief",
+ "date": "c. 1530",
+ "y0": 1525,
+ "y1": 1535,
+ "culture": [
+  "Italy"
+ ],
+ "tech": "black chalk",
+ "dept": "Drawings",
+ "tomb": "The Unrepentant Thief, c. 1530. Sodoma (Italian, 1477–1549). Black chalk; sheet: 14 x 8.7 cm (5 1/2 x 3 7/16 in.); secondary support: 14.8 x 9.5 cm (5 13/16 x 3 3/4 in.). The Cleveland Museum of Art, Andrew R. and Martha Holden Jennings Fund, 1998.108",
+ "dim": "Sheet: 14 x 8.7 cm (5 1/2 x 3 7/16 in.); Secondary Support: 14.8 x 9.5 cm (5 13/16 x 3 3/4 in.)",
+ "dims": {
+  "sheet": {
+   "height": 0.14,
+   "height_inch": 5,
+   "height_inch_fraction": 0.5,
+   "width": 0.087,
+   "width_inch": 3,
+   "width_inch_fraction": 0.4375
+  },
+  "secondary support": {
+   "height": 0.148,
+   "height_inch": 5,
+   "height_inch_fraction": 0.8125,
+   "width": 0.095,
+   "width_inch": 3,
+   "width_inch_fraction": 0.75
+  }
+ },
+ "desc": "Two thieves were crucified with Christ on Mount Golgotha. One, recognizing Christ's innocence, re-pented his sins, while the other reviled him. In paintings of the crucifixion, this unrepentant thief is depicted at Christ's left. The angle of the cross in this drawing indicates that it is the unrepentant thief who here struggles against the binding ropes. Sodoma was born and trained in Lombardy, but spent most of his life in Siena, where he dominated Sienese painting during the first half of the 16th century. Known for his emotionally charged paintings as well as for his eccentric lifestyle, Sodoma's individuality is evident in his drawings. Here, in the first drawing by this important Renaissance artist to enter the museum's collection, the scratchy and trailing lines of the figure, with its various pentimenti (changes) create the active tension and nervous movement that both enliven the form and suggest the pain of the suffering thief.",
+ "prov": [
+  {
+   "description": "[Trinity Fine Art Ltd, London]",
+   "citations": [],
+   "footnotes": null,
+   "date": null,
+   "sortorder": null
+  }
+ ],
+ "ins": [],
+ "exh": {
+  "current": [],
+  "legacy": []
+ },
+ "dyk": "",
+ "credit": "Andrew R. and Martha Holden Jennings Fund",
+ "creators": [
+  {
+   "id": 2246,
+   "description": "Sodoma (Italian, 1477–1549)",
+   "extent": null,
+   "qualifier": null,
+   "role": "artist",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1,
+   "biography": null,
+   "name_in_original_language": null,
+   "name": "Sodoma",
+   "origin": "(Italian, 1477–1549)",
+   "birth_year": "1477",
+   "death_year": "1549",
+   "gender": "male",
+   "last_updated_in_athena": "2022-09-21T17:19:52.623",
+   "alternate_names": [
+    "Giovanni Antonio Bazzi"
+   ]
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1998.108/1998.108_print.jpg",
+ "series": null
+}

@@ -1,0 +1,209 @@
+{
+ "id": "CMA135407",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1958.411",
+ "url": "https://clevelandart.org/art/1958.411",
+ "title": "Saint Sebastian",
+ "date": "c. 1493",
+ "y0": 1488,
+ "y1": 1498,
+ "culture": [
+  "Italy"
+ ],
+ "tech": "metalpoint",
+ "dept": "Drawings",
+ "tomb": "Saint Sebastian, c. 1493. Perugino (Italian, c. 1450/55–1523). Metalpoint; sheet: 25.6 x 14.6 cm (10 1/16 x 5 3/4 in.). The Cleveland Museum of Art, Dudley P. Allen Fund, 1958.411",
+ "dim": "Sheet: 25.6 x 14.6 cm (10 1/16 x 5 3/4 in.)",
+ "dims": {
+  "sheet": {
+   "height": 0.256,
+   "height_inch": 10,
+   "height_inch_fraction": 0.0625,
+   "width": 0.146,
+   "width_inch": 5,
+   "width_inch_fraction": 0.75
+  }
+ },
+ "desc": "The Florentine painter Perugino made drawings to record figural types and poses that could be repeated throughout his finished paintings. He used the elegant, graceful figure seen here, with its soft athletic body and upwardly turned gaze, in at least two paintings of the 3rd-century martyr Saint Sebastian (the related paintings are now in the collection of the Galleria degli Uffizi, and the Louvre). Sebastian was shot with arrows after being exposed as a Christian convert; he was particularly revered during the Renaissance as a protector against illness such as the plague. Portrayal of the saint required Perugino to express his knowledge of human anatomy, while evoking the gentle s-curve associated with classical sculpture. Drawn with metalpoint, a typical drawing medium in the 1400s, the reinforced lines along the contour of the figure indicate that it was probably used by the artist or by one of his many studio assistants to transfer the design to another sheet.",
+ "prov": [
+  {
+   "description": "Possibly Comte Josef von Fries, Vienna",
+   "citations": [],
+   "footnotes": null,
+   "date": "?-?",
+   "sortorder": 1
+  },
+  {
+   "description": "Comte Moriz von Fries, Vienna, 1777-1826 (Lugt 2903)",
+   "citations": [],
+   "footnotes": [],
+   "date": "around 1820?",
+   "sortorder": 2
+  },
+  {
+   "description": "Possibly A. Ritter von Franck, Vienna, 1808-1884 (his sale, 4-5 December, 1889)",
+   "citations": [],
+   "footnotes": [],
+   "date": "1889",
+   "sortorder": 3
+  },
+  {
+   "description": "Princes of Liechtenstein, Vaduz",
+   "citations": [],
+   "footnotes": null,
+   "date": "?-?",
+   "sortorder": 4
+  },
+  {
+   "description": "Private collection, London",
+   "citations": [],
+   "footnotes": null,
+   "date": "?-1958",
+   "sortorder": 5
+  },
+  {
+   "description": "with Herbert N. Bier, London",
+   "citations": [],
+   "footnotes": [],
+   "date": "1958",
+   "sortorder": 6
+  },
+  {
+   "description": "The Cleveland Museum of Art, Cleveland, OH",
+   "citations": [],
+   "footnotes": null,
+   "date": "1958-",
+   "sortorder": 7
+  }
+ ],
+ "ins": [],
+ "exh": {
+  "current": [
+   {
+    "id": 301689,
+    "title": "Drawings from the Museum Collection: 15th-17th Centuries",
+    "description": "<i>Drawings from the Museum Collection: 15th-17th Centuries</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (May 18-October 11, 1960).",
+    "opening_date": "1960-05-18T04:00:00"
+   },
+   {
+    "id": 302205,
+    "title": "Art and Humanism in the Renaissance",
+    "description": "<i>Art and Humanism in the Renaissance</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (January 23-February 25, 1962).",
+    "opening_date": "1962-01-23T05:00:00"
+   },
+   {
+    "id": 304645,
+    "title": "Drawings",
+    "description": "<i>Drawings</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (January 11-September 10, 1963).",
+    "opening_date": "1963-01-11T05:00:00"
+   },
+   {
+    "id": 350002,
+    "title": "Old Master Drawings",
+    "description": "<i>Old Master Drawings</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (March 10-31, 1964).",
+    "opening_date": "1964-03-10T05:00:00"
+   },
+   {
+    "id": 350269,
+    "title": "Prints and Drawings from the Cleveland Museum of Art Collection",
+    "description": "<i>Prints and Drawings from the Cleveland Museum of Art Collection</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (May 6-September 9, 1965).",
+    "opening_date": "1965-05-06T04:00:00"
+   },
+   {
+    "id": 350752,
+    "title": "Old Master Prints and Drawings",
+    "description": "<i>Old Master Prints and Drawings</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (July 29, 1966-February 28, 1967).",
+    "opening_date": "1966-07-29T04:00:00"
+   },
+   {
+    "id": 351065,
+    "title": "Drawings from the Museum Collection",
+    "description": "<i>Drawings from the Museum Collection</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 9, 1967-January 1, 1968).",
+    "opening_date": "1967-06-09T04:00:00"
+   },
+   {
+    "id": 301412,
+    "title": "Florence and the Arts: Five Centuries of Patronage",
+    "description": "<i>Florence and the Arts: Five Centuries of Patronage</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (July 13-September 19, 1971).",
+    "opening_date": "1971-07-13T04:00:00"
+   },
+   {
+    "id": 304283,
+    "title": "Italian Drawings with von Hirsh Acquisitions",
+    "description": "<i>Italian Drawings with von Hirsh Acquisitions</i>. The Cleveland Museum of Art (organizer) (September 15-December 4, 1978).",
+    "opening_date": "1978-09-15T04:00:00"
+   },
+   {
+    "id": 304414,
+    "title": "Idea to Image: Preparatory Studies from the Renaissance to Impressionism",
+    "description": "<i>Idea to Image: Preparatory Studies from the Renaissance to Impressionism</i>. The Cleveland Museum of Art (organizer) (February 19-March 23, 1980).",
+    "opening_date": "1980-02-19T05:00:00"
+   },
+   {
+    "id": 304546,
+    "title": "Connoisseurship in Italian Figural Compositions",
+    "description": "<i>Connoisseurship in Italian Figural Compositions</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (October 21, 1980-February 15, 1981).",
+    "opening_date": "1980-10-21T04:00:00"
+   },
+   {
+    "id": 309655,
+    "title": "National Schools of Style",
+    "description": "<i>National Schools of Style</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 14-September 18, 1983).",
+    "opening_date": "1983-06-14T04:00:00"
+   },
+   {
+    "id": 310010,
+    "title": "Italian Drawings from the Permanent Collection",
+    "description": "<i>Italian Drawings from the Permanent Collection</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (December 16, 1986-March 1, 1987).",
+    "opening_date": "1986-12-16T05:00:00"
+   },
+   {
+    "id": 215237,
+    "title": "Perugino:  Master of the Italian Renaissance",
+    "description": "<i>Perugino:  Master of the Italian Renaissance</i>. Grand Rapids Art Museum, Grand Rapids, MI (organizer) (November 16, 1997-February 1, 1998).",
+    "opening_date": "1997-11-16T00:00:00"
+   },
+   {
+    "id": 192019,
+    "title": "Master Drawings from the Cleveland Museum of Art",
+    "description": "<i>Master Drawings from the Cleveland Museum of Art</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (August 27-October 17, 2000); The Morgan Library & Museum, New York, NY (May 23-August 19, 2001); Museum of Fine Arts, Houston, Houston, TX (October 14, 2001-January 6, 2002).",
+    "opening_date": "2000-08-27T00:00:00"
+   },
+   {
+    "id": 281457,
+    "title": "Michelangelo: Mind of the Master",
+    "description": "<i>Michelangelo: Mind of the Master</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (September 22, 2019-January 5, 2020).",
+    "opening_date": "2019-09-22T04:00:00"
+   }
+  ],
+  "legacy": []
+ },
+ "dyk": "The elegant pose of Saint Sebastian here was used by the artist in at least two finished paintings of the saint.",
+ "credit": "Dudley P. Allen Fund",
+ "creators": [
+  {
+   "id": 8212,
+   "description": "Perugino (Italian, c. 1450/55–1523)",
+   "extent": null,
+   "qualifier": null,
+   "role": "artist",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1,
+   "biography": null,
+   "name_in_original_language": null,
+   "name": "Perugino",
+   "origin": "(Italian, c. 1450/55–1523)",
+   "birth_year": "1450",
+   "death_year": "1523",
+   "gender": "male",
+   "last_updated_in_athena": "2023-04-28T09:30:25.32",
+   "alternate_names": [
+    "Cristoforo Vannucci"
+   ]
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1958.411/1958.411_print.jpg",
+ "series": null
+}
