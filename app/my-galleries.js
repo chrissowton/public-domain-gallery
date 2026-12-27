@@ -22,7 +22,7 @@
 .vmine .vmc{display:grid;grid-template-rows:auto 1fr;border-radius:4px;background:#1a1610;border:1px solid #2f2819;overflow:hidden}
 .vmine .vmc .vgcb{padding:12px 14px 14px}.vmine .vmc h4{margin:2px 0 4px;font:400 19px/1.2 Georgia,serif}
 .vmine .vmc small{color:var(--mute)}
-.vmine .vmb{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.vmine .vmb .btn{min-height:40px}
+.vmine .vmb{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.vmine .vmb .btn{min-height:40px}@media(max-width:700px){.vmine .vmb{flex-wrap:nowrap;gap:6px}.vmine .vmb .btn{flex:1 1 auto;min-width:0;padding:0 8px;white-space:nowrap;font-size:14px}}
 .vmine .vme{border:1px dashed var(--line);border-radius:10px;padding:22px;display:flex;gap:14px;align-items:center;flex-wrap:wrap}.vmine .vme span{flex:1;min-width:220px}`;
   document.head.appendChild(css);
 

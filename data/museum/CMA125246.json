@@ -1,0 +1,36 @@
+{
+ "id": "CMA125246",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1947.206",
+ "url": "https://clevelandart.org/art/1947.206",
+ "title": "Portrait of a Man",
+ "date": "1832",
+ "y0": 1832,
+ "y1": 1832,
+ "culture": [
+  "United States"
+ ],
+ "tech": "oil on wood",
+ "cls": "Painting",
+ "dept": "American Painting and Sculpture",
+ "dim": "Unframed: 91.4 x 69.7 cm (36 x 27 7/16 in.)",
+ "credit": "Bequest of Kate Buckingham Sheadle",
+ "creators": [
+  {
+   "description": "Samuel Lovett Waldo (American, 1783–1861)",
+   "role": "artist",
+   "qualifier": null,
+   "birth_year": "1783",
+   "death_year": "1861"
+  },
+  {
+   "description": "William Jewett (American, 1789/90–1874)",
+   "role": "artist",
+   "qualifier": "and",
+   "birth_year": "1789",
+   "death_year": "1874"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1947.206/1947.206_print.jpg"
+}
