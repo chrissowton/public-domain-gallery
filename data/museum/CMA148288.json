@@ -1,0 +1,50 @@
+{
+ "id": "CMA148288",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1975.257",
+ "url": "https://clevelandart.org/art/1975.257",
+ "title": "Mushrooms",
+ "date": "1751",
+ "y0": 1751,
+ "y1": 1751,
+ "culture": [
+  "Germany"
+ ],
+ "tech": "brush and brown wash and gouache",
+ "dept": "Drawings",
+ "tomb": "Mushrooms, 1751. Georg Wilhelm Baurenfeind (German, c. 1710–1763). Brush and brown wash and gouache; sheet: 11.9 x 20.3 cm (4 11/16 x 8 in.). The Cleveland Museum of Art, Bequest of Walter Blodgett, 1975.257",
+ "dim": "Sheet: 11.9 x 20.3 cm (4 11/16 x 8 in.)",
+ "dims": {
+  "sheet": {
+   "height": 0.119,
+   "height_inch": 4,
+   "height_inch_fraction": 0.6875,
+   "width": 0.203,
+   "width_inch": 8,
+   "width_inch_fraction": 0.0
+  }
+ },
+ "desc": "",
+ "prov": [],
+ "ins": [
+  "VERSO, signed, across bottom, in brown ink: G.W. Baurenfeind ad vivum pinxit 14. Maij 1751 / [illegible] Zeichnüng [illegible]Unterschrift ; lower right, in graphite: [-Re-?]"
+ ],
+ "exh": [
+  "German Drawings of the 18th, 19th, and 20th Centuries . The Cleveland Museum of Art (April 1-July 13, 1980).",
+  "The Perennial Garden: 18th and 19th Century Botanical Prints . The Cleveland Museum of Art, Cleveland, OH (organizer) (May 3-July 31, 1983).",
+  "The Flowering of the Botanical Print . The Cleveland Museum of Art, Cleveland, OH (organizer) (March 26-July 3, 2016)."
+ ],
+ "dyk": "",
+ "credit": "Bequest of Walter Blodgett",
+ "creators": [
+  {
+   "description": "Georg Wilhelm Baurenfeind (German, c. 1710–1763)",
+   "role": "artist",
+   "birth_year": "1710",
+   "death_year": "1763"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1975.257/1975.257_print.jpg",
+ "series": null
+}
