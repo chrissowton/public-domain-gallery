@@ -25,6 +25,7 @@ KEEP_TITLES = {"The Death of Marat","La Grenouillère","Children's Games","A Sun
 ADD |= {"MET354228", "MET391757"}   # Gillray, Ci-devant Occupations: women shown nude behind a sheer screen; Gillray, Alecto and Her Train: racialised caricature
 ADD |= {"NGA73919"}   # Isaac Cruikshank, The Martyr of Equality: guillotined bodies and severed head
 ADD |= {"NGA69505"}   # nude
+ADD |= {"Q18748858", "Q18748477"}   # Ingres Reclining Venus: full nude; Delacroix Marphise: nude woman
 ADD |= {"NGA6133"}   # Daumier, Rue Transnonain: bodies of massacre victims
 ADD |= {"CMA312102"}   # Grasset, Morphine Addict: drug use
 ADD |= {"MET354229", "MET389109", "MET365806", "MET388759", "MET355847"}   # Rowlandson: Connoisseurs (nude painting) and The Sculptor (nude model); Daumier, Rue Transnonain (massacre victims); Rowlandson, Kings Place (brothel satire); Daumier, Pygmalion (nude statue)
