@@ -1,0 +1,162 @@
+{
+ "id": "CMA129182",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1951.83",
+ "url": "https://clevelandart.org/art/1951.83",
+ "title": "Piazza San Marco, Venice",
+ "date": "1780s",
+ "y0": 1780,
+ "y1": 1789,
+ "culture": [
+  "Italy, Venice"
+ ],
+ "tech": "pen and brown ink, brush and  brown wash, with brush and gray wash (possibly chalk) and traces of black chalk, framing lines in brown and black ink",
+ "dept": "Drawings",
+ "tomb": "Piazza San Marco, Venice, 1780s. Francesco Guardi (Italian, 1712–1793). Pen and brown ink, brush and  brown wash, with brush and gray wash (possibly chalk) and traces of black chalk, framing lines in brown and black ink; sheet: 31.3 x 46.5 cm (12 5/16 x 18 5/16 in.). The Cleveland Museum of Art, John L. Severance Fund, 1951.83",
+ "dim": "Sheet: 31.3 x 46.5 cm (12 5/16 x 18 5/16 in.)",
+ "dims": {
+  "sheet": {
+   "height": 0.313,
+   "height_inch": 12,
+   "height_inch_fraction": 0.3125,
+   "width": 0.465,
+   "width_inch": 18,
+   "width_inch_fraction": 0.3125
+  }
+ },
+ "desc": "The plaza known as the Piazza San Marco in Venice was as popular among tourists in the 1700s as it is today, and the painter Francesco Guardi provided the wealthiest of these visitors with both painted and drawn images of it. The Cleveland drawing is one of a number by Guardi that depict the same view, showing the facade of the Basilica of San Marco at the far end, the campanile (bell tower), and the Procuratie Nuove, the building seen in perspective at the right. This drawing was likely executed in Guardi’s studio, perhaps from a model made on-site using a camera obscura to capture the wide-angle viewpoint of the square. Traces of black chalk indicate where Guardi carefully worked out the arrangement and perspective of the buildings before delineating them with staccato strokes of his pen, imparting freshness and a sketchlike immediacy to his composition. His painterly handling of brown wash bathes the square in dramatic shadow. The square is populated by stock figures who take leisurely strolls under the late afternoon sun; yet the protagonist of the painting could be said to be Venice itself—the city known as La Serenissima (the Most Serene).",
+ "prov": [
+  {
+   "description": "Private collector, Budapest.",
+   "citations": [],
+   "footnotes": [],
+   "date": "?-?",
+   "sortorder": null
+  },
+  {
+   "description": "(Sale at Hôtel Drouot, Paris, June 11, 1911, cat. no. 107.)",
+   "citations": [],
+   "footnotes": [],
+   "date": "1911",
+   "sortorder": 2
+  },
+  {
+   "description": "(M. Knoedler & Co., London.)",
+   "citations": [],
+   "footnotes": [],
+   "date": "?-?",
+   "sortorder": 3
+  },
+  {
+   "description": "(Cesar M. De Hauke [1900-1965], Paris, sold to The Cleveland Museum of Art, March 1951.)",
+   "citations": [],
+   "footnotes": [],
+   "date": "?-1951",
+   "sortorder": 4
+  },
+  {
+   "description": "The Cleveland Museum of Art, Cleveland, OH.",
+   "citations": [],
+   "footnotes": [],
+   "date": "1951-",
+   "sortorder": 5
+  }
+ ],
+ "ins": [
+  {
+   "inscription": "VERSO, center, in graphite: 588 2 [underlined, upside down] ; lower left, in red chalk: [5 ?]7 [sideways]",
+   "inscription_translation": null,
+   "inscription_remark": null,
+   "sortorder": null
+  }
+ ],
+ "exh": {
+  "current": [
+   {
+    "id": 311919,
+    "title": "Views of Venice",
+    "description": "<i>Views of Venice</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (March 11-April 26, 1953).",
+    "opening_date": "1953-03-11T04:00:00"
+   },
+   {
+    "id": 301184,
+    "title": "Department of Prints and Drawings Opening Exhibition",
+    "description": "<i>Department of Prints and Drawings Opening Exhibition</i>. The Cleveland Museum of Art (organizer) (March 3, 1958-October 11, 1959).",
+    "opening_date": "1958-03-03T05:00:00"
+   },
+   {
+    "id": 301678,
+    "title": "Italian and French Drawings",
+    "description": "<i>Italian and French Drawings</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (October 13, 1959-February 2, 1960).",
+    "opening_date": "1959-10-13T04:00:00"
+   },
+   {
+    "id": 304645,
+    "title": "Drawings",
+    "description": "<i>Drawings</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (January 11-September 10, 1963).",
+    "opening_date": "1963-01-11T05:00:00"
+   },
+   {
+    "id": 350931,
+    "title": "Drawings: France, Italy, Netherlands",
+    "description": "<i>Drawings: France, Italy, Netherlands</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (January 1-March 24, 1965).",
+    "opening_date": "1965-01-01T05:00:00"
+   },
+   {
+    "id": 361397,
+    "title": "Mostra dei Guardi",
+    "description": "<i>Mostra dei Guardi</i>. Palazzo Grassi spa, 30124 Venice, Italy (organizer) (June 5-October 10, 1965).",
+    "opening_date": "1965-06-05T04:00:00"
+   },
+   {
+    "id": 309878,
+    "title": "Venice as City and Theater",
+    "description": "<i>Venice as City and Theater</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (February 27-April 21, 1985).",
+    "opening_date": "1985-02-27T05:00:00"
+   },
+   {
+    "id": 192019,
+    "title": "Master Drawings from the Cleveland Museum of Art",
+    "description": "<i>Master Drawings from the Cleveland Museum of Art</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (August 27-October 17, 2000); The Morgan Library & Museum, New York, NY (May 23-August 19, 2001); Museum of Fine Arts, Houston, Houston, TX (October 14, 2001-January 6, 2002).",
+    "opening_date": "2000-08-27T00:00:00"
+   },
+   {
+    "id": 181802,
+    "title": "The Persistence of Geometry: Form, Content and Culture in the Collection of the Cleveland Museum of Art",
+    "description": "<i>The Persistence of Geometry: Form, Content and Culture in the Collection of the Cleveland Museum of Art</i>. Museum of Contemporary Art Cleveland (MOCA), Cleveland, OH (June 9-August 20, 2006).",
+    "opening_date": "2006-06-09T00:00:00"
+   }
+  ],
+  "legacy": [
+   {
+    "description": "<em>Artists on Architecture.</em> Akron Art Institute (now Akron Art Museum). Akron, OH. 1952.",
+    "opening_date": "1952-01-01T00:00:00"
+   }
+  ]
+ },
+ "dyk": "Francesco Guardi painted the Piazza San Marco at least twenty times during his life, in addition to a number of drawings.",
+ "credit": "John L. Severance Fund",
+ "creators": [
+  {
+   "id": 1201,
+   "description": "Francesco Guardi (Italian, 1712–1793)",
+   "extent": null,
+   "qualifier": null,
+   "role": "artist",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1,
+   "biography": null,
+   "name_in_original_language": null,
+   "name": "Francesco Guardi",
+   "origin": "(Italian, 1712–1793)",
+   "birth_year": "1712",
+   "death_year": "1793",
+   "gender": "male",
+   "last_updated_in_athena": "2022-09-21T17:19:31.163"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1951.83/1951.83_print.jpg",
+ "series": null
+}

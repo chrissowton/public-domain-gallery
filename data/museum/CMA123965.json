@@ -1,0 +1,177 @@
+{
+ "id": "CMA123965",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1944.474",
+ "url": "https://clevelandart.org/art/1944.474",
+ "title": "The Adoration of the Magi",
+ "date": "c. 1740",
+ "y0": 1735,
+ "y1": 1745,
+ "culture": [
+  "Italy, Venice"
+ ],
+ "tech": "pen and brown ink and brush and brown wash, over black chalk",
+ "dept": "Drawings",
+ "tomb": "The Adoration of the Magi, c. 1740. Giovanni Battista Tiepolo (Italian, 1696–1770). Pen and brown ink and brush and brown wash, over black chalk; sheet: 38.7 x 28.5 cm (15 1/4 x 11 1/4 in.). The Cleveland Museum of Art, Dudley P. Allen Fund, 1944.474",
+ "dim": "Sheet: 38.7 x 28.5 cm (15 1/4 x 11 1/4 in.)",
+ "dims": {
+  "sheet": {
+   "height": 0.387,
+   "height_inch": 15,
+   "height_inch_fraction": 0.25,
+   "width": 0.285,
+   "width_inch": 11,
+   "width_inch_fraction": 0.25
+  }
+ },
+ "desc": "According to the Gospel of Matthew, three Magi, guided by a star, found the newborn Jesus and laid gifts of gold, frankincense, and myrrh before him. Giovanni Battista (Giambattista) Tiepolo’s drawing of the traditional subject places the Madonna on a platform as she holds the Christ child out toward three approaching magi. Two bearded white magi kneel in supplication as the turbaned black magi stands behind them. Tiepolo plays with the conventions of the Adoration subject by employing an asymmetrical composition. Working over his black chalk underdrawing, traces of which are visible in the figures’ robes, the artist delineated the scene with brown ink, quill pen, and brush before modeling with brown wash. Tiepolo’s mastery over value is evident in his contrasts of dark shadow with light midtones and the luminous white of his paper, producing his celebrated effects of glistening sunlight and clear atmosphere. The broken wheel in the foreground, an attribute of Saint Catherine, also appears in Tiepolo's etching of the same subject (1965.18) to which this drawing may be related.",
+ "prov": [
+  {
+   "description": "G. Déloye (Gustave Déloye) [1838-1899], Paris (inscribed with initials, lower right, in brown ink, similar to Lugt 756).",
+   "citations": [],
+   "footnotes": null,
+   "date": "?-1898",
+   "sortorder": 1
+  },
+  {
+   "description": "Adoration of the Magi in Déloye collection sold (see H. Mireur, Dictionnaire des Ventes d'Art (Paris, 1911), 7:183).",
+   "citations": [],
+   "footnotes": [],
+   "date": "1898",
+   "sortorder": 2
+  },
+  {
+   "description": "(Richard H. Zinser, New York, purchased by The Cleveland Museum of Art, Dec. 1944.)",
+   "citations": [],
+   "footnotes": [],
+   "date": "?-1944",
+   "sortorder": 3
+  },
+  {
+   "description": "The Cleveland Museum of Art, Cleveland, OH.",
+   "citations": [],
+   "footnotes": [],
+   "date": "1944-",
+   "sortorder": 4
+  }
+ ],
+ "ins": [
+  {
+   "inscription": "verso, lower left, in graphite: [T?]. 5533; lower right, in graphite: [J?]",
+   "inscription_translation": null,
+   "inscription_remark": null,
+   "sortorder": null
+  }
+ ],
+ "exh": {
+  "current": [
+   {
+    "id": 355529,
+    "title": "Exhibition of the Month: Components of Art: The Line",
+    "description": "<i>Exhibition of the Month: Components of Art: The Line</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (February 12-April 12, 1948).",
+    "opening_date": "1948-02-12T05:00:00"
+   },
+   {
+    "id": 361361,
+    "title": "Original Prints and Drawings by Masters of Berlin Museum Paintings",
+    "description": "<i>Original Prints and Drawings by Masters of Berlin Museum Paintings</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (January 11-March 27, 1949).",
+    "opening_date": "1949-01-11T05:00:00"
+   },
+   {
+    "id": 311953,
+    "title": "Classic to Baroque: A Style Change in the Arts",
+    "description": "<i>Classic to Baroque: A Style Change in the Arts</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (September 30-November 13, 1949).",
+    "opening_date": "1949-09-30T04:00:00"
+   },
+   {
+    "id": 301184,
+    "title": "Department of Prints and Drawings Opening Exhibition",
+    "description": "<i>Department of Prints and Drawings Opening Exhibition</i>. The Cleveland Museum of Art (organizer) (March 3, 1958-October 11, 1959).",
+    "opening_date": "1958-03-03T05:00:00"
+   },
+   {
+    "id": 301678,
+    "title": "Italian and French Drawings",
+    "description": "<i>Italian and French Drawings</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (October 13, 1959-February 2, 1960).",
+    "opening_date": "1959-10-13T04:00:00"
+   },
+   {
+    "id": 304645,
+    "title": "Drawings",
+    "description": "<i>Drawings</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (January 11-September 10, 1963).",
+    "opening_date": "1963-01-11T05:00:00"
+   },
+   {
+    "id": 350931,
+    "title": "Drawings: France, Italy, Netherlands",
+    "description": "<i>Drawings: France, Italy, Netherlands</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (January 1-March 24, 1965).",
+    "opening_date": "1965-01-01T05:00:00"
+   },
+   {
+    "id": 350269,
+    "title": "Prints and Drawings from the Cleveland Museum of Art Collection",
+    "description": "<i>Prints and Drawings from the Cleveland Museum of Art Collection</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (May 6-September 9, 1965).",
+    "opening_date": "1965-05-06T04:00:00"
+   },
+   {
+    "id": 351103,
+    "title": "Italian Prints and Drawings",
+    "description": "<i>Italian Prints and Drawings</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (January 30-March 26, 1968).",
+    "opening_date": "1968-01-30T05:00:00"
+   },
+   {
+    "id": 351191,
+    "title": "Drawings",
+    "description": "<i>Drawings</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 11-October 21, 1968).",
+    "opening_date": "1968-06-11T04:00:00"
+   },
+   {
+    "id": 304544,
+    "title": "The Tiepolos and Their World",
+    "description": "<i>The Tiepolos and Their World</i>. The Cleveland Museum of Art (October 6-November 22, 1981).",
+    "opening_date": "1981-10-06T04:00:00"
+   },
+   {
+    "id": 309878,
+    "title": "Venice as City and Theater",
+    "description": "<i>Venice as City and Theater</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (February 27-April 21, 1985).",
+    "opening_date": "1985-02-27T05:00:00"
+   },
+   {
+    "id": 192019,
+    "title": "Master Drawings from the Cleveland Museum of Art",
+    "description": "<i>Master Drawings from the Cleveland Museum of Art</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (August 27-October 17, 2000); The Morgan Library & Museum, New York, NY (May 23-August 19, 2001); Museum of Fine Arts, Houston, Houston, TX (October 14, 2001-January 6, 2002).",
+    "opening_date": "2000-08-27T00:00:00"
+   }
+  ],
+  "legacy": []
+ },
+ "dyk": "",
+ "credit": "Dudley P. Allen Fund",
+ "creators": [
+  {
+   "id": 2329,
+   "description": "Giovanni Battista Tiepolo (Italian, 1696–1770)",
+   "extent": null,
+   "qualifier": null,
+   "role": "artist",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1,
+   "biography": null,
+   "name_in_original_language": null,
+   "name": "Giovanni Battista Tiepolo",
+   "origin": "(Italian, 1696–1770)",
+   "birth_year": "1696",
+   "death_year": "1770",
+   "gender": "male",
+   "last_updated_in_athena": "2022-09-21T17:19:53.89",
+   "alternate_names": [
+    "Giambattista Tiepolo"
+   ]
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1944.474/1944.474_print.jpg",
+ "series": null
+}

@@ -1,0 +1,102 @@
+{
+ "id": "CMA157225",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1994.103",
+ "url": "https://clevelandart.org/art/1994.103",
+ "title": "Bust of a Woman, Seen from Behind",
+ "date": "1893",
+ "y0": 1893,
+ "y1": 1893,
+ "culture": [
+  "Germany, 19th century"
+ ],
+ "tech": "graphite (carpenter's pencil), with stumping",
+ "dept": "Drawings",
+ "tomb": "Bust of a Woman, Seen from Behind, 1893. Adolph von Menzel (German, 1815–1905). Graphite (carpenter's pencil), with stumping; sheet: 41.4 x 28.9 cm (16 5/16 x 11 3/8 in.); secondary support: 53.3 x 39.2 cm (21 x 15 7/16 in.). The Cleveland Museum of Art, Purchase from the J. H. Wade Fund, 1994.103",
+ "dim": "Sheet: 41.4 x 28.9 cm (16 5/16 x 11 3/8 in.); Secondary Support: 53.3 x 39.2 cm (21 x 15 7/16 in.)",
+ "dims": {
+  "sheet": {
+   "height": 0.414,
+   "height_inch": 16,
+   "height_inch_fraction": 0.3125,
+   "width": 0.289,
+   "width_inch": 11,
+   "width_inch_fraction": 0.375
+  },
+  "secondary support": {
+   "height": 0.533,
+   "height_inch": 21,
+   "height_inch_fraction": 0.0,
+   "width": 0.392,
+   "width_inch": 15,
+   "width_inch_fraction": 0.4375
+  }
+ },
+ "desc": "Adolph Menzel left more than 5,000 drawings created during a long and successful career that spanned the 19th century. Near the end of his life, when this drawing was made, he used a carpenter's pencil--a broad, flat-pointed lead pencil made of soft graphite--and stumping (rubbing with bits of tightly rolled paper or leather) to created numerous studies of heads of models that he considered independent works of art. In this drawing of a woman seen from behind from the shoulders up, the virtuosity of Menzel's stumping creates the effect of tangible surfaces and light falling on them, especially on the woman's face and hat. While he used the width of the pencil vigorously to indicate grainy black shadows in the folds of the coat and seat back, he used the sharp point for fine lines describing hair and facial features. The immediacy of the image--drawn in close proximity and capturing her mouth slightly open--suggests Menzel's focus on a fleeting moment. He wrote of drawings such as this as \"true to nature\" yet without \"being copied from nature with fearful exactitude.\"",
+ "prov": [
+  {
+   "description": "with Hazlitt, Gooden & Fox, New York",
+   "citations": [],
+   "footnotes": [],
+   "date": "1994",
+   "sortorder": null
+  },
+  {
+   "description": "The Cleveland Museum of Art, Cleveland, OH",
+   "citations": [],
+   "footnotes": null,
+   "date": "1994-",
+   "sortorder": 2
+  }
+ ],
+ "ins": [
+  {
+   "inscription": "signed, center left, in graphite: a.m. [underlined] / 93.\r\n",
+   "inscription_translation": null,
+   "inscription_remark": null,
+   "sortorder": null
+  }
+ ],
+ "exh": {
+  "current": [
+   {
+    "id": 192019,
+    "title": "Master Drawings from the Cleveland Museum of Art",
+    "description": "<i>Master Drawings from the Cleveland Museum of Art</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (August 27-October 17, 2000); The Morgan Library & Museum, New York, NY (May 23-August 19, 2001); Museum of Fine Arts, Houston, Houston, TX (October 14, 2001-January 6, 2002).",
+    "opening_date": "2000-08-27T00:00:00"
+   }
+  ],
+  "legacy": [
+   {
+    "description": "<em>European Master Drawings.</em> Hazlitt, Gooden &amp; Fox, New York, NY (May, 1994); Hazlitt, Gooden &amp; Fox, Paris (June, 1994); Hazlitt, Gooden &amp; Fox, London (July, 1994).",
+    "opening_date": "1994-05-01T00:00:00"
+   }
+  ]
+ },
+ "dyk": "Adolph Menzel drew continuously and had a special coat made with deep pockets to hold his sketchpad, pencils, shading stumps, and gum eraser.",
+ "credit": "Purchase from the J. H. Wade Fund",
+ "creators": [
+  {
+   "id": 11961,
+   "description": "Adolph von Menzel (German, 1815–1905)",
+   "extent": null,
+   "qualifier": null,
+   "role": "artist",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1,
+   "biography": null,
+   "name_in_original_language": null,
+   "name": "Adolph von Menzel",
+   "origin": "(German, 1815–1905)",
+   "birth_year": "1815",
+   "death_year": "1905",
+   "gender": "male",
+   "last_updated_in_athena": "2022-09-21T17:19:01.953",
+   "creation_age": 78
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1994.103/1994.103_print.jpg",
+ "series": null
+}

@@ -1,0 +1,203 @@
+{
+ "id": "CMA144844",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1969.69",
+ "url": "https://clevelandart.org/art/1969.69",
+ "title": "Tobias Healing His Father's Blindness",
+ "date": "c. 1640–45",
+ "y0": 1640,
+ "y1": 1645,
+ "culture": [
+  "Netherlands"
+ ],
+ "tech": "Pen and brown ink, touched with white gouache; framing lines in pen and brown ink",
+ "dept": "Drawings",
+ "tomb": "Tobias Healing His Father's Blindness, c. 1640–45. Rembrandt van Rijn (Dutch, 1606–1669). Pen and brown ink, touched with white gouache; framing lines in pen and brown ink; sheet: 21.1 x 17.7 cm (8 5/16 x 6 15/16 in.). The Cleveland Museum of Art, Purchase from the J. H. Wade Fund, 1969.69",
+ "dim": "Sheet: 21.1 x 17.7 cm (8 5/16 x 6 15/16 in.)",
+ "dims": {
+  "sheet": {
+   "height": 0.211,
+   "height_inch": 8,
+   "height_inch_fraction": 0.3125,
+   "width": 0.177,
+   "width_inch": 6,
+   "width_inch_fraction": 0.9375
+  }
+ },
+ "desc": "This drawing is a prime example of the Dutch painter Rembrandt van Rijn's innovative approach to biblical narrative, in which he often humanized traditional pictorial formulas through the inclusion of observed details from everyday life. It depicts the climactic moment of the Book of Tobit, an apocryphal book of the Old Testament, in which, instructed by the archangel Raphael, Tobias heals his father Tobit's blindness by rubbing his eyes with fish gall. With spontaneity, a deft hand, and deceptive simplicity in his mark-making, Rembrandt depicts an intimate family scene including the archangel, Tobias, Hannah, and Sarah around a seated Tobit. Hannah’s spectacles, a unique detail among images of the scene created by Rembrandt and his circle, further thematizes sight. Rembrandt’s most innovative addition to the story centers on Tobias, who concentrates intensely to use a scalpel, rather than fish gall, to perform a cataract operation on his father’s left eye. Cataract surgery was a new procedure pioneered in Amsterdam in 1635 by Dr. Job Janszoon van Meekren, and Rembrandt may have witnessed the doctor perform it.",
+ "prov": [
+  {
+   "description": "Ignace-Joseph de Claussin, Paris and London, 1766-1844 (Lugt 485, not stamped); his sale, Batignolles, Paris, 2 December 1844, lot 53 (\"Tobie recouvrant la vue\") to Van Os.",
+   "citations": [],
+   "footnotes": [
+    "<div><!--block-->An exhibition catalogue from 1879 erroneously listed this drawing as once belonging to the Narcisse Revil collection, a mistake that was been repeated in the subsequent literature as late as 1991 but here resolved.&nbsp;</div>"
+   ],
+   "date": "?-1844",
+   "sortorder": 1
+  },
+  {
+   "description": "George Jacob Johan van Os, Paris and Amsterdam, 1782-1861; his sale, Roussel et Defer, Paris, 20-22 January, 1851, lot 179 (\"Tobie recouvrant la vue\")",
+   "citations": [],
+   "footnotes": null,
+   "date": "1844-1851",
+   "sortorder": 2
+  },
+  {
+   "description": "Collection Defer-Dumesnil, Pierre Defer (1798-1870) and Henri Dumesnil (1823-1898), Paris (Lugt 739); his sale, Drouot, Paris, 10-12 May, 1900, lot 84) to Reinach",
+   "citations": [],
+   "footnotes": [],
+   "date": "?-1900",
+   "sortorder": 3
+  },
+  {
+   "description": "Joseph Reinach, Paris, 1856-1921.",
+   "citations": [],
+   "footnotes": [],
+   "date": "1900-?",
+   "sortorder": 4
+  },
+  {
+   "description": "by descent to Madame Pierre Goujon, daughter of Joseph Reinach, Paris",
+   "citations": [],
+   "footnotes": null,
+   "date": null,
+   "sortorder": 5
+  },
+  {
+   "description": "with Wildenstein & Co., Inc., New York",
+   "citations": [],
+   "footnotes": [],
+   "date": null,
+   "sortorder": 6
+  },
+  {
+   "description": "Cleveland Museum of Art, Cleveland, OH",
+   "citations": [],
+   "footnotes": null,
+   "date": "1969-",
+   "sortorder": 7
+  }
+ ],
+ "ins": [
+  {
+   "inscription": "verso, upper center, in graphite: -13 [crossed out]; upper right, in black chalk: rembrant; upper right, in brown ink: D; upper center, in brown ink: [15-50?] / Tobias; upper left, in brown ink: 9 [sideways]; lower left, in brown ink: [illegible, cropped]; lower left, in brown ink: No 2910; lower left, in brown ink: Rembrandt; lower right, in brown ink: -d[l?]-13 [upside down]\r\r\n",
+   "inscription_translation": null,
+   "inscription_remark": null,
+   "sortorder": null
+  }
+ ],
+ "exh": {
+  "current": [
+   {
+    "id": 301313,
+    "title": "Year in Review: 1969",
+    "description": "<i>Year in Review: 1969</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (January 27-February 22, 1970).",
+    "opening_date": "1970-01-27T05:00:00"
+   },
+   {
+    "id": 301805,
+    "title": "Dutch Art and Life in the Seventeenth Century",
+    "description": "<i>Dutch Art and Life in the Seventeenth Century</i>. The Cleveland Museum of Art, Cleveland, OH (July 10-September 2, 1973).",
+    "opening_date": "1973-07-10T04:00:00"
+   },
+   {
+    "id": 361516,
+    "title": "Seventeenth Century Dutch Drawings from American Collections",
+    "description": "<i>Seventeenth Century Dutch Drawings from American Collections</i>. National Gallery of Art, Landover, MD (organizer) (January 28-March 13, 1977); Denver Art Museum, Denver, CO (April 1-May 15, 1977); Kimbell Art Museum, Fort Worth, TX (June 1-July 15, 1977).",
+    "opening_date": "1977-01-28T05:00:00"
+   },
+   {
+    "id": 304283,
+    "title": "Italian Drawings with von Hirsh Acquisitions",
+    "description": "<i>Italian Drawings with von Hirsh Acquisitions</i>. The Cleveland Museum of Art (organizer) (September 15-December 4, 1978).",
+    "opening_date": "1978-09-15T04:00:00"
+   },
+   {
+    "id": 309575,
+    "title": "Seventeenth Century Netherlandish Graphics",
+    "description": "<i>Seventeenth Century Netherlandish Graphics</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (April 27-August 1, 1982).",
+    "opening_date": "1982-04-27T04:00:00"
+   },
+   {
+    "id": 309655,
+    "title": "National Schools of Style",
+    "description": "<i>National Schools of Style</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 14-September 18, 1983).",
+    "opening_date": "1983-06-14T04:00:00"
+   },
+   {
+    "id": 310280,
+    "title": "Netherlandish Drawings from the Permanent Collection",
+    "description": "<i>Netherlandish Drawings from the Permanent Collection</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (October 10-December 31, 1989).",
+    "opening_date": "1989-10-10T04:00:00"
+   },
+   {
+    "id": 361515,
+    "title": "Rembrandt: The Master and His Workshop",
+    "description": "<i>Rembrandt: The Master and His Workshop</i>. Gemäldegalerie, Staatliche Museen zu Berlin, 14195 Berlin, Germany (organizer) (co-organizer) (September 12-November 10, 1991); Rijksmuseum, Amsterdam, Netherlands (co-organizer) (December 4, 1991-March 1, 1992).",
+    "opening_date": "1991-09-12T04:00:00"
+   },
+   {
+    "id": 192019,
+    "title": "Master Drawings from the Cleveland Museum of Art",
+    "description": "<i>Master Drawings from the Cleveland Museum of Art</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (August 27-October 17, 2000); The Morgan Library & Museum, New York, NY (May 23-August 19, 2001); Museum of Fine Arts, Houston, Houston, TX (October 14, 2001-January 6, 2002).",
+    "opening_date": "2000-08-27T00:00:00"
+   },
+   {
+    "id": 177730,
+    "title": "Rembrandt's Journey: Painter, Draftsman, Etcher",
+    "description": "<i>Rembrandt's Journey: Painter, Draftsman, Etcher</i>. The Art Institute of Chicago, Chicago, IL (February 14-May 9, 2004).",
+    "opening_date": "2004-02-14T00:00:00"
+   },
+   {
+    "id": 214325,
+    "title": "Rembrandt in America",
+    "description": "<i>Rembrandt in America</i>. The Cleveland Museum of Art, Cleveland, OH (February 19-May 28, 2012).",
+    "opening_date": "2011-10-30T00:00:00"
+   },
+   {
+    "id": 204986,
+    "title": "Treasures on Paper from the Collection of the Cleveland Museum of Art",
+    "description": "<i>Treasures on Paper from the Collection of the Cleveland Museum of Art</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (March 9-June 8, 2014).",
+    "opening_date": "2014-03-09T00:00:00"
+   }
+  ],
+  "legacy": [
+   {
+    "description": "<em>Catalogue descriptive des dessins de maitres anciens expoose a l’ecole des beaux-arts. </em>L’Ecole des Beaux-Arts, Paris, 1879.",
+    "opening_date": null
+   },
+   {
+    "description": "<em>Exposition d’oevures de Rembrandt, dessins et gravures. </em>Bibliotheque Nationale, Paris, 1908.",
+    "opening_date": "1908-01-01T00:00:00"
+   }
+  ]
+ },
+ "dyk": "The seated figure in this drawing is receiving cataract surgery on his left eye, a procedure pioneered in Amsterdam in 1635 by Dr. Job Janszoon van Meekren.",
+ "credit": "Purchase from the J. H. Wade Fund",
+ "creators": [
+  {
+   "id": 2520,
+   "description": "Rembrandt van Rijn (Dutch, 1606–1669)",
+   "extent": null,
+   "qualifier": null,
+   "role": "artist",
+   "use_in_caption": true,
+   "include_extent": false,
+   "weight": 1,
+   "biography": null,
+   "name_in_original_language": null,
+   "name": "Rembrandt van Rijn",
+   "origin": "(Dutch, 1606–1669)",
+   "birth_year": "1606",
+   "death_year": "1669",
+   "gender": "male",
+   "last_updated_in_athena": "2022-09-21T17:26:22.48",
+   "alternate_names": [
+    "Rembrandt"
+   ]
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1969.69/1969.69_print.jpg",
+ "series": null
+}
