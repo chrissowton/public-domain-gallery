@@ -28,6 +28,7 @@ ADD |= {"NGA69505"}   # nude
 ADD |= {"NGA6133"}   # Daumier, Rue Transnonain: bodies of massacre victims
 ADD |= {"CMA312102"}   # Grasset, Morphine Addict: drug use
 ADD |= {"MET354229", "MET389109", "MET365806", "MET388759", "MET355847"}   # Rowlandson: Connoisseurs (nude painting) and The Sculptor (nude model); Daumier, Rue Transnonain (massacre victims); Rowlandson, Kings Place (brothel satire); Daumier, Pygmalion (nude statue)
+ADD |= {"MET437523", "MET437393", "MET436042", "MET435829"}   # Rubens, Atalanta and Meleager: bare breast; Rembrandt, Toilet of Bathsheba: nude; Cranach, Venus and Cupid: nude; Cabanel, Echo: partly nude
 ADD |= {"CMA170046", "MIA54920"}   # Steinlen: severed heads; nude bather
 out = []
 for r in lib:
