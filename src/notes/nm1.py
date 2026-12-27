@@ -27,7 +27,3 @@ N['NM19965']=dict(src=[["Nationalmuseum: Wild Cat", "https://www.europeana.eu/it
 sp(0.5,0.19,0.12,"Watchful head","Bonheur studied animals closely and painted the cat's alert pose with a realistic touch."),
 sp(0.13,0.45,0.1,"Outstretched paws","The fur and the paws are finely detailed, reflecting her interest in the real animals she kept.")])
 
-N['NM21152']=dict(src=[["Nationalmuseum: The Lady with the Veil", "https://www.europeana.eu/item/2064116/Museu_ProvidedCHO_Nationalmuseum__Sweden_21152"]],about="A woman half hides behind a black silk veil, her smile tempting yet secretive. Beneath it she wears white lace and pink silk, dressed for an occasion in the fashion known as \u00e0 la bolonaise. The Nationalmuseum counts it among its best-loved paintings.\nIn the eighteenth century, dressing up and playing roles was a common pastime among the upper classes. Many anonymous portraits of women have lost their names, but this sitter was the artist's wife, the French portrait painter Marie Suzanne Giroust.",spots=[
-sp(0.51,0.27,0.12,"A half-hidden smile","She shows only part of herself and seems to want to remain secretive."),
-sp(0.43,0.44,0.1,"The fan","A fan is held against her chest, adding to the sense of half-concealment."),
-sp(0.2,0.5,0.2,"Black silk veil","Her dress \u00e0 la bolonaise belongs to the eighteenth-century taste for disguise and theatre.")])
