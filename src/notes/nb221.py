@@ -1,171 +1,166 @@
-# Batch 221: paintings and drawings from the Metropolitan Museum of Art (thin sourcing: two hotspots only where there is a real fact to add).
+# Batch 221: paintings from the Cleveland Museum of Art.
 def sp(x, y, r, t, d): return dict(x=x, y=y, r=r, t=t, d=d)
 N = {}
-def A(i, title, about, spots, src=None):
-    n = int(i[3:])
-    N[i] = dict(about=about, spots=spots, src=[src or ['Metropolitan Museum of Art: ' + title, 'https://www.metmuseum.org/art/collection/search/%d' % n]])
+def A(i, title, about, spots, src):
+    N[i] = dict(about=about, spots=spots, src=[src])
 
-A('MET10554', 'Watson and the Shark',
-  'A boy thrashes in dark green water as a shark rises beneath him, while the men in a rowing boat strain to reach him and a standing sailor raises a boathook to strike. The scene is Havana harbour in 1749, and the swimmer is Brook Watson, then fourteen.\nWatson lost his right leg to the attack, later became a rich London merchant and Lord Mayor, and commissioned John Singleton Copley to record the story. Copley painted several versions, turning a recent true event into the kind of grand history picture usually reserved for the ancient world.',
-  [sp(0.2, 0.25, 0.14, 'Imagined harbour', 'Copley never travelled to Cuba, so the ships and towers of Havana in the distance had to be assembled from other sources rather than seen.'),
-   sp(0.47, 0.46, 0.07, 'The rope', 'A Black sailor at the centre of the rescuers holds the rope reaching toward the swimmer. A Black figure at the heart of a major history painting of the 1770s was highly unusual.')])
-
-A('MET11081', 'Peaceable Kingdom',
-  'A child leads a lion, a leopard, an ox and lambs through a sunlit clearing, while two small children sit at the left. The picture illustrates a prophecy from the Book of Isaiah in which natural enemies live together in harmony, and the chapter number is lettered along the lower edge.\nEdward Hicks, a Quaker preacher from Pennsylvania who earned his living as a sign and carriage painter, made more than sixty versions of the subject. Many viewers read them as a plea for peace within his own community, which split bitterly in 1827 when Hicks sided with his cousin Elias Hicks.',
-  [sp(0.57, 0.94, 0.06, 'Lettered source', 'Hicks often painted the biblical source into the picture. Isaiah 11 describes a future in which wolf and lamb lie down together and a little child leads them.'),
-   sp(0.55, 0.62, 0.14, 'Sign painter\u2019s animals', 'Hicks trained as a coach and sign painter, and his animals have the firm outlines and flat, readable colour of that trade rather than the shading of academic painting.')])
-
-A('MET11112', 'Camp Fire',
-  'A small fire flares in the darkness of a forest camp, lighting a lean-to of poles and branches, a fishing rod and a basket. Almost everything else dissolves into brown shadow, and a figure sits beside the flames.\nWinslow Homer painted woodland sporting scenes after trips to the Adirondack Mountains in the 1870s and 1880s. Night subjects were rare for him, and he builds this one from a few hot passages of orange and yellow set against very dark, thinly brushed ground.',
-  [sp(0.54, 0.83, 0.09, 'The fire', 'The blaze is made from short dabs of orange and yellow laid over almost black paint, the one concentrated bright patch in an otherwise murky canvas.'),
-   sp(0.27, 0.58, 0.12, 'Anglers\u2019 gear', 'A rod and wicker creel lean against the shelter, signs that the campers are fishermen. Homer himself fished and camped in the Adirondacks.')])
-
-A('MET11127', 'Moonlight, Wood Island Light',
-  'Moonlight spills across a restless sea and breaks into silver foam on dark rocks. The sky is a flat grey-black, the water a cold teal, and the whole picture is held together by one bright band of reflected light.\nWinslow Homer made it in 1894 at Prouts Neck, Maine, where he lived and painted the coast from 1883 until his death. George A. Hearn, a New York collector, gave it to the museum in 1911, the year after Homer died, among the earliest Homer oils the institution owned.',
-  [sp(0.5, 0.5, 0.15, 'Silver path', 'Homer builds the moon\u2019s reflection with thick, nearly dry strokes of white dragged over the dark water, so the glitter seems to move.'),
-   sp(0.25, 0.85, 0.12, 'Prouts Neck rocks', 'The black ledges in the foreground are the granite shore below Homer\u2019s own home and studio, which he converted from a carriage barn and used for the rest of his life.')])
-
-A('MET11134', 'Rainy Day in Camp',
-  'Soldiers in grey rubber ponchos huddle around a smoking cooking fire in a muddy camp, with rows of tents, a wagon and a long line of horses stretching into the distance beneath scudding clouds.\nWinslow Homer had travelled with the Union army in 1862 as an artist for Harper\u2019s Weekly, and this oil of 1871 draws on what he saw then. It is one of his first large paintings of the Civil War, and it shows the dull waiting and discomfort of camp rather than battle.',
-  [sp(0.42, 0.6, 0.07, 'Gum blankets', 'The hooded capes are waterproof rubber blankets issued to Union soldiers, who also used them as groundsheets and as shelter in wet weather.'),
-   sp(0.7, 0.43, 0.07, 'Horse line', 'Armies of the time moved on animals. Long rows of tethered horses and mules, like these stretching toward the horizon, show how large the camp is.')])
-
-A('MET12447', 'Two Girls with Parasols',
-  'Two young women in long pale dresses walk beneath trees in dappled sunlight, one holding a pale blue parasol and the other turned toward her. Blue blossoms and loose green leaves surround them in quick, bright strokes.\nJohn Singer Sargent painted it in 1888 or 1889, when he had befriended Claude Monet and was trying out the open-air manner of the Impressionists. The painting stayed in the family and was given to the museum by his sister, Violet, Mrs Francis Ormond.',
-  [sp(0.6, 0.22, 0.1, 'Translucent parasol', 'Sunlight passing through the parasol tints the shadow beneath it blue. Painting light as colour, instead of modelling forms in brown shadow, was the Impressionist lesson Sargent was absorbing.'),
-   sp(0.2, 0.47, 0.1, 'Blue blossoms', 'The blue blooms at the left are dashed in with a few thick touches. Sargent\u2019s garden pictures of these years pair sketch-like freedom with his trained eye for drawing.')])
-
-A('MET12072', 'Egyptian Woman',
-  'A young woman looks straight out of the canvas from beneath a dark head covering, her pale face lit against a warm brown ground. The shoulders and clothing are sketched in broad dark strokes, and bare canvas shows at the lower left.\nJohn Singer Sargent travelled to Egypt in the winter of 1890\u201391, partly to prepare mural decorations for the Boston Public Library, and made oil studies of the people he met. This one remained among his own possessions and was given to the museum by his sister, Mrs Francis Ormond.',
-  [sp(0.07, 0.88, 0.06, 'Bare canvas', 'Sargent stopped before covering the whole surface, leaving raw canvas at the corner. It shows that this was a study made for himself, not a finished commission.'),
-   sp(0.5, 0.8, 0.18, 'Quick dark strokes', 'The cloak is brushed in with a few long, loaded strokes of near-black. Sargent\u2019s speed here came from years of portrait practice and from wishing to catch a fleeting sitter.')])
-
-A('MET10158', 'Sunrise on the Matterhorn',
-  'The summit of the Matterhorn glows salmon pink in the first light, rising from a bank of cloud and mist above dark firs and a quiet green valley. The sun has not yet reached the lower slopes.\nAlbert Bierstadt, famous for enormous views of Yosemite and the Rocky Mountains, also painted the Swiss Alps after visiting Europe, and he used a similar formula here. A dark foreground frames the shining peak, and the cool, hazy middle distance makes the mountain seem still higher.',
-  [sp(0.67, 0.3, 0.12, 'Alpenglow', 'The pink flush on the summit is the effect called alpenglow, when low-angled sunrise light strikes only the highest rock while the valleys below are still in shadow.'),
-   sp(0.15, 0.7, 0.14, 'Dark firs', 'Tall evergreens at the left set off the glowing peak by contrast. Bierstadt used this device of a dark foreground screen again and again in his Western scenes.')])
-
-A('MET11259', 'Corn Husking at Nantucket',
-  'A crowd of men, women and children sit and kneel among heaps of husks and straw in a field, with haystacks and a farm building behind and a few chickens pecking in the foreground. Overcast light gives the whole harvest scene a soft, autumnal feeling.\nEastman Johnson spent summers on Nantucket from the 1870s and painted the island\u2019s harvest work there. Corn husking was often a social event, a \u201cbee\u201d in which neighbours gathered to strip the ears together, and Johnson shows it as shared labour and neighbourly company.',
-  [sp(0.58, 0.45, 0.17, 'The husking bee', 'Neighbours gathered to husk a farmer\u2019s corn in an afternoon, working as a group, then often shared a meal or dance. Johnson shows the group packed closely together.'),
-   sp(0.38, 0.88, 0.07, 'Chickens', 'Fowl scratch for dropped grain at the front edge, a small piece of farmyard detail that anchors the foreground of the long, shallow scene.')])
-
-A('MET11052', 'Hummingbird and Passionflowers',
-  'A small hummingbird perches on a vine of red passionflowers in a hazy, tropical forest, beneath a dead branch hung with moss. Leaves, buds and open blooms spiral up the narrow canvas in a slender, upright composition.\nMartin Johnson Heade travelled to Brazil in 1863 to paint a book of hummingbirds, \u201cThe Gems of Brazil\u201d, which was never published. He kept making pictures of the birds and flowers for the rest of his career, setting them in imagined jungles rather than documented places.',
-  [sp(0.52, 0.55, 0.06, 'Brazilian hummingbirds', 'Heade\u2019s hummingbird pictures grew from a Brazilian trip meant to produce an illustrated book. He sold paintings instead, and he often combined birds and flowers that would never grow side by side.'),
-   sp(0.3, 0.1, 0.12, 'Mossy branch', 'The grey moss hanging from the bare branch is Spanish moss, a plant more typical of the American South. Heade later settled in Florida, so this setting mixes real places.')])
-
-A('MET11763', 'Old Souvenirs',
-  'A cluster of letters, cards, a child\u2019s photograph, a newspaper and a torn blue book are tucked behind pink ribbons on a wooden board, each painted so carefully that it seems to be a real object hung up for use.\nJohn F. Peto of Philadelphia specialised in this kind of trompe-l\u2019\u0153il picture. For decades his pictures were confused with those of his better-known rival William Harnett, and some had Harnett\u2019s name added to them, until scholars separated the two painters\u2019 work in the twentieth century.',
-  [sp(0.58, 0.22, 0.08, 'Ribbon rack', 'A lattice of ribbons nailed to a board and stuffed with papers was a common trompe-l\u2019\u0153il setup, used by both Peto and Harnett. The two men were often mistaken for each other.'),
-   sp(0.42, 0.45, 0.09, 'Newspaper masthead', 'The folded paper bears a Philadelphia newspaper\u2019s title. Peto lived in and around that city, and his still lifes often use everyday printed matter from his own surroundings.')])
-
-A('MET11160', 'The Last Moments of John Brown',
-  'John Brown, the white-bearded abolitionist, steps down from the doorway of the Charles Town jail on his way to the gallows, while soldiers with fixed bayonets guard the way and onlookers crowd in at the right. A woman lifts a small child toward him.\nBrown was hanged in Virginia on 2 December 1859 for his raid on Harpers Ferry. The moment of the kiss to a Black child was a popular legend, probably invented by newspapers, but Thomas Hovenden, an Irish-born painter working in Pennsylvania, took it up and made it the picture\u2019s centre.',
-  [sp(0.75, 0.4, 0.07, 'The legend of the child', 'The story that Brown paused to kiss a Black baby on his way to execution was published soon after, but eyewitness accounts do not support it. It became a widely repeated emblem of his cause.'),
-   sp(0.12, 0.65, 0.08, 'Armed guard', 'Authorities feared an attempt to free Brown, so about fifteen hundred militia turned out for the hanging. Hovenden gives the guards a stiff, formal row to show how tightly the scene was controlled.')])
-
-A('MET436528', 'Irises',
-  'A mass of blue-violet irises bursts from a white pitcher, their sword-shaped green leaves fanning out across a pale ground and a strip of green table. Heavy outlines of deep blue draw each petal and leaf.\nVincent van Gogh painted it in May 1890 in the garden of the asylum at Saint-Rémy, shortly before he left for Auvers-sur-Oise. He admired Japanese colour prints, and their flat colour and strong contours helped shape this picture\u2019s decorative look.',
-  [sp(0.42, 0.75, 0.1, 'Japanese outline', 'Van Gogh collected Japanese woodblock prints, and the thick dark outlines around the pitcher and petals come from that influence, setting flat colour against flat colour.'),
-   sp(0.35, 0.1, 0.1, 'Single bloom', 'The single iris rising alone above the bouquet echoes the way Japanese flower prints isolate one stem against empty space, giving the dense arrangement a vertical accent.')])
-
-A('MET436524', 'Sunflowers',
-  'Two faded sunflower heads lie on a thick, swirling blue ground, one with its back toward us, its petals curling and its seed disc dull orange and green. The picture is signed and dated with the year 1887.\nVincent van Gogh painted it in Paris, before the better-known Sunflowers of Arles. He had learned there about complementary colours, such as blue and yellow, which strengthen each other when set side by side, and this canvas applies the idea with unusual boldness.',
-  [sp(0.45, 0.35, 0.14, 'Wilted blooms', 'Van Gogh chose flowers past their best instead of fresh bouquets. The curling, drying petals gave him a range of ochres, yellows and greens to explore in thick paint.'),
-   sp(0.3, 0.1, 0.09, 'Blue ground', 'The blue comes in swirling strokes that carry on the movement of the petals. Placing it opposite the yellow flower is the complementary contrast Van Gogh studied in Paris.')])
-
-A('MET436121', 'A Woman Seated beside a Vase of Flowers (Madame Paul Valpin\u00e7on?)',
-  'A woman rests her chin on her hand and gazes out of the picture beside a large bouquet of asters, marigolds and other flowers whose colours fill most of the canvas. The sitter has been pushed to the edge, so the flowers rather than the woman dominate.\nEdgar Degas painted it in 1865 while staying with the Valpin\u00e7on family in Normandy. Technical study has shown that he revised the picture, moving the figure toward the side, and he is said to have disliked it enough that it remained in his own studio until after his death.',
-  [sp(0.3, 0.3, 0.18, 'The bouquet', 'The flowers are daubed in heavy, separate touches. Degas reworked the canvas and moved the woman aside, turning a portrait into a picture in which the bouquet is the main subject.'),
-   sp(0.78, 0.75, 0.1, 'Edge of the table', 'The sitter leans toward the corner of the crowded table. A figure squeezed against the picture\u2019s edge was a typical Degas device, borrowed from Japanese prints and photography.')])
-
-A('MET438417', 'Two Men Contemplating the Moon',
-  'Two men in dark coats stand on a hillside path under gnarled trees and watch a crescent moon rise in a violet-brown twilight. One leans toward the other as if pointing something out.\nCaspar David Friedrich painted several versions of this subject, and this later one was bought by the museum in 2000. Friedrich often placed figures with their backs to us, so that the viewer shares their silent looking, and he filled his landscapes with symbols of faith and mortality.',
-  [sp(0.46, 0.57, 0.06, 'Crescent moon', 'The thin moon glows through a cleft between roots and rocks. Friedrich often used moonlight and twilight as signs of the hope of an afterlife, in a Romantic spirit rather than a doctrinal one.'),
-   sp(0.78, 0.22, 0.14, 'Old oak', 'The twisted bare oak is a tree Friedrich used often. Its roots and broken branches suggest age and loss, while the oak itself was already a German national symbol.')])
-
-A('MET459110', 'Young Girl Bathing',
-  'A young woman with long reddish hair sits on a bank at the water\u2019s edge, her head bowed and her hands clasped around her knee, surrounded by feathery greens and blues of reeds and foliage.\nAuguste Renoir returned to the subject of bathers throughout his career. In the 1890s he used thin, soft layers of pink, white and cool green so that the skin seems to merge with its leafy setting, and this canvas comes from the Robert Lehman Collection, given to the museum in 1975.',
-  [sp(0.2, 0.45, 0.14, 'Green reflections', 'Renoir lets greens and blues creep into the shadowed parts of the skin. Reflected colour like this was a lasting Impressionist habit that he kept long after other members of the group had moved on.'),
-   sp(0.8, 0.87, 0.1, 'White cloth', 'The crumpled white towel, painted in broad creamy strokes, gives the figure a seat and breaks the long flow of pinks into a crisp bright accent.')])
-
-A('MET435922', 'Salisbury Cathedral from the Bishop\u2019s Grounds',
-  'The spire of Salisbury Cathedral rises over a lawn and a stream, framed by tall elms, with cows drinking at the water and two small figures walking in the grounds at the left. Clouds drift in a changeable sky.\nJohn Constable painted the first version for his friend John Fisher, Bishop of Salisbury, in 1823 and made several replicas afterward. Fisher is said to have found the original sky too stormy, but Constable, who thought skies were the key to a landscape, kept dramatic weather in later versions.',
-  [sp(0.6, 0.35, 0.07, 'The spire', 'At about 123 metres, Salisbury\u2019s is the tallest medieval church spire in England. Constable renders it in a thin vertical line framed by the dark trees on either side.'),
-   sp(0.13, 0.8, 0.07, 'Bishop and wife', 'In the original version the two small figures under the trees are the bishop and his wife, so the picture is partly a portrait of Constable\u2019s patron in his own grounds.')])
-
-A('MET435923', 'Stoke-by-Nayland',
-  'A church tower peeps out from a Suffolk village at the left, while dark, heavily brushed trees mass at the right under tumbling clouds. Cattle graze in the sunlit field below the church, and a rutted road curves into the foreground.\nJohn Constable made this oil sketch outdoors around 1810 to 1811, in the countryside he grew up in. He returned to the same church tower in a large painting of 1836, but the early sketch has the freedom of work done quickly from direct observation.',
-  [sp(0.13, 0.6, 0.08, 'Church tower', 'The tower belongs to St Mary\u2019s at Stoke-by-Nayland, a Suffolk landmark. Constable returned to the same view in a much larger finished painting in 1836.'),
-   sp(0.55, 0.25, 0.16, 'Open-air sky', 'The clouds are laid on with broad strokes and scraped paint. Constable sketched skies from nature in this way, and the habit shaped his later six-foot landscapes.')])
-
-A('MET437833', 'Madame Thad\u00e9e Natanson (Misia Godebska, 1872\u20131950) at the Theater',
-  'A woman in a bell-sleeved gown sits in a theatre box with a fan in her lap, drawn in quick lines of blue, white and yellow. To the right the sketch dissolves into pale blue contour lines of standing figures, on bare tan cardboard.\nThe sitter, Misia, was married to Thad\u00e9e Natanson, publisher of the avant-garde magazine La Revue blanche. Henri de Toulouse-Lautrec left it unfinished, using thinned oil and chalk on cardboard, a favourite support for his rapid studies.',
-  [sp(0.18, 0.47, 0.13, 'Misia in her box', 'Misia Natanson was a celebrated pianist and hostess whose circle included the painters Renoir, Vuillard and Bonnard, as well as Lautrec himself.'),
-   sp(0.72, 0.22, 0.16, 'Unfinished lines', 'Faint blue lines at the right sketch in figures on a stage or in the audience. Lautrec often left parts of a cardboard sheet bare, and the tan surface shows through as a ground.')])
-
-A('MET441933', 'Moonlight, Strandgade 30',
-  'A tall window with small panes and a panelled door stand in an empty room, and the pale moonlight falls in a pattern of squares across the dark floor. The colours are muted greys, mauves and browns, and no person is in sight.\nVilhelm Hammersh\u00f8i lived at Strandgade 30 in Copenhagen from 1898 to 1909 and painted the apartment\u2019s rooms again and again, often with furniture removed. The museum bought this picture in 2012, as part of its growing collection of Scandinavian painting.',
-  [sp(0.55, 0.88, 0.1, 'Window of light', 'The skewed bright panes on the floor are the true subject, and Hammersh\u00f8i has put them in the foreground where the shadow would normally be darkest.'),
-   sp(0.8, 0.48, 0.12, 'The closed door', 'Doors and windows appear in many of his pictures of this apartment. He emptied the rooms of furniture before painting them, which adds to the stillness.')])
-
-A('MET437377', 'Madame Arthur Fontaine (Marie Escudier, 1865\u20131946)',
-  'A woman in a yellow dress and white lace shawl bends over an embroidery hoop, absorbed in her stitching, with a mass of blue and lilac flowers glowing in a hazy ground behind her. The pastel is soft and smoky, with powdery edges.\nOdilon Redon painted the portrait in 1901. His sitter\u2019s husband, Arthur Fontaine, was a senior French civil servant and a collector and supporter of artists, and he was one of Redon\u2019s friends and patrons.',
-  [sp(0.22, 0.57, 0.12, 'Embroidery hoop', 'The white fabric stretched on the hoop is rendered with the bare paper and thick, chalky pastel, so it seems to glow. It is the lightest and most solid thing in the picture.'),
-   sp(0.82, 0.2, 0.14, 'Floating flowers', 'Redon surrounded sitters with flowers that look half real and half dreamed, a habit of his late pastels. Here they replace the interior of a room.')])
-
-A('MET436091', 'The Laundress',
-  'A heavy-set woman climbs a stairway from the river carrying a huge bundle of washing, while a small child clings to her hand and holds a little pail. Across the water, buildings glow gold in the evening light.\nHonor\u00e9 Daumier was known in his lifetime for newspaper lithographs mocking politicians, and he painted such scenes of working Parisians mostly for himself. Few of his paintings were seen until a big exhibition in 1878, a year before his death, when he was nearly blind and poor.',
-  [sp(0.58, 0.5, 0.1, 'The bundle', 'Washerwomen of Paris carried wet linen on their backs up the quay steps. Daumier made them a dignified symbol of the labouring poor, in several versions of this theme.'),
-   sp(0.25, 0.22, 0.15, 'Golden quay', 'The far bank is brushed in thin warm yellow over dark ground, so the buildings look lit from behind. The effect gives a rough, unfinished look typical of Daumier\u2019s oils.')])
-
-A('MET437995', 'Roses in a Bowl',
-  'Pink, cream and red roses spill from a dark bowl and rest on a plain table in front of a brown ground, each head modelled with soft, thin layers of paint. The bouquet seems to hold its own small pool of light.\nHenri Fantin-Latour painted this in 1883. He had little success with his larger group portraits and was a popular painter of cut flowers, especially in Britain, where dealers and collectors bought them readily and kept him financially secure.',
-  [sp(0.28, 0.65, 0.13, 'Petal modelling', 'Fantin-Latour built each rose from translucent glazes of pale pink and cream over a quiet ground, so the petals seem to unfold in layers instead of being drawn with outlines.'),
-   sp(0.5, 0.78, 0.1, 'Dark bowl', 'The dark glazed bowl with a gold band makes a deep ground for the pale petals. Fantin-Latour often set light flowers against sombre vessels and brown backgrounds.')])
-
-A('MET438000', 'Three Tahitian Women',
-  'Three Tahitian women stand beneath a tree beside a stream. One at the left wears a pale wrap, while the other two, one with flowers in her hair, are shown in orange cloth. The water is patched with pink, yellow and green.\nPaul Gauguin painted it in 1896, during his second stay in Tahiti, where he lived from 1895 to 1901. Like many of his Polynesian pictures, it uses flat zones of unnatural colour instead of describing the scene as an observer would see it.',
-  [sp(0.52, 0.7, 0.1, 'Orange cloth', 'The printed cloths worn at the waist are the pareu, a wrapped cotton garment. Gauguin often used its bright pattern to anchor his compositions.'),
-   sp(0.3, 0.82, 0.1, 'Coloured water', 'The stream is painted in streaks of pink, yellow and blue-green that do not match real water. Gauguin used colour for mood rather than description.')])
-
-A('MET435963', 'Bacchante by the Sea',
-  'A nude woman reclines on a leopard skin spread on a grassy bank, one arm raised behind her head, with a grey sea and a hazy sky stretching away beside her. A ruined tower rises among soft, feathery trees at the left.\nCamille Corot, famous for silvery landscapes, painted figures of nymphs and bacchantes late in life, in 1865. A bacchante is a follower of the wine god Bacchus, and the leopard skin is a traditional attribute of that god and his companions.',
-  [sp(0.55, 0.88, 0.08, 'Leopard skin', 'Leopards and leopard skins accompany Bacchus in classical art. Corot uses the pelt to identify the sleeper as a bacchante, not merely a bather.'),
-   sp(0.12, 0.2, 0.14, 'Feathery foliage', 'The trees are brushed in soft, feathery strokes of grey-green. This late manner of Corot\u2019s was much copied and forged in his later years.')])
-
-A('MET336043', 'A Moroccan Couple on Their Terrace',
-  'A man in a blue waistcoat reclines on cushions beside a seated woman in a brightly coloured costume and elaborate jewellery, on a rooftop terrace with a striped awning, potted plants and walls behind.\nEug\u00e8ne Delacroix made this watercolour during his 1832 trip to Morocco with a French diplomatic mission. The visit gave him a large store of costume and colour studies that he used for the rest of his career in paintings of North African life.',
-  [sp(0.53, 0.62, 0.09, 'Costume and jewels', 'Delacroix paid close attention to dress and jewellery on the trip. Studies of this kind fed later oils such as Women of Algiers, though that painting records an Algerian interior.'),
-   sp(0.3, 0.6, 0.07, 'Embroidered vest', 'The reclining man wears an embroidered vest over a white shirt. Delacroix filled his Moroccan sheets with such costume details and went on reusing them for decades.')])
-
-A('MET342879', 'Seven Studies of Moroccan Men\u2019s Costume',
-  'On a single sheet, Delacroix has drawn turbaned heads, standing figures in long robes and hooded cloaks, and a figure lying curled in red. Pencil is used for most of the outlines, and a few touches of red watercolour mark caps and cloth.\nThe sheet dates from the artist\u2019s 1832 journey to Morocco. He wrote that the white-wrapped men he saw looked like figures from ancient Rome, which helps explain why he treated these dress studies so seriously.',
-  [sp(0.68, 0.12, 0.05, 'Red caps', 'The red caps are the only strongly coloured parts of the standing figures. Delacroix often placed a few notes of colour like this to remind himself of the effect.'),
-   sp(0.55, 0.83, 0.13, 'Reclining figure', 'A figure in a red robe lies curled at the bottom. Delacroix compared the Moroccans in their wraps to figures out of Greece and Rome, and drew them with that classical drapery in mind.')])
-
-A('MET382625', 'On the Wharfe, Bolton Abbey',
-  'A broad, shallow river in Yorkshire runs under massed trees, with a bright rain shower falling on the right and clouds opening above. Pale washes and rich greens suggest a day of changing weather.\nWilliam Callow was an English watercolourist who also worked in France, and he dated and inscribed this sheet in the corner, 30 September 1858. The Wharfe runs through the Bolton Abbey estate, a popular spot for painters and tourists, and the sheet gives the feel of a study made on the spot.',
-  [sp(0.15, 0.93, 0.07, 'Inscription', 'Callow noted the place and the exact day on the paper. Dating a sketch to the day was a way of recording the weather and light, which changed every hour.'),
-   sp(0.85, 0.28, 0.14, 'Lifted light', 'The pale streaks at the right were made by leaving paper bare or lifting colour away, a common watercolour method to suggest a shaft of rain-lit sunshine.')])
-
-A('MET337309', 'Saint Peter\u2019s Seen From the Pincio, Rome',
-  'Under a heavy, rain-streaked sky, the dome of Saint Peter\u2019s rises out of a dark city skyline. The view is painted in soft greys and blue-greys and the foreground is a solid silhouette of roofs and trees.\nHenri-Joseph Harpignies was a French landscape painter who studied in Italy in the 1850s. The Pincio is a hill and public garden in Rome with famous views over the city, and this sheet of 1856 shows how well he could handle atmosphere with only wash and pen.',
-  [sp(0.44, 0.52, 0.06, 'Michelangelo\u2019s dome', 'The only building the eye can pick out in the murk is the dome of Saint Peter\u2019s, which Michelangelo designed in the sixteenth century and others completed after his death.'),
-   sp(0.7, 0.2, 0.14, 'Slanting rain', 'Fine diagonal lines in the cloud show rain falling toward the city. Harpignies uses a few pen strokes and washes of grey to give the storm its movement.')])
-
-A('MET359577', 'Salisbury Plain with Old Sarum in the distance, Wiltshire',
-  'A broad, nearly empty plain of ploughed brown and green ground stretches beneath huge billowing clouds in grey, blue and pink. A lone figure walks across the field, and a low rise marks the horizon far away.\nWilliam Turner of Oxford, who was not related to J. M. W. Turner, made this watercolour between 1835 and 1845. He used scraping and blotting to lift paint, together with gum arabic, to create the soft cloud forms. Old Sarum is the abandoned hilltop site where Salisbury was first settled.',
-  [sp(0.5, 0.25, 0.2, 'Lifted clouds', 'The Met describes the technique as reductive: the artist scratched, scraped or blotted pigment off the paper in places to create the light edges of the clouds.'),
-   sp(0.28, 0.86, 0.05, 'Lone walker', 'The tiny dark figure gives the plain a sense of scale. Turner of Oxford often used one figure in a wide landscape to emphasise emptiness.')])
-
-A('MET924884', 'Interior View of the Prayer Hall, Djamaa el Kebir',
-  'Rows of scalloped arches recede through a pale prayer hall toward a far wall, over a patterned blue, yellow and white band at the floor. A single figure wrapped in a brown cloak sits at the lower right, giving the vast space its scale.\nThe Great Mosque of Algiers was begun in the late eleventh century under the Almoravids, and its multi-lobed arches have long been admired. Olivier Bro de Com\u00e8res, a French artist, drew it with pen and watercolour in the years after France seized Algiers in 1830, and the museum bought the sheet in 2025.',
-  [sp(0.45, 0.35, 0.16, 'Scalloped arches', 'The arches\u2019 lobed edges are typical of western Islamic architecture, in which curves are cut again and again into the outline for an intricate, lace-like effect.'),
-   sp(0.88, 0.8, 0.09, 'Seated figure', 'A single seated person, wrapped in a hooded cloak, stands for the worshippers or visitors. His small size makes the great mosque\u2019s columns look much taller.')])
-
-A('MET355545', 'Approach to Montevideo, Uruguay',
-  'A dark green headland carries domed churches and the walls of a fort above a flat, pale shore, with ships and low buildings strung along the waterfront and a hill across the water. Billowing storm clouds fill the upper half.\nConrad Martens, an English-born landscape painter, later served as artist aboard HMS Beagle, the ship of Charles Darwin\u2019s voyage, and settled in Sydney. This watercolour dates from the early 1830s, when he was recording coasts seen from the sea.',
-  [sp(0.11, 0.55, 0.07, 'Domed church', 'The domed building on the headland is probably the cathedral of Montevideo. Martens drew coasts the way sailors saw them, so that towers became landmarks.'),
-   sp(0.75, 0.62, 0.07, 'The Cerro', 'The hill on the far side of the bay gave Montevideo its name. It was a landmark long used by ships entering the harbour.')])
+A('CMA117893', 'Study of the Head of an Old Man', 'An old man with a long grey beard looks out from a deep brown ground, his weathered face lit from one side.\nVladimir Makovsky painted this study in 1883. The loose handling of the coat contrasts with the close attention given to the eyes, the ruddy skin and the tangle of the beard.', [
+    sp(0.541, 0.282, 0.08, 'Eyes', 'A steady, slightly narrowed gaze gives the sitter a wary and thoughtful presence.'),
+    sp(0.525, 0.501, 0.1, 'Beard', 'Strokes of grey and white build up the long, uneven beard against the dark coat.'),
+    sp(0.607, 0.689, 0.07, 'White touch', 'One bright patch at the chest breaks the warm browns and leads the eye upward.'),
+], ['Cleveland Museum of Art: Study of the Head of an Old Man', 'https://clevelandart.org/art/1938.49'])
+A('CMA157105', 'Portrait of a Man', 'A man in a full powdered wig and a mustard velvet coat turns toward the viewer inside a painted oval.\nThe unnamed English painter worked around 1730, when such wigs marked a gentleman of standing. The soft pile of the velvet and the crisp white neckcloth are rendered with particular care.', [
+    sp(0.474, 0.167, 0.09, 'Powdered wig', 'Tight rows of pale curls rise high above the forehead and fall to the shoulders.'),
+    sp(0.536, 0.605, 0.1, 'Velvet coat', 'Warm mustard velvet with a long line of buttons catches the light in soft folds.'),
+    sp(0.561, 0.751, 0.07, 'Neckcloth', 'The long white linen ends hang straight down and divide the coat.'),
+], ['Cleveland Museum of Art: Portrait of a Man', 'https://clevelandart.org/art/1993.237'])
+A('CMA97137', 'Old Woman Asleep', 'An old woman in a pale headcloth has dozed off in her chair beside a table with a large open book.\nThe painter is not known, and the work dates from the middle of the nineteenth century. The quiet room, the worn walls and the stick at her side suggest age, patience and an evening of reading that has ended in sleep.', [
+    sp(0.224, 0.462, 0.08, 'Open book', 'The broad pages lie flat on the table, still waiting where the reader left them.'),
+    sp(0.702, 0.367, 0.09, 'Headcloth', 'A heavy pale cloth falls around the bowed face and catches most of the light.'),
+    sp(0.427, 0.733, 0.07, 'Folded hands', 'The hands rest together in the lap, a sign of complete stillness.'),
+], ['Cleveland Museum of Art: Old Woman Asleep', 'https://clevelandart.org/art/1916.777'])
+A('CMA159229', 'Henry Francis Playter', "A young man with reddish curls and side whiskers faces us in a high black collar and dark coat.\nPieter Christoffel Wonder painted this small portrait around 1837. A plain olive background and a strong side light keep all the attention on the sitter's clear eyes and fresh complexion.", [
+    sp(0.521, 0.198, 0.09, 'Curls', 'Brushed reddish curls sweep forward across the top of the head.'),
+    sp(0.482, 0.344, 0.08, 'Face', 'Pink cheeks and bright eyes are modelled smoothly, with a faint sense of confidence.'),
+    sp(0.456, 0.517, 0.09, 'High collar', 'A thin white edge of shirt shows above the tall black neck cloth and coat.'),
+], ['Cleveland Museum of Art: Henry Francis Playter', 'https://clevelandart.org/art/1995.45'])
+A('CMA128368', 'Autumn', 'Thick paint builds a bank of trees and rough ground under a broken blue and cream sky.\nAdolphe Monticelli made this landscape in the late 1860s. Dabs and ridges of pigment matter as much as the scene itself, and two small figures can just be picked out in the undergrowth.', [
+    sp(0.244, 0.277, 0.1, 'Foliage', 'Dense touches of green and ochre pile up into a heavy crown of leaves.'),
+    sp(0.539, 0.585, 0.07, 'Figures', 'Flecks of white and blue suggest people at work among the bushes.'),
+    sp(0.732, 0.169, 0.1, 'Sky', 'Patches of turquoise show between clouds laid on with quick, broad strokes.'),
+], ['Cleveland Museum of Art: Autumn', 'https://clevelandart.org/art/1951.328'])
+A('CMA98442', 'Evening', 'The last orange light glows behind thin trees while a still pool gathers it in the darkening meadow.\nHugh Huntington Howard painted this view before 1919. Forms soften into one another and the colour is kept within russet, violet and dusk brown, so the mood matters more than detail.', [
+    sp(0.478, 0.372, 0.07, 'Setting sun', 'A small patch of yellow on the horizon is the brightest note in the picture.'),
+    sp(0.336, 0.221, 0.09, 'Lone tree', 'A slender trunk rises alone and divides the glowing sky.'),
+    sp(0.346, 0.8, 0.09, 'Pool', 'Quiet water repeats the orange of the sky among the dark grasses.'),
+], ['Cleveland Museum of Art: Evening', 'https://clevelandart.org/art/1918.175'])
+A('CMA97298', 'Edge of the Woods', 'Slanting trunks line a dry, winding gully where the forest opens toward a bright clearing.\nJohn Semon painted this woodland scene in the 1890s. Broken touches of pink, green and gold give the leaves a shimmering quality and lead the eye from the shade into the light beyond.', [
+    sp(0.722, 0.624, 0.09, 'Great trunk', 'The thick grey trunk at right leans across the view and anchors the composition.'),
+    sp(0.305, 0.851, 0.1, 'Gully', 'A sandy bed with smooth stones curves from the foreground into the distance.'),
+    sp(0.295, 0.255, 0.09, 'Clearing', 'Pale sky and lighter foliage show through the opening between the trees.'),
+], ['Cleveland Museum of Art: Edge of the Woods', 'https://clevelandart.org/art/1916.930'])
+A('CMA95063', 'Martin Luther Hurlbut', 'A grey haired man in a black coat and white stock sits against a deep red drape, framed in a painted oval.\nJohn Neagle, a Philadelphia portrait painter, finished it in 1840. The lively brushwork in the hair and linen and the sidelong glance give the sitter an alert, reflective air.', [
+    sp(0.458, 0.334, 0.08, 'Face', 'Light falls across a long face with a sharp nose and an attentive sideways look.'),
+    sp(0.572, 0.637, 0.08, 'White stock', 'Layered white linen with a small pin forms the brightest area below the chin.'),
+    sp(0.178, 0.292, 0.09, 'Red drape', 'A rich crimson backdrop warms the composition and sets off the grey hair.'),
+], ['Cleveland Museum of Art: Martin Luther Hurlbut', 'https://clevelandart.org/art/1915.600'])
+A('CMA125301', 'Lieutenant General Duncan Campbell', 'An officer in a scarlet uniform stands against a dark ground, his chin raised and his gaze steady.\nHenry Raeburn, the leading Scottish portraitist of his day, painted it around 1810. Broad, confident strokes describe the red coat, gilt buttons and dark embroidered collar without fussing over detail.', [
+    sp(0.520, 0.329, 0.08, 'Face', 'Strong light from above picks out the brow, nose and firm mouth of the sitter.'),
+    sp(0.468, 0.601, 0.09, 'Collar', 'The dark collar is embroidered with gold leaves suggested in quick touches.'),
+    sp(0.584, 0.797, 0.09, 'Buttons', 'A curving row of bright buttons runs down the front of the scarlet coat.'),
+], ['Cleveland Museum of Art: Lieutenant General Duncan Campbell', 'https://clevelandart.org/art/1947.266'])
+A('CMA125058', 'The Clove, A Storm Scene in the Catskill Mountains', 'A waterfall plunges through a rocky gorge as lightning flickers over dark mountains and shattered trees.\nJasper Cropsey painted this dramatic view in 1851. The wild weather and broken timber follow the taste for untamed American scenery that made the Catskills a favourite subject for painters.', [
+    sp(0.634, 0.125, 0.09, 'Lightning', 'A thin bright fork cuts through the purple clouds above the distant peak.'),
+    sp(0.793, 0.793, 0.1, 'Waterfall', 'White water pours over red rock and drops into the shadowed gorge.'),
+    sp(0.159, 0.417, 0.09, 'Broken trees', 'Twisted and splintered trunks show the force of earlier storms.'),
+], ['Cleveland Museum of Art: The Clove, A Storm Scene in the Catskill Mountains', 'https://clevelandart.org/art/1946.494'])
+A('CMA98905', 'Landscape near Painesville', 'A shallow, stony river runs between leafy banks under a bright sky heaped with clouds.\nAllen Smith, Jr., a painter working in Ohio, recorded this spot in the 1880s. Every leaf, ledge and ripple is set down patiently, giving the calm clarity of a summer day near home.', [
+    sp(0.161, 0.563, 0.08, 'Slender trees', 'Tall pale trunks and fine foliage rise along the left bank.'),
+    sp(0.556, 0.897, 0.1, 'Stony shallows', 'Flat ledges of rock break the slow water into narrow channels.'),
+    sp(0.717, 0.209, 0.1, 'Clouds', 'Soft white masses build in the blue sky above the woods.'),
+], ['Cleveland Museum of Art: Landscape near Painesville', 'https://clevelandart.org/art/1918.570'])
+A('CMA150047', 'Cottage by the River with Washerwomen', 'A broad river reflects willows and a wide sky, while women wash linen on the bank below thatched cottages.\nCamille Flers painted this scene in 1835. A pioneer of open air landscape in France, he gives everyday rural work a small place within a gentle, spacious view.', [
+    sp(0.458, 0.531, 0.09, 'Willows', 'A rounded clump of willows stands at the centre and mirrors itself in the water.'),
+    sp(0.62, 0.756, 0.07, 'Washerwomen', 'Small figures bend at the edge of the river over their laundry.'),
+    sp(0.885, 0.611, 0.09, 'Cottages', 'Thatched roofs and whitewashed walls sit snugly on the right bank.'),
+], ['Cleveland Museum of Art: Cottage by the River with Washerwomen', 'https://clevelandart.org/art/1980.259'])
+A('CMA143813', 'Rush Gatherers', 'Travellers, animals and workers cross a wooded valley beneath steep rocks and a hazy distant mountain.\nNicolaes Berchem painted it in 1657. Like many Dutch artists of his time he favoured warm southern scenery, filling the shaded foreground with busy small figures and leaving the sky calm and light.', [
+    sp(0.417, 0.249, 0.1, 'Tall trees', 'A dark mass of foliage rises against the pale sky and frames the valley.'),
+    sp(0.803, 0.829, 0.08, 'Riders', 'A white horse and rider with cattle stand out on the path at right.'),
+    sp(0.814, 0.456, 0.08, 'Far mountain', 'A soft blue peak opens the view into the distance.'),
+], ['Cleveland Museum of Art: Rush Gatherers', 'https://clevelandart.org/art/1968.239'])
+A('CMA173683', 'Hinman B. Hurlbut', 'A white haired man in evening black sits facing us with papers and a small instrument in his hands.\nJohn Harrison Witt painted the portrait in the 1870s. Hurlbut was a Cleveland banker and collector, and the sober pose and direct look suit a public man.', [
+    sp(0.488, 0.261, 0.08, 'Face', 'A full moustache and level eyes give a composed and businesslike expression.'),
+    sp(0.369, 0.783, 0.09, 'Hands', 'The clasped hands hold folded papers, painted with more light than the dark suit.'),
+    sp(0.462, 0.48, 0.07, 'Shirt front', 'The bright white shirt and black tie lead the eye up to the face.'),
+], ['Cleveland Museum of Art: Hinman B. Hurlbut', 'https://clevelandart.org/art/1915.696'])
+A('CMA119705', 'A Volunteer of 1792', 'A young soldier in a cocked hat and red collared coat lifts his eyes, half lost in shadow.\nThomas Couture made this vivid study in 1848, a year of revolution in France, looking back to the volunteers who rallied to defend the first Republic. The rough, open brushwork leaves the canvas showing.', [
+    sp(0.341, 0.25, 0.09, 'Cocked hat', 'The broad dark hat merges with the background and casts the brow into shade.'),
+    sp(0.472, 0.501, 0.09, 'Upturned gaze', 'The light catches the nose, moustache and eyes as the young man looks upward.'),
+    sp(0.341, 0.72, 0.08, 'Red collar', "Quick strokes of scarlet and white sketch in the soldier's uniform."),
+], ['Cleveland Museum of Art: A Volunteer of 1792', 'https://clevelandart.org/art/1940.542'])
+A('CMA143141', 'Madame Case', "A woman's smiling face emerges from a haze of brown and cream, as if seen through soft mist.\nEugène Carrière painted it around 1901. His muted, nearly single colour manner lets features appear and dissolve, which gives the portrait a quiet, intimate feeling.", [
+    sp(0.479, 0.344, 0.1, 'Face', 'Gentle shading shapes the eyes and faint smile with very little outline.'),
+    sp(0.58, 0.803, 0.1, 'White blouse', 'Loose pale strokes dissolve the dress into the surrounding tones.'),
+    sp(0.176, 0.918, 0.07, 'Inscription', "The painter's signature and a dedication run across the lower left corner."),
+], ['Cleveland Museum of Art: Madame Case', 'https://clevelandart.org/art/1967.126'])
+A('CMA147505', 'Portrait of Franklin H. Delano', 'A man with great side whiskers glances over his shoulder, his dark coat melting into the background.\nEastman Johnson painted it around 1881. The textured, sweeping strokes and strong light on the bald head show an unusually free approach for a formal portrait.', [
+    sp(0.548, 0.24, 0.09, 'Head', 'Light models the forehead, nose and white whiskers in bold, thick paint.'),
+    sp(0.462, 0.668, 0.1, 'Dark coat', 'Scratched and brushed strokes suggest the cloth within the deep shadow.'),
+    sp(0.187, 0.783, 0.06, 'Hand', 'A pale touch at the left edge is all that shows of the hand.'),
+], ['Cleveland Museum of Art: Portrait of Franklin H. Delano', 'https://clevelandart.org/art/1973.236'])
+A('CMA97636', 'Mrs. Goss (The Woman in Fur)', 'A woman with looped dark hair and ringlets turns to face us, wrapped in a heavy brown fur cape.\nCaroline Ransom, who built a career as a portrait painter in Ohio and Washington, made this work in the 1850s. The direct gaze and plain backdrop give the sitter a commanding presence.', [
+    sp(0.479, 0.334, 0.08, 'Direct gaze', 'Clear eyes and a firm mouth meet the viewer without any softening.'),
+    sp(0.592, 0.428, 0.06, 'Ringlets', 'Tight curls hang beside the cheek below the smoothly parted hair.'),
+    sp(0.454, 0.751, 0.1, 'Fur cape', 'Soft brown fur spreads across the lower half and fills it with texture.'),
+], ['Cleveland Museum of Art: Mrs. Goss (The Woman in Fur)', 'https://clevelandart.org/art/1917.279'])
+A('CMA142018', 'Frederic W. Lincoln, Jr.', 'A bearded man sits at a desk with a pen in hand, lit strongly against a shadowed wall.\nJames Harvey Young painted this portrait, dated 1889, of Frederic Lincoln, a former mayor of Boston. The papers and writing things present him as a man of affairs interrupted at work.', [
+    sp(0.52, 0.271, 0.08, 'Face', 'A full dark beard frames a serious face turned slightly to one side.'),
+    sp(0.148, 0.814, 0.08, 'Papers', 'Letters and a hand holding a pen sit at the lower left corner.'),
+    sp(0.52, 0.668, 0.09, 'Waistcoat', 'A pale buttoned waistcoat shines between the edges of the black coat.'),
+], ['Cleveland Museum of Art: Frederic W. Lincoln, Jr.', 'https://clevelandart.org/art/1965.547'])
+A('CMA141640', 'Labrador Coast', 'Black storm clouds hang over a bleak pebbled shore where a beached hull lies and small figures walk.\nWilliam Bradford, who made voyages north to sketch Arctic waters, painted this view around 1860. A shaft of light on the clouds and two bright specks of clothing enliven the sombre coast.', [
+    sp(0.305, 0.205, 0.1, 'Storm sky', 'A heavy dark bank of cloud presses down on the hills and sea.'),
+    sp(0.264, 0.735, 0.08, 'Beached vessel', 'The dark hull rests on the stones at the edge of the water.'),
+    sp(0.492, 0.862, 0.06, 'Figures', 'Two tiny people in red and white show the scale of the empty shore.'),
+], ['Cleveland Museum of Art: Labrador Coast', 'https://clevelandart.org/art/1965.234'])
+A('CMA157244', 'Sarah Eliot Scoville', 'An older woman in a lace cap and broad lace collar sits in a green chair before a red drape.\nAsher B. Durand painted it in the 1830s, before he turned chiefly to landscape. The fine lace and the glossy brown dress are handled with the precision of an artist trained as an engraver.', [
+    sp(0.473, 0.198, 0.09, 'Lace cap', 'A sheer frilled cap surrounds the dark curls and calm face.'),
+    sp(0.42, 0.501, 0.09, 'Lace collar', 'The wide scalloped collar with its ribbon is picked out thread by thread.'),
+    sp(0.643, 0.939, 0.07, 'Resting hand', 'One hand hangs easily over the arm of the chair.'),
+], ['Cleveland Museum of Art: Sarah Eliot Scoville', 'https://clevelandart.org/art/1994.119'])
+A('CMA95262', 'The Mill', 'Cattle stand and rest in a shady meadow beside old thatched farm buildings under a fresh summer sky.\nÉmile van Marcke, a pupil of the animal painter Constant Troyon, dated this picture 1873. The patched red and white hide of the nearest cow catches the light and commands the scene.', [
+    sp(0.661, 0.724, 0.1, 'Red and white cow', 'The nearest animal turns its head toward us, its hide bright against the grass.'),
+    sp(0.814, 0.342, 0.09, 'Thatched roofs', 'Weathered old farm buildings stand half hidden among the trees at the right.'),
+    sp(0.173, 0.789, 0.08, 'Resting cow', 'A brown cow lies quietly in the shadow at the left.'),
+], ['Cleveland Museum of Art: The Mill', 'https://clevelandart.org/art/1916.1035'])
+A('CMA124991', 'Julia Hulbert Hubbard', 'A woman in a dark dress and lace collar sits before a teal evening sky, with water and trees behind her.\nThe painter of this American portrait is unknown. The frontal pose, smooth looped hair and sharply drawn features give it a still, almost photographic quality.', [
+    sp(0.542, 0.313, 0.08, 'Face', 'The sitter looks straight out, with evenly parted hair falling in ringlets.'),
+    sp(0.517, 0.511, 0.07, 'Collar and clasp', 'A white lace collar is fastened with a small rectangular clasp.'),
+    sp(0.113, 0.522, 0.08, 'Distant view', 'A glimpse of water and a gravel path opens at the left.'),
+], ['Cleveland Museum of Art: Julia Hulbert Hubbard', 'https://clevelandart.org/art/1946.432'])
+A('CMA139728', 'The Wood Chopper', 'A tall stand of trees rises from a sunny clearing, with rolling blue hills stretching far beyond.\nGeorge Inness painted this early landscape in 1849. Its careful detail and ordered space differ greatly from the hazy manner of his later years, and the small figures keep the trees impressively large.', [
+    sp(0.447, 0.344, 0.11, 'Tree group', 'A dense cluster of crowns forms the heart of the composition.'),
+    sp(0.488, 0.782, 0.06, 'Figures', 'Two small people in the clearing give a sense of scale.'),
+    sp(0.763, 0.602, 0.08, 'Far hills', 'Blue ridges fade into the distance under a cloudy sky.'),
+], ['Cleveland Museum of Art: The Wood Chopper', 'https://clevelandart.org/art/1963.501'])
+A('CMA117464', 'Portrait of a Woman (Mrs. Ann Hivlyn)', 'An elderly woman in a frilled white cap and striped grey dress sits in a red chair with a book on her lap.\nThe painter is not known; the portrait dates from about 1815. The delicate muslin and ribbons, and the pause in reading, make a sympathetic picture of old age.', [
+    sp(0.48, 0.271, 0.09, 'Face and cap', 'A ruffled white cap frames a lined, gentle face with a steady look.'),
+    sp(0.594, 0.887, 0.08, 'Book', 'The open volume rests on the knee, as if just set aside.'),
+    sp(0.101, 0.376, 0.08, 'Curtain and view', 'A red hanging parts to show a small cloudy landscape.'),
+], ['Cleveland Museum of Art: Portrait of a Woman (Mrs. Ann Hivlyn)', 'https://clevelandart.org/art/1938.129'])
+A('CMA119703', 'Banks of the Seine', 'A sandy towpath follows a calm, wide river past moored barges toward a small riverside town.\nThe picture was once linked to Eugène Boudin, but its painter has not been identified. Pale greens and hazy blues record an ordinary working day on the French waterway.', [
+    sp(0.142, 0.809, 0.08, 'Towpath', 'The bright track runs from the foreground toward the houses.'),
+    sp(0.437, 0.686, 0.07, 'Barges', 'Dark hulls and thin masts crowd the landing along the bank.'),
+    sp(0.712, 0.317, 0.1, 'Open sky', 'A broad, soft sky fills the upper half and lights the water.'),
+], ['Cleveland Museum of Art: Banks of the Seine', 'https://clevelandart.org/art/1940.540'])
+A('CMA150086', 'Portrait of a Young Man', 'A youth with curly hair turns his head to look over his shoulder, with a rust red scarf at his neck.\nThe French painter of this nineteenth century study is unknown. The plain dark ground and strong side light give the fleeting turn of the head an immediate, lifelike effect.', [
+    sp(0.387, 0.428, 0.09, 'Sidelong look', 'Wide eyes and flushed cheeks catch the light in a wary glance.'),
+    sp(0.516, 0.647, 0.08, 'Red scarf', 'A knotted scarf adds the one strong colour below the face.'),
+    sp(0.426, 0.23, 0.1, 'Curls', 'Thick dark curls are massed loosely against the plain, shadowed background.'),
+], ['Cleveland Museum of Art: Portrait of a Young Man', 'https://clevelandart.org/art/1980.290'])
+A('CMA99662', 'Over the Dunes, Cape Cod, Massachusetts', 'Smooth pale dunes slope away toward a thin band of blue sea under a light, cloudy sky.\nCharles Shackleton painted this view around 1919. With almost nothing but sand, shadow and tufts of grass, the picture relies on delicate shades of white, pink and lavender.', [
+    sp(0.325, 0.361, 0.12, 'Dune', 'A great rounded slope of sand fills the centre with subtle shadows.'),
+    sp(0.671, 0.208, 0.07, 'Sea', 'One narrow strip of deep blue marks the distant ocean.'),
+    sp(0.132, 0.777, 0.09, 'Dune grass', 'Sparse straw coloured tufts grow in the lower left corner.'),
+], ['Cleveland Museum of Art: Over the Dunes, Cape Cod, Massachusetts', 'https://clevelandart.org/art/1919.240'])
+A('CMA95284', 'Path Near the Pond of Vipers, Fontainebleau Forest', 'A rough track winds across open heath toward a scatter of wind shaped trees under a clouded sky.\nNarcisse Diaz de la Peña, one of the Barbizon painters who worked in Fontainebleau, made this in the 1860s. Sunlight breaks through to touch the path, rocks and russet leaves.', [
+    sp(0.753, 0.414, 0.09, 'Pines', 'Tall dark trees stand out sharply against the brightest part of the sky.'),
+    sp(0.315, 0.717, 0.06, 'Walker', 'A tiny figure on the path gives scale to the lonely heath.'),
+    sp(0.305, 0.179, 0.11, 'Clouds', 'Heavy grey cloud gathers over the plain and hints at rain.'),
+], ['Cleveland Museum of Art: Path Near the Pond of Vipers, Fontainebleau Forest', 'https://clevelandart.org/art/1916.1053'])
+A('CMA112831', 'Yellow Light', 'Feathery dark trees frame a small gleam of water under a wide sky glowing a muted gold.\nRalph Blakelock painted this work before 1905. He built up and worked over the surface so that the scene feels remembered and dreamlike more than observed.', [
+    sp(0.153, 0.589, 0.09, 'Trees', 'Clumps of lacy foliage rise in silhouette at the left.'),
+    sp(0.498, 0.739, 0.07, 'Water', 'A pale strip of water glints in the middle distance.'),
+    sp(0.488, 0.268, 0.11, 'Golden sky', 'A textured, warm sky fills most of the long canvas.'),
+], ['Cleveland Museum of Art: Yellow Light', 'https://clevelandart.org/art/1931.440'])
+A('CMA149422', 'The Wheat Field', 'A golden field glows under dark storm clouds while small figures bend to their harvest work.\nGeorge Inness painted it in the mid 1870s. The sharp contrast between the sunlit grain and the brooding hills gives an everyday task a sense of urgency before the rain.', [
+    sp(0.437, 0.892, 0.09, 'Harvesters', 'Tiny dark figures work their way through the ripe grain.'),
+    sp(0.407, 0.215, 0.11, 'Storm clouds', 'Heavy blue grey clouds roll low over the distant hills.'),
+    sp(0.671, 0.6, 0.08, 'Green trees', 'A band of fresh green divides the field from the darker distance.'),
+], ['Cleveland Museum of Art: The Wheat Field', 'https://clevelandart.org/art/1978.74'])
+A('CMA98440', 'Thomas Abthorpe Cooper', 'A man with dark curls sits in a black coat and ruffled white shirt, one finger pointing across his body.\nJohn Wesley Jarvis painted Cooper, a celebrated English born actor on the American stage, around 1810. The intent look and expressive hands suit a performer.', [
+    sp(0.562, 0.292, 0.08, 'Face', 'A strong brow and direct stare give the sitter a dramatic presence.'),
+    sp(0.534, 0.553, 0.08, 'Ruffled shirt', 'Frills of white linen cascade down the front of the dark coat.'),
+    sp(0.562, 0.803, 0.08, 'Gesture', 'The hand with its extended finger breaks the stillness of the pose.'),
+], ['Cleveland Museum of Art: Thomas Abthorpe Cooper', 'https://clevelandart.org/art/1918.173'])

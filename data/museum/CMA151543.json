@@ -1,0 +1,36 @@
+{
+ "id": "CMA151543",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1983.88",
+ "url": "https://clevelandart.org/art/1983.88",
+ "title": "Calligraphy and Painting Party",
+ "date": "1880",
+ "y0": 1880,
+ "y1": 1880,
+ "culture": [
+  "Japan, Meiji period (1868–1912)"
+ ],
+ "tech": "hanging scroll; ink and color on paper",
+ "cls": "Painting",
+ "dept": "Japanese Art",
+ "dim": "Painting only: 139 x 69 cm (54 3/4 x 27 3/16 in.); Including mounting: 221 x 97.5 cm (87 x 38 3/8 in.)",
+ "credit": "Purchase from the J. H. Wade Fund",
+ "creators": [
+  {
+   "description": "Kawanabe Kyōsai (Japanese, 1831–1889)",
+   "role": "artist",
+   "qualifier": null,
+   "birth_year": "1831",
+   "death_year": "1889"
+  },
+  {
+   "description": "Others (Japanese)",
+   "role": "artist",
+   "qualifier": "and",
+   "birth_year": null,
+   "death_year": null
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1983.88/1983.88_print.jpg"
+}
