@@ -1,0 +1,50 @@
+{
+ "id": "NGA532",
+ "src": "nga",
+ "museum": "National Gallery of Art",
+ "acc": "1939.1.388",
+ "url": "https://www.nga.gov/artworks/532-saint-lucretia",
+ "title": "Saint Lucretia",
+ "date": "c. 1520",
+ "y0": 1520,
+ "y1": 1520,
+ "culture": [
+  "Italian"
+ ],
+ "tech": "oil on panel",
+ "dept": "",
+ "tomb": "",
+ "dim": "overall (original panel): 51.8 x 40.7 x 1.2 cm (20 3/8 x 16 x 1/2 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.518,
+   "width": 0.40700000000000003
+  }
+ },
+ "desc": "This painting shows a woman seated outdoors, looking towards the right. She has a fair complexion, a round face, and dark brown hair styled back under a large gold headdress. She wears a pinkish-red gown with a green cloak or blanket around her skirts, and she holds a golden palm frond in one hand and points to an open book that rests on her knees with the other. She has a gold necklace or small collar around her neck and a halo of small golden dots around her head. The background on the left features a gray building in shadow, with a tall gray statue standing in a niche. The background on the right features green trees and distant blue buildings under a dark blue sky that is lighter at the horizon. The ground is covered with grass and small stones, and she sits on a flat gray surface.",
+ "prov": [
+  "Probably commissioned by Alfonso I d'Este, Duca di Ferrara. Cardinal Antonio Barberini [d.1671], Rome; by inheritance to Maffeo Barberini [d.1685], Principe di Palestrina, Rome; Ugo Ferraguti [1885-1938], Palazzo Rospigliosi, Rome; (Ferraguti sale, Galleria Tavazzi, Rome, 12-24 December 1932, no. 390). Dr. A. Porcella, Rome, by 1933. (Jacob M. Heimann, New York); sold 1938 to the Samuel H. Kress Foundation, New York; gift 1939 to NGA."
+ ],
+ "ins": [
+  "center right on parapet: S . LVCRETIA"
+ ],
+ "exh": [
+  "Pitture Ferrarese del Rinascimento, Ferrara, 1933, no. 197, repro.",
+  "Dosso Dossi: Court Painter in Renaissance Ferrara, Exhibit Halls, Palazzo dei Diamanti, Ferrara; The Metropolitan Museum of Art, New York; The J. Paul Getty Museum, Los Angeles, 1998-1999, no. 30a, repro. (shown only in New York and Los Angeles).",
+  "Lucrezia Borgia, Palazzo Bonacossi, Ferrara, 2002, no. 32, repro."
+ ],
+ "dyk": "",
+ "credit": "Samuel H. Kress Collection",
+ "creators": [
+  {
+   "description": "Dosso Dossi (1492–1542)",
+   "role": "painter",
+   "attr": "Dosso Dossi",
+   "birth_year": "1492",
+   "death_year": "1542"
+  }
+ ],
+ "img": "https://api.nga.gov/iiif/b0ca8e84-8b08-4d5a-aff5-d1089e143271/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": []
+}
