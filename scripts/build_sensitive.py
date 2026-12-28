@@ -36,6 +36,7 @@ ADD |= {"MET435965", "MET441353", "MET834308"}   # nudes: Corot Bacchante, Benja
 ADD |= {"MET13060", "MET436131"}   # nudes: Vedder Cup of Love, Degas Bather
 ADD |= {"MET435894", "MET437180", "MET816515", "MET816618", "MET670765", "MET436858", "MET438462", "MET817124", "MET665702", "MET437778", "MET435813"}   # nudes or violence: Chiari Bathsheba, Natoire Adam and Eve, Desubleo, Turchi, Cagnacci, Le Sueur Tamar, Navez Massacre, Mola Cain and Abel, Gandolfi Iphigenia, Teniers Judith, Brueghel underworld
 ADD |= {"MET436563"}   # blood and a fallen figure: Gozzoli Peter and Simon Magus
+ADD |= {"MET436191", "MET437184", "MET437306", "MET436423", "MET438559", "MET436890", "MET437633"}   # nudity or violence: Diaz Diana, Nattier, Pissarro, Fuseli, Heim, Lingelbach, Schalcken
 ADD |= {"CMA170046", "MIA54920"}   # Steinlen: severed heads; nude bather
 out = []
 for r in lib:
