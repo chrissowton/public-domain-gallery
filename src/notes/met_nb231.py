@@ -11,7 +11,7 @@ A('MET10509', 'Spanish Peaks, Southern Colorado, Late Afternoon',
    sp(0.41, 0.79, 0.05, 'Cattle at the water', 'Grazing animals no bigger than specks give the viewer a measure of how huge the plain and the mountain are.')])
 
 A('MET10590', 'Skating on the Wissahickon',
-  'Dozens of skaters glide across a frozen creek that winds between bare trees, while patches of snow cling to the banks and white clouds break up a blue sky. Groups in dark winter coats stand in the foreground, and the figures grow smaller toward a hazy distance.\nJohann Mengels Culverhouse painted this in 1875. The Wissahickon is a creek that runs through Philadelphia, and it was a favourite place for winter outings.',
+  'Dozens of skaters glide across a frozen creek that winds between bare trees, while patches of snow cling to the banks and white clouds break up a blue sky. Groups in dark winter coats stand in the foreground, and the figures grow smaller toward a hazy distance.\nJohan Mengels Culverhouse painted this in 1875. The Wissahickon is a creek that runs through Philadelphia, and it was a favourite place for winter outings.',
   [sp(0.83, 0.8, 0.07, 'Bustled skirts', 'The long, back-gathered skirts and trimmed jackets belong to 1870s fashion, which helps place the scene in time.'),
    sp(0.7, 0.62, 0.07, 'Skaters in the haze', 'Far down the ice the skaters shrink to little dark marks, and the mist around them gives the stream depth.')])
 
@@ -71,7 +71,7 @@ A('MET11758', 'Talking It Over',
    sp(0.48, 0.7, 0.07, 'Pumpkins and husks', 'The heap of orange pumpkins and the scattered corn show that the scene takes place at harvest time.')])
 
 A('MET11761', 'Office Board',
-  'Letters, a folded newspaper, a card, a photograph and a book are held on a wooden board by pink tape, all painted so exactly that they seem to be real objects. A paint palette hangs from a nail near the top, and a small piece of green sealing wax sits at the left edge.\nJohn F. Peto painted this in 1885. He specialised in trompe l\'oeil, a style of picture meant to fool the eye, and he often chose worn, ordinary objects.',
+  'Letters, a folded newspaper, a card, a photograph and a book are held on a wooden board by pink tape, all painted so exactly that they seem to be real objects. Dabs of leftover paint mark the board near the top, a length of string hangs from a nail, and a worn green card sits at the lower left.\nJohn F. Peto painted this in 1885. He specialised in trompe l\'oeil, a style of picture meant to fool the eye, and he often chose worn, ordinary objects.',
   [sp(0.2, 0.57, 0.08, 'Postcard and stamps', 'The card is marked with postal stamps, and its tiny lettering and cancellation marks are painted with great care.'),
    sp(0.5, 0.72, 0.1, 'The open book', 'A small printed picture inside the book is painted at a scale so tiny it reads as a real engraving.')])
 
@@ -131,7 +131,7 @@ A('MET11080', 'The Falls of Niagara',
    sp(0.18, 0.66, 0.09, 'Animals at the bank', 'Animals like these were often added by Hicks to scenes of wild places, and they were usually not part of the real site.')])
 
 A('MET10491', 'Bay and Harbor of New York from Bedlow\'s Island',
-  'A tall-masted ship under full sail glides across a still, green harbour while small sailboats dot the water beyond. A brick fort wall juts into the left of the picture with a flag flying behind it, and a low city skyline lies along the horizon beneath piles of golden cloud.\nEdmund C. Coates painted this around the 1850s. Bedloe\'s Island, now known as Liberty Island, was a military site at the time.',
+  'A tall-masted ship under full sail glides across a still, green harbour while small sailboats dot the water beyond. A brick fort wall juts into the left of the picture with a flag flying behind it, and a low city skyline lies along the horizon beneath piles of golden cloud.\nThe picture is attributed to Edmund C. Coates and dates from the 1850s. Bedloe\'s Island, now known as Liberty Island, was a military site at the time.',
   [sp(0.1, 0.82, 0.1, 'Fort wall', 'The star-shaped fort on the island, named Fort Wood, is the base on which the Statue of Liberty was later built.'),
    sp(0.65, 0.58, 0.1, 'Ship under sail', 'The ship is shown with every sail set, which is a proud sign of the busy harbour trade.')])
 
