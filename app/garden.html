@@ -131,6 +131,12 @@ const SP=[
 ["trop_fern","Tropical fern","","Foliage",{h:1.3},0,"Ferns reproduce with spores rather than seeds, a habit that predates flowering plants by hundreds of millions of years. Model by MozzarellaARC (CC BY)."],
 ["mango_a","Mango tree","Mangifera indica","Trees",{h:8},.6,"Mangoes have been cultivated in South Asia for about 4,000 years. A mature tree can crop for a century. Model by Jagobo (CC BY)."],
 ["mango_b","Mango tree","Mangifera indica","Trees",{h:7.5},.6,"Mangoes are related to cashews and pistachios, and the leaves are red when young. Model by Jagobo (CC BY)."],
+["african_olive","African olive","Olea europaea subsp. cuspidata","Trees",{h:6},.5,"A gnarled, evergreen relative of the Mediterranean olive that grows wild across southern Africa. Model by Valery.Li (CC BY)."],
+["euphorbia_tall","Candelabra tree","Euphorbia ingens","Succulents",{h:3.4},.3,"A tree-sized succulent whose upright arms look like a candelabra. Its milky sap is poisonous. Model by PlantCatalog (CC BY)."],
+["euphorbia_young","Young candelabra tree","Euphorbia ingens","Succulents",{h:.9},0,"A young candelabra euphorbia. It is not a cactus, though it looks like one: both evolved the same shape in different deserts. Model by PlantCatalog (CC BY)."],
+["cereus","Peruvian apple cactus","Cereus repandus","Succulents",{h:3},.25,"A tall columnar cactus from South America with night-blooming flowers and edible fruit. Model by matousekfoto (CC BY)."],
+["lily_odorata","Fragrant water lily","Nymphaea odorata","Water plants",{w:1.2},0,"The white flowers of this North American lily open in the morning and close by afternoon. Model by Valery.Li (CC BY).","float"],
+["lily_mat","Water lily mat","Nymphaea","Water plants",{w:3},0,"A drift of lily pads covering the surface, which shades the water and keeps algae down. Model by Tijerín Art Studio (CC BY).","float"],
 ["monstera_deliciosa","Swiss cheese plant","Monstera deliciosa","Foliage",{h:1.6},.2,"Its leaves develop their splits and holes as the plant matures, perhaps to let wind and light through. Potted model by Giora via Sketchfab (CC BY)."],
 ["pachira_aquatica_01","Money tree","Pachira aquatica","Trees",{s:1.4},.2,"A swamp tree of Central and South America. Its braided young trunks are sold as houseplants, and its seeds are edible."],
 ["quiver_tree_01","Quiver tree","Aloidendron dichotomum","Trees",{h:3.6},.3,"The San people hollowed its branches into arrow quivers. It is a giant aloe that stores water in its trunk."],
@@ -172,7 +178,7 @@ const GROUPS=["Trees","Palms & tropical","Water plants","Shrubs","Flowers","Grou
 /* models whose licence/creator asks them not to be re-uploaded live outside the repo: put hi/ and lo/ folders at EXT_BASE (default models/private/, or ?ext=https://your-host/path/ ) */
 const EXT=new Set(["monstera_deliciosa"]);
 const EXT_BASE=(()=>{let b=new URLSearchParams(location.search).get("ext")||"models/private/";return b.endsWith("/")?b:b+"/"})();
-const NOBOOST=new Set(["lilypads","hibiscus","succulent_a","succulent_b","succulent_c"]);
+const NOBOOST=new Set(["lilypads","hibiscus","succulent_a","succulent_b","succulent_c","lily_odorata","lily_mat"]);
 const SPI={};SP.forEach((s,i)=>SPI[s[0]]=i);
 const sp=k=>SPI[k];
 
@@ -707,6 +713,10 @@ function populate(){
   fill(["succulent_a","succulent_b","succulent_c"],R.rect(45,-32,60,-2),20,.9,1.3);
   fill(["hibiscus"],R.rect(-60,-32,-45,-2),10,.9,1.3);
   fill(["trop_monstera","trop_fern","jungle_plant","trop_banana","trop_palm"],R.rect(-60,-32,-45,-2),22,.9,1.3);
+  fill(["african_olive"],R.rect(-26,-31,26,-2),5,.9,1.15);
+  fill(["african_olive"],R.rect(-60,6,-47,70),2,.9,1.1);
+  fill(["euphorbia_tall","cereus"],R.rect(45,-32,60,-2),6,.9,1.2);
+  fill(["euphorbia_young"],R.rect(45,-32,60,-2),8,.9,1.3);
   fill(["royal_palm"],R.rect(-26,-31,26,-2),4,.9,1.1);
   fill(["coconut_palm"],R.rect(-52,55,-8,70),5,.9,1.1);
   fill(["mango_a","mango_b"],R.rect(-60,6,-47,70),4,.9,1.1);
@@ -727,7 +737,7 @@ function populate(){
   fill("p_treefern",lakeEll,10,.9,1.2);fill("p_treefern",R.rect(-60,6,-47,70),6,.9,1.2);
   fill("p_palm_dwarf",R.rect(-26,-31,26,-2),9,.9,1.2);
   const water=(key,n,dmin,dmax,y,s0,s1)=>{n=cnt(n);for(let i=0,t=0;i<n&&t<n*40;t++){const a=rnd()*6.283,d=Math.sqrt(rr(dmin*dmin,dmax*dmax)),x=LAKE.x+Math.cos(a)*d*LAKE.rx,z=LAKE.z+Math.sin(a)*d*LAKE.rz;if(inPath(x,z,.3))continue;put(key,x,z,rr(s0,s1),y===null?groundH(x,z):y);i++}};
-  water("p_waterlily",26,0,.82,WATER_Y+.02,.9,1.4);water("p_reeds",26,.86,1.06,null,.9,1.3);water("p_papyrus",12,.9,1.04,null,.9,1.2);water("lilypads",10,0,.8,WATER_Y+.02,.9,1.3);
+  water("p_waterlily",26,0,.82,WATER_Y+.02,.9,1.4);water("p_reeds",26,.86,1.06,null,.9,1.3);water("p_papyrus",12,.9,1.04,null,.9,1.2);water("lilypads",10,0,.8,WATER_Y+.02,.9,1.3);water("lily_odorata",8,0,.8,WATER_Y+.02,.9,1.3);water("lily_mat",5,0,.7,WATER_Y+.02,.9,1.2);
   for(const r of[PARTERRE[2],PARTERRE[3]])fill(["p_rose_red","p_rose_yellow"],R.rect(r[0]+.6,r[1]+.6,r[2]-.6,r[3]-.6),20,.95,1.3,()=>true);
 }
 
