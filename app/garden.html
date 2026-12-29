@@ -102,6 +102,16 @@ const SP=[
 ["island_tree_01","Spreading tree","","Trees",{h:6.5},.5,"A broad scanned shade tree: its wide crown is what makes the lawns of a Victorian garden feel cool in summer."],
 ["island_tree_02","Gnarled tree","","Trees",{h:5.5},.45,"Twisting multi-stemmed trunks like this were prized by Victorian designers for giving a landscape age."],
 ["tree_small_02","Young tree","","Trees",{h:5},.3,"A slender young tree, planted to fill gaps and replace older trees as they die."],
+["aloe_vera","Aloe vera","Aloe vera","Succulents",{h:.5},0,"A medicinal succulent from the Arabian Peninsula. The gel in its leaves has been used on burns and skin for thousands of years. Model by Visthétique (CC BY)."],
+["rubber_plant","Rubber plant","Ficus elastica","Foliage",{h:1.4},0,"A fig from South and Southeast Asia that was once tapped for latex. Today it is a classic houseplant with thick glossy leaves. Model by Visthétique (CC BY)."],
+["peace_lily","Peace lily","Spathiphyllum","Foliage",{h:1},0,"The white 'flower' is a leaf-like spathe around a spike of tiny true flowers. It is a rainforest-floor plant from the Americas. Model by Visthétique (CC BY)."],
+["shrub_green","Garden shrub","","Shrubs",{h:1.5},0,"A rounded leafy shrub, the kind a Victorian gardener clipped to give beds structure between the flowers. Model by Nicholas-3D (CC BY)."],
+["tree_autumn","Autumn tree","","Trees",{h:4.8},.4,"A tree in autumn colour. Leaves turn yellow when the green chlorophyll breaks down and reveals the pigments that were there all along. Model by Nicholas-3D (CC BY)."],
+["clover_patch","Clover","Trifolium","Ground cover",{w:.7},0,"Clover feeds bees and, with help from bacteria in its roots, fixes nitrogen into the soil. Victorian lawns were often full of it. Model by Studio Lab (CC BY)."],
+["potted_a","Potted shrub","","Foliage",{h:1.3},0,"A stylised potted plant, good for filling a glasshouse corner. Model by Nicholas-3D (CC BY)."],
+["potted_b","Potted palm","","Foliage",{h:1.8},0,"A stylised potted plant with upright leaves. Model by Nicholas-3D (CC BY)."],
+["potted_c","Potted fern","","Foliage",{h:1.3},0,"A stylised potted plant with a bushy crown. Model by Nicholas-3D (CC BY)."],
+["potted_d","Potted sapling","","Foliage",{h:1.8},0,"A stylised potted plant with a slim stem. Model by Nicholas-3D (CC BY)."],
 ["monstera_deliciosa","Swiss cheese plant","Monstera deliciosa","Foliage",{h:1.6},.2,"Its leaves develop their splits and holes as the plant matures, perhaps to let wind and light through. Potted model by Giora via Sketchfab (CC BY)."],
 ["pachira_aquatica_01","Money tree","Pachira aquatica","Trees",{s:1.4},.2,"A swamp tree of Central and South America. Its braided young trunks are sold as houseplants, and its seeds are edible."],
 ["quiver_tree_01","Quiver tree","Aloidendron dichotomum","Trees",{h:3.6},.3,"The San people hollowed its branches into arrow quivers. It is a giant aloe that stores water in its trunk."],
@@ -140,6 +150,9 @@ const SP=[
 ["p_rose_yellow","Yellow rose","Rosa","Shrubs",{s:1},0,"Truly yellow garden roses only arrived around 1900, when breeders crossed roses with the Persian yellow."]
 ];
 const GROUPS=["Trees","Palms & tropical","Water plants","Shrubs","Flowers","Ground cover","Foliage","Succulents"];
+/* models whose licence/creator asks them not to be re-uploaded live outside the repo: put hi/ and lo/ folders at EXT_BASE (default models/private/, or ?ext=https://your-host/path/ ) */
+const EXT=new Set(["monstera_deliciosa"]);
+const EXT_BASE=(()=>{let b=new URLSearchParams(location.search).get("ext")||"models/private/";return b.endsWith("/")?b:b+"/"})();
 const SPI={};SP.forEach((s,i)=>SPI[s[0]]=i);
 const sp=k=>SPI[k];
 
@@ -544,7 +557,7 @@ function loadSpecies(i,q,store){
   const s=SP[i],file=s[0];
   if(PROC[file]){const parts=PROC[file](q==='hi');const box=new THREE.Box3();parts.forEach(p=>{p.geo.computeBoundingBox();box.union(p.geo.boundingBox)});const size=box.getSize(new THREE.Vector3());
     store[file]={parts,size,k:1,hgt:size.y,rad:Math.max(size.x,size.z)/2,tree:s[5]>0,tr:s[5],i};loaded++;$("pbar").style.width=(loaded/(SP.length*(HI?2:1))*100)+"%";return Promise.resolve()}
-  return new Promise(res=>gltf.load("models/garden/"+q+"/"+file+".glb",g=>{
+  return new Promise(res=>gltf.load((EXT.has(file)?EXT_BASE:"models/garden/")+q+"/"+file+".glb",g=>{
     g.scene.updateMatrixWorld(true);const box=new THREE.Box3().setFromObject(g.scene),c=box.getCenter(new THREE.Vector3()),size=box.getSize(new THREE.Vector3());
     const off=new THREE.Matrix4().makeTranslation(-c.x,-box.min.y,-c.z),parts=[];
     g.scene.traverse(o=>{if(!o.isMesh)return;const mt=o.material;mt.side=THREE.DoubleSide;
@@ -570,7 +583,7 @@ function fill(keys,reg,n,s0,s1,ok){
 const bedFill=(b,recipe)=>{for(const [key,n,s0,s1] of recipe){const nn=cnt(n);for(let i=0;i<nn;i++){const a=rnd()*6.283,d=Math.sqrt(rnd())*(b.r-.45);put(key,b.x+Math.cos(a)*d,b.z+Math.sin(a)*d,rr(s0,s1),b.y+.33)}}};
 function populate(){
   /* inside the great glasshouse */
-  const tropical=[["anthurium_botany_01",5,1,1.4],["calathea_orbifolia_01",5,1,1.4],["fern_02",6,1,1.5],["pachira_aquatica_01",1,1.1,1.5],["monstera_deliciosa",3,1,1.2]];
+  const tropical=[["anthurium_botany_01",5,1,1.4],["calathea_orbifolia_01",5,1,1.4],["fern_02",6,1,1.5],["pachira_aquatica_01",1,1.1,1.5],["monstera_deliciosa",3,1,1.2],["peace_lily",3,1,1.2],["rubber_plant",1,1,1.2]];
   BEDS.forEach((b,i)=>{
     if(b.y>6) {
       const nave=Math.abs(b.x)<8;
@@ -578,7 +591,7 @@ function populate(){
       else if(nave) bedFill(b,[["quiver_tree_02",(i%2)?1:0,1,1.3],...tropical]);
       else bedFill(b,[["fern_02",7,1.1,1.6],["calathea_orbifolia_01",5,1,1.4],["anthurium_botany_01",5,1,1.4],["periwinkle_plant",4,1,1.4]]);
     } else if(b.x<0) bedFill(b,[["searsia_lucida",1,.9,1.2],["didelta_spinosa",1,.8,1],["wild_rooibos_bush",3,1,1.4],["flower_gazania",3,1,1.4],["flower_heliophila",3,1,1.4],["quiver_tree_01",(i%2)?1:0,.8,1.1]]);
-    else bedFill(b,[["cheiridopsis_succulent",5,1,1.4],["crystalline_iceplant",5,1,1.4],["leipoldtia_schultzei",5,1,1.4],["quiver_tree_01",(i%2)?0:1,.8,1.1],["flower_empodium",3,1,1.4]]);
+    else bedFill(b,[["cheiridopsis_succulent",5,1,1.4],["crystalline_iceplant",5,1,1.4],["leipoldtia_schultzei",5,1,1.4],["quiver_tree_01",(i%2)?0:1,.8,1.1],["flower_empodium",3,1,1.4],["aloe_vera",3,1,1.4]]);
   });
   /* lower garden: avenue */
   for(let z=66;z>=14;z-=9){for(const s of[-1,1]){put(z%27===0?"jacaranda_tree":"island_tree_01",s*10.5,z+rr(-1,1),rr(.9,1.1))}}
@@ -607,12 +620,17 @@ function populate(){
   fill(["island_tree_01","island_tree_02","tree_small_02"],R.rect(-26,-31,-10,-2),6,.85,1.1);
   fill(["island_tree_01","island_tree_02","tree_small_02"],R.rect(10,-31,26,-2),6,.85,1.1);
   fill(["grass_medium_02","shrub_sorrel_01"],R.rect(-26,-31,26,-2),60,1,1.5);
+  fill(["shrub_green"],R.rect(-26,-31,26,-2),14,.9,1.3);
+  fill(["tree_autumn"],R.rect(-26,-31,26,-2),4,.9,1.1);
+  fill(["clover_patch"],R.rect(-9,12,9,70),70,1,1.6);
   /* upper terrace */
   for(const s of[-1,1]){put("quiver_tree_02",s*4.5,-34,1,heightAt(s*4.5,-34));}
   for(const x of[-26,26])put("jacaranda_tree",x,-36.5,.8);
   fill(["island_tree_01","island_tree_02","tree_small_02"],R.rect(-60,-75,-28,-33),18,.9,1.2);
   fill(["island_tree_01","island_tree_02","tree_small_02"],R.rect(28,-75,60,-33),18,.9,1.2);
   fill(["island_tree_01","island_tree_02"],R.rect(-30,-76,30,-71),8,.9,1.2);
+  fill(["tree_autumn"],R.rect(-60,-75,60,-40),8,.9,1.2);
+  fill(["shrub_green"],R.rect(-60,-75,60,-40),20,.9,1.3);
   fill(["fern_02","celandine_01","grass_medium_02","flower_ursinia"],R.rect(-60,-75,60,-34),110,1,1.6);
   /* tree belt just outside the walls, seen above the wall tops */
   for(let i=0,n=cnt(70);i<n;i++){const side=(rnd()*4)|0;let x,z;
@@ -779,7 +797,7 @@ let thumbs=[];
 function buildPalette(){
   const tabs=$("tabs");tabs.innerHTML="";let cur=GROUPS[0];
   const render=()=>{[...tabs.children].forEach(b=>b.classList.toggle("on",b.dataset.g===cur));const ch=$("chips");ch.innerHTML="";
-    SP.forEach((s,i)=>{if(s[3]!==cur)return;const b=document.createElement("button");b.className="chip"+(i===selSp?" sel":"");const im=document.createElement("img");im.src=thumbs[i]||"";b.appendChild(im);const t=document.createElement("div");t.textContent=s[1];b.appendChild(t);
+    SP.forEach((s,i)=>{if(s[3]!==cur)return;if(!SPD[s[0]]||!SPD[s[0]].parts.length)return;const b=document.createElement("button");b.className="chip"+(i===selSp?" sel":"");const im=document.createElement("img");im.src=thumbs[i]||"";b.appendChild(im);const t=document.createElement("div");t.textContent=s[1];b.appendChild(t);
       b.onclick=()=>{selSp=i;setGhost();showSel();[...ch.children].forEach(c=>c.classList.remove("sel"));b.classList.add("sel")};ch.appendChild(b)})};
   cur=SP[selSp][3];GROUPS.forEach(g=>{const b=document.createElement("button");b.className="btn";b.textContent=g;b.dataset.g=g;b.onclick=()=>{cur=g;render()};tabs.appendChild(b)});
   render();showSel();
