@@ -102,6 +102,7 @@ const SP=[
 ["island_tree_01","Spreading tree","","Trees",{h:6.5},.5,"A broad scanned shade tree: its wide crown is what makes the lawns of a Victorian garden feel cool in summer."],
 ["island_tree_02","Gnarled tree","","Trees",{h:5.5},.45,"Twisting multi-stemmed trunks like this were prized by Victorian designers for giving a landscape age."],
 ["tree_small_02","Young tree","","Trees",{h:5},.3,"A slender young tree, planted to fill gaps and replace older trees as they die."],
+["monstera_deliciosa","Swiss cheese plant","Monstera deliciosa","Foliage",{h:1.6},.2,"Its leaves develop their splits and holes as the plant matures, perhaps to let wind and light through. Potted model by Giora via Sketchfab (CC BY)."],
 ["pachira_aquatica_01","Money tree","Pachira aquatica","Trees",{s:1.4},.2,"A swamp tree of Central and South America. Its braided young trunks are sold as houseplants, and its seeds are edible."],
 ["quiver_tree_01","Quiver tree","Aloidendron dichotomum","Trees",{h:3.6},.3,"The San people hollowed its branches into arrow quivers. It is a giant aloe that stores water in its trunk."],
 ["quiver_tree_02","Cape aloe","Aloidendron","Trees",{h:3.2},.35,"A tree aloe with a stout trunk and a crown of fleshy rosettes, standing in for the palms of a Victorian palm house."],
@@ -569,7 +570,7 @@ function fill(keys,reg,n,s0,s1,ok){
 const bedFill=(b,recipe)=>{for(const [key,n,s0,s1] of recipe){const nn=cnt(n);for(let i=0;i<nn;i++){const a=rnd()*6.283,d=Math.sqrt(rnd())*(b.r-.45);put(key,b.x+Math.cos(a)*d,b.z+Math.sin(a)*d,rr(s0,s1),b.y+.33)}}};
 function populate(){
   /* inside the great glasshouse */
-  const tropical=[["anthurium_botany_01",5,1,1.4],["calathea_orbifolia_01",5,1,1.4],["fern_02",6,1,1.5],["pachira_aquatica_01",1,1.1,1.5]];
+  const tropical=[["anthurium_botany_01",5,1,1.4],["calathea_orbifolia_01",5,1,1.4],["fern_02",6,1,1.5],["pachira_aquatica_01",1,1.1,1.5],["monstera_deliciosa",3,1,1.2]];
   BEDS.forEach((b,i)=>{
     if(b.y>6) {
       const nave=Math.abs(b.x)<8;
