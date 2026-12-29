@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>The Glasshouse · Make Your Own Gallery</title>
+<meta name="description" content="A walkable botanical glasshouse prototype: seven plants, each with a name tag and a short fact.">
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%;overflow:hidden;background:#0f1d16;color:#f2f5ee;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;touch-action:none;user-select:none;-webkit-user-select:none}
+canvas{display:block;width:100%;height:100%}
+#hud{position:fixed;inset:0;pointer-events:none}
+.pill{position:absolute;background:rgba(14,28,20,.72);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.14);border-radius:999px;padding:8px 14px;font-size:14px;pointer-events:auto}
+#back{top:max(12px,env(safe-area-inset-top));left:12px;color:#f2f5ee;text-decoration:none}
+#count{top:max(12px,env(safe-area-inset-top));right:12px;font-variant-numeric:tabular-nums}
+#hint{bottom:max(14px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);font-size:13px;opacity:.85;white-space:nowrap;pointer-events:none;transition:opacity .6s}
+#card{position:absolute;left:18px;bottom:max(18px,env(safe-area-inset-bottom));width:min(380px,calc(100vw - 36px));background:rgba(250,248,240,.96);color:#1c2a20;border-radius:16px;padding:16px 18px 18px;box-shadow:0 10px 40px rgba(0,0,0,.35);transform:translateY(24px);opacity:0;transition:opacity .25s,transform .25s;pointer-events:none}
+#card.on{opacity:1;transform:none}
+#card h2{margin:0;font:600 22px/1.15 Georgia,"Times New Roman",serif}
+#card .latin{font-style:italic;color:#4b6a55;margin:2px 0 8px;font-size:14px}
+#card .origin{display:inline-block;background:#dfead9;color:#2a4a33;border-radius:999px;padding:2px 10px;font-size:12px;margin-bottom:8px}
+#card p{margin:0;font-size:15px;line-height:1.45}
+#intro{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 50% 40%,rgba(20,48,32,.78),rgba(8,18,12,.94));z-index:5;padding:20px}
+#intro .box{max-width:460px;text-align:center}
+#intro h1{font:600 38px/1.1 Georgia,serif;margin:0 0 10px}
+#intro p{margin:0 0 20px;line-height:1.5;opacity:.9}
+#intro button{font:600 17px system-ui;background:#9ad26a;color:#10230f;border:0;border-radius:999px;padding:14px 30px;cursor:pointer}
+#intro small{display:block;margin-top:16px;opacity:.65;font-size:13px}
+#stick,#knob{position:absolute;border-radius:50%;display:none}
+body.touch #stick{display:block;left:28px;bottom:max(34px,env(safe-area-inset-bottom));width:116px;height:116px;background:rgba(255,255,255,.1);border:2px solid rgba(255,255,255,.28)}
+body.touch #knob{display:block;width:52px;height:52px;background:rgba(255,255,255,.4);left:60px;bottom:max(66px,calc(env(safe-area-inset-bottom) + 32px))}
+body.touch #card{left:50%;transform:translate(-50%,24px);bottom:auto;top:max(58px,calc(env(safe-area-inset-top) + 50px));width:calc(100vw - 24px)}
+body.touch #card.on{transform:translate(-50%,0)}
+body.touch #card p{font-size:14px}
+@media (max-width:640px){#intro h1{font-size:30px}}
+</style>
+</head>
+<body>
+<div id="hud">
+  <a class="pill" id="back" href="index.html">← Gallery</a>
+  <div class="pill" id="count">Plants found 0 / 7</div>
+  <div id="card"><h2 id="cn"></h2><div class="latin" id="cl"></div><span class="origin" id="co"></span><p id="cf"></p></div>
+  <div class="pill" id="hint">Walk up to a name tag to meet the plant</div>
+  <div id="stick"></div><div id="knob"></div>
+</div>
+<div id="intro"><div class="box">
+  <h1>The Glasshouse</h1>
+  <p>A small walkable botanical house with seven plants to meet. Stroll the central path and stop at each name tag for a short story.</p>
+  <button id="go">Step inside</button>
+  <small id="how"></small>
+</div></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+(function(){
+"use strict";
+const IS_TOUCH=matchMedia("(pointer:coarse)").matches||"ontouchstart" in window;
+if(IS_TOUCH)document.body.classList.add("touch");
+document.getElementById("how").textContent=IS_TOUCH?"Left thumb to walk, drag anywhere else to look around.":"W A S D or arrow keys to walk. Drag with the mouse (or click to capture it) to look around.";
+
+/* ---------- plant facts ---------- */
+const PLANTS=[
+{key:"monstera",name:"Swiss cheese plant",latin:"Monstera deliciosa",origin:"Southern Mexico to Panama",fact:"The splits and holes in its leaves may let wind pass and light reach the leaves below. The fruit takes about a year to ripen and tastes like pineapple and banana, but unripe fruit stings the mouth."},
+{key:"fern",name:"Boston fern",latin:"Nephrolepis exaltata 'Bostoniensis'",origin:"Garden form of a tropical sword fern",fact:"This variety turned up in a shipment of ferns sent to Boston in the 1890s and became a Victorian parlour favourite. Ferns have no flowers or seeds; they spread by dust-like spores."},
+{key:"palm",name:"Kentia palm",latin:"Howea forsteriana",origin:"Lord Howe Island, Australia",fact:"It grows wild only on one small Pacific island. The Victorians prized it because it copes with dim, draughty rooms, which is why you still find it in hotel lobbies."},
+{key:"banana",name:"Banana",latin:"Musa",origin:"South-east Asia",fact:"A banana is a giant herb, not a tree: the 'trunk' is tightly rolled leaf bases. The Cavendish banana was named after the Duke of Devonshire, whose gardener Joseph Paxton grew it in the greenhouses at Chatsworth."},
+{key:"agave",name:"Century plant",latin:"Agave americana",origin:"Mexico and the southern USA",fact:"It does not really take a century, but it may take decades to flower. It blooms once on a stalk up to several metres tall, then the main rosette dies, leaving young plants at its base."},
+{key:"cactus",name:"Golden barrel cactus",latin:"Echinocactus grusonii",origin:"Central Mexico",fact:"The deep ribs work like a concertina: the cactus swells after rain and shrinks in drought without splitting. It is common in gardens but rare in the wild."},
+{key:"snake",name:"Snake plant",latin:"Dracaena trifasciata",origin:"West Africa",fact:"Once called Sansevieria, it opens its leaf pores at night rather than by day, which saves water in dry places. Its tough leaf fibres have been used to make rope and bowstrings."}
+];
+
+/* ---------- renderer / scene ---------- */
+const W=16,L=40,WALL=3.6,PEAK=0.55;
+const renderer=new THREE.WebGLRenderer({antialias:!IS_TOUCH,powerPreference:"high-performance"});
+renderer.setPixelRatio(Math.min(devicePixelRatio||1,IS_TOUCH?1.5:2));
+renderer.outputEncoding=THREE.sRGBEncoding;
+document.body.insertBefore(renderer.domElement,document.body.firstChild);
+const scene=new THREE.Scene();
+scene.fog=new THREE.FogExp2(0xb9d6c4,0.014);
+const camera=new THREE.PerspectiveCamera(70,1,0.1,300);
+camera.rotation.order="YXZ";
+
+function canvasTex(w,h,draw,repeat){const c=document.createElement("canvas");c.width=w;c.height=h;draw(c.getContext("2d"),w,h);const t=new THREE.CanvasTexture(c);t.encoding=THREE.sRGBEncoding;t.anisotropy=4;return t}
+
+/* sky */
+const sky=new THREE.Mesh(new THREE.SphereGeometry(200,24,12),new THREE.MeshBasicMaterial({fog:false,side:THREE.BackSide,map:canvasTex(8,256,(g,w,h)=>{const gr=g.createLinearGradient(0,0,0,h);gr.addColorStop(0,"#5d9fd8");gr.addColorStop(.55,"#b8dcf0");gr.addColorStop(.72,"#e6efe4");gr.addColorStop(1,"#a9c79a");g.fillStyle=gr;g.fillRect(0,0,w,h)})}));
+scene.add(sky);
+const sunDisc=new THREE.Sprite(new THREE.SpriteMaterial({fog:false,transparent:true,depthWrite:false,map:canvasTex(128,128,(g,w,h)=>{const r=g.createRadialGradient(64,64,0,64,64,64);r.addColorStop(0,"rgba(255,250,225,1)");r.addColorStop(.2,"rgba(255,244,200,.8)");r.addColorStop(1,"rgba(255,240,190,0)");g.fillStyle=r;g.fillRect(0,0,w,h)})}));
+sunDisc.scale.set(70,70,1);sunDisc.position.set(-60,110,-90);scene.add(sunDisc);
+
+/* lights */
+scene.add(new THREE.HemisphereLight(0xdff0ff,0x6f6347,0.95));
+const sun=new THREE.DirectionalLight(0xfff0d0,1.05);sun.position.set(-8,20,6);scene.add(sun);
+
+/* seeded random */
+let seed=7;const rnd=()=>{seed=(seed*16807)%2147483647;return(seed-1)/2147483646};
+const rr=(a,b)=>a+(b-a)*rnd();
+
+/* ---------- geometry helpers ---------- */
+function blade(o){
+  const len=o.len,wid=o.wid,segL=o.segL||6,wfn=o.wfn||(()=>1),fold=o.fold||0;
+  const c0=new THREE.Color(o.c0),c1=new THREE.Color(o.c1),cm=o.cm?new THREE.Color(o.cm):null,ce=o.ce?new THREE.Color(o.ce):null;
+  const pos=[],uv=[],col=[],idx=[];let y=0,z=0,th=o.a0||0;const ds=len/segL;
+  for(let i=0;i<=segL;i++){
+    const v=i/segL;if(i>0){th+=(o.bend||0)/segL;y+=Math.cos(th)*ds;z+=Math.sin(th)*ds}
+    const ny=-Math.sin(th),nz=Math.cos(th);const w=wid*0.5*wfn(v);
+    for(let k=0;k<3;k++){
+      const u=(k-1);const f=k===1?fold*wid:0;
+      pos.push(u*w,y+ny*f,z+nz*f);uv.push((u+1)/2,v);
+      const base=c0.clone().lerp(c1,v);
+      if(k===1&&cm)base.lerp(cm,.6);if(k!==1&&ce)base.lerp(ce,.7);
+      base.convertSRGBToLinear();col.push(base.r,base.g,base.b);
+    }
+  }
+  for(let i=0;i<segL;i++){for(let k=0;k<2;k++){const a=i*3+k,b=a+1,c=a+3,d=a+4;idx.push(a,c,b,b,c,d)}}
+  const g=new THREE.BufferGeometry();
+  g.setAttribute("position",new THREE.Float32BufferAttribute(pos,3));
+  g.setAttribute("uv",new THREE.Float32BufferAttribute(uv,2));
+  g.setAttribute("color",new THREE.Float32BufferAttribute(col,3));
+  g.setIndex(idx);g.computeVertexNormals();
+  g.userData.end={y,z,th};
+  return g;
+}
+function merge(parts){
+  const P=[],N=[],U=[],C=[],I=[];let off=0;
+  const v=new THREE.Vector3(),nm=new THREE.Matrix3();
+  for(const {g,m} of parts){
+    const p=g.attributes.position,n=g.attributes.normal,u=g.attributes.uv,c=g.attributes.color;
+    nm.getNormalMatrix(m);
+    for(let i=0;i<p.count;i++){
+      v.fromBufferAttribute(p,i).applyMatrix4(m);P.push(v.x,v.y,v.z);
+      v.fromBufferAttribute(n,i).applyMatrix3(nm).normalize();N.push(v.x,v.y,v.z);
+      U.push(u?u.getX(i):0,u?u.getY(i):0);
+      if(c)C.push(c.getX(i),c.getY(i),c.getZ(i));else C.push(1,1,1);
+    }
+    const ix=g.index;for(let i=0;i<ix.count;i++)I.push(ix.getX(i)+off);off+=p.count;
+  }
+  const g=new THREE.BufferGeometry();
+  g.setAttribute("position",new THREE.Float32BufferAttribute(P,3));
+  g.setAttribute("normal",new THREE.Float32BufferAttribute(N,3));
+  g.setAttribute("uv",new THREE.Float32BufferAttribute(U,2));
+  g.setAttribute("color",new THREE.Float32BufferAttribute(C,3));
+  g.setIndex(I);return g;
+}
+const M4=(x,y,z,ry,s,rx)=>{const m=new THREE.Matrix4().makeTranslation(x,y,z);m.multiply(new THREE.Matrix4().makeRotationY(ry||0));if(rx)m.multiply(new THREE.Matrix4().makeRotationX(rx));if(s)m.multiply(new THREE.Matrix4().makeScale(s,s,s));return m};
+function colorize(g,fn){const p=g.attributes.position,n=p.count,a=new Float32Array(n*3);const c=new THREE.Color();for(let i=0;i<n;i++){fn(c,p.getX(i),p.getY(i),p.getZ(i),i);c.convertSRGBToLinear();a[i*3]=c.r;a[i*3+1]=c.g;a[i*3+2]=c.b}g.setAttribute("color",new THREE.BufferAttribute(a,3));return g}
+
+/* ---------- textures drawn in code (no downloads) ---------- */
+const frondTex=canvasTex(128,512,(g,w,h)=>{
+  g.clearRect(0,0,w,h);g.strokeStyle="#9bb08f";g.lineWidth=5;g.beginPath();g.moveTo(w/2,h);g.lineTo(w/2,4);g.stroke();
+  g.fillStyle="#ffffff";
+  const n=26;
+  for(let i=0;i<n;i++){
+    const t=i/(n-1),y=h-24-t*(h-34),len=(w*0.5-4)*Math.sin(Math.PI*Math.min(1,0.12+t*0.95))*(1-0.25*t);
+    for(const s of[-1,1]){g.save();g.translate(w/2,y);g.rotate(s*(-1.15+t*0.35));g.beginPath();g.ellipse(0,-len*0.5*0+0,len*.5+2,5.5,0,0,Math.PI*2);g.translate(0,0);g.restore();
+      g.save();g.translate(w/2,y);g.rotate(s*(1.2-t*0.45)-Math.PI/2);g.beginPath();g.ellipse(len*.5,0,len*.5,5.2,0,0,Math.PI*2);g.fill();g.restore()}
+  }
+});
+const monsteraTex=canvasTex(256,256,(g,w,h)=>{
+  g.clearRect(0,0,w,h);g.fillStyle="#ffffff";g.beginPath();g.moveTo(128,6);
+  g.bezierCurveTo(215,34,268,150,170,250);g.quadraticCurveTo(140,236,128,206);g.quadraticCurveTo(116,236,86,250);g.bezierCurveTo(-12,150,41,34,128,6);g.fill();
+  g.globalCompositeOperation="destination-out";
+  for(const s of[-1,1])for(let k=0;k<4;k++){const ya=52+k*40;g.beginPath();g.moveTo(128+s*34,ya+14);g.lineTo(128+s*150,ya-10);g.lineTo(128+s*150,ya+16);g.closePath();g.fill()}
+  for(const s of[-1,1])for(let k=0;k<3;k++){g.beginPath();g.ellipse(128+s*30,86+k*44,6,10,0,0,Math.PI*2);g.fill()}
+  g.globalCompositeOperation="source-atop";g.strokeStyle="#bcd9b0";g.lineWidth=4;g.beginPath();g.moveTo(128,210);g.lineTo(128,10);g.stroke();
+});
+const matOpaque=new THREE.MeshLambertMaterial({vertexColors:true,side:THREE.DoubleSide});
+const matFrond=new THREE.MeshLambertMaterial({vertexColors:true,side:THREE.DoubleSide,map:frondTex,alphaTest:.5});
+const matMonstera=new THREE.MeshLambertMaterial({vertexColors:true,side:THREE.DoubleSide,map:monsteraTex,alphaTest:.5});
+
+/* ---------- plant models: [{geo,mat}] built once, then instanced ---------- */
+function buildMonstera(){
+  const stalks=[],leaves=[];
+  for(let k=0;k<9;k++){
+    const phi=k*2.4,r=0.4+(k%5)*0.12,s=0.9+0.12*(k%4);
+    const pet=blade({len:0.85*s+r,wid:0.04,a0:0.12+0.05*(k%3),bend:0.35,segL:4,c0:"#4c7a2c",c1:"#6aa043"});
+    const e=pet.userData.end;
+    const lf=blade({len:0.62*s,wid:0.58*s,a0:e.th+0.9,bend:0.9,segL:5,fold:0.12,c0:"#1f5a24",c1:"#3f8b36",cm:"#6fb060"});
+    const m=M4(0,0,0,phi);stalks.push({g:pet,m});
+    leaves.push({g:lf,m:m.clone().multiply(M4(0,e.y,e.z,0))});
+  }
+  return[{geo:merge(stalks),mat:matOpaque},{geo:merge(leaves),mat:matMonstera}];
+}
+function frondSet(n,o){
+  const f=[];
+  for(let k=0;k<n;k++){
+    const t=k/n,phi=k*2.4+rnd()*.4;
+    const b=blade({len:o.len*rr(.8,1.15),wid:o.wid,a0:o.a0+rr(-.1,.25),bend:o.bend*rr(.8,1.2),segL:7,fold:.08,c0:o.c0,c1:o.c1});
+    f.push({g:b,m:M4(o.x||0,o.y||0,o.z||0,phi)});
+  }
+  return f;
+}
+function buildFern(){return[{geo:merge(frondSet(20,{len:.95,wid:.3,a0:.55,bend:1.2,c0:"#2d6b2c",c1:"#5da63f"})),mat:matFrond}]}
+function buildPalm(){
+  const trunks=[],fr=[];
+  [[0,0,1.9],[.38,.1,1.5],[-.3,-.25,1.3]].forEach(([x,z,h],i)=>{
+    const t=new THREE.CylinderGeometry(.05,.075,h,6);t.translate(0,h/2,0);
+    colorize(t,(c,px,py)=>c.set("#8a7f55").lerp(new THREE.Color("#5f6a3a"),py/h));
+    trunks.push({g:t,m:M4(x,0,z,0)});
+    for(let k=0;k<7;k++){
+      const b=blade({len:1.5,wid:.5,a0:.35+k*.1,bend:1.45,segL:7,fold:.1,c0:"#2a6a35",c1:"#58a04a"});
+      fr.push({g:b,m:M4(x,h-.05,z,k*2.4+i)});
+    }
+  });
+  return[{geo:merge(trunks),mat:matOpaque},{geo:merge(fr),mat:matFrond}];
+}
+function buildBanana(){
+  const stem=new THREE.CylinderGeometry(.13,.22,2.3,8);stem.translate(0,1.15,0);
+  colorize(stem,(c,x,y)=>c.set("#c4d28c").lerp(new THREE.Color("#8ea05a"),y/2.3));
+  const leaves=[];
+  for(let k=0;k<8;k++){
+    const b=blade({len:2.1,wid:.75,a0:.25+k*.05,bend:1.7,segL:8,fold:.1,c0:"#2c7a2a",c1:"#56a838",cm:"#a8d178",wfn:v=>0.45+0.55*Math.sin(Math.PI*Math.min(1,.12+v*.95))});
+    leaves.push({g:b,m:M4(0,2.15,0,k*2.4)});
+  }
+  return[{geo:merge([{g:stem,m:new THREE.Matrix4()}]),mat:matOpaque},{geo:merge(leaves),mat:matOpaque}];
+}
+function buildAgave(){
+  const f=[];
+  for(let k=0;k<16;k++){
+    const t=k/15;
+    const b=blade({len:.85-.15*t,wid:.2,a0:.15+t*1.0,bend:.5+t*.4,segL:6,fold:.15,wfn:v=>Math.pow(Math.sin(Math.PI*(0.12+v*.88)),.55),c0:"#4c7e6a",c1:"#86b5a0",ce:"#c6d2a0"});
+    f.push({g:b,m:M4(0,.03*k,0,k*2.4)});
+  }
+  return[{geo:merge(f),mat:matOpaque}];
+}
+function buildCactus(){
+  const g=new THREE.SphereGeometry(.5,28,16);const p=g.attributes.position;const ribs=14;
+  colorize(g,(c,x,y,z,i)=>{const a=Math.atan2(z,x),rib=Math.pow(Math.abs(Math.cos(a*ribs/2)),.5);const f=1+.1*(rib-1)*1.0;
+    p.setXYZ(i,x*f,y*.82,z*f);c.set("#3f7a35").lerp(new THREE.Color("#d8c75a"),Math.pow(rib,6)*.75).lerp(new THREE.Color("#2d5a2b"),(1-rib)*.5);});
+  g.computeVertexNormals();
+  const crown=new THREE.SphereGeometry(.18,8,6);colorize(crown,c=>c.set("#e8d65a"));crown.translate(0,.38,0);crown.scale(1,.45,1);
+  g.translate(0,.4,0);
+  const gg=merge([{g:g,m:new THREE.Matrix4()}]);
+  return[{geo:gg,mat:matOpaque}];
+}
+function buildSnake(){
+  const f=[];
+  for(let k=0;k<10;k++){
+    f.push({g:blade({len:rr(.55,1.0),wid:.11,a0:rr(.03,.22),bend:rr(-.1,.18),segL:5,fold:0,wfn:v=>Math.pow(Math.sin(Math.PI*Math.min(1,.1+v*.9)),.45),c0:"#27552c",c1:"#4f8a3c",ce:"#d3d27a"}),m:M4(rr(-.15,.15),0,rr(-.15,.15),k*2.4)});
+  }
+  return[{geo:merge(f),mat:matOpaque}];
+}
+const BUILD={monstera:buildMonstera,fern:buildFern,palm:buildPalm,banana:buildBanana,agave:buildAgave,cactus:buildCactus,snake:buildSnake};
+/* plants per bed: count, spread radius, scale range */
+const LAYOUT={monstera:[5,1.55,1.0,1.5],fern:[14,1.9,.9,1.5],palm:[2,1.0,1.0,1.3],banana:[3,1.4,.85,1.2],agave:[6,1.8,.8,1.5],cactus:[10,1.9,.6,1.5],snake:[13,1.8,.9,1.5]};
+
+/* ---------- hall structure ---------- */
+const loader=new THREE.TextureLoader();
+function tex(path,rx,ry){const t=loader.load(path);t.wrapS=t.wrapT=THREE.RepeatWrapping;t.repeat.set(rx,ry);t.anisotropy=4;t.encoding=THREE.sRGBEncoding;return t}
+const ground=new THREE.Mesh(new THREE.CircleGeometry(190,24),new THREE.MeshLambertMaterial({color:0x2f5a22}));ground.rotation.x=-Math.PI/2;ground.position.y=-.06;scene.add(ground);
+const floor=new THREE.Mesh(new THREE.PlaneGeometry(W,L),new THREE.MeshLambertMaterial({map:tex("textures/Terrazzo011/c.jpg",W/3,L/3),color:0xe6e0d2}));floor.rotation.x=-Math.PI/2;scene.add(floor);
+const plinthMat=new THREE.MeshLambertMaterial({map:tex("textures/Plaster001/c.jpg",L/2,.5),color:0xf1ecdf});
+for(const s of[-1,1]){const p=new THREE.Mesh(new THREE.BoxGeometry(.3,.9,L),plinthMat);p.position.set(s*(W/2),.45,0);scene.add(p)}
+for(const s of[-1,1]){const p=new THREE.Mesh(new THREE.BoxGeometry(W,.9,.3),plinthMat);p.position.set(0,.45,s*(L/2));scene.add(p)}
+const glassMat=new THREE.MeshBasicMaterial({color:0xcfe9ea,transparent:true,opacity:.13,depthWrite:false,side:THREE.DoubleSide});
+const iron=new THREE.MeshLambertMaterial({color:0x2e4a3e});
+/* side glass */
+for(const s of[-1,1]){const g=new THREE.Mesh(new THREE.PlaneGeometry(L,WALL-.9),glassMat);g.rotation.y=Math.PI/2;g.position.set(s*W/2,.9+(WALL-.9)/2,0);scene.add(g)}
+/* end glass: rectangle plus an arch */
+for(const s of[-1,1]){const sh=new THREE.Shape();sh.moveTo(-W/2,.9);sh.lineTo(W/2,.9);sh.lineTo(W/2,WALL);sh.absellipse(0,WALL,W/2,W/2*PEAK,0,Math.PI,false);sh.lineTo(-W/2,.9);
+  const g=new THREE.Mesh(new THREE.ShapeGeometry(sh,16),glassMat);g.position.z=s*L/2;scene.add(g)}
+/* vault glass */
+const vg=new THREE.CylinderGeometry(W/2,W/2,L,32,1,true,-Math.PI/2,Math.PI);vg.rotateX(-Math.PI/2);vg.scale(1,PEAK,1);
+const vault=new THREE.Mesh(vg,glassMat);vault.position.y=WALL;scene.add(vault);
+/* iron ribs (one instanced mesh) and posts */
+{
+  const ribG=new THREE.TorusGeometry(W/2,.08,5,32,Math.PI);ribG.scale(1,PEAK,1);
+  const N=L/4+1;const rib=new THREE.InstancedMesh(ribG,iron,N);const m=new THREE.Matrix4();
+  for(let i=0;i<N;i++){m.makeTranslation(0,WALL,-L/2+i*4);rib.setMatrixAt(i,m)}scene.add(rib);
+  const postG=new THREE.BoxGeometry(.14,WALL-.9,.14);const posts=new THREE.InstancedMesh(postG,iron,N*2);
+  for(let i=0;i<N;i++)for(let s=0;s<2;s++){m.makeTranslation(s?W/2:-W/2,.9+(WALL-.9)/2,-L/2+i*4);posts.setMatrixAt(i*2+s,m)}scene.add(posts);
+  const ridge=new THREE.Mesh(new THREE.BoxGeometry(.14,.14,L),iron);ridge.position.y=WALL+W/2*PEAK;scene.add(ridge);
+  for(const y of[.35,.7]){const r=new THREE.Mesh(new THREE.BoxGeometry(.06,.06,L),iron);r.position.set(0,0,0);r.visible=false}
+}
+
+/* ---------- beds, plants, name tags ---------- */
+const beds=[];
+const BEDS=[[-4.4,12],[4.4,7.5],[-4.4,3],[4.4,-1.5],[-4.4,-6],[4.4,-10.5],[-4.4,-15]];
+const kerbMat=new THREE.MeshLambertMaterial({map:tex("textures/Plaster001/c.jpg",3,1),color:0xe9e2d0});
+const soilMat=new THREE.MeshLambertMaterial({color:0x2a1b10});
+const BR=2.4;
+const tagMeshes=[];
+function tagTexture(p){return canvasTex(512,256,(g,w,h)=>{
+  g.fillStyle="#17372a";g.fillRect(0,0,w,h);g.strokeStyle="#c9b36a";g.lineWidth=6;g.strokeRect(12,12,w-24,h-24);
+  g.fillStyle="#f6f1de";g.textAlign="center";
+  let fs=50;g.font="600 "+fs+"px Georgia,serif";while(g.measureText(p.name).width>w-70&&fs>26){fs-=3;g.font="600 "+fs+"px Georgia,serif"}
+  g.fillText(p.name,w/2,112);
+  fs=30;g.font="italic "+fs+"px Georgia,serif";g.fillStyle="#c9d9b8";while(g.measureText(p.latin).width>w-70&&fs>16){fs-=2;g.font="italic "+fs+"px Georgia,serif"}
+  g.fillText(p.latin,w/2,170);
+  g.fillStyle="#c9b36a";g.fillRect(w/2-40,196,80,3);
+})}
+PLANTS.forEach((p,i)=>{
+  const [bx,bz]=BEDS[i];const grp=new THREE.Group();grp.position.set(bx,0,bz);scene.add(grp);
+  const kerb=new THREE.Mesh(new THREE.CylinderGeometry(BR,BR,.34,28,1,true),kerbMat);kerb.position.y=.17;grp.add(kerb);
+  const kerbTop=new THREE.Mesh(new THREE.RingGeometry(BR-.16,BR,28),kerbMat);kerbTop.rotation.x=-Math.PI/2;kerbTop.position.y=.34;grp.add(kerbTop);
+  const soil=new THREE.Mesh(new THREE.CircleGeometry(BR-.02,28),soilMat);soil.rotation.x=-Math.PI/2;soil.position.y=.3;grp.add(soil);
+  /* plants: one InstancedMesh per material of this species */
+  const parts=BUILD[p.key]();const [cnt,spread,s0,s1]=LAYOUT[p.key];
+  const spots=[];for(let k=0;k<cnt;k++){const a=rnd()*Math.PI*2,r=Math.sqrt(rnd())*spread;spots.push([Math.cos(a)*r,Math.sin(a)*r,rr(s0,s1),rnd()*Math.PI*2])}
+  const m=new THREE.Matrix4();
+  for(const part of parts){
+    const im=new THREE.InstancedMesh(part.geo,part.mat,cnt);
+    spots.forEach((s,k)=>{m.makeTranslation(bx+s[0],.3,bz+s[1]);m.multiply(new THREE.Matrix4().makeRotationY(s[3]));m.multiply(new THREE.Matrix4().makeScale(s[2],s[2],s[2]));im.setMatrixAt(k,m)});
+    im.frustumCulled=false;scene.add(im);
+  }
+  /* name tag on a post at the path side of the bed */
+  const side=bx<0?1:-1,tx=bx+side*(BR+.45),tz=bz;
+  const tag=new THREE.Group();tag.position.set(tx,0,tz);
+  tag.rotation.y=side*Math.PI/2+side*-0.35;/* turn a little toward the entrance so walkers see it */
+  const post=new THREE.Mesh(new THREE.CylinderGeometry(.03,.04,.85,6),iron);post.position.y=.43;tag.add(post);
+  const mats=[0,1,2,3,4,5].map(n=>n===4?new THREE.MeshBasicMaterial({map:tagTexture(p)}):new THREE.MeshLambertMaterial({color:0x17372a}));
+  const board=new THREE.Mesh(new THREE.BoxGeometry(.9,.45,.04),mats);board.position.y=.95;board.rotation.x=-.3;tag.add(board);
+  scene.add(tag);
+  beds.push({x:bx,z:bz});tagMeshes.push({x:tx,z:tz,i});
+});
+
+/* filler ferns tucked along the plinths (one instanced draw) */
+{
+  const [fp]=buildFern();const n=34;const im=new THREE.InstancedMesh(fp.geo,fp.mat,n);const m=new THREE.Matrix4();
+  for(let k=0;k<n;k++){const side=k%2?1:-1;const x=side*(W/2-.85-rnd()*.5),z=-L/2+1.2+(k/n)*(L-2.4)+rnd()*.8;
+    m.makeTranslation(x,0,z);m.multiply(new THREE.Matrix4().makeRotationY(rnd()*6.28));const s=rr(.9,1.6);m.multiply(new THREE.Matrix4().makeScale(s,s,s));im.setMatrixAt(k,m)}
+  im.frustumCulled=false;scene.add(im);
+}
+/* a few benches */
+{
+  const bm=new THREE.MeshLambertMaterial({color:0x8a6a47});
+  for(const z of[16.5,-3,-18]){for(const s of[-1,1]){if(z===-18&&s===-1)continue;
+    const b=new THREE.Group();const seat=new THREE.Mesh(new THREE.BoxGeometry(1.8,.08,.5),bm);seat.position.y=.45;b.add(seat);
+    for(const lx of[-.75,.75]){const l=new THREE.Mesh(new THREE.BoxGeometry(.08,.45,.45),iron);l.position.set(lx,.22,0);b.add(l)}
+    b.position.set(s*(W/2-.9),0,z);b.rotation.y=s*Math.PI/2;scene.add(b)}}
+}
+
+/* ---------- movement ---------- */
+const player={x:0,z:18,yaw:0,pitch:0};
+const keys={};let joy={x:0,y:0};
+addEventListener("keydown",e=>{keys[e.code]=true});addEventListener("keyup",e=>{keys[e.code]=false});
+let dragId=null,lx=0,ly=0,started=false;
+const cv=renderer.domElement;
+function look(dx,dy){player.yaw-=dx*0.0045;player.pitch=Math.max(-1.2,Math.min(1.2,player.pitch-dy*0.0045))}
+cv.addEventListener("pointerdown",e=>{if(!started||(IS_TOUCH&&e.clientX<170&&e.clientY>innerHeight-190))return;dragId=e.pointerId;lx=e.clientX;ly=e.clientY;cv.setPointerCapture(e.pointerId)});
+cv.addEventListener("pointermove",e=>{if(document.pointerLockElement===cv){look(e.movementX,e.movementY);return}if(e.pointerId!==dragId)return;look(e.clientX-lx,e.clientY-ly);lx=e.clientX;ly=e.clientY});
+cv.addEventListener("pointerup",e=>{if(e.pointerId===dragId)dragId=null});
+cv.addEventListener("dblclick",()=>{if(!IS_TOUCH&&cv.requestPointerLock)cv.requestPointerLock()});
+/* joystick */
+const stick=document.getElementById("stick"),knob=document.getElementById("knob");let joyId=null;
+function joyMove(e){const r=stick.getBoundingClientRect(),cx=r.left+r.width/2,cy=r.top+r.height/2;let dx=(e.clientX-cx)/(r.width/2),dy=(e.clientY-cy)/(r.height/2);const m=Math.hypot(dx,dy);if(m>1){dx/=m;dy/=m}joy.x=dx;joy.y=dy;knob.style.transform="translate("+dx*32+"px,"+dy*32+"px)"}
+stick.addEventListener("pointerdown",e=>{joyId=e.pointerId;stick.setPointerCapture(e.pointerId);joyMove(e);e.preventDefault()});
+stick.addEventListener("pointermove",e=>{if(e.pointerId===joyId)joyMove(e)});
+const joyEnd=e=>{if(e.pointerId===joyId){joyId=null;joy.x=joy.y=0;knob.style.transform=""}};
+stick.addEventListener("pointerup",joyEnd);stick.addEventListener("pointercancel",joyEnd);
+
+function step(dt){
+  let f=0,s=0;
+  if(keys.KeyW||keys.ArrowUp)f+=1;if(keys.KeyS||keys.ArrowDown)f-=1;
+  if(keys.KeyD)s+=1;if(keys.KeyA)s-=1;
+  if(keys.ArrowLeft)player.yaw+=1.6*dt;if(keys.ArrowRight)player.yaw-=1.6*dt;
+  f+=-joy.y;s+=joy.x;
+  const m=Math.hypot(f,s);if(m>1){f/=m;s/=m}
+  const sp=(keys.ShiftLeft?5:3)*dt;
+  const fx=-Math.sin(player.yaw),fz=-Math.cos(player.yaw),rx=Math.cos(player.yaw),rz=-Math.sin(player.yaw);
+  let nx=player.x+(fx*f+rx*s)*sp,nz=player.z+(fz*f+rz*s)*sp;
+  nx=Math.max(-W/2+.6,Math.min(W/2-.6,nx));nz=Math.max(-L/2+.6,Math.min(L/2-.6,nz));
+  for(const b of beds){const dx=nx-b.x,dz=nz-b.z,d=Math.hypot(dx,dz),R=BR+.35;if(d<R){nx=b.x+dx/d*R;nz=b.z+dz/d*R}}
+  player.x=nx;player.z=nz;
+}
+
+/* ---------- name tag card ---------- */
+const card=document.getElementById("card"),cn=document.getElementById("cn"),cl=document.getElementById("cl"),co=document.getElementById("co"),cf=document.getElementById("cf"),countEl=document.getElementById("count"),hint=document.getElementById("hint");
+const found=new Set();let activeI=-1,dwell=0;
+function updateCard(dt){
+  let best=-1,bd=1e9;
+  const fx=-Math.sin(player.yaw),fz=-Math.cos(player.yaw);
+  for(const t of tagMeshes){
+    const dx=t.x-player.x,dz=t.z-player.z,d=Math.hypot(dx,dz);
+    if(d<4.2&&(dx*fx+dz*fz)/d>0.35&&d<bd){bd=d;best=t.i}
+  }
+  if(best!==activeI){activeI=best;dwell=0;
+    if(best>=0){const p=PLANTS[best];cn.textContent=p.name;cl.textContent=p.latin;co.textContent=p.origin;cf.textContent=p.fact;card.classList.add("on");hint.style.opacity=0}
+    else card.classList.remove("on")}
+  if(best>=0){dwell+=dt;if(dwell>1.2&&!found.has(best)){found.add(best);countEl.textContent="Plants found "+found.size+" / "+PLANTS.length;if(found.size===PLANTS.length)hint.textContent="You have met every plant. Wander as long as you like."}}
+}
+
+/* ---------- loop ---------- */
+function resize(){const w=innerWidth,h=innerHeight;renderer.setSize(w,h,false);camera.aspect=w/h;camera.fov=w/h<1?82:70;camera.updateProjectionMatrix()}
+addEventListener("resize",resize);resize();
+let last=performance.now();
+function frame(now){
+  const dt=Math.min(.05,(now-last)/1000);last=now;
+  if(started){step(dt);updateCard(dt)}
+  const bob=started&&(Math.abs(joy.x)+Math.abs(joy.y)>.1||keys.KeyW||keys.KeyS||keys.KeyA||keys.KeyD)?Math.sin(now*.008)*.02:0;
+  camera.position.set(player.x,1.6+bob,player.z);camera.rotation.set(player.pitch,player.yaw,0);
+  sky.position.copy(camera.position);
+  renderer.render(scene,camera);
+  requestAnimationFrame(frame);
+}
+requestAnimationFrame(frame);
+
+document.getElementById("go").addEventListener("click",()=>{started=true;document.getElementById("intro").style.display="none";setTimeout(()=>{hint.style.opacity=.85},0);setTimeout(()=>{if(!activeI||activeI<0)hint.style.opacity=.0},9000)});
+/* test hook and deep link: glasshouse.html?x=0&z=10&yaw=0&pitch=0&start=1 */
+const q=new URLSearchParams(location.search);
+if(q.has("x"))player.x=+q.get("x");if(q.has("z"))player.z=+q.get("z");if(q.has("yaw"))player.yaw=+q.get("yaw");if(q.has("pitch"))player.pitch=+q.get("pitch");
+if(q.get("start")==="1"){started=true;document.getElementById("intro").style.display="none"}
+window.__glasshouse={player,renderer,info:()=>renderer.info.render};
+})();
+</script>
+</body>
+</html>
