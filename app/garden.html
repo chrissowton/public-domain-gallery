@@ -403,9 +403,9 @@ function glassHall(o){
 const tileMat=pbrMat("Tiles012",{color:0xc9a58b});
 const sandMat=new THREE.MeshStandardMaterial({map:gravelTex,color:0xe2cfa0,roughness:1});
 glassHall({cx:0,cz:-54.5,y:6.8,W:30,L:34,wall:9,peak:.62,floor:terrazzoMat});
-for(const s of[-1,1])glassHall({cx:s*21,cz:-49,y:6.8,W:12,L:24,wall:3.8,peak:.5,floor:terrazzoMat});
-glassHall({cx:-34,cz:-17,y:3.4,W:18,L:24,wall:4.4,peak:.55,floor:tileMat});
-glassHall({cx:34,cz:-17,y:3.4,W:18,L:24,wall:4.4,peak:.55,floor:sandMat});
+for(const s of[-1,1])glassHall({cx:s*22,cz:-49,y:6.8,W:14,L:24,wall:6,peak:.55,floor:terrazzoMat});
+glassHall({cx:-34,cz:-17,y:3.4,W:22,L:26,wall:7,peak:.6,floor:tileMat});
+glassHall({cx:34,cz:-17,y:3.4,W:22,L:26,wall:7,peak:.6,floor:sandMat});
 
 /* ===== second floor (gallery) in the Great Glasshouse ===== */
 const GALS=[];
@@ -442,8 +442,8 @@ gallery(0,-54.5,6.8,15,17);
 function bed(x,z,y,r){BEDS.push({x,z,y,r})}
 for(const z of[-43,-49,-55,-61,-66])for(const s of[-1,1])bed(s*9,z,6.8,2.4);
 bed(0,-65,6.8,2.4);
-for(const s of[-1,1])for(const z of[-42.5,-48.5,-54.5])bed(s*21,z,6.8,2.4);
-for(const s of[-1,1])for(const z of[-10,-15.5,-21]){bed(-34+s*4.4,z,3.4,2.2);bed(34+s*4.4,z,3.4,2.2)}
+for(const s of[-1,1])for(const z of[-42.5,-48.5,-54.5])bed(s*22,z,6.8,2.4);
+for(const s of[-1,1])for(const z of[-9.5,-14.5,-19.5]){bed(-34+s*8,z,3.4,2.6);bed(34+s*8,z,3.4,2.6)}
 /* outdoor formal pieces */
 let POOL=null;
 const FOUNTS=[[0,-16,3.4,3.6],[32,33,0,4]];
@@ -464,6 +464,27 @@ for(const [fx,fz,fy,r] of FOUNTS){
   const jet=new THREE.Mesh(new THREE.CylinderGeometry(.04,.18,2.2,10,1,true),new THREE.MeshBasicMaterial({color:0xdff3ff,transparent:true,opacity:.35,depthWrite:false}));jet.position.set(px,py+6.4,pz);scene.add(jet);
   CIRCLES.push({x:px,z:pz,r:r+.1});POOL={x:px,z:pz,y:py+.46,r:r};
 })();
+
+/* ===== rocks and indoor ponds ===== */
+const rockMat=pbrMat("Concrete034",{color:0x80552f});
+const rockGeos=[0,1,2,3].map(k=>{const g=new THREE.IcosahedronGeometry(1,3),p=g.attributes.position;
+  for(let i=0;i<p.count;i++){const x=p.getX(i),y=p.getY(i),z=p.getZ(i),n=1+.2*Math.sin(x*3.1+k)*Math.cos(z*2.7+k*2)+.14*Math.sin(y*5+k*3)+.07*Math.sin(x*11+z*9+k)+.05*Math.sin(y*17+x*13);p.setXYZ(i,x*n,y*n*.7,z*n)}
+  g.computeVertexNormals();scaleUV(g,1,1);return g});
+function rockPile(x,z,y,n,spread,sz){for(let i=0;i<n;i++){const a=rnd()*6.283,d=Math.sqrt(rnd())*spread,r=sz*(.35+rnd()*.9);
+  const m=new THREE.Mesh(rockGeos[(rnd()*4)|0],rockMat);m.scale.set(r*(.8+rnd()*.5),r*(.6+rnd()*.5),r*(.8+rnd()*.5));m.rotation.y=rnd()*6.283;
+  const px=x+Math.cos(a)*d,pz=z+Math.sin(a)*d;m.position.set(px,y+r*.25,pz);m.castShadow=m.receiveShadow=true;scene.add(m);
+  if(r>.9)CIRCLES.push({x:px,z:pz,r:r*.8})}}
+const PONDS=[];
+function pond(x,z,y,rx,rz){
+  const rim=[[0,0],[1,0],[1,.45],[.93,.45],[.93,.32],[0,.32]].map(p=>new THREE.Vector2(p[0],p[1]));
+  const f=new THREE.Mesh(new THREE.LatheGeometry(rim,40),marbleMat);f.scale.set(rx,1,rz);f.position.set(x,y,z);f.castShadow=f.receiveShadow=true;scene.add(f);
+  const w=new THREE.Mesh(new THREE.CircleGeometry(.94,40),waterMat);w.scale.set(rx,rz,1);w.rotation.x=-Math.PI/2;w.position.set(x,y+.4,z);scene.add(w);
+  CIRCLES.push({x,z,r:Math.max(rx,rz)+.1});PONDS.push({x,z,y:y+.42,rx,rz});
+  rockPile(x,z,y,10,Math.max(rx,rz)+.9,.7)}
+pond(-34,-24.5,3.44,4.2,3.2);pond(34,-24.5,3.44,3.4,2.8);
+for(const s of[-1,1])pond(s*22,-58,6.84,3,2.3);
+rockPile(34,-12,3.44,14,7,1.2);rockPile(-34,-27.5,3.44,10,7,.9);
+for(const s of[-1,1]){rockPile(s*22,-44,6.84,6,5,.8);rockPile(s*11.8,-52.5,6.84,0,0,0)}
 /* hedges around parterre beds */
 const HEDGES=[];
 const PARTERRE=[[19.5,18,29.5,31],[34.5,18,44.5,31],[19.5,35,29.5,48],[34.5,35,44.5,48]];
@@ -642,7 +663,7 @@ function loadSpecies(i,q,store){
 /* ================= placements ================= */
 const PL={};SP.forEach(s=>PL[s[0]]=[]);
 const TREECIRC=[];
-function put(key,x,z,s,y){const S=SPD[key];if(!S||!S.parts.length)return;if(y===undefined&&inPath(x,z,S.tree?1.2:.75))return;if(!S.tree&&S.hgt<1.6&&!key.startsWith("p_")&&!NOBOOST.has(key))s*=1.7;const yy=y!==undefined?y:heightAt(x,z);PL[key].push([x,z,s,rnd()*6.283,yy]);if(S.tree)TREECIRC.push({x,z,r:Math.max(.25,S.tr*s)})}
+function put(key,x,z,s,y){const S=SPD[key];if(!S||!S.parts.length)return;if(y===undefined&&inPath(x,z,S.tree?1.2:.75))return;if(!S.tree&&S.hgt<1.6&&!key.startsWith("p_")&&!NOBOOST.has(key))s*=1.7;const yy=y!==undefined?y:heightAt(x,z);if(S.tree&&y===undefined)s*=1.25;PL[key].push([x,z,s,rnd()*6.283,yy]);if(S.tree)TREECIRC.push({x,z,r:Math.max(.25,S.tr*s)})}
 const cnt=n=>Math.max(n>0?1:0,Math.round(n*DN*(HI?1.2:1)));
 function region(r){if(r.e){const a=rnd()*6.283,d=Math.sqrt(rnd());return[r.cx+Math.cos(a)*d*r.rx,r.cz+Math.sin(a)*d*r.rz]}return[rr(r.x0,r.x1),rr(r.z0,r.z1)]}
 const R={rect:(x0,z0,x1,z1)=>({x0,z0,x1,z1}),ell:(cx,cz,rx,rz)=>({e:1,cx,cz,rx,rz})};
@@ -722,6 +743,20 @@ function populate(){
   fill(["mango_a","mango_b"],R.rect(-60,6,-47,70),4,.9,1.1);
   fill(["mango_a","mango_b"],R.rect(10,-31,26,-2),2,.9,1.1);
   fill(["hibiscus"],R.rect(-26,50,-10,70),6,.9,1.2);
+
+  /* realistic glasshouse interiors: dense layered planting, tall palms, ponds */
+  const hallsMid=[[-34,-17],[34,-17]];
+  for(const [hx,hz] of hallsMid){const desert=hx>0;
+    for(let i=0,n=cnt(desert?16:30);i<n;i++){const x=hx+rr(-9.5,9.5),z=rr(-29,-5);if(Math.abs(x-hx)<3&&z>-22)continue;if(PONDS.some(p=>Math.hypot((x-p.x)/(p.rx+1),(z-p.z)/(p.rz+1))<1))continue;if(inBed(x,z))continue;
+      put(desert?["succulent_a","succulent_b","succulent_c","euphorbia_young","cheiridopsis_succulent","crystalline_iceplant","leipoldtia_schultzei"][(rnd()*7)|0]:["fern_02","anthurium_botany_01","calathea_orbifolia_01","periwinkle_plant","shrub_sorrel_01","trop_fern","hibiscus"][(rnd()*7)|0],x,z,rr(1,1.5),3.44)}
+    if(desert){for(const [x,z] of [[26.5,-28],[41.5,-28],[24.5,-9],[43.5,-9],[41,-19],[27,-19]])put(["saguaro","cereus","euphorbia_tall","joshua_tree"][(rnd()*4)|0],x,z,rr(1.1,1.5),3.44)}
+    else{for(const [x,z] of [[-43,-28],[-25,-28],[-43,-8],[-25,-8]])put(["royal_palm","coconut_palm"][(rnd()*2)|0],x,z,rr(1.1,1.4),3.44);
+      for(const [x,z] of [[-42,-19],[-26,-19],[-30,-28],[-38,-28]])put(["african_olive","tree_small_02","pachira_aquatica_01"][(rnd()*3)|0],x,z,rr(1.1,1.5),3.44)}
+  }
+  for(const p of PONDS){for(let i=0,n=cnt(10);i<n;i++){const a=rnd()*6.283,d=Math.sqrt(rnd())*.8;put(["p_waterlily","lilypads","lily_odorata"][(rnd()*3)|0],p.x+Math.cos(a)*d*p.rx,p.z+Math.sin(a)*d*p.rz,rr(.6,1),p.y+.02)}
+    for(let i=0,n=cnt(14);i<n;i++){const a=rnd()*6.283;put(["p_reeds","p_papyrus","fern_02","trop_fern"][(rnd()*4)|0],p.x+Math.cos(a)*(p.rx+rr(.9,1.8)),p.z+Math.sin(a)*(p.rz+rr(.9,1.8)),rr(.9,1.3),p.y-.42)}}
+  for(const [x,z] of [[-12.5,-40],[12.5,-40],[-5.5,-68],[5.5,-68],[0,-70],[-12.5,-62],[12.5,-62],[-12.5,-50],[12.5,-50]])put(["royal_palm","coconut_palm","royal_palm","trop_palm"][(rnd()*4)|0],x,z,rr(1.4,1.8),6.84);
+  for(const s of[-1,1])for(const z of[-43,-52]){put("royal_palm",s*28,z,rr(1.1,1.3),6.84)}
   /* second batch: palms, water plants, roses, bamboo, tree ferns */
   BEDS.forEach((b,i)=>{
     if(b.y>6){
