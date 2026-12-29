@@ -115,6 +115,22 @@ const SP=[
 ["potted_b","Potted palm","","Foliage",{h:1.8},0,"A stylised potted plant with upright leaves. Model by Nicholas-3D (CC BY)."],
 ["potted_c","Potted fern","","Foliage",{h:1.3},0,"A stylised potted plant with a bushy crown. Model by Nicholas-3D (CC BY)."],
 ["potted_d","Potted sapling","","Foliage",{h:1.8},0,"A stylised potted plant with a slim stem. Model by Nicholas-3D (CC BY)."],
+["joshua_tree","Joshua tree","Yucca brevifolia","Trees",{h:4.5},.5,"Not a true tree but a giant yucca of the Mojave Desert. Mormon settlers thought its raised arms looked like the prophet Joshua. Model by PlantCatalog (CC BY)."],
+["royal_palm","Royal palm","Roystonea","Palms & tropical",{h:9},.5,"A tall, smooth-trunked palm from the Caribbean, often planted in ceremonial avenues. Model by Next Spring (CC BY)."],
+["coconut_palm","Coconut palm","Cocos nucifera","Palms & tropical",{h:6.5},.3,"The coconut can float for months and take root on a faraway beach, which is how the palm spread across the tropics. Model by evolveduk (CC BY)."],
+["jungle_plant","Jungle plant","","Foliage",{h:2.6},0,"Broad paddle leaves rising straight from the soil, typical of the forest floor in a rainforest. Model by DJMaesen (CC BY)."],
+["saguaro","Saguaro cactus","Carnegiea gigantea","Succulents",{h:6},.4,"The saguaro grows arms only after about 75 years and can live for 150 or more. It is the symbol of the Sonoran Desert. Model by PlantCatalog (CC BY)."],
+["lilypads","Water lily","Nymphaea","Water plants",{w:1.8},0,"Round pads float on long stalks, and the white flowers open by day. Model by sligocreatures (CC BY).","float"],
+["hibiscus","Hibiscus","Hibiscus rosa-sinensis","Shrubs",{h:.9},0,"A tropical shrub with huge short-lived flowers that last a single day. It is the national flower of Malaysia. Model by VeeRuby Technologies (CC BY)."],
+["succulent_a","Potted succulent","Sedum","Succulents",{h:.5},0,"Thick leaves store water, letting succulents survive in dry places and on sunny windowsills. Model by uniko (CC BY)."],
+["succulent_b","Potted succulent","Crassula","Succulents",{h:.6},0,"Succulents can lose almost nothing through their leaves by closing their pores in the daytime. Model by uniko (CC BY)."],
+["succulent_c","Potted aloe","Aloe","Succulents",{h:.6},0,"Aloes grow from a rosette of fleshy leaves, and many send up a spike of tubular flowers. Model by uniko (CC BY)."],
+["trop_palm","Tropical palm","","Palms & tropical",{h:5},.25,"A young feather palm of the kind collected by Victorian plant hunters for the great palm houses. Model by MozzarellaARC (CC BY)."],
+["trop_banana","Banana","Musa","Palms & tropical",{h:2.8},.2,"A banana is a giant herb, not a tree: its trunk is tightly rolled leaf bases. Model by MozzarellaARC (CC BY)."],
+["trop_monstera","Monstera","Monstera deliciosa","Foliage",{h:2.4},0,"Monstera leaves develop splits as they mature. Model by MozzarellaARC (CC BY)."],
+["trop_fern","Tropical fern","","Foliage",{h:1.3},0,"Ferns reproduce with spores rather than seeds, a habit that predates flowering plants by hundreds of millions of years. Model by MozzarellaARC (CC BY)."],
+["mango_a","Mango tree","Mangifera indica","Trees",{h:8},.6,"Mangoes have been cultivated in South Asia for about 4,000 years. A mature tree can crop for a century. Model by Jagobo (CC BY)."],
+["mango_b","Mango tree","Mangifera indica","Trees",{h:7.5},.6,"Mangoes are related to cashews and pistachios, and the leaves are red when young. Model by Jagobo (CC BY)."],
 ["monstera_deliciosa","Swiss cheese plant","Monstera deliciosa","Foliage",{h:1.6},.2,"Its leaves develop their splits and holes as the plant matures, perhaps to let wind and light through. Potted model by Giora via Sketchfab (CC BY)."],
 ["pachira_aquatica_01","Money tree","Pachira aquatica","Trees",{s:1.4},.2,"A swamp tree of Central and South America. Its braided young trunks are sold as houseplants, and its seeds are edible."],
 ["quiver_tree_01","Quiver tree","Aloidendron dichotomum","Trees",{h:3.6},.3,"The San people hollowed its branches into arrow quivers. It is a giant aloe that stores water in its trunk."],
@@ -156,6 +172,7 @@ const GROUPS=["Trees","Palms & tropical","Water plants","Shrubs","Flowers","Grou
 /* models whose licence/creator asks them not to be re-uploaded live outside the repo: put hi/ and lo/ folders at EXT_BASE (default models/private/, or ?ext=https://your-host/path/ ) */
 const EXT=new Set(["monstera_deliciosa"]);
 const EXT_BASE=(()=>{let b=new URLSearchParams(location.search).get("ext")||"models/private/";return b.endsWith("/")?b:b+"/"})();
+const NOBOOST=new Set(["lilypads","hibiscus","succulent_a","succulent_b","succulent_c"]);
 const SPI={};SP.forEach((s,i)=>SPI[s[0]]=i);
 const sp=k=>SPI[k];
 
@@ -619,7 +636,7 @@ function loadSpecies(i,q,store){
 /* ================= placements ================= */
 const PL={};SP.forEach(s=>PL[s[0]]=[]);
 const TREECIRC=[];
-function put(key,x,z,s,y){const S=SPD[key];if(!S||!S.parts.length)return;if(y===undefined&&inPath(x,z,S.tree?1.2:.75))return;if(!S.tree&&S.hgt<1.6&&!key.startsWith("p_"))s*=1.7;const yy=y!==undefined?y:heightAt(x,z);PL[key].push([x,z,s,rnd()*6.283,yy]);if(S.tree)TREECIRC.push({x,z,r:Math.max(.25,S.tr*s)})}
+function put(key,x,z,s,y){const S=SPD[key];if(!S||!S.parts.length)return;if(y===undefined&&inPath(x,z,S.tree?1.2:.75))return;if(!S.tree&&S.hgt<1.6&&!key.startsWith("p_")&&!NOBOOST.has(key))s*=1.7;const yy=y!==undefined?y:heightAt(x,z);PL[key].push([x,z,s,rnd()*6.283,yy]);if(S.tree)TREECIRC.push({x,z,r:Math.max(.25,S.tr*s)})}
 const cnt=n=>Math.max(n>0?1:0,Math.round(n*DN*(HI?1.2:1)));
 function region(r){if(r.e){const a=rnd()*6.283,d=Math.sqrt(rnd());return[r.cx+Math.cos(a)*d*r.rx,r.cz+Math.sin(a)*d*r.rz]}return[rr(r.x0,r.x1),rr(r.z0,r.z1)]}
 const R={rect:(x0,z0,x1,z1)=>({x0,z0,x1,z1}),ell:(cx,cz,rx,rz)=>({e:1,cx,cz,rx,rz})};
@@ -630,7 +647,7 @@ function fill(keys,reg,n,s0,s1,ok){
 const bedFill=(b,recipe)=>{for(const [key,n,s0,s1] of recipe){const nn=cnt(n);for(let i=0;i<nn;i++){const a=rnd()*6.283,d=Math.sqrt(rnd())*(b.r-.45);put(key,b.x+Math.cos(a)*d,b.z+Math.sin(a)*d,rr(s0,s1),b.y+.33)}}};
 function populate(){
   /* inside the great glasshouse */
-  const tropical=[["anthurium_botany_01",5,1,1.4],["calathea_orbifolia_01",5,1,1.4],["fern_02",6,1,1.5],["pachira_aquatica_01",1,1.1,1.5],["monstera_deliciosa",3,1,1.2],["peace_lily",3,1,1.2],["rubber_plant",1,1,1.2]];
+  const tropical=[["anthurium_botany_01",5,1,1.4],["calathea_orbifolia_01",5,1,1.4],["fern_02",6,1,1.5],["pachira_aquatica_01",1,1.1,1.5],["monstera_deliciosa",3,1,1.2],["trop_monstera",1,1,1.2],["trop_fern",3,1,1.3],["jungle_plant",2,1,1.2],["trop_banana",1,1,1.1],["trop_palm",1,1,1.2],["peace_lily",3,1,1.2],["rubber_plant",1,1,1.2]];
   BEDS.forEach((b,i)=>{
     if(b.y>6) {
       const nave=Math.abs(b.x)<12;
@@ -684,6 +701,17 @@ function populate(){
     if(side===0){x=rr(X0-30,X1+30);z=Z0-rr(2,22)}else if(side===1){x=rr(X0-30,X1+30);z=Z1+rr(3,26)}else if(side===2){x=X0-rr(2,24);z=rr(Z0,Z1)}else{x=X1+rr(2,24);z=rr(Z0,Z1)}
     put(["island_tree_01","island_tree_02","tree_small_02"][(rnd()*3)|0],x,z,rr(1,1.5),-.1)}
   if(POOL)for(let i=0,n=cnt(16);i<n;i++){const a=rnd()*6.283,d=Math.sqrt(rnd())*(POOL.r-1.3);put("p_waterlily",POOL.x+Math.cos(a)*d,POOL.z+Math.sin(a)*d,rr(.9,1.3),POOL.y+.02)}
+  /* third batch */
+  fill(["saguaro"],R.rect(45,-32,60,-2),4,.9,1.2);
+  fill(["joshua_tree"],R.rect(45,-32,60,-2),3,.9,1.2);
+  fill(["succulent_a","succulent_b","succulent_c"],R.rect(45,-32,60,-2),20,.9,1.3);
+  fill(["hibiscus"],R.rect(-60,-32,-45,-2),10,.9,1.3);
+  fill(["trop_monstera","trop_fern","jungle_plant","trop_banana","trop_palm"],R.rect(-60,-32,-45,-2),22,.9,1.3);
+  fill(["royal_palm"],R.rect(-26,-31,26,-2),4,.9,1.1);
+  fill(["coconut_palm"],R.rect(-52,55,-8,70),5,.9,1.1);
+  fill(["mango_a","mango_b"],R.rect(-60,6,-47,70),4,.9,1.1);
+  fill(["mango_a","mango_b"],R.rect(10,-31,26,-2),2,.9,1.1);
+  fill(["hibiscus"],R.rect(-26,50,-10,70),6,.9,1.2);
   /* second batch: palms, water plants, roses, bamboo, tree ferns */
   BEDS.forEach((b,i)=>{
     if(b.y>6){
@@ -699,7 +727,7 @@ function populate(){
   fill("p_treefern",lakeEll,10,.9,1.2);fill("p_treefern",R.rect(-60,6,-47,70),6,.9,1.2);
   fill("p_palm_dwarf",R.rect(-26,-31,26,-2),9,.9,1.2);
   const water=(key,n,dmin,dmax,y,s0,s1)=>{n=cnt(n);for(let i=0,t=0;i<n&&t<n*40;t++){const a=rnd()*6.283,d=Math.sqrt(rr(dmin*dmin,dmax*dmax)),x=LAKE.x+Math.cos(a)*d*LAKE.rx,z=LAKE.z+Math.sin(a)*d*LAKE.rz;if(inPath(x,z,.3))continue;put(key,x,z,rr(s0,s1),y===null?groundH(x,z):y);i++}};
-  water("p_waterlily",26,0,.82,WATER_Y+.02,.9,1.4);water("p_reeds",26,.86,1.06,null,.9,1.3);water("p_papyrus",12,.9,1.04,null,.9,1.2);
+  water("p_waterlily",26,0,.82,WATER_Y+.02,.9,1.4);water("p_reeds",26,.86,1.06,null,.9,1.3);water("p_papyrus",12,.9,1.04,null,.9,1.2);water("lilypads",10,0,.8,WATER_Y+.02,.9,1.3);
   for(const r of[PARTERRE[2],PARTERRE[3]])fill(["p_rose_red","p_rose_yellow"],R.rect(r[0]+.6,r[1]+.6,r[2]-.6,r[3]-.6),20,.95,1.3,()=>true);
 }
 
