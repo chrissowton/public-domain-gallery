@@ -4,3 +4,4 @@ Each folder holds c.jpg (colour), n.jpg (normal, OpenGL), r.jpg (roughness) and,
 
 Further ambientCG CC0 sets: Tiles012, Tiles139, PaintedPlaster017, Terrazzo011, Terrazzo013, Travertine009, WoodFloor062, Metal042A (EXR normal/roughness converted to JPG).
 Poly Haven (https://polyhaven.com), CC0 1.0: textures oak_wood_planks, walnut_veneer; models (converted from .blend to GLB, decimated, 512px textures) Chandelier_01, hanging_industrial_lamp, modern_ceiling_lamp_01, painted_wooden_bench, painted_wooden_sofa, potted_plant_02, potted_plant_04, sofa_02, throw_pillows_01 in app/models; HDRIs art_studio and entrance_hall (reduced to 512x256 Radiance .hdr) in app/env.
+Glasshouse prototype (app/glasshouse.html): Poly Haven CC0 plant models anthurium_botany_01, fern_02, quiver_tree_02, flower_gazania, didelta_spinosa, searsia_lucida, shrub_sorrel_01 (decimated, 512px WebP textures) in app/models/glasshouse.
