@@ -44,6 +44,9 @@ canvas{display:block;width:100%;height:100%}
 #intro button:disabled{opacity:.6;cursor:wait}
 #intro small{display:block;margin-top:14px;opacity:.65;font-size:13px}
 #prog{height:4px;background:rgba(255,255,255,.15);border-radius:4px;margin:0 auto 16px;width:220px;overflow:hidden}#prog i{display:block;height:100%;width:0;background:#9ad26a;transition:width .2s}
+#turn{position:absolute;right:16px;bottom:max(34px,env(safe-area-inset-bottom));display:none;gap:12px;pointer-events:auto}body.touch #turn{display:flex}body.touch.planting #turn{bottom:calc(var(--ph,300px) + 18px)}
+#turn button{width:60px;height:60px;border-radius:50%;font-size:26px;color:#f2f5ee;background:rgba(255,255,255,.12);border:2px solid rgba(255,255,255,.3);touch-action:none}
+#tourbar{position:absolute;left:50%;transform:translateX(-50%);top:max(56px,calc(env(safe-area-inset-top) + 48px));font-size:13px;opacity:.9}
 #stick,#knob{position:absolute;border-radius:50%;display:none}
 body.touch #stick{display:block;left:24px;bottom:max(30px,env(safe-area-inset-bottom));width:116px;height:116px;background:rgba(255,255,255,.1);border:2px solid rgba(255,255,255,.28);pointer-events:auto}
 body.touch #knob{display:block;width:52px;height:52px;background:rgba(255,255,255,.4);left:56px;bottom:max(62px,calc(env(safe-area-inset-bottom) + 32px))}
@@ -56,7 +59,7 @@ body.touch #card.on{transform:translate(-50%,0)}
 <body>
 <div id="hud">
   <a class="pill" id="back" href="index.html">← Gallery</a>
-  <div id="tools"><button class="btn" id="bPlant">🌱 Plant</button><button class="btn" id="bQual">Quality</button></div>
+  <div id="tools"><button class="btn" id="bTour">🧭 Tour</button><button class="btn" id="bPlant">🌱 Plant</button><button class="btn" id="bQual">Quality</button></div>
   <div id="zone"><b id="zn"></b><span id="zd"></span></div>
   <div id="card"><h2 id="cn"></h2><div class="latin" id="cl"></div><p id="cf"></p></div>
   <div id="cross"></div>
@@ -65,7 +68,7 @@ body.touch #card.on{transform:translate(-50%,0)}
     <div id="tabs"></div><div id="chips"></div><div id="sel"></div>
     <div id="acts"><button class="btn" id="aUndo">Undo</button><button class="btn" id="aRem">Remove</button><button class="btn" id="aSize">Size: M</button><span class="grow"></span><button class="btn" id="aShare">Copy link</button><button class="btn" id="aClear">Clear mine</button><button class="btn" id="aClose">Done</button></div>
   </div>
-  <div id="stick"></div><div id="knob"></div>
+  <div id="turn"><button id="tL" aria-label="Turn left">⟲</button><button id="tR" aria-label="Turn right">⟳</button></div><div id="stick"></div><div id="knob"></div>
 </div>
 <div id="intro"><div class="box">
   <h1>The Botanic Garden</h1>
@@ -89,7 +92,7 @@ if(QUAL!=="low")QUAL="high";
 const HI=QUAL==="high";
 const DN=HI?1:0.6;                     // planting density multiplier
 const FOG=HI?0.0065:0.011, CULL=HI?60:28;
-$("how").textContent=IS_TOUCH?"Left thumb to walk, drag anywhere else to look.":"W A S D or arrows to walk, Shift to run. Drag the mouse (or double-click to capture it) to look.";
+$("how").textContent=IS_TOUCH?"Left thumb to walk, the round arrows to turn, drag anywhere else to look. Tap Tour for a guided walk.":"W/S walk, A/D sidestep, Q/E or the left and right arrows turn, Shift runs. Drag the mouse to look around, or press Tour for a guided walk.";
 $("goQ").textContent=HI?"High detail (laptop or iPad). Switch to low detail":"Low detail (phones). Switch to high detail";
 $("goQ").onclick=()=>{localStorage.setItem("garden_q",HI?"low":"high");location.href=location.pathname+(location.hash||"")};
 $("bQual").textContent=HI?"High":"Low";
@@ -209,7 +212,7 @@ const WATER_Y=-.32;
 const inWater=(x,z)=>groundH(x,z)<WATER_Y+.05&&baseH(x,z)===0;
 /* paths: polylines [x,z,...] with width */
 const PATHS=[];
-const P=(w,...pts)=>PATHS.push({w,pts});
+const P=(w,...pts)=>PATHS.push({w:w*1.3,pts});
 P(6,0,Z1,0,9);P(3.2,0,Z1-1,-3,Z1-1);
 (function(){const pts=[];for(let i=0;i<=48;i++){const a=i/48*Math.PI*2;pts.push(LAKE.x+(LAKE.rx+4.2)*Math.cos(a),LAKE.z+(LAKE.rz+4.2)*Math.sin(a))}P(3,...pts)})();
 P(3.6,0,33,54,33);P(3.6,32,12,32,58);
@@ -218,7 +221,7 @@ P(5,0,1,0,-33);P(3.8,-34,-3,34,-3);P(3.2,-32,-3,-32,-5);P(3.2,32,-3,32,-5);
 (function(){const pts=[];for(let i=0;i<=24;i++){const a=i/24*Math.PI*2;pts.push(0+6.5*Math.cos(a),-16+6.5*Math.sin(a))}P(3,...pts)})();
 P(3.8,-34,-18,34,-18);
 P(5.5,0,-33,0,-38);P(4.2,-34,-35,34,-35);
-P(3.2,-52,-40,-52,-70);P(3.2,52,-40,52,-70);P(3.2,-52,-70,52,-70);
+P(3.2,-52,-40,-52,-73.5);P(3.2,52,-40,52,-73.5);P(3.2,-52,-73.5,52,-73.5);
 function segDist(px,pz,ax,az,bx,bz){const dx=bx-ax,dz=bz-az,l=dx*dx+dz*dz;let t=l?((px-ax)*dx+(pz-az)*dz)/l:0;t=Math.max(0,Math.min(1,t));return Math.hypot(px-(ax+t*dx),pz-(az+t*dz))}
 function inPath(x,z,pad=0){for(const p of PATHS){for(let i=0;i+3<p.pts.length;i+=2)if(segDist(x,z,p.pts[i],p.pts[i+1],p.pts[i+2],p.pts[i+3])<p.w/2+pad)return true}return false}
 
@@ -376,17 +379,50 @@ function glassHall(o){
 }
 const tileMat=pbrMat("Tiles012",{color:0xc9a58b});
 const sandMat=new THREE.MeshStandardMaterial({map:gravelTex,color:0xe2cfa0,roughness:1});
-glassHall({cx:0,cz:-53,y:6.8,W:20,L:32,wall:5.6,peak:.62,floor:terrazzoMat});
-for(const s of[-1,1])glassHall({cx:s*16,cz:-48,y:6.8,W:12,L:22,wall:3.8,peak:.5,floor:terrazzoMat});
+glassHall({cx:0,cz:-54.5,y:6.8,W:30,L:34,wall:9,peak:.62,floor:terrazzoMat});
+for(const s of[-1,1])glassHall({cx:s*21,cz:-49,y:6.8,W:12,L:24,wall:3.8,peak:.5,floor:terrazzoMat});
 glassHall({cx:-34,cz:-17,y:3.4,W:18,L:24,wall:4.4,peak:.55,floor:tileMat});
 glassHall({cx:34,cz:-17,y:3.4,W:18,L:24,wall:4.4,peak:.55,floor:sandMat});
+
+/* ===== second floor (gallery) in the Great Glasshouse ===== */
+const GALS=[];
+function gallery(cx,cz,y,hw,hl){
+  const DY=4.6,SW=3.5,top=hl-11,bot=hl-3,G={cx,cz,y,hw,hl,DY,SW,top,bot};GALS.push(G);
+  const g=new THREE.Group();g.position.set(cx,y,cz);scene.add(g);
+  const slab=(w,d,x,z)=>{const b=new THREE.Mesh(boxGeo(w,.3,d,1.3),terrazzoMat);b.position.set(x,DY-.15,z);b.castShadow=b.receiveShadow=true;g.add(b)};
+  for(const s of[-1,1])slab(SW,top+hl,s*(hw-SW/2),(top-hl)/2);
+  slab(2*(hw-SW),SW,0,-hl+SW/2);
+  const n=24;
+  for(const s of[-1,1])for(let i=0;i<n;i++){const h=DY*(i+1)/n,d=(bot-top)/n,b=new THREE.Mesh(boxGeo(SW,h,d,1.3),terrazzoMat);b.position.set(s*(hw-SW/2),h/2,bot-(i+.5)*d);b.castShadow=b.receiveShadow=true;g.add(b)}
+  const rail=(x1,y1,z1,x2,y2,z2)=>{
+    const a=new THREE.Vector3(x1,y1,z1),b=new THREE.Vector3(x2,y2,z2),len=a.distanceTo(b);
+    const r=new THREE.Mesh(new THREE.BoxGeometry(.08,.08,len),iron);r.position.copy(a).add(b).multiplyScalar(.5);r.position.y+=1;r.lookAt(b.x,b.y+1,b.z);g.add(r);
+    const nb=Math.max(2,Math.round(len/.55)),bal=new THREE.InstancedMesh(new THREE.BoxGeometry(.03,1,.03),iron,nb),m4=new THREE.Matrix4();
+    for(let i=0;i<nb;i++){const p=a.clone().lerp(b,i/(nb-1));m4.makeTranslation(p.x,p.y+.5,p.z);bal.setMatrixAt(i,m4)}g.add(bal)};
+  for(const s of[-1,1]){const x=s*(hw-SW);rail(x,DY,-hl+SW,x,DY,top);rail(x,DY,top,x,0,bot)}
+  rail(-(hw-SW),DY,-hl+SW,hw-SW,DY,-hl+SW);
+  const col=(x,z)=>{const c=new THREE.Mesh(new THREE.CylinderGeometry(.16,.2,DY,10),iron);c.position.set(x,DY/2,z);c.castShadow=true;g.add(c);CIRCLES.push({x:cx+x,z:cz+z,r:.3})};
+  for(const s of[-1,1])for(let lz=-hl+SW;lz<=top;lz+=7)col(s*(hw-SW),lz);
+  col(-(hw-SW),-hl+SW);col(hw-SW,-hl+SW);
+  /* stair bottom posts */
+  for(const s of[-1,1]){const p=new THREE.Mesh(new THREE.BoxGeometry(.16,1.3,.16),iron);p.position.set(s*(hw-SW),.65,bot);g.add(p)}
+}
+function deckAt(x,z){
+  for(const G of GALS){const lx=x-G.cx,lz=z-G.cz,ax=Math.abs(lx);
+    if(ax>G.hw||lz<-G.hl)continue;
+    if(ax>=G.hw-G.SW){if(lz>G.top&&lz<=G.bot)return{y:G.y+G.DY*(G.bot-lz)/(G.bot-G.top),ramp:1};if(lz<=G.top)return{y:G.y+G.DY}}
+    else if(lz<=-G.hl+G.SW)return{y:G.y+G.DY}}
+  return null}
+function heightP(x,z,gy){const g=heightAt(x,z),d=deckAt(x,z);if(d&&(d.ramp||gy>g+2))return d.y;return g}
+gallery(0,-54.5,6.8,15,17);
 /* interior beds */
 function bed(x,z,y,r){BEDS.push({x,z,y,r})}
-for(const z of[-42,-48.5,-55,-61.5])for(const s of[-1,1])bed(s*5.4,z,6.8,2.5);
-bed(0,-66,6.8,3);
-for(const s of[-1,1])for(const z of[-42,-48,-54])bed(s*16,z,6.8,2.4);
+for(const z of[-43,-49,-55,-61,-66])for(const s of[-1,1])bed(s*9,z,6.8,2.4);
+bed(0,-65,6.8,2.4);
+for(const s of[-1,1])for(const z of[-42.5,-48.5,-54.5])bed(s*21,z,6.8,2.4);
 for(const s of[-1,1])for(const z of[-10,-15.5,-21]){bed(-34+s*4.4,z,3.4,2.2);bed(34+s*4.4,z,3.4,2.2)}
 /* outdoor formal pieces */
+let POOL=null;
 const FOUNTS=[[0,-16,3.4,3.6],[32,33,0,4]];
 for(const [fx,fz,fy,r] of FOUNTS){
   const pts=[[0,0],[r,0],[r,.45],[r-.3,.45],[r-.3,.3],[r-.5,.3],[1,.3],[1,1.1],[.6,1.3],[.9,1.55],[0,1.7]].map(p=>new THREE.Vector2(p[0],p[1]));
@@ -394,6 +430,17 @@ for(const [fx,fz,fy,r] of FOUNTS){
   const w=new THREE.Mesh(new THREE.CircleGeometry(r-.32,40),waterMat);w.rotation.x=-Math.PI/2;w.position.set(fx,fy+.4,fz);scene.add(w);
   CIRCLES.push({x:fx,z:fz,r:r+.1});
 }
+
+/* indoor pool and fountain in the Great Glasshouse */
+(function(){const px=0,pz=-54.5,py=6.84,r=5.8;
+  const rim=[[0,0],[r,0],[r,.5],[r-.35,.5],[r-.35,.35],[0,.35]].map(p=>new THREE.Vector2(p[0],p[1]));
+  const f=new THREE.Mesh(new THREE.LatheGeometry(rim,48),marbleMat);f.position.set(px,py,pz);f.castShadow=f.receiveShadow=true;scene.add(f);
+  const w=new THREE.Mesh(new THREE.CircleGeometry(r-.37,48),waterMat);w.rotation.x=-Math.PI/2;w.position.set(px,py+.44,pz);scene.add(w);
+  const pil=[[0,.3],[1.5,.3],[1.5,.9],[.9,1.1],[.9,2.6],[1.9,3.1],[1.9,3.4],[.4,3.6],[.3,4.6],[1.1,5],[1.1,5.2],[0,5.4]].map(p=>new THREE.Vector2(p[0],p[1]));
+  const t=new THREE.Mesh(new THREE.LatheGeometry(pil,36),marbleMat);t.position.set(px,py,pz);t.castShadow=true;scene.add(t);
+  const jet=new THREE.Mesh(new THREE.CylinderGeometry(.04,.18,2.2,10,1,true),new THREE.MeshBasicMaterial({color:0xdff3ff,transparent:true,opacity:.35,depthWrite:false}));jet.position.set(px,py+6.4,pz);scene.add(jet);
+  CIRCLES.push({x:px,z:pz,r:r+.1});POOL={x:px,z:pz,y:py+.46,r:r};
+})();
 /* hedges around parterre beds */
 const HEDGES=[];
 const PARTERRE=[[19.5,18,29.5,31],[34.5,18,44.5,31],[19.5,35,29.5,48],[34.5,35,44.5,48]];
@@ -572,7 +619,7 @@ function loadSpecies(i,q,store){
 /* ================= placements ================= */
 const PL={};SP.forEach(s=>PL[s[0]]=[]);
 const TREECIRC=[];
-function put(key,x,z,s,y){const S=SPD[key];if(!S||!S.parts.length)return;if(!S.tree&&S.hgt<1.6&&!key.startsWith("p_"))s*=1.7;const yy=y!==undefined?y:heightAt(x,z);PL[key].push([x,z,s,rnd()*6.283,yy]);if(S.tree)TREECIRC.push({x,z,r:Math.max(.25,S.tr*s)})}
+function put(key,x,z,s,y){const S=SPD[key];if(!S||!S.parts.length)return;if(y===undefined&&inPath(x,z,S.tree?1.2:.75))return;if(!S.tree&&S.hgt<1.6&&!key.startsWith("p_"))s*=1.7;const yy=y!==undefined?y:heightAt(x,z);PL[key].push([x,z,s,rnd()*6.283,yy]);if(S.tree)TREECIRC.push({x,z,r:Math.max(.25,S.tr*s)})}
 const cnt=n=>Math.max(n>0?1:0,Math.round(n*DN*(HI?1.2:1)));
 function region(r){if(r.e){const a=rnd()*6.283,d=Math.sqrt(rnd());return[r.cx+Math.cos(a)*d*r.rx,r.cz+Math.sin(a)*d*r.rz]}return[rr(r.x0,r.x1),rr(r.z0,r.z1)]}
 const R={rect:(x0,z0,x1,z1)=>({x0,z0,x1,z1}),ell:(cx,cz,rx,rz)=>({e:1,cx,cz,rx,rz})};
@@ -586,7 +633,7 @@ function populate(){
   const tropical=[["anthurium_botany_01",5,1,1.4],["calathea_orbifolia_01",5,1,1.4],["fern_02",6,1,1.5],["pachira_aquatica_01",1,1.1,1.5],["monstera_deliciosa",3,1,1.2],["peace_lily",3,1,1.2],["rubber_plant",1,1,1.2]];
   BEDS.forEach((b,i)=>{
     if(b.y>6) {
-      const nave=Math.abs(b.x)<8;
+      const nave=Math.abs(b.x)<12;
       if(b.r>2.9) bedFill(b,[["quiver_tree_02",3,1.1,1.5],["fern_02",6,1.1,1.6],["anthurium_botany_01",6,1,1.3],["calathea_orbifolia_01",5,1,1.3]]);
       else if(nave) bedFill(b,[["quiver_tree_02",(i%2)?1:0,1,1.3],...tropical]);
       else bedFill(b,[["fern_02",7,1.1,1.6],["calathea_orbifolia_01",5,1,1.4],["anthurium_botany_01",5,1,1.4],["periwinkle_plant",4,1,1.4]]);
@@ -636,11 +683,12 @@ function populate(){
   for(let i=0,n=cnt(70);i<n;i++){const side=(rnd()*4)|0;let x,z;
     if(side===0){x=rr(X0-30,X1+30);z=Z0-rr(2,22)}else if(side===1){x=rr(X0-30,X1+30);z=Z1+rr(3,26)}else if(side===2){x=X0-rr(2,24);z=rr(Z0,Z1)}else{x=X1+rr(2,24);z=rr(Z0,Z1)}
     put(["island_tree_01","island_tree_02","tree_small_02"][(rnd()*3)|0],x,z,rr(1,1.5),-.1)}
+  if(POOL)for(let i=0,n=cnt(16);i<n;i++){const a=rnd()*6.283,d=Math.sqrt(rnd())*(POOL.r-1.3);put("p_waterlily",POOL.x+Math.cos(a)*d,POOL.z+Math.sin(a)*d,rr(.9,1.3),POOL.y+.02)}
   /* second batch: palms, water plants, roses, bamboo, tree ferns */
   BEDS.forEach((b,i)=>{
     if(b.y>6){
       if(b.r>2.9)bedFill(b,[["p_palm_feather",3,1,1.25],["p_banana",1,1,1.2],["p_treefern",2,1,1.2]]);
-      else if(Math.abs(b.x)<8){const m=i%3;if(m===0)bedFill(b,[["p_palm_feather",1,.95,1.2]]);else if(m===1)bedFill(b,[["p_banana",1,.9,1.2],["p_treefern",1,1,1.2]]);else bedFill(b,[["p_palm_fan",1,.95,1.2]])}
+      else if(Math.abs(b.x)<12){const m=i%3;if(m===0)bedFill(b,[["p_palm_feather",1,.95,1.2]]);else if(m===1)bedFill(b,[["p_banana",1,.9,1.2],["p_treefern",1,1,1.2]]);else bedFill(b,[["p_palm_fan",1,.95,1.2]])}
       else bedFill(b,[["p_treefern",2,1,1.2],["p_banana",1,.9,1.1],["p_palm_dwarf",2,1,1.3]]);
     } else bedFill(b,[["p_palm_dwarf",1,.9,1.2]]);
   });
@@ -696,22 +744,42 @@ const keys={};let joy={x:0,y:0},started=false;
 addEventListener("keydown",e=>{keys[e.code]=true});addEventListener("keyup",e=>{keys[e.code]=false});
 function blocked(nx,nz){
   if(nx<X0+2||nx>X1-2||nz<Z0+2||nz>Z1-2)return true;
-  const h=heightAt(nx,nz);if(Math.abs(h-player.gy)>.75)return true;if(inWater(nx,nz))return true;
+  const h=heightP(nx,nz,player.gy);if(Math.abs(h-player.gy)>.75)return true;if(inWater(nx,nz))return true;
   for(const s of SOLIDS){if(nx>s.x0-.35&&nx<s.x1+.35&&nz>s.z0-.35&&nz<s.z1+.35)return true}
   for(const c of CIRCLES){const dx=nx-c.x,dz=nz-c.z,r=c.r+.3;if(dx*dx+dz*dz<r*r)return true}
   for(const c of TREECIRC){const dx=nx-c.x,dz=nz-c.z,r=c.r+.3;if(dx*dx+dz*dz<r*r)return true}
   return false;
 }
+
+/* guided tour: a fixed route that walks the visitor through every zone */
+const TOUR_PTS=(function(){const p=[[0,64],[0,44],[-5.8,38]];
+  for(let i=1;i<=14;i++){const a=i/14*Math.PI*2;p.push([LAKE.x+(LAKE.rx+4.2)*Math.cos(a),LAKE.z+(LAKE.rz+4.2)*Math.sin(a)])}
+  p.push([0,36],[0,33],[25,33],[32,26],[39,33],[32,40],[25,33],[0,33],[0,12],[0,2],[0,-8],[6.2,-12],[6.6,-20],[0,-25],[0,-32],[-3,-3.2],[-34,-3.2],[-34,-6],[-34,-22],[-34,-6],[-34,-3.2],[0,-3.2],[34,-3.2],[34,-6],[34,-22],[34,-6],[34,-3.2],[0,-3.2],[0,-33],[0,-38.5],
+  [-13.25,-38.5],[-13.25,-49.5],[-13.25,-69.7],[13.25,-69.7],[13.25,-49.5],[13.25,-38.5],[0,-40],[0,-46],[0,-38],[0,-34.5],[-40,-34.5],[-52,-45],[-52,-72],[0,-73],[52,-72],[52,-45],[40,-34.5],[0,-34.5]);
+  return p})();
+let tour=null;
+function startTour(){if(planting)openPalette(false);
+  let bi=0,bd=1e9;TOUR_PTS.forEach((p,i)=>{const d=Math.hypot(p[0]-player.x,p[1]-player.z);if(d<bd){bd=d;bi=i}});
+  tour={i:bi};$("bTour").textContent="⏹ Stop tour";$("bTour").classList.add("on")}
+function stopTour(){tour=null;$("bTour").textContent="🧭 Tour";$("bTour").classList.remove("on")}
+function tourStep(dt){
+  const p=TOUR_PTS[tour.i],dx=p[0]-player.x,dz=p[1]-player.z,d=Math.hypot(dx,dz),sp=3.3*dt;
+  if(d<.6){tour.i=(tour.i+1)%TOUR_PTS.length;return true}
+  player.x+=dx/d*Math.min(sp,d);player.z+=dz/d*Math.min(sp,d);
+  const want=Math.atan2(-dx,-dz);let da=want-player.yaw;da=Math.atan2(Math.sin(da),Math.cos(da));player.yaw+=da*Math.min(1,dt*2.2);
+  player.pitch+=(-.04-player.pitch)*Math.min(1,dt*2);
+  const gh=heightP(player.x,player.z,player.gy);player.gy+=(gh-player.gy)*Math.min(1,dt*12);return true}
 function step(dt){
+  if(tour){if(keys.KeyW||keys.KeyA||keys.KeyS||keys.KeyD||keys.ArrowUp||keys.ArrowDown||keys.Escape||Math.abs(joy.x)+Math.abs(joy.y)>.2)stopTour();else return tourStep(dt)}
   let f=0,s=0;if(keys.KeyW||keys.ArrowUp)f+=1;if(keys.KeyS||keys.ArrowDown)f-=1;if(keys.KeyD)s+=1;if(keys.KeyA)s-=1;
-  if(keys.ArrowLeft)player.yaw+=1.6*dt;if(keys.ArrowRight)player.yaw-=1.6*dt;
+  if(keys.ArrowLeft||keys.KeyQ||keys.TurnL)player.yaw+=1.7*dt;if(keys.ArrowRight||keys.KeyE||keys.TurnR)player.yaw-=1.7*dt;
   f+=-joy.y;s+=joy.x;const m=Math.hypot(f,s);if(m>1){f/=m;s/=m}
   const sp=(keys.ShiftLeft||keys.ShiftRight?6.5:3.4)*dt;
   const fx=-Math.sin(player.yaw),fz=-Math.cos(player.yaw),rx=Math.cos(player.yaw),rz=-Math.sin(player.yaw);
   const dx=(fx*f+rx*s)*sp,dz=(fz*f+rz*s)*sp;
   if(!blocked(player.x+dx,player.z+dz)){player.x+=dx;player.z+=dz}
   else{if(!blocked(player.x+dx,player.z))player.x+=dx;else if(!blocked(player.x,player.z+dz))player.z+=dz}
-  const gh=heightAt(player.x,player.z);player.gy+=(gh-player.gy)*Math.min(1,dt*12);
+  const gh=heightP(player.x,player.z,player.gy);player.gy+=(gh-player.gy)*Math.min(1,dt*12);
   return Math.abs(f)+Math.abs(s)>.05;
 }
 /* look controls */
@@ -876,8 +944,10 @@ function begin(){started=true;$("intro").style.display="none";$("cross").style.d
   if(params.has("x"))player.x=+params.get("x");if(params.has("z"))player.z=+params.get("z");if(params.has("yaw"))player.yaw=+params.get("yaw");if(params.has("pitch"))player.pitch=+params.get("pitch");
   player.gy=heightAt(player.x,player.z);if(params.get("plant")==="1")openPalette(true)}
 $("go").onclick=begin;
+$("bTour").onclick=()=>{if(!started)return;tour?stopTour():startTour()};
+for(const [id,k] of [["tL","TurnL"],["tR","TurnR"]]){const b=$(id);b.addEventListener("pointerdown",e=>{keys[k]=true;b.setPointerCapture(e.pointerId);e.preventDefault()});for(const ev of["pointerup","pointercancel"])b.addEventListener(ev,()=>{keys[k]=false})}
 requestAnimationFrame(frame);
-window.__garden={scene,waterMat,chunks,player,renderer,info:()=>renderer.info.render,heightAt,plant:(key,x,z,s)=>{userPlants.push([SPI[key],x,z,s||1,0]);rebuildUser()},tap:tapAt,openPalette,SPD};
+window.__garden={startTour,stopTour,heightP,scene,waterMat,chunks,player,renderer,info:()=>renderer.info.render,heightAt,plant:(key,x,z,s)=>{userPlants.push([SPI[key],x,z,s||1,0]);rebuildUser()},tap:tapAt,openPalette,SPD};
 })();
 </script>
 </body>
