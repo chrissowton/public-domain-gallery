@@ -1,0 +1,56 @@
+{
+ "id": "RM200107795",
+ "src": "rijks",
+ "museum": "Rijksmuseum",
+ "acc": "SK-A-956",
+ "url": "https://www.rijksmuseum.nl/en/collection/object/SK-A-956--d1f02669d0aa3ddb394aa672642384d7",
+ "title": "Portrait of a Little Boy, Possibly Louis of Nassau",
+ "date": "1604",
+ "y0": 1604,
+ "y1": 1604,
+ "culture": [
+  "Dutch"
+ ],
+ "tech": "oil on panel",
+ "dept": "",
+ "tomb": "",
+ "dim": "height 90 cm x width 69 cm",
+ "dims": {
+  "unframed": {
+   "height": 0.9,
+   "width": 0.69
+  }
+ },
+ "desc": "This sitter is probably Louis of Nassau, an illegitimate son of Maurice. He is depicted wearing a gold medal bearing a portrait of his father. This medal was struck to celebrate the Capture of Grave in 1602. Louis was born at that time and is eighteen months old in this portrait. Did Maurice dedicate his victory to his youngest scion?",
+ "prov": [],
+ "ins": [
+  "inscription and date: ‘Aetatis Suae 18. mens Aº 1604’"
+ ],
+ "exh": [],
+ "dyk": "",
+ "credit": "Gift of A. de Pinto, The Hague",
+ "creators": [
+  {
+   "description": "Daniël van den Queborn (1552–1602)",
+   "role": "painter",
+   "attr": "painter: Daniël van den Queborn (possibly)",
+   "birth_year": "1552",
+   "death_year": "1602",
+   "rid": "2101999"
+  },
+  {
+   "description": "anonymous",
+   "role": "painter",
+   "attr": "painter: anonymous, Northern Netherlands",
+   "birth_year": "",
+   "death_year": "",
+   "rid": "210640"
+  }
+ ],
+ "img": "https://iiif.micr.io/uykLv/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": [
+  "panel",
+  "oil paint (paint)"
+ ]
+}

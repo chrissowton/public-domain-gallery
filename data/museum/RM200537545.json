@@ -1,0 +1,51 @@
+{
+ "id": "RM200537545",
+ "src": "rijks",
+ "museum": "Rijksmuseum",
+ "acc": "NG-C-2011-2",
+ "url": "https://www.rijksmuseum.nl/en/collection/object/NG-C-2011-2--8a9fb5a50442d48f2460ea2d8afe89c0",
+ "title": "Portrait of Leonardus van der Voort",
+ "date": "1799",
+ "y0": 1799,
+ "y1": 1799,
+ "culture": [
+  "Dutch"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "height 102 cm x width 83 cm",
+ "dims": {
+  "unframed": {
+   "height": 1.02,
+   "width": 0.83
+  }
+ },
+ "desc": "Leonardus van der Voort was one of Holland’s delegates to the National Assembly. He holds the draft of the Constitution of the Batavian Republic of 1796, a forerunner of the first Constitution of 1798. He wears the sash donned by all of the people’s delegates. As far as is known, this is the only painted portrait of a member of the National Assembly.",
+ "prov": [
+  "…; on loan from F.J.M. Rouppe van der Voort, The Hague, since 2007"
+ ],
+ "ins": [
+  "inscription: ‘Med:Doct: Leonardus van der Voort geb. 5 Februari 1762 te Boxtel overl. 8 October 1809 aldaar.’",
+  "inscription: ‘REPRESENTANT’",
+  "inscription: ‘o.a. Concept Grondwet’"
+ ],
+ "exh": [],
+ "dyk": "",
+ "credit": "On loan from F.J.M. Rouppe van der Voort, Den Haag",
+ "creators": [
+  {
+   "description": "Johan Bernard Scheffer (1765–1809)",
+   "role": "painter",
+   "attr": "painter: Johan Bernard Scheffer, Netherlands",
+   "birth_year": "1765",
+   "death_year": "1809",
+   "rid": "2102979"
+  }
+ ],
+ "img": "https://iiif.micr.io/ktQyF/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": [
+  "oil paint (paint)"
+ ]
+}

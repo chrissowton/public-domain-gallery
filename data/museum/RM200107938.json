@@ -1,0 +1,48 @@
+{
+ "id": "RM200107938",
+ "src": "rijks",
+ "museum": "Rijksmuseum",
+ "acc": "SK-C-1453",
+ "url": "https://www.rijksmuseum.nl/en/collection/object/SK-C-1453--262d52558e31de3e998f1d79cadc035f",
+ "title": "Copy of The Night Watch",
+ "date": "c. 1642–c. 1655",
+ "y0": 1642,
+ "y1": 1655,
+ "culture": [
+  "Dutch"
+ ],
+ "tech": "oil on panel",
+ "dept": "",
+ "tomb": "",
+ "dim": "height 66.5 cm x width 85.5 cm",
+ "dims": {
+  "unframed": {
+   "height": 0.665,
+   "width": 0.855
+  }
+ },
+ "desc": "This 17th-century copy of the Night Watch reveals that the composition was originally larger. The painting was cut down on three sides – above all, on the left – when it was moved in 1715 from the large hall of the Kloveniersdoelen to the Amsterdam Town Hall. It had to fit in between two doors in its new location. The strips of canvas that were cut away were not preserved.",
+ "prov": [],
+ "ins": [
+  "inscription: ‘Naamen van de Hooftofficiers en Gemeenen. Frans Banning Cock Heer van Purmerland & Ilpendam. Capitein. Willem van Ruijtenburg van Vlaardingen, Heere van Vlaardingen, Leijtenant, Jan Visscher, Vaandrig, Rombout Kemp, en Reijnier Engel, Sergianten, Barent Harmense, Jan Adriaan Kijser, Hendrik Willemse, Jan Ockerze, Jan melessen Bronkhorst, Harmen Jacob Verraken, Jacob Dirkse de Boog, Jan van der Hard, Johan Schellinger, Jan Bringman, Jan van Kampoort, Tamboer.’"
+ ],
+ "exh": [],
+ "dyk": "",
+ "credit": "On loan from the National Gallery, London. Bequeathed by the Revd Thomas Halford, 1857",
+ "creators": [
+  {
+   "description": "Gerrit Lundens (1622–1686)",
+   "role": "painter",
+   "attr": "painter: attributed to Gerrit Lundens",
+   "birth_year": "1622",
+   "death_year": "1686",
+   "rid": "2102999"
+  }
+ ],
+ "img": "https://iiif.micr.io/pVyUn/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": [
+  "panel",
+  "oil paint (paint)"
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "id": "RM200108304",
+ "src": "rijks",
+ "museum": "Rijksmuseum",
+ "acc": "SK-A-3584",
+ "url": "https://www.rijksmuseum.nl/en/collection/object/SK-A-3584--40fc3390d77e969fabd1189b1770fd5a",
+ "title": "Girl in a White Kimono",
+ "date": "1894",
+ "y0": 1894,
+ "y1": 1894,
+ "culture": [
+  "Dutch"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "height 59 cm x width 57 cm x depth 11 cm",
+ "dims": {
+  "unframed": {
+   "height": 0.59,
+   "width": 0.57
+  }
+ },
+ "desc": "The model for this painting was called Geesje Kwak, then a sixteen-year-old housemaid from Amsterdam. She is dressed in a Japanese kimono, a popular subject for Breitner. He made thirteen paintings of girls in kimonos, inspired by Japanese prints, which he as well collected. However, for Europeans, wearing Asian clothing since long also had a sexual inference.",
+ "prov": [
+  "…; on loan from Jean Charles Joseph Drucker (1862-1944, Montreux) and Maria Lydia Drucker-Fraser (1886-1944, Montreux), with 70 other paintings, to the museum, 1919; by whom bequeathed, with 71 other paintings, to the museum, 1944"
+ ],
+ "ins": [
+  "signature: ‘G.H. Breitner’"
+ ],
+ "exh": [],
+ "dyk": "",
+ "credit": "Mr and Mrs Drucker-Fraser Bequest, Montreux",
+ "creators": [
+  {
+   "description": "George Hendrik Breitner (1857–1923)",
+   "role": "painter",
+   "attr": "painter: George Hendrik Breitner (mentioned on object), Amsterdam",
+   "birth_year": "1857",
+   "death_year": "1923",
+   "rid": "2101752"
+  }
+ ],
+ "img": "https://iiif.micr.io/cQMKz/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": [
+  "canvas",
+  "oil paint (paint)"
+ ]
+}
