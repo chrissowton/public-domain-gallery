@@ -1,0 +1,60 @@
+{
+ "id": "CMA122344",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1942.640",
+ "url": "https://clevelandart.org/art/1942.640",
+ "title": "Portrait of Mary Anne Jolliffe",
+ "date": "after 1788",
+ "y0": 1788,
+ "y1": 1797,
+ "culture": [
+  "England, 18th century"
+ ],
+ "tech": "oil on canvas",
+ "dept": "European Painting and Sculpture",
+ "tomb": "Portrait of Mary Anne Jolliffe, after 1788. Gainsborough Dupont (British, 1754–1797). Oil on canvas; unframed: 75.5 x 63.5 cm (29 3/4 x 25 in.). The Cleveland Museum of Art, Bequest of John L. Severance, 1942.640",
+ "dim": "Unframed: 75.5 x 63.5 cm (29 3/4 x 25 in.)",
+ "dims": {
+  "unframed": {
+   "height": 0.755,
+   "height_inch": 29,
+   "height_inch_fraction": 0.75,
+   "width": 0.635,
+   "width_inch": 25,
+   "width_inch_fraction": 0.0
+  }
+ },
+ "desc": "The only assistant his famous uncle ever had, Gainsborough Dupont apprenticed with Thomas Gainsborough before setting up his own studio. It is often difficult to distinguish the late works of both artists. This painting is among Dupont’s best portraits. He captures the beauty of his sitter with soft, flickering brushstrokes, detailing her frilly collar and impressive hairstyle, curled and powdered according to the current style. This portrait originally hung alongside that of her husband Thomas in the drawing room of the couple’s home, Ammerdown House in Somerset, where Thomas’s portrait still hangs today.",
+ "prov": [
+  "the sitter, Mary Anne Jolliffe, née Twyford [1756-1802], and Thomas Samuel Jolliffe [1746-1824], Ammerdown House, Somerset, by descent to William Jolliffe",
+  "William Jolliffe, Esq., Ammerdown House, Somerset, by descent to Lord Hylton",
+  "Lord Hylton, Ammerdown Park, Somerset, sold to A.G. Temple",
+  "Mr. A.G. Temple",
+  "(Arthur J. Sulley, London)",
+  "(M. Knoedler & Co., New York, sold to John L. Severance)",
+  "John L. Severance [1863-1936], Cleveland, OH, by bequest to the Cleveland Museum of Art",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [],
+ "exh": [
+  "Exhibition of the John L. Severance Collection . The Cleveland Museum of Art, Cleveland, OH (November 12, 1942-March 14, 1943).",
+  "Anglo-Saxon Tradition . Kenyon College, Gambier, OH (October 1-15, 1946).",
+  "Style, Truth and the Portrait . The Cleveland Museum of Art, Cleveland, OH (October 1-November 19, 1963).",
+  "British Gallery Reinstallation (June 2020) . The Cleveland Museum of Art (organizer).",
+  "Exhibition of Paintings by Thomas Gainsborough, R.A., and J. M. W Turner. R.A., M. Knoedler &amp; Co., New York, NY (January 14 - January 31, 1914).",
+  "Twentieth Anniversary Exhibition. The Cleveland Museum of Art, Cleveland, OH (1936)."
+ ],
+ "dyk": "Gainsborough Dupont was the only assistant that his famous uncle Thomas Gainsborough ever took.",
+ "credit": "Bequest of John L. Severance",
+ "creators": [
+  {
+   "description": "Gainsborough Dupont (British, 1754–1797)",
+   "role": "artist",
+   "birth_year": "1754",
+   "death_year": "1797"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1942.640/1942.640_print.jpg",
+ "series": null
+}

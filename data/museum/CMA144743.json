@@ -1,0 +1,70 @@
+{
+ "id": "CMA144743",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1969.53",
+ "url": "https://clevelandart.org/art/1969.53",
+ "title": "A Hare and a Leg of Lamb",
+ "date": "1742",
+ "y0": 1742,
+ "y1": 1742,
+ "culture": [
+  "France"
+ ],
+ "tech": "oil on canvas",
+ "dept": "European Painting and Sculpture",
+ "tomb": "A Hare and a Leg of Lamb, 1742. Jean-Baptiste Oudry (French, 1686–1755). Oil on canvas; framed: 118 x 92.5 x 6 cm (46 7/16 x 36 7/16 x 2 3/8 in.); unframed: 98.2 x 73.5 cm (38 11/16 x 28 15/16 in.). The Cleveland Museum of Art, John L. Severance Fund, 1969.53",
+ "dim": "Framed: 118 x 92.5 x 6 cm (46 7/16 x 36 7/16 x 2 3/8 in.); Unframed: 98.2 x 73.5 cm (38 11/16 x 28 15/16 in.)",
+ "dims": {
+  "framed": {
+   "height": 1.18,
+   "height_inch": 46,
+   "height_inch_fraction": 0.4375,
+   "width": 0.925,
+   "width_inch": 36,
+   "width_inch_fraction": 0.4375,
+   "depth": 0.06,
+   "depth_inch": 2,
+   "depth_inch_fraction": 0.375
+  },
+  "unframed": {
+   "height": 0.982,
+   "height_inch": 38,
+   "height_inch_fraction": 0.6875,
+   "width": 0.735,
+   "width_inch": 28,
+   "width_inch_fraction": 0.9375
+  }
+ },
+ "desc": "Oudry used a starkly simple composition and sterile background to emphasize his virtuosity in depicting textures, a highly desirable skill of still-life painters at this time. These artists were aiming for the highest level of accuracy—an effect of the Enlightenment, the contemporary intellectual movement that emphasized scientific reasoning in all pursuits. These paintings were generally displayed in hunting lodges or dining rooms, as a glorification of the hunt and the bounty it brings.",
+ "prov": [
+  "M. de Vaize and the de Vaize Family",
+  "(Sale: Galerie Charpentier, Paris, France, December 15—16, 1958, no. 64)",
+  "(Sale: Palais Galliera, Paris, France, December 4, 1963, no. 200, to Cailleux)",
+  "Private Collection, New York, NY",
+  "[Eugene V. Thaw (1927-2018), New York, NY, sold to the Cleveland Museum of Art].",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [
+  "signed lower left: J.B. Oudry / 1742"
+ ],
+ "exh": [
+  "Year in Review: 1969 . The Cleveland Museum of Art, Cleveland, OH (organizer) (January 27-February 22, 1970).",
+  "Chardin and the Still Life Tradition in France . The Cleveland Museum of Art, Cleveland, OH (June 6-August 12, 1979).",
+  "Fierce Friends: Artists & Animals, 1750-1920 . Carnegie Museum of Art, Pittsburgh, PA (organizer) (March 26-August 17, 2006).",
+  "Salon of 1742. Louvre, Paris, France (August 25–September 21, 1742).",
+  "Le Cabinet de l'Amateur. Musée de l'Orangerie des Tuileries, Paris, France (February–April, 1956)."
+ ],
+ "dyk": "This lavish display of game was painted one year after a devastating famine gripped France.",
+ "credit": "John L. Severance Fund",
+ "creators": [
+  {
+   "description": "Jean-Baptiste Oudry (French, 1686–1755)",
+   "role": "artist",
+   "birth_year": "1686",
+   "death_year": "1755"
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1969.53/1969.53_print.jpg",
+ "series": null
+}

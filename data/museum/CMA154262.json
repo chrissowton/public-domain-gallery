@@ -1,0 +1,61 @@
+{
+ "id": "CMA154262",
+ "src": "cma",
+ "museum": "Cleveland Museum of Art",
+ "acc": "1988.72",
+ "url": "https://clevelandart.org/art/1988.72",
+ "title": "Portrait of Basho",
+ "date": "1700s",
+ "y0": 1700,
+ "y1": 1799,
+ "culture": [
+  "Japan, Edo period (1615–1868)"
+ ],
+ "tech": "hanging scroll; ink and color on paper",
+ "dept": "Japanese Art",
+ "tomb": "Portrait of Basho, 1700s. Ichijun (Japanese, active 1700s). Hanging scroll; ink and color on paper; painting only: 28.2 x 47 cm (11 1/8 x 18 1/2 in.); including mounting: 112.5 x 64.2 cm (44 5/16 x 25 1/4 in.). The Cleveland Museum of Art, John L. Severance Fund, 1988.72",
+ "dim": "Painting only: 28.2 x 47 cm (11 1/8 x 18 1/2 in.); Including mounting: 112.5 x 64.2 cm (44 5/16 x 25 1/4 in.)",
+ "dims": {
+  "painting only": {
+   "height": 0.282,
+   "height_inch": 11,
+   "height_inch_fraction": 0.125,
+   "width": 0.47,
+   "width_inch": 18,
+   "width_inch_fraction": 0.5
+  },
+  "including mounting": {
+   "height": 1.125,
+   "height_inch": 44,
+   "height_inch_fraction": 0.3125,
+   "width": 0.642,
+   "width_inch": 25,
+   "width_inch_fraction": 0.25
+  }
+ },
+ "desc": "The 15th-century poet Matsuo Basho is still considered Japan’s greatest master of the haiku poem, a short, 17-syllable verse form that relates some aspect of nature to the human experience. Although he was one of the most celebrated men of his day, he pursued a simple life of self-imposed poverty and solitude. In this portrait, Ichijun alluded to Matsuo’s haiku about the transient life: warau beshi naku beshi, waga asagao no, shibomu toki (to smile or to cry when my face in the morning [glory] is wilted).",
+ "prov": [
+  "(David Newman, London, England, sold to the Cleveland Museum of Art)",
+  "The Cleveland Museum of Art, Cleveland, OH"
+ ],
+ "ins": [
+  "Artist's signature: Ichijun hitsu (brushed by Ichijun)",
+  "Artist's seal: Ichijun"
+ ],
+ "exh": [
+  "The Year in Review for 1988 . The Cleveland Museum of Art, Cleveland, OH (organizer) (March 1-May 14, 1989).",
+  "The Lure of Painted Poetry: Japanese and Korean Art . The Cleveland Museum of Art, Cleveland, OH (organizer) (April 15-August 21, 2011)."
+ ],
+ "dyk": "",
+ "credit": "John L. Severance Fund",
+ "creators": [
+  {
+   "description": "Ichijun (Japanese, active 1700s)",
+   "role": "artist",
+   "birth_year": null,
+   "death_year": null
+  }
+ ],
+ "img": "https://openaccess-cdn.clevelandart.org/1988.72/1988.72_print.jpg",
+ "series": null
+}
