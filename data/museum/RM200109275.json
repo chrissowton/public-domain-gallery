@@ -1,0 +1,50 @@
+{
+ "id": "RM200109275",
+ "src": "rijks",
+ "museum": "Rijksmuseum",
+ "acc": "SK-A-1754",
+ "url": "https://www.rijksmuseum.nl/en/collection/object/SK-A-1754--39950ea8e0db10f597fec04ddf60be95",
+ "title": "Merry Company",
+ "date": "1629",
+ "y0": 1629,
+ "y1": 1629,
+ "culture": [
+  "Dutch"
+ ],
+ "tech": "oil on panel",
+ "dept": "",
+ "tomb": "",
+ "dim": "support: height 47.1 cm x width 63.2 cm",
+ "dims": {
+  "unframed": {
+   "height": 0.47100000000000003,
+   "width": 0.632
+  }
+ },
+ "desc": "The figures around the table allude to the Five Senses. The woman with the lapdog represents Smell; the man with the piece of paper is Sight; the singing couple are Touch; the red-coated man with the glass of wine is Taste; and the lute-player is Hearing. On the wall behind them hangs a painting of The Deluge. That is a warning: there is more to life than pure sensual pleasure.",
+ "prov": [
+  "…; bequeathed to the museum by Daniel Franken Dzn (1838-98), Amsterdam and Le Vésinet, 1898"
+ ],
+ "ins": [
+  "signature and date, bottom right: ‘Isack Elyas ƒ. 1629’"
+ ],
+ "exh": [],
+ "dyk": "",
+ "credit": "D. Franken Bequest, Le Vésinet",
+ "creators": [
+  {
+   "description": "Isack Elyas",
+   "role": "painter",
+   "attr": "painter: Isack Elyas (signed by artist)",
+   "birth_year": "",
+   "death_year": "",
+   "rid": "2102505"
+  }
+ ],
+ "img": "https://iiif.micr.io/DXORg/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": [
+  "panel",
+  "oil paint (paint)"
+ ]
+}

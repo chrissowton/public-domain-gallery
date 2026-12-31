@@ -1,0 +1,50 @@
+{
+ "id": "RM200107986",
+ "src": "rijks",
+ "museum": "Rijksmuseum",
+ "acc": "SK-A-3853",
+ "url": "https://www.rijksmuseum.nl/en/collection/object/SK-A-3853--f5d617083fc6491ef7026a8ed0f03673",
+ "title": "Haarlem Citizen",
+ "date": "1529",
+ "y0": 1529,
+ "y1": 1529,
+ "culture": [
+  "Dutch"
+ ],
+ "tech": "oil on panel",
+ "dept": "",
+ "tomb": "",
+ "dim": "support: height 48.5 cm x width 34.5 cm",
+ "dims": {
+  "unframed": {
+   "height": 0.485,
+   "width": 0.345
+  }
+ },
+ "desc": "The only thing known about this man is inscribed in Latin on the trompe-l’oeil cartellino on the original frame: ‘In the year of our Lord 1529 / true age 46.’ The word ‘true’ implicitly emphasizes the memory of his appearance at that specific moment. The little piece of paper seems about to come loose at any moment and thus refers to the transience of earthly existence.",
+ "prov": [
+  "…; by descent to Jonkheer Pieter van Foreest (1845-1922), Huis de Nijenburg, Heiloo, as anonymous; transferred to N.V. ‘Nyenburgh’, Heiloo, 1913; from which, fl. 30,000, to the museum, 1953"
+ ],
+ "ins": [
+  "inscription, bottom transverse of the frame, on the cartellino: ‘A[nn]o m d xxix // [A]Etate vero xlvi’"
+ ],
+ "exh": [],
+ "dyk": "",
+ "credit": "",
+ "creators": [
+  {
+   "description": "Jan van Scorel (1495–1562)",
+   "role": "painter",
+   "attr": "painter: Jan van Scorel, Haarlem",
+   "birth_year": "1495",
+   "death_year": "1562",
+   "rid": "2101398"
+  }
+ ],
+ "img": "https://iiif.micr.io/BGQRV/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": [
+  "panel",
+  "oil paint (paint)"
+ ]
+}

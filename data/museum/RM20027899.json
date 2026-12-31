@@ -1,0 +1,51 @@
+{
+ "id": "RM20027899",
+ "src": "rijks",
+ "museum": "Rijksmuseum",
+ "acc": "SK-A-2381",
+ "url": "https://www.rijksmuseum.nl/en/collection/object/SK-A-2381--1dc59a51ca7ad60dd2e1e28d1d145e58",
+ "title": "De Winkel near Abcoude",
+ "date": "c. 1877",
+ "y0": 1877,
+ "y1": 1877,
+ "culture": [
+  "Dutch"
+ ],
+ "tech": "oil on canvas",
+ "dept": "",
+ "tomb": "",
+ "dim": "depth 10.5 cm",
+ "dims": {},
+ "desc": "This painting is a collaboration between two painters. Gabriël was known for his polder landscapes, De Haas for his accomplished rendering of  cattle. The result is a truly Dutch picture with a windmill, willow trees and cows by the small river Winkel at Abcoude, near Amsterdam. Both artists signed at the lower left: Gabriel ft De Haas fig. That is to say that Gabriël painted the picture and De Haas added the figures.",
+ "prov": [],
+ "ins": [
+  "signature: ‘Gabriel ft. de Haas figur.’"
+ ],
+ "exh": [],
+ "dyk": "",
+ "credit": "J.B.A.M. Westerwoudt Bequest, Haarlem",
+ "creators": [
+  {
+   "description": "Johannes Hubertus Leonardus de Haas (1832–1908)",
+   "role": "painter",
+   "attr": "painter: Johannes Hubertus Leonardus de Haas",
+   "birth_year": "1832",
+   "death_year": "1908",
+   "rid": "2102067"
+  },
+  {
+   "description": "Paul Joseph Constantin Gabriël (1828–1903)",
+   "role": "painter",
+   "attr": "painter: Paul Joseph Constantin Gabriël",
+   "birth_year": "1828",
+   "death_year": "1903",
+   "rid": "2102266"
+  }
+ ],
+ "img": "https://iiif.micr.io/ecNdf/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": [
+  "canvas",
+  "oil paint (paint)"
+ ]
+}

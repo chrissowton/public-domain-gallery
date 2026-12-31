@@ -1,0 +1,55 @@
+{
+ "id": "RM200111714",
+ "src": "rijks",
+ "museum": "Rijksmuseum",
+ "acc": "SK-C-1350",
+ "url": "https://www.rijksmuseum.nl/en/collection/object/SK-C-1350--9044e6d803134270c1c1360280134ad1",
+ "title": "The Great Assembly of 1651",
+ "date": "c. 1651",
+ "y0": 1651,
+ "y1": 1651,
+ "culture": [
+  "Dutch"
+ ],
+ "tech": "oil on panel and metal",
+ "dept": "",
+ "tomb": "",
+ "dim": "height 52 cm x width 66 cm",
+ "dims": {
+  "unframed": {
+   "height": 0.52,
+   "width": 0.66
+  }
+ },
+ "desc": "This is the Ridderzaal (Hall of Knights) at the Binnenhof in The Hague. Hanging from the ceiling are Southern Netherlandish and Spanish flags captured during the war. The representatives of the seven provinces of the Dutch Republic are gathered in the hall. When Stadholder William II, son of Frederick Henry, dies at the end of 1650, most of the provinces decide after lengthy deliberations not to appoint a new stadholder on 21\r\nAugust 1651. The war is over, and – as they concur – the country is more than able to face the future without the Oranges.",
+ "prov": [],
+ "ins": [],
+ "exh": [],
+ "dyk": "",
+ "credit": "On loan from the Koninklijk Kabinet van Schilderijen Mauritshuis",
+ "creators": [
+  {
+   "description": "Anthonie Palamedesz (1601–1673)",
+   "role": "painter",
+   "attr": "painter: Anthonie Palamedesz",
+   "birth_year": "1601",
+   "death_year": "1673",
+   "rid": "2101228"
+  },
+  {
+   "description": "Bartholomeus van Bassen (1590–1652)",
+   "role": "painter",
+   "attr": "painter: Bartholomeus van Bassen",
+   "birth_year": "1590",
+   "death_year": "1652",
+   "rid": "2101598"
+  }
+ ],
+ "img": "https://iiif.micr.io/TENcg/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": [
+  "panel",
+  "metal",
+  "oil paint (paint)"
+ ]
+}

@@ -38,6 +38,7 @@ ADD |= {"MET435894", "MET437180", "MET816515", "MET816618", "MET670765", "MET436
 ADD |= {"MET436563"}   # blood and a fallen figure: Gozzoli Peter and Simon Magus
 ADD |= {"MET436191", "MET437184", "MET437306", "MET436423", "MET438559", "MET436890", "MET437633"}   # nudity or violence: Diaz Diana, Nattier, Pissarro, Fuseli, Heim, Lingelbach, Schalcken
 ADD |= {"MET11834"}   # violence: Quidor Leatherstocking's Rescue
+ADD |= {"RM200107984", "RM200109306", "RM20064842", "RM200108400", "RM20026223", "RM20026066", "RM20027869"}   # nudity or violence: Scorel Dying Cleopatra, Goltzius Lot and his Daughters, Hemessen Allegory of Nature, van der Werff lovers in a park, Rubens Cimon and Pero (bare breast), Judith with the head of Holofernes, Beheading of John the Baptist
 ADD |= {"CMA170046", "MIA54920"}   # Steinlen: severed heads; nude bather
 out = []
 for r in lib:

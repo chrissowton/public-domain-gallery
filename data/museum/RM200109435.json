@@ -1,0 +1,49 @@
+{
+ "id": "RM200109435",
+ "src": "rijks",
+ "museum": "Rijksmuseum",
+ "acc": "SK-A-4096",
+ "url": "https://www.rijksmuseum.nl/en/collection/object/SK-A-4096--37ac84a307f74e3e4bf984f5a8630874",
+ "title": "Samson and Delilah",
+ "date": "c. 1626–c. 1627",
+ "y0": 1626,
+ "y1": 1627,
+ "culture": [
+  "Dutch"
+ ],
+ "tech": "oil on panel",
+ "dept": "",
+ "tomb": "",
+ "dim": "height 27.5 cm x width 23.5 cm",
+ "dims": {
+  "unframed": {
+   "height": 0.275,
+   "width": 0.235
+  }
+ },
+ "desc": "This scene represents the biblical story of the Israelite Samson and the Philistine Delilah. Delilah seduced Samson into revealing the secret of his superhuman strength, namely his long hair. Without it he would be like any other mortal. This painting was recently reattributed to Rembrandt. Delilah gestures the approaching Philistine with a pair of scissors to be still.",
+ "prov": [
+  "…; private collection, England; …; the dealer Agnew & Sons, London; …; collection Mrs Derek Fitzgerald, by 1956; sale, Mrs Derek Fitzgerald et al., London (Sotheby's), 3 July 1963, no. 14, fl. 63,040, to the dealer P. de Boer for the museum, as a gift from the Commissie voor Fotoverkoop"
+ ],
+ "ins": [],
+ "exh": [],
+ "dyk": "",
+ "credit": "Purchased with the support of the Stichting tot Bevordering van de Belangen van het Rijksmuseum",
+ "creators": [
+  {
+   "description": "Rembrandt van Rijn (1606–1669)",
+   "role": "painter",
+   "attr": "painter: attributed to Rembrandt van Rijn",
+   "birth_year": "1606",
+   "death_year": "1669",
+   "rid": "2103429"
+  }
+ ],
+ "img": "https://iiif.micr.io/oOHEj/full/!1800,1800/0/default.jpg",
+ "series": null,
+ "mat": [
+  "panel",
+  "oil paint (paint)",
+  "oak (wood)"
+ ]
+}
