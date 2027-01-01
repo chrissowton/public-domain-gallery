@@ -632,6 +632,7 @@ body.showVisit #visit{display:flex}
 #lcWrap.fr{box-shadow:0 0 0 calc(var(--fr)*.1) #1d1407,0 0 0 calc(var(--fr)*.28) #dcc07a,0 0 0 calc(var(--fr)*.38) #7d5f24,0 0 0 calc(var(--fr)*.78) #b8913f,0 0 0 calc(var(--fr)*.9) #e2c986,0 0 0 var(--fr) #4f3a13,0 calc(var(--fr)*1.4) calc(var(--fr)*3) calc(var(--fr)*.6) rgba(0,0,0,.75)}
 /* tidy: the four actions sit in an even grid, and on small screens the tools are icons so nothing overlaps Hang */
 #lcAct{display:grid;grid-template-columns:1fr 1fr;gap:8px;max-width:440px}#lcAct button{padding:0 8px;white-space:nowrap}#lcAct>button:last-of-type:nth-of-type(odd){grid-column:1/-1}
+@media (max-width:900px),(orientation:landscape) and (max-height:500px){#lcAct{display:flex;max-width:none;gap:12px}#lc #lcTools button{width:52px;height:52px;flex:0 0 auto;padding:0!important;font-size:0!important}#lc #lcTools #lcIn,#lc #lcTools #lcOut{display:none}}
 @media(max-width:900px){#lc #lcTools{right:auto}#lc #lcTools button,#lc #lcTools button:nth-child(-n+2){flex:0 0 auto;padding:0 12px}}
 @media(max-width:560px){#lc #lcTools #lcReset,#lc #lcTools #lcSpots,#lc #lcTools #lcMag{font-size:0!important;flex:0 0 42px;padding:0!important}#lcReset::before{content:"↺";font-size:19px}#lcSpots::before{content:"✦";font-size:17px}#lcMag::before{content:"🔍";font-size:16px}#lcSpots[aria-pressed="false"]::before{opacity:.35}#lcSpots[aria-pressed="true"],#lcMag[aria-pressed="true"]{border-color:var(--gilt)}}
 #lc.min{grid-template-columns:minmax(0,1fr)!important;grid-template-rows:minmax(0,1fr)!important}
@@ -1097,7 +1098,7 @@ header .btn{white-space:nowrap}#tabs{flex:none}
  #wBar{left:50%;top:auto;bottom:14px;transform:translateX(-50%);width:min(400px,calc(100% - 340px))}
  #walk:has(#wCard.show) #wBar{left:14px;transform:none;width:calc(100% - 370px)}
  #walk.canInfo:not(:has(#wCard.show)):not(.intro) #wInfoFab{display:flex}
- #wInfoFab{position:absolute;left:50%;top:14px;transform:translateX(-50%);z-index:6;width:52px;height:52px;border-radius:50%;align-items:center;justify-content:center;font-size:24px;font-style:italic;font-family:Georgia,serif;color:var(--gilt);padding:0}
+ #wInfoFab{position:absolute;left:424px;top:14px;z-index:6;width:52px;height:52px;border-radius:50%;align-items:center;justify-content:center;font-size:24px;font-style:italic;font-family:Georgia,serif;color:var(--gilt);padding:0}
 }
 </style>
 <div id="walk" aria-label="Walk-through gallery">
@@ -4550,6 +4551,7 @@ body.galHome #secStart,body.galHome #secAbout,body.galHome #secRooms,body.galHom
 /* walk-through: the controls can be put away to enjoy the room */
 #wCtl{position:absolute;z-index:8;left:14px;top:134px;min-height:40px;padding:0 14px;font-size:14px;font-weight:600;color:inherit;cursor:pointer;white-space:nowrap}
 #wCtl:hover{background:rgba(60,48,28,.92)}
+@media(max-width:700px){#wCtl{top:150px}}
 @media(min-width:701px){#wCtl{left:258px;top:14px}}
 #walk.bare #wCtl{left:14px;top:14px;border-color:#d4ab55}
 #walk.intro #wCtl,#walk.entering #wCtl{display:none}
