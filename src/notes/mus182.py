@@ -16,11 +16,6 @@ sp(0.581,0.888,0.06,"Small dog","A small white and brown dog sits on the red flo
 sp(0.591,0.216,0.06,"Round ornament","A round gilt ornament, perhaps a clock, is set high on the tall panel of the wall."),
 sp(0.397,0.776,0.09,"Blue dress","The seated woman's skirt spreads in wide folds of grey-blue silk.")])
 
-N['MET459133']=dict(src=[["The Metropolitan Museum of Art: The Adoration of the Magi", "https://www.metmuseum.org/art/collection/search/459133"]],about="The Virgin, in a deep blue mantle, sits outside a pink building and holds the Child out to an old king, who kneels to kiss his feet. Two more kings wait behind in robes of patterned gold, and two haloed figures stand at the other side. A rocky hill with dark trees rises behind, and a band of punched gold surrounds the scene.\nThe painter is not known by name and was a follower of Giotto who worked in Naples in the second third of the fourteenth century. The Adoration of the Magi was painted in tempera on wood with a gold ground between about 1340 and 1343. With its frame the panel is about 66 centimetres high and 47 wide.",spots=[
-sp(0.618,0.852,0.06,"Crown","The kneeling king has set his gold crown down on the step."),
-sp(0.694,0.2,0.1,"Balcony","A white balcony with carved brackets juts out from the pink building."),
-sp(0.191,0.828,0.08,"Small attendants","Three very small figures in long robes stand in the corner below the kings.")])
-
 N['MET461366']=dict(src=[["The Metropolitan Museum of Art: The Hudson River Valley near Hudson, New York", "https://www.metmuseum.org/art/collection/search/461366"]],about="A wide river curves through green country towards low blue hills on the horizon. Small sailing boats dot the calm water. In the foreground a man sits among rocks and bushes with a dog beside him, and two more figures stand on a grassy bluff further off. The sky is pale and cloudy.\nThe painter is not known by name and was American. The Hudson River Valley near Hudson, New York was painted in oil on canvas in about 1850. It is about 48 centimetres high and 56 wide.",spots=[
 sp(0.22,0.704,0.06,"Sailing boat","A small boat with a white sail is reflected in the still water."),
 sp(0.498,0.806,0.08,"Man and dog","A man in a brown coat and hat sits looking out over the river, with a dog at his side."),
