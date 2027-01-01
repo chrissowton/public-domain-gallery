@@ -49,6 +49,9 @@
 .ap-fav img{max-width:100%;max-height:100%;object-fit:contain;display:block}
 .ap-fav b{font-size:13.5px;line-height:1.25;font-weight:600}.ap-fav small{color:var(--mute);font-size:12.5px}
 .ap-fav .heart{position:absolute;top:6px;right:6px;width:40px;height:40px;border-radius:50%;border:0;background:rgba(21,19,15,.88);color:#e8607a;font-size:19px;display:grid;place-items:center}.ap-fav .heart:hover{background:#e8607a;color:#fff}
+.ap-seltools{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:0 0 14px;padding:10px 12px;background:var(--bg2);border:1px solid var(--line);border-radius:10px}.ap-seltools .cnt{color:var(--mute);font-size:14px;margin-right:auto}.ap-seltools .ask{flex:1 1 100%;color:var(--ink);font-size:14.5px}
+.ap-fav.pick .pic{border-color:var(--gilt)}.ap-fav .chk{position:absolute;top:6px;left:6px;width:28px;height:28px;border-radius:50%;border:2px solid #fff;background:rgba(21,19,15,.7);color:transparent;display:grid;place-items:center;font-size:17px;font-weight:700;pointer-events:none}.ap-fav.pick .chk{background:var(--gilt);border-color:var(--gilt);color:#1a140a}
+.ap-fav.pick .pic img{opacity:.75}
 .ap-rows{display:grid;gap:8px}.ap-row{display:flex;gap:12px;align-items:center;background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:10px 12px;flex-wrap:wrap}.ap-row>div{flex:1;min-width:160px}.ap-row b{display:block;font-size:15px}.ap-row small{color:var(--mute);font-size:13px}
 .ap-slots{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
 .ap-ups{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:16px}.ap-up{display:grid;gap:6px;align-content:start}.ap-up .pic{height:150px;border-radius:6px;background:var(--bg2);border:2px solid transparent;display:grid;place-items:center;overflow:hidden;padding:0;cursor:pointer}.ap-up .pic:hover{border-color:var(--gilt)}.ap-up img{max-width:100%;max-height:100%;object-fit:contain}.ap-up .ap-btns .btn{flex:1 1 0;padding:0 6px}.ap-up b{font-size:13.5px;line-height:1.25}.ap-up small{color:var(--mute);font-size:12.5px}
@@ -151,7 +154,7 @@
     ACC.sel.forEach((x) => { if (!have.has(x)) ACC.sel.delete(x); });
     const nSel = ACC.sel.size, allOn = shown.length && shown.every((x) => ACC.sel.has(x));
     const mvOpts = `<option value="">Move to…</option><option value="-">Unsorted</option>` + order.map((k) => `<option value="${esc(k)}">📁 ${esc(dirs[k].name)}</option>`).join("");
-    const selBar = nSel ? `<div class="ap-sel" role="group" aria-label="Selected paintings"><b>${nSel} selected</b><select data-mvsel aria-label="Move selected paintings to a folder">${mvOpts}</select><button class="btn sm" type="button" data-ap="selall">${allOn ? "Unselect shown" : "Select all shown"}</button><button class="btn sm" type="button" data-ap="selclear">Clear</button></div>`
+    const selBar = nSel ? `<div class="ap-sel" role="group" aria-label="Selected paintings"><b>${nSel} selected</b><select data-mvsel aria-label="Move selected paintings to a folder">${mvOpts}</select><button class="btn sm" type="button" data-ap="selall">${allOn ? "Unselect shown" : "Select all shown"}</button><button class="btn sm" type="button" data-ap="selclear">Clear</button>${ACC.rmAsk ? `<span class="ask">Remove ${plural(nSel, "painting")} from your favourites? They stay in the library.</span><button class="btn warn sm" type="button" data-ap="selgo">Yes, remove ${nSel}</button><button class="btn sm" type="button" data-ap="selno">Cancel</button>` : `<button class="btn warn sm" type="button" data-ap="selrm">Remove selected (${nSel})</button>`}</div>`
       : (view.length > 1 ? `<div class="ap-btns" style="margin:0 0 10px"><button class="btn sm" type="button" data-ap="selall">Select all shown</button></div>` : "");
     const grid = !view.length ? `<div class="ap-empty"><span>${dirs[ACC.dir] ? "This folder is empty. Drag a painting onto it, or use “Move to” under a painting." : "Nothing here."}</span></div>`
       : `<div class="ap-favs">` + shown.map((id) => favCard(id, dirs, order)).join("") + `</div>` + (view.length > FAV_SHOW ? `<div class="ap-btns" style="margin-top:14px"><button class="btn" type="button" data-ap="favmore">${ACC.favAll ? "Show fewer" : "Show all " + view.length}</button></div>` : "");
@@ -245,7 +248,7 @@
 <section id="apGal" aria-labelledby="apGalT"><div class="sh"><h3 id="apGalT">My galleries</h3><p>${gals} ${gals === 1 ? "gallery" : "galleries"}${lim}</p></div>
 <p class="sub">Open one in the designer, walk through it, rename it or delete it.</p>${galleryCards()}
 ${gals ? `<div class="ap-btns" style="margin-top:14px"><button class="btn" type="button" data-ap="new">＋ New gallery</button></div>` : ""}</section>
-<section id="apFav" aria-labelledby="apFavT"><div class="sh"><h3 id="apFavT">Favourite paintings</h3><p>${favIds.length}</p></div>${favsHTML(favIds)}</section>
+<section id="apFav" aria-labelledby="apFavT"><div class="sh"><h3 id="apFavT">Favourite paintings</h3><p>${favIds.length}${favIds.length && !ACC.sel ? ` <button class="btn sm" type="button" data-ap="selmode" style="margin-left:10px">Select</button>` : ""}</p></div>${favsHTML(favIds)}</section>
 <section id="apSent" aria-labelledby="apSentT"><div class="sh"><h3 id="apSentT">Galleries I have sent</h3><p>${sentN}</p></div><p class="sub">A private record of each gallery you made a share link for: who it was for, who it was from and the dedication. It is kept in this browser only.</p>${sentHTML()}</section>
 <section id="apFg" aria-labelledby="apFgT"><div class="sh"><h3 id="apFgT">Favourite galleries</h3><p>${fg}</p></div>${favGalsHTML()}</section>
 <section id="apUp" aria-labelledby="apUpT"><div class="sh"><h3 id="apUpT">My uploads</h3></div><div id="apSlotUploads" data-slot="uploads"></div></section>
@@ -337,7 +340,10 @@ ${backupHTML()}${slotsHTML()}${safeHTML()}${dangerHTML()}</div>`;
       case "nopen": p.openNote(id); break;
       case "funfav": ACC.sel.delete(id); p.unfavPainting(id); saveDirs(FA().dropFavourite(readDirs(), id)); renderAcctPage(); break;
       case "selall": { const box = [...host.querySelectorAll("[data-sel]")].map((x) => x.dataset.sel), all = box.length && box.every((x) => ACC.sel.has(x)); box.forEach((x) => (all ? ACC.sel.delete(x) : ACC.sel.add(x))); renderAcctPage(); break; }
-      case "selclear": ACC.sel.clear(); renderAcctPage(); break;
+      case "selclear": ACC.sel.clear(); ACC.rmAsk = false; renderAcctPage(); break;
+      case "selrm": if (ACC.sel.size) { ACC.rmAsk = true; renderAcctPage(); } break;
+      case "selno": ACC.rmAsk = false; renderAcctPage(); break;
+      case "selgo": { const dirs = readDirs(), ids = [...ACC.sel]; let d = dirs; ids.forEach((x) => { p.unfavPainting(x); d = FA().dropFavourite(d, x); }); saveDirs(d); ACC.sel.clear(); ACC.rmAsk = false; renderAcctPage(); p.toast(ids.length === 1 ? "Removed 1 painting from your favourites" : "Removed " + ids.length + " paintings from your favourites"); break; }
       case "dirgo": ACC.dir = k; ACC.favAll = false; ACC.dirRen = ""; renderAcctPage(); break;
       case "dirnew": ACC.dirNew = true; renderAcctPage(); break;
       case "dirren": ACC.dirRen = k; renderAcctPage(); break;
