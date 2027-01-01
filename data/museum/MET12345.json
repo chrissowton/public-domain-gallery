@@ -1,0 +1,38 @@
+{
+ "id": "MET12345",
+ "src": "met",
+ "museum": "Metropolitan Museum of Art",
+ "acc": "50.130.46",
+ "url": "https://www.metmuseum.org/art/collection/search/12345",
+ "title": "Sunset",
+ "date": "1905–6",
+ "y0": 1905,
+ "y1": 1906,
+ "culture": [
+  "American"
+ ],
+ "tech": "Watercolor, gouache, and graphite on white wove paper",
+ "dept": "The American Wing",
+ "creators": [
+  {
+   "description": "John Singer Sargent",
+   "birth_year": "1856",
+   "death_year": "1925",
+   "bio": "American, Florence 1856–1925 London",
+   "prefix": ""
+  }
+ ],
+ "dims": {
+  "overall": {
+   "height": 0.316,
+   "width": 0.47
+  }
+ },
+ "dim": "12 7/16 x 18 1/2 in. (31.6 x 47 cm)",
+ "credit": "Gift of Mrs. Francis Ormond, 1950",
+ "img": "https://images.metmuseum.org/CRDImages/ad/original/DT235916.jpg",
+ "desc": "",
+ "prov": [],
+ "ins": [],
+ "exh": []
+}
