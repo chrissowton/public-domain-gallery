@@ -1,0 +1,38 @@
+{
+ "id": "MET10092",
+ "src": "met",
+ "museum": "Metropolitan Museum of Art",
+ "acc": "81.13",
+ "url": "https://www.metmuseum.org/art/collection/search/10092",
+ "title": "John F. Kensett",
+ "date": "1875",
+ "y0": 1875,
+ "y1": 1875,
+ "culture": [
+  "American"
+ ],
+ "tech": "Oil on canvas",
+ "dept": "The American Wing",
+ "creators": [
+  {
+   "description": "George Augustus Baker Jr.",
+   "birth_year": "1821",
+   "death_year": "1880",
+   "bio": "1821–1880",
+   "prefix": ""
+  }
+ ],
+ "dims": {
+  "overall": {
+   "height": 0.686,
+   "width": 0.559
+  }
+ },
+ "dim": "27 x 22 in. (68.6 x 55.9 cm)",
+ "credit": "Gift of an Association of Gentlemen, 1881",
+ "img": "https://images.metmuseum.org/CRDImages/ad/original/ap81.13.jpg",
+ "desc": "",
+ "prov": [],
+ "ins": [],
+ "exh": []
+}
