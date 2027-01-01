@@ -1,4 +1,4 @@
-"""Build app/galleries.json: 30 imaginary galleries chosen from tags.json. Run after adding paintings."""
+"""Build app/galleries.json: 30 imaginary galleries chosen from tags.json (themed_galleries.py then appends four more, in forest, industrial, crypt and desert settings). Run after adding paintings."""
 import json
 lib={p['id']:p for p in json.load(open('app/library.json'))['paintings']}
 tags=json.load(open('app/tags.json'))
@@ -170,6 +170,7 @@ for g in GAL:
 import room_intros
 room_intros.apply(GAL)   # information boards (data/room_intros.json), shown as the panel by each room's door
 json.dump(GAL,open('app/galleries.json','w'),ensure_ascii=False,separators=(',',':'))
+import subprocess;subprocess.run([sys.executable,'scripts/themed_galleries.py'],check=True)  # append the themed-setting galleries (forest, industrial, crypt, desert)
 import subprocess;subprocess.run([sys.executable,'scripts/room_boards.py'],check=True)  # fill rooms still without a board from data/room_boards.json
 for g in GAL:print(g['id'],g['title'],[len(r['items']) for r in g['rooms']])
 print(len(GAL))
