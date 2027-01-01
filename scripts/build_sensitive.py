@@ -28,6 +28,7 @@ ADD |= {"NGA69505"}   # nude
 ADD |= {"Q18748858", "Q18748477"}   # Ingres Reclining Venus: full nude; Delacroix Marphise: nude woman
 ADD |= {"NGA6133"}   # Daumier, Rue Transnonain: bodies of massacre victims
 ADD |= {"CMA312102"}   # Grasset, Morphine Addict: drug use
+ADD |= {"MET435573", "MET435713", "MET437729", "MET438018", "MET685040", "MET437815", "MET437844", "MET890822", "MET189656", "MET435593", "MET435672", "MET436182", "MET436644", "MET437350", "MET437673", "MET437794", "MET782308", "MET436937", "MET436060", "MET437496", "MET436279", "MET440209", "MET435846", "MET459078", "MET459100", "MET459068", "MET459069"}   # Met batches 195-200 (PRs 882-887): nudity, bare breasts, severed head, battle dead, knife raised over a youth
 ADD |= {"MET354229", "MET389109", "MET365806", "MET388759", "MET355847"}   # Rowlandson: Connoisseurs (nude painting) and The Sculptor (nude model); Daumier, Rue Transnonain (massacre victims); Rowlandson, Kings Place (brothel satire); Daumier, Pygmalion (nude statue)
 ADD |= {"MET437523", "MET437393", "MET436042", "MET435829"}   # Rubens, Atalanta and Meleager: bare breast; Rembrandt, Toilet of Bathsheba: nude; Cranach, Venus and Cupid: nude; Cabanel, Echo: partly nude
 ADD |= {"MET437348", "MET437284"}   # Puvis de Chavannes, The River: nude bathers; Piero di Cosimo, Return from the Hunt: nude figures
