@@ -524,8 +524,8 @@ body.showAcct #lib,body.showAcct #plan,body.showAcct #visit,body.showAcct #games
 .jg{max-width:900px;margin:0 auto;padding:18px;display:grid;gap:12px;width:100%}.jg h2{margin:0}.jg h3{margin:10px 0 0;font-size:16px;color:var(--gilt)}.jrow{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.jrow input[type=search]{flex:1;min-width:200px;background:var(--bg2);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font:inherit}.jrow input[type=range]{flex:1;min-width:200px}
 #jMore{grid-column:1/-1}#jRes{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}.jt{display:grid;gap:4px;align-content:start;background:var(--bg2);border:2px solid transparent;border-radius:10px;padding:4px;color:var(--ink);font:inherit;font-size:12px;cursor:pointer;text-align:left}.jt.on{border-color:var(--gilt)}.jt img{width:100%;height:130px;object-fit:contain;border-radius:6px;background:#111}.jt span{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
 .jpick{display:flex;gap:12px;align-items:center;color:var(--mute)}.jpick img{height:64px;border-radius:6px}.jsv{display:grid;gap:8px;justify-items:start}
-#gPlay:not([hidden]){flex:1;min-height:0;display:flex;overflow-y:auto}#jPlay{display:flex;flex-direction:column;height:100%;min-height:0;width:100%}#jBar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding:8px 12px;border-bottom:1px solid var(--line);background:var(--bg2)}#jBar .btn{padding:6px 12px;font-size:14px;min-height:0}#jBar .btn[aria-pressed=true]{border-color:var(--gilt);color:var(--gilt)}.jgap{flex:1}#jTitle{max-width:28ch;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}#jProg{color:var(--mute);font-size:14px;font-variant-numeric:tabular-nums}
-@media(max-width:700px){#jBar{flex-wrap:nowrap;overflow-x:auto;padding:6px 8px;gap:6px}#jBar>*{flex:none;white-space:nowrap}#jBar .btn{padding:5px 10px;font-size:13px}#jTitle{max-width:16ch}}
+#gPlay:not([hidden]){flex:1;min-height:0;display:flex;overflow-y:auto}#jPlay{display:flex;flex-direction:column;height:100%;min-height:0;width:100%}#jBar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding:8px 12px;border-bottom:1px solid var(--line);background:var(--bg2)}#jBar .btn{padding:6px 12px;font-size:14px;min-height:0}#jBar .btn[aria-pressed=true]{border-color:var(--gilt);color:var(--gilt)}.jgap{flex:1}#jSv{color:var(--mute);font-size:13px}#jTitle{max-width:28ch;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}#jProg{color:var(--mute);font-size:14px;font-variant-numeric:tabular-nums}
+@media(max-width:700px){#jBar{flex-wrap:wrap;padding:6px 8px;gap:6px}#jBar>*{flex:none;white-space:nowrap}.jgap{display:none}#jBar #jSv{order:5;flex:1 1 auto;text-align:right}#jBar .btn{padding:5px 10px;font-size:13px}#jTitle{max-width:16ch}}
 #jBar,#jStage{user-select:none;-webkit-user-select:none}#jStage{position:relative;flex:1;min-height:0}#jCv{position:absolute;inset:0;width:100%;height:100%;cursor:grab}
 #jMsg{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:16px 22px;text-align:center;color:var(--ink)}#jMsg:empty{display:none}#jMsg.done{border-color:var(--gilt)}
 
@@ -537,7 +537,7 @@ body.showAcct #lib,body.showAcct #plan,body.showAcct #visit,body.showAcct #games
 .owhy{display:grid;gap:4px;font-size:14px;max-width:640px}.owhy[hidden]{display:none}.owhy small{color:var(--mute)}.owhy textarea{background:var(--bg2);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font:inherit;resize:vertical}
 @media(max-width:700px){.oo4{grid-template-columns:repeat(2,1fr);gap:8px}}
 .zlv{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}.zlv .zbest{color:var(--gilt)}
-.zwrap{display:flex;gap:12px;align-items:stretch}.zpic{position:relative;flex:none;border-radius:8px;overflow:hidden;background:#111}.zpic canvas{width:100%;height:100%;display:block}#zReady{position:absolute;inset:0;display:grid;place-items:center;background:#15120d;color:var(--gilt);font-weight:700;font-size:20px}
+.zwrap{display:flex;gap:12px;align-items:stretch}.zpic{position:relative;flex:none;border-radius:8px;overflow:hidden;background:#111}.zpic canvas{width:100%;height:100%;display:block}#zReady{position:absolute;left:8px;top:8px;display:flex;align-items:center;gap:8px;padding:6px 12px;border-radius:999px;background:rgba(21,18,13,.82);border:1px solid var(--gilt);color:var(--gilt);font-weight:700;font-size:15px;pointer-events:none}#zReady b{font-size:26px;line-height:1;min-width:.7em;text-align:center;font-variant-numeric:tabular-nums}
 .zcol{display:flex;flex-direction:column;gap:6px;flex:none}.zcol b{text-align:center;font-size:22px;line-height:1.5;font-variant-numeric:tabular-nums;color:var(--gilt);background:#0d0b08;border:1px solid var(--gilt);border-radius:8px}.ztrack{flex:1;min-height:110px;position:relative;background:#0d0b08;border:1px solid var(--line);border-radius:8px;overflow:hidden}.ztrack i{position:absolute;left:0;right:0;bottom:0;height:100%;background:repeating-linear-gradient(to top,#d4ab55 0 7px,#7a5c22 7px 9px)}
 #gRes{display:flex;gap:14px;align-items:center;flex-wrap:wrap;background:var(--bg2);border:1px solid var(--gilt);border-radius:12px;padding:12px 16px}#gRes[hidden]{display:none}#gRes p{margin:0;flex:1;min-width:200px}.zopt{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;max-width:716px}.zopt .btn{display:grid;align-content:center;text-align:left;gap:2px;border-radius:12px;padding:10px 14px}.zopt .btn small{color:var(--mute)}.zopt .btn:disabled{opacity:.5}.zopt .btn.zok{border-color:#58b368;background:rgba(88,179,104,.25);opacity:1}.zopt .btn.zbad{border-color:#e8607a;opacity:.8}@media(max-width:600px){.zcol b{font-size:17px}.zopt{gap:6px;grid-template-columns:1fr}.zopt .btn{padding:6px 12px;min-height:0;font-size:14.5px}}.gend{text-align:center;display:grid;gap:10px;justify-items:center;padding:24px}
 .tlrow{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:8px 0}.tlc{position:relative;display:grid;gap:5px;align-content:start;min-width:0;padding:0;border:3px solid var(--line);border-radius:10px;background:var(--bg2);color:var(--ink);font:inherit;text-align:left;cursor:pointer;overflow:hidden}.tlc:disabled{cursor:default}.tlc .tp{aspect-ratio:1;background:#0d0b08;display:block}.tlc img{width:100%;height:100%;object-fit:contain;display:block}.tlc .tn{position:absolute;left:6px;top:6px;width:26px;height:26px;display:grid;place-items:center;border-radius:50%;background:rgba(10,8,5,.85);color:#fff;font:600 13px system-ui}.tlc .tc{display:block;padding:0 8px 8px;font-size:12.5px;line-height:1.3;overflow-wrap:anywhere}.tlc .tc b{display:block;color:var(--gilt);font-size:15px}.tlc .tc small{display:block;color:var(--mute)}.tlc.sel{border-color:var(--gilt);box-shadow:0 0 0 2px var(--gilt)}.tlc.ok{border-color:#58b368;box-shadow:0 0 0 2px #58b368}.tlc.bad{border-color:#e8607a}.tlax{display:flex;justify-content:space-between;color:var(--mute);font-size:13px;gap:8px}.tlax i{font-style:normal}.tlax .tln{display:none}
@@ -3662,13 +3662,13 @@ function openGame(id,preset){if(!NOTESOK){whenNotes().then(()=>openGame(id,prese
 $("gList").addEventListener("click",e=>{const b=e.target.closest("[data-g]");if(b)openGame(b.dataset.g)});
 // ----- jigsaw -----
 // Every painting in the library can be played (the only exclusions are Safe search works while Safe search is on, and the sample school's pupil pictures).
-const JCOUNTS=[12,24,48,100,150,200,300,500,750,1000],JKEY="gm-jig-v2";
+const JCOUNTS=[12,24,48,100,150,200,300,500,750,1000],JKEY="gm-jig-v3";
 const jigLoad=()=>{try{return JSON.parse(localStorage.getItem(JKEY)||"{}")||{}}catch(e){return{}}};
 function jigSaveAll(o){try{const ks=Object.keys(o).sort((a,b)=>o[b].ts-o[a].ts).slice(0,6),n={};for(const k of ks)n[k]=o[k];localStorage.setItem(JKEY,JSON.stringify(n))}catch(e){}}
 const mulb=a=>()=>{a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
 let JIG=null;
 function jigStop(){if(JIG){JIG.stop();JIG=null}}
-GAMES.push({id:"jigsaw",icon:"🧩",title:"Jigsaw",blurb:"Any painting in the library, up to 1000 pieces. No timer: take your time.",open:jigSetup});
+GAMES.push({id:"jigsaw",icon:"🧩",title:"Jigsaw",blurb:"Any painting in the library, up to 1000 pieces. No timer, and your progress is saved so you can finish another day.",open:jigSetup});
 // pieces per puzzle for a picture's shape: roughly square pieces, whatever the proportions
 function jigGrid(n,ar){ar=Math.max(.05,Math.min(20,ar||1));let cols=Math.max(2,Math.round(Math.sqrt(n*ar))),rows=Math.max(2,Math.round(n/cols));return{cols,rows}}
 function jigSetup(host,preset){
@@ -3680,7 +3680,7 @@ function jigSetup(host,preset){
  <h3>2. How many pieces?</h3><div class="jrow"><input type="range" id="jN" min="0" max="${JCOUNTS.length-1}" step="1" value="3" aria-label="Number of pieces"><b id="jNv"></b></div>
  <label class="umck"><input type="checkbox" id="jHelp" checked> Helpful snapping: pieces click into the frame when close, and a faint outline shows where the picture goes</label>
  <div class="row" style="justify-content:flex-start"><button type="button" class="btn main" id="jGo" disabled>Start the puzzle</button></div>
- <p class="edhint">Loose pieces wait on the left. Drag them into the frame in the middle. The picture you are building is at the top right, and the space under it is a store for pieces you want to set aside, such as the edges. There is no timer, and your progress is saved in this browser.</p></div>`;
+ <p class="edhint">The frame is on the left. The original picture and the loose pieces are in the column on the right: drag the pieces into the frame. There is no timer. Your progress is saved automatically in this browser, so you can stop at any time and pick the puzzle up again from “Continue a puzzle” here.</p></div>`;
  // no search: the best-known paintings first (the site's own fame order, paintings only); with a search: every matching work, best known first
  const resAll=()=>{const t=norm(S.q).split(/\s+/).filter(Boolean);return LIB.filter(r=>jOK(r)&&(!S.mine||r.u)&&(t.length||S.mine||r.ty==="Paintings")&&t.every(w=>norm(r.s).includes(w))).sort((a,b)=>(a.fk??9e5)-(b.fk??9e5))};
  const showRes=()=>{const all=resAll(),l=all.slice(0,S.lim);$("jCount").textContent=all.length?`${S.q||S.mine?`${all.length} match${all.length===1?"":"es"}`:"The best-known paintings first"}${all.length>l.length?` · showing ${l.length} of ${all.length}`:""}`:"";
@@ -3699,8 +3699,8 @@ function jigSetup(host,preset){
 async function jigStart(id,n,helper,sv){
  jigStop();const r=BY[id],host=$("gPlay");
  host.innerHTML=`<div id="jPlay"><div id="jBar"><button type="button" class="btn" id="jBack2">← New puzzle</button><b id="jTitle">${esc(r.t)}</b><span id="jProg"></span><span class="jgap"></span>
- <button type="button" class="btn" id="jVFrame">Frame</button><button type="button" class="btn" id="jVLoose">Loose pieces</button><button type="button" class="btn" id="jVStore">Storage</button><button type="button" class="btn" id="jVAll">Everything</button>
- <button type="button" class="btn" id="jGhost">Ghost: off</button><button type="button" class="btn" id="jEdge" aria-pressed="false">Edge pieces only</button><button type="button" class="btn" id="jToStore">Edges to storage</button><button type="button" class="btn" id="jTidy">Tidy loose pieces</button></div>
+ <span id="jSv" aria-live="polite"></span>
+ <button type="button" class="btn" id="jGhost">Ghost: off</button><button type="button" class="btn" id="jEdge" aria-pressed="false">Edge pieces</button></div>
  <div id="jStage"><canvas id="jCv"></canvas><div id="jMsg">Cutting the pieces…</div></div></div>`;
  let img;try{const u=await imgURL(id);if(!u)throw 0;img=await new Promise((ok,no)=>{const i=new Image();i.onload=()=>ok(i);i.onerror=no;i.src=u})}catch(e){$("jMsg").innerHTML=`<p>The picture could not be loaded.</p><button type="button" class="btn" id="jBack2b">Back</button>`;$("jMsg").onclick=()=>{renderGames();openGame("jigsaw")};return}
  await new Promise(r=>setTimeout(r,30));
@@ -3724,24 +3724,19 @@ async function jigStart(id,n,helper,sv){
   P.push({r:rr,c:cc,x:0,y:0,g:0,path,bmp,edge:rr===0||cc===0||rr===rows-1||cc===cols-1})}
   if(N>150&&rr%2===1){$("jMsg").textContent=`Cutting the pieces… ${Math.round(100*(rr+1)/rows)}%`;await new Promise(r=>setTimeout(r,0))}}
  const cv=$("jCv"),ctx=cv.getContext("2d"),hc=document.createElement("canvas").getContext("2d"),stage=$("jStage");
- // ----- the table: loose pieces on the left, the frame in the middle, the picture at the top right with a store under it -----
- const narrow=stage.clientWidth<stage.clientHeight*1.05||ar>2.2,sw=cw*1.3,sh=ch*1.3,G=Math.max(cw,ch)*.7,PD=sw*.12,lh=Math.max(bw*.035,sh*.4),E=P.filter(p=>p.edge).length;
- let FX,FY,tray,stor,refR,world;
+ // ----- the table: the frame in one column; the original picture and the loose pieces in a second column of the same height (stacked on a narrow screen) -----
+ const narrow=sv&&sv.nw!==undefined?!!sv.nw:(stage.clientWidth<stage.clientHeight*1.05||ar>2.2),sw=cw*1.2,sh=ch*1.2,G=Math.max(cw,ch)*.7,PD=sw*.12,lh=Math.max(bw*.035,sh*.4);
+ let FX,FY,tray,refR,world;
  if(!narrow){
-  const rf=Math.max(2,Math.floor((bh-2*PD)/sh)),tc=Math.ceil(N/rf),trW=tc*sw+2*PD,trH=Math.max(bh,Math.ceil(N/tc)*sh+2*PD);
-  tray={x:0,y:0,w:trW,h:trH,cols:tc};FX=trW+G;FY=0;
-  const sdW=Math.max(.6*bw,4*sw+2*PD),rh=Math.min(sdW/ar,.5*bh),rw=rh*ar,sx=FX+bw+G;
-  refR={x:sx+sdW-rw,y:0,w:rw,h:rh};
-  const pr=Math.max(1,Math.floor((sdW-2*PD)/sw)),sH=Math.max(bh-rh-G,Math.ceil(E/pr)*sh+2*PD);
-  stor={x:sx,y:rh+G,w:sdW,h:sH,cols:pr};
-  world={x:0,y:-lh*1.4,w:sx+sdW,h:Math.max(trH,stor.y+sH)+lh*1.4};
+  const rh0=.22*bh,rf=Math.max(2,Math.floor((bh-rh0-G-2*PD)/sh)),tc=Math.max(3,Math.ceil(N/rf)),colW=tc*sw+2*PD,rw=Math.min(colW,rh0*ar),rh=rw/ar,trH=bh-rh-G;
+  FX=0;FY=0;const cx=FX+bw+G*1.6;
+  refR={x:cx+colW-rw,y:0,w:rw,h:rh};tray={x:cx,y:rh+G,w:colW,h:trH,cols:tc,sx:(colW-2*PD)/tc};
+  world={x:0,y:-lh*1.4,w:cx+colW,h:bh+lh*1.4}
  }else{
-  const rw=.45*bw,rh=Math.min(rw/ar,.4*bh),rw2=rh*ar,pr=Math.max(2,Math.floor((bw-2*PD)/(cw*1.15))),sH=Math.ceil(E/pr)*sh+2*PD;
-  refR={x:bw-rw2,y:0,w:rw2,h:rh};stor={x:0,y:rh+G+lh*1.4,w:bw,h:sH,cols:pr,sx:(bw-2*PD)/pr};
-  FX=0;FY=stor.y+sH+G+lh*1.4;
-  const tc=Math.max(2,Math.floor((bw-2*PD)/(cw*1.15)));
+  const rw=.4*bw,rh=Math.min(rw/ar,.3*bh),rw2=rh*ar,tc=Math.max(2,Math.floor((bw-2*PD)/(cw*1.15)));
+  refR={x:bw-rw2,y:0,w:rw2,h:rh};FX=0;FY=rh+G+lh*1.4;
   tray={x:0,y:FY+bh+G+lh*1.4,w:bw,h:Math.ceil(N/tc)*sh+2*PD,cols:tc,sx:(bw-2*PD)/tc};
-  world={x:0,y:-lh*1.4,w:bw,h:tray.y+tray.h+lh*1.4};
+  world={x:0,y:-lh*1.4,w:bw,h:tray.y+tray.h+lh*1.4}
  }
  const slot=(z,k)=>({x:z.x+PD+(k%z.cols)*(z.sx||sw)+((z.sx||sw)-cw)/2,y:z.y+PD+Math.floor(k/z.cols)*sh+(sh-ch)/2});
  // ----- state -----
@@ -3754,16 +3749,16 @@ async function jigStart(id,n,helper,sv){
  const size=()=>{dpr=Math.min(2,devicePixelRatio||1);cv.width=Math.max(1,Math.round(stage.clientWidth*dpr));cv.height=Math.max(1,Math.round(stage.clientHeight*dpr));req()};
  const fit=(R,pad=.96,top)=>{const w=stage.clientWidth,h=stage.clientHeight;V.s=Math.min(w/R.w,h/R.h)*pad;V.ox=(w-R.w*V.s)/2-R.x*V.s;V.oy=top?-R.y*V.s+8:(h-R.h*V.s)/2-R.y*V.s;req()};
  const zoneR=z=>({x:z.x,y:z.y-lh*1.2,w:z.w,h:z.h+lh*1.2});
- const view={frame:()=>fit({x:FX,y:FY,w:bw,h:bh}),loose:()=>narrow?fit(zoneR(tray),.96,true):fit(zoneR(tray)),store:()=>fit(zoneR(stor)),all:()=>fit(world)};
+ const view={all:()=>fit(world)};
  const toW=(x,y)=>({x:(x-V.ox)/V.s,y:(y-V.oy)/V.s});
  function req(){if(!req.p){req.p=true;requestAnimationFrame(()=>{req.p=false;draw()})}}
  function panel(z,fill,label){ctx.fillStyle=fill;ctx.fillRect(z.x,z.y,z.w,z.h);ctx.strokeStyle="rgba(212,171,85,.45)";ctx.lineWidth=2/V.s;ctx.strokeRect(z.x,z.y,z.w,z.h);ctx.fillStyle="#d4ab55";ctx.font=`600 ${lh*.7}px system-ui,sans-serif`;ctx.textBaseline="alphabetic";ctx.fillText(label,z.x,z.y-lh*.3)}
  function draw(){if(!cv.isConnected)return;ctx.setTransform(1,0,0,1,0,0);ctx.fillStyle="#1c1812";ctx.fillRect(0,0,cv.width,cv.height);const k=dpr*V.s;ctx.setTransform(k,0,0,k,V.ox*dpr,V.oy*dpr);
-  panel(tray,"#4b4332","Loose pieces");panel(stor,"#34403b","Storage (edges, set aside)");
+  panel(tray,"#4b4332","Loose pieces");
   ctx.fillStyle="#17140f";ctx.fillRect(FX,FY,bw,bh);if(ghost>0){ctx.globalAlpha=ghost;ctx.drawImage(img,FX,FY,bw,bh);ctx.globalAlpha=1}
   ctx.strokeStyle=helper?"rgba(212,171,85,.9)":"rgba(255,255,255,.25)";ctx.lineWidth=4/V.s;ctx.strokeRect(FX-2/V.s,FY-2/V.s,bw+4/V.s,bh+4/V.s);
   ctx.fillStyle="#d4ab55";ctx.font=`600 ${lh*.7}px system-ui,sans-serif`;ctx.fillText("Frame",FX,FY-lh*.3);
-  ctx.drawImage(img,refR.x,refR.y,refR.w,refR.h);ctx.strokeStyle="#d4ab55";ctx.lineWidth=3/V.s;ctx.strokeRect(refR.x,refR.y,refR.w,refR.h);ctx.fillStyle="#d4ab55";ctx.fillText("The picture",refR.x,refR.y-lh*.3);
+  ctx.drawImage(img,refR.x,refR.y,refR.w,refR.h);ctx.strokeStyle="#d4ab55";ctx.lineWidth=3/V.s;ctx.strokeRect(refR.x,refR.y,refR.w,refR.h);ctx.fillStyle="#d4ab55";ctx.fillText("The original",refR.x,refR.y-lh*.3);
   const x0=-V.ox/V.s-m,y0=-V.oy/V.s-m,x1=x0+stage.clientWidth/V.s+2*m,y1=y0+stage.clientHeight/V.s+2*m;
   for(const gid of zorder){const l=gm.get(gid);if(!l)continue;for(const i of l){const p=P[i];if(p.x>x1||p.y>y1||p.x+cw<x0||p.y+ch<y0)continue;const dim=edgeOnly&&!p.edge&&gid!==lock;if(dim)ctx.globalAlpha=.1;ctx.drawImage(p.bmp,p.x-m,p.y-m);if(dim)ctx.globalAlpha=1}}}
  const pick=(wx,wy)=>{for(let zi=zorder.length-1;zi>=0;zi--){const gid=zorder[zi];if(gid===lock)continue;for(const i of gm.get(gid)){const p=P[i],lx=wx-p.x,ly=wy-p.y;if(lx<-m||ly<-m||lx>cw+m||ly>ch+m)continue;if(edgeOnly&&!p.edge)continue;if(hc.isPointInPath(p.path,lx+m,ly+m))return gid}}return -2};
@@ -3778,15 +3773,11 @@ async function jigStart(id,n,helper,sv){
   return cur}
  const best=()=>{let b=0;for(const [g,l] of gm)b=Math.max(b,l.length);return b};
  const key=id+"|"+N;
- function save(){if(done)return;const o=jigLoad();o[key]={id,seed,helper,ts:Date.now(),best:best(),pc:P.map(p=>[Math.round(p.x-FX),Math.round(p.y-FY),p.g])};jigSaveAll(o);lastSave=Date.now()}
+ function save(){if(done)return;const o=jigLoad();o[key]={id,seed,helper,nw:narrow?1:0,ts:Date.now(),best:best(),pc:P.map(p=>[Math.round(p.x-FX),Math.round(p.y-FY),p.g])};jigSaveAll(o);lastSave=Date.now();const sv2=$("jSv");if(sv2)sv2.textContent="✓ Progress saved"}
  function upd(){$("jProg").textContent=`${best()} of ${N} pieces joined`}
- function finish(){done=true;const o=jigLoad();delete o[key];jigSaveAll(o);upd();view.frame();ghost=0;edgeOnly=false;req();
+ function finish(){done=true;const o=jigLoad();delete o[key];jigSaveAll(o);upd();view.all();ghost=0;edgeOnly=false;req();
   $("jMsg").innerHTML=`<h3>🎉 Finished!</h3><p>${esc(r.t)} · ${N} pieces</p><div class="row" style="justify-content:center"><button type="button" class="btn main" id="jAgain">Play again</button><button type="button" class="btn" id="jLook">Look closer at the painting</button><button type="button" class="btn" id="jOther">Choose another</button></div>`;$("jMsg").className="show done"}
  function onDrop(g){settle(g);upd();req();if(helper?gm.get(0).length===N:gm.size===1){finish();return}save()}
- // loose single pieces (not joined to anything and not locked in the frame) can be tidied back to the tray or sent to the store
- const loose=f=>{const o=[];for(const [g,l] of gm){if(g===lock||l.length!==1)continue;const p=P[l[0]];if(f(p))o.push(p)}return o};
- const sendTo=(ps,z,startAt)=>{ps.forEach((p,k)=>{const s=slot(z,startAt+k);p.x=s.x;p.y=s.y});req();save()};
- const occupied=z=>P.filter(p=>p.x+cw/2>z.x&&p.x+cw/2<z.x+z.w&&p.y+ch/2>z.y&&p.y+ch/2<z.y+z.h).length;
  // input
  cv.style.touchAction="none";
  const zoomAt=(cx,cy,f)=>{const w=toW(cx,cy);V.s=Math.max(.03,Math.min(8,V.s*f));V.ox=cx-w.x*V.s;V.oy=cy-w.y*V.s;req()};
@@ -3797,6 +3788,7 @@ async function jigStart(id,n,helper,sv){
   if(pinch&&ptrs.size>=2){const [a,b]=[...ptrs.values()],d=Math.hypot(a.x-b.x,a.y-b.y)||1,cx=(a.x+b.x)/2,cy=(a.y+b.y)/2;V.ox+=cx-pinch.cx;V.oy+=cy-pinch.cy;zoomAt(cx,cy,d/pinch.d);pinch.d=d;pinch.cx=cx;pinch.cy=cy;return}
   if(drag){const w=toW(e.offsetX,e.offsetY);shift(drag.g,w.x-drag.x,w.y-drag.y);drag.x=w.x;drag.y=w.y;req()}else if(pan){V.ox=pan.ox+e.offsetX-pan.x;V.oy=pan.oy+e.offsetY-pan.y;req()}});
  const up=e=>{if(!ptrs.has(e.pointerId))return;ptrs.delete(e.pointerId);if(ptrs.size<2)pinch=null;if(drag&&ptrs.size===0){const g=drag.g;drag=null;cv.style.cursor="grab";onDrop(g)}pan=null;if(ptrs.size===1){const [a]=[...ptrs.values()];pan={x:a.x,y:a.y,ox:V.ox,oy:V.oy}}};
+ cv.addEventListener("dblclick",e=>{const w=toW(e.offsetX,e.offsetY);if(pick(w.x,w.y)===-2)view.all()});
  cv.addEventListener("pointerup",up);cv.addEventListener("pointercancel",up);
  cv.addEventListener("wheel",e=>{e.preventDefault();zoomAt(e.offsetX,e.offsetY,e.deltaY<0?1.15:1/1.15)},{passive:false});
  // holding a piece near the edge of the table scrolls it, so it can be carried a long way on a small screen
@@ -3805,20 +3797,16 @@ async function jigStart(id,n,helper,sv){
  $("jBar").onclick=e=>{const t=e.target.closest("button");if(!t)return;
   if(t.id==="jBack2"){jigStop();renderGames();openGame("jigsaw");return}
   if(t.id==="jGhost"){ghost=ghost===0?.25:ghost===.25?.55:0;t.textContent="Ghost: "+(ghost===0?"off":ghost<.4?"light":"strong");req()}
-  if(t.id==="jEdge"){edgeOnly=!edgeOnly;t.setAttribute("aria-pressed",edgeOnly);req()}
-  if(t.id==="jVFrame")view.frame();if(t.id==="jVLoose")view.loose();if(t.id==="jVStore")view.store();if(t.id==="jVAll")view.all();
-  if(done)return;
-  if(t.id==="jToStore"){const ps=loose(p=>p.edge&&!(p.x+cw/2>stor.x&&p.x+cw/2<stor.x+stor.w&&p.y+ch/2>stor.y&&p.y+ch/2<stor.y+stor.h));if(!ps.length){toast("No loose edge pieces left to move.");return}sendTo(ps,stor,occupied(stor));view.store()}
-  if(t.id==="jTidy"){const ps=loose(p=>!(p.x+cw/2>stor.x&&p.x+cw/2<stor.x+stor.w&&p.y+ch/2>stor.y&&p.y+ch/2<stor.y+stor.h));if(!ps.length){toast("Nothing to tidy.");return}sendTo(ps,tray,0)}};
+  if(t.id==="jEdge"){edgeOnly=!edgeOnly;t.setAttribute("aria-pressed",edgeOnly);req()}};
  $("jMsg").onclick=e=>{const t=e.target;if(t.id==="jAgain")jigStart(id,n,helper);else if(t.id==="jOther"){jigStop();renderGames();openGame("jigsaw")}else if(t.id==="jLook"){setTab("lib");openLC(id,-1)}};
  const ro=new ResizeObserver(size);ro.observe(stage);
  const vis=()=>{if(document.hidden&&!done)save()};
  document.addEventListener("visibilitychange",vis);
  const iv=setInterval(()=>{if(!cv.isConnected)return;if(!done&&Date.now()-lastSave>20000)save()},2000);
- JIG={st:()=>({P:P.map(p=>({x:p.x,y:p.y,r:p.r,c:p.c,g:p.g})),V,cw,ch,m,cols,rows,done,FX,FY,tray,stor,refR,world,narrow}),stop(){clearInterval(iv);clearInterval(auto);ro.disconnect();document.removeEventListener("visibilitychange",vis);if(!done)save()},pause(){save()}};
+ JIG={st:()=>({P:P.map(p=>({x:p.x,y:p.y,r:p.r,c:p.c,g:p.g})),V,cw,ch,m,cols,rows,done,FX,FY,tray,refR,world,narrow}),stop(){clearInterval(iv);clearInterval(auto);ro.disconnect();document.removeEventListener("visibilitychange",vis);if(!done)save()},pause(){save()}};
  GACT=JIG;
- $("jMsg").innerHTML="";$("jMsg").className="";size();if(narrow){fit({x:0,y:FY+bh*.55,w:bw,h:bh*.45+G+lh*1.4+Math.min(tray.h,bh*.7)},.96,true)}else view.all();upd();
- if(!sv)toast(narrow?"Loose pieces are below the frame. Drag them up into it.":"Loose pieces are on the left. Drag them into the frame.");
+ $("jMsg").innerHTML="";$("jMsg").className="";size();if(narrow){fit({x:0,y:FY+bh*.55,w:bw,h:bh*.45+G+lh*1.4+Math.min(tray.h,bh*.7)},.96,true)}else view.all();upd();$("jSv").textContent=sv?"✓ Saved progress restored":"Progress saves automatically";
+ if(!sv)toast(narrow?"Loose pieces are below the frame. Drag them up into it.":"Loose pieces are on the right. Drag them into the frame on the left.");
  if(helper&&gm.get(0).length===N)finish();
 }
 // ----- shared helpers for the quiz-style games -----
@@ -3930,7 +3918,7 @@ const ZLV={easy:{n:"Easy",d:"Famous paintings by famous artists, a generous firs
 GAMES.push({id:"zoom",icon:"🔭",title:"Zoom guess",blurb:"A close-up zooms out while the points fall from 100 to 0. Pick the painting, at four levels from Easy to Super-hard.",open:zoomSetup});
 function zoomSetup(host){const b=gBestGet();
  host.innerHTML=`<div class="jg gg"><div class="jrow"><button type="button" class="btn" data-gback>← All games</button><h2>🔭 Zoom guess</h2></div>
- <p class="edhint">A close-up of a painting zooms out for 10 seconds while the points column falls evenly from 100 to 0. Click the right title out of four to bank the points showing. You get one click: a wrong answer, or no answer in time, scores 0. Five pictures, 500 points to play for.</p>
+ <p class="edhint">A close-up of a painting first sits still for a 5 second countdown, so you can study it (and lock in an answer straight away for the full 100 points if you are sure). Then it zooms out for 10 seconds while the points column falls evenly from 100 to 0. Click the right title out of four to bank the points showing. You get one click: a wrong answer, or no answer in time, scores 0. Five pictures, 500 points to play for.</p>
  <h3>Choose a level</h3><div class="zlv">${Object.keys(ZLV).map(k=>`<button type="button" class="gcard" data-lv="${k}"><b>${ZLV[k].n}</b><small>${ZLV[k].d}</small><small class="zbest">${b["zoom-"+k]?`Your best: ${b["zoom-"+k]} of 500`:"Not played yet"}</small></button>`).join("")}</div></div>`;
  host.onclick=e=>{if(e.target.closest("[data-gback]")){renderGames();return}const c=e.target.closest("[data-lv]");if(!c)return;const lv=c.dataset.lv;
   GACT=gameRun(host,{id:"zoom-"+lv,title:"🔭 Zoom guess · "+ZLV[lv].n,rounds:5,unit:"Picture",bestOf:ZLV[lv].n,onLevel:()=>{GACT=zoomSetup(host)},round:(bd,fin)=>roundZoom(bd,fin,lv)})};
@@ -3947,18 +3935,18 @@ async function roundZoom(body,finish,lv){
  // start on a busy part of the picture, not a patch of plain sky or background
  let best=null;for(let i=0;i<16;i++){const w=W*Math.max(.1,L.z0),h=H*Math.max(.1,L.z0),x=W*.08+Math.random()*(W*.84-w),y=H*.08+Math.random()*(H*.84-h),v=gVar(img,x,y,w,h);if(!best||v>best.v)best={x:x+w/2,y:y+h/2,v}}
  const cx=best.x,cy=best.y,ph=innerWidth<=600,colW=ph?46:64,dw=Math.max(180,Math.min((body.clientWidth||640)-colW-12,640,innerHeight*(ph?.33:.5)*W/H)),dh=Math.round(dw*H/W);
- body.innerHTML=`<h3>Which painting is this?</h3><div class="zwrap"><div class="zpic" style="width:${dw}px;height:${dh}px"><canvas id="zCv" width="${Math.round(dw*1.5)}" height="${Math.round(dh*1.5)}"></canvas><div id="zReady">Get ready…</div></div>
+ body.innerHTML=`<h3>Which painting is this?</h3><div class="zwrap"><div class="zpic" style="width:${dw}px;height:${dh}px"><canvas id="zCv" width="${Math.round(dw*1.5)}" height="${Math.round(dh*1.5)}"></canvas><div id="zReady">Study it… starts in <b id="zCd">5</b></div></div>
  <div class="zcol" style="width:${colW}px" role="timer" aria-label="Points left"><b id="zPts">100</b><div class="ztrack"><i id="zFill"></i></div></div></div>
- <div class="zopt">${opts.map((o,i)=>`<button type="button" class="btn" data-i="${i}" disabled>${esc(o.t)}<small>${esc(o.a||"")}</small></button>`).join("")}</div>`;
+ <div class="zopt">${opts.map((o,i)=>`<button type="button" class="btn" data-i="${i}">${esc(o.t)}<small>${esc(o.a||"")}</small></button>`).join("")}</div>`;
  const cv=$("zCv"),k=cv.getContext("2d");k.imageSmoothingQuality="high";const DUR=10000;let raf=0,over=false,t0=0,tm=0;
  const draw=f=>{const w=W*f,h=H*f,x=Math.max(0,Math.min(W-w,cx-w/2)),y=Math.max(0,Math.min(H-h,cy-h/2));k.clearRect(0,0,cv.width,cv.height);k.drawImage(img,x,y,w,h,0,0,cv.width,cv.height)};
  const ptsAt=p=>Math.max(0,Math.round(100*(1-p))),show=p=>{$("zPts").textContent=p;$("zFill").style.height=p+"%"};
  const reveal=()=>{over=true;cancelAnimationFrame(raf);draw(1);body.querySelectorAll(".zopt .btn").forEach((b,i)=>{b.disabled=true;if(opts[i]===r)b.classList.add("zok")})};
  const frame=()=>{if(over||!cv.isConnected)return;const p=Math.min(1,(performance.now()-t0)/DUR);draw(L.z0*Math.pow(L.z1/L.z0,p));show(ptsAt(p));
   if(p>=1){reveal();finish(0,100,`Time is up, so no points. It was ${gCap(r)}.`);return}raf=requestAnimationFrame(frame)};
- // the clock starts only when the picture is on screen
- tm=setTimeout(()=>{if(over||!cv.isConnected)return;$("zReady").remove();body.querySelectorAll(".zopt .btn").forEach(b=>b.disabled=false);t0=performance.now();frame()},1100);
- body.onclick=e=>{const b=e.target.closest(".zopt [data-i]");if(!b||over||b.disabled)return;const pts=ptsAt(Math.min(1,(performance.now()-t0)/DUR)),ok=opts[+b.dataset.i]===r;reveal();
+ // a 5 second countdown first: the opening close-up sits still so it can be studied, and an answer can be locked in straight away for the full 100
+ draw(L.z0);const CD=5;let cd=CD;const tick=()=>{if(over||!cv.isConnected)return;if(cd<=0){const z=$("zReady");if(z)z.remove();t0=performance.now();frame();return}$("zCd").textContent=cd;cd--;tm=setTimeout(tick,1000)};tick();
+ body.onclick=e=>{const b=e.target.closest(".zopt [data-i]");if(!b||over||b.disabled)return;clearTimeout(tm);const zr=$("zReady");if(zr)zr.remove();const pts=t0?ptsAt(Math.min(1,(performance.now()-t0)/DUR)):100,ok=opts[+b.dataset.i]===r;reveal();
   if(ok){show(pts);finish(pts,100,`Correct, ${pts} points. ${gCap(r)}.`)}else{b.classList.add("zbad");show(0);finish(0,100,`Wrong answer, so no points. It was ${gCap(r)}.`)}};
  return()=>{over=true;clearTimeout(tm);cancelAnimationFrame(raf)}}
 // ----- game: timeline -----
