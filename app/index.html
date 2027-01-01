@@ -360,7 +360,7 @@ body:has(#lc.show) #toast{bottom:84px}
 #qw{position:relative;flex:0 0 auto;width:20ch;max-width:100%}
 #q{min-height:42px;font-size:15px}
 #bar select{min-height:42px;border-radius:10px;border:1px solid var(--line);background:var(--bg2);padding:0 8px;font-size:14px;color:var(--ink)}
-#countRow{display:flex;align-items:center;gap:8px;flex-wrap:wrap}#countRow #count{margin-right:auto}#countRow .chip{min-height:32px;font-size:13px;padding:0 12px}
+#countRow{display:flex;align-items:center;gap:8px;flex-wrap:wrap}#countRow #count{margin-right:auto}#countRow #colsW{margin-left:auto}#countRow #colsW+#favAll{margin-left:0}#countRow .chip{min-height:32px;font-size:13px;padding:0 12px}
 #fMv{width:208px}#fAr{width:176px}#fKw{width:160px}
 #rec{display:grid;gap:8px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--bg2)}#rec[hidden]{display:none}#rec>label{font-size:13.5px;color:var(--mute);line-height:1.4}
 .recrow{display:flex;gap:10px;flex-wrap:wrap;align-items:center}#rq{flex:1;min-width:220px;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:0 14px;font-size:16px}
@@ -423,6 +423,13 @@ body.fsOpen .mss{min-height:44px;font-size:14px}
 @media(max-width:1100px){#grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:900px){#grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 12px}.tile .im{height:170px}.tile .lcb{top:138px}}
 @media(max-width:560px){#grid{grid-template-columns:repeat(2,minmax(0,1fr))}.tile .im{height:160px}.tile .lcb{top:128px}#fMv,#fAr,#fKw{width:46%}}
+/* Columns chooser: when a number is picked the grid and the tile pictures follow it (Auto keeps the standard layout) */
+body.colsCustom #grid{grid-template-columns:repeat(var(--gc),minmax(0,1fr))!important;gap:14px 12px!important}
+body.colsCustom #grid .tile .im{height:var(--ih)!important}
+body.colsCustom #grid .tile .lcb{top:calc(var(--ih) - 32px)!important}
+body.colsCustom #grid .tile .fav{top:calc(var(--ih) - 34px)!important}
+body.colsCustom #grid .tile:hover{transform:scale(1.04)}
+#colsW select{min-height:38px}
 </style>
 <style id="ui3">
 #lc{grid-template-columns:minmax(0,1fr) 360px}
@@ -524,8 +531,8 @@ body.showAcct #lib,body.showAcct #plan,body.showAcct #visit,body.showAcct #games
 .jg{max-width:900px;margin:0 auto;padding:18px;display:grid;gap:12px;width:100%}.jg h2{margin:0}.jg h3{margin:10px 0 0;font-size:16px;color:var(--gilt)}.jrow{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.jrow input[type=search]{flex:1;min-width:200px;background:var(--bg2);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font:inherit}.jrow input[type=range]{flex:1;min-width:200px}
 #jMore{grid-column:1/-1}#jRes{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}.jt{display:grid;gap:4px;align-content:start;background:var(--bg2);border:2px solid transparent;border-radius:10px;padding:4px;color:var(--ink);font:inherit;font-size:12px;cursor:pointer;text-align:left}.jt.on{border-color:var(--gilt)}.jt img{width:100%;height:130px;object-fit:contain;border-radius:6px;background:#111}.jt span{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
 .jpick{display:flex;gap:12px;align-items:center;color:var(--mute)}.jpick img{height:64px;border-radius:6px}.jsv{display:grid;gap:8px;justify-items:start}
-#gPlay:not([hidden]){flex:1;min-height:0;display:flex;overflow-y:auto}#jPlay{display:flex;flex-direction:column;height:100%;min-height:0;width:100%}#jBar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding:8px 12px;border-bottom:1px solid var(--line);background:var(--bg2)}#jBar .btn{padding:6px 12px;font-size:14px;min-height:0}#jBar .btn[aria-pressed=true]{border-color:var(--gilt);color:var(--gilt)}.jgap{flex:1}#jTitle{max-width:28ch;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}#jProg{color:var(--mute);font-size:14px;font-variant-numeric:tabular-nums}
-@media(max-width:700px){#jBar{flex-wrap:nowrap;overflow-x:auto;padding:6px 8px;gap:6px}#jBar>*{flex:none;white-space:nowrap}#jBar .btn{padding:5px 10px;font-size:13px}#jTitle{max-width:16ch}}
+#gPlay:not([hidden]){flex:1;min-height:0;display:flex;overflow-y:auto}#jPlay{display:flex;flex-direction:column;height:100%;min-height:0;width:100%}#jBar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding:8px 12px;border-bottom:1px solid var(--line);background:var(--bg2)}#jBar .btn{padding:6px 12px;font-size:14px;min-height:0}#jBar .btn[aria-pressed=true]{border-color:var(--gilt);color:var(--gilt)}.jgap{flex:1}#jSv{color:var(--mute);font-size:13px}#jTitle{max-width:28ch;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}#jProg{color:var(--mute);font-size:14px;font-variant-numeric:tabular-nums}
+@media(max-width:700px){#jBar{flex-wrap:wrap;padding:6px 8px;gap:6px}#jBar>*{flex:none;white-space:nowrap}.jgap{display:none}#jBar #jSv{order:5;flex:1 1 auto;text-align:right}#jBar .btn{padding:5px 10px;font-size:13px}#jTitle{max-width:16ch}}
 #jBar,#jStage{user-select:none;-webkit-user-select:none}#jStage{position:relative;flex:1;min-height:0}#jCv{position:absolute;inset:0;width:100%;height:100%;cursor:grab}
 #jMsg{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:16px 22px;text-align:center;color:var(--ink)}#jMsg:empty{display:none}#jMsg.done{border-color:var(--gilt)}
 
@@ -537,7 +544,7 @@ body.showAcct #lib,body.showAcct #plan,body.showAcct #visit,body.showAcct #games
 .owhy{display:grid;gap:4px;font-size:14px;max-width:640px}.owhy[hidden]{display:none}.owhy small{color:var(--mute)}.owhy textarea{background:var(--bg2);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font:inherit;resize:vertical}
 @media(max-width:700px){.oo4{grid-template-columns:repeat(2,1fr);gap:8px}}
 .zlv{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}.zlv .zbest{color:var(--gilt)}
-.zwrap{display:flex;gap:12px;align-items:stretch}.zpic{position:relative;flex:none;border-radius:8px;overflow:hidden;background:#111}.zpic canvas{width:100%;height:100%;display:block}#zReady{position:absolute;inset:0;display:grid;place-items:center;background:#15120d;color:var(--gilt);font-weight:700;font-size:20px}
+.zwrap{display:flex;gap:12px;align-items:stretch}.zpic{position:relative;flex:none;border-radius:8px;overflow:hidden;background:#111}.zpic canvas{width:100%;height:100%;display:block}#zReady{position:absolute;left:8px;top:8px;display:flex;align-items:center;gap:8px;padding:6px 12px;border-radius:999px;background:rgba(21,18,13,.82);border:1px solid var(--gilt);color:var(--gilt);font-weight:700;font-size:15px;pointer-events:none}#zReady b{font-size:26px;line-height:1;min-width:.7em;text-align:center;font-variant-numeric:tabular-nums}
 .zcol{display:flex;flex-direction:column;gap:6px;flex:none}.zcol b{text-align:center;font-size:22px;line-height:1.5;font-variant-numeric:tabular-nums;color:var(--gilt);background:#0d0b08;border:1px solid var(--gilt);border-radius:8px}.ztrack{flex:1;min-height:110px;position:relative;background:#0d0b08;border:1px solid var(--line);border-radius:8px;overflow:hidden}.ztrack i{position:absolute;left:0;right:0;bottom:0;height:100%;background:repeating-linear-gradient(to top,#d4ab55 0 7px,#7a5c22 7px 9px)}
 #gRes{display:flex;gap:14px;align-items:center;flex-wrap:wrap;background:var(--bg2);border:1px solid var(--gilt);border-radius:12px;padding:12px 16px}#gRes[hidden]{display:none}#gRes p{margin:0;flex:1;min-width:200px}.zopt{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;max-width:716px}.zopt .btn{display:grid;align-content:center;text-align:left;gap:2px;border-radius:12px;padding:10px 14px}.zopt .btn small{color:var(--mute)}.zopt .btn:disabled{opacity:.5}.zopt .btn.zok{border-color:#58b368;background:rgba(88,179,104,.25);opacity:1}.zopt .btn.zbad{border-color:#e8607a;opacity:.8}@media(max-width:600px){.zcol b{font-size:17px}.zopt{gap:6px;grid-template-columns:1fr}.zopt .btn{padding:6px 12px;min-height:0;font-size:14.5px}}.gend{text-align:center;display:grid;gap:10px;justify-items:center;padding:24px}
 .tlrow{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:8px 0}.tlc{position:relative;display:grid;gap:5px;align-content:start;min-width:0;padding:0;border:3px solid var(--line);border-radius:10px;background:var(--bg2);color:var(--ink);font:inherit;text-align:left;cursor:pointer;overflow:hidden}.tlc:disabled{cursor:default}.tlc .tp{aspect-ratio:1;background:#0d0b08;display:block}.tlc img{width:100%;height:100%;object-fit:contain;display:block}.tlc .tn{position:absolute;left:6px;top:6px;width:26px;height:26px;display:grid;place-items:center;border-radius:50%;background:rgba(10,8,5,.85);color:#fff;font:600 13px system-ui}.tlc .tc{display:block;padding:0 8px 8px;font-size:12.5px;line-height:1.3;overflow-wrap:anywhere}.tlc .tc b{display:block;color:var(--gilt);font-size:15px}.tlc .tc small{display:block;color:var(--mute)}.tlc.sel{border-color:var(--gilt);box-shadow:0 0 0 2px var(--gilt)}.tlc.ok{border-color:#58b368;box-shadow:0 0 0 2px #58b368}.tlc.bad{border-color:#e8607a}.tlax{display:flex;justify-content:space-between;color:var(--mute);font-size:13px;gap:8px}.tlax i{font-style:normal}.tlax .tln{display:none}
@@ -791,7 +798,7 @@ header .btn{white-space:nowrap}#tabs{flex:none}
  </header>
  <main>
   <section id="visit" aria-label="Visit galleries">
-   <div id="vHero"><div class="vtxt"><span class="vk">makeyourown.gallery presents</span><h2>Step inside a gallery</h2><p>Thirty imaginary galleries, each hung with real public-domain paintings at their true sizes. Walk through one, or have a new one made for you.</p></div><div class="vmos" id="vMos" aria-hidden="true"></div></div>
+   <div id="vHero"><div class="vtxt"><span class="vk">makeyourown.gallery presents</span><h2>Step inside a gallery</h2><p>Thirty-eight imaginary galleries, each hung with real public-domain paintings at their true sizes. Walk through one, or have a new one made for you.</p></div><div class="vmos" id="vMos" aria-hidden="true"></div></div>
    <div id="vBody"><div id="vMain">
    <section id="vCatsWrap" aria-label="Ready-made galleries"><div class="vcats" id="vCats" role="group" aria-label="Kinds of gallery"></div></section>
    <div id="vGrid"></div>
@@ -830,7 +837,7 @@ header .btn{white-space:nowrap}#tabs{flex:none}
      <div id="tlBox"><svg id="tlSvg" viewBox="0 0 280 40" preserveAspectRatio="none" aria-hidden="true"></svg><input type="range" id="tlA" aria-label="From year"><input type="range" id="tlB" aria-label="To year"></div>
      <div id="tlTicks" aria-hidden="true"></div>
     </div>
-    <div id="countRow"><div id="count">Loading the library…</div><button id="favAll" class="chip" type="button" hidden></button></div>
+    <div id="countRow"><div id="count">Loading the library…</div><label class="colw" id="colsW" title="How many paintings to show across the page"><span class="ci" aria-hidden="true">▦</span><span class="cl">Columns</span><select id="fCols" aria-label="Columns"></select></label><button id="favAll" class="chip" type="button" hidden></button></div>
     <div id="fsFoot"><button type="button" class="btn" id="fsReset">Reset all</button><button type="button" class="btn main" id="fsApply">Show works</button></div>
    </div>
    <div id="grid"></div>
@@ -1094,7 +1101,7 @@ function resolveCollections(){const D=CODATA,A=D.aliases||{},SK=new Set(D.skip||
   if(!o)o=cs.length?(cs.find(c=>!UM.has(c))||cs[0]):((r.c||[]).some(x=>PV.has(x))?"Private collection":"Unknown");
   r.co=o}}
 let SPOTS=true;try{SPOTS=localStorage.getItem("gm-spots")!=="off"}catch(e){}
-const STYLES=[["ng","Classical / Victorian","Damask walls, gilded frames, a skylit cove ceiling and rooms that change from marble to parquet to carpet."],["louvre","Grand gallery","Marble columns, arched doorways and a long vaulted skylight, like a palace gallery."],["frick","Heritage townhouse","Period panelling, rugs, wallpaper and a chandelier: a collector's house with a domestic atmosphere."],["modern","White cube","Minimalist and clinical: white walls, polished concrete and track lighting."],["industrial","Industrial","Exposed brick, steel beams, pipework and pendant lamps in a converted warehouse."],["brutalist","Brutalist","Board-marked concrete, a coffered ceiling and monumental geometry."],["contemporary","Contemporary architectural","A dramatic faceted ceiling with a slot of light, pale stone and sculptural furniture."],["scandinavian","Scandinavian","Light timber, chalk-white walls, slatted ceilings and natural materials."],["eclectic","Eclectic / alternative","Bold wallpaper, patterned tiles, coloured lamps and rugs, informal and playful."],["glade","Forest glade · new","An open-air gallery among tall pines in the mist. Pictures stand on easels and timber boards, with a woodland fence instead of walls."],["snowglade","Snowy forest · new","A winter clearing under a blue sky: snow on the ground and the firs, bare trees, and snowflakes drifting past the pictures."],["rainglade","Rainforest trail · new","A clearing in a green rainforest, with broad leaves and ferns crowding up to the fence."],["oldhall","Old hall · trial","A faded Victorian hall with a painted ceiling, arched windows and a gallery balcony, wrapped around each room from a photograph."],["cloister","Abbey cloister · trial","The vaulted limestone cloister of a medieval abbey, with pointed arches opening onto a garden."],["powerplant","Power plant · trial","Trial style, and a busy one: an abandoned power station of boilers, gauges and pipework that competes with the pictures."],["metro","Metro station · trial","A clean modern underground platform of pale panels and strip lights."]];
+const STYLES=[["ng","Classical / Victorian","Damask walls, gilded frames, a skylit cove ceiling and rooms that change from marble to parquet to carpet."],["louvre","Grand gallery","Marble columns, arched doorways and a long vaulted skylight, like a palace gallery."],["frick","Heritage townhouse","Period panelling, rugs, wallpaper and a chandelier: a collector's house with a domestic atmosphere."],["modern","White cube","Minimalist and clinical: white walls, polished concrete and track lighting."],["industrial","Industrial","Exposed brick, steel beams, pipework and pendant lamps in a converted warehouse."],["brutalist","Brutalist","Board-marked concrete, a coffered ceiling and monumental geometry."],["contemporary","Contemporary architectural","A dramatic faceted ceiling with a slot of light, pale stone and sculptural furniture."],["scandinavian","Scandinavian","Light timber, chalk-white walls, slatted ceilings and natural materials."],["eclectic","Eclectic / alternative","Bold wallpaper, patterned tiles, coloured lamps and rugs, informal and playful."],["glade","Forest glade · new","An open-air gallery among tall pines in the mist. Pictures stand on easels and timber boards, with a woodland fence instead of walls."],["snowglade","Snowy forest · new","A winter clearing under a blue sky: snow on the ground and the firs, bare trees, and snowflakes drifting past the pictures."],["rainglade","Rainforest trail · new","A clearing in a green rainforest, with broad leaves and ferns crowding up to the fence."],["oldhall","Old hall · trial","A faded Victorian hall with a painted ceiling, arched windows and a gallery balcony, wrapped around each room from a photograph."],["cloister","Abbey cloister · trial","The vaulted limestone cloister of a medieval abbey, with pointed arches opening onto a garden."],["powerplant","Power plant · trial","Trial style, and a busy one: an abandoned power station of boilers, gauges and pipework that competes with the pictures."],["metro","Metro station · trial","A clean modern underground platform of pale panels and strip lights."],["forest","Leafy forest room","Walls of living leaves, a mossy floor, a dappled leaf canopy overhead and potted plants all around."],["crypt","Stone crypt","Rough-hewn stone walls, flagstone floors and a low vaulted ceiling, lit softly like a candlelit undercroft."],["desert","Desert palace","Warm sandstone walls, arched doorways, patterned tiles and coloured lanterns, like a courtyard in the Sahara."]];
 const th=id=>TH[id]||"data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7";
 let G=load()||blank();
 // All of the visitor's galleries live in this browser. G is the one open in the Design tab.
@@ -1384,10 +1391,10 @@ addEventListener("keydown",e=>{if(!LC.id)return;const n=NOTES[LC.id],hmOpen=$("h
 // ---------- library ----------
 let TAGS={};
 const F={notes:false,my:false,fav:false,rec:null,ty:[],mv:[],ar:[],co:[],kw:[],y0:null,y1:null,det:false,mine:false,q:""};
-const YMIN=-500,YMAX=1950,BIN=25,YKNEE=1400,PKNEE=.08,YLOG=60;
-// Timeline scale: 1400 onwards is linear; before 1400 the years are squeezed on a log-style scale so antiquity fits at the left.
-const yPos=y=>{y=Math.max(YMIN,Math.min(YMAX,y));return y>=YKNEE?PKNEE+(1-PKNEE)*(y-YKNEE)/(YMAX-YKNEE):PKNEE*(1-Math.log1p((YKNEE-y)/YLOG)/Math.log1p((YKNEE-YMIN)/YLOG))};
-const yFromPos=p=>{if(p>=PKNEE)return Math.round(YKNEE+(p-PKNEE)/(1-PKNEE)*(YMAX-YKNEE));const y=YKNEE-YLOG*Math.expm1((1-p/PKNEE)*Math.log1p((YKNEE-YMIN)/YLOG));return Math.round(y/5)*5};
+const YMIN=-500,YMAX=1950,BIN=25,YKNEE=1400,PKNEE=.32,YMED=800,PMED=.10,YLOG=60;
+// Timeline scale, three stretches: 1400 onwards is linear (68% of the width); 800 to 1400, where the medieval works cluster, is linear too (22%); before 800 the years are squeezed on a log-style scale (10%) so antiquity still fits at the left.
+const yPos=y=>{y=Math.max(YMIN,Math.min(YMAX,y));return y>=YKNEE?PKNEE+(1-PKNEE)*(y-YKNEE)/(YMAX-YKNEE):y>=YMED?PMED+(PKNEE-PMED)*(y-YMED)/(YKNEE-YMED):PMED*(1-Math.log1p((YMED-y)/YLOG)/Math.log1p((YMED-YMIN)/YLOG))};
+const yFromPos=p=>{if(p>=PKNEE)return Math.round(YKNEE+(p-PKNEE)/(1-PKNEE)*(YMAX-YKNEE));if(p>=PMED)return Math.round((YMED+(p-PMED)/(PKNEE-PMED)*(YKNEE-YMED))/5)*5;const y=YMED-YLOG*Math.expm1((1-p/PMED)*Math.log1p((YMED-YMIN)/YLOG));return Math.round(y/5)*5};
 // "painting", "photograph" or "work", depending on what is in the list (ids or records), pluralised for n
 function wkN(l,n){const ks=new Set(l.map(x=>typeof x==="string"?BY[x]:x).filter(Boolean).map(r=>r.sc?"sculpture":({Photographs:"photograph",Prints:"print",Manuscripts:"manuscript page",Maps:"map",Posters:"poster"}[r.ty]||"painting"))),k=ks.size===1?[...ks][0]:ks.size?"work":"painting";return k+(n===1?"":"s")}
 const TYORDER=["Paintings","Sculpture","Photographs","Prints","Manuscripts","Maps","Posters"];
@@ -1399,7 +1406,7 @@ const PRINTRX=/engraving|lithograph|aquatint|woodcut|woodblock|etching|mezzotint
 function typeOf(r){if(r.sc||r.p==="Sculpture")return"Sculpture";if(r.m.includes("Photography")||(r.md||[]).some(x=>/^photograph/i.test(x)))return"Photographs";if((r.md||[]).some(x=>MAPRX.test(x)))return"Maps";const mt=(r.t||"")+" "+(r.md||[]).join(" ");if(r.po||POSTERRX.test(mt))return"Posters";if(MANURX.test(mt))return"Manuscripts";if((r.g||[]).includes("botanical illustration")||(r.md||[]).some(x=>PRINTRX.test(x)))return"Prints";return"Paintings"}
 // words people type that mean a type (a typed word matches if it starts one of these, or is one with a plural s)
 const TYWORDS={Sculpture:["sculpture","sculptures","sculptor","statue","statues","statuary","bust","busts","3d"],Photographs:["photo","photos","photograph","photographs","photography","photographer","daguerreotype","calotype","albumen"],Prints:["print","prints","engraving","engravings","lithograph","lithographs","botanical plate","botanical plates","aquatint","etching"],Paintings:["painting","paintings","oil painting","canvas"],Manuscripts:["manuscript","manuscripts","illuminated","folio","miniature","book of hours","psalter","qur","quran","shahnama","ragamala"],Maps:["map","maps","atlas","atlases","cartography","chart","charts"],Posters:["poster","posters","affiche"]};
-const tyOfQuery=q=>{q=q.trim();if(q.length<3)return[];const o=[];for(const t of TYORDER)if(TYWORDS[t].some(w=>w.startsWith(q)||w+"s"===q))o.push(t);return o};
+const tyOfQuery=(q,pre)=>{q=q.trim();if(q.length<3)return[];const o=[];for(const t of TYORDER)if(TYWORDS[t].some(w=>w===q||w+"s"===q||(pre&&w.startsWith(q))))o.push(t);return o};
 /* shorter display names for movements (the data keeps the full name) */
 const MVN={"Pre-Raphaelite Brotherhood":"Pre-Raphaelites"},mvName=m=>MVN[m]||m;
 const MVORDER=["Medieval and Gothic","Renaissance","Mannerism","Baroque","Ukiyo-e","Rococo","Neoclassicism","Romanticism","Pre-Raphaelite Brotherhood","Realism","Academic art","Orientalism","Barbizon School","Aesthetic Movement","Arts and Crafts Movement","Impressionism","Symbolism","Neo-Impressionism","Pointillism","Post-Impressionism","Nabis","Art Nouveau","Naïve art","Fauvism","Expressionism","Cubism","Futurism","Vorticism","Suprematism","Constructivism","Dadaism","De Stijl","Neoplasticism","Bauhaus","Art Deco","Modernism","Abstract art","Harlem Renaissance","New Objectivity","Regionalism","Surrealism","Social Realism","Abstract Expressionism","Botanical illustration","Photography","Classical antiquity","Non-Western art"];
@@ -1431,7 +1438,7 @@ function sxSetLock(uid){try{if(uid)localStorage.setItem("gm-safe-lock",uid);else
 function sxAdopt(){const A=window.GMAcct,u=A&&A.user;if(!u)return;const on=!!(u.user_metadata&&u.user_metadata.safe_lock),own=sxLockOwner();if(on&&own!==u.id)sxSetLock(u.id);else if(!on&&own===u.id){sxSetLock(null);toast("Safe search is no longer locked")}}
 window.addEventListener("gm-account",sxAdopt);
 function setSafe(v,quiet){if(!v&&sxLockOwner()){toast("Safe search is locked on. The person who set the lock can unlock it in My account.");return}SAFE=!!v;try{localStorage.setItem("gm-safe",SAFE?"on":"off")}catch(e){}updSafe();if(typeof renderFilters==="function"&&LIB.length){renderFilters();renderGrid(true);renderStarters();renderVisit();if(typeof apRender==="function"&&$("apGrid")&&$("addp")&&$("addp").classList.contains("show")){apFilters();apRender()}}if(!quiet)toast(SAFE?"Safe search is on. Nudity and explicit works are hidden.":"Safe search is off.")}
-const pass={sx:r=>sxOK(r.id),notes:r=>!F.notes||hasS(r.id),my:r=>!F.my||r.u,ty:r=>!F.ty.length||F.ty.includes(r.ty),fav:r=>!F.fav||FAVS.has(r.id),mv:r=>!F.mv.length||F.mv.some(m=>r.m.includes(m)),ar:r=>!F.ar.length||F.ar.includes(r.a),co:r=>!F.co.length||F.co.includes(r.co||"Unknown"),kw:r=>!F.kw.length||F.kw.some(k=>r.k.includes(k)),yr:r=>(F.y0===null||r.yr>=F.y0)&&(F.y1===null||r.yr<=F.y1),det:r=>!F.det||!!NOTES[r.id],mine:r=>!F.mine||roomOfItem(r.id)>=0,q:r=>!F.q||sn(r).includes(norm(F.q))||tyOfQuery(F.q).includes(r.ty)||!!qNote(r)};
+const pass={sx:r=>sxOK(r.id),notes:r=>!F.notes||hasS(r.id),my:r=>!F.my||r.u,ty:r=>!F.ty.length||F.ty.includes(r.ty),fav:r=>!F.fav||FAVS.has(r.id),mv:r=>!F.mv.length||F.mv.some(m=>r.m.includes(m)),ar:r=>!F.ar.length||F.ar.includes(r.a),co:r=>!F.co.length||F.co.includes(r.co||"Unknown"),kw:r=>!F.kw.length||F.kw.some(k=>r.k.includes(k)),yr:r=>(F.y0===null||r.yr>=F.y0)&&(F.y1===null||r.yr<=F.y1),det:r=>!F.det||!!NOTES[r.id],mine:r=>!F.mine||roomOfItem(r.id)>=0,q:r=>!F.q||hasW(sn(r),F.q)||tyOfQuery(F.q).includes(r.ty)||!!qNote(r)};
 const PK=Object.keys(pass);
 const matches=r=>PK.every(k=>pass[k](r));
 const listWithout=ex=>LIB.filter(r=>PK.every(k=>k===ex||pass[k](r)));
@@ -1463,7 +1470,7 @@ function renderTimeline(){
  const a=$("tlA"),b=$("tlB");a.min=b.min=0;a.max=b.max=1000;a.step=b.step=1;if(document.activeElement!==a)a.value=Math.round(yPos(lo)*1000);if(document.activeElement!==b)b.value=Math.round(yPos(hi)*1000);
  $("tlTxt").textContent=(F.y0===null&&F.y1===null)?"All dates":`${F.y0===null?"Earliest":yrText(F.y0)} to ${F.y1===null?"1930s":yrText(F.y1)}`;
  $("tlReset").hidden=F.y0===null&&F.y1===null}
-{let tk="";for(const y of [-400,1400,1600,1800])tk+=`<span style="left:${yPos(y)*100}%${y<0?";transform:none":""}">${y<0?-y+" BC":y===0?"1 AD":y}</span>`;$("tlTicks").innerHTML=tk}
+{let tk="";for(const y of [-400,1100,1400,1600,1800])tk+=`<span style="left:${yPos(y)*100}%${y<0?";transform:none":""}">${y<0?-y+" BC":y===0?"1 AD":y}</span>`;$("tlTicks").innerHTML=tk}
 function tlInput(e){let lo=+$("tlA").value,hi=+$("tlB").value;if(lo>hi){if(e.target.id==="tlA"){lo=hi;$("tlA").value=lo}else{hi=lo;$("tlB").value=hi}}const y0=yFromPos(lo/1000),y1=yFromPos(hi/1000);F.y0=lo<=0?null:y0;F.y1=hi>=1000?null:y1;refresh(true)}
 $("tlA").oninput=tlInput;$("tlB").oninput=tlInput;
 $("tlSvg").addEventListener("click",e=>{const c=e.target.closest(".tld");if(!c)return;const y=+c.dataset.y;F.y0=y<=YMIN?null:y;F.y1=y>=YMAX?null:y;refresh(true)});
@@ -1531,7 +1538,7 @@ function buildSug(q){
  const arts=[...new Set(LIB.map(r=>r.a))].filter(Boolean);
  const nW={};for(const r of LIB)if(r.a)nW[r.a]=(nW[r.a]||0)+1;
  take("ar","Artists",arts.map(a=>({t:artLabel(a),v:a,n:nW[a],sc:Math.max(sc(a,q),sc(artLabel(a),q))})),5);
- take("ty","Type of work",TYORDER.filter(t=>LIB.some(r=>r.ty===t)).map(t=>({t,v:t,sc:tyOfQuery(q).includes(t)?3:sc(t,q)})),2);
+ take("ty","Type of work",TYORDER.filter(t=>LIB.some(r=>r.ty===t)).map(t=>({t,v:t,sc:tyOfQuery(q,1).includes(t)?3:sc(t,q)})),2);
  take("ti","Works",LIB.filter(r=>sxOK(r.id)).map(r=>({t:r.t,v:r.id,sub:r.a,sc:sc(r.t,q)})),6);
  take("co","Collections",COLS_ALL().map(c=>({t:c,v:c,sc:sc(c,q)})),3);
  take("mv","Movements",MVORDER.filter(m=>LIB.some(r=>r.m.includes(m))).map(m=>({t:mvName(m),v:m,sc:Math.max(sc(m,q),sc(mvName(m),q))})),2);
@@ -1578,25 +1585,31 @@ function tileHTML(r){const k=roomOfItem(r.id);return `<button class="tile${k>=0?
 // ---------- find by words ----------
 const norm=t=>String(t||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
 function corpus(r){if(r._c)return r._c;const n=NOTES[r.id]||{spots:[]};
- return(NOTESOK?(c=>r._c=c):(c=>c))({title:norm(r.t),artist:norm(r.a),tags:norm([...r.m,...r.k].join(" | ")),meta:norm([r.p,...(r.mv||[]),...(r.dp||[]),...(r.g||[]),...(r.c||[]),...(r.md||[]),r.d].join(" | ")),about:norm(n.about),st:norm((n.spots||[]).map(x=>x.t).join(" | ")),sd:norm((n.spots||[]).map(x=>x.d).join(" | "))})}
+ return(NOTESOK?(c=>r._c=c):(c=>c))({title:norm(r.t),artist:norm(r.a),tags:norm([...r.m,...r.k].join(" | ")),meta:norm([r.p,...(r.mv||[]),...(r.dp||[]),...(r.g||[]),...(r.md||[]),r.d].join(" | ")),about:norm(n.about),st:norm((n.spots||[]).map(x=>x.t).join(" | ")),sd:norm((n.spots||[]).map(x=>x.d).join(" | "))})}
 /* Plain (no comma) search also looks in the painting's description and its hotspot titles and texts (notes.json).
-   Matches are whole-word starts, so "art" does not hit "part". qNote(r) returns 2 for a description match, 3 for a hotspot-only match,
+   Matches are whole words, so "art" does not hit "part". qNote(r) returns 2 for a description match, 3 for a hotspot-only match,
    0 for none; it is worked out once per query for the whole library and cached, so filter counts and the grid share one pass. */
 let QN={q:null,ok:false,m:new Map()};
 /* r.s folded to plain letters (Müller = muller), cached */
 const sn=r=>r._sn||(r._sn=norm(r.s));
-function wordAt(t,q){for(let i=t.indexOf(q);i>=0;i=t.indexOf(q,i+1)){if(i===0||!/[a-z0-9]/.test(t[i-1]))return true}return false}
-function qNote(r){if(!NOTESOK||!F.q)return 0;const q=norm(F.q).trim();if(q.length<3)return 0;
- if(QN.q!==q||QN.ok!==NOTESOK||QN.n!==LIB.length){QN={q,ok:NOTESOK,n:LIB.length,m:new Map()};for(const x of LIB){const c=corpus(x),k=wordAt(c.about,q)?2:(wordAt(c.st,q)||wordAt(c.sd,q))?3:0;if(k)QN.m.set(x.id,k)}}
+/* Whole words only: every word typed must appear as a complete word (a plural s/es is allowed), so "sad" finds "Sad" but not "saddle" or "Kunisada". */
+let WRE={q:null,a:[]};
+function wres(q){if(WRE.q!==q)WRE={q,a:norm(q).split(/[^\p{L}\p{N}]+/u).filter(Boolean).map(t=>new RegExp("(?<![\\p{L}\\p{N}])"+t.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+"(?:e?s)?(?![\\p{L}\\p{N}])","u"))};return WRE.a}
+function hasW(t,q){const a=wres(q);return a.length>0&&a.every(re=>re.test(t))}
+/* Where a work is kept is not what it is about: a sentence that only says which museum holds it ("bought by the National Gallery in London in 1861") does not count as a match. */
+const HOLD=/\b(galler(y|ies)|museums?|musee|museo|museu|collections?|librar(y|ies)|institutes?|academy|hangs|hung|housed|bought|acquired|purchased|bequeathed|bequest|donated|gift|lent|loan|on display|on view|kept in|held in|now in|is in the|are in the)\b/;
+function noteHit(t,q){if(!hasW(t,q))return false;return t.split(/(?<=[.!?])\s+|\n| \| /).some(x=>hasW(x,q)&&!HOLD.test(x))}
+function qNote(r){if(!NOTESOK||!F.q)return 0;const q=norm(F.q).trim();if(q.length<2)return 0;
+ if(QN.q!==q||QN.ok!==NOTESOK||QN.n!==LIB.length){QN={q,ok:NOTESOK,n:LIB.length,m:new Map()};for(const x of LIB){const c=corpus(x),k=noteHit(c.about,q)?2:noteHit(c.st+" | "+c.sd,q)?3:0;if(k)QN.m.set(x.id,k)}}
  return QN.m.get(r.id)||0}
 /* rank for plain search: 0 title/artist, 1 other details (tags, movement, medium, gallery...), 2 description, 3 hotspot only */
-function qTier(r){const q=F.q;if(!q)return 0;const c=corpus(r);if(c.title.includes(norm(q))||c.artist.includes(norm(q)))return 0;if(sn(r).includes(norm(q))||tyOfQuery(q).includes(r.ty))return 1;return qNote(r)||1}
+function qTier(r){const q=F.q;if(!q)return 0;const c=corpus(r);if(hasW(c.title+" | "+c.artist,q))return 0;if(hasW(sn(r),q)||tyOfQuery(q).includes(r.ty))return 1;return qNote(r)||1}
 /* with Oldest / Newest / Newest-to-site chosen, details matches stay in that order together with title/artist matches; only note matches follow */
 function qOrder(l){const b=[[],[],[],[]],keep=BROWSE_ORD!=="fame";for(const r of l){const t=qTier(r);b[keep&&t===1?0:t].push(r)}RECINFO=new Map();for(const r of b[2])RECINFO.set(r.id,["in the description"]);for(const r of b[3])RECINFO.set(r.id,["in a hotspot"]);return b[0].concat(b[1],b[2],b[3])}
 const RECW={title:6,artist:6,tags:3,meta:2,st:3,about:2,sd:1};
 function recTerms(txt){const parts=txt.split(/[,;\n]+/).map(x=>norm(x).replace(/\s+/g," ").trim()).filter(Boolean);return(parts.length===1&&/\s/.test(parts[0])&&!/,/.test(txt)?parts[0].split(" "):parts).filter((x,i,a)=>x.length>1&&a.indexOf(x)===i).slice(0,12)}
 function recRank(list){const terms=F.rec.terms,res=RECINFO=new Map(),res2=[];
- const rx=terms.map(t=>new RegExp("(?:^|[^a-z0-9])"+t.replace(/[.*+?^${}()|[\]\\]/g,"\\$&"),"g"));
+ const rx=terms.map(t=>new RegExp("(?<![\\p{L}\\p{N}])"+t.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+"(?:e?s)?(?![\\p{L}\\p{N}])","gu"));
  for(const r of list){const c=corpus(r);let sc=0;const hits=[];
   rx.forEach((re,i)=>{let ts=0;if(/^favou?rites?$/.test(terms[i])){if(FAVS.has(r.id))ts=12}else for(const f in RECW){const m=c[f].match(re);if(m)ts+=RECW[f]*Math.min(3,m.length)}if(ts){hits.push(terms[i]);sc+=ts}});
   if(hits.length){sc+=hits.length*hits.length*4;res.set(r.id,hits);res2.push([r,sc])}}
@@ -1604,15 +1617,13 @@ function recRank(list){const terms=F.rec.terms,res=RECINFO=new Map(),res2=[];
 let RECINFO=new Map();
 let CNT_RAF=0,CNT_LAST=null;
 function spinTo(n){const els=document.querySelectorAll(".cnum");cancelAnimationFrame(CNT_RAF);
- const fin=String(n);const still=matchMedia("(prefers-reduced-motion: reduce)").matches;
  const put=t=>els.forEach(e=>e.textContent=t);
- if(still||CNT_LAST===null||!els.length){CNT_LAST=n;put(fin);return}
- CNT_LAST=n;const T=2500,t0=performance.now();
- const step=now=>{const t=Math.min(1,(now-t0)/T);
-  // digits lock in from the left, one after another; the rest keep spinning
-  const locked=Math.floor(Math.pow(t,.7)*(fin.length+1));
-  let out="";for(let i=0;i<fin.length;i++)out+=i<locked||t>=1?fin[i]:String(Math.floor(Math.random()*10));
-  put(out);if(t<1)CNT_RAF=requestAnimationFrame(step);else put(fin)};
+ const still=matchMedia("(prefers-reduced-motion: reduce)").matches;
+ CNT_LAST=n;if(still||!els.length||n<2){put(n);return}
+ /* always counts up from 0, fast at first and slowing to a stop on the real number */
+ const T=n<40?800:n<1000?1500:2200,t0=performance.now();put(0);
+ const step=now=>{const t=Math.min(1,(now-t0)/T),e=1-Math.pow(1-t,4);
+  put(t>=1?n:Math.min(n,Math.floor(n*e)));if(t<1)CNT_RAF=requestAnimationFrame(step)};
  CNT_RAF=requestAnimationFrame(step)}
 function setCount(n,rest){const c=$("count");
  c.innerHTML=`<b class="cnum">${n}</b>${esc(rest)}`;
@@ -1635,6 +1646,17 @@ function renderGrid(reset){updCol();galMap();
  setCount(gridList.length,(gridList.length===1?" work":" works")+(bits.length?" · "+bits.join(" · "):""));
  fsUpd();
  g.innerHTML=gridList.slice(0,gridN).map(tileHTML).join("")||`<div class="empty" style="grid-column:1/-1">No works match. Try loosening a filter, or press “All”.</div>`;g.scrollTop=st}
+/* columns chooser: Auto is the standard layout; otherwise 3 to 7 across (2 to 4 on a phone) */
+let GCOLS=0;try{GCOLS=+localStorage.getItem("gm-cols")||0}catch(e){}
+const colsPhone=()=>matchMedia("(max-width:700px)").matches;
+function applyCols(){const g=$("grid"),sel=$("fCols"),L=colsPhone()?[2,3,4]:[3,4,5,6,7],n=L.includes(GCOLS)?GCOLS:0;
+ const sig=L.join();if(sel.dataset.sig!==sig){sel.dataset.sig=sig;sel.innerHTML='<option value="0">Auto</option>'+L.map(c=>`<option value="${c}">${c} across</option>`).join("")}
+ sel.value=String(n);sel.classList.toggle("set",!!n);document.body.classList.toggle("colsCustom",!!n);
+ if(!n){g.style.removeProperty("--gc");g.style.removeProperty("--ih");return}
+ const cs=getComputedStyle(g),w=g.clientWidth-parseFloat(cs.paddingLeft)-parseFloat(cs.paddingRight);if(w<=0)return;
+ g.style.setProperty("--gc",n);g.style.setProperty("--ih",Math.max(90,Math.min(340,Math.round((w-12*(n-1))/n*.95)))+"px")}
+$("fCols").onchange=e=>{GCOLS=+e.target.value||0;try{localStorage.setItem("gm-cols",GCOLS)}catch(_){}applyCols()};
+new ResizeObserver(applyCols).observe($("grid"));applyCols();
 $("grid").addEventListener("scroll",()=>{const g=$("grid");if(gridN<gridList.length&&g.scrollTop+g.clientHeight>g.scrollHeight-700){const a=gridN;gridN=Math.min(gridList.length,gridN+CHUNK);g.insertAdjacentHTML("beforeend",gridList.slice(a,gridN).map(tileHTML).join(""))}},{passive:true});
 function refresh(keepSlider){renderFilters();renderGrid(true)}
 $("grid").addEventListener("click",e=>{const t=e.target.closest(".tile");if(!t)return;const r=BY[t.dataset.id];
@@ -1913,19 +1935,31 @@ const IGMIN=14;
 function igResolve(all){const sel=Object.assign({},IGS);if(all)for(const k in sel)sel[k]="~";const free=igShuffle(IGF.map(f=>f[0]).filter(k=>sel[k]==="~")),fixed=IGF.some(([k])=>sel[k]&&sel[k]!=="~"),maxR=fixed?1:3;let used=0;
  for(const k of free){sel[k]="";if(used>=maxR)continue;const o=igOptions(k,Object.assign({},sel,{[k]:""})).filter(x=>x[2]>=IGMIN);if(!o.length)continue;const pick=igRand(o);sel[k]=[pick[0]];used++}
  for(const k in sel)if(sel[k]==="~")sel[k]="";return sel}
-function igBuild(all){const sel=igResolve(all);let L=igList(sel).filter(r=>!r.sc||[].concat(sel.ty).includes("Sculpture"));
+// Themed settings for instant galleries. Each one is a building style plus a test for the works that belong in it, so a forest gallery is hung with woodland pictures and a crypt with night scenes.
+const IGNOT=["portrait","self-portrait","interior","still life","myth","children","woman","man","book","window"];
+const IGTH=[
+ {sty:"forest",label:"Woodland",about:"woodland pictures",test:r=>{const k=r.k||[];let s=0;if(/\b(forest|woods?|woodland|grove|glade|pines?|birch\w*|oaks?|beech\w*|thicket|trees?)\b/i.test(r.t))s+=3;if(k.includes("forest"))s+=2;if(k.includes("tree"))s+=1;if(k.some(x=>IGNOT.includes(x)))s-=3;return s>=5}},
+ {sty:"industrial",label:"Steam and industry",about:"railways, mills and docks",test:r=>r.ty!=="Prints"&&!(r.k||[]).includes("portrait")&&(/\b(railway|railroad|locomotive|trains?|viaduct|steam\w*|factor(?:y|ies)|forge|foundry|mills?|smelt\w*|coal|chimneys?|ironworks|furnace|industr\w*|docks?|shipyard|quay|wharf|smoke)\b/i.test(r.t)||/\b(?:lordship lane|queen's road|gare [a-z-]+) station\b|\bgare\b/i.test(r.t)||(r.k||[]).includes("railway"))},
+ {sty:"crypt",label:"Moonlight and shadow",about:"night scenes and dark devotional pictures",test:r=>r.ty!=="Prints"&&/\b(moon\w*|nocturne|starry|midnight|candle\w*|candlestick|lanterns?|vanitas|skulls?|last judgment|penitent|abbey|cloister|crypt|(?:at|by|in the|over the) night)\b/i.test(r.t)},
+ {sty:"desert",label:"The desert and the East",about:"the desert and the Orient",test:r=>/\b(desert|egypt\w*|cairo|algiers|algerian|morocc\w*|tangier|sphinx|pyramids?|oasis|bedouin|arab\w*|mosque|harem|odalisque|nile|sinai|jerusalem|bazaar|orient\w*|camels?|sahara|moorish|damascus|petra)\b/i.test(r.t)}];
+function igBuild(all){const sel=igResolve(all);let L=igList(sel).filter(r=>!r.sc||[].concat(sel.ty).includes("Sculpture")),theme=null,themeAll=false;
+ // "Surprise Me!" sometimes goes somewhere stranger: a themed setting hung with works that fit it
+ if(all&&Math.random()<.5){const t=igRand(IGTH),T=LIB.filter(r=>!r.sc&&t.test(r));if(T.length>=12){theme=t;themeAll=true;L=T}}
  if(L.length<4)return{err:"Too few works match those choices. Try another combination, or set one list back to Surprise Me!."};
  const want=+(($("igN")||{}).value)||24,n=Math.min(L.length,want),per=n>24?12:n>16?8:n>8?Math.ceil(n/2):n;L=igShuffle(L).slice(0,n).sort((a,b)=>a.yr-b.yr);
+ // a chosen list that is mostly woodland, railway, night or desert pictures gets the matching setting too
+ if(!theme&&n>=8)for(const t of IGTH)if(L.filter(t.test).length>=n*.6){theme=t;break}
  const nr=Math.ceil(n/per),rooms=[];let at=0;for(let i=0;i<nr;i++){const take=Math.round((n-at)/(nr-i));rooms.push(L.slice(at,at+take));at+=take}
  const yr=a=>{const y=a.map(r=>Math.round(r.yr));return y[0]===y[y.length-1]?String(y[0]):`${y[0]} to ${y[y.length-1]}`};
  const top=(a,f)=>{const m={};for(const r of a)for(const v of [].concat(f(r)||[]))if(v)m[v]=(m[v]||0)+1;const e=Object.entries(m).sort((x,y)=>y[1]-x[1])[0];return e&&e[1]>=Math.max(2,a.length*.5)?e[0]:null};
  const used=new Set(),names=rooms.map(a=>{let nm=top(a,r=>r.a),q=nm?artLabel(nm).split(",")[0]:null;if(!q||used.has(q)){nm=top(a,r=>r.m[0]);q=nm&&!used.has(nm)?nm:yr(a)}used.add(q);return q});
- const mean=L.reduce((a,r)=>a+r.yr,0)/n,sty=igRand(mean<1750?["ng","louvre","frick"]:mean<1900?["ng","frick","eclectic","louvre"]:["modern","contemporary","scandinavian"]);
+ if(!theme&&n>=8)for(const t of IGTH)if(L.filter(t.test).length>=n*.6){theme=t;break}
+ const mean=L.reduce((a,r)=>a+r.yr,0)/n,sty=theme?theme.sty:igRand(mean<1750?["ng","louvre","frick"]:mean<1900?["ng","frick","eclectic","louvre"]:["modern","contemporary","scandinavian"]);
  // A name only when the choices give a good one (an artist, movement or collection, with the period if one is set). Keywords and types make poor titles, so otherwise the gallery is left unnamed.
  const one=(k,f)=>{const v=sel[k];return Array.isArray(v)&&v.length&&v.length<=2?v.map(f).join(" and "):""},nmOf=a=>{const [sn,gv]=nameParts(a);return (gv?gv+" ":"")+cap1(sn)};
  const era=Array.isArray(sel.yr)&&sel.yr.length===1?IGERA[+sel.yr[0]][0].toLowerCase():"",main=one("ar",nmOf)||one("mv",mvName)||one("co",x=>x);
- const title=main?(era?`${main}, ${era}`:main):"";
- return{short:L.length<want?L.length:0,g:{title,style:STY[sty]?sty:"ng",hang:"classic",cat:"Instant",accent:"#8a5a2b",blurb:`Made for you just now: ${n} works${main?`, chosen from ${title}`:", drawn from the whole collection"}, hung in date order across ${nr} room${nr>1?"s":""}.`,rooms:rooms.map((a,i)=>({name:names[i],c:i%COLORS.length,items:a.map(r=>r.id)}))}}}
+ const title=theme?"Instant gallery: "+theme.label:main?(era?`${main}, ${era}`:main):"";
+ return{short:L.length<want?L.length:0,g:{title,style:STY[sty]?sty:"ng",hang:"classic",cat:"Instant",accent:"#8a5a2b",blurb:`Made for you just now: ${n} works${theme?` about ${theme.about}`:main?`, chosen from ${title}`:", drawn from the whole collection"}, hung in date order across ${nr} room${nr>1?"s":""}.`,rooms:rooms.map((a,i)=>({name:names[i],c:i%COLORS.length,items:a.map(r=>r.id)}))}}}
 function igRun(mode,all){if(!NOTESOK){whenNotes().then(()=>igRun(mode,all));return}const b=igBuild(all);if(b.err){$("igMsg").textContent=b.err;return}$("igMsg").textContent="";
  if(all){for(const k in IGS)IGS[k]="~";renderIG()}
  if(mode==="des"){useGallery(b.g,true);return}
@@ -2095,7 +2129,7 @@ function apPass(r){const f=AP.f,q=AP.q.trim();if(!sxOK(r.id))return false;
  if(f.ty.length&&!f.ty.includes(r.ty))return false;if(f.mv.length&&!f.mv.some(m=>(r.m||[]).includes(m)))return false;if(f.ar.length&&!f.ar.includes(r.a))return false;
  if(f.co.length&&!f.co.includes(r.co||"Unknown"))return false;if(f.kw.length&&!f.kw.some(k=>(r.k||[]).includes(k)))return false;
  if(!apShowPass(r))return false;
- if(q&&!q.split(/[,\s]+/).filter(Boolean).every(w=>sn(r).includes(norm(w))))return false;return true}
+ if(q&&!q.split(/[,\s]+/).filter(Boolean).every(w=>hasW(sn(r),w)))return false;return true}
 function apOrder(l){const o=AP.ord;if(o==="added")return l.slice().sort((a,b)=>(b.ix??0)-(a.ix??0));if(o==="old")return l.slice().sort((a,b)=>a.yr-b.yr);if(o==="new")return l.slice().sort((a,b)=>b.yr-a.yr);return l.slice().sort((a,b)=>(a.fk??1e5)-(b.fk??1e5)||a.yr-b.yr)}
 function apAny(){const f=AP.f;return !!(AP.q.trim()||AP.show||f.ty.length||f.mv.length||f.ar.length||f.co.length||f.kw.length)}
 function apMsLabel(k){const v=AP.f[k],L=apLists()[k],all=AP_MS.find(x=>x[0]===k)[1];if(!v.length)return all;const e=L.find(x=>x[0]===v[0]);return (e?e[1]:v[0])+(v.length>1?` +${v.length-1}`:"")}
@@ -2406,7 +2440,7 @@ const WALL_NAME={L:"Left wall",E:"Far wall",R:"Right wall",F:"Entrance wall"};
 const wallLen=(lay,id)=>id==="L"||id==="R"?lay.D:lay.W;
 // one wall drawn flat, as seen standing in the room facing it
 function wallHTML(lay,R,id,s,last,first){const ST=lay.ST,D=lay.D,W=lay.W,H=ST.H,col=roomColour(R),len=wallLen(lay,id);
- const WLC={stucco:"#c9b98f",stuccob:"#d9ccb4",stuccog:"#a9abad",stone:"#e1ded8",felt:"#8f9093",linen:"#cfc3ae",paperA:"#b98f4a",paperB:"#9a7f52",white:"#ebe8e2",chalk:"#ebe5da",brick:"#8a4a34",oldbrick:"#b99a8a",travertine:"#e3d8c2",whitebrick:"#e4e1da",concrete:"#8e8c88",timber:"#cdb48c"},FLC={terracotta:"#a8543a",concrete:"#8d8b87",polished:"#a29f99",slab:"#6f6d69",darkboards:"#3b271a",checker:"#8a8782",marble:"#e3e1dc",marble2:"#b9bec3",travertine:"#d9ccb0",terrazzo2:"#d6cdbd",zigzag:"#b07a3a",oak:"#cdb58f",herring:"#9a7448",terrazzo:"#d9d3c8",encaustic:"#b5472f",chevron:"#6b4a2c",boards:"#7a5534"};
+ const WLC={stucco:"#c9b98f",stuccob:"#d9ccb4",stuccog:"#a9abad",stone:"#e1ded8",felt:"#8f9093",linen:"#cfc3ae",paperA:"#b98f4a",paperB:"#9a7f52",white:"#ebe8e2",chalk:"#ebe5da",brick:"#8a4a34",oldbrick:"#b99a8a",travertine:"#e3d8c2",whitebrick:"#e4e1da",concrete:"#8e8c88",timber:"#cdb48c",leaf:"#2f4a22",ashlar:"#7d7a72",sandstone:"#c9a979"},FLC={terracotta:"#a8543a",concrete:"#8d8b87",polished:"#a29f99",slab:"#6f6d69",darkboards:"#3b271a",checker:"#8a8782",marble:"#e3e1dc",marble2:"#b9bec3",travertine:"#d9ccb0",terrazzo2:"#d6cdbd",zigzag:"#b07a3a",oak:"#cdb58f",herring:"#9a7448",terrazzo:"#d9d3c8",encaustic:"#b5472f",chevron:"#6b4a2c",boards:"#7a5534",moss:"#3a4a2a",flags:"#77736c"};
  const wallBg=WLC[ST.wall]||col,dk=ST.dado,fl=ST.floor==="carpet"?(ST.carpet||"#5b2326"):(FLC[ST.floor]||"#7a5534");
  const dw=ST.door+.36;
  return `<div class="wv" data-wall="${id}" style="width:${len*s}px;height:${H*s}px;background:${wallBg};border-bottom-color:${fl}">`+
@@ -2673,6 +2707,12 @@ const STY={
   variants:[{},{wall:"travertine",floor:"travertine"},{wall:"stone",floor:"terrazzo2"}]},
  scandinavian:{H:3.4,door:2,doorH:2.5,arch:false,floor:"oak",wall:"chalk",ceil:"slats",frame:"oak",bench:"timber",sofa:"painted_wooden_sofa",plain:true,feat:"plants",wash:.18,expo:.76,amb:.82,
   variants:[{},{wall:"timber"},{wall:"linen",floor:"herring"}]},
+ forest:{H:4.4,door:2.2,doorH:3,arch:false,floor:"moss",wall:"leaf",ceil:"canopy",frame:"oak",bench:"timber",sofa:"painted_wooden_sofa",plain:true,noGrime:true,feat:"plants",plantM:["potted_plant_02","potted_plant_04"],wash:.18,expo:.86,amb:.78,
+  variants:[{},{wall:"timber",floor:"moss"},{}]},
+ crypt:{H:3.9,door:1.9,doorH:2.7,arch:true,ceilCol:"#9a948a",floor:"flags",wall:"ashlar",ceil:"vault",frame:"gilt",bench:"block",plain:true,noGrime:true,wash:.14,expo:.8,amb:.56,
+  variants:[{},{wall:"oldbrick"},{}]},
+ desert:{H:3.9,door:2.1,doorH:3,arch:true,ceilCol:"#ead9b8",floor:"encaustic",wall:"sandstone",ceil:"pend",frame:"gilt",bench:"pouf",sofa:"painted_wooden_sofa",pillows:true,plain:true,noGrime:true,feat:"plants",plantM:["potted_plant_04"],wash:.2,expo:.82,amb:.7,
+  variants:[{},{floor:"terrazzo"},{}]},
  eclectic:{H:3.5,door:2,doorH:2.6,arch:false,floor:"encaustic",wall:"paint",paint:"#8c2d55",ceil:"pend",frame:"gilt",bench:"pouf",sofa:"painted_wooden_sofa",pillows:true,plantM:["potted_plant_02"],doorcase:"paint",rug:true,feat:"plants",wash:.24,expo:.8,amb:.66,
   variants:[{},{floor:"terrazzo",wall:"paint",paint:"#c9962b",dado:true,panel:"#2f5d62"},{floor:"carpet",carpet:"#2d4a6b",rug:false,frame:"black",wall:"paint",paint:"#2a6b52"},{floor:"terracotta",wall:"paint",paint:"#c4533a",frame:"oak"}]},
  // open-air styles (outdoor.js): no walls or ceiling; H only limits how high pictures and signs go, door is the gap in the fence between rooms
@@ -2685,9 +2725,9 @@ const STY={
  powerplant:{outdoor:"powerplant",H:6,door:2.4,doorH:3,arch:false,wall:"boards",frame:"black",plain:true,noGrime:true,expo:.8,amb:1},
  cloister:{outdoor:"cloister",H:4.6,door:2.2,doorH:2.8,arch:false,wall:"boards",frame:"wood",plain:true,noGrime:true,expo:.8,amb:1}
 };
-const WLUM={stucco:.62,stuccob:.78,stuccog:.62,stone:.8,felt:.5,linen:.72,paperA:.55,paperB:.5,white:.93,chalk:.9,whitebrick:.9,brick:.3,oldbrick:.5,concrete:.5,timber:.68,travertine:.8,boards:.3};
+const WLUM={leaf:.22,ashlar:.42,sandstone:.66,stucco:.62,stuccob:.78,stuccog:.62,stone:.8,felt:.5,linen:.72,paperA:.55,paperB:.5,white:.93,chalk:.9,whitebrick:.9,brick:.3,oldbrick:.5,concrete:.5,timber:.68,travertine:.8,boards:.3};
 function roomIdx(R,gal){const rs=gal.rooms||[];let i=rs.indexOf(R);if(i<0)i=rs.findIndex(x=>x&&R&&x.name===R.name&&x.items&&R.items&&x.items[0]===R.items[0]);if(i<0)i=rs.findIndex(x=>x&&R&&x.name===R.name);return Math.max(0,i)}
-const WD=6,LBL=.42,LGAP=.1,GAP=.85,ENDM=1.3,D0=9,D0S=8,LMIN=4.5,INTRO_W=1.1,INTRO_H=1.3;
+const WD=6,LBL=.56,LGAP=.1,GAP=.85,ENDM=1.3,D0=9,D0S=8,LMIN=4.5,INTRO_W=1.1,INTRO_H=1.3;
 const HANG_LIST=[["classic","Classic","One tidy row of paintings along each wall at eye level, with a small label beside each one. The traditional museum look."],["centre","Centre","One row where the middle of every painting sits at the same height (1.45 m), as in most museums. Large and small works line up on their centres."],["symmetric","Symmetrical","The largest work goes in the middle of each wall, with matching pairs mirrored either side of it."],["grid","Grid","Equal rows and columns with identical gaps between them. Ideal for prints, drawings and series."],["cluster","Gallery Cluster","One tight, homely group of pictures in the middle of each wall, like a gallery wall at home."],["salon","Salon","Packed several rows high, frame to frame, like a 19th-century salon exhibition."]];
 const HANG_NAME=Object.fromEntries(HANG_LIST.map(([k,t])=>[k,t]));
 const NOLAB=new Set(["salon","grid","cluster"]);
@@ -2938,6 +2978,10 @@ function floorTex(kind,hex){if(kind==="brickherring")kind="herring";if(kind==="t
   else if(kind==="terrazzo"){g.fillStyle="#d9d3c8";g.fillRect(0,0,1024,1024);const cl=["#b8473a","#2f5d62","#d6a23c","#6b6b6b","#f2efe8","#8aa38b"];for(let i=0;i<2600;i++){g.fillStyle=cl[i%cl.length];g.globalAlpha=rnd(.7,1);g.beginPath();const x=rnd(0,1024),y=rnd(0,1024),r=rnd(2,8);g.moveTo(x+r,y);for(let a=1;a<6;a++){const an=a/6*Math.PI*2,rr=r*rnd(.6,1.1);g.lineTo(x+Math.cos(an)*rr,y+Math.sin(an)*rr)}g.closePath();g.fill()}g.globalAlpha=1;noise(g,1024,1024,.04,12000)}
   else if(kind==="encaustic"){const n=4,sz=256,pal=[["#f1e8d2","#b5472f","#23406b"],["#23406b","#f1e8d2","#b5472f"]];for(let y=0;y<n;y++)for(let x=0;x<n;x++){const p=pal[(x+y)%2],X=x*sz,Y=y*sz;g.fillStyle=p[0];g.fillRect(X,Y,sz,sz);g.fillStyle=p[1];g.beginPath();g.moveTo(X+sz/2,Y+16);g.lineTo(X+sz-16,Y+sz/2);g.lineTo(X+sz/2,Y+sz-16);g.lineTo(X+16,Y+sz/2);g.closePath();g.fill();g.fillStyle=p[2];g.beginPath();g.arc(X+sz/2,Y+sz/2,48,0,7);g.fill();g.fillStyle=p[0];g.beginPath();g.arc(X+sz/2,Y+sz/2,20,0,7);g.fill();g.strokeStyle=p[2];g.lineWidth=6;g.strokeRect(X+6,Y+6,sz-12,sz-12);g.strokeStyle="rgba(0,0,0,.4)";g.lineWidth=2;g.strokeRect(X,Y,sz,sz)}noise(g,1024,1024,.05,16000)}
   else if(kind==="carpet"){g.fillStyle=hex||"#5b2326";g.fillRect(0,0,1024,1024);noise(g,1024,1024,.16,110000);for(let y=0;y<1024;y+=3){g.fillStyle=`rgba(0,0,0,${rnd(0,.05)})`;g.fillRect(0,y,1024,1)}g.strokeStyle="rgba(255,255,255,.05)";g.lineWidth=1}
+  else if(kind==="moss"){g.fillStyle="#2c3a1f";g.fillRect(0,0,1024,1024);for(let i=0;i<260;i++){const x=rnd(0,1024),y=rnd(0,1024),r=rnd(40,170),gr=g.createRadialGradient(x,y,0,x,y,r),dk=Math.random()<.45,h=dk?rnd(20,36):rnd(80,105);gr.addColorStop(0,`hsla(${dk?h:h},${rnd(30,52)}%,${dk?rnd(14,22):rnd(22,34)}%,${rnd(.25,.55)})`);gr.addColorStop(1,"rgba(0,0,0,0)");g.fillStyle=gr;for(const ox of [0,-1024,1024])for(const oy of [0,-1024,1024])if(x+ox>-200&&x+ox<1224&&y+oy>-200&&y+oy<1224){g.save();g.translate(ox,oy);g.fillRect(x-r,y-r,2*r,2*r);g.restore()}}
+   for(let i=0;i<700;i++){const x=rnd(0,1024),y=rnd(0,1024);g.save();g.translate(x,y);g.rotate(rnd(0,6.3));g.fillStyle=`hsl(${rnd(18,44)},${rnd(45,70)}%,${rnd(22,42)}%)`;g.beginPath();g.ellipse(0,0,rnd(5,11),rnd(2.5,5),0,0,7);g.fill();g.restore()}
+   for(let i=0;i<120;i++){const x=rnd(0,1024),y=rnd(0,1024);g.fillStyle=`hsl(${rnd(30,45)},${rnd(5,12)}%,${rnd(35,55)}%)`;g.beginPath();g.ellipse(x,y,rnd(3,9),rnd(2,6),rnd(0,3),0,7);g.fill()}noise(g,1024,1024,.14,90000)}
+  else if(kind==="flags"){g.fillStyle="#2c2a27";g.fillRect(0,0,1024,1024);const rows=[0,150,330,470,640,790,1024];for(let r=0;r<rows.length-1;r++){let x=-rnd(0,200);while(x<1024){const w=rnd(190,340),y0=rows[r],y1=rows[r+1];g.fillStyle=`hsl(${rnd(28,46)},${rnd(4,11)}%,${rnd(36,52)}%)`;g.beginPath();g.moveTo(x+rnd(5,12),y0+rnd(5,12));g.lineTo(x+w-rnd(5,12),y0+rnd(5,12));g.lineTo(x+w-rnd(5,12),y1-rnd(5,12));g.lineTo(x+rnd(5,12),y1-rnd(5,12));g.closePath();g.fill();for(let k=0;k<5;k++){{const v=Math.random()<.5?0:255;g.fillStyle=`rgba(${v},${v},${v},${rnd(.03,.09)})`}g.beginPath();g.ellipse(x+rnd(10,w-10),y0+rnd(10,y1-y0-10),rnd(20,80),rnd(10,40),rnd(0,3),0,7);g.fill()}x+=w}}noise(g,1024,1024,.12,80000)}
   else{const dark=kind==="darkboards",pale=kind==="oak",nb=pale?5:7,pw=1024/nb;for(let i=0;i<nb;i++){let y=-rnd(0,400);while(y<1024){const len=rnd(300,700),l=dark?rnd(13,19):pale?rnd(58,68):rnd(24,33);g.fillStyle=`hsl(${dark?22:pale?34:28}, ${pale?rnd(38,50):rnd(26,38)}%, ${l}%)`;g.fillRect(i*pw,y,pw,len);for(let k=0;k<14;k++){g.strokeStyle=`rgba(0,0,0,${rnd(.04,pale?.09:.12)})`;g.lineWidth=rnd(.5,1.5);const xx=i*pw+rnd(3,pw-3);g.beginPath();g.moveTo(xx,y);g.bezierCurveTo(xx+rnd(-6,6),y+len*.3,xx+rnd(-6,6),y+len*.7,xx+rnd(-3,3),y+len);g.stroke()}g.fillStyle="rgba(10,5,0,.45)";g.fillRect(i*pw,y,pw,2);y+=len}g.fillStyle="rgba(10,5,0,.4)";g.fillRect(i*pw,0,2,1024)}noise(g,1024,1024,.05,20000)}
   const t=tex(c);return TX[key]=t}
  function paintTex(col){const key="wpaint"+col;if(TX[key])return TX[key];const c=cnv(512,512),g=c.getContext("2d");g.fillStyle=col;g.fillRect(0,0,512,512);
@@ -2947,7 +2991,7 @@ function floorTex(kind,hex){if(kind==="brickherring")kind="herring";if(kind==="t
   for(let i=0;i<140;i++){const x=rnd(0,512),w=rnd(6,30),l=rnd(120,420),y=rnd(-100,512),lean=rnd(-10,10),a=rnd(.006,.018),lt=Math.random()<.5;g.fillStyle=lt?`rgba(255,255,255,${a})`:`rgba(0,0,0,${a*1.4})`;for(const ox of [0,-512,512]){g.beginPath();g.moveTo(x+ox,y);g.lineTo(x+ox+w,y);g.lineTo(x+ox+w+lean,y+l);g.lineTo(x+ox+lean,y+l);g.fill()}}
   noise(g,512,512,.02,22000);const t=tex(c);return TX[key]=t}
  function wallTex(kind,col){kind=({stucco:"chalk",stuccob:"chalk",stuccog:"concrete",stone:"chalk",felt:"concrete",linen:"chalk",paperA:"chalk",paperB:"chalk"})[kind]||kind;if(kind==="oldbrick")kind="brick";if(kind==="plasterbrick")kind="whitebrick";if(kind==="travertine")kind="chalk";if(kind==="paint")return paintTex(col);const key="w"+kind+col;if(TX[key])return TX[key];const c=cnv(512,512),g=c.getContext("2d");
-  const fixed={white:"#eeece7",chalk:"#f0ebe1",brick:"#8a4a34",whitebrick:"#e9e6df",concrete:"#8e8c88",timber:"#cdb48c",travertine:"#e3d8c2"};
+  const fixed={leaf:"#27421f",ashlar:"#7d7a72",sandstone:"#c9a979",white:"#eeece7",chalk:"#f0ebe1",brick:"#8a4a34",whitebrick:"#e9e6df",concrete:"#8e8c88",timber:"#cdb48c",travertine:"#e3d8c2"};
   g.fillStyle=fixed[kind]||col;g.fillRect(0,0,512,512);
   if(kind==="damask"){const dk=shade(col,-.09),lt=shade(col,.045);
    const motif=(cx,cy,s,fill)=>{g.save();g.translate(cx,cy);g.scale(s,s);g.fillStyle=fill;for(const m of [1,-1]){g.save();g.scale(m,1);g.beginPath();g.moveTo(0,-110);g.bezierCurveTo(40,-90,70,-40,30,0);g.bezierCurveTo(70,30,60,80,0,110);g.bezierCurveTo(20,60,10,30,0,20);g.closePath();g.fill();g.beginPath();g.ellipse(55,-55,14,26,.6,0,7);g.fill();g.beginPath();g.ellipse(48,62,10,20,-.5,0,7);g.fill();g.restore()}g.beginPath();g.ellipse(0,0,14,30,0,0,7);g.fill();g.restore()};
@@ -2960,6 +3004,15 @@ function floorTex(kind,hex){if(kind==="brickherring")kind="herring";if(kind==="t
   else if(kind==="concrete"){const bh=512/10;for(let r=0;r<10;r++){const v=rnd(-14,14);g.fillStyle=`rgba(${v>0?255:0},${v>0?255:0},${v>0?255:0},${Math.abs(v)/255*1.4})`;g.fillRect(0,r*bh,512,bh);g.fillStyle="rgba(30,28,26,.45)";g.fillRect(0,r*bh,512,2);for(let k=0;k<18;k++){g.strokeStyle=`rgba(0,0,0,${rnd(.03,.09)})`;g.lineWidth=rnd(.5,1.4);const y=r*bh+rnd(4,bh-4);g.beginPath();g.moveTo(0,y);g.bezierCurveTo(170,y+rnd(-3,3),340,y+rnd(-3,3),512,y+rnd(-2,2));g.stroke()}}
    for(const x of [128,384])for(const y of [bh*2.5,bh*7.5]){g.fillStyle="rgba(20,18,16,.55)";g.beginPath();g.arc(x,y,6,0,7);g.fill();g.fillStyle="rgba(255,255,255,.1)";g.beginPath();g.arc(x-1,y-1,3,0,7);g.fill()}
    for(let i=0;i<50;i++){const r=g.createRadialGradient(rnd(0,512),rnd(0,512),0,rnd(0,512),rnd(0,512),rnd(40,160));r.addColorStop(0,`rgba(${Math.random()<.5?0:255},0,0,0)`);r.addColorStop(.5,`rgba(0,0,0,${rnd(0,.05)})`);r.addColorStop(1,"rgba(0,0,0,0)");g.fillStyle=r;g.fillRect(0,0,512,512)}noise(g,512,512,.08,24000)}
+  else if(kind==="leaf"){const cols=[[92,40,13],[100,42,18],[108,44,22],[118,40,26],[96,50,30],[84,52,34]];
+   const leaf=(x,y,r,a,fill)=>{g.save();g.translate(x,y);g.rotate(a);g.fillStyle=fill;g.beginPath();g.ellipse(0,0,r,r*.46,0,0,7);g.fill();g.strokeStyle="rgba(0,0,0,.25)";g.lineWidth=.8;g.beginPath();g.moveTo(-r,0);g.lineTo(r,0);g.stroke();g.restore()};
+   for(let layer=0;layer<cols.length;layer++){const n=layer===0?500:420;for(let i=0;i<n;i++){const x=rnd(0,512),y=rnd(0,512),r=rnd(12,24),a=rnd(0,6.3),c=cols[layer],fill=`hsl(${c[0]+rnd(-8,8)},${c[1]+rnd(-8,8)}%,${c[2]+rnd(-4,5)}%)`;for(const ox of [0,-512,512])for(const oy of [0,-512,512])if(x+ox>-30&&x+ox<542&&y+oy>-30&&y+oy<542)leaf(x+ox,y+oy,r,a,fill)}}
+   for(let i=0;i<22;i++){const x=rnd(10,500),y=rnd(10,500);g.fillStyle=["#f4efe0","#f3d36b","#e9a0b4"][i%3];g.beginPath();g.arc(x,y,rnd(2.5,4),0,7);g.fill()}noise(g,512,512,.05,9000)}
+  else if(kind==="ashlar"){const rows=[0,60,120,190,250,320,380,440];g.fillStyle="#4b4842";g.fillRect(0,0,512,512);
+   for(let r=0;r<rows.length;r++){const y0=rows[r],y1=r<rows.length-1?rows[r+1]:512,off=(r*97)%170;let x=-off;while(x<512){const w=rnd(90,190),hh=rnd(38,48)+(y1-y0)*0+0,l=rnd(40,56),hue=rnd(28,48);g.fillStyle=`hsl(${hue},${rnd(5,13)}%,${l}%)`;g.fillRect(x+2.5,y0+2.5,w-5,y1-y0-5);const gr=g.createLinearGradient(0,y0,0,y1);gr.addColorStop(0,"rgba(255,255,255,.09)");gr.addColorStop(1,"rgba(0,0,0,.14)");g.fillStyle=gr;g.fillRect(x+2.5,y0+2.5,w-5,y1-y0-5);for(let k=0;k<4;k++){{const v=Math.random()<.5?0:255;g.fillStyle=`rgba(${v},${v},${v},${rnd(.02,.07)})`}g.beginPath();g.ellipse(x+rnd(8,w-8),y0+rnd(6,y1-y0-6),rnd(8,34),rnd(4,12),rnd(0,3),0,7);g.fill()}x+=w}}
+   for(let i=0;i<14;i++){g.strokeStyle=`rgba(20,16,12,${rnd(.12,.3)})`;g.lineWidth=rnd(.6,1.6);g.beginPath();let cx=rnd(0,512),cy=rnd(0,512);g.moveTo(cx,cy);for(let k=0;k<5;k++){cx+=rnd(-14,14);cy+=rnd(6,22);g.lineTo(cx,cy)}g.stroke()}noise(g,512,512,.09,22000)}
+  else if(kind==="sandstone"){const bh=64;for(let r=0;r<8;r++){const y0=r*bh,off=r%2?128:0;for(let x=-256;x<512;x+=256){const l=rnd(56,66),hue=rnd(32,40);g.fillStyle=`hsl(${hue},${rnd(38,50)}%,${l}%)`;g.fillRect(x+off+2,y0+2,252,bh-4);for(let k=0;k<7;k++){g.strokeStyle=`rgba(${Math.random()<.5?"120,80,40":"255,235,200"},${rnd(.04,.1)})`;g.lineWidth=rnd(1,3);const yy=y0+rnd(6,bh-6);g.beginPath();g.moveTo(x+off+2,yy);g.bezierCurveTo(x+off+80,yy+rnd(-4,4),x+off+170,yy+rnd(-4,4),x+off+254,yy+rnd(-3,3));g.stroke()}}}
+   g.strokeStyle="rgba(90,60,30,.35)";g.lineWidth=2.5;for(let r=0;r<=8;r++){g.beginPath();g.moveTo(0,r*bh);g.lineTo(512,r*bh);g.stroke();const off=r%2?128:0;for(let x=off;x<=512;x+=256){g.beginPath();g.moveTo(x,r*bh);g.lineTo(x,r*bh+bh);g.stroke()}}noise(g,512,512,.08,26000)}
   else if(kind==="timber"){const nb=14,bw=512/nb;for(let i=0;i<nb;i++){g.fillStyle=`hsl(${rnd(30,38)},${rnd(34,46)}%,${rnd(58,72)}%)`;g.fillRect(i*bw,0,bw,512);for(let k=0;k<12;k++){g.strokeStyle=`rgba(90,60,30,${rnd(.05,.16)})`;g.lineWidth=rnd(.5,1.4);const x=i*bw+rnd(2,bw-2);g.beginPath();g.moveTo(x,0);g.bezierCurveTo(x+rnd(-3,3),170,x+rnd(-3,3),340,x+rnd(-2,2),512);g.stroke()}g.fillStyle="rgba(60,40,20,.4)";g.fillRect(i*bw,0,1.5,512)}noise(g,512,512,.04,9000)}
   else{noise(g,512,512,kind==="white"||kind==="chalk"?.025:.05,16000);for(let i=0;i<40;i++){const r=g.createRadialGradient(rnd(0,512),rnd(0,512),0,rnd(0,512),rnd(0,512),rnd(40,160));r.addColorStop(0,`rgba(${Math.random()<.5?0:255},${0},${0},0)`);r.addColorStop(.5,`rgba(0,0,0,${rnd(0,.03)})`);r.addColorStop(1,"rgba(0,0,0,0)");g.fillStyle=r;g.fillRect(0,0,512,512)}}
   const t=tex(c);return TX[key]=t}
@@ -2974,7 +3027,7 @@ function floorTex(kind,hex){if(kind==="brickherring")kind="herring";if(kind==="t
  function blobTex(){if(TX.blob)return TX.blob;const c=cnv(128,128),g=c.getContext("2d"),r=g.createRadialGradient(64,64,10,64,64,64);r.addColorStop(0,"rgba(0,0,0,.55)");r.addColorStop(1,"rgba(0,0,0,0)");g.fillStyle=r;g.fillRect(0,0,128,128);return TX.blob=new THREE.CanvasTexture(c)}
  function washTex(){if(TX.wash)return TX.wash;const c=cnv(128,128),g=c.getContext("2d"),r=g.createRadialGradient(64,40,4,64,64,64);r.addColorStop(0,"rgba(255,236,205,1)");r.addColorStop(.55,"rgba(255,230,195,.35)");r.addColorStop(1,"rgba(255,230,195,0)");g.fillStyle=r;g.fillRect(0,0,128,128);return TX.wash=new THREE.CanvasTexture(c)}
  // ---------- HDRI lighting (Poly Haven, CC0): reflections and fill light per style ----------
- const HDRS={ng:"ballroom",louvre:"vestibule",frick:"combination_room",eclectic:"reading_room",modern:"small_empty_room_1",contemporary:"sculpture_exhibition",scandinavian:"st_fagans_interior",industrial:"empty_warehouse_01",brutalist:"paul_lobe_haus",glade:"misty_pines",snowglade:"snowy_forest_path_01",rainglade:"rainforest_trail",oldhall:"old_hall",metro:"metro_vijzelgracht",powerplant:"peppermint_powerplant",cloister:"bellapais_abbey_cloister"},HE={};
+ const HDRS={ng:"ballroom",louvre:"vestibule",frick:"combination_room",eclectic:"reading_room",modern:"small_empty_room_1",contemporary:"sculpture_exhibition",scandinavian:"st_fagans_interior",industrial:"empty_warehouse_01",brutalist:"paul_lobe_haus",glade:"misty_pines",snowglade:"snowy_forest_path_01",rainglade:"rainforest_trail",oldhall:"old_hall",metro:"metro_vijzelgracht",powerplant:"peppermint_powerplant",cloister:"bellapais_abbey_cloister",forest:"misty_pines",crypt:"old_hall",desert:"bellapais_abbey_cloister"},HE={};
  function useEnv(style){const n=HDRS[style],sc=scene;if(!n||!THREE.RGBELoader){ENV=ENV0;return}
   const apply=t=>{if(!t||sc!==scene)return;ENV=t;scene.environment=t;scene.traverse(o=>{const ms=[].concat(o.material||[]);for(const m of ms)if(m&&"envMap"in m&&m.envMap!==undefined&&!m.isMeshBasicMaterial&&!m.isShaderMaterial){m.envMap=t;if(m.userData.ei0===undefined)m.userData.ei0=m.envMapIntensity;if(m.metalness<.5)m.envMapIntensity=m.userData.ei0*.8;m.needsUpdate=true}})};
   if(HE[n]){if(HE[n].then)HE[n].then(apply);else apply(HE[n]);return}
@@ -3010,7 +3063,7 @@ function floorTex(kind,hex){if(kind==="brickherring")kind="herring";if(kind==="t
  const carpetKey=hex=>{const n=parseInt((hex||"#5b2326").slice(1),16),r=n>>16&255,g=n>>8&255,b=n&255;return r>=g&&r>=b?"carpetR":g>=b?"carpetG":"carpetB"};
  // ---------- materials ----------
  // floors: [roughness, clearcoat, tile size in metres, bump scale]
- const FLR={terracotta:[.4,.2,2.4,.3],brickherring:[.5,0,2,.4],concrete:[.6,0,4,.25],polished:[.2,.6,4,.1],slab:[.6,0,6,.25],chevron:[.34,.25,2.4,.4],herring:[.32,.3,2.4,.4],checker:[.12,.8,2.4,.15],terrazzo:[.22,.5,3,.3],encaustic:[.4,.2,2.4,.3],carpet:[1,0,3,.8],oak:[.5,0,3,.4],travertine:[.35,.4,2,.2],terrazzo2:[.22,.5,1.6,.3],marble:[.12,.8,2,.1],marble2:[.12,.8,2,.1],zigzag:[.34,.25,1.4,.3],boards:[.36,.15,3,.5],darkboards:[.34,.25,3,.5]};
+ const FLR={terracotta:[.4,.2,2.4,.3],brickherring:[.5,0,2,.4],concrete:[.6,0,4,.25],polished:[.2,.6,4,.1],slab:[.6,0,6,.25],chevron:[.34,.25,2.4,.4],herring:[.32,.3,2.4,.4],checker:[.12,.8,2.4,.15],terrazzo:[.22,.5,3,.3],encaustic:[.4,.2,2.4,.3],carpet:[1,0,3,.8],oak:[.5,0,3,.4],travertine:[.35,.4,2,.2],terrazzo2:[.22,.5,1.6,.3],marble:[.12,.8,2,.1],marble2:[.12,.8,2,.1],zigzag:[.34,.25,1.4,.3],boards:[.36,.15,3,.5],darkboards:[.34,.25,3,.5],moss:[.95,0,3,.9],flags:[.55,.05,2.4,.7]};
  const std=(o)=>new THREE.MeshStandardMaterial(Object.assign({envMap:ENV,envMapIntensity:1},o));
  // open-air styles are built by outdoor.js; without it they fall back to a plain indoor room
  const OUT=window.GMOutdoor?GMOutdoor({THREE,std,loader,aniso,coarse,blobTex:()=>blobTex()}):null,isOut=S=>!!(OUT&&S&&S.outdoor);
@@ -3039,6 +3092,15 @@ function floorTex(kind,hex){if(kind==="brickherring")kind="herring";if(kind==="t
   for(const [l,sz,wt,col,y] of L.out){g.font=`${wt} ${sz}px ${F}`;g.fillStyle=col;g.fillText(l,centre?(c.width-g.measureText(l).width)/2:pad,y)}
   const t=new THREE.CanvasTexture(c);t.encoding=THREE.sRGBEncoding;t.anisotropy=8;
   return new THREE.Mesh(new THREE.PlaneGeometry(w,h),new THREE.MeshBasicMaterial({map:t,transparent:true,toneMapped:false}))}
+ // a sign card: an opaque, contrasting plaque with a gilt edge. Each line shrinks (and wraps) together until the whole text fits, so a long room name is never cut off.
+ function plaquePlane(lines,w,h,S,C){const c=cnv(Math.round(w*S),Math.round(h*S)),g=c.getContext("2d"),F='"Instrument Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif',pad=S*.1,lim=c.width-2*pad;
+  const lay=k=>{const out=[];let tot=0,bad=false;for(const [t,sz,wt,ck] of lines){const f=Math.round(sz*k);g.font=`${wt} ${f}px ${F}`;let line="";const ls=[];for(const wd of String(t).split(" ")){const test=line?line+" "+wd:wd;if(g.measureText(test).width>lim&&line){ls.push(line);line=wd}else line=test}ls.push(line);for(const l of ls)if(g.measureText(l).width>lim)bad=true;out.push({ls,f,wt,ck});tot+=ls.length*f*1.16+f*.3}return{out,tot,bad}};
+  let k=1.25,L=lay(k);while((L.bad||L.tot>c.height-2*pad*.8)&&k>.3){k-=.04;L=lay(k)}
+  g.fillStyle=C.bg;g.fillRect(0,0,c.width,c.height);g.strokeStyle="#c9a24a";g.lineWidth=Math.max(3,S*.022);g.strokeRect(g.lineWidth*1.6,g.lineWidth*1.6,c.width-g.lineWidth*3.2,c.height-g.lineWidth*3.2);
+  g.textBaseline="top";g.textAlign="center";let y=(c.height-L.tot)/2+L.out[0].f*.08;for(const o of L.out){g.font=`${o.wt} ${o.f}px ${F}`;g.fillStyle=C[o.ck];for(const l of o.ls){g.fillText(l,c.width/2,y);y+=o.f*1.16}y+=o.f*.3}
+  const t=new THREE.CanvasTexture(c);t.encoding=THREE.sRGBEncoding;t.anisotropy=8;
+  try{if(document.fonts&&!document.fonts.check('700 20px "Instrument Sans"'))document.fonts.load('700 20px "Instrument Sans"').then(()=>{let kk=1.25,LL=lay(kk);while((LL.bad||LL.tot>c.height-2*pad*.8)&&kk>.3){kk-=.04;LL=lay(kk)}g.clearRect(0,0,c.width,c.height);g.fillStyle=C.bg;g.fillRect(0,0,c.width,c.height);g.strokeRect(g.lineWidth*1.6,g.lineWidth*1.6,c.width-g.lineWidth*3.2,c.height-g.lineWidth*3.2);g.textBaseline="top";g.textAlign="center";let yy=(c.height-LL.tot)/2+LL.out[0].f*.08;for(const o of LL.out){g.font=`${o.wt} ${o.f}px ${F}`;g.fillStyle=C[o.ck];for(const l of o.ls){g.fillText(l,c.width/2,yy);yy+=o.f*1.16}yy+=o.f*.3}t.needsUpdate=true}).catch(()=>{})}catch(e){}
+  return new THREE.Mesh(new THREE.PlaneGeometry(w,h),new THREE.MeshBasicMaterial({map:t,toneMapped:false}))}
  // wall label colours: a contrasting card, dark on light walls and light on dark walls
  let CURCOL="#6e2024";
  function labelCols(){const light=ST.wl!==undefined?ST.wl>.5:lumH(CURCOL)>.5;return light?{bg:"#1a1713",t:"#fff9ec",a:"#f0d58f",d:"#ddd0b8"}:{bg:"#fbf8f0",t:"#120d07",a:"#5e4010",d:"#3d3225"}}
@@ -3249,8 +3311,8 @@ function floorTex(kind,hex){if(kind==="brickherring")kind="herring";if(kind==="t
   if(!gl){
   const wph=({concrete:"wconcrete",plaster:"wplaster",chalk:"wchalk",brick:"wbrick",oldbrick:"woldbrick",plasterbrick:"wplasterbrick",white:"wwhite",timber:"wtimber",travertine:"wtravertine",stucco:"wstucco",stuccob:"wstuccob",stuccog:"wstuccog",stone:"wstone",felt:"wfelt",linen:"wlinen",paperA:"wpaperA",paperB:"wpaperB"})[ST.wall];
   const wt=wallTex(ST.wall,col),wm=std({map:wt,roughness:ST.wall==="paint"?.5:ST.wall==="damask"?.78:ST.wall==="timber"?.6:.92,envMapIntensity:ST.wall==="paint"?.7:.55});wm.userData.own=1;
-  {const tile=wph?PHOTO[wph].tile:({damask:.7,fabric:1.2,paper:1.4,concrete:3,brick:2,oldbrick:2,whitebrick:2,plasterbrick:2,timber:2,travertine:2,paint:2.4})[ST.wall]||2;UVK=1/tile;
-  const bs=({brick:1.1,oldbrick:1.1,whitebrick:.9,plasterbrick:.9,concrete:.3,timber:.7,damask:.5,fabric:.6,paper:.5,plaster:.5,paint:.05})[ST.wall];if(bs){wm.bumpMap=wt;wm.bumpScale=bs}
+  {const tile=wph?PHOTO[wph].tile:({damask:.7,fabric:1.2,paper:1.4,concrete:3,brick:2,oldbrick:2,whitebrick:2,plasterbrick:2,timber:2,travertine:2,paint:2.4,leaf:2.2,ashlar:2.4,sandstone:2.4})[ST.wall]||2;UVK=1/tile;
+  const bs=({brick:1.1,oldbrick:1.1,whitebrick:.9,plasterbrick:.9,concrete:.3,timber:.7,damask:.5,fabric:.6,paper:.5,plaster:.5,paint:.05,leaf:.9,ashlar:.7,sandstone:.45})[ST.wall];if(bs){wm.bumpMap=wt;wm.bumpScale=bs}
   if(wph)usePhoto(wm,wph,col)}
   const WN=[];if(Rm&&Rm.win&&H>=3.2&&D>=5){const n=Math.max(1,Math.floor(D/4.2)),gap=D/n,wy=H-1.5,wh=1.05;for(let i=0;i<n;i++)WN.push([-D/2+gap*(i+.5),wy,1.3,wh])}
   const winOk=(sd,wx)=>!turn||sd!==dsd||Math.abs((sd<0?cz-wx:wx+cz)-zd)>DOOR/2+.9;
@@ -3318,19 +3380,24 @@ function floorTex(kind,hex){if(kind==="brickherring")kind="herring";if(kind==="t
   const c=Rm.items.filter(id=>BY[id]).length;
   const lightW=ST.wl!==undefined?ST.wl>.5:lum(col)>.5,ink=lightW?"#1d1710":"#f2eee6",sub=lightW?"#3b3125":"#e2d9c8",acc=lightW?"#7a5a1c":"#d4ab55";
   const isS=id=>BY[id]&&BY[id].ty==="Sculpture",ns=Rm.items.filter(isS).length,np=c-ns,cnt=[np?`${np} ${wkN(Rm.items.filter(id=>!isS(id)),np)}`:"",ns?`${ns} sculpture${ns>1?"s":""}`:""].filter(Boolean).join(" · ");
-  const wt2=textPlane([[`Room ${k+1}`,62,"600",acc],[Rm.name||`Room ${k+1}`,118,"600",ink]],3.4,.75,400,undefined,true);wt2.material.userData.own=1;wt2.material.userData.ownMap=1;
-  // a sign never overlaps a painting: try the preferred spot, then other heights, sizes and positions along the wall
-  const placeSign=(pl,bw,bh,wallK,xOf,rects,pref)=>{const hit=(cx,cy,w,h)=>rects.some(r=>cx+w/2>r.x0&&cx-w/2<r.x1&&cy+h/2>r.y0&&cy-h/2<r.y1),okc=(cx,cy,sc)=>{const w=bw*sc,h=bh*sc;return Math.abs(cx)+w/2<WD/2-.12&&cy+h/2<H-.06&&cy-h/2>.2&&!hit(cx,cy,w,h)};
-   const cands=[pref];for(const sc of [pref[2],.45,.4,.35,.3])for(const y of [pref[1],2.2,H-.4,H-.75,1.1])for(let x=0;x<=WD/2-.5;x+=.2)for(const sg of(x?[1,-1]:[1]))cands.push([sg*x,y,sc]);
-   const c=cands.find(q=>okc(q[0],q[1],q[2]))||pref;pl.scale.setScalar(c[2]);pl.position.x=c[0];pl.position.y=c[1]};
-  {const eT=lay.items.filter(x=>x.wall==="E").reduce((a,x)=>Math.max(a,x.y+OH(x.dm)/2),0),rE=lay.items.filter(x=>x.wall==="E").map(x=>({x0:x.u-WD/2-OW(x.dm)/2-.15,x1:x.u-WD/2+OW(x.dm)/2+.15,y0:x.y-OH(x.dm)/2-.15,y1:x.y+OH(x.dm)/2+.15}));
-   if(!last&&!turn)rE.push({x0:-ST.door/2-.25,x1:ST.door/2+.25,y0:0,y1:ST.doorH+.15});
-   wt2.position.z=z1+.212;
-   const gapLo=ST.doorH+.18,gapHi=H-.28,hs=Math.min(String(Rm.name||"").length>20?.6:.5,Math.max(.3,(gapHi-gapLo-.04)/.75)),pref=(!last&&!turn)?[0,(gapLo+gapHi)/2,hs]:!eT?[0,2.2,.7]:(eT+.65<H-.1)?[0,Math.min(H-.35,eT+.4),hs]:[WD/2-1.1,2.2,hs];
-   placeSign(wt2,3.4,.75,"E",null,rE,pref)}
-  scene.add(wt2);if(gl){if(!last&&!turn&&Math.abs(wt2.position.x)<.01&&wt2.position.y>ST.doorH)wt2.scale.multiplyScalar(1.35);gl.sign("E",wt2.position.x,wt2.position.y,3.4*wt2.scale.x,.75*wt2.scale.y)}
+  const SGC=labelCols();
+  // A sign is an opaque card. It tries several widths and shapes, largest first, and takes the first one that sits clear of every painting, label, text box, doorway, column and the wall trim.
+  const placeSign=(mk,ws,rects,pref)=>{const band=ST.dado?[{x0:-WD/2,x1:WD/2,y0:0,y1:1.34}]:[];rects=rects.concat(band);
+   const hit=(cx,cy,w,h)=>rects.some(r=>cx+w/2>r.x0&&cx-w/2<r.x1&&cy+h/2>r.y0&&cy-h/2<r.y1),okc=(cx,cy,w,h)=>Math.abs(cx)+w/2<WD/2-.12&&cy+h/2<H-(ST.plain?.12:.22)&&cy-h/2>.2&&!hit(cx,cy,w,h);
+   const shapes=[];for(const w of ws)for(const r of [7.5,2.9,1.9,1.3,1])shapes.push([w,w/r]);shapes.sort((p,q)=>q[0]*q[1]-p[0]*p[1]);
+   const ys=[pref[1],2.2,2.5,H-.5,H-.9,1.7,1.1];let pick=null;
+   for(const [w,h] of shapes){if(w<ws[ws.length-1])continue;for(const y of ys)for(let x=0;x<=WD/2-.5&&!pick;x+=.15)for(const sg of(x?[1,-1]:[1]))if(okc(sg*x,y,w,h)){pick=[sg*x,y,w,h];break}if(pick)break}
+   if(!pick){const w=ws[ws.length-1];pick=[pref[0],pref[1],w,w/2.9]}
+   const m=mk(pick[2],pick[3]);m.position.x=pick[0];m.position.y=pick[1];m.material.userData.own=1;m.material.userData.ownMap=1;m.userData.pw=pick[2];m.userData.ph=pick[3];return m};
+  {const LX=lay.lab?LGAP+LBL:0,eT=lay.items.filter(x=>x.wall==="E").reduce((a,x)=>Math.max(a,x.y+OH(x.dm)/2),0),rE=lay.items.filter(x=>x.wall==="E").map(x=>({x0:x.u-WD/2-OW(x.dm)/2-.15,x1:x.u-WD/2+OW(x.dm)/2+.15+LX,y0:x.y-OH(x.dm)/2-.15,y1:x.y+OH(x.dm)/2+.15})).concat((lay.tbs||[]).filter(b=>b.wall==="E").map(b=>({x0:b.u-WD/2-b.w/2-.15,x1:b.u-WD/2+b.w/2+.15,y0:b.y-b.h/2-.15,y1:b.y+b.h/2+.15})));
+   if(!last&&!turn)rE.push({x0:-ST.door/2-(ST.columns?.95:.25),x1:ST.door/2+(ST.columns?.95:.25),y0:0,y1:ST.doorH+(ST.arch?.35:ST.doorcase?.4:.15)});
+   const pref=(!last&&!turn)?[0,Math.min(H-.3,ST.doorH+(ST.arch?.35:ST.doorcase?.4:.15)+.4),1]:!eT?[0,2.2,1]:(eT+.65<H-.1)?[0,Math.min(H-.35,eT+.4),1]:[WD/2-1.1,2.2,1];
+   const wt2=placeSign((w,h)=>plaquePlane(w/h>4?[[`Room ${k+1}  \u00b7  ${Rm.name||`Room ${k+1}`}`,150,"700","t"]]:[[`Room ${k+1}`,60,"600","a"],[Rm.name||`Room ${k+1}`,140,"700","t"]],w,h,Math.round(1040/w),SGC),[4.4,3.4,2.6,2.2,1.8,1.5,1.2,1],rE,pref);
+   wt2.position.z=z1+.212;scene.add(wt2);if(gl)gl.sign("E",wt2.position.x,wt2.position.y,wt2.userData.pw,wt2.userData.ph)}
   if(first){const ded=[gal.title||"A gallery",gal.forN?`For ${gal.forN}`:"",gal.fromN?`From ${gal.fromN}`:"",gal.ded||""].filter(Boolean);
-   const dt=textPlane([[ded[0],96,"600",ink],...ded.slice(1).map(t=>[t,60,"400",acc])],3.2,1.6,400);dt.material.userData.own=1;dt.material.userData.ownMap=1;dt.position.z=z0-.212;dt.rotation.y=Math.PI;placeSign(dt,3.2,1.6,"F",null,lay.items.filter(x=>x.wall==="F").map(x=>({x0:WD/2-x.u-OW(x.dm)/2-.15,x1:WD/2-x.u+OW(x.dm)/2+.15,y0:x.y-OH(x.dm)/2-.15,y1:x.y+OH(x.dm)/2+.15})),[0,Math.min(H-.7,2.3),.7]);scene.add(dt);if(gl)gl.sign("F",dt.position.x,dt.position.y,3.2*dt.scale.x,1.6*dt.scale.y)}
+   const rF=lay.items.filter(x=>x.wall==="F").map(x=>({x0:WD/2-x.u-OW(x.dm)/2-.15-(lay.lab?LGAP+LBL:0),x1:WD/2-x.u+OW(x.dm)/2+.15,y0:x.y-OH(x.dm)/2-.15,y1:x.y+OH(x.dm)/2+.15})).concat((lay.tbs||[]).filter(b=>b.wall==="F").map(b=>({x0:WD/2-b.u-b.w/2-.15,x1:WD/2-b.u+b.w/2+.15,y0:b.y-b.h/2-.15,y1:b.y+b.h/2+.15})));
+   const dt=placeSign((w,h)=>plaquePlane([[ded[0],130,"700","t"],...ded.slice(1).map(t=>[t,60,"500","a"])],w,h,Math.round(1200/w),SGC),[2.8,2.4,2,1.6,1.3],rF,[0,Math.min(H-.7,2.3),1]);
+   dt.position.z=z0-.212;dt.rotation.y=Math.PI;scene.add(dt);if(gl)gl.sign("F",dt.position.x,dt.position.y,dt.userData.pw,dt.userData.ph)}
   if(gl)gl.done();
  }
  function hgradTex(){if(TX.hg)return TX.hg;const c=cnv(128,4),g=c.getContext("2d"),r=g.createLinearGradient(0,0,128,0);r.addColorStop(0,"#fff");r.addColorStop(1,"#000");g.fillStyle=r;g.fillRect(0,0,128,4);return TX.hg=new THREE.CanvasTexture(c)}
@@ -3345,7 +3412,7 @@ function floorTex(kind,hex){if(kind==="brickherring")kind="herring";if(kind==="t
   if(ST.arch){const a=new THREE.Mesh(new THREE.TorusGeometry(DOOR/2+.08,.08,8,32,Math.PI),marble);a.position.set(0,ST.doorH-DOOR/2,face+inw*.04);scene.add(a)}
   const th=std({color:/concrete|polished|slab/.test(ST.floor)?"#9a9894":"#d9d2c4",roughness:.3});th.userData.own=1;box(DOOR,.012,.4,th,0,.006,zw)}
  function ceiling(cz,D,H,col){
-  const cm=std({color:ST.plain?"#eceae6":"#ddd5c4",roughness:.95,side:THREE.DoubleSide,envMapIntensity:.4});cm.userData.own=1;cm.emissive.set(ST.plain?"#e4e0d8":"#d8d0c0");cm.emissiveIntensity=.42;
+  const cm=std({color:ST.plain?"#eceae6":"#ddd5c4",roughness:.95,side:THREE.DoubleSide,envMapIntensity:.4});cm.userData.own=1;cm.emissive.set(ST.ceilCol||(ST.plain?"#e4e0d8":"#d8d0c0"));cm.emissiveIntensity=ST.ceilCol?.34:.42;if(ST.ceilCol)cm.color.set(ST.ceilCol);
   if(ST.ceil==="vault"){const r=WD/2+.2,g=new THREE.CylinderGeometry(r,r,D,48,1,true,Math.PI/2,Math.PI);const v=new THREE.Mesh(g,cm);v.rotation.x=Math.PI/2;v.position.set(0,H,cz);scene.add(v);for(const [zz,ry] of [[cz-D/2+.01,0],[cz+D/2-.01,Math.PI]]){const lu=new THREE.Mesh(new THREE.CircleGeometry(r,48,0,Math.PI),cm);lu.position.set(0,H,zz);lu.rotation.y=ry;scene.add(lu)}
    const sg=new THREE.CylinderGeometry(r-.03,r-.03,D*.82,16,1,true,Math.PI-.24,.48),sm=new THREE.MeshBasicMaterial({map:gridTex().clone(),side:THREE.DoubleSide,color:"#fff6e6"});sm.userData.own=1;sm.map.needsUpdate=true;sm.map.wrapS=sm.map.wrapT=THREE.RepeatWrapping;sm.map.repeat.set(3,D*.82/1.2);const sk=new THREE.Mesh(sg,sm);sk.rotation.x=Math.PI/2;sk.position.set(0,H,cz);scene.add(sk);
    for(const s of [-1,1])box(.12,.18,D,giltM,s*(WD/2-.04),H+.02,cz)}
@@ -3365,6 +3432,12 @@ function floorTex(kind,hex){if(kind==="brickherring")kind="herring";if(kind==="t
    const nz=Math.max(2,Math.round(D/2.4)),nx=Math.max(2,Math.round(WD/2.4)),dz=D/nz,dx=WD/nx;
    for(let i=0;i<=nz;i++)box(WD,.46,.3,cc,0,H-.23,cz-D/2+i*dz);for(let j=0;j<=nx;j++)box(.3,.46,D,cc,-WD/2+j*dx,H-.23,cz);
    for(let i=0;i<nz;i++)for(let j=0;j<nx;j++){const p=add(new THREE.PlaneGeometry(Math.min(1,dx-.5),Math.min(1,dz-.5)),glow,-WD/2+(j+.5)*dx,H-.02,cz-D/2+(i+.5)*dz);p.rotation.x=Math.PI/2}}
+  else if(ST.ceil==="canopy"){const own=o=>{const m=std(o);m.userData.own=1;return m};
+   const sky=new THREE.MeshBasicMaterial({color:"#e8f4ff",side:THREE.DoubleSide});sky.userData.own=1;const sp=add(new THREE.PlaneGeometry(WD+.6,D),sky,0,H+.05,cz);sp.rotation.x=Math.PI/2;
+   const cc=cnv(512,512),cg=cc.getContext("2d");for(let i=0;i<900;i++){const x=rnd(0,512),y=rnd(0,512),r=rnd(14,30),a=rnd(0,6.3);for(const ox of [0,-512,512])for(const oy of [0,-512,512])if(x+ox>-40&&x+ox<552&&y+oy>-40&&y+oy<552){cg.save();cg.translate(x+ox,y+oy);cg.rotate(a);cg.fillStyle=`hsl(${rnd(88,125)},${rnd(38,55)}%,${rnd(14,34)}%)`;cg.beginPath();cg.ellipse(0,0,r,r*.45,0,0,7);cg.fill();cg.restore()}}
+   const ct=new THREE.CanvasTexture(cc);ct.wrapS=ct.wrapT=THREE.RepeatWrapping;ct.repeat.set(Math.max(1,WD/2.6),Math.max(1,D/2.6));ct.encoding=THREE.sRGBEncoding;
+   const cm2=new THREE.MeshBasicMaterial({map:ct,side:THREE.DoubleSide,alphaTest:.5,color:"#cfe2b8"});cm2.userData.own=1;cm2.userData.ownMap=1;const cp=add(new THREE.PlaneGeometry(WD+.4,D),cm2,0,H,cz);cp.rotation.x=Math.PI/2;
+   const lm=own({color:"#fff3dc",emissive:"#ffe2a8",emissiveIntensity:.9,roughness:.9});for(let z=cz-D/2+1.6;z<cz+D/2-.8;z+=3.2)add(new THREE.SphereGeometry(.09,12,10),lm,rnd(-1,1),H-1.2,z)}
   else if(ST.ceil==="slats"){const own=o=>{const m=std(o);m.userData.own=1;return m},wd=own({color:"#c9ad82",roughness:.6}),bk=own({color:"#f4f1ea",roughness:.9}),lm=own({color:"#fff3dc",emissive:"#ffe9c4",emissiveIntensity:.45,roughness:.9});
    const top=add(new THREE.PlaneGeometry(WD+.4,D),bk,0,H,cz);top.rotation.x=Math.PI/2;
    for(let x=-WD/2+.1;x<WD/2;x+=.14)box(.06,.08,D-.1,wd,x,H-.04,cz);
@@ -3662,13 +3735,13 @@ function openGame(id,preset){if(!NOTESOK){whenNotes().then(()=>openGame(id,prese
 $("gList").addEventListener("click",e=>{const b=e.target.closest("[data-g]");if(b)openGame(b.dataset.g)});
 // ----- jigsaw -----
 // Every painting in the library can be played (the only exclusions are Safe search works while Safe search is on, and the sample school's pupil pictures).
-const JCOUNTS=[12,24,48,100,150,200,300,500,750,1000],JKEY="gm-jig-v2";
+const JCOUNTS=[12,24,48,100,150,200,300,500,750,1000],JKEY="gm-jig-v3";
 const jigLoad=()=>{try{return JSON.parse(localStorage.getItem(JKEY)||"{}")||{}}catch(e){return{}}};
 function jigSaveAll(o){try{const ks=Object.keys(o).sort((a,b)=>o[b].ts-o[a].ts).slice(0,6),n={};for(const k of ks)n[k]=o[k];localStorage.setItem(JKEY,JSON.stringify(n))}catch(e){}}
 const mulb=a=>()=>{a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
 let JIG=null;
 function jigStop(){if(JIG){JIG.stop();JIG=null}}
-GAMES.push({id:"jigsaw",icon:"🧩",title:"Jigsaw",blurb:"Any painting in the library, up to 1000 pieces. No timer: take your time.",open:jigSetup});
+GAMES.push({id:"jigsaw",icon:"🧩",title:"Jigsaw",blurb:"Any painting in the library, up to 1000 pieces. No timer, and your progress is saved so you can finish another day.",open:jigSetup});
 // pieces per puzzle for a picture's shape: roughly square pieces, whatever the proportions
 function jigGrid(n,ar){ar=Math.max(.05,Math.min(20,ar||1));let cols=Math.max(2,Math.round(Math.sqrt(n*ar))),rows=Math.max(2,Math.round(n/cols));return{cols,rows}}
 function jigSetup(host,preset){
@@ -3680,7 +3753,7 @@ function jigSetup(host,preset){
  <h3>2. How many pieces?</h3><div class="jrow"><input type="range" id="jN" min="0" max="${JCOUNTS.length-1}" step="1" value="3" aria-label="Number of pieces"><b id="jNv"></b></div>
  <label class="umck"><input type="checkbox" id="jHelp" checked> Helpful snapping: pieces click into the frame when close, and a faint outline shows where the picture goes</label>
  <div class="row" style="justify-content:flex-start"><button type="button" class="btn main" id="jGo" disabled>Start the puzzle</button></div>
- <p class="edhint">Loose pieces wait on the left. Drag them into the frame in the middle. The picture you are building is at the top right, and the space under it is a store for pieces you want to set aside, such as the edges. There is no timer, and your progress is saved in this browser.</p></div>`;
+ <p class="edhint">The frame is on the left. The original picture and the loose pieces are in the column on the right: drag the pieces into the frame. There is no timer. Your progress is saved automatically in this browser, so you can stop at any time and pick the puzzle up again from “Continue a puzzle” here.</p></div>`;
  // no search: the best-known paintings first (the site's own fame order, paintings only); with a search: every matching work, best known first
  const resAll=()=>{const t=norm(S.q).split(/\s+/).filter(Boolean);return LIB.filter(r=>jOK(r)&&(!S.mine||r.u)&&(t.length||S.mine||r.ty==="Paintings")&&t.every(w=>norm(r.s).includes(w))).sort((a,b)=>(a.fk??9e5)-(b.fk??9e5))};
  const showRes=()=>{const all=resAll(),l=all.slice(0,S.lim);$("jCount").textContent=all.length?`${S.q||S.mine?`${all.length} match${all.length===1?"":"es"}`:"The best-known paintings first"}${all.length>l.length?` · showing ${l.length} of ${all.length}`:""}`:"";
@@ -3699,8 +3772,8 @@ function jigSetup(host,preset){
 async function jigStart(id,n,helper,sv){
  jigStop();const r=BY[id],host=$("gPlay");
  host.innerHTML=`<div id="jPlay"><div id="jBar"><button type="button" class="btn" id="jBack2">← New puzzle</button><b id="jTitle">${esc(r.t)}</b><span id="jProg"></span><span class="jgap"></span>
- <button type="button" class="btn" id="jVFrame">Frame</button><button type="button" class="btn" id="jVLoose">Loose pieces</button><button type="button" class="btn" id="jVStore">Storage</button><button type="button" class="btn" id="jVAll">Everything</button>
- <button type="button" class="btn" id="jGhost">Ghost: off</button><button type="button" class="btn" id="jEdge" aria-pressed="false">Edge pieces only</button><button type="button" class="btn" id="jToStore">Edges to storage</button><button type="button" class="btn" id="jTidy">Tidy loose pieces</button></div>
+ <span id="jSv" aria-live="polite"></span>
+ <button type="button" class="btn" id="jGhost">Ghost: off</button><button type="button" class="btn" id="jEdge" aria-pressed="false">Edge pieces</button></div>
  <div id="jStage"><canvas id="jCv"></canvas><div id="jMsg">Cutting the pieces…</div></div></div>`;
  let img;try{const u=await imgURL(id);if(!u)throw 0;img=await new Promise((ok,no)=>{const i=new Image();i.onload=()=>ok(i);i.onerror=no;i.src=u})}catch(e){$("jMsg").innerHTML=`<p>The picture could not be loaded.</p><button type="button" class="btn" id="jBack2b">Back</button>`;$("jMsg").onclick=()=>{renderGames();openGame("jigsaw")};return}
  await new Promise(r=>setTimeout(r,30));
@@ -3724,24 +3797,19 @@ async function jigStart(id,n,helper,sv){
   P.push({r:rr,c:cc,x:0,y:0,g:0,path,bmp,edge:rr===0||cc===0||rr===rows-1||cc===cols-1})}
   if(N>150&&rr%2===1){$("jMsg").textContent=`Cutting the pieces… ${Math.round(100*(rr+1)/rows)}%`;await new Promise(r=>setTimeout(r,0))}}
  const cv=$("jCv"),ctx=cv.getContext("2d"),hc=document.createElement("canvas").getContext("2d"),stage=$("jStage");
- // ----- the table: loose pieces on the left, the frame in the middle, the picture at the top right with a store under it -----
- const narrow=stage.clientWidth<stage.clientHeight*1.05||ar>2.2,sw=cw*1.3,sh=ch*1.3,G=Math.max(cw,ch)*.7,PD=sw*.12,lh=Math.max(bw*.035,sh*.4),E=P.filter(p=>p.edge).length;
- let FX,FY,tray,stor,refR,world;
+ // ----- the table: the frame in one column; the original picture and the loose pieces in a second column of the same height (stacked on a narrow screen) -----
+ const narrow=sv&&sv.nw!==undefined?!!sv.nw:(stage.clientWidth<stage.clientHeight*1.05||ar>2.2),sw=cw*1.2,sh=ch*1.2,G=Math.max(cw,ch)*.7,PD=sw*.12,lh=Math.max(bw*.035,sh*.4);
+ let FX,FY,tray,refR,world;
  if(!narrow){
-  const rf=Math.max(2,Math.floor((bh-2*PD)/sh)),tc=Math.ceil(N/rf),trW=tc*sw+2*PD,trH=Math.max(bh,Math.ceil(N/tc)*sh+2*PD);
-  tray={x:0,y:0,w:trW,h:trH,cols:tc};FX=trW+G;FY=0;
-  const sdW=Math.max(.6*bw,4*sw+2*PD),rh=Math.min(sdW/ar,.5*bh),rw=rh*ar,sx=FX+bw+G;
-  refR={x:sx+sdW-rw,y:0,w:rw,h:rh};
-  const pr=Math.max(1,Math.floor((sdW-2*PD)/sw)),sH=Math.max(bh-rh-G,Math.ceil(E/pr)*sh+2*PD);
-  stor={x:sx,y:rh+G,w:sdW,h:sH,cols:pr};
-  world={x:0,y:-lh*1.4,w:sx+sdW,h:Math.max(trH,stor.y+sH)+lh*1.4};
+  const rh0=.22*bh,rf=Math.max(2,Math.floor((bh-rh0-G-2*PD)/sh)),tc=Math.max(3,Math.ceil(N/rf)),colW=tc*sw+2*PD,rw=Math.min(colW,rh0*ar),rh=rw/ar,trH=bh-rh-G;
+  FX=0;FY=0;const cx=FX+bw+G*1.6;
+  refR={x:cx+colW-rw,y:0,w:rw,h:rh};tray={x:cx,y:rh+G,w:colW,h:trH,cols:tc,sx:(colW-2*PD)/tc};
+  world={x:0,y:-lh*1.4,w:cx+colW,h:bh+lh*1.4}
  }else{
-  const rw=.45*bw,rh=Math.min(rw/ar,.4*bh),rw2=rh*ar,pr=Math.max(2,Math.floor((bw-2*PD)/(cw*1.15))),sH=Math.ceil(E/pr)*sh+2*PD;
-  refR={x:bw-rw2,y:0,w:rw2,h:rh};stor={x:0,y:rh+G+lh*1.4,w:bw,h:sH,cols:pr,sx:(bw-2*PD)/pr};
-  FX=0;FY=stor.y+sH+G+lh*1.4;
-  const tc=Math.max(2,Math.floor((bw-2*PD)/(cw*1.15)));
+  const rw=.4*bw,rh=Math.min(rw/ar,.3*bh),rw2=rh*ar,tc=Math.max(2,Math.floor((bw-2*PD)/(cw*1.15)));
+  refR={x:bw-rw2,y:0,w:rw2,h:rh};FX=0;FY=rh+G+lh*1.4;
   tray={x:0,y:FY+bh+G+lh*1.4,w:bw,h:Math.ceil(N/tc)*sh+2*PD,cols:tc,sx:(bw-2*PD)/tc};
-  world={x:0,y:-lh*1.4,w:bw,h:tray.y+tray.h+lh*1.4};
+  world={x:0,y:-lh*1.4,w:bw,h:tray.y+tray.h+lh*1.4}
  }
  const slot=(z,k)=>({x:z.x+PD+(k%z.cols)*(z.sx||sw)+((z.sx||sw)-cw)/2,y:z.y+PD+Math.floor(k/z.cols)*sh+(sh-ch)/2});
  // ----- state -----
@@ -3754,16 +3822,16 @@ async function jigStart(id,n,helper,sv){
  const size=()=>{dpr=Math.min(2,devicePixelRatio||1);cv.width=Math.max(1,Math.round(stage.clientWidth*dpr));cv.height=Math.max(1,Math.round(stage.clientHeight*dpr));req()};
  const fit=(R,pad=.96,top)=>{const w=stage.clientWidth,h=stage.clientHeight;V.s=Math.min(w/R.w,h/R.h)*pad;V.ox=(w-R.w*V.s)/2-R.x*V.s;V.oy=top?-R.y*V.s+8:(h-R.h*V.s)/2-R.y*V.s;req()};
  const zoneR=z=>({x:z.x,y:z.y-lh*1.2,w:z.w,h:z.h+lh*1.2});
- const view={frame:()=>fit({x:FX,y:FY,w:bw,h:bh}),loose:()=>narrow?fit(zoneR(tray),.96,true):fit(zoneR(tray)),store:()=>fit(zoneR(stor)),all:()=>fit(world)};
+ const view={all:()=>fit(world)};
  const toW=(x,y)=>({x:(x-V.ox)/V.s,y:(y-V.oy)/V.s});
  function req(){if(!req.p){req.p=true;requestAnimationFrame(()=>{req.p=false;draw()})}}
  function panel(z,fill,label){ctx.fillStyle=fill;ctx.fillRect(z.x,z.y,z.w,z.h);ctx.strokeStyle="rgba(212,171,85,.45)";ctx.lineWidth=2/V.s;ctx.strokeRect(z.x,z.y,z.w,z.h);ctx.fillStyle="#d4ab55";ctx.font=`600 ${lh*.7}px system-ui,sans-serif`;ctx.textBaseline="alphabetic";ctx.fillText(label,z.x,z.y-lh*.3)}
  function draw(){if(!cv.isConnected)return;ctx.setTransform(1,0,0,1,0,0);ctx.fillStyle="#1c1812";ctx.fillRect(0,0,cv.width,cv.height);const k=dpr*V.s;ctx.setTransform(k,0,0,k,V.ox*dpr,V.oy*dpr);
-  panel(tray,"#4b4332","Loose pieces");panel(stor,"#34403b","Storage (edges, set aside)");
+  panel(tray,"#4b4332","Loose pieces");
   ctx.fillStyle="#17140f";ctx.fillRect(FX,FY,bw,bh);if(ghost>0){ctx.globalAlpha=ghost;ctx.drawImage(img,FX,FY,bw,bh);ctx.globalAlpha=1}
   ctx.strokeStyle=helper?"rgba(212,171,85,.9)":"rgba(255,255,255,.25)";ctx.lineWidth=4/V.s;ctx.strokeRect(FX-2/V.s,FY-2/V.s,bw+4/V.s,bh+4/V.s);
   ctx.fillStyle="#d4ab55";ctx.font=`600 ${lh*.7}px system-ui,sans-serif`;ctx.fillText("Frame",FX,FY-lh*.3);
-  ctx.drawImage(img,refR.x,refR.y,refR.w,refR.h);ctx.strokeStyle="#d4ab55";ctx.lineWidth=3/V.s;ctx.strokeRect(refR.x,refR.y,refR.w,refR.h);ctx.fillStyle="#d4ab55";ctx.fillText("The picture",refR.x,refR.y-lh*.3);
+  ctx.drawImage(img,refR.x,refR.y,refR.w,refR.h);ctx.strokeStyle="#d4ab55";ctx.lineWidth=3/V.s;ctx.strokeRect(refR.x,refR.y,refR.w,refR.h);ctx.fillStyle="#d4ab55";ctx.fillText("The original",refR.x,refR.y-lh*.3);
   const x0=-V.ox/V.s-m,y0=-V.oy/V.s-m,x1=x0+stage.clientWidth/V.s+2*m,y1=y0+stage.clientHeight/V.s+2*m;
   for(const gid of zorder){const l=gm.get(gid);if(!l)continue;for(const i of l){const p=P[i];if(p.x>x1||p.y>y1||p.x+cw<x0||p.y+ch<y0)continue;const dim=edgeOnly&&!p.edge&&gid!==lock;if(dim)ctx.globalAlpha=.1;ctx.drawImage(p.bmp,p.x-m,p.y-m);if(dim)ctx.globalAlpha=1}}}
  const pick=(wx,wy)=>{for(let zi=zorder.length-1;zi>=0;zi--){const gid=zorder[zi];if(gid===lock)continue;for(const i of gm.get(gid)){const p=P[i],lx=wx-p.x,ly=wy-p.y;if(lx<-m||ly<-m||lx>cw+m||ly>ch+m)continue;if(edgeOnly&&!p.edge)continue;if(hc.isPointInPath(p.path,lx+m,ly+m))return gid}}return -2};
@@ -3778,15 +3846,11 @@ async function jigStart(id,n,helper,sv){
   return cur}
  const best=()=>{let b=0;for(const [g,l] of gm)b=Math.max(b,l.length);return b};
  const key=id+"|"+N;
- function save(){if(done)return;const o=jigLoad();o[key]={id,seed,helper,ts:Date.now(),best:best(),pc:P.map(p=>[Math.round(p.x-FX),Math.round(p.y-FY),p.g])};jigSaveAll(o);lastSave=Date.now()}
+ function save(){if(done)return;const o=jigLoad();o[key]={id,seed,helper,nw:narrow?1:0,ts:Date.now(),best:best(),pc:P.map(p=>[Math.round(p.x-FX),Math.round(p.y-FY),p.g])};jigSaveAll(o);lastSave=Date.now();const sv2=$("jSv");if(sv2)sv2.textContent="✓ Progress saved"}
  function upd(){$("jProg").textContent=`${best()} of ${N} pieces joined`}
- function finish(){done=true;const o=jigLoad();delete o[key];jigSaveAll(o);upd();view.frame();ghost=0;edgeOnly=false;req();
+ function finish(){done=true;const o=jigLoad();delete o[key];jigSaveAll(o);upd();view.all();ghost=0;edgeOnly=false;req();
   $("jMsg").innerHTML=`<h3>🎉 Finished!</h3><p>${esc(r.t)} · ${N} pieces</p><div class="row" style="justify-content:center"><button type="button" class="btn main" id="jAgain">Play again</button><button type="button" class="btn" id="jLook">Look closer at the painting</button><button type="button" class="btn" id="jOther">Choose another</button></div>`;$("jMsg").className="show done"}
  function onDrop(g){settle(g);upd();req();if(helper?gm.get(0).length===N:gm.size===1){finish();return}save()}
- // loose single pieces (not joined to anything and not locked in the frame) can be tidied back to the tray or sent to the store
- const loose=f=>{const o=[];for(const [g,l] of gm){if(g===lock||l.length!==1)continue;const p=P[l[0]];if(f(p))o.push(p)}return o};
- const sendTo=(ps,z,startAt)=>{ps.forEach((p,k)=>{const s=slot(z,startAt+k);p.x=s.x;p.y=s.y});req();save()};
- const occupied=z=>P.filter(p=>p.x+cw/2>z.x&&p.x+cw/2<z.x+z.w&&p.y+ch/2>z.y&&p.y+ch/2<z.y+z.h).length;
  // input
  cv.style.touchAction="none";
  const zoomAt=(cx,cy,f)=>{const w=toW(cx,cy);V.s=Math.max(.03,Math.min(8,V.s*f));V.ox=cx-w.x*V.s;V.oy=cy-w.y*V.s;req()};
@@ -3797,6 +3861,7 @@ async function jigStart(id,n,helper,sv){
   if(pinch&&ptrs.size>=2){const [a,b]=[...ptrs.values()],d=Math.hypot(a.x-b.x,a.y-b.y)||1,cx=(a.x+b.x)/2,cy=(a.y+b.y)/2;V.ox+=cx-pinch.cx;V.oy+=cy-pinch.cy;zoomAt(cx,cy,d/pinch.d);pinch.d=d;pinch.cx=cx;pinch.cy=cy;return}
   if(drag){const w=toW(e.offsetX,e.offsetY);shift(drag.g,w.x-drag.x,w.y-drag.y);drag.x=w.x;drag.y=w.y;req()}else if(pan){V.ox=pan.ox+e.offsetX-pan.x;V.oy=pan.oy+e.offsetY-pan.y;req()}});
  const up=e=>{if(!ptrs.has(e.pointerId))return;ptrs.delete(e.pointerId);if(ptrs.size<2)pinch=null;if(drag&&ptrs.size===0){const g=drag.g;drag=null;cv.style.cursor="grab";onDrop(g)}pan=null;if(ptrs.size===1){const [a]=[...ptrs.values()];pan={x:a.x,y:a.y,ox:V.ox,oy:V.oy}}};
+ cv.addEventListener("dblclick",e=>{const w=toW(e.offsetX,e.offsetY);if(pick(w.x,w.y)===-2)view.all()});
  cv.addEventListener("pointerup",up);cv.addEventListener("pointercancel",up);
  cv.addEventListener("wheel",e=>{e.preventDefault();zoomAt(e.offsetX,e.offsetY,e.deltaY<0?1.15:1/1.15)},{passive:false});
  // holding a piece near the edge of the table scrolls it, so it can be carried a long way on a small screen
@@ -3805,20 +3870,16 @@ async function jigStart(id,n,helper,sv){
  $("jBar").onclick=e=>{const t=e.target.closest("button");if(!t)return;
   if(t.id==="jBack2"){jigStop();renderGames();openGame("jigsaw");return}
   if(t.id==="jGhost"){ghost=ghost===0?.25:ghost===.25?.55:0;t.textContent="Ghost: "+(ghost===0?"off":ghost<.4?"light":"strong");req()}
-  if(t.id==="jEdge"){edgeOnly=!edgeOnly;t.setAttribute("aria-pressed",edgeOnly);req()}
-  if(t.id==="jVFrame")view.frame();if(t.id==="jVLoose")view.loose();if(t.id==="jVStore")view.store();if(t.id==="jVAll")view.all();
-  if(done)return;
-  if(t.id==="jToStore"){const ps=loose(p=>p.edge&&!(p.x+cw/2>stor.x&&p.x+cw/2<stor.x+stor.w&&p.y+ch/2>stor.y&&p.y+ch/2<stor.y+stor.h));if(!ps.length){toast("No loose edge pieces left to move.");return}sendTo(ps,stor,occupied(stor));view.store()}
-  if(t.id==="jTidy"){const ps=loose(p=>!(p.x+cw/2>stor.x&&p.x+cw/2<stor.x+stor.w&&p.y+ch/2>stor.y&&p.y+ch/2<stor.y+stor.h));if(!ps.length){toast("Nothing to tidy.");return}sendTo(ps,tray,0)}};
+  if(t.id==="jEdge"){edgeOnly=!edgeOnly;t.setAttribute("aria-pressed",edgeOnly);req()}};
  $("jMsg").onclick=e=>{const t=e.target;if(t.id==="jAgain")jigStart(id,n,helper);else if(t.id==="jOther"){jigStop();renderGames();openGame("jigsaw")}else if(t.id==="jLook"){setTab("lib");openLC(id,-1)}};
  const ro=new ResizeObserver(size);ro.observe(stage);
  const vis=()=>{if(document.hidden&&!done)save()};
  document.addEventListener("visibilitychange",vis);
  const iv=setInterval(()=>{if(!cv.isConnected)return;if(!done&&Date.now()-lastSave>20000)save()},2000);
- JIG={st:()=>({P:P.map(p=>({x:p.x,y:p.y,r:p.r,c:p.c,g:p.g})),V,cw,ch,m,cols,rows,done,FX,FY,tray,stor,refR,world,narrow}),stop(){clearInterval(iv);clearInterval(auto);ro.disconnect();document.removeEventListener("visibilitychange",vis);if(!done)save()},pause(){save()}};
+ JIG={st:()=>({P:P.map(p=>({x:p.x,y:p.y,r:p.r,c:p.c,g:p.g})),V,cw,ch,m,cols,rows,done,FX,FY,tray,refR,world,narrow}),stop(){clearInterval(iv);clearInterval(auto);ro.disconnect();document.removeEventListener("visibilitychange",vis);if(!done)save()},pause(){save()}};
  GACT=JIG;
- $("jMsg").innerHTML="";$("jMsg").className="";size();if(narrow){fit({x:0,y:FY+bh*.55,w:bw,h:bh*.45+G+lh*1.4+Math.min(tray.h,bh*.7)},.96,true)}else view.all();upd();
- if(!sv)toast(narrow?"Loose pieces are below the frame. Drag them up into it.":"Loose pieces are on the left. Drag them into the frame.");
+ $("jMsg").innerHTML="";$("jMsg").className="";size();if(narrow){fit({x:0,y:FY+bh*.55,w:bw,h:bh*.45+G+lh*1.4+Math.min(tray.h,bh*.7)},.96,true)}else view.all();upd();$("jSv").textContent=sv?"✓ Saved progress restored":"Progress saves automatically";
+ if(!sv)toast(narrow?"Loose pieces are below the frame. Drag them up into it.":"Loose pieces are on the right. Drag them into the frame on the left.");
  if(helper&&gm.get(0).length===N)finish();
 }
 // ----- shared helpers for the quiz-style games -----
@@ -3930,7 +3991,7 @@ const ZLV={easy:{n:"Easy",d:"Famous paintings by famous artists, a generous firs
 GAMES.push({id:"zoom",icon:"🔭",title:"Zoom guess",blurb:"A close-up zooms out while the points fall from 100 to 0. Pick the painting, at four levels from Easy to Super-hard.",open:zoomSetup});
 function zoomSetup(host){const b=gBestGet();
  host.innerHTML=`<div class="jg gg"><div class="jrow"><button type="button" class="btn" data-gback>← All games</button><h2>🔭 Zoom guess</h2></div>
- <p class="edhint">A close-up of a painting zooms out for 10 seconds while the points column falls evenly from 100 to 0. Click the right title out of four to bank the points showing. You get one click: a wrong answer, or no answer in time, scores 0. Five pictures, 500 points to play for.</p>
+ <p class="edhint">A close-up of a painting first sits still for a 5 second countdown, so you can study it (and lock in an answer straight away for the full 100 points if you are sure). Then it zooms out for 10 seconds while the points column falls evenly from 100 to 0. Click the right title out of four to bank the points showing. You get one click: a wrong answer, or no answer in time, scores 0. Five pictures, 500 points to play for.</p>
  <h3>Choose a level</h3><div class="zlv">${Object.keys(ZLV).map(k=>`<button type="button" class="gcard" data-lv="${k}"><b>${ZLV[k].n}</b><small>${ZLV[k].d}</small><small class="zbest">${b["zoom-"+k]?`Your best: ${b["zoom-"+k]} of 500`:"Not played yet"}</small></button>`).join("")}</div></div>`;
  host.onclick=e=>{if(e.target.closest("[data-gback]")){renderGames();return}const c=e.target.closest("[data-lv]");if(!c)return;const lv=c.dataset.lv;
   GACT=gameRun(host,{id:"zoom-"+lv,title:"🔭 Zoom guess · "+ZLV[lv].n,rounds:5,unit:"Picture",bestOf:ZLV[lv].n,onLevel:()=>{GACT=zoomSetup(host)},round:(bd,fin)=>roundZoom(bd,fin,lv)})};
@@ -3947,18 +4008,18 @@ async function roundZoom(body,finish,lv){
  // start on a busy part of the picture, not a patch of plain sky or background
  let best=null;for(let i=0;i<16;i++){const w=W*Math.max(.1,L.z0),h=H*Math.max(.1,L.z0),x=W*.08+Math.random()*(W*.84-w),y=H*.08+Math.random()*(H*.84-h),v=gVar(img,x,y,w,h);if(!best||v>best.v)best={x:x+w/2,y:y+h/2,v}}
  const cx=best.x,cy=best.y,ph=innerWidth<=600,colW=ph?46:64,dw=Math.max(180,Math.min((body.clientWidth||640)-colW-12,640,innerHeight*(ph?.33:.5)*W/H)),dh=Math.round(dw*H/W);
- body.innerHTML=`<h3>Which painting is this?</h3><div class="zwrap"><div class="zpic" style="width:${dw}px;height:${dh}px"><canvas id="zCv" width="${Math.round(dw*1.5)}" height="${Math.round(dh*1.5)}"></canvas><div id="zReady">Get ready…</div></div>
+ body.innerHTML=`<h3>Which painting is this?</h3><div class="zwrap"><div class="zpic" style="width:${dw}px;height:${dh}px"><canvas id="zCv" width="${Math.round(dw*1.5)}" height="${Math.round(dh*1.5)}"></canvas><div id="zReady">Study it… starts in <b id="zCd">5</b></div></div>
  <div class="zcol" style="width:${colW}px" role="timer" aria-label="Points left"><b id="zPts">100</b><div class="ztrack"><i id="zFill"></i></div></div></div>
- <div class="zopt">${opts.map((o,i)=>`<button type="button" class="btn" data-i="${i}" disabled>${esc(o.t)}<small>${esc(o.a||"")}</small></button>`).join("")}</div>`;
+ <div class="zopt">${opts.map((o,i)=>`<button type="button" class="btn" data-i="${i}">${esc(o.t)}<small>${esc(o.a||"")}</small></button>`).join("")}</div>`;
  const cv=$("zCv"),k=cv.getContext("2d");k.imageSmoothingQuality="high";const DUR=10000;let raf=0,over=false,t0=0,tm=0;
  const draw=f=>{const w=W*f,h=H*f,x=Math.max(0,Math.min(W-w,cx-w/2)),y=Math.max(0,Math.min(H-h,cy-h/2));k.clearRect(0,0,cv.width,cv.height);k.drawImage(img,x,y,w,h,0,0,cv.width,cv.height)};
  const ptsAt=p=>Math.max(0,Math.round(100*(1-p))),show=p=>{$("zPts").textContent=p;$("zFill").style.height=p+"%"};
  const reveal=()=>{over=true;cancelAnimationFrame(raf);draw(1);body.querySelectorAll(".zopt .btn").forEach((b,i)=>{b.disabled=true;if(opts[i]===r)b.classList.add("zok")})};
  const frame=()=>{if(over||!cv.isConnected)return;const p=Math.min(1,(performance.now()-t0)/DUR);draw(L.z0*Math.pow(L.z1/L.z0,p));show(ptsAt(p));
   if(p>=1){reveal();finish(0,100,`Time is up, so no points. It was ${gCap(r)}.`);return}raf=requestAnimationFrame(frame)};
- // the clock starts only when the picture is on screen
- tm=setTimeout(()=>{if(over||!cv.isConnected)return;$("zReady").remove();body.querySelectorAll(".zopt .btn").forEach(b=>b.disabled=false);t0=performance.now();frame()},1100);
- body.onclick=e=>{const b=e.target.closest(".zopt [data-i]");if(!b||over||b.disabled)return;const pts=ptsAt(Math.min(1,(performance.now()-t0)/DUR)),ok=opts[+b.dataset.i]===r;reveal();
+ // a 5 second countdown first: the opening close-up sits still so it can be studied, and an answer can be locked in straight away for the full 100
+ draw(L.z0);const CD=5;let cd=CD;const tick=()=>{if(over||!cv.isConnected)return;if(cd<=0){const z=$("zReady");if(z)z.remove();t0=performance.now();frame();return}$("zCd").textContent=cd;cd--;tm=setTimeout(tick,1000)};tick();
+ body.onclick=e=>{const b=e.target.closest(".zopt [data-i]");if(!b||over||b.disabled)return;clearTimeout(tm);const zr=$("zReady");if(zr)zr.remove();const pts=t0?ptsAt(Math.min(1,(performance.now()-t0)/DUR)):100,ok=opts[+b.dataset.i]===r;reveal();
   if(ok){show(pts);finish(pts,100,`Correct, ${pts} points. ${gCap(r)}.`)}else{b.classList.add("zbad");show(0);finish(0,100,`Wrong answer, so no points. It was ${gCap(r)}.`)}};
  return()=>{over=true;clearTimeout(tm);cancelAnimationFrame(raf)}}
 // ----- game: timeline -----
@@ -4022,7 +4083,7 @@ fetch("library.json",{cache:"no-cache"}).then(r=>r.json()).then(async data=>{
  const [intr,tg,cod,fam,gal,sch,sxl]=await Promise.all([jget("intros.json",INTROS),jget("tags.json",{}),jget("collections.json",{}),jget("fame.json",{}),fetch("galleries.json").then(r=>r.ok?r.json():[]).catch(()=>[]),jget("school.json",null),jget("sensitive.json",[])]);
  SX=new Set(Array.isArray(sxl)?sxl:[]);INTROS=intr;TAGS=tg;CODATA=cod;FAMEW=fam;
  LIB=data.paintings;LIB.forEach((r,i)=>{r.ix=i});for(const r of LIB)if(r.a&&ARTALIAS[r.a])r.a=ARTALIAS[r.a];STARTERS=gal;if(!STARTERS.length)STARTERS=data.starters||[];$("q").placeholder="Search… or several words, separated by commas";
- for(const r of LIB){BY[r.id]=r;if(r.a&&!BY_ARTIST[r.a])BY_ARTIST[r.a]={ab:r.ab,ad:r.ad};r.y=(String(r.d||"").match(/\d{3,4}/)||[""])[0];{const t=TAGS[r.id]||{};r.yr=t.y??1800;r.m=t.m||[];r.sc=r.k==="s";r.k=r.sc?["sculpture","statue","3D",...(t.k||[])]:(t.k||[])}r.ty=typeOf(r);r.s=[r.t,r.a,r.p,...r.m,...(r.md||[]),...r.k,...(r.mv||[]),...(r.dp||[]),...(r.g||[]),...(r.c||[]),r.d].join(" ").toLowerCase()}
+ for(const r of LIB){BY[r.id]=r;if(r.a&&!BY_ARTIST[r.a])BY_ARTIST[r.a]={ab:r.ab,ad:r.ad};r.y=(String(r.d||"").match(/\d{3,4}/)||[""])[0];{const t=TAGS[r.id]||{};r.yr=t.y??1800;r.m=t.m||[];r.sc=r.k==="s";r.k=r.sc?["sculpture","statue","3D",...(t.k||[])]:(t.k||[])}r.ty=typeOf(r);r.s=[r.t,r.a,r.p,...r.m,...(r.md||[]),...r.k,...(r.mv||[]),...(r.dp||[]),...(r.g||[]),r.d].join(" ").toLowerCase()}
  for(const r of LIB)TH[r.id]=THDIR+r.id+".webp";
  /* The sample school gallery (school.json) is a closed set: its pictures are looked up by id (BY, TH) so the walk-through,
     labels and picture cards work, but they are never added to LIB, so they cannot reach the library grid, search, filters,
