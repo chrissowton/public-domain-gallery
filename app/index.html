@@ -360,7 +360,7 @@ body:has(#lc.show) #toast{bottom:84px}
 #qw{position:relative;flex:0 0 auto;width:20ch;max-width:100%}
 #q{min-height:42px;font-size:15px}
 #bar select{min-height:42px;border-radius:10px;border:1px solid var(--line);background:var(--bg2);padding:0 8px;font-size:14px;color:var(--ink)}
-#countRow{display:flex;align-items:center;gap:8px;flex-wrap:wrap}#countRow #count{margin-right:auto}#countRow .chip{min-height:32px;font-size:13px;padding:0 12px}
+#countRow{display:flex;align-items:center;gap:8px;flex-wrap:wrap}#countRow #count{margin-right:auto}#countRow #colsW{margin-left:auto}#countRow #colsW+#favAll{margin-left:0}#countRow .chip{min-height:32px;font-size:13px;padding:0 12px}
 #fMv{width:208px}#fAr{width:176px}#fKw{width:160px}
 #rec{display:grid;gap:8px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--bg2)}#rec[hidden]{display:none}#rec>label{font-size:13.5px;color:var(--mute);line-height:1.4}
 .recrow{display:flex;gap:10px;flex-wrap:wrap;align-items:center}#rq{flex:1;min-width:220px;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:0 14px;font-size:16px}
@@ -423,6 +423,13 @@ body.fsOpen .mss{min-height:44px;font-size:14px}
 @media(max-width:1100px){#grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:900px){#grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 12px}.tile .im{height:170px}.tile .lcb{top:138px}}
 @media(max-width:560px){#grid{grid-template-columns:repeat(2,minmax(0,1fr))}.tile .im{height:160px}.tile .lcb{top:128px}#fMv,#fAr,#fKw{width:46%}}
+/* Columns chooser: when a number is picked the grid and the tile pictures follow it (Auto keeps the standard layout) */
+body.colsCustom #grid{grid-template-columns:repeat(var(--gc),minmax(0,1fr))!important;gap:14px 12px!important}
+body.colsCustom #grid .tile .im{height:var(--ih)!important}
+body.colsCustom #grid .tile .lcb{top:calc(var(--ih) - 32px)!important}
+body.colsCustom #grid .tile .fav{top:calc(var(--ih) - 34px)!important}
+body.colsCustom #grid .tile:hover{transform:scale(1.04)}
+#colsW select{min-height:38px}
 </style>
 <style id="ui3">
 #lc{grid-template-columns:minmax(0,1fr) 360px}
@@ -830,7 +837,7 @@ header .btn{white-space:nowrap}#tabs{flex:none}
      <div id="tlBox"><svg id="tlSvg" viewBox="0 0 280 40" preserveAspectRatio="none" aria-hidden="true"></svg><input type="range" id="tlA" aria-label="From year"><input type="range" id="tlB" aria-label="To year"></div>
      <div id="tlTicks" aria-hidden="true"></div>
     </div>
-    <div id="countRow"><div id="count">Loading the library…</div><button id="favAll" class="chip" type="button" hidden></button></div>
+    <div id="countRow"><div id="count">Loading the library…</div><label class="colw" id="colsW" title="How many paintings to show across the page"><span class="ci" aria-hidden="true">▦</span><span class="cl">Columns</span><select id="fCols" aria-label="Columns"></select></label><button id="favAll" class="chip" type="button" hidden></button></div>
     <div id="fsFoot"><button type="button" class="btn" id="fsReset">Reset all</button><button type="button" class="btn main" id="fsApply">Show works</button></div>
    </div>
    <div id="grid"></div>
@@ -1384,10 +1391,10 @@ addEventListener("keydown",e=>{if(!LC.id)return;const n=NOTES[LC.id],hmOpen=$("h
 // ---------- library ----------
 let TAGS={};
 const F={notes:false,my:false,fav:false,rec:null,ty:[],mv:[],ar:[],co:[],kw:[],y0:null,y1:null,det:false,mine:false,q:""};
-const YMIN=-500,YMAX=1950,BIN=25,YKNEE=1400,PKNEE=.08,YLOG=60;
-// Timeline scale: 1400 onwards is linear; before 1400 the years are squeezed on a log-style scale so antiquity fits at the left.
-const yPos=y=>{y=Math.max(YMIN,Math.min(YMAX,y));return y>=YKNEE?PKNEE+(1-PKNEE)*(y-YKNEE)/(YMAX-YKNEE):PKNEE*(1-Math.log1p((YKNEE-y)/YLOG)/Math.log1p((YKNEE-YMIN)/YLOG))};
-const yFromPos=p=>{if(p>=PKNEE)return Math.round(YKNEE+(p-PKNEE)/(1-PKNEE)*(YMAX-YKNEE));const y=YKNEE-YLOG*Math.expm1((1-p/PKNEE)*Math.log1p((YKNEE-YMIN)/YLOG));return Math.round(y/5)*5};
+const YMIN=-500,YMAX=1950,BIN=25,YKNEE=1400,PKNEE=.32,YMED=800,PMED=.10,YLOG=60;
+// Timeline scale, three stretches: 1400 onwards is linear (68% of the width); 800 to 1400, where the medieval works cluster, is linear too (22%); before 800 the years are squeezed on a log-style scale (10%) so antiquity still fits at the left.
+const yPos=y=>{y=Math.max(YMIN,Math.min(YMAX,y));return y>=YKNEE?PKNEE+(1-PKNEE)*(y-YKNEE)/(YMAX-YKNEE):y>=YMED?PMED+(PKNEE-PMED)*(y-YMED)/(YKNEE-YMED):PMED*(1-Math.log1p((YMED-y)/YLOG)/Math.log1p((YMED-YMIN)/YLOG))};
+const yFromPos=p=>{if(p>=PKNEE)return Math.round(YKNEE+(p-PKNEE)/(1-PKNEE)*(YMAX-YKNEE));if(p>=PMED)return Math.round((YMED+(p-PMED)/(PKNEE-PMED)*(YKNEE-YMED))/5)*5;const y=YMED-YLOG*Math.expm1((1-p/PMED)*Math.log1p((YMED-YMIN)/YLOG));return Math.round(y/5)*5};
 // "painting", "photograph" or "work", depending on what is in the list (ids or records), pluralised for n
 function wkN(l,n){const ks=new Set(l.map(x=>typeof x==="string"?BY[x]:x).filter(Boolean).map(r=>r.sc?"sculpture":({Photographs:"photograph",Prints:"print",Manuscripts:"manuscript page",Maps:"map",Posters:"poster"}[r.ty]||"painting"))),k=ks.size===1?[...ks][0]:ks.size?"work":"painting";return k+(n===1?"":"s")}
 const TYORDER=["Paintings","Sculpture","Photographs","Prints","Manuscripts","Maps","Posters"];
@@ -1399,7 +1406,7 @@ const PRINTRX=/engraving|lithograph|aquatint|woodcut|woodblock|etching|mezzotint
 function typeOf(r){if(r.sc||r.p==="Sculpture")return"Sculpture";if(r.m.includes("Photography")||(r.md||[]).some(x=>/^photograph/i.test(x)))return"Photographs";if((r.md||[]).some(x=>MAPRX.test(x)))return"Maps";const mt=(r.t||"")+" "+(r.md||[]).join(" ");if(r.po||POSTERRX.test(mt))return"Posters";if(MANURX.test(mt))return"Manuscripts";if((r.g||[]).includes("botanical illustration")||(r.md||[]).some(x=>PRINTRX.test(x)))return"Prints";return"Paintings"}
 // words people type that mean a type (a typed word matches if it starts one of these, or is one with a plural s)
 const TYWORDS={Sculpture:["sculpture","sculptures","sculptor","statue","statues","statuary","bust","busts","3d"],Photographs:["photo","photos","photograph","photographs","photography","photographer","daguerreotype","calotype","albumen"],Prints:["print","prints","engraving","engravings","lithograph","lithographs","botanical plate","botanical plates","aquatint","etching"],Paintings:["painting","paintings","oil painting","canvas"],Manuscripts:["manuscript","manuscripts","illuminated","folio","miniature","book of hours","psalter","qur","quran","shahnama","ragamala"],Maps:["map","maps","atlas","atlases","cartography","chart","charts"],Posters:["poster","posters","affiche"]};
-const tyOfQuery=q=>{q=q.trim();if(q.length<3)return[];const o=[];for(const t of TYORDER)if(TYWORDS[t].some(w=>w.startsWith(q)||w+"s"===q))o.push(t);return o};
+const tyOfQuery=(q,pre)=>{q=q.trim();if(q.length<3)return[];const o=[];for(const t of TYORDER)if(TYWORDS[t].some(w=>w===q||w+"s"===q||(pre&&w.startsWith(q))))o.push(t);return o};
 /* shorter display names for movements (the data keeps the full name) */
 const MVN={"Pre-Raphaelite Brotherhood":"Pre-Raphaelites"},mvName=m=>MVN[m]||m;
 const MVORDER=["Medieval and Gothic","Renaissance","Mannerism","Baroque","Ukiyo-e","Rococo","Neoclassicism","Romanticism","Pre-Raphaelite Brotherhood","Realism","Academic art","Orientalism","Barbizon School","Aesthetic Movement","Arts and Crafts Movement","Impressionism","Symbolism","Neo-Impressionism","Pointillism","Post-Impressionism","Nabis","Art Nouveau","Naïve art","Fauvism","Expressionism","Cubism","Futurism","Vorticism","Suprematism","Constructivism","Dadaism","De Stijl","Neoplasticism","Bauhaus","Art Deco","Modernism","Abstract art","Harlem Renaissance","New Objectivity","Regionalism","Surrealism","Social Realism","Abstract Expressionism","Botanical illustration","Photography","Classical antiquity","Non-Western art"];
@@ -1431,7 +1438,7 @@ function sxSetLock(uid){try{if(uid)localStorage.setItem("gm-safe-lock",uid);else
 function sxAdopt(){const A=window.GMAcct,u=A&&A.user;if(!u)return;const on=!!(u.user_metadata&&u.user_metadata.safe_lock),own=sxLockOwner();if(on&&own!==u.id)sxSetLock(u.id);else if(!on&&own===u.id){sxSetLock(null);toast("Safe search is no longer locked")}}
 window.addEventListener("gm-account",sxAdopt);
 function setSafe(v,quiet){if(!v&&sxLockOwner()){toast("Safe search is locked on. The person who set the lock can unlock it in My account.");return}SAFE=!!v;try{localStorage.setItem("gm-safe",SAFE?"on":"off")}catch(e){}updSafe();if(typeof renderFilters==="function"&&LIB.length){renderFilters();renderGrid(true);renderStarters();renderVisit();if(typeof apRender==="function"&&$("apGrid")&&$("addp")&&$("addp").classList.contains("show")){apFilters();apRender()}}if(!quiet)toast(SAFE?"Safe search is on. Nudity and explicit works are hidden.":"Safe search is off.")}
-const pass={sx:r=>sxOK(r.id),notes:r=>!F.notes||hasS(r.id),my:r=>!F.my||r.u,ty:r=>!F.ty.length||F.ty.includes(r.ty),fav:r=>!F.fav||FAVS.has(r.id),mv:r=>!F.mv.length||F.mv.some(m=>r.m.includes(m)),ar:r=>!F.ar.length||F.ar.includes(r.a),co:r=>!F.co.length||F.co.includes(r.co||"Unknown"),kw:r=>!F.kw.length||F.kw.some(k=>r.k.includes(k)),yr:r=>(F.y0===null||r.yr>=F.y0)&&(F.y1===null||r.yr<=F.y1),det:r=>!F.det||!!NOTES[r.id],mine:r=>!F.mine||roomOfItem(r.id)>=0,q:r=>!F.q||sn(r).includes(norm(F.q))||tyOfQuery(F.q).includes(r.ty)||!!qNote(r)};
+const pass={sx:r=>sxOK(r.id),notes:r=>!F.notes||hasS(r.id),my:r=>!F.my||r.u,ty:r=>!F.ty.length||F.ty.includes(r.ty),fav:r=>!F.fav||FAVS.has(r.id),mv:r=>!F.mv.length||F.mv.some(m=>r.m.includes(m)),ar:r=>!F.ar.length||F.ar.includes(r.a),co:r=>!F.co.length||F.co.includes(r.co||"Unknown"),kw:r=>!F.kw.length||F.kw.some(k=>r.k.includes(k)),yr:r=>(F.y0===null||r.yr>=F.y0)&&(F.y1===null||r.yr<=F.y1),det:r=>!F.det||!!NOTES[r.id],mine:r=>!F.mine||roomOfItem(r.id)>=0,q:r=>!F.q||hasW(sn(r),F.q)||tyOfQuery(F.q).includes(r.ty)||!!qNote(r)};
 const PK=Object.keys(pass);
 const matches=r=>PK.every(k=>pass[k](r));
 const listWithout=ex=>LIB.filter(r=>PK.every(k=>k===ex||pass[k](r)));
@@ -1463,7 +1470,7 @@ function renderTimeline(){
  const a=$("tlA"),b=$("tlB");a.min=b.min=0;a.max=b.max=1000;a.step=b.step=1;if(document.activeElement!==a)a.value=Math.round(yPos(lo)*1000);if(document.activeElement!==b)b.value=Math.round(yPos(hi)*1000);
  $("tlTxt").textContent=(F.y0===null&&F.y1===null)?"All dates":`${F.y0===null?"Earliest":yrText(F.y0)} to ${F.y1===null?"1930s":yrText(F.y1)}`;
  $("tlReset").hidden=F.y0===null&&F.y1===null}
-{let tk="";for(const y of [-400,1400,1600,1800])tk+=`<span style="left:${yPos(y)*100}%${y<0?";transform:none":""}">${y<0?-y+" BC":y===0?"1 AD":y}</span>`;$("tlTicks").innerHTML=tk}
+{let tk="";for(const y of [-400,1100,1400,1600,1800])tk+=`<span style="left:${yPos(y)*100}%${y<0?";transform:none":""}">${y<0?-y+" BC":y===0?"1 AD":y}</span>`;$("tlTicks").innerHTML=tk}
 function tlInput(e){let lo=+$("tlA").value,hi=+$("tlB").value;if(lo>hi){if(e.target.id==="tlA"){lo=hi;$("tlA").value=lo}else{hi=lo;$("tlB").value=hi}}const y0=yFromPos(lo/1000),y1=yFromPos(hi/1000);F.y0=lo<=0?null:y0;F.y1=hi>=1000?null:y1;refresh(true)}
 $("tlA").oninput=tlInput;$("tlB").oninput=tlInput;
 $("tlSvg").addEventListener("click",e=>{const c=e.target.closest(".tld");if(!c)return;const y=+c.dataset.y;F.y0=y<=YMIN?null:y;F.y1=y>=YMAX?null:y;refresh(true)});
@@ -1531,7 +1538,7 @@ function buildSug(q){
  const arts=[...new Set(LIB.map(r=>r.a))].filter(Boolean);
  const nW={};for(const r of LIB)if(r.a)nW[r.a]=(nW[r.a]||0)+1;
  take("ar","Artists",arts.map(a=>({t:artLabel(a),v:a,n:nW[a],sc:Math.max(sc(a,q),sc(artLabel(a),q))})),5);
- take("ty","Type of work",TYORDER.filter(t=>LIB.some(r=>r.ty===t)).map(t=>({t,v:t,sc:tyOfQuery(q).includes(t)?3:sc(t,q)})),2);
+ take("ty","Type of work",TYORDER.filter(t=>LIB.some(r=>r.ty===t)).map(t=>({t,v:t,sc:tyOfQuery(q,1).includes(t)?3:sc(t,q)})),2);
  take("ti","Works",LIB.filter(r=>sxOK(r.id)).map(r=>({t:r.t,v:r.id,sub:r.a,sc:sc(r.t,q)})),6);
  take("co","Collections",COLS_ALL().map(c=>({t:c,v:c,sc:sc(c,q)})),3);
  take("mv","Movements",MVORDER.filter(m=>LIB.some(r=>r.m.includes(m))).map(m=>({t:mvName(m),v:m,sc:Math.max(sc(m,q),sc(mvName(m),q))})),2);
@@ -1578,25 +1585,31 @@ function tileHTML(r){const k=roomOfItem(r.id);return `<button class="tile${k>=0?
 // ---------- find by words ----------
 const norm=t=>String(t||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
 function corpus(r){if(r._c)return r._c;const n=NOTES[r.id]||{spots:[]};
- return(NOTESOK?(c=>r._c=c):(c=>c))({title:norm(r.t),artist:norm(r.a),tags:norm([...r.m,...r.k].join(" | ")),meta:norm([r.p,...(r.mv||[]),...(r.dp||[]),...(r.g||[]),...(r.c||[]),...(r.md||[]),r.d].join(" | ")),about:norm(n.about),st:norm((n.spots||[]).map(x=>x.t).join(" | ")),sd:norm((n.spots||[]).map(x=>x.d).join(" | "))})}
+ return(NOTESOK?(c=>r._c=c):(c=>c))({title:norm(r.t),artist:norm(r.a),tags:norm([...r.m,...r.k].join(" | ")),meta:norm([r.p,...(r.mv||[]),...(r.dp||[]),...(r.g||[]),...(r.md||[]),r.d].join(" | ")),about:norm(n.about),st:norm((n.spots||[]).map(x=>x.t).join(" | ")),sd:norm((n.spots||[]).map(x=>x.d).join(" | "))})}
 /* Plain (no comma) search also looks in the painting's description and its hotspot titles and texts (notes.json).
-   Matches are whole-word starts, so "art" does not hit "part". qNote(r) returns 2 for a description match, 3 for a hotspot-only match,
+   Matches are whole words, so "art" does not hit "part". qNote(r) returns 2 for a description match, 3 for a hotspot-only match,
    0 for none; it is worked out once per query for the whole library and cached, so filter counts and the grid share one pass. */
 let QN={q:null,ok:false,m:new Map()};
 /* r.s folded to plain letters (Müller = muller), cached */
 const sn=r=>r._sn||(r._sn=norm(r.s));
-function wordAt(t,q){for(let i=t.indexOf(q);i>=0;i=t.indexOf(q,i+1)){if(i===0||!/[a-z0-9]/.test(t[i-1]))return true}return false}
-function qNote(r){if(!NOTESOK||!F.q)return 0;const q=norm(F.q).trim();if(q.length<3)return 0;
- if(QN.q!==q||QN.ok!==NOTESOK||QN.n!==LIB.length){QN={q,ok:NOTESOK,n:LIB.length,m:new Map()};for(const x of LIB){const c=corpus(x),k=wordAt(c.about,q)?2:(wordAt(c.st,q)||wordAt(c.sd,q))?3:0;if(k)QN.m.set(x.id,k)}}
+/* Whole words only: every word typed must appear as a complete word (a plural s/es is allowed), so "sad" finds "Sad" but not "saddle" or "Kunisada". */
+let WRE={q:null,a:[]};
+function wres(q){if(WRE.q!==q)WRE={q,a:norm(q).split(/[^\p{L}\p{N}]+/u).filter(Boolean).map(t=>new RegExp("(?<![\\p{L}\\p{N}])"+t.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+"(?:e?s)?(?![\\p{L}\\p{N}])","u"))};return WRE.a}
+function hasW(t,q){const a=wres(q);return a.length>0&&a.every(re=>re.test(t))}
+/* Where a work is kept is not what it is about: a sentence that only says which museum holds it ("bought by the National Gallery in London in 1861") does not count as a match. */
+const HOLD=/\b(galler(y|ies)|museums?|musee|museo|museu|collections?|librar(y|ies)|institutes?|academy|hangs|hung|housed|bought|acquired|purchased|bequeathed|bequest|donated|gift|lent|loan|on display|on view|kept in|held in|now in|is in the|are in the)\b/;
+function noteHit(t,q){if(!hasW(t,q))return false;return t.split(/(?<=[.!?])\s+|\n| \| /).some(x=>hasW(x,q)&&!HOLD.test(x))}
+function qNote(r){if(!NOTESOK||!F.q)return 0;const q=norm(F.q).trim();if(q.length<2)return 0;
+ if(QN.q!==q||QN.ok!==NOTESOK||QN.n!==LIB.length){QN={q,ok:NOTESOK,n:LIB.length,m:new Map()};for(const x of LIB){const c=corpus(x),k=noteHit(c.about,q)?2:noteHit(c.st+" | "+c.sd,q)?3:0;if(k)QN.m.set(x.id,k)}}
  return QN.m.get(r.id)||0}
 /* rank for plain search: 0 title/artist, 1 other details (tags, movement, medium, gallery...), 2 description, 3 hotspot only */
-function qTier(r){const q=F.q;if(!q)return 0;const c=corpus(r);if(c.title.includes(norm(q))||c.artist.includes(norm(q)))return 0;if(sn(r).includes(norm(q))||tyOfQuery(q).includes(r.ty))return 1;return qNote(r)||1}
+function qTier(r){const q=F.q;if(!q)return 0;const c=corpus(r);if(hasW(c.title+" | "+c.artist,q))return 0;if(hasW(sn(r),q)||tyOfQuery(q).includes(r.ty))return 1;return qNote(r)||1}
 /* with Oldest / Newest / Newest-to-site chosen, details matches stay in that order together with title/artist matches; only note matches follow */
 function qOrder(l){const b=[[],[],[],[]],keep=BROWSE_ORD!=="fame";for(const r of l){const t=qTier(r);b[keep&&t===1?0:t].push(r)}RECINFO=new Map();for(const r of b[2])RECINFO.set(r.id,["in the description"]);for(const r of b[3])RECINFO.set(r.id,["in a hotspot"]);return b[0].concat(b[1],b[2],b[3])}
 const RECW={title:6,artist:6,tags:3,meta:2,st:3,about:2,sd:1};
 function recTerms(txt){const parts=txt.split(/[,;\n]+/).map(x=>norm(x).replace(/\s+/g," ").trim()).filter(Boolean);return(parts.length===1&&/\s/.test(parts[0])&&!/,/.test(txt)?parts[0].split(" "):parts).filter((x,i,a)=>x.length>1&&a.indexOf(x)===i).slice(0,12)}
 function recRank(list){const terms=F.rec.terms,res=RECINFO=new Map(),res2=[];
- const rx=terms.map(t=>new RegExp("(?:^|[^a-z0-9])"+t.replace(/[.*+?^${}()|[\]\\]/g,"\\$&"),"g"));
+ const rx=terms.map(t=>new RegExp("(?<![\\p{L}\\p{N}])"+t.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+"(?:e?s)?(?![\\p{L}\\p{N}])","gu"));
  for(const r of list){const c=corpus(r);let sc=0;const hits=[];
   rx.forEach((re,i)=>{let ts=0;if(/^favou?rites?$/.test(terms[i])){if(FAVS.has(r.id))ts=12}else for(const f in RECW){const m=c[f].match(re);if(m)ts+=RECW[f]*Math.min(3,m.length)}if(ts){hits.push(terms[i]);sc+=ts}});
   if(hits.length){sc+=hits.length*hits.length*4;res.set(r.id,hits);res2.push([r,sc])}}
@@ -1604,15 +1617,13 @@ function recRank(list){const terms=F.rec.terms,res=RECINFO=new Map(),res2=[];
 let RECINFO=new Map();
 let CNT_RAF=0,CNT_LAST=null;
 function spinTo(n){const els=document.querySelectorAll(".cnum");cancelAnimationFrame(CNT_RAF);
- const fin=String(n);const still=matchMedia("(prefers-reduced-motion: reduce)").matches;
  const put=t=>els.forEach(e=>e.textContent=t);
- if(still||CNT_LAST===null||!els.length){CNT_LAST=n;put(fin);return}
- CNT_LAST=n;const T=2500,t0=performance.now();
- const step=now=>{const t=Math.min(1,(now-t0)/T);
-  // digits lock in from the left, one after another; the rest keep spinning
-  const locked=Math.floor(Math.pow(t,.7)*(fin.length+1));
-  let out="";for(let i=0;i<fin.length;i++)out+=i<locked||t>=1?fin[i]:String(Math.floor(Math.random()*10));
-  put(out);if(t<1)CNT_RAF=requestAnimationFrame(step);else put(fin)};
+ const still=matchMedia("(prefers-reduced-motion: reduce)").matches;
+ CNT_LAST=n;if(still||!els.length||n<2){put(n);return}
+ /* always counts up from 0, fast at first and slowing to a stop on the real number */
+ const T=n<40?800:n<1000?1500:2200,t0=performance.now();put(0);
+ const step=now=>{const t=Math.min(1,(now-t0)/T),e=1-Math.pow(1-t,4);
+  put(t>=1?n:Math.min(n,Math.floor(n*e)));if(t<1)CNT_RAF=requestAnimationFrame(step)};
  CNT_RAF=requestAnimationFrame(step)}
 function setCount(n,rest){const c=$("count");
  c.innerHTML=`<b class="cnum">${n}</b>${esc(rest)}`;
@@ -1635,6 +1646,17 @@ function renderGrid(reset){updCol();galMap();
  setCount(gridList.length,(gridList.length===1?" work":" works")+(bits.length?" · "+bits.join(" · "):""));
  fsUpd();
  g.innerHTML=gridList.slice(0,gridN).map(tileHTML).join("")||`<div class="empty" style="grid-column:1/-1">No works match. Try loosening a filter, or press “All”.</div>`;g.scrollTop=st}
+/* columns chooser: Auto is the standard layout; otherwise 3 to 7 across (2 to 4 on a phone) */
+let GCOLS=0;try{GCOLS=+localStorage.getItem("gm-cols")||0}catch(e){}
+const colsPhone=()=>matchMedia("(max-width:700px)").matches;
+function applyCols(){const g=$("grid"),sel=$("fCols"),L=colsPhone()?[2,3,4]:[3,4,5,6,7],n=L.includes(GCOLS)?GCOLS:0;
+ const sig=L.join();if(sel.dataset.sig!==sig){sel.dataset.sig=sig;sel.innerHTML='<option value="0">Auto</option>'+L.map(c=>`<option value="${c}">${c} across</option>`).join("")}
+ sel.value=String(n);sel.classList.toggle("set",!!n);document.body.classList.toggle("colsCustom",!!n);
+ if(!n){g.style.removeProperty("--gc");g.style.removeProperty("--ih");return}
+ const cs=getComputedStyle(g),w=g.clientWidth-parseFloat(cs.paddingLeft)-parseFloat(cs.paddingRight);if(w<=0)return;
+ g.style.setProperty("--gc",n);g.style.setProperty("--ih",Math.max(90,Math.min(340,Math.round((w-12*(n-1))/n*.95)))+"px")}
+$("fCols").onchange=e=>{GCOLS=+e.target.value||0;try{localStorage.setItem("gm-cols",GCOLS)}catch(_){}applyCols()};
+new ResizeObserver(applyCols).observe($("grid"));applyCols();
 $("grid").addEventListener("scroll",()=>{const g=$("grid");if(gridN<gridList.length&&g.scrollTop+g.clientHeight>g.scrollHeight-700){const a=gridN;gridN=Math.min(gridList.length,gridN+CHUNK);g.insertAdjacentHTML("beforeend",gridList.slice(a,gridN).map(tileHTML).join(""))}},{passive:true});
 function refresh(keepSlider){renderFilters();renderGrid(true)}
 $("grid").addEventListener("click",e=>{const t=e.target.closest(".tile");if(!t)return;const r=BY[t.dataset.id];
@@ -2095,7 +2117,7 @@ function apPass(r){const f=AP.f,q=AP.q.trim();if(!sxOK(r.id))return false;
  if(f.ty.length&&!f.ty.includes(r.ty))return false;if(f.mv.length&&!f.mv.some(m=>(r.m||[]).includes(m)))return false;if(f.ar.length&&!f.ar.includes(r.a))return false;
  if(f.co.length&&!f.co.includes(r.co||"Unknown"))return false;if(f.kw.length&&!f.kw.some(k=>(r.k||[]).includes(k)))return false;
  if(!apShowPass(r))return false;
- if(q&&!q.split(/[,\s]+/).filter(Boolean).every(w=>sn(r).includes(norm(w))))return false;return true}
+ if(q&&!q.split(/[,\s]+/).filter(Boolean).every(w=>hasW(sn(r),w)))return false;return true}
 function apOrder(l){const o=AP.ord;if(o==="added")return l.slice().sort((a,b)=>(b.ix??0)-(a.ix??0));if(o==="old")return l.slice().sort((a,b)=>a.yr-b.yr);if(o==="new")return l.slice().sort((a,b)=>b.yr-a.yr);return l.slice().sort((a,b)=>(a.fk??1e5)-(b.fk??1e5)||a.yr-b.yr)}
 function apAny(){const f=AP.f;return !!(AP.q.trim()||AP.show||f.ty.length||f.mv.length||f.ar.length||f.co.length||f.kw.length)}
 function apMsLabel(k){const v=AP.f[k],L=apLists()[k],all=AP_MS.find(x=>x[0]===k)[1];if(!v.length)return all;const e=L.find(x=>x[0]===v[0]);return (e?e[1]:v[0])+(v.length>1?` +${v.length-1}`:"")}
@@ -4022,7 +4044,7 @@ fetch("library.json",{cache:"no-cache"}).then(r=>r.json()).then(async data=>{
  const [intr,tg,cod,fam,gal,sch,sxl]=await Promise.all([jget("intros.json",INTROS),jget("tags.json",{}),jget("collections.json",{}),jget("fame.json",{}),fetch("galleries.json").then(r=>r.ok?r.json():[]).catch(()=>[]),jget("school.json",null),jget("sensitive.json",[])]);
  SX=new Set(Array.isArray(sxl)?sxl:[]);INTROS=intr;TAGS=tg;CODATA=cod;FAMEW=fam;
  LIB=data.paintings;LIB.forEach((r,i)=>{r.ix=i});for(const r of LIB)if(r.a&&ARTALIAS[r.a])r.a=ARTALIAS[r.a];STARTERS=gal;if(!STARTERS.length)STARTERS=data.starters||[];$("q").placeholder="Search… or several words, separated by commas";
- for(const r of LIB){BY[r.id]=r;if(r.a&&!BY_ARTIST[r.a])BY_ARTIST[r.a]={ab:r.ab,ad:r.ad};r.y=(String(r.d||"").match(/\d{3,4}/)||[""])[0];{const t=TAGS[r.id]||{};r.yr=t.y??1800;r.m=t.m||[];r.sc=r.k==="s";r.k=r.sc?["sculpture","statue","3D",...(t.k||[])]:(t.k||[])}r.ty=typeOf(r);r.s=[r.t,r.a,r.p,...r.m,...(r.md||[]),...r.k,...(r.mv||[]),...(r.dp||[]),...(r.g||[]),...(r.c||[]),r.d].join(" ").toLowerCase()}
+ for(const r of LIB){BY[r.id]=r;if(r.a&&!BY_ARTIST[r.a])BY_ARTIST[r.a]={ab:r.ab,ad:r.ad};r.y=(String(r.d||"").match(/\d{3,4}/)||[""])[0];{const t=TAGS[r.id]||{};r.yr=t.y??1800;r.m=t.m||[];r.sc=r.k==="s";r.k=r.sc?["sculpture","statue","3D",...(t.k||[])]:(t.k||[])}r.ty=typeOf(r);r.s=[r.t,r.a,r.p,...r.m,...(r.md||[]),...r.k,...(r.mv||[]),...(r.dp||[]),...(r.g||[]),r.d].join(" ").toLowerCase()}
  for(const r of LIB)TH[r.id]=THDIR+r.id+".webp";
  /* The sample school gallery (school.json) is a closed set: its pictures are looked up by id (BY, TH) so the walk-through,
     labels and picture cards work, but they are never added to LIB, so they cannot reach the library grid, search, filters,
