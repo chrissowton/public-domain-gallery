@@ -4,3 +4,28 @@ Each folder holds c.jpg (colour), n.jpg (normal, OpenGL), r.jpg (roughness) and,
 
 Further ambientCG CC0 sets: Tiles012, Tiles139, PaintedPlaster017, Terrazzo011, Terrazzo013, Travertine009, WoodFloor062, Metal042A (EXR normal/roughness converted to JPG).
 Poly Haven (https://polyhaven.com), CC0 1.0: textures oak_wood_planks, walnut_veneer; models (converted from .blend to GLB, decimated, 512px textures) Chandelier_01, hanging_industrial_lamp, modern_ceiling_lamp_01, painted_wooden_bench, painted_wooden_sofa, potted_plant_02, potted_plant_04, sofa_02, throw_pillows_01 in app/models; HDRIs art_studio and entrance_hall (reduced to 512x256 Radiance .hdr) in app/env.
+Glasshouse prototype (app/glasshouse.html): Poly Haven CC0 plant models anthurium_botany_01, fern_02, quiver_tree_02, flower_gazania, didelta_spinosa, searsia_lucida, shrub_sorrel_01 (decimated, 512px WebP textures) in app/models/glasshouse.
+Botanic garden (app/garden.html): further Poly Haven CC0 plant models (jacaranda_tree, island_tree_01/02, tree_small_02, pachira_aquatica_01, quiver_tree_01, shrub_01 to 04, wild_rooibos_bush, flower_empodium, flower_heliophila, flower_ursinia, periwinkle_plant, celandine_01, grass_medium_02, calathea_orbifolia_01, cheiridopsis_succulent, crystalline_iceplant, leipoldtia_schultzei, plus the seven glasshouse models), decimated, in app/models/garden/hi (laptop and iPad) and app/models/garden/lo (phone).
+
+Monstera Deliciosa Potted Mid-Century plant by Giora (https://sketchfab.com/ChubbyPanda), via Sketchfab, licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Source: https://sketchfab.com/3d-models/monstera-deliciosa-potted-mid-century-plant-1ab9bf841df04c07b1819be596327629. Resized and recompressed (1024px and 512px WebP textures) (models are kept outside the public repository, see the note below).
+Sketchfab models, all CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), resized, simplified and recompressed for this site:
+- "Indoor Plants" by Visthétique (https://sketchfab.com/visthetique), https://sketchfab.com/3d-models/indoor-plants-efe25daceaf940f5aa8519b9d77683d2 (Aloe vera, rubber plant, peace lily).
+- "Plants Scene Free!" by Nicholas-3D (https://sketchfab.com/Nicholas01), https://sketchfab.com/3d-models/plants-scene-free-5425c959e480400e957cd52c6f59c3dc (garden shrub, autumn tree).
+- "Optimized Potted Plants" by Nicholas-3D (https://sketchfab.com/Nicholas01), https://sketchfab.com/3d-models/optimized-potted-plants-967b4bf23fac4098993776fcfc2d3318 (four potted plants).
+- "Clovers - Plants / Foliage" by Studio Lab (https://sketchfab.com/studiolab.dev), https://sketchfab.com/3d-models/clovers-plants-foliage-d68dc45e329e48e3bc83ecc5448a6c25 (clover patch).
+Monstera: see above. Its model files are not stored in this repository (the creator asks that the model is not re-uploaded); they are loaded from a private location, EXT_BASE in garden.html.
+More Sketchfab models, all CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), simplified and recompressed for this site:
+- "Realistic HD Joshua tree (19/30)" by PlantCatalog (https://sketchfab.com/PlantCatalog), https://sketchfab.com/3d-models/realistic-hd-joshua-tree-1930-7198687a6a9645e38e33108cbb4c71dc
+- "Realistic HD Saguaro cactus (15/30)" by PlantCatalog, https://sketchfab.com/3d-models/realistic-hd-saguaro-cactus-1530-fb499e4ae4c749f58a9f10f60e38cf1a
+- "Realistic Palm Tree Free" by Next Spring (https://sketchfab.com/NextSpring), https://sketchfab.com/3d-models/realistic-palm-tree-free-39052ea764c945858449e699318efa53
+- "Coconut Palm" by evolveduk (https://sketchfab.com/evolveduk), https://sketchfab.com/3d-models/coconut-palm-26e787f2ff2e4c0fb004c3b0210805a3
+- "Plant" by DJMaesen (https://sketchfab.com/bumstrum), https://sketchfab.com/3d-models/plant-a2643028d9a44b2ab65f918e4dca4241
+- "Lilypads" by sligocreatures (https://sketchfab.com/sligocreatures), https://sketchfab.com/3d-models/lilypads-9c55bc7d174a42878a47f31c2895a607
+- "Hibiscus Flower" by VeeRuby Technologies Pvt Ltd (https://sketchfab.com/veerubyinc), https://sketchfab.com/3d-models/hibiscus-flower-af897de85581408784668b7fc2ac63fb
+- "Succulent plants" by uniko (https://sketchfab.com/uniko), https://sketchfab.com/3d-models/succulent-plants-ea9a2df2a598410f9f63ba9380795f92
+- "Tropical Plants Pack M02P" by MozzarellaARC (https://sketchfab.com/mozzarellaARC), https://sketchfab.com/3d-models/tropical-plants-pack-m02p-2f093afb792742438f0f7ba7eaab90f0
+- "Tropical Mango Trees" by Jagobo (https://sketchfab.com/Jagobo), https://sketchfab.com/3d-models/tropical-mango-trees-6997814540f14929bf13cf3828b5dc90
+- "Realistic HD Candelabra tree (24/40)" and "(1/40)" by PlantCatalog (https://sketchfab.com/PlantCatalog), https://sketchfab.com/3d-models/realistic-hd-candelabra-tree-2440-fe87266ef92a478b8c292c00f1be945f and https://sketchfab.com/3d-models/realistic-hd-candelabra-tree-140-0ecb4a905ebb438fa989edae8de9c5dc
+- "Tree-like Cactus Cereus peruvianus" by matousekfoto (https://sketchfab.com/matousekfoto), https://sketchfab.com/3d-models/tree-like-cactus-cereus-peruvianus-8b1baf5ffe894d95b8411c6bfec9042b
+- "African Olive" and "Water Lily (Nymphaea Odorata)" by Valery.Li (https://sketchfab.com/Valery.Li), https://sketchfab.com/3d-models/african-olive-9ac2e799b40b4d129074ee04c4e6a57f and https://sketchfab.com/3d-models/water-lily-nymphaea-odorata-4c793ce129424a1aa8e05aef5838e269
+- "Texture of water lilies - Nenúfares" by Tijerín Art Studio (https://sketchfab.com/tijerin_art), https://sketchfab.com/3d-models/texture-of-water-lilies-nenufares-7d6c98fc198b4617976eff97cd930aeb
