@@ -289,6 +289,16 @@ main{display:grid;grid-template-columns:minmax(0,2fr) minmax(360px,1fr);min-heig
 .edspot{border:1px solid var(--line);border-radius:10px;padding:8px;display:grid;gap:6px;background:var(--bg2)}.edh{display:flex;gap:6px;align-items:center}.edh i{font-style:normal;flex:none;width:24px;height:24px;border-radius:50%;background:var(--gilt);color:#1a140a;font-weight:700;font-size:12px;display:grid;place-items:center}.edh .edt{flex:1;min-width:0;background:var(--bg)}.edh button{flex:none;min-height:34px;border-radius:8px;border:1px solid var(--line);background:none;color:var(--ink);font-size:13px;padding:0 8px}.edh button.on{background:var(--gilt);color:#1a140c;border-color:var(--gilt)}.edspot textarea{background:var(--bg)}.edr{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--mute)}.edr input{flex:1;accent-color:var(--gilt)}
 .edbar{display:flex;gap:8px;flex-wrap:wrap}.edhint{color:var(--mute);font-size:13px;margin:0}#lc.placing #lcStage{cursor:crosshair}
 #lcAct{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 2px;position:relative}#lcAct button{min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--bg2);font-size:14px;color:var(--ink)}#lcAct button:hover{border-color:var(--gilt)}
+#lcAct .ic,#shareBtn .ic{width:18px;height:18px;flex:none}#shareBtn .ic{margin-right:6px;vertical-align:-3px}
+#lcAct button{display:inline-flex;align-items:center;gap:8px}#lcAct #lcFav.on .ic{fill:currentColor}
+#lcAct .bl{white-space:nowrap}
+@media (max-width:900px),(orientation:landscape) and (max-height:500px){
+ #lcAct{gap:12px}
+ #lcAct button{width:52px;height:52px;min-height:52px;padding:0;justify-content:center;border-radius:50%}
+ #lcAct .ic{width:26px;height:26px}
+ #lcAct .bl{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+ #shMenu{top:62px}
+}
 #shMenu{position:absolute;left:0;top:46px;z-index:6;background:#1b1812;border:1px solid var(--line);border-radius:10px;box-shadow:0 14px 34px rgba(0,0,0,.55);padding:6px;display:none;min-width:210px}#shMenu.show{display:grid}#shMenu .shn{font-size:12px;line-height:1.4;color:var(--mute);margin:6px 8px 4px;max-width:230px}#shMenu a,#shMenu button{display:block;text-align:left;border:0;background:none;color:var(--ink);padding:9px 12px;border-radius:7px;font-size:14px;text-decoration:none;min-height:38px;cursor:pointer}#shMenu a:hover,#shMenu button:hover{background:rgba(212,171,85,.18)}
 #printSheet{display:none}
 @media print{@page{size:A4;margin:11mm}html,body{background:#fff!important;height:auto!important;overflow:visible!important}
@@ -622,6 +632,7 @@ body.showVisit #visit{display:flex}
 #lcWrap.fr{box-shadow:0 0 0 calc(var(--fr)*.1) #1d1407,0 0 0 calc(var(--fr)*.28) #dcc07a,0 0 0 calc(var(--fr)*.38) #7d5f24,0 0 0 calc(var(--fr)*.78) #b8913f,0 0 0 calc(var(--fr)*.9) #e2c986,0 0 0 var(--fr) #4f3a13,0 calc(var(--fr)*1.4) calc(var(--fr)*3) calc(var(--fr)*.6) rgba(0,0,0,.75)}
 /* tidy: the four actions sit in an even grid, and on small screens the tools are icons so nothing overlaps Hang */
 #lcAct{display:grid;grid-template-columns:1fr 1fr;gap:8px;max-width:440px}#lcAct button{padding:0 8px;white-space:nowrap}#lcAct>button:last-of-type:nth-of-type(odd){grid-column:1/-1}
+@media (max-width:900px),(orientation:landscape) and (max-height:500px){#lcAct{display:flex;max-width:none;gap:12px}#lc #lcTools button{width:52px;height:52px;flex:0 0 auto;padding:0!important;font-size:0!important}#lc #lcTools #lcIn,#lc #lcTools #lcOut{display:none}}
 @media(max-width:900px){#lc #lcTools{right:auto}#lc #lcTools button,#lc #lcTools button:nth-child(-n+2){flex:0 0 auto;padding:0 12px}}
 @media(max-width:560px){#lc #lcTools #lcReset,#lc #lcTools #lcSpots,#lc #lcTools #lcMag{font-size:0!important;flex:0 0 42px;padding:0!important}#lcReset::before{content:"↺";font-size:19px}#lcSpots::before{content:"✦";font-size:17px}#lcMag::before{content:"🔍";font-size:16px}#lcSpots[aria-pressed="false"]::before{opacity:.35}#lcSpots[aria-pressed="true"],#lcMag[aria-pressed="true"]{border-color:var(--gilt)}}
 #lc.min{grid-template-columns:minmax(0,1fr)!important;grid-template-rows:minmax(0,1fr)!important}
@@ -629,6 +640,24 @@ body.showVisit #visit{display:flex}
 @media(max-width:900px){#lcTools{left:8px;right:8px;gap:4px}#lcTools button{flex:1 1 auto;white-space:nowrap;font-size:13px;padding:0 6px;min-width:40px}#lcTools button:nth-child(-n+2){flex:0 0 42px;font-size:18px}}
 @media(max-width:900px){#lcInfo .dl{position:static;z-index:auto;background:none;color:inherit;font:inherit;padding:0;border-radius:0;line-height:inherit;pointer-events:auto;display:grid}#lcInfo .dl button{font-size:15px}#lcInfo .dl button b{font-size:15px;line-height:1.3}#lcInfo .dl button span{font-size:14.5px}}
 @media(max-width:900px){#lc{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,52vh) minmax(0,1fr)}#lcSide{min-height:0}}
+/* phones: the painting tools are three round icons (pinch to zoom, so no + and -); Reset only appears once zoomed */
+@media (max-width:900px),(orientation:landscape) and (max-height:500px){
+ #lcTools{left:10px;right:auto;bottom:10px;gap:10px}
+ #lcTools button{flex:none;width:52px;height:52px;min-width:0;padding:0!important;border-radius:50%;font-size:0!important;display:inline-flex;align-items:center;justify-content:center}
+ #lcTools button::before{font-size:24px;line-height:1}
+ #lcReset::before{content:"\21BA"}#lcSpots::before{content:"\2726"}#lcMag::before{content:"\1F50D";font-size:21px!important}
+ #lcReset{display:none!important}#lc.zoomed #lcReset{display:inline-flex!important}
+ #lcHang{bottom:72px;right:10px}
+ #lcMagG{bottom:74px}
+}
+@media (max-width:900px) and (pointer:coarse),(orientation:landscape) and (max-height:500px) and (pointer:coarse){#lcIn,#lcOut{display:none!important}}
+/* phone held sideways: painting on the left, text on the right (and the text starts hidden) */
+@media (orientation:landscape) and (max-height:500px){
+ #lc{grid-template-columns:minmax(0,1fr) min(44%,340px);grid-template-rows:minmax(0,1fr)}
+ #lcSide{border-left:1px solid var(--line);border-top:0;padding:12px 14px 20px}
+ #lcSide h2{font-size:20px}
+ #lcHang{bottom:10px}#lcMagG{bottom:72px}
+}
 #fsHead,#fsFoot,#fOpen{display:none}
 /* Browse toolbar, wide screens: the same Filters panel as on phones, plus a More menu for the occasional tools */
 @media(min-width:701px) and (max-width:999px){
@@ -794,7 +823,7 @@ header .btn{white-space:nowrap}#tabs{flex:none}
   <button class="btn hbtn" id="fAddMy" type="button" title="Upload a picture of your own to your account. A person checks it first and it is private to you."><span aria-hidden="true">⬆</span> <span class="hl">Upload</span></button>
   <button class="btn hbtn" id="fSafe" type="button" aria-pressed="false" title="Safe search hides nude and explicit works.">🛡</button>
   <label class="btn hbtn notranslate" id="langW" translate="no" title="Language: translate the page"><span id="langIco" aria-hidden="true">🌐</span><button type="button" id="langReset" class="notranslate" hidden title="Back to English" aria-label="Back to English">↺</button> <span id="langCode">Eng</span><select id="langSel" aria-label="Language"></select></label>
-  <button class="btn" id="shareBtn" disabled>Share</button>
+  <button class="btn" id="shareBtn" disabled><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>Share</button>
  </header>
  <main>
   <section id="visit" aria-label="Visit galleries">
@@ -956,7 +985,7 @@ header .btn{white-space:nowrap}#tabs{flex:none}
 #gt_el,.goog-te-banner-frame,iframe.skiptranslate,.goog-te-balloon-frame,#goog-gt-tt{display:none!important}body{top:0!important}.goog-text-highlight{background:none!important;box-shadow:none!important}
 #wMagG{position:absolute;left:50%;bottom:92px;transform:translateX(-50%);display:none;align-items:center;gap:8px;padding:6px 12px;z-index:4;font-size:13px}#wMagG.show{display:flex}#wMagG input{width:160px}#wMagG button{width:32px;height:32px;border-radius:50%;border:1px solid var(--line);background:#0006;color:inherit;font-size:18px;cursor:pointer}
 #wLoupe.show{display:block}#wLoupe img{position:absolute;max-width:none;user-select:none}
-@media(max-width:700px){#wLoupe{width:190px;height:190px}}
+@media (max-width:700px),(orientation:landscape) and (max-height:500px){#wLoupe{width:190px;height:190px}}
 #cv.mag{cursor:none}#cv.mag.hot{cursor:none}
 #wMag.on{background:#d4ab55;color:#1a140c}
 #wMagHint{position:absolute;left:50%;top:70px;transform:translate(-50%,-10px);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;padding:10px 16px;font-size:14px;max-width:min(520px,90vw);text-align:center;z-index:7}
@@ -964,23 +993,23 @@ header .btn{white-space:nowrap}#tabs{flex:none}
 #wCard .about.sum p{font-size:15.5px;line-height:1.55;margin:10px 0 4px}
 #wCard h3 .dt{font-weight:400;opacity:.75;font-size:.8em}
 #wCard .sumb{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}#wCard .sumb .lcgo{margin:0}
-@media(max-width:700px){#walk:has(#wCard.show) #wHt{display:none}}
-#wHt{position:absolute;left:14px;bottom:20px;z-index:6;display:flex;flex-direction:row-reverse;align-items:center;padding:2px;gap:2px}@media(max-width:700px){#wHt{bottom:86px}}#wHt button{width:44px;height:44px;border:0;background:transparent;color:inherit;font-size:16px;border-radius:8px}#wHt button:hover{background:rgba(212,171,85,.15)}#wHt span{font-size:12px;opacity:.85;padding:0 2px;min-width:44px;text-align:center}#walk.arranging #wHt{display:none}
+@media (max-width:700px),(orientation:landscape) and (max-height:500px){#walk:has(#wCard.show) #wHt{display:none}}
+#wHt{position:absolute;left:14px;bottom:20px;z-index:6;display:flex;flex-direction:row-reverse;align-items:center;padding:2px;gap:2px}@media (max-width:700px),(orientation:landscape) and (max-height:500px){#wHt{bottom:86px}}#wHt button{width:44px;height:44px;border:0;background:transparent;color:inherit;font-size:16px;border-radius:8px}#wHt button:hover{background:rgba(212,171,85,.15)}#wHt span{font-size:12px;opacity:.85;padding:0 2px;min-width:44px;text-align:center}#walk.arranging #wHt{display:none}
 #wPad{position:absolute;right:14px;bottom:20px;z-index:6;display:grid;grid-template-columns:repeat(3,44px);grid-template-rows:repeat(3,44px);gap:2px;padding:4px;touch-action:none;user-select:none;-webkit-user-select:none}
 #wPad button{border:0;background:rgba(212,171,85,.08);color:inherit;border-radius:8px;font:600 14px "Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;padding:0;touch-action:none}
 #wPad button:hover,#wPad button.on{background:rgba(212,171,85,.3)}
 #wPad .n{grid-area:1/2}#wPad .w{grid-area:2/1}#wPad .c{grid-area:2/2;font-size:22px;color:var(--gilt)}#wPad .e{grid-area:2/3}#wPad .s{grid-area:3/2}
-@media(max-width:700px){#wPad{bottom:86px}#walk:has(#wCard.show) #wPad{display:none}}
+@media (max-width:700px),(orientation:landscape) and (max-height:500px){#wPad{bottom:86px}#walk:has(#wCard.show) #wPad{display:none}}
 #wZoomG{display:flex;gap:0;overflow:hidden;padding:0}
 #wZoomG button{min-height:44px;min-width:44px;border:0;background:transparent;font-size:20px;color:inherit}
 #wZoomG button:hover{background:rgba(212,171,85,.15)}
 #wZoom{position:absolute;left:50%;top:16px;transform:translate(-50%,-8px);padding:6px 6px 6px 14px;display:flex;align-items:center;gap:10px;font-size:14px;opacity:0;pointer-events:none;transition:.2s}
-@media(max-width:700px){#wZoomG{display:none}}
+@media (max-width:700px),(orientation:landscape) and (max-height:500px){#wZoomG{display:none}}
 
 /* walk-through layout: tools and tour on the left, details on the right, painting framed in the middle */
 #wLeft{display:contents}
-@media(max-width:700px){#wBar{left:14px;top:76px;bottom:auto;transform:none;width:min(calc(100% - 28px),380px)}#wPad,#wHt{bottom:20px}}
-@media(min-width:701px){
+@media (max-width:700px),(orientation:landscape) and (max-height:500px){#wBar{left:14px;top:86px;bottom:auto;transform:none;width:min(calc(100% - 28px),380px)}#wPad,#wHt{bottom:20px}}
+@media(min-width:701px) and (min-height:501px),(min-width:701px) and (orientation:portrait){
 #wLeft{display:flex;flex-direction:column;gap:8px;position:absolute;left:14px;top:14px;bottom:14px;width:236px;z-index:5;pointer-events:none}
 #wLeft>*{pointer-events:auto}
 #wLeft #wRoom{position:static;max-width:none;padding:9px 14px;flex:none;pointer-events:none}
@@ -1004,15 +1033,15 @@ header .btn{white-space:nowrap}#tabs{flex:none}
 }
 #wCard .zrow{display:flex;gap:8px;align-items:center;margin-top:8px}#wCard .zrow span{font-size:13px;color:var(--mute);margin-right:2px}#wCard .zrow .lcgo{margin:0;min-width:40px}#wCard .sumb .lcgo,#wCard .zrow .lcgo{min-height:40px;padding:0 12px;font-size:14px}#wCard .zrow{flex-wrap:nowrap}
 #walk:has(#wCard.show) #wZoom{display:none}
-@media(min-width:701px){#walk #wCard,#walk #wCard.left{top:14px;right:14px;left:auto;max-height:calc(100% - 28px);background:rgba(20,17,13,.98);transform:translateX(calc(100% + 40px))!important}#walk #wCard.show,#walk #wCard.left.show{transform:none!important}}
+@media(min-width:701px) and (min-height:501px),(min-width:701px) and (orientation:portrait){#walk #wCard,#walk #wCard.left{top:14px;right:14px;left:auto;max-height:calc(100% - 28px);background:rgba(20,17,13,.98);transform:translateX(calc(100% + 40px))!important}#walk #wCard.show,#walk #wCard.left.show{transform:none!important}}
 #wCard .lcgo.on{background:#d4ab55;color:#1a140c;border-color:#d4ab55;font-weight:700}
 .rfacts{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 8px}.rfacts span{font-size:12px;border:1px solid var(--gilt);border-radius:999px;padding:2px 9px;color:var(--gilt)}.rin{margin:12px 0 4px;font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--gilt)}.rlist{margin:0;padding-left:20px;font-size:14px;line-height:1.35}.rlist li{margin:0 0 6px}.rlist span,.rlist i{color:var(--mute)}.rtip{font-size:12px;color:var(--mute)}
 #wTop .btn[aria-pressed=true],#wTop .btn.on{background:#d4ab55!important;color:#1a140c!important;border-color:#d4ab55!important;font-weight:700}
 #wFavs{display:flex;align-items:center;gap:6px}#wFavs span{font-size:12px;color:var(--mute);flex:none}#wFavs .btn{flex:1;font-size:12px;padding:0 4px}
 #wMusG select{border-radius:8px;background:rgba(255,255,255,.05);border:1px solid rgba(212,171,85,.25);color:var(--ink);font-size:13px;padding:0 6px;min-width:0;width:100%}#wMusG select option{background:#1e1b16;color:#f2eee6}#wMusG .wvol{grid-column:1/-1;display:flex;align-items:center;gap:8px;font-size:12px;color:var(--mute)}#wMusG .wvol input{flex:1;min-width:0}#wMusG .btn{white-space:nowrap}
-@media(max-width:700px){#wTop.open>#wMusG{display:grid;grid-template-columns:auto 1fr;align-items:center;padding:0;background:none;border:0}#wTop.open{display:grid;grid-template-columns:1fr 1fr;width:min(320px,calc(100% - 28px));max-height:calc(100% - 300px)}#wTop.open>#wOpts,#wTop.open>#wMusG,#wTop.open>#wLangSel,#wTop.open>#wFavs,#wTop.open>#wBlue{grid-column:1/-1}#wTop.open{gap:5px;padding:6px}#wTop.open>.btn,#wTop.open #wMusG .btn,#wTop.open #wMusG select{min-height:34px;font-size:13px}#wTop.open #wMusG{gap:4px}#wTop.open>#wExit,#wTop.open>#wNextRoom{font-size:12px;padding:0 4px}#wTop.open>#wFavs{display:flex}}
+@media (max-width:700px),(orientation:landscape) and (max-height:500px){#wTop.open>#wMusG{display:grid;grid-template-columns:auto 1fr;align-items:center;padding:0;background:none;border:0}#wTop.open{display:grid;grid-template-columns:1fr 1fr;width:min(320px,calc(100% - 28px));max-height:calc(100% - 300px)}#wTop.open>#wOpts,#wTop.open>#wMusG,#wTop.open>#wLangSel,#wTop.open>#wFavs,#wTop.open>#wBlue{grid-column:1/-1}#wTop.open{gap:5px;padding:6px}#wTop.open>.btn,#wTop.open #wMusG .btn,#wTop.open #wMusG select{min-height:34px;font-size:13px}#wTop.open #wMusG{gap:4px}#wTop.open>#wExit,#wTop.open>#wNextRoom{font-size:12px;padding:0 4px}#wTop.open>#wFavs{display:flex}}
 #wOpts{display:none}#wTop .opt[hidden]{display:none!important}
-@media(max-width:700px){#wOpts{display:inline-flex;align-items:center}#wTop .opt{display:none}#wTop>.btn:not(#wOpts),#wTop>#wZoomG,#wTop>#wMu#wTop>#wMusG,#wTop>#wFavs{display:none}#wTop.open>#wFavs{display:flex}#wTop.open>.btn:not(#wOpts),#wTop.open>#wZoomG{display:inline-flex}#wTop.open>#wMusG{display:grid}#wTop.open .opt{display:inline-flex;align-items:center}#wTop.open{flex-direction:column;justify-content:flex-start;align-items:stretch;flex-wrap:nowrap;top:134px;width:min(260px,calc(100% - 28px));max-width:none;max-height:calc(100% - 330px);overflow:auto;padding:8px;gap:6px;background:rgba(20,17,13,.94);border:1px solid rgba(212,171,85,.4);border-radius:10px}#wTop.open>*{width:100%;box-sizing:border-box;flex:none}#wTop.open>.btn{display:flex;align-items:center;justify-content:center;min-height:42px;padding:0 10px}#wTop.open>#wLangSel{display:block}#wTop.open>#wMusG{width:100%}#wTop.open>#wZoomG{display:flex}}
+@media (max-width:700px),(orientation:landscape) and (max-height:500px){#wOpts{display:inline-flex;align-items:center}#wTop .opt{display:none}#wTop>.btn:not(#wOpts),#wTop>#wZoomG,#wTop>#wMusG,#wTop>#wFavs{display:none}#wTop.open>#wFavs{display:flex}#wTop.open>.btn:not(#wOpts),#wTop.open>#wZoomG{display:inline-flex}#wTop.open>#wMusG{display:grid}#wTop.open .opt{display:inline-flex;align-items:center}#wTop.open{flex-direction:column;justify-content:flex-start;align-items:stretch;flex-wrap:nowrap;top:134px;width:min(260px,calc(100% - 28px));max-width:none;max-height:calc(100% - 330px);overflow:auto;padding:8px;gap:6px;background:rgba(20,17,13,.94);border:1px solid rgba(212,171,85,.4);border-radius:10px}#wTop.open>*{width:100%;box-sizing:border-box;flex:none}#wTop.open>.btn{display:flex;align-items:center;justify-content:center;min-height:42px;padding:0 10px}#wTop.open>#wLangSel{display:block}#wTop.open>#wMusG{width:100%}#wTop.open>#wZoomG{display:flex}}
 #wHangM{position:absolute;right:14px;top:70px;z-index:4;width:min(360px,calc(100% - 28px));padding:6px;display:none;max-height:calc(100% - 160px);overflow:auto}#wHangM.show{display:grid;gap:4px}
 #wHangM button{text-align:left;border:0;background:none;border-radius:8px;padding:9px 12px;display:grid;gap:2px;color:inherit}#wHangM button:hover{background:rgba(212,171,85,.15)}#wHangM button[aria-pressed=true]{background:rgba(212,171,85,.25)}#wHangM b{font-size:14px;font-weight:600}#wHangM span{font-size:12px;color:var(--mute)}
 #walk.arranging #wArr{background:var(--gilt);color:#1a140a;border-color:var(--gilt)}
@@ -1043,11 +1072,33 @@ header .btn{white-space:nowrap}#tabs{flex:none}
 #wIntro .hint,#wDed,#wSub,#wProg{display:none}
 #wIntro .hint{font-size:14px;color:var(--mute);margin:16px auto 0;max-width:46ch}
 #wProg{font-size:13px;color:var(--mute);margin-top:10px}
-@media(max-width:700px){
+@media (max-width:700px),(orientation:landscape) and (max-height:500px){
  #wCard{left:10px;right:10px;top:auto;bottom:10px;width:auto;max-height:38vh;transform:translateY(calc(100% + 120px))}
  #wCard.show{transform:none}
  #wRoom b{font-size:17px}
  #wCard{padding:16px}
+}
+@media (max-width:700px) and (orientation:portrait){#wTop.open{top:154px;max-height:calc(100% - 340px)}}
+/* phones: pinch to zoom, so no - and + buttons; the zoom readout and reset sit clear of the top panels */
+@media (max-width:700px) and (pointer:coarse),(orientation:landscape) and (max-height:500px) and (pointer:coarse){
+ #wCZOut,#wCZIn,#wTop.open>#wZoomG{display:none!important}
+ #wCZR{display:none}#walk.zoomed #wCZR{display:inline-block}
+}
+@media (max-width:700px),(orientation:landscape) and (max-height:500px){
+ #wZoom{top:auto;bottom:188px;left:auto;right:14px;transform:none;padding:4px 4px 4px 12px;gap:8px}
+}
+/* phone held sideways: the painting needs the room, so the info card starts hidden and opens from an (i) button */
+#wInfoFab{display:none}
+@media (orientation:landscape) and (max-height:500px){
+ #wCard,#wCard.left{left:auto;right:10px;top:66px;bottom:10px;width:min(330px,46vw);max-height:none;transform:translateX(calc(100% + 30px))!important}
+ #wCard.show,#wCard.left.show{transform:none!important}
+ #wCard .det h3{font-size:19px}#wCard .about.sum p{font-size:14px;line-height:1.45;margin:6px 0 2px}
+ #wTop.open{top:10px;max-height:calc(100% - 20px);width:min(270px,60vw)}
+ #walk:has(#wTop.open) #wPad,#walk:has(#wTop.open) #wHt,#walk:has(#wTop.open) #wBar{display:none}
+ #wBar{left:50%;top:auto;bottom:14px;transform:translateX(-50%);width:min(400px,calc(100% - 340px))}
+ #walk:has(#wCard.show) #wBar{left:14px;transform:none;width:calc(100% - 370px)}
+ #walk.canInfo:not(:has(#wCard.show)):not(.intro) #wInfoFab{display:flex}
+ #wInfoFab{position:absolute;left:424px;top:14px;z-index:6;width:52px;height:52px;border-radius:50%;align-items:center;justify-content:center;font-size:24px;font-style:italic;font-family:Georgia,serif;color:var(--gilt);padding:0}
 }
 </style>
 <div id="walk" aria-label="Walk-through gallery">
@@ -1068,6 +1119,7 @@ header .btn{white-space:nowrap}#tabs{flex:none}
  <div id="wZoom" class="panel"><span>Zoom <b id="wZoomV">×1</b></span><button id="wZoomR">Reset</button></div>
  <div id="wMagG" class="panel"><span>Size</span><button id="wMagMinus" aria-label="Smaller magnifier">−</button><input id="wMagSz" type="range" min="90" max="500" step="5" aria-label="Magnifier size"><button id="wMagPlus" aria-label="Larger magnifier">+</button></div>
  <div id="wMagHint" class="panel">Move the magnifying glass over a painting. Scroll to change the strength; Shift+scroll or the Size slider changes its size. Press 🔍 again or Esc to stop.</div>
+ <button type="button" id="wInfoFab" class="panel" aria-label="Show info about this painting" title="Show info about this painting">i</button>
  <aside id="wCard" class="panel" aria-live="polite"><button class="x" id="wCardX" aria-label="Close details">×</button><div class="det" id="wDet"></div></aside>
  <div id="wIntro"><div>
   <h2 id="wTitle"></h2>
@@ -1170,7 +1222,7 @@ document.addEventListener("click",e=>{const b=e.target.closest("[data-lcgo]");if
 // ---------- look closer viewer ----------
 const LC={id:null,k:1,X:0,Y:0,bw:0,bh:0,sel:-1},LM={on:false,z:3,size:230};
 const lcLW=()=>Math.round(Math.min(210,Math.max(160,$("lcStage").clientWidth*.19)));
-function lcLayout(){const st=$("lcStage"),SW=st.clientWidth,SH=st.clientHeight-(innerWidth<=900?116:0),r=BY[LC.id],ar=r.ar||1;const res=(NOTES[LC.id]&&NOTES[LC.id].spots.length&&innerWidth>900)?2*(lcLW()+26):0;const F=r.sc?0:Math.round(Math.max(9,Math.min(22,Math.min(SW,SH)*.028))),mh=(innerWidth<=900?SH*.94:SH-132)-2*F;let bw=Math.min(SW*.92,SW-res)-2*F,bh=bw/ar;if(bh>mh){bh=mh;bw=bh*ar}LC.bw=bw;LC.bh=bh;LC.SW=SW;LC.SH=SH;LC.T=innerWidth<=900?52:0;const w=$("lcWrap");w.style.width=bw+"px";w.style.height=bh+"px";w.classList.toggle("fr",F>0);w.style.setProperty("--fr",F+"px")}
+function lcLayout(){const st=$("lcStage"),SW=st.clientWidth,SH=st.clientHeight-(innerWidth<=900?(landPh()?0:116):0),r=BY[LC.id],ar=r.ar||1;const res=(NOTES[LC.id]&&NOTES[LC.id].spots.length&&innerWidth>900)?2*(lcLW()+26):0;const F=r.sc?0:Math.round(Math.max(9,Math.min(22,Math.min(SW,SH)*.028))),mh=(innerWidth<=900?SH*.94:SH-132)-2*F;let bw=Math.min(SW*.92,SW-res)-2*F,bh=bw/ar;if(bh>mh){bh=mh;bw=bh*ar}LC.bw=bw;LC.bh=bh;LC.SW=SW;LC.SH=SH;LC.T=innerWidth<=900&&!landPh()?52:0;const w=$("lcWrap");w.style.width=bw+"px";w.style.height=bh+"px";w.classList.toggle("fr",F>0);w.style.setProperty("--fr",F+"px")}
 function lcHi(){const r=BY[LC.id];if(LC.hi||!r||!r.f||(LC.k<2.2&&!LM.on))return;LC.hi=true;const id=LC.id,im=new Image();im.referrerPolicy="no-referrer";im.onload=()=>{if(LC.id===id&&im.naturalWidth>1900)$("lcImg").src=im.src};im.onerror=()=>{};try{im.src=hiURL(r)}catch(e){}}
 let lcT;
 function lcLabels(){
@@ -1191,7 +1243,7 @@ function lcLabels(){
   const stub=ax-dir*-1*0+(p.side?-22:22),dx=m.x-stub,dy=m.y-ay,dl=Math.hypot(dx,dy)||1,ex=m.x-dx/dl*17,ey=m.y-dy/dl*17;
   h+=`<path data-i="${i}" class="${LC.sel===i?"on":""}" d="M${ax},${ay} H${stub} L${ex},${ey}"/><circle cx="${ax}" cy="${ay}" r="3"/>`});
  S.innerHTML=h}
-function lcApply(anim){lcHi();const w=$("lcWrap");w.classList.toggle("anim",!!anim);w.style.transform=`translate(${LC.X}px,${LC.Y}px) scale(${LC.k})`;for(const m of $("lcMk").children)m.style.transform=`scale(${1/LC.k})`;$("lcRing").style.borderWidth=(2/LC.k)+"px";
+function lcApply(anim){lcHi();$("lc").classList.toggle("zoomed",LC.k>1.02);const w=$("lcWrap");w.classList.toggle("anim",!!anim);w.style.transform=`translate(${LC.X}px,${LC.Y}px) scale(${LC.k})`;for(const m of $("lcMk").children)m.style.transform=`scale(${1/LC.k})`;$("lcRing").style.borderWidth=(2/LC.k)+"px";
  lcLabels();const S=$("lcLines");clearTimeout(lcT);if(anim){S.style.opacity=0;lcT=setTimeout(()=>{S.style.opacity=1},700)}else S.style.opacity=1}
 function lcFit(anim){LC.k=1;LC.X=(LC.SW-LC.bw)/2;LC.Y=(LC.SH-LC.bh)/2+LC.T;lcApply(anim)}
 function lcSel(i,anim=true){const n=NOTES[LC.id];LC.sel=i;for(const b of $("lcInfo").querySelectorAll(".dl button"))b.classList.toggle("on",+b.dataset.i===i);for(const m of $("lcMk").children)m.classList.toggle("on",+m.dataset.i===i);for(const b of $("lcLab").children)b.classList.toggle("on",+b.dataset.i===i);
@@ -1251,11 +1303,16 @@ $("sm").addEventListener("change",e=>{if(e.target.id!=="smFile"||!e.target.files
 function updStN(){updCol()}
 function saveStudio(){try{updStN();localStorage.setItem("gm-studio",JSON.stringify(STUDIO));if(navigator.storage&&navigator.storage.persist)navigator.storage.persist()}catch(e){toast("This browser would not let the studio save. Use Export to keep a copy.")}}
 const asNote=o=>({about:o.about||"",spots:o.spots,studio:true,src:[],author:o.author||""});
+const landPh=()=>matchMedia("(orientation:landscape) and (max-height:500px)").matches;
+const IC=p=>`<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`;
+const ICONS={folder:IC('<path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7z"/>'),fav:IC('<path d="M12 20.5s-7.3-4.6-9.2-9.2C1.6 8 3.5 5 6.7 5c2 0 3.3 1 5.3 2.9C14 6 15.3 5 17.3 5c3.2 0 5.1 3 3.9 6.3-1.9 4.6-9.2 9.2-9.2 9.2z"/>'),studio:IC('<path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/>'),print:IC('<path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M6 14h12v8H6z"/>'),share:IC('<circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.800 4M15.4 6.5l-6.800 4"/>'),details:IC('<rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/>')};
+const lab=(k,t)=>ICONS[k]+`<span class="bl">${t}</span>`;
+function noteFor(id){if(EDIT&&EDIT.id===id)return EDIT.draft;if(SHARED&&SHARED.id===id&&!VIEWSTD.has(id))return SHARED.note;if(STUDIO[id]&&!VIEWSTD.has(id)&&!(SHARED&&SHARED.id===id))return asNote(STUDIO[id]);return STD[id]||null}
 function noteFor(id){if(EDIT&&EDIT.id===id)return EDIT.draft;if(SHARED&&SHARED.id===id&&!VIEWSTD.has(id))return SHARED.note;if(hasS(id)&&!VIEWSTD.has(id)&&!(SHARED&&SHARED.id===id))return asNote(STUDIO[sk(id)]);return STD[id]||null}
 function syncNote(id){QN.q=null;if(BY[id])delete BY[id]._c;const n=noteFor(id);if(n)NOTES[id]=n;else delete NOTES[id]}
 function lcInfoHTML(id){const r=BY[id],n=NOTES[id],life=(r.ab||r.ad)?` (${esc(r.ab||"?")}–${esc(r.ad||"?")})`:"";
  const mine=hasS(id),vk=vkeys(id),shared=SHARED&&SHARED.id===id,showing=n&&n.studio&&!EDIT;
- const head=`<h2>${esc(r.t)}</h2><div class="who">${esc(r.a||"Unknown artist")}${life}</div><div class="meta">${esc([r.d,(r.c||[])[0]].filter(Boolean).join(" · "))}</div><div id="lcAct"><button type="button" id="lcFav" aria-pressed="false">♡ Favourite</button><button type="button" id="lcFolder" aria-haspopup="true">📁 Folder</button><div id="fdMenu" role="menu"></div><button type="button" id="lcStudio">✎ ${r.u?"Edit notes":mine?"Edit in studio":"Studio"}</button>${r.u?`<button type="button" id="lcMyEdit">🖼 Details</button>`:""}<button type="button" id="lcPrint">🖨 Print</button><button type="button" id="lcShare" aria-haspopup="true">↗ Share</button><div id="shMenu" role="menu"></div></div>`;
+ const head=`<h2>${esc(r.t)}</h2><div class="who">${esc(r.a||"Unknown artist")}${life}</div><div class="meta">${esc([r.d,(r.c||[])[0]].filter(Boolean).join(" · "))}</div><div id="lcAct"><button type="button" id="lcFav" aria-pressed="false" aria-label="Favourite" title="Add to favourites">${lab("fav","Favourite")}</button><button type="button" id="lcFolder" aria-haspopup="true" aria-label="Folder" title="Add to a folder">${lab("folder","Folder")}</button><div id="fdMenu" role="menu"></div>${(()=>{const t=r.u?"Edit notes":mine?"Edit in studio":"Studio";return `<button type="button" id="lcStudio" aria-label="${t}" title="${t}">${lab("studio",t)}</button>`})()}${r.u?`<button type="button" id="lcMyEdit" aria-label="Details" title="Details">${lab("details","Details")}</button>`:""}<button type="button" id="lcPrint" aria-label="Print" title="Print">${lab("print","Print")}</button><button type="button" id="lcShare" aria-haspopup="true" aria-label="Share" title="Share">${lab("share","Share")}</button><div id="shMenu" role="menu"></div></div>`;
  if(EDIT)return head+lcEditorHTML();
  const stud=r.u?"":(mine||shared)?`<div class="stud"><div class="studt">${shared&&!VIEWSTD.has(id)?`Shared studio version${SHARED.note.author?" by "+esc(SHARED.note.author):""}`:mine?esc(vname(sk(id))):"Standard notes"}</div><p>${shared&&!VIEWSTD.has(id)?"Written by someone else, not the standard notes.":showing?"Written by you. Only you see it unless you share it.":"The standard notes are showing."}</p><div class="seg2"><button type="button" data-view="std" aria-pressed="${!showing}">Standard notes</button><button type="button" data-view="mine" aria-pressed="${!!showing}">${shared&&!mine?"Shared version":"Your version"}</button></div>${vk.length>1?`<div class="seg2 vers">${vk.map(k=>`<button type="button" data-ver="${esc(k)}" aria-pressed="${sk(id)===k}">${vnum(k)>1?"My edit "+vnum(k):"My edit"}</button>`).join("")}</div>`:""}${shared&&!mine&&showing?`<button type="button" class="stbtn" data-savesh="1">Save a copy to my studio</button>`:""}</div>`:"";
  const scn=r.u?`<p class="scn">🖼 One of your uploads. Only you can see it, and a link to your gallery does not carry it.</p>`:r.sc?`<p class="scn">🗿 A sculpture, shown from the front. The markers point to features of the figure as seen from this side; in a gallery room you can walk all the way round it in 3D.</p>`:"";
@@ -1270,7 +1327,7 @@ function lcNavUpd(){const i=lcIdx(),N=gridList.length,on=i>=0&&N>1&&!EDIT;$("lcN
 function lcGo(d){if(EDIT)return;const i=lcIdx(),r=i<0?null:gridList[i+d];if(!r)return;openLC(r.id,-1);const b=$(d>0?"lcNext":"lcPrev");(b.disabled?$(d>0?"lcPrev":"lcNext"):b).focus()}
 $("lcPrev").onclick=()=>lcGo(-1);$("lcNext").onclick=()=>lcGo(1);
 function lcRender(){$("lcInfo").innerHTML=lcInfoHTML(LC.id);lcMarkers();updFavBtn();lcNavUpd();if($("lc").classList.contains("show")){lcLayout()}}
-function openLC(id,spot){const r=BY[id];if(!r)return;if(!NOTESOK){whenNotes().then(()=>openLC(id,spot));return}$("lc").classList.add("show");if(LM.on)lcMagSet(false);if(EDIT&&EDIT.id!==id)EDIT=null;PLACE=-1;LC.id=id;LC.hi=false;syncNote(id);hideTip();
+function openLC(id,spot){const r=BY[id];if(!r)return;if(!NOTESOK){whenNotes().then(()=>openLC(id,spot));return}$("lc").classList.add("show");lcAutoMin();if(LM.on)lcMagSet(false);if(EDIT&&EDIT.id!==id)EDIT=null;PLACE=-1;LC.id=id;LC.hi=false;syncNote(id);hideTip();
  $("lcImg").src=TH[id]||"";const big=new Image();big.onload=()=>{if(LC.id===id)$("lcImg").src=big.src};imgURL(id).then(u=>{if(u)big.src=u});
  $("lcInfo").innerHTML=lcInfoHTML(id);lcMarkers();lcNavUpd();
  $("lc").classList.add("show");setSpots(SPOTS);lcLayout();lcFit(false);$("lcRing").classList.remove("show");if(spot>=0)setTimeout(()=>lcSel(spot),60);else LC.sel=-1;$("lcX").focus()}
@@ -1364,7 +1421,10 @@ function lcLoupeAt(x,y,touch){const im=$("lcImg"),r=im.getBoundingClientRect(),L
  const S=LM.size,bw=r.width*LM.z,bh=r.height*LM.z,fx=(x-r.left)/r.width,fy=(y-r.top)/r.height;
  const ly=touch?Math.max(4,y-S-36):y-S/2;L.style.cssText=`width:${S}px;height:${S}px;left:${Math.max(4,Math.min(innerWidth-S-4,x-S/2))}px;top:${ly}px;background-image:url("${im.currentSrc||im.src}");background-size:${bw}px ${bh}px;background-position:${S/2-fx*bw}px ${S/2-fy*bh}px`;L.classList.add("show")}
 function lcMin(v){const L=$("lc");L.classList.toggle("min",v);const b=$("lcTog");b.setAttribute("aria-pressed",v);b.textContent=v?"▴ Show text":"▾ Hide text";if(L.classList.contains("show"))requestAnimationFrame(()=>{lcLayout();lcFit(false);if(LC.sel>=0)lcSel(LC.sel,false)})}
-$("lcTog").onclick=()=>lcMin(!$("lc").classList.contains("min"));
+let LCTXT=null,lcAuto=false;
+function lcAutoMin(){const L=$("lc");if(landPh()){if(LCTXT!==true&&!L.classList.contains("min")){lcAuto=true;lcMin(true)}}else if(lcAuto){lcAuto=false;lcMin(false)}}
+matchMedia("(orientation:landscape) and (max-height:500px)").addEventListener("change",()=>{if($("lc").classList.contains("show"))lcAutoMin()});
+$("lcTog").onclick=()=>{const v=!$("lc").classList.contains("min");lcAuto=false;if(landPh())LCTXT=!v;lcMin(v)};
 $("lcMag").onclick=()=>{lcMagSet(!LM.on);if(LM.on&&matchMedia("(pointer:coarse)").matches)toast("Touch and hold the painting, then slide to magnify.")};$("lcMagOff").onclick=()=>lcMagSet(false);
 $("lcReset").onclick=()=>{if(LM.on)lcMagSet(false);setSpots(true);lcSel(-1)};
 $("lcMagSz").oninput=()=>{LM.size=+$("lcMagSz").value};$("lcMagZ").oninput=()=>{LM.z=+$("lcMagZ").value};
@@ -1679,7 +1739,7 @@ function toggle(id){
 function toggleFav(id){if(FAVS.has(id)){FAVS.delete(id);toast("Removed from your favourites")}else{FAVS.add(id);toast("Added to your favourites")}saveFavs();
  const t=document.querySelector(`.tile[data-id="${id}"] .fav`);if(t){const on=FAVS.has(id);t.classList.toggle("on",on);t.textContent=on?"♥":"♡";t.setAttribute("aria-pressed",on)}
  updFavBtn();updCol();if(F.fav)refresh()}
-function updFavBtn(){const b=$("lcFav");if(!b||!LC.id)return;const on=FAVS.has(LC.id);b.textContent=on?"♥ Favourite":"♡ Favourite";b.setAttribute("aria-pressed",on);b.classList.toggle("on",on)}
+function updFavBtn(){const b=$("lcFav");if(!b||!LC.id)return;const on=FAVS.has(LC.id);b.title=on?"Remove from favourites":"Add to favourites";b.setAttribute("aria-pressed",on);b.classList.toggle("on",on)}
 function changed(){if(GALHOME&&!KEEPHOME)galHomeSet(false);save();renderFilters();renderGrid();renderPlan()}
 // ---------- your galleries, and the "Hang in…" picker ----------
 const ORD=["one","two","three","four","five","six","seven","eight"],CAP=48;
@@ -3610,13 +3670,14 @@ function floorTex(kind,hex){if(kind==="brickherring")kind="herring";if(kind==="t
   const nx=$("wNextSpot");if(nx)nx.onclick=()=>look(r.id,si>=0?(si+1)%n.spots.length:0);
   $("wCZOut").onclick=()=>{if(MAG.on)MAG.z=Math.max(1.5,MAG.z/1.5);else zoomT=Math.max(1,zoomT/1.5)};$("wCZIn").onclick=()=>{if(MAG.on)MAG.z=Math.min(10,MAG.z*1.5);else zoomT=Math.min(6,zoomT*1.5)};$("wCZR").onclick=()=>resetView()}
  function resetView(){if(MAG.on){MAG.z=3;return}zoomT=1;if(cur>=0&&stops[cur]&&cam.position.distanceTo(stops[cur].pos)<1.6){LK={pi:cur,spot:-1,go:true,y:stops[cur].yaw,p:0}}}
- function showSum(i){const it=placed[i];if(!it)return;const r=it.r,life=(r.ab||r.ad)?` (${esc(r.ab||"?")}\u2013${esc(r.ad||"?")})`:"";const c=$("wCard");
+ let LINFO=false;
+ function showSum(i,force){const it=placed[i];if(!it)return;if(landPh()&&!LINFO&&!force){cardFor=-1;sumI=i;$("walk").classList.add("canInfo");return}$("walk").classList.remove("canInfo");const r=it.r,life=(r.ab||r.ad)?` (${esc(r.ab||"?")}\u2013${esc(r.ad||"?")})`:"";const c=$("wCard");
   $("wDet").innerHTML=`<h3>${esc(r.t)}${r.d?` <span class="dt">(${esc(r.d)})</span>`:""}</h3><div class="who">${esc(r.a||"Unknown artist")}${life}</div><div class="about sum"><p>${esc(summaryOf(r))}</p></div>${cardTools(r,it,-1)}`;
   c.classList.remove("min");c.classList.add("show");cardFor=i;shownSpot=null;syncSigns();wireTools(i,-1)}
  function syncSigns(){placed.forEach(it=>{if(it.sg)for(const m of it.sg)m.visible=VIS.l})}
  const infoOn=()=>!window.getInfo||getInfo();
- let shownSpot=null;function hideCard(){$("wCard").classList.remove("show");cardFor=-1;shownSpot=null;syncSigns()}
- $("wCardX").onclick=hideCard;$("wNext").onclick=()=>go(cur+1);$("wPrev").onclick=()=>go(cur<0?stops.length-1:cur-1);
+ let shownSpot=null;let sumI=-1;function hideCard(){$("wCard").classList.remove("show");$("walk").classList.remove("canInfo");cardFor=-1;shownSpot=null;syncSigns()}
+ $("wCardX").onclick=()=>{hideCard();if(landPh()){LINFO=false;if(cur>=0&&placed[cur]){sumI=cur;$("walk").classList.add("canInfo")}}};$("wInfoFab").onclick=()=>{LINFO=true;$("walk").classList.remove("canInfo");if(sumI>=0)showSum(sumI,true)};$("wNext").onclick=()=>go(cur+1);$("wPrev").onclick=()=>go(cur<0?stops.length-1:cur-1);
  const ray=new THREE.Raycaster(),ndc=new THREE.Vector2();let down=null;
  function spotAt(h){if(!SPOTS||!h||h.object.userData.idx===undefined||!h.uv||h.distance>7)return -1;const it=placed[h.object.userData.idx],n=NOTES[it.r.id];if(!n)return -1;
   if(it.cutout){if(h.object!==it.fig||!it.cbm)return -1;const u=h.uv.x*it.fw,v=(1-h.uv.y)*it.fh;let best=-1,bd=1e9;n.spots.forEach((sp,i)=>{const q=it.cbm(sp),d=Math.hypot(u-q.u*it.fw,v-q.v*it.fh);if(d<it.spR(sp)&&d<bd){bd=d;best=i}});return best}
@@ -3676,7 +3737,7 @@ function floorTex(kind,hex){if(kind==="brickherring")kind="herring";if(kind==="t
  const lift=e=>{pts.delete(e.pointerId);if(pts.size<2)pinch=null};cv.addEventListener("pointercancel",e=>{lift(e);down=null;if(tdrag)tbDrop();else if(adrag)dropDrag()});
  cv.addEventListener("pointerup",e=>{lift(e);if(tdrag){tbDrop();return}if(adrag){dropDrag();return}cv.classList.remove("drag");if(!down)return;const quick=down.moved<8;down=null;if(!quick)return;if(MAG.on)return;const h=pick(e);if(!h){const dh=doorAt(e);if(dh)goDoor(dh.k);return}
   if(h.object.userData.tbn!==undefined){goIntro(h.object.userData.tbn);return}
-  if(h.object.userData.sign!==undefined){const si=h.object.userData.sign;if(cam.position.distanceTo(stops[si].pos)<.8&&!path){showSum(si);return}go(si,true);return}
+  if(h.object.userData.sign!==undefined){const si=h.object.userData.sign;if(cam.position.distanceTo(stops[si].pos)<.8&&!path){showSum(si,true);return}go(si,true);return}
   if(h.object.userData.idx!==undefined){const pi=h.object.userData.idx,now=performance.now();if(lastTap.i===pi&&now-lastTap.t<420){lastTap={t:0,i:-1};look(placed[pi].r.id,-1);return}lastTap={t:now,i:pi};const si=spotAt(h);if(si>=0){hideTip();look(placed[pi].r.id,si);return}if(cur===pi&&!path&&cam.position.distanceTo(stops[pi].pos)<.6){showSum(pi);return}go(pi,true);return}
   {const dh=doorAt(e,h.distance);if(dh){goDoor(dh.k);return}}
   if(floors.includes(h.object)&&TURNS){const k=roomAtW(h.point.x,h.point.z),[lx,lz]=toL(k,h.point.x,h.point.z),ww=RW[k]||WD;let x=Math.max(-ww/2+.6,Math.min(ww/2-.6,lx)),z=Math.max(bounds[k+1]+.6,Math.min(bounds[k]-.6,lz));const [X,Z]=toW(k,x,z);travel(new THREE.Vector3(X,EYE,Z),null);return}
@@ -3691,7 +3752,7 @@ function floorTex(kind,hex){if(kind==="brickherring")kind="herring";if(kind==="t
  const PADV={N:[0,-1,0],S:[0,1,Math.PI],E:[1,0,-Math.PI/2],W:[-1,0,Math.PI/2]};let padDir=null;
  function centreMe(){const k=roomOfCam(),cz=(bounds[k]+bounds[k+1])/2;let z=cz;for(const d of [0,.8,-.8,1.6,-1.6,2.4,-2.4]){const [X,Z]=toW(k,0,cz+d);if(ok(X,Z)){z=cz+d;break}}zoomT=1;hideCard();const [X,Z]=toW(k,0,z);travel(new THREE.Vector3(X,EYE,Z),null)}
  function move(st,fw){const sx=Math.sin(yaw),cz=Math.cos(yaw),dx=-sx*fw+cz*st,dz=-cz*fw-sx*st,p=cam.position;if(ok(p.x+dx,p.z+dz)){p.x+=dx;p.z+=dz}else if(ok(p.x+dx,p.z))p.x+=dx;else if(ok(p.x,p.z+dz))p.z+=dz}
- let freeAsp=1.5,freeV=1,baseFov=65;function resize(){const w=innerWidth,h=innerHeight,lay=w>700,L=lay?250:0,Rr=lay?374:0;freeAsp=Math.max(.5,(w-L-Rr)/h);freeV=lay?1:.37;if(lay)cam.setViewOffset(w,h,-Math.round((L-Rr)/2),0,w,h);else cam.setViewOffset(w,h,0,Math.round(h*.165),w,h);R.setSize(w,h,false);cam.aspect=w/h;baseFov=w<h?78:65;cam.fov=baseFov/zoomK;cam.updateProjectionMatrix()}
+ let freeAsp=1.5,freeV=1,baseFov=65;function resize(){const w=innerWidth,h=innerHeight,ph=w>h&&h<=500,lay=w>700&&!ph,L=lay?250:0,Rr=lay?374:0;freeAsp=Math.max(.5,(w-L-Rr)/h);freeV=lay?1:ph?.66:.37;if(lay)cam.setViewOffset(w,h,-Math.round((L-Rr)/2),0,w,h);else if(ph)cam.setViewOffset(w,h,$("wCard").classList.contains("show")?Math.round((Math.min(330,w*.46)+10)/2):0,0,w,h);else cam.setViewOffset(w,h,0,Math.round(h*.165),w,h);R.setSize(w,h,false);cam.aspect=w/h;baseFov=w<h?78:65;cam.fov=baseFov/zoomK;cam.updateProjectionMatrix()}new MutationObserver(()=>{if(landPh())resize()}).observe($("wCard"),{attributes:true,attributeFilter:["class"]});
  addEventListener("resize",resize);
  let last=0,chk=0;
  function start(){running=true;last=performance.now();R.setAnimationLoop(tick)}
@@ -3700,7 +3761,7 @@ function floorTex(kind,hex){if(kind==="brickherring")kind="herring";if(kind==="t
   for(const it of placed){if(it.big)continue;if(p.distanceTo(it.world)<15){it.big=true;imgURL(it.r.id).then(u=>loader.load(u,t=>{const old=it.mat.map;it.setT(t);if(old&&old!==t)old.dispose()}))}}}
  function tick(now){const dt=Math.min(.05,(now-last)/1000);last=now;
   const ev=(keys.arrowup?1:0)-(keys.arrowdown?1:0);if(ev)setEyeT(eyeT+ev*1.1*dt);const f=(keys.w?1:0)-(keys.s?1:0),st=(keys.d?1:0)-(keys.a?1:0),tr=(keys.arrowright?1:0)-(keys.arrowleft?1:0);
-  if(Math.abs(zoomT-zoomK)>.001){zoomK+=(zoomT-zoomK)*Math.min(1,dt*(LK&&LK.go?2.6:8));if(Math.abs(zoomT-zoomK)<.002)zoomK=zoomT;cam.fov=baseFov/zoomK;cam.updateProjectionMatrix();$("wZoom").classList.toggle("show",zoomK>1.05);$("wZoomV").textContent="×"+zoomK.toFixed(1)}
+  if(Math.abs(zoomT-zoomK)>.001){zoomK+=(zoomT-zoomK)*Math.min(1,dt*(LK&&LK.go?2.6:8));if(Math.abs(zoomT-zoomK)<.002)zoomK=zoomT;cam.fov=baseFov/zoomK;cam.updateProjectionMatrix();$("wZoom").classList.toggle("show",zoomK>1.05);$("walk").classList.toggle("zoomed",zoomK>1.05);$("wZoomV").textContent="×"+zoomK.toFixed(1)}
   if((f||st||tr||ev||padDir)&&MAG.on)setMag(false);
   if(f||st||tr){path=null;zoomT=1;yaw-=tr*1.8*dt;move(st*3*dt,f*3.2*dt)}
   else if(padDir){const v=PADV[padDir],p=cam.position,dx=v[0]*3.2*dt,dz=v[1]*3.2*dt;path=null;zoomT=1;yaw+=angD(yaw,v[2])*Math.min(1,dt*7);if(ok(p.x+dx,p.z+dz)){p.x+=dx;p.z+=dz}else if(ok(p.x+dx,p.z))p.x+=dx;else if(ok(p.x,p.z+dz))p.z+=dz}
@@ -4490,6 +4551,7 @@ body.galHome #secStart,body.galHome #secAbout,body.galHome #secRooms,body.galHom
 /* walk-through: the controls can be put away to enjoy the room */
 #wCtl{position:absolute;z-index:8;left:14px;top:134px;min-height:40px;padding:0 14px;font-size:14px;font-weight:600;color:inherit;cursor:pointer;white-space:nowrap}
 #wCtl:hover{background:rgba(60,48,28,.92)}
+@media(max-width:700px){#wCtl{top:150px}}
 @media(min-width:701px){#wCtl{left:258px;top:14px}}
 #walk.bare #wCtl{left:14px;top:14px;border-color:#d4ab55}
 #walk.intro #wCtl,#walk.entering #wCtl{display:none}
