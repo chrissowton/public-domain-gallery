@@ -4,16 +4,19 @@ Compares app/library.json with the base ref (default origin/release) and checks 
 on top of validate_library.py (which must also say 0 problems). Exit 1 on any ERROR; WARN lines need a human look.
 Every lesson from a review pass should become a check here, so the same mistake is caught automatically next time.
 
-ERROR: date after 1930; artist death year missing (passes only when the work has a `pd` public-domain basis and is dated 1900 or earlier, as anonymous and museum open-access works are) or 1956 or later; notes with source names (Wikipedia, AIC), first person, or process wording; fewer than 2 or more than 3 hotspots (maps: 0 to 3);
+ERROR: date after 1930 (1931 from 1 Jan 2027); artist death year missing (passes only when the work has a `pd` public-domain basis and is dated 1900 or earlier, as anonymous and museum open-access works are) or 1956 or later (1957 from 1 Jan 2027); notes with source names (Wikipedia, AIC), first person, or process wording; fewer than 2 or more than 3 hotspots (maps: 0 to 3);
        hotspot centre outside the image or radius not between 0.02 and 0.2 (r is a fraction of the SHORTER side; a circle running past an edge is a WARN); image shorter than 800 px on its long side.
 WARN:  same title and artist as an existing work; note outside 50..128 words; hotspot text under 10 words; two circles overlapping; wide white or black margins
        (photo of a display, bad crop); a hotspot title that says where it is ("on the left").
 Faces cannot be checked automatically: always view scripts/batch/ov.py overlays (4 works per image) before the PR.
 """
-import json, os, re, subprocess, sys
+import datetime, json, os, re, subprocess, sys
 from PIL import Image
 
 root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+# Life+70 (artist died before DEATH_BEFORE) and the US 95-year rule (made up to MADE_MAX) each open on 1 January.
+Y2027 = datetime.date.today() >= datetime.date(2027, 1, 1)
+DEATH_BEFORE, MADE_MAX = (1957, 1931) if Y2027 else (1956, 1930)
 base = sys.argv[1] if len(sys.argv) > 1 else "origin/release"
 cur = json.load(open(os.path.join(root, "app/library.json"), encoding="utf-8"))["paintings"]
 old = json.loads(subprocess.check_output(["git", "-C", root, "show", f"{base}:app/library.json"]))["paintings"]
@@ -32,9 +35,9 @@ WHERE = re.compile(r"\b(on the (left|right)|at the (left|right|top|bottom)|in th
 for p in new:
     i = p["id"]; tag = f"{i} ({p.get('t')})"
     y = year(p.get("d"))
-    if y and y > 1930: errs.append(f"{tag}: date {p.get('d')} is after 1930")
+    if y and y > MADE_MAX: errs.append(f"{tag}: date {p.get('d')} is after {MADE_MAX}")
     ad = year(p.get("ad"))
-    if (ad is None and not (p.get("pd") and y and y <= 1900)) or (ad is not None and ad >= 1956): errs.append(f"{tag}: artist death year {ad} does not show public domain")
+    if (ad is None and not (p.get("pd") and y and y <= 1900)) or (ad is not None and ad >= DEATH_BEFORE): errs.append(f"{tag}: artist death year {ad} does not show public domain")
     if ((p.get("t") or "").lower(), (p.get("a") or "").lower()) in oldkeys: warns.append(f"{tag}: same title and artist as a work already in the library (check it is a different version, not a duplicate)")
     n = notes.get(i) or {}
     about = n.get("about") or ""

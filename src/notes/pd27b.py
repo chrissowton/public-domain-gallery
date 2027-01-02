@@ -1,0 +1,7 @@
+N={}
+def sp(x,y,r,t,d): return dict(x=x,y=y,r=r,t=t,d=d)
+
+N['Q132158404']=dict(src=[["State Russian Museum: Family Portrait", "https://rusmuseumvrm.ru/data/collections/painting/19_20/konchalovskiy_pp__semeyniy_portret_1911/index.php?lang=en"]],about="Pyotr Konchalovsky painted this group portrait in 1911, shortly after returning from Spain. He had called Spain a poem of black and white, and here he aimed at simplified, synthetic colour in which black and white dominate while red and green play a lesser part.\nThe sitters are his wife Olga, the daughter of the painter Vasily Surikov, and their children Natalia, later a writer, and Mikhail, later a painter. The stiff, grotesque manner comes from the fairground photograph, a favourite model of the Jack of Diamonds group. The Russian Museum received the work in 1980 from Mikhail.",spots=[
+sp(0.2,0.35,0.16,"Olga Konchalovskaya","The artist's wife Olga Vasilievna, born Surikova, sits in dark clothes against the green armchair. The black of her skirt anchors the black-and-white scheme of the picture."),
+sp(0.63,0.15,0.14,"Picture on the wall","A Chinese picture hangs in the background. It supports the black, white, red and green scheme Konchalovsky took from Spain and adds to the flat, decorative effect."),
+sp(0.65,0.55,0.2,"The children","Natalia and Mikhail stand stiffly as if posed for a fairground photograph. That source gave the Jack of Diamonds painters their taste for a primitive, grotesque manner.")])
