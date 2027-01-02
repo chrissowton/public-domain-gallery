@@ -1252,7 +1252,7 @@ function showSpotTip(r,sp,x,y,av){tip.innerHTML=`<h3>${esc(sp.t)}</h3><div class
 document.addEventListener("click",e=>{const b=e.target.closest("[data-lcgo]");if(!b)return;if($("walk").classList.contains("show")&&W3){W3.look(b.dataset.lcgo,b.dataset.spot?+b.dataset.spot:-1);return}openLC(b.dataset.lcgo,b.dataset.spot?+b.dataset.spot:-1)});
 
 // ---------- look closer viewer ----------
-const LC={id:null,k:1,X:0,Y:0,bw:0,bh:0,sel:-1},LM={on:false,z:3,size:230};
+const LC={id:null,k:1,X:0,Y:0,bw:0,bh:0,sel:-1},LM={on:false,z:3,size:Math.round(Math.max(90,Math.min(410,innerWidth*.72)))};
 const lcLW=()=>Math.round(Math.min(210,Math.max(160,$("lcStage").clientWidth*.19)));
 function lcLayout(){const st=$("lcStage"),SW=st.clientWidth,SH=st.clientHeight-(innerWidth<=900?(landPh()?0:116):0),r=BY[LC.id],ar=r.ar||1;const res=(NOTES[LC.id]&&NOTES[LC.id].spots.length&&innerWidth>900)?2*(lcLW()+26):0;const F=r.sc?0:Math.round(Math.max(9,Math.min(22,Math.min(SW,SH)*.028))),mh=(innerWidth<=900?SH*.94:SH-132)-2*F;let bw=Math.min(SW*.92,SW-res)-2*F,bh=bw/ar;if(bh>mh){bh=mh;bw=bh*ar}LC.bw=bw;LC.bh=bh;LC.SW=SW;LC.SH=SH;LC.T=innerWidth<=900&&!landPh()?52:0;const w=$("lcWrap");w.style.width=bw+"px";w.style.height=bh+"px";w.classList.toggle("fr",F>0);w.style.setProperty("--fr",F+"px")}
 function lcHi(){const r=BY[LC.id];if(LC.hi||!r||!r.f||(LC.k<2.2&&!LM.on))return;LC.hi=true;const id=LC.id,im=new Image();im.referrerPolicy="no-referrer";im.onload=()=>{if(LC.id===id&&im.naturalWidth>1900)$("lcImg").src=im.src};im.onerror=()=>{};try{im.src=hiURL(r)}catch(e){}}
@@ -1712,10 +1712,12 @@ function spinTo(n){const els=document.querySelectorAll(".cnum");cancelAnimationF
  const put=t=>els.forEach(e=>e.textContent=t);
  const still=matchMedia("(prefers-reduced-motion: reduce)").matches;
  CNT_LAST=n;if(still||!els.length||n<2){put(n);return}
- /* always counts up from 0, fast at first and slowing to a stop on the real number */
- const T=n<40?800:n<1000?1500:2200,t0=performance.now();put(0);
- const step=now=>{const t=Math.min(1,(now-t0)/T),e=1-Math.pow(1-t,4);
-  put(t>=1?n:Math.min(n,Math.floor(n*e)));if(t<1)CNT_RAF=requestAnimationFrame(step)};
+ /* starts at 0, races to 90% of the total, then the last 10% slows down and the final few crawl */
+ const T1=n<40?500:900,T2=n<40?1000:n<1000?2000:2800,t0=performance.now(),n1=Math.floor(n*.9);put(0);
+ const step=now=>{const el=Math.max(0,now-t0);let v;
+  if(el<T1){const u=el/T1;v=n1*(1-Math.pow(1-u,2))}
+  else{const u=Math.min(1,(el-T1)/T2);v=n-(n-n1)*Math.pow(1-u,4)}
+  put(el>=T1+T2?n:Math.min(n,Math.floor(v)));if(el<T1+T2)CNT_RAF=requestAnimationFrame(step)};
  CNT_RAF=requestAnimationFrame(step)}
 function setCount(n,rest){const c=$("count");
  c.innerHTML=`<b class="cnum">${n}</b>${esc(rest)}`;
@@ -3779,7 +3781,7 @@ function floorTex(kind,hex){if(kind==="brickherring")kind="herring";if(kind==="t
   const g=it.g,u=it.wall==="E"?g.position.x+RW[k]/2:it.wall==="F"?RW[k]/2-g.position.x:bounds[k]-g.position.z;{const old=R.pos[it.r.id];R.pos[it.r.id]=[it.wall,+u.toFixed(3),+g.position.y.toFixed(3)].concat(old&&old[3]?[old[3]]:[])}
   it.world.copy(g.position);stops[i]=mkStop(i,new THREE.Vector3(g.position.x,0,g.position.z),g.rotation.y,it.ow,it.oh,g.position.y);it.wall=null;if(window.onArranged)onArranged(k)}
  const pts=new Map();let pinch=null,lastTap={t:0,i:-1};
- const MAG={on:false,z:3,id:null,el:null,img:null,s:(()=>{let v=0;try{v=+localStorage.getItem("gm-magsize")||0}catch(e){}return v||(innerWidth<=700?190:250)})()};
+ const MAG={on:false,z:3,id:null,el:null,img:null,s:(()=>{let v=0;try{v=+localStorage.getItem("gm-magsize")||0}catch(e){}return v||Math.round(Math.max(90,Math.min(410,innerWidth*.72)))})()};
  const magSize=v=>{MAG.s=Math.max(90,Math.min(500,Math.round(v)));try{localStorage.setItem("gm-magsize",MAG.s)}catch(e){}const r=$("wMagSz");if(r)r.value=MAG.s;if(MAG.el){MAG.el.style.width=MAG.el.style.height=MAG.s+"px"}};
  function setMag(v){MAG.on=v;const sb=$("wSumMag");if(sb)sb.classList.toggle("on",v);const b=$("wMag");if(b){b.setAttribute("aria-pressed",v);b.classList.toggle("on",v)}cv.classList.toggle("mag",v);if(!MAG.el){MAG.el=document.createElement("div");MAG.el.id="wLoupe";MAG.img=document.createElement("img");MAG.img.alt="";MAG.img.referrerPolicy="no-referrer";MAG.el.appendChild(MAG.img);$("walk").appendChild(MAG.el)}
   $("wMagG").classList.toggle("show",v);MAG.el.classList.remove("show");if(v){hideTip();const t=$("wMagHint");if(t){t.classList.add("show");clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove("show"),3200)}if(innerWidth<=700)hideCard();const cx=innerWidth/2,cy=innerHeight/2;loupeAt(cx,cy,coarse)}}
