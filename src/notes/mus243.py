@@ -1,0 +1,96 @@
+N={}
+def sp(x,y,r,t,d): return dict(x=x,y=y,r=r,t=t,d=d)
+
+N['MET37925']=dict(src=[["The Metropolitan Museum of Art: Page from a Dispersed Book of Dreams", "https://www.metmuseum.org/art/collection/search/37925"]],about="A white snake with red spots coils across a bright yellow panel, its patterned head turned back and its thin tail trailing to the right. Two short captions are written above it, and a number sits in the top left corner of the bare paper margin.\nThe painter is not known. Page from a Dispersed Book of Dreams is an Indian painting made in ink and opaque watercolour on paper in the second half of the 19th century. The painting itself is about 16 centimetres high and 23 wide.",spots=[
+sp(0.33,0.55,0.1,"Snake's head","The head is filled with curling patterns and a red forked tongue flicks out."),
+sp(0.74,0.72,0.07,"Tail","The thin tail trails away toward the edge of the yellow panel."),
+sp(0.28,0.06,0.05,"Caption","A short word in black script is written above the snake.")])
+
+N['MET37930']=dict(src=[["The Metropolitan Museum of Art: Encounters in Mathura: Page from a Dispersed Bhagavata Purana (Ancient Stories of Lord Vishnu)", "https://www.metmuseum.org/art/collection/search/37930"]],about="The long page is packed with small figures in three bands. At the top, people sit in a row of domed pavilions. In the middle, blue-skinned figures walk among a crowd beside a dark red canopy. At the bottom, men wrestle and fight in front of a row of dark round trees.\nThe painter is not known. Encounters in Mathura: Page from a Dispersed Bhagavata Purana (Ancient Stories of Lord Vishnu) is an Indian painting made in ink and opaque watercolour on paper in about 1700. The painting itself is about 19 centimetres high and 36 wide.",spots=[
+sp(0.5,0.09,0.09,"Pavilion roofs","A row of small white domes tops the pavilions along the upper band."),
+sp(0.12,0.45,0.11,"Red canopy","A dark red canopy with a patterned edge fills the left end of the middle band."),
+sp(0.25,0.82,0.11,"Wrestlers","Pairs of men in short garments grapple with each other in the lowest band.")])
+
+N['MET37931']=dict(src=[["The Metropolitan Museum of Art: Bakasura, the Crane Demon, Arrives in Brindavan: Page from a Dispersed Bhagavata Purana (Ancient Stories of Lord Vishnu)", "https://www.metmuseum.org/art/collection/search/37931"]],about="Bands of red and green are filled with small scenes. On the left, figures sit in the rooms of a three-storey house. On the right, cowherds, white and brown cattle and large white birds crowd the fields, with a peacock spreading its tail at the top.\nThe painter is not known. Bakasura, the Crane Demon, Arrives in Brindavan: Page from a Dispersed Bhagavata Purana (Ancient Stories of Lord Vishnu) is an Indian painting made in ink and opaque watercolour on paper in about 1700. The painting itself is about 19 centimetres high and 36 wide.",spots=[
+sp(0.77,0.19,0.08,"Peacock","A peacock stands in the top band with its tail spread in a fan."),
+sp(0.55,0.45,0.09,"White cow","A white cow with a hump walks through the green middle band."),
+sp(0.7,0.57,0.07,"Crane","A tall white bird with a long neck stands among the cowherds.")])
+
+N['MET37933']=dict(src=[["The Metropolitan Museum of Art: Council of Heroes:  Page from a Dispersed Mahabharata (Great Descendants of Mahabharata)", "https://www.metmuseum.org/art/collection/search/37933"]],about="Large figures with wide, staring eyes fill the page, painted in flat red, green and pink with heavy black outlines. Two blue-skinned figures sit among them. At the right, a big man with a curled moustache and a plumed crown leans on a bolster. Striped hangings run along the top.\nThe painter is not known. Council of Heroes: Page from a Dispersed Mahabharata (Great Descendants of Mahabharata) is an Indian painting made in ink and opaque watercolour on paper in about 1800. The painting itself is about 28 centimetres high and 41 wide.",spots=[
+sp(0.56,0.11,0.07,"Fly whisk","A pale fly whisk with a green and gold handle hangs at the top."),
+sp(0.8,0.62,0.08,"Patterned cloth","The green cloth over the figure's knees is covered with small black crosses."),
+sp(0.62,0.87,0.08,"Pointed pattern","A row of red, pink and green pointed shapes runs along the base of the platform.")])
+
+N['MET37938']=dict(src=[["The Metropolitan Museum of Art: Procession of Carriages Carrying Booty: Page from a Dispersed Bhagavata Purana Manuscript", "https://www.metmuseum.org/art/collection/search/37938"]],about="Covered carriages with domed roofs roll across a pale ground, pulled by a red bull, a white bull and horses, with riders on horseback below. Every gap is filled with winding stems, red flowers and leaves.\nThe painter is not known. Procession of Carriages Carrying Booty: Page from a Dispersed Bhagavata Purana Manuscript is an Indian painting made in ink and opaque watercolour on paper between about 1640 and 1650. The painting itself is about 23 centimetres high and 19 wide.",spots=[
+sp(0.32,0.2,0.1,"Covered carriage","A carriage with a domed roof and a large spoked wheel carries a passenger."),
+sp(0.85,0.55,0.08,"Flowering vine","Winding stems with red flowers and green leaves fill the background."),
+sp(0.5,0.83,0.12,"Horsemen","Riders on decorated horses move across the bottom of the page.")])
+
+N['MET37939']=dict(src=[["The Metropolitan Museum of Art: Yashoda Binds Krishna\u2019s Hands: Page from a Dispersed Bhagavata Purana Manuscript", "https://www.metmuseum.org/art/collection/search/37939"]],about="Women in patterned skirts and shawls stand in groups across three rows, with a line of boys along the top. At the bottom, a small blue-skinned child stands before a woman who reaches toward him. A tree covered in large pink flowers rises through the right side.\nThe painter is not known. Yashoda Binds Krishna's Hands: Page from a Dispersed Bhagavata Purana Manuscript is an Indian painting made in ink and opaque watercolour on paper between about 1640 and 1650. The painting itself is about 26 centimetres high and 23 wide.",spots=[
+sp(0.68,0.55,0.13,"Flowering tree","The tree has a thin trunk and large pink flowers with dark centres."),
+sp(0.82,0.85,0.09,"Patterned skirts","The women's skirts are striped and checked in red, blue and yellow.")])
+
+N['MET37943']=dict(src=[["The Metropolitan Museum of Art: A Messenger is Dispatched:  Page from a Dispersed Manuscript", "https://www.metmuseum.org/art/collection/search/37943"]],about="On a palace terrace, a crowned man in red sits on the floor and speaks to five courtiers in long coats of orange, yellow and blue. Below, a man in white stands in an arched doorway between panels of plants painted on blue. A small red pavilion and cypress trees crown the roof.\nThe painter is not known. A Messenger is Dispatched: Page from a Dispersed Manuscript is an Indian painting made in ink and opaque watercolour on paper in the last quarter of the 17th century. The painting itself is about 23 centimetres high and 31 wide.",spots=[
+sp(0.47,0.1,0.1,"Roof pavilion","A small red pavilion with an arched opening stands on the roof."),
+sp(0.73,0.09,0.06,"Cypress trees","Dark, narrow trees stand among pale flowering plants on the roof."),
+sp(0.85,0.75,0.12,"Plant panels","Green plants with pointed leaves are painted against blue in square panels.")])
+
+N['MET37944']=dict(src=[["The Metropolitan Museum of Art: A Raja Receives Homage Outside the City:   Page from a Dispersed Manuscript", "https://www.metmuseum.org/art/collection/search/37944"]],about="A hill town of white, red and pink towers rises against a green sky, with a blue stairway climbing through a rocky mound. In the foreground, a ruler sits under an orange canopy and receives visitors, while a horse and a rider wait near the gate.\nThe painter is not known. A Raja Receives Homage Outside the City: Page from a Dispersed Manuscript is an Indian painting made in ink and opaque watercolour on paper in the last quarter of the 17th century. The painting itself is about 23 centimetres high and 29 wide.",spots=[
+sp(0.5,0.2,0.14,"Towers","The tall buildings have rows of small windows and domed roofs."),
+sp(0.38,0.55,0.09,"Blue stairway","A flight of blue steps climbs steeply between the rocks."),
+sp(0.12,0.73,0.09,"Canopy","An orange canopy with a patterned border is held up on poles.")])
+
+N['MET37945']=dict(src=[["The Metropolitan Museum of Art: Lady on a Terrace", "https://www.metmuseum.org/art/collection/search/37945"]],about="A woman in a green robe sits sideways on a red seat, smoking a water pipe whose long tube curls across the floor. Two attendants in red skirts stand on either side, one holding a fan of feathers. Behind them is a yellow field edged with a row of trees.\nThe painter is not known. Lady on a Terrace is an Indian painting made in ink and opaque watercolour on paper in the 18th century. The painting itself is about 22 centimetres high and 15 wide.",spots=[
+sp(0.5,0.12,0.1,"Row of trees","Small round trees in several greens line the far edge of the yellow field."),
+sp(0.61,0.47,0.05,"Feather fan","An attendant holds a long fan made of patterned feathers."),
+sp(0.38,0.87,0.08,"Water pipe","The pipe's white tube loops across the floor from its base.")])
+
+N['MET37951']=dict(src=[["The Metropolitan Museum of Art: Queen Choladevi Before the Hermit-Sage Angiras:  Page from a Dispersed Vrataraja:  (King of Vratas, Rites Undertaken to Fulfill a Vow)", "https://www.metmuseum.org/art/collection/search/37951"]],about="A woman in an orange skirt and dark veil kneels before an old bearded man who sits outside a hut made of leaves. Two deer rest on the grass at the left. Tall trees frame the clearing, and pale hills rise behind.\nThe painter is not known. Queen Choladevi Before the Hermit-Sage Angiras: Page from a Dispersed Vrataraja (King of Vratas, Rites Undertaken to Fulfill a Vow) is an Indian painting made in ink and opaque watercolour on paper in about 1790. The painting itself is about 21 centimetres high and 29 wide.",spots=[
+sp(0.45,0.15,0.11,"Hills","Pointed hills in pale green and brown rise along the horizon."),
+sp(0.82,0.45,0.11,"Leaf hut","The hut is a tall dome of leaves with a dark opening."),
+sp(0.16,0.85,0.09,"Deer","Two pale deer with long horns rest together on the grass.")])
+
+N['MET37953']=dict(src=[["The Metropolitan Museum of Art: Vishnu as Varaha, the Boar Avatar, Slays Banasur, A Demon General: Page from an Unknown Manuscript", "https://www.metmuseum.org/art/collection/search/37953"]],about="A many-armed figure in yellow flies across the sky and drives a long spear at a warrior who falls back from his chariot. Below, a rearing horse, an elephant and ranks of soldiers with round black shields crowd a green hill. Figures watch from boats in the clouds.\nThe painter is not known. Vishnu as Varaha, the Boar Avatar, Slays Banasur, A Demon General: Page from an Unknown Manuscript is an Indian painting made in ink and opaque watercolour on paper in about 1800. The painting itself is about 24 centimetres high and 32 wide.",spots=[
+sp(0.82,0.15,0.11,"Watchers in the clouds","Small figures ride in boat-shaped vehicles among the white clouds and look down."),
+sp(0.6,0.5,0.07,"Tents","Pointed orange tents stand behind the army on the hill."),
+sp(0.45,0.74,0.09,"Rearing horse","A pale horse rears up in the middle of the fighting.")])
+
+N['MET37954']=dict(src=[["The Metropolitan Museum of Art: The Demon Marichi Tries to Dissuade Ravana; Illustrated folio from a dispersed Ramayana series", "https://www.metmuseum.org/art/collection/search/37954"]],about="A wide grey river full of swirling currents and red fish curves around a bare hill. On the far bank, a figure with an orange face sits cross-legged before a tall pink figure with many heads. Green hills and a small fort stand in the distance.\nThe painter is not known. The Demon Marichi Tries to Dissuade Ravana; Illustrated folio from a dispersed Ramayana series is an Indian painting made in ink, opaque watercolour, silver and gold on paper in about 1780. The painting itself is about 25 centimetres high and 36 wide.",spots=[
+sp(0.88,0.11,0.07,"Distant fort","A small fort with square towers stands on the horizon."),
+sp(0.55,0.72,0.1,"Fish","Red and pale fish swim among the swirling lines of the river."),
+sp(0.25,0.88,0.09,"Currents","The water is painted as grey bands that curl and twist.")])
+
+N['MET37961']=dict(src=[["The Metropolitan Museum of Art: Page from a Book of Omens", "https://www.metmuseum.org/art/collection/search/37961"]],about="A dark blue-grey horse with a bristling mane walks to the left with its head lowered. Tall plants with feathery leaves grow around it on the bare paper. A number is written in the top left corner, beside two red ruled lines.\nThe painter is not known. Page from a Book of Omens is an Indian painting made in ink and opaque watercolour on paper in about 1800. The painting itself is about 8 centimetres high and 11 wide.",spots=[
+sp(0.07,0.1,0.05,"Number","A number is written in black ink in the corner of the page."),
+sp(0.23,0.45,0.1,"Tall plant","A plant with feathery green leaves curves up beside the horse."),
+sp(0.42,0.88,0.08,"Hooves","The horse's hooves are painted white with dark outlines and long toes.")])
+
+N['MET37967']=dict(src=[["The Metropolitan Museum of Art: Radha Speaks to Krishna: Page from the Boston Rasikapriya (Lover's Breviary)", "https://www.metmuseum.org/art/collection/search/37967"]],about="A dark-skinned, crowned figure sits on a bed against a large blue bolster, turning toward a woman in yellow who kneels on the floor and raises her hand. The room has a red wall and niches holding flasks. Metal vessels and a box stand in the foreground.\nThe painter is not known. Radha Speaks to Krishna: Page from the Boston Rasikapriya (Lover's Breviary) is an Indian painting made in ink, opaque watercolour and gold on paper in about 1610. The painting itself is about 14 centimetres high and 13 wide.",spots=[
+sp(0.2,0.42,0.07,"Flask","A round pink flask with a long neck stands in a niche in the wall."),
+sp(0.75,0.62,0.1,"Bolster","A large dark blue bolster lies across the end of the bed."),
+sp(0.55,0.88,0.08,"Vessels","A ewer and a covered dish stand on the floor in front of the bed.")])
+
+N['MET37968']=dict(src=[["The Metropolitan Museum of Art: Krishna and the Gopis Take Shelter from the Rain", "https://www.metmuseum.org/art/collection/search/37968"]],about="A blue-skinned figure in a yellow garment stands among women in bright skirts at the edge of a dark forest, raising one arm. Storm clouds roll overhead and rain streaks the sky. White cows and birds stand in the meadow below, beside a pond of lotuses.\nThe painter is not known. Krishna and the Gopis Take Shelter from the Rain is an Indian painting made in ink, opaque watercolour and gold on paper in 1760. The painting itself is about 35 centimetres high and 24 wide.",spots=[
+sp(0.5,0.1,0.13,"Storm clouds","Dark blue-grey clouds curl across the top of the sky."),
+sp(0.88,0.47,0.09,"Broad-leaved plant","A plant with long, broad, pale green leaves stands at the edge of the forest."),
+sp(0.58,0.8,0.09,"White cows","Two white cows stand in the grass near the water.")])
+
+N['MET37973']=dict(src=[["The Metropolitan Museum of Art: Blindman's Bluff: Page From a Dispersed Bhagavata Purana (Ancient Stories of Lord Vishnu)", "https://www.metmuseum.org/art/collection/search/37973"]],about="Boys in short garments run, climb and play across a hilly landscape of flowering trees, with blue-skinned figures among them. Cattle graze at the lower left beside a dark stream with lotuses. A shrine hung with garlands stands at the upper right, under a band of plain yellow.\nThe painter is not known. Blindman's Bluff: Page From a Dispersed Bhagavata Purana (Ancient Stories of Lord Vishnu) is an Indian painting made in ink, opaque watercolour and gold on paper between about 1715 and 1720. The painting itself is about 24 centimetres high and 28 wide.",spots=[
+sp(0.85,0.28,0.09,"Garlanded shrine","A red arched shrine is framed by strings of white flowers."),
+sp(0.18,0.72,0.1,"Cattle","White, brown and spotted cattle gather at the edge of the stream."),
+sp(0.35,0.93,0.06,"Lotuses","Pink lotus flowers and round leaves float on the dark water.")])
+
+N['MET37985']=dict(src=[["The Metropolitan Museum of Art: Lakshmana and Sugriva Being Carried by Palanquin to Receive Rama's Blessings: Folio from the dispersed \u201cMankot\" Ramayana series", "https://www.metmuseum.org/art/collection/search/37985"]],about="Monkeys in red shorts carry a green-roofed palanquin on their shoulders across a green field. Two figures sit inside it, facing each other, and more monkeys walk ahead and behind. A band of curling white clouds runs along the top, and a tree with drooping leaves stands at the right.\nThe painter is not known. Lakshmana and Sugriva Being Carried by Palanquin to Receive Rama's Blessings: Folio from the dispersed \"Mankot\" Ramayana series is an Indian painting made in ink and opaque watercolour on paper between about 1710 and 1725. The painting itself is about 16 centimetres high and 26 wide.",spots=[
+sp(0.15,0.15,0.06,"Curling clouds","White clouds are drawn as tight curls against a dark blue strip of sky."),
+sp(0.42,0.2,0.09,"Palanquin roof","The palanquin has a green roof with a patterned edge and small finials."),
+sp(0.73,0.36,0.1,"Drooping tree","A tree with long, hanging green leaves bends over the procession.")])
+
+N['MET37991']=dict(src=[["The Metropolitan Museum of Art: The Timid Bride", "https://www.metmuseum.org/art/collection/search/37991"]],about="Under a white arch with a striped awning, a man in white sits on a platform and catches the veil of a woman in an orange dress, who turns away toward the door and covers her face. A red flowered carpet spreads across the floor. A border of white flowers on black frames the scene.\nThe painter is not known. The Timid Bride is an Indian painting made in ink, opaque watercolour and gilt on paper in about 1800. The painting itself is about 18 centimetres high and 15 wide.",spots=[
+sp(0.5,0.1,0.11,"Striped awning","A rolled awning with coloured stripes hangs under the arch."),
+sp(0.17,0.67,0.05,"Slippers","A pair of green slippers has been left on the white floor."),
+sp(0.55,0.85,0.1,"Red carpet","The carpet is red with a scattered pattern of small flowers.")])
+
+N['MET37993']=dict(src=[["The Metropolitan Museum of Art: Lady Holding a Sparkler", "https://www.metmuseum.org/art/collection/search/37993"]],about="A woman in a pink dress stands on a terrace at night and holds out a sparkler, which pours a shower of golden sparks to the ground. Three companions watch from the right. Behind them, a crescent moon shows through the arches of a white pavilion, and two ducks swim in a pool.\nThe painter is not known. Lady Holding a Sparkler is an Indian painting made in ink, opaque watercolour, silver and gold on paper in about 1800.",spots=[
+sp(0.81,0.16,0.06,"Crescent moon","A thin crescent moon hangs in the dark sky beyond the arch."),
+sp(0.19,0.58,0.1,"Shower of sparks","Golden sparks fall in a curving spray from the tip of the sparkler."),
+sp(0.62,0.89,0.07,"Ducks","Two ducks, one pale and one dark, swim at the edge of the pool.")])
