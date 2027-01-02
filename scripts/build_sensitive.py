@@ -53,6 +53,7 @@ for r in lib:
     if r["t"] in KEEP_TITLES and "nude" not in g: hide = False
     if hide: out.append(r["id"])
 ADD |= {"MET45794", "MET45803", "MET45796", "MET53195", "MET73355", "MET705791", "MET670916", "MET910544", "MET44506", "MET44507", "MET44508", "MET44509", "MET44510", "MET38024", "MET37861", "MET37953", "MET62150", "MET37834", "MET829389", "MET826900", "MET37990", "MET37935", "MET74903", "MET857030", "MET909648", "MET11369", "MET11372", "MET11374", "MET12040", "MET12078", "MET12089", "MET12090", "MET12120", "MET12439", "MET12440", "MET751622", "MET753552", "MET10785", "MET13202", "MET747199", "MET764090", "MET436127", "MET436128", "MET436170", "MET436171", "MET436172", "MET461128", "MET459653", "MET452751", "MET457771", "MET453093", "MET454816", "MET452126", "MET452128", "MET452140", "MET452161", "MET452164", "MET451419", "MET60789", "MET54678", "MET61707", "MET61709", "MET61713", "MET61719", "MET38048", "MET45808"}   # nudity or violence: Met batches 252-313
+ADD |= {"MET438466"}   # violence: Met batch 315
 out = sorted(set(out) | ADD)
 (root / "app/sensitive.json").write_text(json.dumps(out, separators=(",", ":")))
 print(len(out), "of", len(lib), "works flagged")
