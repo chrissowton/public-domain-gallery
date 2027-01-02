@@ -71,7 +71,7 @@ sp(0.55,0.3,0.2,"Bamboo leaves","The leaves are crisp, dark strokes that taper t
 sp(0.5,0.9,0.2,"Rock","The rock is drawn with rough, dry strokes and dark dots.")])
 
 N['MET45670']=dict(src=[["The Metropolitan Museum of Art: Flowers, fish, and crabs", "https://www.metmuseum.org/art/collection/search/45670"]],about="A large fish swims near the bottom of the scroll, with smaller fish above it. On the bank, a crab crawls past a clump of white flowers, and tall reeds with feathery heads bend overhead. The silk is a warm brown.\nThe painting is by Liu Jie, a Chinese artist active in the mid-16th century. Flowers, fish, and crabs is a Chinese hanging scroll painted in ink and colour on silk in the mid-16th century. The painting itself is about 176 centimetres high and 126 wide.",spots=[
-sp(0.45,0.2,0.1,"Reed heads","Long, feathery seed heads droop from the tall reeds."),
+sp(0.45,0.2,0.1,"Reed heads","Long, feathery seed heads droop from the tops of the tall reeds."),
 sp(0.63,0.45,0.07,"Crab","A crab with raised claws crawls along the muddy bank."),
 sp(0.45,0.81,0.13,"Large fish","The big fish has spiny fins and a body shaded in soft grey.")])
 
@@ -82,7 +82,7 @@ sp(0.5,0.78,0.12,"Moored boat","A small boat lies among the reeds with a tall po
 
 N['MET45778']=dict(src=[["The Metropolitan Museum of Art: Recluse playing the zither in a pine grove", "https://www.metmuseum.org/art/collection/search/45778"]],about="This very tall scroll is filled with cliffs and pines. A waterfall drops down a cleft on the left, and below it a forest of pines with pale, twisting trunks and dark needles covers the slopes all the way to the bottom.\nThe painting is by Wen Zhengming, a Chinese artist who lived from 1470 to 1559. Recluse playing the zither in a pine grove is a Chinese hanging scroll painted in ink on paper in about 1540. The painting itself is about 349 centimetres high and 103 wide.",spots=[
 sp(0.72,0.06,0.18,"Columns of writing","Columns of small characters are written at the top right."),
-sp(0.27,0.32,0.18,"Waterfall","A thin white waterfall drops between dark, dotted cliffs."),
+sp(0.27,0.32,0.18,"Waterfall","A thin white waterfall drops straight down between dark, dotted cliffs."),
 sp(0.5,0.65,0.2,"Pines","The pines have pale, twisting trunks and clusters of dark needles.")])
 
 N['MET45802']=dict(src=[["The Metropolitan Museum of Art: Summer Garden", "https://www.metmuseum.org/art/collection/search/45802"]],about="A tree covered with bright red flowers spreads across the top of the tall scroll. Below it stands a rough garden rock, and at the bottom big blue-green lotus leaves crowd together with a few flowers and reeds.\nThe painting is by Chen Chun, a Chinese artist who lived from 1483 to 1544. Summer Garden is a Chinese hanging scroll painted in ink and colour on paper in about 1530. The painting itself is about 320 centimetres high and 100 wide.",spots=[
