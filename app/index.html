@@ -814,11 +814,33 @@ header .btn{white-space:nowrap}#tabs{flex:none}
  #count .cnum{font-size:21px}
  .tile b{font-size:14.5px!important}.tile small{font-size:13px}
 }
+body.showColl #lib,body.showColl #plan,body.showColl #visit,body.showColl #games,body.showColl #acct{display:none}
+#coll{display:none;overflow-y:auto;flex-direction:column;background:radial-gradient(1200px 500px at 70% -10%,#2a2114 0,transparent 70%),var(--bg);min-height:0}body.showColl #coll{display:flex}
+#cHero{max-width:1500px;margin:0 auto;width:100%;box-sizing:border-box;padding:34px max(3vw,18px) 10px}
+#cHero h2{font:400 clamp(30px,4.4vw,52px)/1.08 Georgia,"Iowan Old Style",serif;margin:12px 0 14px;letter-spacing:-.01em}
+#cHero p{font-size:17px;line-height:1.55;color:var(--mute);max-width:66ch;margin:0 0 12px}#cHero p b{color:var(--ink);font-weight:600}
+#cOut{max-width:1500px;margin:0 auto;width:100%;box-sizing:border-box;padding:18px max(3vw,18px) 40px}
+#cOut h3{font:400 clamp(22px,2.6vw,28px)/1.1 Georgia,"Iowan Old Style",serif;margin:0 0 8px}
+#cOut .cp{color:var(--mute);line-height:1.5;max-width:80ch;margin:0 0 20px;font-size:15px}
+#cGrid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px 16px}
+.cc{display:grid;gap:6px;align-content:start;color:var(--ink);text-decoration:none;transition:transform .18s ease}
+.cc .im{height:200px;border-radius:6px;display:grid;place-items:center;border:2px solid transparent;position:relative;overflow:hidden;transition:box-shadow .18s ease,border-color .15s}
+.cc .im i{font:400 64px/1 Georgia,"Iowan Old Style",serif;font-style:normal;letter-spacing:.02em;color:rgba(255,255,255,.92);text-shadow:0 2px 12px rgba(0,0,0,.35)}
+.cc .im em{position:absolute;right:8px;bottom:8px;font-style:normal;font-size:12px;font-weight:600;background:rgba(21,19,15,.78);color:#fff;padding:3px 9px;border-radius:999px}
+.cc b{font-weight:600;font-size:15px;line-height:1.25}
+.cc small{font-size:13px;color:var(--mute);line-height:1.3;display:block}
+.cc .src{font-size:13px;color:var(--gilt);line-height:1.3}
+.cc:hover .im,.cc:focus-visible .im{border-color:var(--gilt)}
+@media(hover:hover){.cc:hover,.cc:focus-visible{transform:scale(1.04)}.cc:hover .im{box-shadow:0 14px 30px rgba(0,0,0,.6)}}
+.cnote{color:var(--mute);font-size:13px;margin:22px 0 0}
+@media(max-width:1400px){#cGrid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:1100px){#cGrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:700px){#cGrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 12px}.cc .im{height:130px}.cc .im i{font-size:44px}#cHero p{font-size:16px}}
 </style>
 <div id="app">
  <header>
   <h1><a href="./" id="homeLink" title="Browse artworks (home)" aria-label="makeyourown.gallery: back to Browse artworks"><img class="logo" src="img/logo/makeyourown-gallery.svg" alt="makeyourown.gallery"></a></h1>
-  <nav id="tabs" aria-label="Sections"><button id="tLib" aria-pressed="true" title="Browse artworks"><span class="ti" aria-hidden="true">🖼</span><span class="tl">Browse</span></button><button id="tVisit" aria-pressed="false" title="Visit galleries"><span class="ti" aria-hidden="true">🏛</span><span class="tl">Visit</span></button><button id="tPlan" aria-pressed="false" title="Design a gallery"><span class="ti" aria-hidden="true">📐</span><span class="tl">Design</span> <b id="tCount"></b></button><button id="tGames" aria-pressed="false" title="Gallery Games"><span class="ti" aria-hidden="true">🎮</span><span class="tl">Games</span></button><a id="aboutLink" href="about.html" title="What makeyourown.gallery is for, and what membership includes"><span class="ti" aria-hidden="true">ℹ️</span><span class="tl">About</span></a></nav>
+  <nav id="tabs" aria-label="Sections"><button id="tLib" aria-pressed="true" title="Browse artworks"><span class="ti" aria-hidden="true">🖼</span><span class="tl">Browse</span></button><button id="tVisit" aria-pressed="false" title="Visit galleries"><span class="ti" aria-hidden="true">🏛</span><span class="tl">Visit</span></button><button id="tPlan" aria-pressed="false" title="Design a gallery"><span class="ti" aria-hidden="true">📐</span><span class="tl">Design</span> <b id="tCount"></b></button><button id="tGames" aria-pressed="false" title="Gallery Games"><span class="ti" aria-hidden="true">🎮</span><span class="tl">Games</span></button><button id="tColl" aria-pressed="false" title="Our Collection: artists we cannot show, with official links"><span class="ti" aria-hidden="true">🗂</span><span class="tl">Collection</span></button><a id="aboutLink" href="about.html" title="What makeyourown.gallery is for, and what membership includes"><span class="ti" aria-hidden="true">ℹ️</span><span class="tl">About</span></a></nav>
   <div class="sp"></div>
   <button class="btn hbtn" id="fAddMy" type="button" title="Upload a picture of your own to your account. A person checks it first and it is private to you."><span aria-hidden="true">⬆</span> <span class="hl">Upload</span></button>
   <button class="btn hbtn" id="fSafe" type="button" aria-pressed="false" title="Safe search hides nude and explicit works.">🛡</button>
@@ -845,6 +867,17 @@ header .btn{white-space:nowrap}#tabs{flex:none}
   <section id="games" aria-label="Gallery Games">
    <div id="gHome"><div class="gh"><span class="vk">Gallery Games</span><h2>Play with the artworks</h2><p>Games built from the paintings and photographs in the library, and from any you have added yourself.</p></div><div id="gList"></div></div>
    <div id="gPlay" hidden></div>
+  </section>
+  <section id="coll" aria-label="Our Collection">
+   <div id="cHero"><span class="vk">Our Collection</span><h2>What is, and is not, in the library</h2>
+    <p>Every work in makeyourown.gallery is in the <b>public domain</b> or released under a <b>CC0</b> licence, so anyone can look at it, print it, hang it in a gallery of their own and share it, with no permission needed.</p>
+    <p>That means we cannot include most of the best-known twentieth-century and living artists. Their work is still in copyright, and we do not host it or hold a licence for it.</p>
+   </div>
+   <section id="cOut" aria-labelledby="cOutT"><h3 id="cOutT">Looking for another artist?</h3>
+    <p class="cp">If you want to see or use work by an artist we cannot show, the best place to start is the official source below: an estate, a foundation, a museum or the artist's own studio or representing gallery. These are outside websites that we do not run. The artworks on them are in copyright and are not hosted or licensed by us. Whether you may print, copy or reuse anything, even for personal use, depends on the terms set by the rightsholder, so please read their terms and ask them if you are unsure.</p>
+    <div id="cGrid"></div>
+    <p class="cnote">“Rights vary” means the work is out of copyright in some countries but still protected in others. Links open in a new tab. We link only to official pages, and have no connection with any of these organisations. Websites change, so if a link has moved or stopped working, please tell us.</p>
+   </section>
   </section>
   <section id="lib" aria-label="Painting library">
    <div id="tools">
@@ -2450,9 +2483,53 @@ document.addEventListener("keydown",e=>{if(e.key==="Escape"&&document.body.class
 document.addEventListener("fullscreenchange",()=>{if(!document.fullscreenElement&&document.body.classList.contains("planFull"))setFull(false)});
 
 const GAMES=[];let GACT=null;
-function setTab(t){setFull(false);if(t!=="games"&&GACT&&GACT.pause)GACT.pause();document.body.classList.toggle("showGames",t==="games");$("tGames").setAttribute("aria-pressed",t==="games");if(t==="games"&&!GACT)renderGames();document.body.classList.toggle("showAcct",t==="acct");if(t==="acct"&&window.renderAcctPage)renderAcctPage();document.body.classList.toggle("showVisit",t==="visit");document.body.classList.toggle("showPlan",t==="plan");$("tVisit").setAttribute("aria-pressed",t==="visit");$("tLib").setAttribute("aria-pressed",t==="lib");if(t==="lib")renderTimeline();$("tPlan").setAttribute("aria-pressed",t==="plan")}
+function setTab(t){setFull(false);document.body.classList.toggle("showColl",t==="coll");$("tColl").setAttribute("aria-pressed",t==="coll");if(t!=="games"&&GACT&&GACT.pause)GACT.pause();document.body.classList.toggle("showGames",t==="games");$("tGames").setAttribute("aria-pressed",t==="games");if(t==="games"&&!GACT)renderGames();document.body.classList.toggle("showAcct",t==="acct");if(t==="acct"&&window.renderAcctPage)renderAcctPage();document.body.classList.toggle("showVisit",t==="visit");document.body.classList.toggle("showPlan",t==="plan");$("tVisit").setAttribute("aria-pressed",t==="visit");$("tLib").setAttribute("aria-pressed",t==="lib");if(t==="lib")renderTimeline();$("tPlan").setAttribute("aria-pressed",t==="plan")}
 $("homeLink").onclick=e=>{if(e.metaKey||e.ctrlKey||e.shiftKey||e.button)return;e.preventDefault();closePops(null);setTab("lib");try{$("grid").scrollTop=0;window.scrollTo(0,0)}catch(_){}};
 $("tVisit").onclick=()=>setTab("visit");$("tLib").onclick=()=>setTab("lib");$("tPlan").onclick=()=>setTab("plan");$("tGames").onclick=()=>setTab("games");
+$("tColl").onclick=()=>setTab("coll");
+const COLL=[
+["Salvador Dalí","1904–1989","Fundació Gala-Salvador Dalí","https://www.salvador-dali.org/en/","#7a4a2b"],
+["Banksy","Street artist","Pest Control Office (his authentication body)","https://www.pestcontroloffice.com/","#3b4a52"],
+["Jean-Michel Basquiat","1960–1988","Official estate website","https://www.basquiat.com/","#8a3a2e"],
+["Yayoi Kusama","Born 1929","Official site of the artist's studio","https://yayoi-kusama.jp/","#a02f3f"],
+["Pablo Picasso","1881–1973","Musée national Picasso-Paris","https://www.museepicassoparis.fr/en/","#2f5d7a"],
+["Mark Rothko","1903–1970","National Gallery of Art: Rothko catalogue raisonné","https://rothko.nga.gov/","#6b2a2a"],
+["Gerhard Richter","Born 1932","Marian Goodman Gallery, his representing gallery","https://www.mariangoodman.com/artists/59-gerhard-richter/","#4a5560"],
+["Jackson Pollock","1912–1956","Pollock-Krasner Foundation","https://www.pkf.org/","#5a5030"],
+["Andy Warhol","1928–1987","The Andy Warhol Museum","https://www.warhol.org/","#b0507a"],
+["Frida Kahlo","1907–1954","Museo Frida Kahlo","https://www.museofridakahlo.org.mx/","#2f6b4a","Rights vary"],
+["Georgia O’Keeffe","1887–1986","Georgia O’Keeffe Museum","https://www.okeeffemuseum.org/","#a86a3a"],
+["David Hockney","Born 1937","Official website of the artist","https://www.hockney.com/home","#2a7aa0"],
+["Roy Lichtenstein","1923–1997","Roy Lichtenstein Foundation","https://lichtensteinfoundation.org/","#b23a2a"],
+["Joan Miró","1893–1983","Successió Miró","https://successiomiro.com/","#3a4a8a"],
+["René Magritte","1898–1967","Fondation Magritte","https://www.magritte.be/","#3f6a70"],
+["Francis Bacon","1909–1992","The Estate of Francis Bacon","https://www.francis-bacon.com/","#6a3a55"],
+["Cy Twombly","1928–2011","Cy Twombly Foundation","https://cytwombly.org/","#7a7a6a"],
+["Willem de Kooning","1904–1997","The Willem de Kooning Foundation","https://dekooning.org/","#8a6a2a"],
+["Keith Haring","1958–1990","Keith Haring Foundation","https://haring.com/","#2a8a5a"],
+["Jeff Koons","Born 1955","Official website of the artist","https://www.jeffkoons.com/","#6a4aa0"],
+["Marc Chagall","1887–1985","Official website devoted to Marc Chagall","https://www.marcchagall.com/","#3a5a9a"],
+["Edward Hopper","1882–1967","Edward Hopper House Art Center, his birthplace","https://www.edwardhopperhouse.org/","#8a6a3a"],
+["L. S. Lowry","1887–1976","The Lowry, Salford","https://www.thelowry.com/","#5a6a6a"],
+["M. C. Escher","1898–1972","Official M. C. Escher website","https://mcescher.com/","#3a3a4a"],
+["Alberto Giacometti","1901–1966","Fondation Giacometti","https://www.fondation-giacometti.fr/","#6a6a60"],
+["Alexander Calder","1898–1976","Calder Foundation","https://calder.org/","#b03a2a"],
+["Louise Bourgeois","1911–2010","The Easton Foundation","https://www.theeastonfoundation.org/","#5a3a5a"],
+["Robert Rauschenberg","1925–2008","Robert Rauschenberg Foundation","https://www.rauschenbergfoundation.org/","#3a6a8a"],
+["Helen Frankenthaler","1928–2011","Helen Frankenthaler Foundation","https://www.frankenthalerfoundation.org/","#4a8a9a"],
+["Josef Albers","1888–1976","Josef and Anni Albers Foundation","https://www.albersfoundation.org/","#a0702a"],
+["Ellsworth Kelly","1923–2015","Ellsworth Kelly Studio","https://ellsworthkelly.org/","#2a6a5a"],
+["Henry Moore","1898–1986","Henry Moore Foundation","https://www.henrymoore.org/","#7a6a5a"],
+["Barbara Hepworth","1903–1975","Official Barbara Hepworth website","https://barbarahepworth.org.uk/","#5a7a6a"],
+["Bridget Riley","Born 1931","The Bridget Riley Art Foundation","https://bridgetrileyartfoundation.org/","#4a4a6a"],
+["Lucian Freud","1922–2011","Tate: Lucian Freud","https://www.tate.org.uk/art/artists/lucian-freud-1120","#6a4a3a"],
+["Anish Kapoor","Born 1954","Official website of the artist","https://anishkapoor.com/","#8a2a4a"],
+["Yoshitomo Nara","Born 1959","Official website of the artist","https://www.yoshitomonara.com/","#7a9a5a"],
+["Takashi Murakami","Born 1962","Kaikai Kiki, the artist's own company","https://www.kaikaikiki.com/en/","#c07a2a"],
+["Henri Matisse","1869–1954","Musée Matisse, Nice","https://www.musee-matisse-nice.org/en/","#b0502a","Rights vary"],
+["Norman Rockwell","1894–1978","Norman Rockwell Museum","https://www.nrm.org/","#4a6a9a"]
+];
+(function(){const g=$("cGrid");if(!g)return;g.innerHTML=COLL.map(a=>{const ini=a[0].split(" ").filter(w=>/^[A-ZÀ-Ý]/.test(w)).map(w=>w[0]).join("").slice(0,2);return `<a class="cc" href="${a[3]}" target="_blank" rel="noopener noreferrer" aria-label="${esc(a[0])}: ${esc(a[2])} (opens an outside website in a new tab)"><span class="im" style="background:linear-gradient(145deg,${a[4]},#15130f)"><i aria-hidden="true">${esc(ini)}</i><em>${esc(a[5]||"In copyright")}</em></span><b>${esc(a[0])}</b><small>${esc(a[1])}</small><span class="src">${esc(a[2])} ↗</span></a>`}).join("");})();
 
 // ---------- sharing: gallery packed into the link ----------
 const B32="abcdefghijklmnopqrstuvwxyz234567";
