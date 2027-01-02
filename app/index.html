@@ -3862,17 +3862,20 @@ async function jigStart(id,n,helper,sv){
  const narrow=sv&&sv.nw!==undefined?!!sv.nw:(stage.clientWidth<stage.clientHeight*1.05||ar>2.2),sw=cw*1.2,sh=ch*1.2,G=Math.max(cw,ch)*.7,PD=sw*.12,lh=Math.max(bw*.035,sh*.4);
  let FX,FY,tray,refR,world;
  if(!narrow){
-  const rh0=.22*bh,rf=Math.max(2,Math.floor((bh-rh0-G-2*PD)/sh)),tc=Math.max(3,Math.ceil(N/rf)),colW=tc*sw+2*PD,rw=Math.min(colW,rh0*ar),rh=rw/ar,trH=bh-rh-G;
+  // the original is as wide as the column allows: try heights from 20% to 60% of the frame and keep the one where the picture is widest
+  // loose pieces lie a little over one another (the pile is tighter than the 1.2 grid), so the column stays about as wide as the frame
+  const tsw=cw*.8,tsh=ch*.8;let best=null;for(let f=.2;f<=.6001;f+=.01){const rh1=f*bh,rf1=Math.max(2,Math.floor((bh-rh1-G-2*PD)/tsh)),tc1=Math.max(3,Math.ceil(N/rf1)),cW=tc1*tsw+2*PD,ok=cW<=bw*1.15,rw1=Math.min(cW,rh1*ar),c={rh1,tc1,cW,rw1,ok};if(!best||(ok&&!best.ok)||(ok===best.ok&&(ok?rw1>best.rw1+1e-6:cW<best.cW-1e-6)))best=c}
+  const tc=best.tc1,colW=best.cW,rw=best.rw1,rh=rw/ar,trH=bh-rh-G;
   FX=0;FY=0;const cx=FX+bw+G*1.6;
-  refR={x:cx+colW-rw,y:0,w:rw,h:rh};tray={x:cx,y:rh+G,w:colW,h:trH,cols:tc,sx:(colW-2*PD)/tc};
+  refR={x:cx,y:0,w:rw,h:rh};tray={x:cx,y:rh+G,w:colW,h:trH,cols:tc,sx:(colW-2*PD)/tc,sy:tsh};
   world={x:0,y:-lh*1.4,w:cx+colW,h:bh+lh*1.4}
  }else{
-  const rw=.4*bw,rh=Math.min(rw/ar,.3*bh),rw2=rh*ar,tc=Math.max(2,Math.floor((bw-2*PD)/(cw*1.15)));
+  const rw=.7*bw,rh=Math.min(rw/ar,.5*bh),rw2=rh*ar,tc=Math.max(2,Math.floor((bw-2*PD)/(cw*1.15)));
   refR={x:bw-rw2,y:0,w:rw2,h:rh};FX=0;FY=rh+G+lh*1.4;
   tray={x:0,y:FY+bh+G+lh*1.4,w:bw,h:Math.ceil(N/tc)*sh+2*PD,cols:tc,sx:(bw-2*PD)/tc};
   world={x:0,y:-lh*1.4,w:bw,h:tray.y+tray.h+lh*1.4}
  }
- const slot=(z,k)=>({x:z.x+PD+(k%z.cols)*(z.sx||sw)+((z.sx||sw)-cw)/2,y:z.y+PD+Math.floor(k/z.cols)*sh+(sh-ch)/2});
+ const slot=(z,k)=>({x:z.x+PD+(k%z.cols)*(z.sx||sw)+((z.sx||sw)-cw)/2,y:z.y+PD+Math.floor(k/z.cols)*(z.sy||sh)+((z.sy||sh)-ch)/2});
  // ----- state -----
  const gm=new Map(),zorder=[];if(helper){gm.set(0,[]);zorder.push(0)}
  const order=P.map((_,i)=>i);for(let i=N-1;i>0;i--){const j=Math.floor(rnd()*(i+1));[order[i],order[j]]=[order[j],order[i]]}
